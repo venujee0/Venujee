@@ -1,0 +1,22 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s13",{"en":"3D · Electric dipole: pair of equal and opposite charges; dipole axis, equatorial line, centre and dipole moment vector.","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s17",{"en":"3D · Dipole in a non-uniform field: net force and qualitative applications (Advanced).","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s18",{"en":"3D · Electric flux: area vector, normal orientation, scalar product, positive/negative/zero flux; SI unit.","hi":"3D · विद्युत आवेश: धनात्मक/ऋणात्मक आवेश, आवेश की योज्यता तथा अदिश प्रकृति","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s19",{"en":"3D · Gauss's law: closed surface, enclosed charge, symmetry requirement; integral statement and physical interpretation.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s20",{"en":"3D · Gaussian surfaces: sphere, cylinder and pillbox; choosing surfaces from symmetry.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s21",{"en":"3D · Field of an infinitely long uniformly charged straight wire using Gauss's law.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s22",{"en":"3D · Field of an infinite uniformly charged plane sheet.","hi":"3D · Field of an infinite uniformly charged plane sheet. — अवधारणा","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s23",{"en":"3D · Field inside and outside a uniformly charged thin spherical shell; conductor-shell interpretation.","hi":"3D · Field inside and outside a uniformly charged thin spherical shell; conductor-shell interpretation. — अवधारणा","baseKind":"gauss3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electric-charges-and-fields_s24",{"en":"3D · Symmetry, superposition and limiting-case checks for Gauss-law problems (Advanced).","hi":"3D · अध्यारोपण का सिद्धांत एवं बहु-आवेश निकाय में बल/क्षेत्र","baseKind":"gauss3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-electric-charges-and-fields";});
+  if(ch&&ch.sections&&ch.sections[13])ch.sections[13].d3="d3_physics-electric-charges-and-fields_s13";
+  if(ch&&ch.sections&&ch.sections[17])ch.sections[17].d3="d3_physics-electric-charges-and-fields_s17";
+  if(ch&&ch.sections&&ch.sections[18])ch.sections[18].d3="d3_physics-electric-charges-and-fields_s18";
+  if(ch&&ch.sections&&ch.sections[19])ch.sections[19].d3="d3_physics-electric-charges-and-fields_s19";
+  if(ch&&ch.sections&&ch.sections[20])ch.sections[20].d3="d3_physics-electric-charges-and-fields_s20";
+  if(ch&&ch.sections&&ch.sections[21])ch.sections[21].d3="d3_physics-electric-charges-and-fields_s21";
+  if(ch&&ch.sections&&ch.sections[22])ch.sections[22].d3="d3_physics-electric-charges-and-fields_s22";
+  if(ch&&ch.sections&&ch.sections[23])ch.sections[23].d3="d3_physics-electric-charges-and-fields_s23";
+  if(ch&&ch.sections&&ch.sections[24])ch.sections[24].d3="d3_physics-electric-charges-and-fields_s24";
+})();

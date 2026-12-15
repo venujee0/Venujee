@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-motion-in-a-plane"]={"questions": [{"id": "physics-motion-in-a-plane_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "183.76 m", "hi": "183.76 m"}, {"en": "122.5 m", "hi": "122.5 m"}, {"en": "45.94 m", "hi": "45.94 m"}, {"en": "91.88 m", "hi": "91.88 m"}]}, {"id": "physics-motion-in-a-plane_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "183.05 N", "hi": "183.05 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "171.05 N", "hi": "171.05 N"}]}, {"id": "physics-motion-in-a-plane_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "1620.0 kg·m²", "hi": "1620.0 kg·m²"}, {"en": "1944.0 kg·m²", "hi": "1944.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 935 K and 201 K. Its maximum efficiency is:", "hi": "[JEE Main] 935 K व 201 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.5%", "hi": "78.5%"}, {"en": "21.5%", "hi": "21.5%"}, {"en": "58.88%", "hi": "58.88%"}, {"en": "91.0%", "hi": "91.0%"}]}, {"id": "physics-motion-in-a-plane_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.24", "hi": "41.24"}, {"en": "13.12", "hi": "13.12"}, {"en": "26.24", "hi": "26.24"}, {"en": "52.48", "hi": "52.48"}]}, {"id": "physics-motion-in-a-plane_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (319 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 319 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "319 Hz", "hi": "319 Hz"}, {"en": "372.71 Hz", "hi": "372.71 Hz"}, {"en": "278.82 Hz", "hi": "278.82 Hz"}, {"en": "390.71 Hz", "hi": "390.71 Hz"}]}, {"id": "physics-motion-in-a-plane_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^3 / C^4 with % errors 2.7%, 2.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 2.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.3%", "hi": "23.3%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "24.7%", "hi": "24.7%"}]}, {"id": "physics-motion-in-a-plane_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "114.29 m", "hi": "114.29 m"}, {"en": "57.15 m", "hi": "57.15 m"}, {"en": "228.58 m", "hi": "228.58 m"}, {"en": "122.5 m", "hi": "122.5 m"}]}, {"id": "physics-motion-in-a-plane_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "213.72 N", "hi": "213.72 N"}, {"en": "201.72 N", "hi": "201.72 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "290 N", "hi": "290 N"}]}, {"id": "physics-motion-in-a-plane_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "608.0 kg·m²", "hi": "608.0 kg·m²"}, {"en": "1520.0 kg·m²", "hi": "1520.0 kg·m²"}, {"en": "1824.0 kg·m²", "hi": "1824.0 kg·m²"}, {"en": "304.0 kg·m²", "hi": "304.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 546 K and 293 K. Its maximum efficiency is:", "hi": "[JEE Main] 546 K व 293 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.34%", "hi": "46.34%"}, {"en": "53.66%", "hi": "53.66%"}, {"en": "34.76%", "hi": "34.76%"}, {"en": "58.84%", "hi": "58.84%"}]}, {"id": "physics-motion-in-a-plane_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.39", "hi": "29.39"}, {"en": "117.58", "hi": "117.58"}, {"en": "58.79", "hi": "58.79"}, {"en": "73.79", "hi": "73.79"}]}, {"id": "physics-motion-in-a-plane_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (602 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 602 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "680.39 Hz", "hi": "680.39 Hz"}, {"en": "551.7 Hz", "hi": "551.7 Hz"}, {"en": "602 Hz", "hi": "602 Hz"}, {"en": "662.39 Hz", "hi": "662.39 Hz"}]}, {"id": "physics-motion-in-a-plane_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}, {"en": "0.967 m/s²", "hi": "0.967 m/s²"}, {"en": "1.934 m/s²", "hi": "1.934 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^2 / C^4 with % errors 3.3%, 1.4%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 1.4%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "24.6%", "hi": "24.6%"}, {"en": "31.6%", "hi": "31.6%"}, {"en": "30.2%", "hi": "30.2%"}]}, {"id": "physics-motion-in-a-plane_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.2 m", "hi": "16.2 m"}, {"en": "8.1 m", "hi": "8.1 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "16.2 m (alt 1)", "hi": "16.2 m (alt 1)"}]}, {"id": "physics-motion-in-a-plane_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "260 N", "hi": "260 N"}, {"en": "235.38 N", "hi": "235.38 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "247.38 N", "hi": "247.38 N"}]}, {"id": "physics-motion-in-a-plane_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "4356.0 kg·m²", "hi": "4356.0 kg·m²"}, {"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}, {"en": "3630.0 kg·m²", "hi": "3630.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 669 K and 383 K. Its maximum efficiency is:", "hi": "[JEE Main] 669 K व 383 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.06%", "hi": "32.06%"}, {"en": "55.25%", "hi": "55.25%"}, {"en": "57.25%", "hi": "57.25%"}, {"en": "42.75%", "hi": "42.75%"}]}, {"id": "physics-motion-in-a-plane_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.62", "hi": "26.62"}, {"en": "53.24", "hi": "53.24"}, {"en": "13.31", "hi": "13.31"}, {"en": "41.62", "hi": "41.62"}]}, {"id": "physics-motion-in-a-plane_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (917 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 917 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "917 Hz", "hi": "917 Hz"}, {"en": "1108.14 Hz", "hi": "1108.14 Hz"}, {"en": "1090.14 Hz", "hi": "1090.14 Hz"}, {"en": "791.32 Hz", "hi": "791.32 Hz"}]}, {"id": "physics-motion-in-a-plane_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^1 / C^4 with % errors 0.8%, 0.6%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 0.8%, 0.6%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.4%", "hi": "4.4%"}, {"en": "13.4%", "hi": "13.4%"}, {"en": "12.2%", "hi": "12.2%"}, {"en": "14.8%", "hi": "14.8%"}]}, {"id": "physics-motion-in-a-plane_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "20.67 m", "hi": "20.67 m"}, {"en": "41.34 m", "hi": "41.34 m"}, {"en": "10.34 m", "hi": "10.34 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-motion-in-a-plane_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "99.8 N", "hi": "99.8 N"}, {"en": "87.8 N", "hi": "87.8 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-motion-in-a-plane_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "336.0 kg·m²", "hi": "336.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}, {"en": "2016.0 kg·m²", "hi": "2016.0 kg·m²"}, {"en": "1680.0 kg·m²", "hi": "1680.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 715 K and 344 K. Its maximum efficiency is:", "hi": "[JEE Main] 715 K व 344 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "38.92%", "hi": "38.92%"}, {"en": "51.89%", "hi": "51.89%"}, {"en": "48.11%", "hi": "48.11%"}, {"en": "64.39%", "hi": "64.39%"}]}, {"id": "physics-motion-in-a-plane_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "117.68", "hi": "117.68"}, {"en": "58.84", "hi": "58.84"}, {"en": "73.84", "hi": "73.84"}, {"en": "29.42", "hi": "29.42"}]}, {"id": "physics-motion-in-a-plane_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (933 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 933 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "994.06 Hz", "hi": "994.06 Hz"}, {"en": "933 Hz", "hi": "933 Hz"}, {"en": "976.06 Hz", "hi": "976.06 Hz"}, {"en": "893.58 Hz", "hi": "893.58 Hz"}]}, {"id": "physics-motion-in-a-plane_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^1 / C^3 with % errors 0.3%, 0.7%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.3%, 0.7%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "3.5%", "hi": "3.5%"}]}, {"id": "physics-motion-in-a-plane_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.0 m", "hi": "10.0 m"}, {"en": "0.34 m", "hi": "0.34 m"}, {"en": "0.67 m", "hi": "0.67 m"}, {"en": "1.34 m", "hi": "1.34 m"}]}, {"id": "physics-motion-in-a-plane_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "137.41 N", "hi": "137.41 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "125.41 N", "hi": "125.41 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-motion-in-a-plane_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}, {"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1089 K and 264 K. Its maximum efficiency is:", "hi": "[JEE Main] 1089 K व 264 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.82%", "hi": "56.82%"}, {"en": "24.24%", "hi": "24.24%"}, {"en": "88.26%", "hi": "88.26%"}, {"en": "75.76%", "hi": "75.76%"}]}, {"id": "physics-motion-in-a-plane_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.39", "hi": "14.39"}, {"en": "28.78", "hi": "28.78"}, {"en": "43.78", "hi": "43.78"}, {"en": "57.56", "hi": "57.56"}]}, {"id": "physics-motion-in-a-plane_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (632 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 632 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "753.96 Hz", "hi": "753.96 Hz"}, {"en": "771.96 Hz", "hi": "771.96 Hz"}, {"en": "544.0 Hz", "hi": "544.0 Hz"}, {"en": "632 Hz", "hi": "632 Hz"}]}, {"id": "physics-motion-in-a-plane_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^1 / C^1 with % errors 0.4%, 0.5%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.4%, 0.5%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "6.2%", "hi": "6.2%"}]}, {"id": "physics-motion-in-a-plane_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "180.0 m", "hi": "180.0 m"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "180.0 m (alt 1)", "hi": "180.0 m (alt 1)"}]}, {"id": "physics-motion-in-a-plane_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "246.77 N", "hi": "246.77 N"}, {"en": "258.77 N", "hi": "258.77 N"}, {"en": "310 N", "hi": "310 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-motion-in-a-plane_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}, {"en": "78.75 kg·m²", "hi": "78.75 kg·m²"}, {"en": "15.75 kg·m²", "hi": "15.75 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 976 K and 340 K. Its maximum efficiency is:", "hi": "[JEE Main] 976 K व 340 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.16%", "hi": "65.16%"}, {"en": "34.84%", "hi": "34.84%"}, {"en": "48.87%", "hi": "48.87%"}, {"en": "77.66%", "hi": "77.66%"}]}, {"id": "physics-motion-in-a-plane_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.79", "hi": "22.79"}, {"en": "45.58", "hi": "45.58"}, {"en": "11.39", "hi": "11.39"}, {"en": "37.79", "hi": "37.79"}]}, {"id": "physics-motion-in-a-plane_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (411 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 411 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "543.34 Hz", "hi": "543.34 Hz"}, {"en": "525.34 Hz", "hi": "525.34 Hz"}, {"en": "337.54 Hz", "hi": "337.54 Hz"}, {"en": "411 Hz", "hi": "411 Hz"}]}, {"id": "physics-motion-in-a-plane_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^2 B^3 / C^1 with % errors 0.8%, 0.7%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 0.8%, 0.7%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.4%", "hi": "6.4%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "2.2%", "hi": "2.2%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-motion-in-a-plane_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.54 m", "hi": "18.54 m"}, {"en": "4.63 m", "hi": "4.63 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "9.27 m", "hi": "9.27 m"}]}, {"id": "physics-motion-in-a-plane_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 9 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140.49 N", "hi": "140.49 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "152.49 N", "hi": "152.49 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-motion-in-a-plane_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 831 K and 338 K. Its maximum efficiency is:", "hi": "[JEE Main] 831 K व 338 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.33%", "hi": "59.33%"}, {"en": "71.83%", "hi": "71.83%"}, {"en": "40.67%", "hi": "40.67%"}, {"en": "44.5%", "hi": "44.5%"}]}, {"id": "physics-motion-in-a-plane_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.94", "hi": "3.94"}, {"en": "15.74", "hi": "15.74"}, {"en": "7.87", "hi": "7.87"}, {"en": "22.87", "hi": "22.87"}]}, {"id": "physics-motion-in-a-plane_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (331 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 331 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "369.69 Hz", "hi": "369.69 Hz"}, {"en": "312.61 Hz", "hi": "312.61 Hz"}, {"en": "351.69 Hz", "hi": "351.69 Hz"}, {"en": "331 Hz", "hi": "331 Hz"}]}, {"id": "physics-motion-in-a-plane_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^4 B^3 / C^4 with % errors 1.8%, 0.7%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 0.7%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.9%", "hi": "12.9%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "14.3%", "hi": "14.3%"}, {"en": "8.7%", "hi": "8.7%"}]}, {"id": "physics-motion-in-a-plane_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.6 m", "hi": "25.6 m"}, {"en": "8.16 m", "hi": "8.16 m"}, {"en": "32.66 m", "hi": "32.66 m"}, {"en": "16.33 m", "hi": "16.33 m"}]}, {"id": "physics-motion-in-a-plane_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "177.0 N", "hi": "177.0 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "165.0 N", "hi": "165.0 N"}]}, {"id": "physics-motion-in-a-plane_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.75 kg·m²", "hi": "5.75 kg·m²"}, {"en": "28.75 kg·m²", "hi": "28.75 kg·m²"}, {"en": "11.5 kg·m²", "hi": "11.5 kg·m²"}, {"en": "34.5 kg·m²", "hi": "34.5 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 969 K and 336 K. Its maximum efficiency is:", "hi": "[JEE Main] 969 K व 336 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.83%", "hi": "77.83%"}, {"en": "65.33%", "hi": "65.33%"}, {"en": "34.67%", "hi": "34.67%"}, {"en": "49.0%", "hi": "49.0%"}]}, {"id": "physics-motion-in-a-plane_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.43", "hi": "21.43"}, {"en": "36.43", "hi": "36.43"}, {"en": "10.71", "hi": "10.71"}, {"en": "42.86", "hi": "42.86"}]}, {"id": "physics-motion-in-a-plane_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (446 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 446 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "539.1 Hz", "hi": "539.1 Hz"}, {"en": "521.1 Hz", "hi": "521.1 Hz"}, {"en": "389.82 Hz", "hi": "389.82 Hz"}, {"en": "446 Hz", "hi": "446 Hz"}]}, {"id": "physics-motion-in-a-plane_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.416 m/s²", "hi": "2.416 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.208 m/s²", "hi": "1.208 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^3 / C^4 with % errors 2.4%, 3.2%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 3.2%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "10.4%", "hi": "10.4%"}, {"en": "31.0%", "hi": "31.0%"}, {"en": "29.6%", "hi": "29.6%"}]}, {"id": "physics-motion-in-a-plane_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.78 m", "hi": "260.78 m"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "65.19 m", "hi": "65.19 m"}, {"en": "130.39 m", "hi": "130.39 m"}]}, {"id": "physics-motion-in-a-plane_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "236.4 N", "hi": "236.4 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "224.4 N", "hi": "224.4 N"}]}, {"id": "physics-motion-in-a-plane_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "420.0 kg·m²", "hi": "420.0 kg·m²"}, {"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1173 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 1173 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.28%", "hi": "51.28%"}, {"en": "68.37%", "hi": "68.37%"}, {"en": "31.63%", "hi": "31.63%"}, {"en": "80.87%", "hi": "80.87%"}]}, {"id": "physics-motion-in-a-plane_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "66.82", "hi": "66.82"}, {"en": "33.41", "hi": "33.41"}, {"en": "16.7", "hi": "16.7"}, {"en": "48.41", "hi": "48.41"}]}, {"id": "physics-motion-in-a-plane_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (588 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 588 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "611.38 Hz", "hi": "611.38 Hz"}, {"en": "588 Hz", "hi": "588 Hz"}, {"en": "629.38 Hz", "hi": "629.38 Hz"}, {"en": "566.35 Hz", "hi": "566.35 Hz"}]}, {"id": "physics-motion-in-a-plane_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.74 m/s²", "hi": "1.74 m/s²"}, {"en": "3.48 m/s²", "hi": "3.48 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^4 / C^1 with % errors 1.2%, 1.2%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.2%, 1.2%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.3%", "hi": "14.3%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-motion-in-a-plane_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "45.06 m", "hi": "45.06 m"}, {"en": "22.53 m", "hi": "22.53 m"}, {"en": "11.27 m", "hi": "11.27 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-motion-in-a-plane_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "217.58 N", "hi": "217.58 N"}, {"en": "205.58 N", "hi": "205.58 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-motion-in-a-plane_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "412.5 kg·m²", "hi": "412.5 kg·m²"}, {"en": "343.75 kg·m²", "hi": "343.75 kg·m²"}, {"en": "137.5 kg·m²", "hi": "137.5 kg·m²"}, {"en": "68.75 kg·m²", "hi": "68.75 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 674 K and 399 K. Its maximum efficiency is:", "hi": "[JEE Main] 674 K व 399 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.6%", "hi": "30.6%"}, {"en": "53.3%", "hi": "53.3%"}, {"en": "40.8%", "hi": "40.8%"}, {"en": "59.2%", "hi": "59.2%"}]}, {"id": "physics-motion-in-a-plane_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.82", "hi": "8.82"}, {"en": "23.82", "hi": "23.82"}, {"en": "17.64", "hi": "17.64"}, {"en": "4.41", "hi": "4.41"}]}, {"id": "physics-motion-in-a-plane_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (390 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 390 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "515.95 Hz", "hi": "515.95 Hz"}, {"en": "533.95 Hz", "hi": "533.95 Hz"}, {"en": "390 Hz", "hi": "390 Hz"}, {"en": "313.48 Hz", "hi": "313.48 Hz"}]}, {"id": "physics-motion-in-a-plane_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.769 m/s²", "hi": "0.769 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^1 / C^3 with % errors 2.7%, 0.4%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.7%, 0.4%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.7%", "hi": "14.7%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "12.5%", "hi": "12.5%"}]}, {"id": "physics-motion-in-a-plane_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "117.67 m", "hi": "117.67 m"}, {"en": "235.34 m", "hi": "235.34 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "58.84 m", "hi": "58.84 m"}]}, {"id": "physics-motion-in-a-plane_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "54.19 N", "hi": "54.19 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "66.19 N", "hi": "66.19 N"}, {"en": "155 N", "hi": "155 N"}]}, {"id": "physics-motion-in-a-plane_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "153.0 kg·m²", "hi": "153.0 kg·m²"}, {"en": "765.0 kg·m²", "hi": "765.0 kg·m²"}, {"en": "918.0 kg·m²", "hi": "918.0 kg·m²"}, {"en": "306.0 kg·m²", "hi": "306.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 454 K and 362 K. Its maximum efficiency is:", "hi": "[JEE Main] 454 K व 362 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "20.26%", "hi": "20.26%"}, {"en": "79.74%", "hi": "79.74%"}, {"en": "15.2%", "hi": "15.2%"}, {"en": "32.76%", "hi": "32.76%"}]}, {"id": "physics-motion-in-a-plane_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.22", "hi": "42.22"}, {"en": "21.11", "hi": "21.11"}, {"en": "10.55", "hi": "10.55"}, {"en": "36.11", "hi": "36.11"}]}, {"id": "physics-motion-in-a-plane_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (785 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 785 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "785 Hz", "hi": "785 Hz"}, {"en": "760.4 Hz", "hi": "760.4 Hz"}, {"en": "811.25 Hz", "hi": "811.25 Hz"}, {"en": "829.25 Hz", "hi": "829.25 Hz"}]}, {"id": "physics-motion-in-a-plane_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "1.676 m/s²", "hi": "1.676 m/s²"}, {"en": "3.352 m/s²", "hi": "3.352 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^2 B^3 / C^4 with % errors 3.4%, 2.8%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 2.8%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.0%", "hi": "26.0%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "27.4%", "hi": "27.4%"}]}, {"id": "physics-motion-in-a-plane_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "140.45 m", "hi": "140.45 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "70.22 m", "hi": "70.22 m"}, {"en": "140.45 m (alt 1)", "hi": "140.45 m (alt 1)"}]}, {"id": "physics-motion-in-a-plane_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "83.58 N", "hi": "83.58 N"}, {"en": "71.58 N", "hi": "71.58 N"}]}, {"id": "physics-motion-in-a-plane_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "3240.0 kg·m²", "hi": "3240.0 kg·m²"}, {"en": "1296.0 kg·m²", "hi": "1296.0 kg·m²"}, {"en": "3888.0 kg·m²", "hi": "3888.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 917 K and 418 K. Its maximum efficiency is:", "hi": "[JEE Main] 917 K व 418 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.92%", "hi": "66.92%"}, {"en": "54.42%", "hi": "54.42%"}, {"en": "40.81%", "hi": "40.81%"}, {"en": "45.58%", "hi": "45.58%"}]}, {"id": "physics-motion-in-a-plane_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.05", "hi": "22.05"}, {"en": "88.2", "hi": "88.2"}, {"en": "44.1", "hi": "44.1"}, {"en": "59.1", "hi": "59.1"}]}, {"id": "physics-motion-in-a-plane_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (560 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 560 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "702.58 Hz", "hi": "702.58 Hz"}, {"en": "720.58 Hz", "hi": "720.58 Hz"}, {"en": "560 Hz", "hi": "560 Hz"}, {"en": "465.53 Hz", "hi": "465.53 Hz"}]}, {"id": "physics-motion-in-a-plane_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^2 B^2 / C^1 with % errors 2.3%, 1.2%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^2 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 1.2%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.6%", "hi": "8.6%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "3.8%", "hi": "3.8%"}]}, {"id": "physics-motion-in-a-plane_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130.23 N", "hi": "130.23 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "142.23 N", "hi": "142.23 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-motion-in-a-plane_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "17.5 kg·m²", "hi": "17.5 kg·m²"}, {"en": "21.0 kg·m²", "hi": "21.0 kg·m²"}, {"en": "7.0 kg·m²", "hi": "7.0 kg·m²"}, {"en": "3.5 kg·m²", "hi": "3.5 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 963 K and 349 K. Its maximum efficiency is:", "hi": "[JEE Main] 963 K व 349 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.76%", "hi": "63.76%"}, {"en": "47.82%", "hi": "47.82%"}, {"en": "76.26%", "hi": "76.26%"}, {"en": "36.24%", "hi": "36.24%"}]}, {"id": "physics-motion-in-a-plane_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.59", "hi": "21.59"}, {"en": "6.59", "hi": "6.59"}, {"en": "3.29", "hi": "3.29"}, {"en": "13.18", "hi": "13.18"}]}, {"id": "physics-motion-in-a-plane_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (811 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 811 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "898.18 Hz", "hi": "898.18 Hz"}, {"en": "739.25 Hz", "hi": "739.25 Hz"}, {"en": "916.18 Hz", "hi": "916.18 Hz"}, {"en": "811 Hz", "hi": "811 Hz"}]}, {"id": "physics-motion-in-a-plane_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.276 m/s²", "hi": "2.276 m/s²"}, {"en": "4.552 m/s²", "hi": "4.552 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q103", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^4 / C^1 with % errors 3.2%, 0.7%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 0.7%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "5.3%", "hi": "5.3%"}]}, {"id": "physics-motion-in-a-plane_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 44 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 44 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.97 m", "hi": "12.97 m"}, {"en": "193.6 m", "hi": "193.6 m"}, {"en": "25.94 m", "hi": "25.94 m"}, {"en": "6.49 m", "hi": "6.49 m"}]}, {"id": "physics-motion-in-a-plane_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250.17 N", "hi": "250.17 N"}, {"en": "295 N", "hi": "295 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "262.17 N", "hi": "262.17 N"}]}, {"id": "physics-motion-in-a-plane_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 998 K and 357 K. Its maximum efficiency is:", "hi": "[JEE Main] 998 K व 357 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.73%", "hi": "76.73%"}, {"en": "64.23%", "hi": "64.23%"}, {"en": "35.77%", "hi": "35.77%"}, {"en": "48.17%", "hi": "48.17%"}]}, {"id": "physics-motion-in-a-plane_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.55", "hi": "9.55"}, {"en": "34.11", "hi": "34.11"}, {"en": "38.22", "hi": "38.22"}, {"en": "19.11", "hi": "19.11"}]}, {"id": "physics-motion-in-a-plane_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (677 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 677 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "677 Hz", "hi": "677 Hz"}, {"en": "644.76 Hz", "hi": "644.76 Hz"}, {"en": "730.63 Hz", "hi": "730.63 Hz"}, {"en": "712.63 Hz", "hi": "712.63 Hz"}]}, {"id": "physics-motion-in-a-plane_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "1.443 m/s²", "hi": "1.443 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.886 m/s²", "hi": "2.886 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^2 / C^1 with % errors 3.0%, 1.6%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 1.6%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "14.2%", "hi": "14.2%"}]}, {"id": "physics-motion-in-a-plane_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "33.08 m", "hi": "33.08 m"}, {"en": "16.54 m", "hi": "16.54 m"}, {"en": "66.16 m", "hi": "66.16 m"}]}, {"id": "physics-motion-in-a-plane_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "270 N", "hi": "270 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "209.41 N", "hi": "209.41 N"}, {"en": "197.41 N", "hi": "197.41 N"}]}, {"id": "physics-motion-in-a-plane_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1084 K and 388 K. Its maximum efficiency is:", "hi": "[JEE Main] 1084 K व 388 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.79%", "hi": "35.79%"}, {"en": "76.71%", "hi": "76.71%"}, {"en": "64.21%", "hi": "64.21%"}, {"en": "48.16%", "hi": "48.16%"}]}, {"id": "physics-motion-in-a-plane_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "58.92", "hi": "58.92"}, {"en": "14.73", "hi": "14.73"}, {"en": "29.46", "hi": "29.46"}, {"en": "44.46", "hi": "44.46"}]}, {"id": "physics-motion-in-a-plane_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (878 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 878 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1135.06 Hz", "hi": "1135.06 Hz"}, {"en": "878 Hz", "hi": "878 Hz"}, {"en": "1153.06 Hz", "hi": "1153.06 Hz"}, {"en": "715.88 Hz", "hi": "715.88 Hz"}]}, {"id": "physics-motion-in-a-plane_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q118", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^4 B^3 / C^3 with % errors 2.0%, 2.5%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 2.5%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.7%", "hi": "4.7%"}, {"en": "21.1%", "hi": "21.1%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "19.7%", "hi": "19.7%"}]}, {"id": "physics-motion-in-a-plane_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "324.78 m", "hi": "324.78 m"}, {"en": "162.39 m", "hi": "162.39 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "649.56 m", "hi": "649.56 m"}]}, {"id": "physics-motion-in-a-plane_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "168.52 N", "hi": "168.52 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "156.52 N", "hi": "156.52 N"}]}, {"id": "physics-motion-in-a-plane_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}, {"en": "1470.0 kg·m²", "hi": "1470.0 kg·m²"}, {"en": "1225.0 kg·m²", "hi": "1225.0 kg·m²"}, {"en": "490.0 kg·m²", "hi": "490.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 580 K and 352 K. Its maximum efficiency is:", "hi": "[JEE Main] 580 K व 352 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.69%", "hi": "60.69%"}, {"en": "51.81%", "hi": "51.81%"}, {"en": "39.31%", "hi": "39.31%"}, {"en": "29.48%", "hi": "29.48%"}]}, {"id": "physics-motion-in-a-plane_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "115.48", "hi": "115.48"}, {"en": "72.74", "hi": "72.74"}, {"en": "28.87", "hi": "28.87"}, {"en": "57.74", "hi": "57.74"}]}, {"id": "physics-motion-in-a-plane_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (357 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 357 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "298.97 Hz", "hi": "298.97 Hz"}, {"en": "460.99 Hz", "hi": "460.99 Hz"}, {"en": "442.99 Hz", "hi": "442.99 Hz"}, {"en": "357 Hz", "hi": "357 Hz"}]}, {"id": "physics-motion-in-a-plane_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q126", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^4 / C^3 with % errors 0.6%, 1.3%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 1.3%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.3%", "hi": "12.3%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "0.5%", "hi": "0.5%"}, {"en": "3.6%", "hi": "3.6%"}]}, {"id": "physics-motion-in-a-plane_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "55.23 m", "hi": "55.23 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "27.61 m", "hi": "27.61 m"}, {"en": "110.46 m", "hi": "110.46 m"}]}, {"id": "physics-motion-in-a-plane_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "200.7 N", "hi": "200.7 N"}, {"en": "212.7 N", "hi": "212.7 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "285 N", "hi": "285 N"}]}, {"id": "physics-motion-in-a-plane_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3060.0 kg·m²", "hi": "3060.0 kg·m²"}, {"en": "612.0 kg·m²", "hi": "612.0 kg·m²"}, {"en": "3672.0 kg·m²", "hi": "3672.0 kg·m²"}, {"en": "1224.0 kg·m²", "hi": "1224.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 644 K and 366 K. Its maximum efficiency is:", "hi": "[JEE Main] 644 K व 366 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.67%", "hi": "55.67%"}, {"en": "32.38%", "hi": "32.38%"}, {"en": "43.17%", "hi": "43.17%"}, {"en": "56.83%", "hi": "56.83%"}]}, {"id": "physics-motion-in-a-plane_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.42", "hi": "29.42"}, {"en": "14.71", "hi": "14.71"}, {"en": "29.71", "hi": "29.71"}, {"en": "7.36", "hi": "7.36"}]}, {"id": "physics-motion-in-a-plane_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (780 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 780 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "808.54 Hz", "hi": "808.54 Hz"}, {"en": "826.54 Hz", "hi": "826.54 Hz"}, {"en": "780 Hz", "hi": "780 Hz"}, {"en": "753.41 Hz", "hi": "753.41 Hz"}]}, {"id": "physics-motion-in-a-plane_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "4.616 m/s²", "hi": "4.616 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q134", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^5 / C^3 with % errors 3.0%, 2.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 2.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.3%", "hi": "18.3%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "19.7%", "hi": "19.7%"}]}, {"id": "physics-motion-in-a-plane_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "60.02 m", "hi": "60.02 m"}, {"en": "120.05 m", "hi": "120.05 m"}, {"en": "120.05 m (alt 1)", "hi": "120.05 m (alt 1)"}, {"en": "240.1 m", "hi": "240.1 m"}]}, {"id": "physics-motion-in-a-plane_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "126.0 N", "hi": "126.0 N"}, {"en": "138.0 N", "hi": "138.0 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-motion-in-a-plane_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 935 K and 218 K. Its maximum efficiency is:", "hi": "[JEE Main] 935 K व 218 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "89.18%", "hi": "89.18%"}, {"en": "23.32%", "hi": "23.32%"}, {"en": "76.68%", "hi": "76.68%"}, {"en": "57.51%", "hi": "57.51%"}]}, {"id": "physics-motion-in-a-plane_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "65.88", "hi": "65.88"}, {"en": "131.76", "hi": "131.76"}, {"en": "32.94", "hi": "32.94"}, {"en": "80.88", "hi": "80.88"}]}, {"id": "physics-motion-in-a-plane_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (750 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 750 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "882.35 Hz", "hi": "882.35 Hz"}, {"en": "652.17 Hz", "hi": "652.17 Hz"}, {"en": "750 Hz", "hi": "750 Hz"}, {"en": "900.35 Hz", "hi": "900.35 Hz"}]}, {"id": "physics-motion-in-a-plane_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^1 / C^1 with % errors 1.2%, 2.1%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.2%, 2.1%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.0%", "hi": "11.0%"}, {"en": "12.4%", "hi": "12.4%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "6.2%", "hi": "6.2%"}]}, {"id": "physics-motion-in-a-plane_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "146.68 m", "hi": "146.68 m"}, {"en": "36.67 m", "hi": "36.67 m"}, {"en": "73.34 m", "hi": "73.34 m"}, {"en": "202.5 m", "hi": "202.5 m"}]}, {"id": "physics-motion-in-a-plane_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "249.74 N", "hi": "249.74 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "237.74 N", "hi": "237.74 N"}]}, {"id": "physics-motion-in-a-plane_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}, {"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 668 K and 377 K. Its maximum efficiency is:", "hi": "[JEE Main] 668 K व 377 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.06%", "hi": "56.06%"}, {"en": "43.56%", "hi": "43.56%"}, {"en": "56.44%", "hi": "56.44%"}, {"en": "32.67%", "hi": "32.67%"}]}, {"id": "physics-motion-in-a-plane_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.45", "hi": "19.45"}, {"en": "53.91", "hi": "53.91"}, {"en": "77.82", "hi": "77.82"}, {"en": "38.91", "hi": "38.91"}]}, {"id": "physics-motion-in-a-plane_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (603 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 603 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "603 Hz", "hi": "603 Hz"}, {"en": "520.36 Hz", "hi": "520.36 Hz"}, {"en": "734.85 Hz", "hi": "734.85 Hz"}, {"en": "716.85 Hz", "hi": "716.85 Hz"}]}, {"id": "physics-motion-in-a-plane_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.732 m/s²", "hi": "1.732 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q150", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^4 B^3 / C^4 with % errors 2.8%, 1.2%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 1.2%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.4%", "hi": "4.4%"}, {"en": "17.8%", "hi": "17.8%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "16.4%", "hi": "16.4%"}]}, {"id": "physics-motion-in-a-plane_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "24.79 m", "hi": "24.79 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "99.16 m", "hi": "99.16 m"}, {"en": "49.58 m", "hi": "49.58 m"}]}, {"id": "physics-motion-in-a-plane_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "88.64 N", "hi": "88.64 N"}, {"en": "100.64 N", "hi": "100.64 N"}]}, {"id": "physics-motion-in-a-plane_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 707 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 707 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.41%", "hi": "78.41%"}, {"en": "49.43%", "hi": "49.43%"}, {"en": "34.09%", "hi": "34.09%"}, {"en": "65.91%", "hi": "65.91%"}]}, {"id": "physics-motion-in-a-plane_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.85", "hi": "2.85"}, {"en": "11.4", "hi": "11.4"}, {"en": "20.7", "hi": "20.7"}, {"en": "5.7", "hi": "5.7"}]}, {"id": "physics-motion-in-a-plane_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (316 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 316 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "293.55 Hz", "hi": "293.55 Hz"}, {"en": "316 Hz", "hi": "316 Hz"}, {"en": "342.17 Hz", "hi": "342.17 Hz"}, {"en": "360.17 Hz", "hi": "360.17 Hz"}]}, {"id": "physics-motion-in-a-plane_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.852 m/s²", "hi": "1.852 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "3.704 m/s²", "hi": "3.704 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q157", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^1 / C^3 with % errors 2.3%, 1.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.3%, 1.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.7%", "hi": "9.7%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "13.9%", "hi": "13.9%"}]}, {"id": "physics-motion-in-a-plane_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "33.8 m (alt 1)", "hi": "33.8 m (alt 1)"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "33.8 m", "hi": "33.8 m"}]}, {"id": "physics-motion-in-a-plane_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.43 N", "hi": "183.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "171.43 N", "hi": "171.43 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-motion-in-a-plane_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 958 K and 209 K. Its maximum efficiency is:", "hi": "[JEE Main] 958 K व 209 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.18%", "hi": "78.18%"}, {"en": "58.64%", "hi": "58.64%"}, {"en": "21.82%", "hi": "21.82%"}, {"en": "90.68%", "hi": "90.68%"}]}, {"id": "physics-motion-in-a-plane_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.26", "hi": "23.26"}, {"en": "46.52", "hi": "46.52"}, {"en": "11.63", "hi": "11.63"}, {"en": "38.26", "hi": "38.26"}]}, {"id": "physics-motion-in-a-plane_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (894 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 894 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "797.8 Hz", "hi": "797.8 Hz"}, {"en": "1034.59 Hz", "hi": "1034.59 Hz"}, {"en": "894 Hz", "hi": "894 Hz"}, {"en": "1016.59 Hz", "hi": "1016.59 Hz"}]}, {"id": "physics-motion-in-a-plane_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "1.304 m/s²", "hi": "1.304 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.608 m/s²", "hi": "2.608 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q165", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^2 B^4 / C^1 with % errors 1.5%, 1.2%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^2 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.5%, 1.2%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.3%", "hi": "11.3%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-motion-in-a-plane_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "162.45 m", "hi": "162.45 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "81.22 m", "hi": "81.22 m"}, {"en": "162.45 m (alt 1)", "hi": "162.45 m (alt 1)"}]}, {"id": "physics-motion-in-a-plane_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "36.52 N", "hi": "36.52 N"}, {"en": "48.52 N", "hi": "48.52 N"}, {"en": "115 N", "hi": "115 N"}]}, {"id": "physics-motion-in-a-plane_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 869 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 869 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.15%", "hi": "30.15%"}, {"en": "82.35%", "hi": "82.35%"}, {"en": "52.39%", "hi": "52.39%"}, {"en": "69.85%", "hi": "69.85%"}]}, {"id": "physics-motion-in-a-plane_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "83.19", "hi": "83.19"}, {"en": "41.59", "hi": "41.59"}, {"en": "98.19", "hi": "98.19"}, {"en": "166.38", "hi": "166.38"}]}, {"id": "physics-motion-in-a-plane_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (853 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 853 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "853 Hz", "hi": "853 Hz"}, {"en": "779.62 Hz", "hi": "779.62 Hz"}, {"en": "941.62 Hz", "hi": "941.62 Hz"}, {"en": "959.62 Hz", "hi": "959.62 Hz"}]}, {"id": "physics-motion-in-a-plane_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.293 m/s²", "hi": "1.293 m/s²"}, {"en": "2.586 m/s²", "hi": "2.586 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q173", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^4 / C^1 with % errors 1.1%, 2.6%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.1%, 2.6%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.6%", "hi": "13.6%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "12.2%", "hi": "12.2%"}, {"en": "4.4%", "hi": "4.4%"}]}, {"id": "physics-motion-in-a-plane_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.76 m", "hi": "0.76 m"}, {"en": "3.02 m", "hi": "3.02 m"}, {"en": "1.51 m", "hi": "1.51 m"}, {"en": "22.5 m", "hi": "22.5 m"}]}, {"id": "physics-motion-in-a-plane_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "285 N", "hi": "285 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "258.32 N", "hi": "258.32 N"}, {"en": "246.32 N", "hi": "246.32 N"}]}, {"id": "physics-motion-in-a-plane_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3267.0 kg·m²", "hi": "3267.0 kg·m²"}, {"en": "2722.5 kg·m²", "hi": "2722.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}, {"en": "1089.0 kg·m²", "hi": "1089.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 466 K and 395 K. Its maximum efficiency is:", "hi": "[JEE Main] 466 K व 395 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.74%", "hi": "27.74%"}, {"en": "84.76%", "hi": "84.76%"}, {"en": "15.24%", "hi": "15.24%"}, {"en": "11.43%", "hi": "11.43%"}]}, {"id": "physics-motion-in-a-plane_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.02", "hi": "9.02"}, {"en": "24.02", "hi": "24.02"}, {"en": "18.04", "hi": "18.04"}, {"en": "4.51", "hi": "4.51"}]}, {"id": "physics-motion-in-a-plane_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (890 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 890 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1050.76 Hz", "hi": "1050.76 Hz"}, {"en": "1032.76 Hz", "hi": "1032.76 Hz"}, {"en": "890 Hz", "hi": "890 Hz"}, {"en": "781.91 Hz", "hi": "781.91 Hz"}]}, {"id": "physics-motion-in-a-plane_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q181", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^3 / C^1 with % errors 2.2%, 1.1%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^3 / C^1 में % त्रुटियाँ क्रमशः 2.2%, 1.1%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.6% (alt 1)", "hi": "10.6% (alt 1)"}, {"en": "12.0%", "hi": "12.0%"}, {"en": "10.6%", "hi": "10.6%"}, {"en": "4.0%", "hi": "4.0%"}]}, {"id": "physics-motion-in-a-plane_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "372.1 m", "hi": "372.1 m"}, {"en": "474.66 m", "hi": "474.66 m"}, {"en": "237.33 m", "hi": "237.33 m"}, {"en": "118.67 m", "hi": "118.67 m"}]}, {"id": "physics-motion-in-a-plane_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "168.0 N", "hi": "168.0 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "180.0 N", "hi": "180.0 N"}]}, {"id": "physics-motion-in-a-plane_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "3024.0 kg·m²", "hi": "3024.0 kg·m²"}, {"en": "2520.0 kg·m²", "hi": "2520.0 kg·m²"}, {"en": "1008.0 kg·m²", "hi": "1008.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 607 K and 317 K. Its maximum efficiency is:", "hi": "[JEE Main] 607 K व 317 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.28%", "hi": "60.28%"}, {"en": "47.78%", "hi": "47.78%"}, {"en": "35.84%", "hi": "35.84%"}, {"en": "52.22%", "hi": "52.22%"}]}, {"id": "physics-motion-in-a-plane_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.0", "hi": "40.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "35.0", "hi": "35.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "physics-motion-in-a-plane_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (789 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 789 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "789 Hz", "hi": "789 Hz"}, {"en": "840.94 Hz", "hi": "840.94 Hz"}, {"en": "858.94 Hz", "hi": "858.94 Hz"}, {"en": "743.1 Hz", "hi": "743.1 Hz"}]}, {"id": "physics-motion-in-a-plane_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q189", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^5 / C^3 with % errors 2.1%, 0.7%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.1%, 0.7%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.1%", "hi": "15.1%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "4.1%", "hi": "4.1%"}]}, {"id": "physics-motion-in-a-plane_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "212.93 N", "hi": "212.93 N"}, {"en": "200.93 N", "hi": "200.93 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-motion-in-a-plane_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "588.0 kg·m²", "hi": "588.0 kg·m²"}, {"en": "294.0 kg·m²", "hi": "294.0 kg·m²"}, {"en": "1470.0 kg·m²", "hi": "1470.0 kg·m²"}, {"en": "1764.0 kg·m²", "hi": "1764.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1091 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 1091 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.78%", "hi": "47.78%"}, {"en": "63.7%", "hi": "63.7%"}, {"en": "36.3%", "hi": "36.3%"}, {"en": "76.2%", "hi": "76.2%"}]}, {"id": "physics-motion-in-a-plane_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.9", "hi": "11.9"}, {"en": "23.81", "hi": "23.81"}, {"en": "38.81", "hi": "38.81"}, {"en": "47.62", "hi": "47.62"}]}, {"id": "physics-motion-in-a-plane_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (782 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 782 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "995.5 Hz", "hi": "995.5 Hz"}, {"en": "782 Hz", "hi": "782 Hz"}, {"en": "651.67 Hz", "hi": "651.67 Hz"}, {"en": "977.5 Hz", "hi": "977.5 Hz"}]}, {"id": "physics-motion-in-a-plane_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q196", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^2 / C^1 with % errors 0.9%, 1.9%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 1.9%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "1.0%", "hi": "1.0%"}]}, {"id": "physics-motion-in-a-plane_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "18.05 m (alt 1)", "hi": "18.05 m (alt 1)"}, {"en": "9.03 m", "hi": "9.03 m"}, {"en": "18.05 m", "hi": "18.05 m"}]}, {"id": "physics-motion-in-a-plane_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "145.95 N", "hi": "145.95 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "157.95 N", "hi": "157.95 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-motion-in-a-plane_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1200 K and 218 K. Its maximum efficiency is:", "hi": "[JEE Main] 1200 K व 218 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.17%", "hi": "18.17%"}, {"en": "61.37%", "hi": "61.37%"}, {"en": "94.33%", "hi": "94.33%"}, {"en": "81.83%", "hi": "81.83%"}]}, {"id": "physics-motion-in-a-plane_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.34", "hi": "28.34"}, {"en": "13.34", "hi": "13.34"}, {"en": "6.67", "hi": "6.67"}, {"en": "26.68", "hi": "26.68"}]}, {"id": "physics-motion-in-a-plane_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (358 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 358 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "309.72 Hz", "hi": "309.72 Hz"}, {"en": "424.11 Hz", "hi": "424.11 Hz"}, {"en": "442.11 Hz", "hi": "442.11 Hz"}, {"en": "358 Hz", "hi": "358 Hz"}]}, {"id": "physics-motion-in-a-plane_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "11.112 m/s²", "hi": "11.112 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q204", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^1 / C^4 with % errors 1.8%, 0.8%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 0.8%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "20.6%", "hi": "20.6%"}, {"en": "22.0%", "hi": "22.0%"}]}, {"id": "physics-motion-in-a-plane_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "72.2 m (alt 1)", "hi": "72.2 m (alt 1)"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "36.1 m", "hi": "36.1 m"}, {"en": "72.2 m", "hi": "72.2 m"}]}, {"id": "physics-motion-in-a-plane_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "125 N", "hi": "125 N"}, {"en": "64.8 N", "hi": "64.8 N"}, {"en": "52.8 N", "hi": "52.8 N"}]}, {"id": "physics-motion-in-a-plane_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "437.5 kg·m²", "hi": "437.5 kg·m²"}, {"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 896 K and 226 K. Its maximum efficiency is:", "hi": "[JEE Main] 896 K व 226 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.78%", "hi": "74.78%"}, {"en": "25.22%", "hi": "25.22%"}, {"en": "87.28%", "hi": "87.28%"}, {"en": "56.09%", "hi": "56.09%"}]}, {"id": "physics-motion-in-a-plane_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.0", "hi": "35.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "40.0", "hi": "40.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "physics-motion-in-a-plane_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (303 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 303 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "303 Hz", "hi": "303 Hz"}, {"en": "341.13 Hz", "hi": "341.13 Hz"}, {"en": "272.54 Hz", "hi": "272.54 Hz"}, {"en": "359.13 Hz", "hi": "359.13 Hz"}]}, {"id": "physics-motion-in-a-plane_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^2 / C^3 with % errors 1.5%, 0.7%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.5%, 0.7%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-motion-in-a-plane_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "324.9 m", "hi": "324.9 m"}, {"en": "414.46 m", "hi": "414.46 m"}, {"en": "103.61 m", "hi": "103.61 m"}, {"en": "207.23 m", "hi": "207.23 m"}]}, {"id": "physics-motion-in-a-plane_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "184.62 N", "hi": "184.62 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "196.62 N", "hi": "196.62 N"}]}, {"id": "physics-motion-in-a-plane_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "34.0 kg·m²", "hi": "34.0 kg·m²"}, {"en": "17.0 kg·m²", "hi": "17.0 kg·m²"}, {"en": "102.0 kg·m²", "hi": "102.0 kg·m²"}, {"en": "85.0 kg·m²", "hi": "85.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 960 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 960 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.1%", "hi": "25.1%"}, {"en": "74.9%", "hi": "74.9%"}, {"en": "87.4%", "hi": "87.4%"}, {"en": "56.18%", "hi": "56.18%"}]}, {"id": "physics-motion-in-a-plane_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "123.72", "hi": "123.72"}, {"en": "247.44", "hi": "247.44"}, {"en": "61.86", "hi": "61.86"}, {"en": "138.72", "hi": "138.72"}]}, {"id": "physics-motion-in-a-plane_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (406 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 406 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "430.03 Hz", "hi": "430.03 Hz"}, {"en": "384.51 Hz", "hi": "384.51 Hz"}, {"en": "406 Hz", "hi": "406 Hz"}, {"en": "448.03 Hz", "hi": "448.03 Hz"}]}, {"id": "physics-motion-in-a-plane_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "9.448 m/s²", "hi": "9.448 m/s²"}, {"en": "4.724 m/s²", "hi": "4.724 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^3 / C^4 with % errors 2.1%, 1.7%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.1%, 1.7%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.4%", "hi": "16.4%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "15.0%", "hi": "15.0%"}]}, {"id": "physics-motion-in-a-plane_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "485.36 m", "hi": "485.36 m"}, {"en": "121.34 m", "hi": "121.34 m"}, {"en": "242.68 m", "hi": "242.68 m"}]}, {"id": "physics-motion-in-a-plane_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "227.76 N", "hi": "227.76 N"}, {"en": "239.76 N", "hi": "239.76 N"}]}, {"id": "physics-motion-in-a-plane_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "337.5 kg·m²", "hi": "337.5 kg·m²"}, {"en": "281.25 kg·m²", "hi": "281.25 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1050 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 1050 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.43%", "hi": "21.43%"}, {"en": "58.93%", "hi": "58.93%"}, {"en": "78.57%", "hi": "78.57%"}, {"en": "91.07%", "hi": "91.07%"}]}, {"id": "physics-motion-in-a-plane_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.13", "hi": "31.13"}, {"en": "15.56", "hi": "15.56"}, {"en": "62.26", "hi": "62.26"}, {"en": "46.13", "hi": "46.13"}]}, {"id": "physics-motion-in-a-plane_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (944 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 944 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1080.78 Hz", "hi": "1080.78 Hz"}, {"en": "1062.78 Hz", "hi": "1062.78 Hz"}, {"en": "849.1 Hz", "hi": "849.1 Hz"}, {"en": "944 Hz", "hi": "944 Hz"}]}, {"id": "physics-motion-in-a-plane_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "9.344 m/s²", "hi": "9.344 m/s²"}, {"en": "4.672 m/s²", "hi": "4.672 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^1 B^1 / C^1 with % errors 2.0%, 0.9%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 0.9%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "5.6% (alt 1)", "hi": "5.6% (alt 1)"}]}, {"id": "physics-motion-in-a-plane_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.22 m", "hi": "4.22 m"}, {"en": "8.45 m", "hi": "8.45 m"}, {"en": "8.45 m (alt 1)", "hi": "8.45 m (alt 1)"}, {"en": "16.9 m", "hi": "16.9 m"}]}, {"id": "physics-motion-in-a-plane_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "254.18 N", "hi": "254.18 N"}, {"en": "242.18 N", "hi": "242.18 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-motion-in-a-plane_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 662 K and 341 K. Its maximum efficiency is:", "hi": "[JEE Main] 662 K व 341 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.99%", "hi": "60.99%"}, {"en": "51.51%", "hi": "51.51%"}, {"en": "48.49%", "hi": "48.49%"}, {"en": "36.37%", "hi": "36.37%"}]}, {"id": "physics-motion-in-a-plane_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "131.93", "hi": "131.93"}, {"en": "58.47", "hi": "58.47"}, {"en": "233.86", "hi": "233.86"}, {"en": "116.93", "hi": "116.93"}]}, {"id": "physics-motion-in-a-plane_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (593 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 593 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "543.45 Hz", "hi": "543.45 Hz"}, {"en": "593 Hz", "hi": "593 Hz"}, {"en": "670.49 Hz", "hi": "670.49 Hz"}, {"en": "652.49 Hz", "hi": "652.49 Hz"}]}, {"id": "physics-motion-in-a-plane_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^5 / C^4 with % errors 0.6%, 1.4%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 1.4%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.2%", "hi": "19.2%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "20.6%", "hi": "20.6%"}]}, {"id": "physics-motion-in-a-plane_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "95.54 m", "hi": "95.54 m"}, {"en": "47.77 m", "hi": "47.77 m"}, {"en": "191.08 m", "hi": "191.08 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-motion-in-a-plane_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "64.17 N", "hi": "64.17 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "52.17 N", "hi": "52.17 N"}]}, {"id": "physics-motion-in-a-plane_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 703 K and 305 K. Its maximum efficiency is:", "hi": "[JEE Main] 703 K व 305 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.39%", "hi": "43.39%"}, {"en": "56.61%", "hi": "56.61%"}, {"en": "69.11%", "hi": "69.11%"}, {"en": "42.46%", "hi": "42.46%"}]}, {"id": "physics-motion-in-a-plane_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.42", "hi": "29.42"}, {"en": "29.71", "hi": "29.71"}, {"en": "7.36", "hi": "7.36"}, {"en": "14.71", "hi": "14.71"}]}, {"id": "physics-motion-in-a-plane_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (274 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 274 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "233.48 Hz", "hi": "233.48 Hz"}, {"en": "331.53 Hz", "hi": "331.53 Hz"}, {"en": "349.53 Hz", "hi": "349.53 Hz"}, {"en": "274 Hz", "hi": "274 Hz"}]}, {"id": "physics-motion-in-a-plane_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.388 m/s²", "hi": "3.388 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "1.694 m/s²", "hi": "1.694 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^3 / C^4 with % errors 1.8%, 3.3%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 3.3%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.7%", "hi": "24.7%"}, {"en": "26.1%", "hi": "26.1%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "6.1%", "hi": "6.1%"}]}, {"id": "physics-motion-in-a-plane_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.45 m", "hi": "8.45 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "33.8 m", "hi": "33.8 m"}, {"en": "16.9 m", "hi": "16.9 m"}]}, {"id": "physics-motion-in-a-plane_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "255 N", "hi": "255 N"}, {"en": "146.9 N", "hi": "146.9 N"}, {"en": "134.9 N", "hi": "134.9 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-motion-in-a-plane_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2808.0 kg·m²", "hi": "2808.0 kg·m²"}, {"en": "468.0 kg·m²", "hi": "468.0 kg·m²"}, {"en": "2340.0 kg·m²", "hi": "2340.0 kg·m²"}, {"en": "936.0 kg·m²", "hi": "936.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 835 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 835 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.02%", "hi": "51.02%"}, {"en": "63.52%", "hi": "63.52%"}, {"en": "38.27%", "hi": "38.27%"}, {"en": "48.98%", "hi": "48.98%"}]}, {"id": "physics-motion-in-a-plane_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "181.82", "hi": "181.82"}, {"en": "45.45", "hi": "45.45"}, {"en": "90.91", "hi": "90.91"}, {"en": "105.91", "hi": "105.91"}]}, {"id": "physics-motion-in-a-plane_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (291 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 291 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "400.01 Hz", "hi": "400.01 Hz"}, {"en": "382.01 Hz", "hi": "382.01 Hz"}, {"en": "291 Hz", "hi": "291 Hz"}, {"en": "235.01 Hz", "hi": "235.01 Hz"}]}, {"id": "physics-motion-in-a-plane_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.423 m/s²", "hi": "7.423 m/s²"}, {"en": "14.846 m/s²", "hi": "14.846 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^5 / C^4 with % errors 3.3%, 2.5%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 2.5%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.6%", "hi": "2.6%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "29.0%", "hi": "29.0%"}, {"en": "27.6%", "hi": "27.6%"}]}, {"id": "physics-motion-in-a-plane_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "3.62 m", "hi": "3.62 m"}, {"en": "7.24 m", "hi": "7.24 m"}, {"en": "1.81 m", "hi": "1.81 m"}, {"en": "10.0 m", "hi": "10.0 m"}]}, {"id": "physics-motion-in-a-plane_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "228.0 N", "hi": "228.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "216.0 N", "hi": "216.0 N"}]}, {"id": "physics-motion-in-a-plane_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "11.25 kg·m²", "hi": "11.25 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}, {"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 501 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 501 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.59%", "hi": "67.59%"}, {"en": "55.09%", "hi": "55.09%"}, {"en": "44.91%", "hi": "44.91%"}, {"en": "41.32%", "hi": "41.32%"}]}, {"id": "physics-motion-in-a-plane_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (724 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 724 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "819.82 Hz", "hi": "819.82 Hz"}, {"en": "801.82 Hz", "hi": "801.82 Hz"}, {"en": "724 Hz", "hi": "724 Hz"}, {"en": "659.95 Hz", "hi": "659.95 Hz"}]}, {"id": "physics-motion-in-a-plane_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.653 m/s²", "hi": "0.653 m/s²"}, {"en": "1.306 m/s²", "hi": "1.306 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^4 / C^2 with % errors 2.2%, 1.8%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.2%, 1.8%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.2%", "hi": "23.2%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-motion-in-a-plane_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "96.1 m", "hi": "96.1 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "192.2 m", "hi": "192.2 m"}, {"en": "48.05 m", "hi": "48.05 m"}]}, {"id": "physics-motion-in-a-plane_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "95.87 N", "hi": "95.87 N"}, {"en": "83.87 N", "hi": "83.87 N"}]}, {"id": "physics-motion-in-a-plane_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1396.5 kg·m²", "hi": "1396.5 kg·m²"}, {"en": "232.75 kg·m²", "hi": "232.75 kg·m²"}, {"en": "465.5 kg·m²", "hi": "465.5 kg·m²"}, {"en": "1163.75 kg·m²", "hi": "1163.75 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 453 K and 221 K. Its maximum efficiency is:", "hi": "[JEE Main] 453 K व 221 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.71%", "hi": "63.71%"}, {"en": "38.41%", "hi": "38.41%"}, {"en": "48.79%", "hi": "48.79%"}, {"en": "51.21%", "hi": "51.21%"}]}, {"id": "physics-motion-in-a-plane_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "70.28", "hi": "70.28"}, {"en": "50.14", "hi": "50.14"}, {"en": "35.14", "hi": "35.14"}, {"en": "17.57", "hi": "17.57"}]}, {"id": "physics-motion-in-a-plane_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (269 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 269 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "269 Hz", "hi": "269 Hz"}, {"en": "357.27 Hz", "hi": "357.27 Hz"}, {"en": "375.27 Hz", "hi": "375.27 Hz"}, {"en": "215.71 Hz", "hi": "215.71 Hz"}]}, {"id": "physics-motion-in-a-plane_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^1 / C^1 with % errors 0.9%, 3.3%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 3.3%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.3%", "hi": "13.3%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "11.9%", "hi": "11.9%"}, {"en": "5.3%", "hi": "5.3%"}]}, {"id": "physics-motion-in-a-plane_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "21.56 m", "hi": "21.56 m"}, {"en": "10.78 m", "hi": "10.78 m"}, {"en": "5.39 m", "hi": "5.39 m"}, {"en": "16.9 m", "hi": "16.9 m"}]}, {"id": "physics-motion-in-a-plane_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "195.18 N", "hi": "195.18 N"}, {"en": "183.18 N", "hi": "183.18 N"}]}, {"id": "physics-motion-in-a-plane_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 941 K and 228 K. Its maximum efficiency is:", "hi": "[JEE Main] 941 K व 228 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.77%", "hi": "75.77%"}, {"en": "24.23%", "hi": "24.23%"}, {"en": "56.83%", "hi": "56.83%"}, {"en": "88.27%", "hi": "88.27%"}]}, {"id": "physics-motion-in-a-plane_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "308.97", "hi": "308.97"}, {"en": "146.99", "hi": "146.99"}, {"en": "587.94", "hi": "587.94"}, {"en": "293.97", "hi": "293.97"}]}, {"id": "physics-motion-in-a-plane_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (341 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 341 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "341 Hz", "hi": "341 Hz"}, {"en": "288.41 Hz", "hi": "288.41 Hz"}, {"en": "435.05 Hz", "hi": "435.05 Hz"}, {"en": "417.05 Hz", "hi": "417.05 Hz"}]}, {"id": "physics-motion-in-a-plane_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.774 m/s²", "hi": "5.774 m/s²"}, {"en": "2.887 m/s²", "hi": "2.887 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^3 B^1 / C^1 with % errors 0.9%, 3.1%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 3.1%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "9.8%", "hi": "9.8%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "2.2%", "hi": "2.2%"}]}, {"id": "physics-motion-in-a-plane_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "102.86 N", "hi": "102.86 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "114.86 N", "hi": "114.86 N"}]}, {"id": "physics-motion-in-a-plane_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2.0 kg·m²", "hi": "2.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}, {"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 907 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 907 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.46%", "hi": "41.46%"}, {"en": "58.54%", "hi": "58.54%"}, {"en": "71.04%", "hi": "71.04%"}, {"en": "43.91%", "hi": "43.91%"}]}, {"id": "physics-motion-in-a-plane_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.85", "hi": "2.85"}, {"en": "5.71", "hi": "5.71"}, {"en": "20.71", "hi": "20.71"}, {"en": "11.42", "hi": "11.42"}]}, {"id": "physics-motion-in-a-plane_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (490 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 490 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "621.62 Hz", "hi": "621.62 Hz"}, {"en": "412.38 Hz", "hi": "412.38 Hz"}, {"en": "603.62 Hz", "hi": "603.62 Hz"}, {"en": "490 Hz", "hi": "490 Hz"}]}, {"id": "physics-motion-in-a-plane_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^4 B^4 / C^3 with % errors 1.3%, 2.5%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 2.5%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "19.7%", "hi": "19.7%"}, {"en": "21.1%", "hi": "21.1%"}]}, {"id": "physics-motion-in-a-plane_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.02 m", "hi": "12.02 m"}, {"en": "24.03 m", "hi": "24.03 m"}, {"en": "48.06 m", "hi": "48.06 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-motion-in-a-plane_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "675.0 kg·m²", "hi": "675.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 722 K and 204 K. Its maximum efficiency is:", "hi": "[JEE Main] 722 K व 204 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.81%", "hi": "53.81%"}, {"en": "84.25%", "hi": "84.25%"}, {"en": "28.25%", "hi": "28.25%"}, {"en": "71.75%", "hi": "71.75%"}]}, {"id": "physics-motion-in-a-plane_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.44", "hi": "4.44"}, {"en": "19.44", "hi": "19.44"}, {"en": "8.88", "hi": "8.88"}, {"en": "2.22", "hi": "2.22"}]}, {"id": "physics-motion-in-a-plane_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (411 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 411 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "348.48 Hz", "hi": "348.48 Hz"}, {"en": "411 Hz", "hi": "411 Hz"}, {"en": "500.86 Hz", "hi": "500.86 Hz"}, {"en": "518.86 Hz", "hi": "518.86 Hz"}]}, {"id": "physics-motion-in-a-plane_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^5 B^2 / C^4 with % errors 2.7%, 0.7%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 0.7%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.5%", "hi": "4.5%"}, {"en": "19.3%", "hi": "19.3%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "20.7%", "hi": "20.7%"}]}, {"id": "physics-motion-in-a-plane_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.0 m", "hi": "25.0 m"}, {"en": "6.25 m", "hi": "6.25 m"}, {"en": "12.5 m", "hi": "12.5 m"}, {"en": "19.6 m", "hi": "19.6 m"}]}, {"id": "physics-motion-in-a-plane_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "123.43 N", "hi": "123.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "135.43 N", "hi": "135.43 N"}]}, {"id": "physics-motion-in-a-plane_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}, {"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "1440.0 kg·m²", "hi": "1440.0 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 921 K and 330 K. Its maximum efficiency is:", "hi": "[JEE Main] 921 K व 330 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.17%", "hi": "64.17%"}, {"en": "35.83%", "hi": "35.83%"}, {"en": "76.67%", "hi": "76.67%"}, {"en": "48.13%", "hi": "48.13%"}]}, {"id": "physics-motion-in-a-plane_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.41", "hi": "10.41"}, {"en": "20.83", "hi": "20.83"}, {"en": "41.66", "hi": "41.66"}, {"en": "35.83", "hi": "35.83"}]}, {"id": "physics-motion-in-a-plane_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (354 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 354 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "354 Hz", "hi": "354 Hz"}, {"en": "401.31 Hz", "hi": "401.31 Hz"}, {"en": "328.85 Hz", "hi": "328.85 Hz"}, {"en": "383.31 Hz", "hi": "383.31 Hz"}]}, {"id": "physics-motion-in-a-plane_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.624 m/s²", "hi": "2.624 m/s²"}, {"en": "5.248 m/s²", "hi": "5.248 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}]}, {"id": "physics-motion-in-a-plane_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Plane: if Z = A^6 B^2 / C^1 with % errors 1.1%, 0.6%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] समतल में गति: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.1%, 0.6%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.4%", "hi": "9.4%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "1.9%", "hi": "1.9%"}]}, {"id": "physics-motion-in-a-plane_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "107.28 m", "hi": "107.28 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "26.82 m", "hi": "26.82 m"}, {"en": "53.64 m", "hi": "53.64 m"}]}, {"id": "physics-motion-in-a-plane_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "132.0 N", "hi": "132.0 N"}, {"en": "120.0 N", "hi": "120.0 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-motion-in-a-plane_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1966.25 kg·m²", "hi": "1966.25 kg·m²"}, {"en": "2359.5 kg·m²", "hi": "2359.5 kg·m²"}, {"en": "393.25 kg·m²", "hi": "393.25 kg·m²"}, {"en": "786.5 kg·m²", "hi": "786.5 kg·m²"}]}, {"id": "physics-motion-in-a-plane_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 784 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 784 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.94%", "hi": "49.94%"}, {"en": "79.08%", "hi": "79.08%"}, {"en": "66.58%", "hi": "66.58%"}, {"en": "33.42%", "hi": "33.42%"}]}, {"id": "physics-motion-in-a-plane_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.72", "hi": "35.72"}, {"en": "142.86", "hi": "142.86"}, {"en": "86.43", "hi": "86.43"}, {"en": "71.43", "hi": "71.43"}]}, {"id": "physics-motion-in-a-plane_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (846 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 846 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "807.98 Hz", "hi": "807.98 Hz"}, {"en": "846 Hz", "hi": "846 Hz"}, {"en": "905.78 Hz", "hi": "905.78 Hz"}, {"en": "887.78 Hz", "hi": "887.78 Hz"}]}], "answerKeys": {"physics-motion-in-a-plane_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 35 cos30°, R = v_top²/g = 91.88 m.", "hi": "R = (u cos30°)²/g = 91.88 m।"}, "steps": {"en": ["At peak, v = 35 cos30°.", "R = v²/10 = 91.88 m."], "hi": ["शीर्ष पर v = 35 cos30°।", "R = 91.88 m।"]}}, "physics-motion-in-a-plane_Q002": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.05 N।"]}}, "physics-motion-in-a-plane_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1620.0 kg·m².", "hi": "I = 1.25 MR² = 1620.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1620.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1620.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 201/935)×100% = 78.5%.", "hi": "η = (1 − 201/935)×100% = 78.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.5%।"]}}, "physics-motion-in-a-plane_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 26.24.", "hi": "Q = (1/R)√(L/C) = 26.24।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.24."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.24।"]}}, "physics-motion-in-a-plane_Q006": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 372.71 Hz.", "hi": "f′ = 372.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 372.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 372.71 Hz।"]}}, "physics-motion-in-a-plane_Q007": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-motion-in-a-plane_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.7%) + 3(2.6%) + 4(3.2%) = 23.3%.", "hi": "ΔZ/Z = 23.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.7)+3(2.6)+4(3.2).", "Total = 23.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.3%।"]}}, "physics-motion-in-a-plane_Q009": {"correctOption": 0, "explanation": {"en": "v_top = 35 cos15°, R = v_top²/g = 114.29 m.", "hi": "R = (u cos15°)²/g = 114.29 m।"}, "steps": {"en": ["At peak, v = 35 cos15°.", "R = v²/10 = 114.29 m."], "hi": ["शीर्ष पर v = 35 cos15°।", "R = 114.29 m।"]}}, "physics-motion-in-a-plane_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 201.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 201.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 201.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 201.72 N।"]}}, "physics-motion-in-a-plane_Q011": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1520.0 kg·m².", "hi": "I = 1.25 MR² = 1520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1520.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q012": {"correctOption": 0, "explanation": {"en": "η = (1 − 293/546)×100% = 46.34%.", "hi": "η = (1 − 293/546)×100% = 46.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.34%।"]}}, "physics-motion-in-a-plane_Q013": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 58.79.", "hi": "Q = (1/R)√(L/C) = 58.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 58.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 58.79।"]}}, "physics-motion-in-a-plane_Q014": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 662.39 Hz.", "hi": "f′ = 662.39 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 662.39 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 662.39 Hz।"]}}, "physics-motion-in-a-plane_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.967 m/s².", "hi": "a_w = 0.967 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.967 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.967 m/s²।"]}}, "physics-motion-in-a-plane_Q016": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(3.3%) + 2(1.4%) + 4(1.9%) = 30.2%.", "hi": "ΔZ/Z = 30.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.3)+2(1.4)+4(1.9).", "Total = 30.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.2%।"]}}, "physics-motion-in-a-plane_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 18 cos45°, R = v_top²/g = 16.2 m.", "hi": "R = (u cos45°)²/g = 16.2 m।"}, "steps": {"en": ["At peak, v = 18 cos45°.", "R = v²/10 = 16.2 m."], "hi": ["शीर्ष पर v = 18 cos45°।", "R = 16.2 m।"]}}, "physics-motion-in-a-plane_Q018": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 235.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 235.38 N।"]}}, "physics-motion-in-a-plane_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3630.0 kg·m².", "hi": "I = 1.25 MR² = 3630.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3630.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3630.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q020": {"correctOption": 3, "explanation": {"en": "η = (1 − 383/669)×100% = 42.75%.", "hi": "η = (1 − 383/669)×100% = 42.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.75%।"]}}, "physics-motion-in-a-plane_Q021": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 26.62.", "hi": "Q = (1/R)√(L/C) = 26.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.62।"]}}, "physics-motion-in-a-plane_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1090.14 Hz.", "hi": "f′ = 1090.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1090.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1090.14 Hz।"]}}, "physics-motion-in-a-plane_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-motion-in-a-plane_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.8%) + 1(0.6%) + 4(3.0%) = 13.4%.", "hi": "ΔZ/Z = 13.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.8)+1(0.6)+4(3.0).", "Total = 13.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.4%।"]}}, "physics-motion-in-a-plane_Q025": {"correctOption": 0, "explanation": {"en": "v_top = 18 cos37°, R = v_top²/g = 20.67 m.", "hi": "R = (u cos37°)²/g = 20.67 m।"}, "steps": {"en": ["At peak, v = 18 cos37°.", "R = v²/10 = 20.67 m."], "hi": ["शीर्ष पर v = 18 cos37°।", "R = 20.67 m।"]}}, "physics-motion-in-a-plane_Q026": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.8 N।"]}}, "physics-motion-in-a-plane_Q027": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1680.0 kg·m².", "hi": "I = 1.25 MR² = 1680.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1680.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1680.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q028": {"correctOption": 1, "explanation": {"en": "η = (1 − 344/715)×100% = 51.89%.", "hi": "η = (1 − 344/715)×100% = 51.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.89%।"]}}, "physics-motion-in-a-plane_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 58.84.", "hi": "Q = (1/R)√(L/C) = 58.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 58.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 58.84।"]}}, "physics-motion-in-a-plane_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 976.06 Hz.", "hi": "f′ = 976.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 976.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 976.06 Hz।"]}}, "physics-motion-in-a-plane_Q031": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-motion-in-a-plane_Q032": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.3%) + 1(0.7%) + 3(2.5%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.3)+1(0.7)+3(2.5).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-motion-in-a-plane_Q033": {"correctOption": 2, "explanation": {"en": "v_top = 10 cos75°, R = v_top²/g = 0.67 m.", "hi": "R = (u cos75°)²/g = 0.67 m।"}, "steps": {"en": ["At peak, v = 10 cos75°.", "R = v²/10 = 0.67 m."], "hi": ["शीर्ष पर v = 10 cos75°।", "R = 0.67 m।"]}}, "physics-motion-in-a-plane_Q034": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 125.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 125.41 N।"]}}, "physics-motion-in-a-plane_Q035": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-motion-in-a-plane_Q036": {"correctOption": 3, "explanation": {"en": "η = (1 − 264/1089)×100% = 75.76%.", "hi": "η = (1 − 264/1089)×100% = 75.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.76%।"]}}, "physics-motion-in-a-plane_Q037": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 28.78.", "hi": "Q = (1/R)√(L/C) = 28.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.78।"]}}, "physics-motion-in-a-plane_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 753.96 Hz.", "hi": "f′ = 753.96 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 753.96 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 753.96 Hz।"]}}, "physics-motion-in-a-plane_Q039": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-motion-in-a-plane_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(0.4%) + 1(0.5%) + 1(3.1%) = 4.8%.", "hi": "ΔZ/Z = 4.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.4)+1(0.5)+1(3.1).", "Total = 4.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.8%।"]}}, "physics-motion-in-a-plane_Q041": {"correctOption": 0, "explanation": {"en": "v_top = 60 cos45°, R = v_top²/g = 180.0 m.", "hi": "R = (u cos45°)²/g = 180.0 m।"}, "steps": {"en": ["At peak, v = 60 cos45°.", "R = v²/10 = 180.0 m."], "hi": ["शीर्ष पर v = 60 cos45°।", "R = 180.0 m।"]}}, "physics-motion-in-a-plane_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.77 N।"]}}, "physics-motion-in-a-plane_Q043": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 78.75 kg·m².", "hi": "I = 1.25 MR² = 78.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 78.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 78.75 kg·m²।"]}}, "physics-motion-in-a-plane_Q044": {"correctOption": 0, "explanation": {"en": "η = (1 − 340/976)×100% = 65.16%.", "hi": "η = (1 − 340/976)×100% = 65.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.16%।"]}}, "physics-motion-in-a-plane_Q045": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 22.79.", "hi": "Q = (1/R)√(L/C) = 22.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.79।"]}}, "physics-motion-in-a-plane_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 525.34 Hz.", "hi": "f′ = 525.34 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 525.34 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 525.34 Hz।"]}}, "physics-motion-in-a-plane_Q047": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-motion-in-a-plane_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 3(0.7%) + 1(2.7%) = 6.4%.", "hi": "ΔZ/Z = 6.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+3(0.7)+1(2.7).", "Total = 6.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.4%।"]}}, "physics-motion-in-a-plane_Q049": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-motion-in-a-plane_Q050": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 140.49 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 140.49 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 140.49 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 140.49 N।"]}}, "physics-motion-in-a-plane_Q051": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q052": {"correctOption": 0, "explanation": {"en": "η = (1 − 338/831)×100% = 59.33%.", "hi": "η = (1 − 338/831)×100% = 59.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.33%।"]}}, "physics-motion-in-a-plane_Q053": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 7.87.", "hi": "Q = (1/R)√(L/C) = 7.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.87।"]}}, "physics-motion-in-a-plane_Q054": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 351.69 Hz.", "hi": "f′ = 351.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 351.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 351.69 Hz।"]}}, "physics-motion-in-a-plane_Q055": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-motion-in-a-plane_Q056": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 3(0.7%) + 4(0.9%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+3(0.7)+4(0.9).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-motion-in-a-plane_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos37°, R = v_top²/g = 16.33 m.", "hi": "R = (u cos37°)²/g = 16.33 m।"}, "steps": {"en": ["At peak, v = 16 cos37°.", "R = v²/10 = 16.33 m."], "hi": ["शीर्ष पर v = 16 cos37°।", "R = 16.33 m।"]}}, "physics-motion-in-a-plane_Q058": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 165.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 165.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 165.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 165.0 N।"]}}, "physics-motion-in-a-plane_Q059": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 28.75 kg·m².", "hi": "I = 1.25 MR² = 28.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 28.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 28.75 kg·m²।"]}}, "physics-motion-in-a-plane_Q060": {"correctOption": 1, "explanation": {"en": "η = (1 − 336/969)×100% = 65.33%.", "hi": "η = (1 − 336/969)×100% = 65.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.33%।"]}}, "physics-motion-in-a-plane_Q061": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 21.43.", "hi": "Q = (1/R)√(L/C) = 21.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.43।"]}}, "physics-motion-in-a-plane_Q062": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 521.1 Hz.", "hi": "f′ = 521.1 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 521.1 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 521.1 Hz।"]}}, "physics-motion-in-a-plane_Q063": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.208 m/s².", "hi": "a_w = 1.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.208 m/s²।"]}}, "physics-motion-in-a-plane_Q064": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 3(3.2%) + 4(2.0%) = 29.6%.", "hi": "ΔZ/Z = 29.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+3(3.2)+4(2.0).", "Total = 29.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.6%।"]}}, "physics-motion-in-a-plane_Q065": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos53°, R = v_top²/g = 130.39 m.", "hi": "R = (u cos53°)²/g = 130.39 m।"}, "steps": {"en": ["At peak, v = 60 cos53°.", "R = v²/10 = 130.39 m."], "hi": ["शीर्ष पर v = 60 cos53°।", "R = 130.39 m।"]}}, "physics-motion-in-a-plane_Q066": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 224.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 224.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 224.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 224.4 N।"]}}, "physics-motion-in-a-plane_Q067": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 420.0 kg·m².", "hi": "I = 1.25 MR² = 420.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 420.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 420.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 371/1173)×100% = 68.37%.", "hi": "η = (1 − 371/1173)×100% = 68.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.37%।"]}}, "physics-motion-in-a-plane_Q069": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 33.41.", "hi": "Q = (1/R)√(L/C) = 33.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.41।"]}}, "physics-motion-in-a-plane_Q070": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 611.38 Hz.", "hi": "f′ = 611.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 611.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 611.38 Hz।"]}}, "physics-motion-in-a-plane_Q071": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.74 m/s².", "hi": "a_w = 1.74 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.74 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.74 m/s²।"]}}, "physics-motion-in-a-plane_Q072": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.2%) + 4(1.2%) + 1(2.1%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.2)+4(1.2)+1(2.1).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-motion-in-a-plane_Q073": {"correctOption": 1, "explanation": {"en": "v_top = 58 cos75°, R = v_top²/g = 22.53 m.", "hi": "R = (u cos75°)²/g = 22.53 m।"}, "steps": {"en": ["At peak, v = 58 cos75°.", "R = v²/10 = 22.53 m."], "hi": ["शीर्ष पर v = 58 cos75°।", "R = 22.53 m।"]}}, "physics-motion-in-a-plane_Q074": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 205.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 205.58 N।"]}}, "physics-motion-in-a-plane_Q075": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 343.75 kg·m².", "hi": "I = 1.25 MR² = 343.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 343.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 343.75 kg·m²।"]}}, "physics-motion-in-a-plane_Q076": {"correctOption": 2, "explanation": {"en": "η = (1 − 399/674)×100% = 40.8%.", "hi": "η = (1 − 399/674)×100% = 40.8%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.8%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.8%।"]}}, "physics-motion-in-a-plane_Q077": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.82.", "hi": "Q = (1/R)√(L/C) = 8.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.82।"]}}, "physics-motion-in-a-plane_Q078": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 515.95 Hz.", "hi": "f′ = 515.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 515.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 515.95 Hz।"]}}, "physics-motion-in-a-plane_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.769 m/s².", "hi": "a_w = 0.769 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.769 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.769 m/s²।"]}}, "physics-motion-in-a-plane_Q080": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.7%) + 1(0.4%) + 3(1.6%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.7)+1(0.4)+3(1.6).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-motion-in-a-plane_Q081": {"correctOption": 0, "explanation": {"en": "v_top = 57 cos53°, R = v_top²/g = 117.67 m.", "hi": "R = (u cos53°)²/g = 117.67 m।"}, "steps": {"en": ["At peak, v = 57 cos53°.", "R = v²/10 = 117.67 m."], "hi": ["शीर्ष पर v = 57 cos53°।", "R = 117.67 m।"]}}, "physics-motion-in-a-plane_Q082": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.19 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.19 N।"]}}, "physics-motion-in-a-plane_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 765.0 kg·m².", "hi": "I = 1.25 MR² = 765.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 765.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 765.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q084": {"correctOption": 0, "explanation": {"en": "η = (1 − 362/454)×100% = 20.26%.", "hi": "η = (1 − 362/454)×100% = 20.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 20.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 20.26%।"]}}, "physics-motion-in-a-plane_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 21.11.", "hi": "Q = (1/R)√(L/C) = 21.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.11।"]}}, "physics-motion-in-a-plane_Q086": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 811.25 Hz.", "hi": "f′ = 811.25 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 811.25 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 811.25 Hz।"]}}, "physics-motion-in-a-plane_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.676 m/s².", "hi": "a_w = 1.676 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.676 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.676 m/s²।"]}}, "physics-motion-in-a-plane_Q088": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(3.4%) + 3(2.8%) + 4(2.7%) = 26.0%.", "hi": "ΔZ/Z = 26.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.4)+3(2.8)+4(2.7).", "Total = 26.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.0%।"]}}, "physics-motion-in-a-plane_Q089": {"correctOption": 0, "explanation": {"en": "v_top = 53 cos45°, R = v_top²/g = 140.45 m.", "hi": "R = (u cos45°)²/g = 140.45 m।"}, "steps": {"en": ["At peak, v = 53 cos45°.", "R = v²/10 = 140.45 m."], "hi": ["शीर्ष पर v = 53 cos45°।", "R = 140.45 m।"]}}, "physics-motion-in-a-plane_Q090": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.58 N।"]}}, "physics-motion-in-a-plane_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3240.0 kg·m².", "hi": "I = 1.25 MR² = 3240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3240.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 418/917)×100% = 54.42%.", "hi": "η = (1 − 418/917)×100% = 54.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.42%।"]}}, "physics-motion-in-a-plane_Q093": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 44.1.", "hi": "Q = (1/R)√(L/C) = 44.1।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.1."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.1।"]}}, "physics-motion-in-a-plane_Q094": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 702.58 Hz.", "hi": "f′ = 702.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 702.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 702.58 Hz।"]}}, "physics-motion-in-a-plane_Q095": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-motion-in-a-plane_Q096": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.3%) + 2(1.2%) + 1(1.6%) = 8.6%.", "hi": "ΔZ/Z = 8.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.3)+2(1.2)+1(1.6).", "Total = 8.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.6%।"]}}, "physics-motion-in-a-plane_Q097": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 130.23 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 130.23 N।"]}}, "physics-motion-in-a-plane_Q098": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 17.5 kg·m².", "hi": "I = 1.25 MR² = 17.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 17.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 17.5 kg·m²।"]}}, "physics-motion-in-a-plane_Q099": {"correctOption": 0, "explanation": {"en": "η = (1 − 349/963)×100% = 63.76%.", "hi": "η = (1 − 349/963)×100% = 63.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.76%।"]}}, "physics-motion-in-a-plane_Q100": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 6.59.", "hi": "Q = (1/R)√(L/C) = 6.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.59।"]}}, "physics-motion-in-a-plane_Q101": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 898.18 Hz.", "hi": "f′ = 898.18 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 898.18 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 898.18 Hz।"]}}, "physics-motion-in-a-plane_Q102": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.276 m/s².", "hi": "a_w = 2.276 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.276 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.276 m/s²।"]}}, "physics-motion-in-a-plane_Q103": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 4(0.7%) + 1(1.4%) = 7.4%.", "hi": "ΔZ/Z = 7.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+4(0.7)+1(1.4).", "Total = 7.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.4%।"]}}, "physics-motion-in-a-plane_Q104": {"correctOption": 0, "explanation": {"en": "v_top = 44 cos75°, R = v_top²/g = 12.97 m.", "hi": "R = (u cos75°)²/g = 12.97 m।"}, "steps": {"en": ["At peak, v = 44 cos75°.", "R = v²/10 = 12.97 m."], "hi": ["शीर्ष पर v = 44 cos75°।", "R = 12.97 m।"]}}, "physics-motion-in-a-plane_Q105": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 250.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 250.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 250.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 250.17 N।"]}}, "physics-motion-in-a-plane_Q106": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q107": {"correctOption": 1, "explanation": {"en": "η = (1 − 357/998)×100% = 64.23%.", "hi": "η = (1 − 357/998)×100% = 64.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.23%।"]}}, "physics-motion-in-a-plane_Q108": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 19.11.", "hi": "Q = (1/R)√(L/C) = 19.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.11।"]}}, "physics-motion-in-a-plane_Q109": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 712.63 Hz.", "hi": "f′ = 712.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 712.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 712.63 Hz।"]}}, "physics-motion-in-a-plane_Q110": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-motion-in-a-plane_Q111": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.0%) + 2(1.6%) + 1(2.0%) = 14.2%.", "hi": "ΔZ/Z = 14.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.0)+2(1.6)+1(2.0).", "Total = 14.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.2%।"]}}, "physics-motion-in-a-plane_Q112": {"correctOption": 1, "explanation": {"en": "v_top = 21 cos30°, R = v_top²/g = 33.08 m.", "hi": "R = (u cos30°)²/g = 33.08 m।"}, "steps": {"en": ["At peak, v = 21 cos30°.", "R = v²/10 = 33.08 m."], "hi": ["शीर्ष पर v = 21 cos30°।", "R = 33.08 m।"]}}, "physics-motion-in-a-plane_Q113": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 197.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 197.41 N।"]}}, "physics-motion-in-a-plane_Q114": {"correctOption": 2, "explanation": {"en": "η = (1 − 388/1084)×100% = 64.21%.", "hi": "η = (1 − 388/1084)×100% = 64.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.21%।"]}}, "physics-motion-in-a-plane_Q115": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 29.46.", "hi": "Q = (1/R)√(L/C) = 29.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.46।"]}}, "physics-motion-in-a-plane_Q116": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1135.06 Hz.", "hi": "f′ = 1135.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1135.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1135.06 Hz।"]}}, "physics-motion-in-a-plane_Q117": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-motion-in-a-plane_Q118": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.0%) + 3(2.5%) + 3(1.4%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.0)+3(2.5)+3(1.4).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-motion-in-a-plane_Q119": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos15°, R = v_top²/g = 324.78 m.", "hi": "R = (u cos15°)²/g = 324.78 m।"}, "steps": {"en": ["At peak, v = 59 cos15°.", "R = v²/10 = 324.78 m."], "hi": ["शीर्ष पर v = 59 cos15°।", "R = 324.78 m।"]}}, "physics-motion-in-a-plane_Q120": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 156.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 156.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 156.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 156.52 N।"]}}, "physics-motion-in-a-plane_Q121": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1225.0 kg·m².", "hi": "I = 1.25 MR² = 1225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1225.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q122": {"correctOption": 2, "explanation": {"en": "η = (1 − 352/580)×100% = 39.31%.", "hi": "η = (1 − 352/580)×100% = 39.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.31%।"]}}, "physics-motion-in-a-plane_Q123": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 57.74.", "hi": "Q = (1/R)√(L/C) = 57.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 57.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 57.74।"]}}, "physics-motion-in-a-plane_Q124": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 442.99 Hz.", "hi": "f′ = 442.99 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 442.99 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 442.99 Hz।"]}}, "physics-motion-in-a-plane_Q125": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-motion-in-a-plane_Q126": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.6%) + 4(1.3%) + 3(1.7%) = 10.9%.", "hi": "ΔZ/Z = 10.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.6)+4(1.3)+3(1.7).", "Total = 10.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.9%।"]}}, "physics-motion-in-a-plane_Q127": {"correctOption": 0, "explanation": {"en": "v_top = 47 cos60°, R = v_top²/g = 55.23 m.", "hi": "R = (u cos60°)²/g = 55.23 m।"}, "steps": {"en": ["At peak, v = 47 cos60°.", "R = v²/10 = 55.23 m."], "hi": ["शीर्ष पर v = 47 cos60°।", "R = 55.23 m।"]}}, "physics-motion-in-a-plane_Q128": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.7 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.7 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.7 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.7 N।"]}}, "physics-motion-in-a-plane_Q129": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3060.0 kg·m².", "hi": "I = 1.25 MR² = 3060.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3060.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3060.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q130": {"correctOption": 2, "explanation": {"en": "η = (1 − 366/644)×100% = 43.17%.", "hi": "η = (1 − 366/644)×100% = 43.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.17%।"]}}, "physics-motion-in-a-plane_Q131": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 14.71.", "hi": "Q = (1/R)√(L/C) = 14.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.71।"]}}, "physics-motion-in-a-plane_Q132": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 808.54 Hz.", "hi": "f′ = 808.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 808.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 808.54 Hz।"]}}, "physics-motion-in-a-plane_Q133": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.308 m/s².", "hi": "a_w = 2.308 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.308 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.308 m/s²।"]}}, "physics-motion-in-a-plane_Q134": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.0%) + 5(2.4%) + 3(1.1%) = 18.3%.", "hi": "ΔZ/Z = 18.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.0)+5(2.4)+3(1.1).", "Total = 18.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.3%।"]}}, "physics-motion-in-a-plane_Q135": {"correctOption": 1, "explanation": {"en": "v_top = 49 cos45°, R = v_top²/g = 120.05 m.", "hi": "R = (u cos45°)²/g = 120.05 m।"}, "steps": {"en": ["At peak, v = 49 cos45°.", "R = v²/10 = 120.05 m."], "hi": ["शीर्ष पर v = 49 cos45°।", "R = 120.05 m।"]}}, "physics-motion-in-a-plane_Q136": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 126.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 126.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 126.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 126.0 N।"]}}, "physics-motion-in-a-plane_Q137": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q138": {"correctOption": 2, "explanation": {"en": "η = (1 − 218/935)×100% = 76.68%.", "hi": "η = (1 − 218/935)×100% = 76.68%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.68%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.68%।"]}}, "physics-motion-in-a-plane_Q139": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 65.88.", "hi": "Q = (1/R)√(L/C) = 65.88।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 65.88."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 65.88।"]}}, "physics-motion-in-a-plane_Q140": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 882.35 Hz.", "hi": "f′ = 882.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 882.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 882.35 Hz।"]}}, "physics-motion-in-a-plane_Q141": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.857 m/s².", "hi": "a_w = 2.857 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.857 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.857 m/s²।"]}}, "physics-motion-in-a-plane_Q142": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.2%) + 1(2.1%) + 1(2.9%) = 11.0%.", "hi": "ΔZ/Z = 11.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.2)+1(2.1)+1(2.9).", "Total = 11.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.0%।"]}}, "physics-motion-in-a-plane_Q143": {"correctOption": 2, "explanation": {"en": "v_top = 45 cos53°, R = v_top²/g = 73.34 m.", "hi": "R = (u cos53°)²/g = 73.34 m।"}, "steps": {"en": ["At peak, v = 45 cos53°.", "R = v²/10 = 73.34 m."], "hi": ["शीर्ष पर v = 45 cos53°।", "R = 73.34 m।"]}}, "physics-motion-in-a-plane_Q144": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 237.74 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 237.74 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 237.74 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 237.74 N।"]}}, "physics-motion-in-a-plane_Q145": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q146": {"correctOption": 1, "explanation": {"en": "η = (1 − 377/668)×100% = 43.56%.", "hi": "η = (1 − 377/668)×100% = 43.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.56%।"]}}, "physics-motion-in-a-plane_Q147": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 38.91.", "hi": "Q = (1/R)√(L/C) = 38.91।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.91."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.91।"]}}, "physics-motion-in-a-plane_Q148": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 716.85 Hz.", "hi": "f′ = 716.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 716.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 716.85 Hz।"]}}, "physics-motion-in-a-plane_Q149": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.732 m/s².", "hi": "a_w = 1.732 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.732 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.732 m/s²।"]}}, "physics-motion-in-a-plane_Q150": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 3(1.2%) + 4(0.4%) = 16.4%.", "hi": "ΔZ/Z = 16.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+3(1.2)+4(0.4).", "Total = 16.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.4%।"]}}, "physics-motion-in-a-plane_Q151": {"correctOption": 3, "explanation": {"en": "v_top = 37 cos53°, R = v_top²/g = 49.58 m.", "hi": "R = (u cos53°)²/g = 49.58 m।"}, "steps": {"en": ["At peak, v = 37 cos53°.", "R = v²/10 = 49.58 m."], "hi": ["शीर्ष पर v = 37 cos53°।", "R = 49.58 m।"]}}, "physics-motion-in-a-plane_Q152": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.64 N।"]}}, "physics-motion-in-a-plane_Q153": {"correctOption": 3, "explanation": {"en": "η = (1 − 241/707)×100% = 65.91%.", "hi": "η = (1 − 241/707)×100% = 65.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.91%।"]}}, "physics-motion-in-a-plane_Q154": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 5.7.", "hi": "Q = (1/R)√(L/C) = 5.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.7।"]}}, "physics-motion-in-a-plane_Q155": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 342.17 Hz.", "hi": "f′ = 342.17 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 342.17 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 342.17 Hz।"]}}, "physics-motion-in-a-plane_Q156": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.852 m/s².", "hi": "a_w = 1.852 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.852 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.852 m/s²।"]}}, "physics-motion-in-a-plane_Q157": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 1(1.4%) + 3(1.4%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+1(1.4)+3(1.4).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-motion-in-a-plane_Q158": {"correctOption": 3, "explanation": {"en": "v_top = 26 cos45°, R = v_top²/g = 33.8 m.", "hi": "R = (u cos45°)²/g = 33.8 m।"}, "steps": {"en": ["At peak, v = 26 cos45°.", "R = v²/10 = 33.8 m."], "hi": ["शीर्ष पर v = 26 cos45°।", "R = 33.8 m।"]}}, "physics-motion-in-a-plane_Q159": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.43 N।"]}}, "physics-motion-in-a-plane_Q160": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q161": {"correctOption": 0, "explanation": {"en": "η = (1 − 209/958)×100% = 78.18%.", "hi": "η = (1 − 209/958)×100% = 78.18%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.18%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.18%।"]}}, "physics-motion-in-a-plane_Q162": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 23.26.", "hi": "Q = (1/R)√(L/C) = 23.26।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.26."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.26।"]}}, "physics-motion-in-a-plane_Q163": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1016.59 Hz.", "hi": "f′ = 1016.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1016.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1016.59 Hz।"]}}, "physics-motion-in-a-plane_Q164": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.304 m/s².", "hi": "a_w = 1.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.304 m/s²।"]}}, "physics-motion-in-a-plane_Q165": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.5%) + 4(1.2%) + 1(2.1%) = 9.9%.", "hi": "ΔZ/Z = 9.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.5)+4(1.2)+1(2.1).", "Total = 9.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.9%।"]}}, "physics-motion-in-a-plane_Q166": {"correctOption": 0, "explanation": {"en": "v_top = 57 cos45°, R = v_top²/g = 162.45 m.", "hi": "R = (u cos45°)²/g = 162.45 m।"}, "steps": {"en": ["At peak, v = 57 cos45°.", "R = v²/10 = 162.45 m."], "hi": ["शीर्ष पर v = 57 cos45°।", "R = 162.45 m।"]}}, "physics-motion-in-a-plane_Q167": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.52 N।"]}}, "physics-motion-in-a-plane_Q168": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 45.0 kg·m².", "hi": "I = 1.25 MR² = 45.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 45.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 45.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q169": {"correctOption": 3, "explanation": {"en": "η = (1 − 262/869)×100% = 69.85%.", "hi": "η = (1 − 262/869)×100% = 69.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.85%।"]}}, "physics-motion-in-a-plane_Q170": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 83.19.", "hi": "Q = (1/R)√(L/C) = 83.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 83.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 83.19।"]}}, "physics-motion-in-a-plane_Q171": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 941.62 Hz.", "hi": "f′ = 941.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 941.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 941.62 Hz।"]}}, "physics-motion-in-a-plane_Q172": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.293 m/s².", "hi": "a_w = 1.293 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.293 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.293 m/s²।"]}}, "physics-motion-in-a-plane_Q173": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.1%) + 4(2.6%) + 1(0.7%) = 12.2%.", "hi": "ΔZ/Z = 12.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.1)+4(2.6)+1(0.7).", "Total = 12.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.2%।"]}}, "physics-motion-in-a-plane_Q174": {"correctOption": 2, "explanation": {"en": "v_top = 15 cos75°, R = v_top²/g = 1.51 m.", "hi": "R = (u cos75°)²/g = 1.51 m।"}, "steps": {"en": ["At peak, v = 15 cos75°.", "R = v²/10 = 1.51 m."], "hi": ["शीर्ष पर v = 15 cos75°।", "R = 1.51 m।"]}}, "physics-motion-in-a-plane_Q175": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.32 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.32 N।"]}}, "physics-motion-in-a-plane_Q176": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2722.5 kg·m².", "hi": "I = 1.25 MR² = 2722.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2722.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2722.5 kg·m²।"]}}, "physics-motion-in-a-plane_Q177": {"correctOption": 2, "explanation": {"en": "η = (1 − 395/466)×100% = 15.24%.", "hi": "η = (1 − 395/466)×100% = 15.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 15.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 15.24%।"]}}, "physics-motion-in-a-plane_Q178": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.02.", "hi": "Q = (1/R)√(L/C) = 9.02।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.02."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.02।"]}}, "physics-motion-in-a-plane_Q179": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1032.76 Hz.", "hi": "f′ = 1032.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1032.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1032.76 Hz।"]}}, "physics-motion-in-a-plane_Q180": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-motion-in-a-plane_Q181": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.2%) + 3(1.1%) + 1(0.7%) = 10.6%.", "hi": "ΔZ/Z = 10.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.2)+3(1.1)+1(0.7).", "Total = 10.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.6%।"]}}, "physics-motion-in-a-plane_Q182": {"correctOption": 2, "explanation": {"en": "v_top = 61 cos37°, R = v_top²/g = 237.33 m.", "hi": "R = (u cos37°)²/g = 237.33 m।"}, "steps": {"en": ["At peak, v = 61 cos37°.", "R = v²/10 = 237.33 m."], "hi": ["शीर्ष पर v = 61 cos37°।", "R = 237.33 m।"]}}, "physics-motion-in-a-plane_Q183": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.0 N।"]}}, "physics-motion-in-a-plane_Q184": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2520.0 kg·m².", "hi": "I = 1.25 MR² = 2520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2520.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q185": {"correctOption": 1, "explanation": {"en": "η = (1 − 317/607)×100% = 47.78%.", "hi": "η = (1 − 317/607)×100% = 47.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.78%।"]}}, "physics-motion-in-a-plane_Q186": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.0.", "hi": "Q = (1/R)√(L/C) = 20.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.0।"]}}, "physics-motion-in-a-plane_Q187": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 840.94 Hz.", "hi": "f′ = 840.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 840.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 840.94 Hz।"]}}, "physics-motion-in-a-plane_Q188": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-motion-in-a-plane_Q189": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.1%) + 5(0.7%) + 3(1.3%) = 13.7%.", "hi": "ΔZ/Z = 13.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.1)+5(0.7)+3(1.3).", "Total = 13.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.7%।"]}}, "physics-motion-in-a-plane_Q190": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.93 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.93 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.93 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.93 N।"]}}, "physics-motion-in-a-plane_Q191": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1470.0 kg·m².", "hi": "I = 1.25 MR² = 1470.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1470.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1470.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q192": {"correctOption": 1, "explanation": {"en": "η = (1 − 396/1091)×100% = 63.7%.", "hi": "η = (1 − 396/1091)×100% = 63.7%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.7%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.7%।"]}}, "physics-motion-in-a-plane_Q193": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.81.", "hi": "Q = (1/R)√(L/C) = 23.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.81।"]}}, "physics-motion-in-a-plane_Q194": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 977.5 Hz.", "hi": "f′ = 977.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 977.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 977.5 Hz।"]}}, "physics-motion-in-a-plane_Q195": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-motion-in-a-plane_Q196": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.9%) + 2(1.9%) + 1(1.9%) = 6.6%.", "hi": "ΔZ/Z = 6.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.9)+2(1.9)+1(1.9).", "Total = 6.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.6%।"]}}, "physics-motion-in-a-plane_Q197": {"correctOption": 3, "explanation": {"en": "v_top = 19 cos45°, R = v_top²/g = 18.05 m.", "hi": "R = (u cos45°)²/g = 18.05 m।"}, "steps": {"en": ["At peak, v = 19 cos45°.", "R = v²/10 = 18.05 m."], "hi": ["शीर्ष पर v = 19 cos45°।", "R = 18.05 m।"]}}, "physics-motion-in-a-plane_Q198": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 145.95 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 145.95 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 145.95 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 145.95 N।"]}}, "physics-motion-in-a-plane_Q199": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 240.0 kg·m².", "hi": "I = 1.25 MR² = 240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 240.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q200": {"correctOption": 3, "explanation": {"en": "η = (1 − 218/1200)×100% = 81.83%.", "hi": "η = (1 − 218/1200)×100% = 81.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.83%।"]}}, "physics-motion-in-a-plane_Q201": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.34.", "hi": "Q = (1/R)√(L/C) = 13.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.34।"]}}, "physics-motion-in-a-plane_Q202": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 424.11 Hz.", "hi": "f′ = 424.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 424.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 424.11 Hz।"]}}, "physics-motion-in-a-plane_Q203": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.556 m/s².", "hi": "a_w = 5.556 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.556 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.556 m/s²।"]}}, "physics-motion-in-a-plane_Q204": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.8%) + 1(0.8%) + 4(2.7%) = 20.6%.", "hi": "ΔZ/Z = 20.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.8)+1(0.8)+4(2.7).", "Total = 20.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.6%।"]}}, "physics-motion-in-a-plane_Q205": {"correctOption": 3, "explanation": {"en": "v_top = 38 cos45°, R = v_top²/g = 72.2 m.", "hi": "R = (u cos45°)²/g = 72.2 m।"}, "steps": {"en": ["At peak, v = 38 cos45°.", "R = v²/10 = 72.2 m."], "hi": ["शीर्ष पर v = 38 cos45°।", "R = 72.2 m।"]}}, "physics-motion-in-a-plane_Q206": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.8 N।"]}}, "physics-motion-in-a-plane_Q207": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 437.5 kg·m².", "hi": "I = 1.25 MR² = 437.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 437.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 437.5 kg·m²।"]}}, "physics-motion-in-a-plane_Q208": {"correctOption": 0, "explanation": {"en": "η = (1 − 226/896)×100% = 74.78%.", "hi": "η = (1 − 226/896)×100% = 74.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.78%।"]}}, "physics-motion-in-a-plane_Q209": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.0.", "hi": "Q = (1/R)√(L/C) = 20.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.0।"]}}, "physics-motion-in-a-plane_Q210": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 341.13 Hz.", "hi": "f′ = 341.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 341.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 341.13 Hz।"]}}, "physics-motion-in-a-plane_Q211": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-motion-in-a-plane_Q212": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(1.5%) + 2(0.7%) + 3(1.4%) = 7.1%.", "hi": "ΔZ/Z = 7.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.5)+2(0.7)+3(1.4).", "Total = 7.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.1%।"]}}, "physics-motion-in-a-plane_Q213": {"correctOption": 3, "explanation": {"en": "v_top = 57 cos37°, R = v_top²/g = 207.23 m.", "hi": "R = (u cos37°)²/g = 207.23 m।"}, "steps": {"en": ["At peak, v = 57 cos37°.", "R = v²/10 = 207.23 m."], "hi": ["शीर्ष पर v = 57 cos37°।", "R = 207.23 m।"]}}, "physics-motion-in-a-plane_Q214": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.62 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.62 N।"]}}, "physics-motion-in-a-plane_Q215": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 85.0 kg·m².", "hi": "I = 1.25 MR² = 85.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 85.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 85.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q216": {"correctOption": 1, "explanation": {"en": "η = (1 − 241/960)×100% = 74.9%.", "hi": "η = (1 − 241/960)×100% = 74.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.9%।"]}}, "physics-motion-in-a-plane_Q217": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 123.72.", "hi": "Q = (1/R)√(L/C) = 123.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 123.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 123.72।"]}}, "physics-motion-in-a-plane_Q218": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 430.03 Hz.", "hi": "f′ = 430.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 430.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 430.03 Hz।"]}}, "physics-motion-in-a-plane_Q219": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.724 m/s².", "hi": "a_w = 4.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.724 m/s²।"]}}, "physics-motion-in-a-plane_Q220": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.1%) + 3(1.7%) + 4(0.9%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.1)+3(1.7)+4(0.9).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-motion-in-a-plane_Q221": {"correctOption": 3, "explanation": {"en": "v_top = 51 cos15°, R = v_top²/g = 242.68 m.", "hi": "R = (u cos15°)²/g = 242.68 m।"}, "steps": {"en": ["At peak, v = 51 cos15°.", "R = v²/10 = 242.68 m."], "hi": ["शीर्ष पर v = 51 cos15°।", "R = 242.68 m।"]}}, "physics-motion-in-a-plane_Q222": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 227.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 227.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 227.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 227.76 N।"]}}, "physics-motion-in-a-plane_Q223": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 281.25 kg·m².", "hi": "I = 1.25 MR² = 281.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 281.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 281.25 kg·m²।"]}}, "physics-motion-in-a-plane_Q224": {"correctOption": 2, "explanation": {"en": "η = (1 − 225/1050)×100% = 78.57%.", "hi": "η = (1 − 225/1050)×100% = 78.57%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.57%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.57%।"]}}, "physics-motion-in-a-plane_Q225": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 31.13.", "hi": "Q = (1/R)√(L/C) = 31.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.13।"]}}, "physics-motion-in-a-plane_Q226": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1062.78 Hz.", "hi": "f′ = 1062.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1062.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1062.78 Hz।"]}}, "physics-motion-in-a-plane_Q227": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.672 m/s².", "hi": "a_w = 4.672 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.672 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.672 m/s²।"]}}, "physics-motion-in-a-plane_Q228": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(2.0%) + 1(0.9%) + 1(2.7%) = 5.6%.", "hi": "ΔZ/Z = 5.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.0)+1(0.9)+1(2.7).", "Total = 5.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.6%।"]}}, "physics-motion-in-a-plane_Q229": {"correctOption": 1, "explanation": {"en": "v_top = 13 cos45°, R = v_top²/g = 8.45 m.", "hi": "R = (u cos45°)²/g = 8.45 m।"}, "steps": {"en": ["At peak, v = 13 cos45°.", "R = v²/10 = 8.45 m."], "hi": ["शीर्ष पर v = 13 cos45°।", "R = 8.45 m।"]}}, "physics-motion-in-a-plane_Q230": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 242.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 242.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 242.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 242.18 N।"]}}, "physics-motion-in-a-plane_Q231": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1800.0 kg·m².", "hi": "I = 1.25 MR² = 1800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1800.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q232": {"correctOption": 2, "explanation": {"en": "η = (1 − 341/662)×100% = 48.49%.", "hi": "η = (1 − 341/662)×100% = 48.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.49%।"]}}, "physics-motion-in-a-plane_Q233": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 116.93.", "hi": "Q = (1/R)√(L/C) = 116.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 116.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 116.93।"]}}, "physics-motion-in-a-plane_Q234": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 652.49 Hz.", "hi": "f′ = 652.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 652.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 652.49 Hz।"]}}, "physics-motion-in-a-plane_Q235": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-motion-in-a-plane_Q236": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(0.6%) + 5(1.4%) + 4(2.3%) = 19.2%.", "hi": "ΔZ/Z = 19.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.6)+5(1.4)+4(2.3).", "Total = 19.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.2%।"]}}, "physics-motion-in-a-plane_Q237": {"correctOption": 0, "explanation": {"en": "v_top = 32 cos15°, R = v_top²/g = 95.54 m.", "hi": "R = (u cos15°)²/g = 95.54 m।"}, "steps": {"en": ["At peak, v = 32 cos15°.", "R = v²/10 = 95.54 m."], "hi": ["शीर्ष पर v = 32 cos15°।", "R = 95.54 m।"]}}, "physics-motion-in-a-plane_Q238": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.17 N।"]}}, "physics-motion-in-a-plane_Q239": {"correctOption": 1, "explanation": {"en": "η = (1 − 305/703)×100% = 56.61%.", "hi": "η = (1 − 305/703)×100% = 56.61%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.61%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.61%।"]}}, "physics-motion-in-a-plane_Q240": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 14.71.", "hi": "Q = (1/R)√(L/C) = 14.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.71।"]}}, "physics-motion-in-a-plane_Q241": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 331.53 Hz.", "hi": "f′ = 331.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 331.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 331.53 Hz।"]}}, "physics-motion-in-a-plane_Q242": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.694 m/s².", "hi": "a_w = 1.694 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.694 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.694 m/s²।"]}}, "physics-motion-in-a-plane_Q243": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 3(3.3%) + 4(1.0%) = 24.7%.", "hi": "ΔZ/Z = 24.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+3(3.3)+4(1.0).", "Total = 24.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.7%।"]}}, "physics-motion-in-a-plane_Q244": {"correctOption": 3, "explanation": {"en": "v_top = 26 cos60°, R = v_top²/g = 16.9 m.", "hi": "R = (u cos60°)²/g = 16.9 m।"}, "steps": {"en": ["At peak, v = 26 cos60°.", "R = v²/10 = 16.9 m."], "hi": ["शीर्ष पर v = 26 cos60°।", "R = 16.9 m।"]}}, "physics-motion-in-a-plane_Q245": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 134.9 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 134.9 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 134.9 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 134.9 N।"]}}, "physics-motion-in-a-plane_Q246": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2340.0 kg·m².", "hi": "I = 1.25 MR² = 2340.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2340.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2340.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q247": {"correctOption": 0, "explanation": {"en": "η = (1 − 409/835)×100% = 51.02%.", "hi": "η = (1 − 409/835)×100% = 51.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.02%।"]}}, "physics-motion-in-a-plane_Q248": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 90.91.", "hi": "Q = (1/R)√(L/C) = 90.91।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 90.91."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 90.91।"]}}, "physics-motion-in-a-plane_Q249": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 382.01 Hz.", "hi": "f′ = 382.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 382.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 382.01 Hz।"]}}, "physics-motion-in-a-plane_Q250": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 7.423 m/s².", "hi": "a_w = 7.423 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 7.423 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 7.423 m/s²।"]}}, "physics-motion-in-a-plane_Q251": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.3%) + 5(2.5%) + 4(1.3%) = 27.6%.", "hi": "ΔZ/Z = 27.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.3)+5(2.5)+4(1.3).", "Total = 27.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.6%।"]}}, "physics-motion-in-a-plane_Q252": {"correctOption": 0, "explanation": {"en": "v_top = 10 cos53°, R = v_top²/g = 3.62 m.", "hi": "R = (u cos53°)²/g = 3.62 m।"}, "steps": {"en": ["At peak, v = 10 cos53°.", "R = v²/10 = 3.62 m."], "hi": ["शीर्ष पर v = 10 cos53°।", "R = 3.62 m।"]}}, "physics-motion-in-a-plane_Q253": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 216.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 216.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 216.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 216.0 N।"]}}, "physics-motion-in-a-plane_Q254": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 56.25 kg·m².", "hi": "I = 1.25 MR² = 56.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 56.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 56.25 kg·m²।"]}}, "physics-motion-in-a-plane_Q255": {"correctOption": 1, "explanation": {"en": "η = (1 − 225/501)×100% = 55.09%.", "hi": "η = (1 − 225/501)×100% = 55.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.09%।"]}}, "physics-motion-in-a-plane_Q256": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 801.82 Hz.", "hi": "f′ = 801.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 801.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 801.82 Hz।"]}}, "physics-motion-in-a-plane_Q257": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.653 m/s².", "hi": "a_w = 0.653 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.653 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.653 m/s²।"]}}, "physics-motion-in-a-plane_Q258": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.2%) + 4(1.8%) + 2(0.7%) = 21.8%.", "hi": "ΔZ/Z = 21.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.2)+4(1.8)+2(0.7).", "Total = 21.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.8%।"]}}, "physics-motion-in-a-plane_Q259": {"correctOption": 0, "explanation": {"en": "v_top = 62 cos60°, R = v_top²/g = 96.1 m.", "hi": "R = (u cos60°)²/g = 96.1 m।"}, "steps": {"en": ["At peak, v = 62 cos60°.", "R = v²/10 = 96.1 m."], "hi": ["शीर्ष पर v = 62 cos60°।", "R = 96.1 m।"]}}, "physics-motion-in-a-plane_Q260": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 83.87 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 83.87 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 83.87 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 83.87 N।"]}}, "physics-motion-in-a-plane_Q261": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1163.75 kg·m².", "hi": "I = 1.25 MR² = 1163.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1163.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1163.75 kg·m²।"]}}, "physics-motion-in-a-plane_Q262": {"correctOption": 3, "explanation": {"en": "η = (1 − 221/453)×100% = 51.21%.", "hi": "η = (1 − 221/453)×100% = 51.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.21%।"]}}, "physics-motion-in-a-plane_Q263": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 35.14.", "hi": "Q = (1/R)√(L/C) = 35.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.14।"]}}, "physics-motion-in-a-plane_Q264": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 357.27 Hz.", "hi": "f′ = 357.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 357.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 357.27 Hz।"]}}, "physics-motion-in-a-plane_Q265": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.9%) + 1(3.3%) + 1(3.2%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.9)+1(3.3)+1(3.2).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-motion-in-a-plane_Q266": {"correctOption": 1, "explanation": {"en": "v_top = 13 cos37°, R = v_top²/g = 10.78 m.", "hi": "R = (u cos37°)²/g = 10.78 m।"}, "steps": {"en": ["At peak, v = 13 cos37°.", "R = v²/10 = 10.78 m."], "hi": ["शीर्ष पर v = 13 cos37°।", "R = 10.78 m।"]}}, "physics-motion-in-a-plane_Q267": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.18 N।"]}}, "physics-motion-in-a-plane_Q268": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 80.0 kg·m².", "hi": "I = 1.25 MR² = 80.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 80.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 80.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q269": {"correctOption": 0, "explanation": {"en": "η = (1 − 228/941)×100% = 75.77%.", "hi": "η = (1 − 228/941)×100% = 75.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.77%।"]}}, "physics-motion-in-a-plane_Q270": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 293.97.", "hi": "Q = (1/R)√(L/C) = 293.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 293.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 293.97।"]}}, "physics-motion-in-a-plane_Q271": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 417.05 Hz.", "hi": "f′ = 417.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 417.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 417.05 Hz।"]}}, "physics-motion-in-a-plane_Q272": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.887 m/s².", "hi": "a_w = 2.887 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.887 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.887 m/s²।"]}}, "physics-motion-in-a-plane_Q273": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.9%) + 1(3.1%) + 1(2.6%) = 8.4%.", "hi": "ΔZ/Z = 8.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.9)+1(3.1)+1(2.6).", "Total = 8.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.4%।"]}}, "physics-motion-in-a-plane_Q274": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.86 N।"]}}, "physics-motion-in-a-plane_Q275": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 10.0 kg·m².", "hi": "I = 1.25 MR² = 10.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 10.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 10.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q276": {"correctOption": 1, "explanation": {"en": "η = (1 − 376/907)×100% = 58.54%.", "hi": "η = (1 − 376/907)×100% = 58.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.54%।"]}}, "physics-motion-in-a-plane_Q277": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 5.71.", "hi": "Q = (1/R)√(L/C) = 5.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.71।"]}}, "physics-motion-in-a-plane_Q278": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 603.62 Hz.", "hi": "f′ = 603.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 603.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 603.62 Hz।"]}}, "physics-motion-in-a-plane_Q279": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-motion-in-a-plane_Q280": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.3%) + 4(2.5%) + 3(1.5%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.3)+4(2.5)+3(1.5).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-motion-in-a-plane_Q281": {"correctOption": 1, "explanation": {"en": "v_top = 31 cos60°, R = v_top²/g = 24.03 m.", "hi": "R = (u cos60°)²/g = 24.03 m।"}, "steps": {"en": ["At peak, v = 31 cos60°.", "R = v²/10 = 24.03 m."], "hi": ["शीर्ष पर v = 31 cos60°।", "R = 24.03 m।"]}}, "physics-motion-in-a-plane_Q282": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 562.5 kg·m².", "hi": "I = 1.25 MR² = 562.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 562.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 562.5 kg·m²।"]}}, "physics-motion-in-a-plane_Q283": {"correctOption": 3, "explanation": {"en": "η = (1 − 204/722)×100% = 71.75%.", "hi": "η = (1 − 204/722)×100% = 71.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.75%।"]}}, "physics-motion-in-a-plane_Q284": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 4.44.", "hi": "Q = (1/R)√(L/C) = 4.44।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.44."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.44।"]}}, "physics-motion-in-a-plane_Q285": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 500.86 Hz.", "hi": "f′ = 500.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 500.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 500.86 Hz।"]}}, "physics-motion-in-a-plane_Q286": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 2(0.7%) + 4(1.1%) = 19.3%.", "hi": "ΔZ/Z = 19.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+2(0.7)+4(1.1).", "Total = 19.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.3%।"]}}, "physics-motion-in-a-plane_Q287": {"correctOption": 2, "explanation": {"en": "v_top = 14 cos37°, R = v_top²/g = 12.5 m.", "hi": "R = (u cos37°)²/g = 12.5 m।"}, "steps": {"en": ["At peak, v = 14 cos37°.", "R = v²/10 = 12.5 m."], "hi": ["शीर्ष पर v = 14 cos37°।", "R = 12.5 m।"]}}, "physics-motion-in-a-plane_Q288": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 123.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 123.43 N।"]}}, "physics-motion-in-a-plane_Q289": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1200.0 kg·m².", "hi": "I = 1.25 MR² = 1200.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1200.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1200.0 kg·m²।"]}}, "physics-motion-in-a-plane_Q290": {"correctOption": 0, "explanation": {"en": "η = (1 − 330/921)×100% = 64.17%.", "hi": "η = (1 − 330/921)×100% = 64.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.17%।"]}}, "physics-motion-in-a-plane_Q291": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.83.", "hi": "Q = (1/R)√(L/C) = 20.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.83।"]}}, "physics-motion-in-a-plane_Q292": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 383.31 Hz.", "hi": "f′ = 383.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 383.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 383.31 Hz।"]}}, "physics-motion-in-a-plane_Q293": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.624 m/s².", "hi": "a_w = 2.624 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.624 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.624 m/s²।"]}}, "physics-motion-in-a-plane_Q294": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 2(0.6%) + 1(0.2%) = 8.0%.", "hi": "ΔZ/Z = 8.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+2(0.6)+1(0.2).", "Total = 8.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.0%।"]}}, "physics-motion-in-a-plane_Q295": {"correctOption": 3, "explanation": {"en": "v_top = 29 cos37°, R = v_top²/g = 53.64 m.", "hi": "R = (u cos37°)²/g = 53.64 m।"}, "steps": {"en": ["At peak, v = 29 cos37°.", "R = v²/10 = 53.64 m."], "hi": ["शीर्ष पर v = 29 cos37°।", "R = 53.64 m।"]}}, "physics-motion-in-a-plane_Q296": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 120.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 120.0 N।"]}}, "physics-motion-in-a-plane_Q297": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1966.25 kg·m².", "hi": "I = 1.25 MR² = 1966.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1966.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1966.25 kg·m²।"]}}, "physics-motion-in-a-plane_Q298": {"correctOption": 2, "explanation": {"en": "η = (1 − 262/784)×100% = 66.58%.", "hi": "η = (1 − 262/784)×100% = 66.58%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.58%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.58%।"]}}, "physics-motion-in-a-plane_Q299": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 71.43.", "hi": "Q = (1/R)√(L/C) = 71.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 71.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 71.43।"]}}, "physics-motion-in-a-plane_Q300": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 887.78 Hz.", "hi": "f′ = 887.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 887.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 887.78 Hz।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-motion-in-a-plane"] = {
+  "questions": [
+    {
+      "id": "physics-motion-in-a-plane_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A projectile is launched from level ground with speed 20 m/s at an angle of 30° above the horizontal (g = 10 m/s²). Find its maximum height.",
+        "hi": "एक प्रक्षेप्य को समतल भूमि से क्षैतिज से 30° के कोण पर 20 m/s की चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। इसकी अधिकतम ऊँचाई ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A swimmer can swim at 5 m/s in still water and wishes to cross a 120 m wide river flowing at 3 m/s in the minimum possible time. What is this minimum crossing time?",
+        "hi": "एक तैराक शांत जल में 5 m/s की चाल से तैर सकता है और 3 m/s से बहती 120 m चौड़ी नदी को न्यूनतम संभव समय में पार करना चाहता है। यह न्यूनतम समय क्या है?"
+      },
+      "options": [
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "60 s",
+          "hi": "60 s"
+        },
+        {
+          "en": "48 s",
+          "hi": "48 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q003",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Velocity at Highest Point",
+      "question": {
+        "en": "At the highest point of an oblique projectile's trajectory (launched at angle θ with speed u), what is its instantaneous velocity?",
+        "hi": "तिर्यक् प्रक्षेप्य पथ (चाल u, कोण θ) के उच्चतम बिंदु पर कण का तात्क्षणिक वेग क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "u sin θ vertically",
+          "hi": "ऊर्ध्वाधर दिशा में u sin θ"
+        },
+        {
+          "en": "u tan θ horizontally",
+          "hi": "क्षैतिज दिशा में u tan θ"
+        },
+        {
+          "en": "u cos θ horizontally",
+          "hi": "क्षैतिज दिशा में u cos θ"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q004",
+      "difficulty": "Easy",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration Direction",
+      "question": {
+        "en": "For a particle moving in a circle at constant speed, what is the angle between its instantaneous velocity and acceleration?",
+        "hi": "नियत चाल से वृत्तीय गति करते कण के तात्क्षणिक वेग और त्वरण के बीच का कोण कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "0° (parallel)",
+          "hi": "0° (समानांतर)"
+        },
+        {
+          "en": "180° (antiparallel)",
+          "hi": "180° (प्रतिसमानांतर)"
+        },
+        {
+          "en": "90° (always perpendicular)",
+          "hi": "90° (सदैव लंबवत)"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q005",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Equal Range Angles",
+      "question": {
+        "en": "For a given launch speed u on level ground, two complementary projection angles θ and (90° − θ) yield the same horizontal range. What is the ratio of their maximum heights H₁ / H₂?",
+        "hi": "समतल भूमि पर समान चाल u से दो पूरक कोणों θ और (90° − θ) पर प्रक्षेपण से समान क्षैतिज परास प्राप्त होता है। उनकी अधिकतम ऊँचाइयों H₁ / H₂ का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "1 : 1",
+          "hi": "1 : 1"
+        },
+        {
+          "en": "cot² θ",
+          "hi": "cot² θ"
+        },
+        {
+          "en": "tan² θ",
+          "hi": "tan² θ"
+        },
+        {
+          "en": "sin 2θ",
+          "hi": "sin 2θ"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q006",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Rain-Man Problem",
+      "question": {
+        "en": "Rain falls vertically at speed v_r and a person walks horizontally at speed v_m. At what angle θ with the vertical must the person tilt an umbrella?",
+        "hi": "वर्षा ऊर्ध्वाधर नीचे की ओर v_r चाल से गिर रही है और व्यक्ति क्षैतिज रूप से v_m चाल से चल रहा है। छतरी को ऊर्ध्वाधर से किस कोण θ पर झुकाना होगा?"
+      },
+      "options": [
+        {
+          "en": "tan⁻¹(v_r / v_m) forward",
+          "hi": "आगे की ओर tan⁻¹(v_r / v_m)"
+        },
+        {
+          "en": "tan⁻¹(v_m / v_r) forward",
+          "hi": "आगे की ओर tan⁻¹(v_m / v_r)"
+        },
+        {
+          "en": "sin⁻¹(v_m / v_r) backward",
+          "hi": "पीछे की ओर sin⁻¹(v_m / v_r)"
+        },
+        {
+          "en": "cos⁻¹(v_m / v_r) forward",
+          "hi": "आगे की ओर cos⁻¹(v_m / v_r)"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q007",
+      "difficulty": "Hard",
+      "topic": "Projectile Motion",
+      "subtopic": "Radius of Curvature at Peak",
+      "question": {
+        "en": "A projectile is launched with speed u at angle θ above the horizontal. What is the radius of curvature of its parabolic path at the highest point?",
+        "hi": "एक प्रक्षेप्य को क्षैतिज से θ कोण पर u चाल से दागा जाता है। इसके परवलयाकार पथ के उच्चतम बिंदु पर वक्रता त्रिज्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "(u² sin² θ) / g",
+          "hi": "(u² sin² θ) / g"
+        },
+        {
+          "en": "u² / g",
+          "hi": "u² / g"
+        },
+        {
+          "en": "(u² cos θ) / g",
+          "hi": "(u² cos θ) / g"
+        },
+        {
+          "en": "(u² cos² θ) / g",
+          "hi": "(u² cos² θ) / g"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q008",
+      "difficulty": "Pro Max",
+      "topic": "River-Boat Kinematics",
+      "subtopic": "Minimum Drift Crossing",
+      "question": {
+        "en": "A swimmer with speed v in still water crosses a river of width d flowing at speed u > v. At what angle θ upstream from the perpendicular must the swimmer head to minimize downstream drift?",
+        "hi": "शांत जल में v चाल वाला तैराक u > v चाल से बहती d चौड़ाई की नदी पार करता है। न्यूनतम अपवाह (drift) के लिए उसे अभिलंब से धारा के विपरीत किस कोण θ पर तैरना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "cos⁻¹(v / u)",
+          "hi": "cos⁻¹(v / u)"
+        },
+        {
+          "en": "tan⁻¹(v / u)",
+          "hi": "tan⁻¹(v / u)"
+        },
+        {
+          "en": "sin⁻¹(v / u)",
+          "hi": "sin⁻¹(v / u)"
+        },
+        {
+          "en": "sin⁻¹(u / v)",
+          "hi": "sin⁻¹(u / v)"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q009",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 4ĵ and B = 2î + 3ĵ in a kinematics lab apparatus, compute the scalar dot product A · B.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में सदिशों A = 2î + 4ĵ और B = 2î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q010",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 7 m/s from a 45 m high tower during a ballistic range measurement (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 45 m ऊँची मीनार से एक गेंद को 7 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q011",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 42 m/s at 30° above the horizontal on a frictionless horizontal bench (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक वस्तु को क्षैतिज से 30° कोण पर 42 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21/5 s",
+          "hi": "21/5 s"
+        },
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "21/10 s",
+          "hi": "21/10 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q012",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 12 N and 16 N act simultaneously on a body in an aerospace trajectory simulation. What is the magnitude of the resultant force?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक पिंड पर 12 N और 16 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q013",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 18 m/s within a vacuum chamber setup. Find its centripetal acceleration.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 18 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "108 m/s²",
+          "hi": "108 m/s²"
+        },
+        {
+          "en": "60 m/s²",
+          "hi": "60 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q014",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 340 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time during a rigid-body dynamics trial. How long does the crossing take?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 340 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "85/2 s",
+          "hi": "85/2 s"
+        },
+        {
+          "en": "85 s",
+          "hi": "85 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "170 s",
+          "hi": "170 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q015",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 85 m/s on level ground in a precision calorimetry rig (g = 10 m/s²)?",
+        "hi": "एक सटीक ऊष्मामिति रिग में समतल भूमि पर 85 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1445/2 m",
+          "hi": "1445/2 m"
+        },
+        {
+          "en": "1445/4 m",
+          "hi": "1445/4 m"
+        },
+        {
+          "en": "1445 m",
+          "hi": "1445 m"
+        },
+        {
+          "en": "1465/2 m",
+          "hi": "1465/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q016",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position across an electromagnetic test bench is r(t) = (5t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर किसी कण की स्थिति r(t) = (5t²)î + (4t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 m²/s²",
+          "hi": "44 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1616 m²/s²",
+          "hi": "1616 m²/s²"
+        },
+        {
+          "en": "1620 m²/s²",
+          "hi": "1620 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q017",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant on an optical bench alignment, a particle on a curved track has tangential acceleration 3 m/s² and centripetal acceleration 4 m/s². Find its net acceleration magnitude.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 3 m/s² और अभिकेंद्रीय त्वरण 4 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q018",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile in a rotational inertia experiment follows y = 22x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक प्रक्षेप्य का पथ समीकरण y = 22x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q019",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 4ĵ and B = 2î + 7ĵ during a thermodynamic cycle run, compute the scalar dot product A · B.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान सदिशों A = 6î + 4ĵ और B = 2î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q020",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 7 m/s from a 180 m high tower inside a Helmholtz coil assembly (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 180 m ऊँची मीनार से एक गेंद को 7 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49 m",
+          "hi": "49 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "84 m",
+          "hi": "84 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q021",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 42 m/s at 30° above the horizontal in a Faraday induction demonstration (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक वस्तु को क्षैतिज से 30° कोण पर 42 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "21/10 s",
+          "hi": "21/10 s"
+        },
+        {
+          "en": "21/5 s",
+          "hi": "21/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q022",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 12 N and 16 N act simultaneously on a body with a thin glass lens system. What is the magnitude of the resultant force?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक पिंड पर 12 N और 16 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q023",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 12 m/s under steady-state laboratory conditions. Find its centripetal acceleration.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "72 m/s²",
+          "hi": "72 m/s²"
+        },
+        {
+          "en": "36 m/s²",
+          "hi": "36 m/s²"
+        },
+        {
+          "en": "40 m/s²",
+          "hi": "40 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q024",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 420 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time for an Olympiad physics problem. How long does the crossing take?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 420 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "105/2 s",
+          "hi": "105/2 s"
+        },
+        {
+          "en": "110 s",
+          "hi": "110 s"
+        },
+        {
+          "en": "105 s",
+          "hi": "105 s"
+        },
+        {
+          "en": "210 s",
+          "hi": "210 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q025",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 95 m/s on level ground in a JEE Main mechanics setup (g = 10 m/s²)?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में समतल भूमि पर 95 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1805/4 m",
+          "hi": "1805/4 m"
+        },
+        {
+          "en": "1805 m",
+          "hi": "1805 m"
+        },
+        {
+          "en": "1805/2 m",
+          "hi": "1805/2 m"
+        },
+        {
+          "en": "1825/2 m",
+          "hi": "1825/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q026",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a high-precision sensor calibration is r(t) = (3t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान किसी कण की स्थिति r(t) = (3t²)î + (4t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "160 m²/s²",
+          "hi": "160 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "164 m²/s²",
+          "hi": "164 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q027",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant on a low-friction air track, a particle on a curved track has tangential acceleration 9 m/s² and centripetal acceleration 12 m/s². Find its net acceleration magnitude.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 9 m/s² और अभिकेंद्रीय त्वरण 12 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "15 m/s²",
+          "hi": "15 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q028",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile in an evacuated glass tube follows y = 32x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक निर्वातित कांच की नली में एक प्रक्षेप्य का पथ समीकरण y = 32x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q029",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 4ĵ and B = 2î + 5ĵ across a uniform field region, compute the scalar dot product A · B.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में सदिशों A = 4î + 4ĵ और B = 2î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q030",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 7 m/s from a 20 m high tower at a standard reference temperature (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक मानक संदर्भ ताप पर 20 m ऊँची मीनार से एक गेंद को 7 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q031",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 42 m/s at 30° above the horizontal in a multi-stage experimental setup (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक वस्तु को क्षैतिज से 30° कोण पर 42 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21/5 s",
+          "hi": "21/5 s"
+        },
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "21/10 s",
+          "hi": "21/10 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q032",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 12 N and 16 N act simultaneously on a body for a benchmark theoretical check. What is the magnitude of the resultant force?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक पिंड पर 12 N और 16 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q033",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 6 m/s within a shielded copper enclosure. Find its centripetal acceleration.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 6 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "36 m/s²",
+          "hi": "36 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q034",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 180 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time along a calibrated metric scale. How long does the crossing take?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 180 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "45 s",
+          "hi": "45 s"
+        },
+        {
+          "en": "45/2 s",
+          "hi": "45/2 s"
+        },
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q035",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 105 m/s on level ground in a university physics demonstration (g = 10 m/s²)?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में समतल भूमि पर 105 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "2205/4 m",
+          "hi": "2205/4 m"
+        },
+        {
+          "en": "2205/2 m",
+          "hi": "2205/2 m"
+        },
+        {
+          "en": "2205 m",
+          "hi": "2205 m"
+        },
+        {
+          "en": "2225/2 m",
+          "hi": "2225/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q036",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a controlled laboratory run is r(t) = (5t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान किसी कण की स्थिति r(t) = (5t²)î + (4t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1616 m²/s²",
+          "hi": "1616 m²/s²"
+        },
+        {
+          "en": "44 m²/s²",
+          "hi": "44 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1620 m²/s²",
+          "hi": "1620 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q037",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant inside an acoustic-isolated bay, a particle on a curved track has tangential acceleration 3 m/s² and centripetal acceleration 4 m/s². Find its net acceleration magnitude.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 3 m/s² और अभिकेंद्रीय त्वरण 4 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q038",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile for a quantitative verification check follows y = 42x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक प्रक्षेप्य का पथ समीकरण y = 42x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q039",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 4ĵ and B = 2î + 3ĵ on a precision leveled platform, compute the scalar dot product A · B.",
+        "hi": "एक सटीक समतल मंच पर सदिशों A = 2î + 4ĵ और B = 2î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q040",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 7 m/s from a 125 m high tower within a shielded experimental rig (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 125 m ऊँची मीनार से एक गेंद को 7 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m",
+          "hi": "35 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "70 m",
+          "hi": "70 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q041",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 42 m/s at 30° above the horizontal during a textbook benchmark exercise (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 42 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "21/10 s",
+          "hi": "21/10 s"
+        },
+        {
+          "en": "21/5 s",
+          "hi": "21/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q042",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 12 N and 16 N act simultaneously on a body in a diagnostic sensor test. What is the magnitude of the resultant force?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक पिंड पर 12 N और 16 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q043",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 18 m/s across a calibrated measurement zone. Find its centripetal acceleration.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 18 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "108 m/s²",
+          "hi": "108 m/s²"
+        },
+        {
+          "en": "60 m/s²",
+          "hi": "60 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q044",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 260 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time under ambient laboratory conditions. How long does the crossing take?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 260 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "65 s",
+          "hi": "65 s"
+        },
+        {
+          "en": "65/2 s",
+          "hi": "65/2 s"
+        },
+        {
+          "en": "70 s",
+          "hi": "70 s"
+        },
+        {
+          "en": "130 s",
+          "hi": "130 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q045",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 25 m/s on level ground during a standard NCERT verification (g = 10 m/s²)?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान समतल भूमि पर 25 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "125/4 m",
+          "hi": "125/4 m"
+        },
+        {
+          "en": "125 m",
+          "hi": "125 m"
+        },
+        {
+          "en": "145/2 m",
+          "hi": "145/2 m"
+        },
+        {
+          "en": "125/2 m",
+          "hi": "125/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q046",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position on a rigid steel mounting frame is r(t) = (3t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर किसी कण की स्थिति r(t) = (3t²)î + (4t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 m²/s²",
+          "hi": "160 m²/s²"
+        },
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "164 m²/s²",
+          "hi": "164 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q047",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant inside a temperature-regulated hood, a particle on a curved track has tangential acceleration 9 m/s² and centripetal acceleration 12 m/s². Find its net acceleration magnitude.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 9 m/s² और अभिकेंद्रीय त्वरण 12 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m/s²",
+          "hi": "15 m/s²"
+        },
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q048",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile using an automated optical tracker follows y = 52x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक प्रक्षेप्य का पथ समीकरण y = 52x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 m",
+          "hi": "52 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q049",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 4ĵ and B = 2î + 7ĵ along a smooth parabolic guideway, compute the scalar dot product A · B.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश सदिशों A = 6î + 4ĵ और B = 2î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q050",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 7 m/s from a 320 m high tower within an undergraduate mechanics lab (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 320 m ऊँची मीनार से एक गेंद को 7 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63 m",
+          "hi": "63 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "112 m",
+          "hi": "112 m"
+        },
+        {
+          "en": "56 m",
+          "hi": "56 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q051",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 42 m/s at 30° above the horizontal during a competitive mock drill (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 42 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "21/10 s",
+          "hi": "21/10 s"
+        },
+        {
+          "en": "21/5 s",
+          "hi": "21/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q052",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 12 N and 16 N act simultaneously on a body with a digital strobe timer. What is the magnitude of the resultant force?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक पिंड पर 12 N और 16 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q053",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 12 m/s across a horizontal marble slab. Find its centripetal acceleration.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "72 m/s²",
+          "hi": "72 m/s²"
+        },
+        {
+          "en": "36 m/s²",
+          "hi": "36 m/s²"
+        },
+        {
+          "en": "40 m/s²",
+          "hi": "40 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q054",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 340 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time in a closed cylindrical vessel. How long does the crossing take?",
+        "hi": "एक बंद बेलनाकार पात्र में 340 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "85 s",
+          "hi": "85 s"
+        },
+        {
+          "en": "85/2 s",
+          "hi": "85/2 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "170 s",
+          "hi": "170 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q055",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 35 m/s on level ground on a friction-compensated track (g = 10 m/s²)?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर समतल भूमि पर 35 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "245/4 m",
+          "hi": "245/4 m"
+        },
+        {
+          "en": "245/2 m",
+          "hi": "245/2 m"
+        },
+        {
+          "en": "245 m",
+          "hi": "245 m"
+        },
+        {
+          "en": "265/2 m",
+          "hi": "265/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q056",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a kinematics lab apparatus is r(t) = (5t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में किसी कण की स्थिति r(t) = (5t²)î + (5t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1625 m²/s²",
+          "hi": "1625 m²/s²"
+        },
+        {
+          "en": "45 m²/s²",
+          "hi": "45 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1629 m²/s²",
+          "hi": "1629 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q057",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant during a ballistic range measurement, a particle on a curved track has tangential acceleration 3 m/s² and centripetal acceleration 4 m/s². Find its net acceleration magnitude.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 3 m/s² और अभिकेंद्रीय त्वरण 4 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q058",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile on a frictionless horizontal bench follows y = 96x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक प्रक्षेप्य का पथ समीकरण y = 96x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q059",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 5ĵ and B = 3î + 5ĵ in an aerospace trajectory simulation, compute the scalar dot product A · B.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में सदिशों A = 4î + 5ĵ और B = 3î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q060",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 8 m/s from a 80 m high tower within a vacuum chamber setup (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 80 m ऊँची मीनार से एक गेंद को 8 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q061",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 44 m/s at 30° above the horizontal during a rigid-body dynamics trial (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 44 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "11/5 s",
+          "hi": "11/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        },
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q062",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 10 N and 24 N act simultaneously on a body in a precision calorimetry rig. What is the magnitude of the resultant force?",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक पिंड पर 10 N और 24 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q063",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 8 m/s across an electromagnetic test bench. Find its centripetal acceleration.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 8 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        },
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q064",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 440 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time on an optical bench alignment. How long does the crossing take?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 440 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "440/9 s",
+          "hi": "440/9 s"
+        },
+        {
+          "en": "110 s",
+          "hi": "110 s"
+        },
+        {
+          "en": "115 s",
+          "hi": "115 s"
+        },
+        {
+          "en": "220 s",
+          "hi": "220 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q065",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 50 m/s on level ground in a rotational inertia experiment (g = 10 m/s²)?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में समतल भूमि पर 50 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "125 m",
+          "hi": "125 m"
+        },
+        {
+          "en": "500 m",
+          "hi": "500 m"
+        },
+        {
+          "en": "250 m",
+          "hi": "250 m"
+        },
+        {
+          "en": "260 m",
+          "hi": "260 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q066",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a thermodynamic cycle run is r(t) = (3t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान किसी कण की स्थिति r(t) = (3t²)î + (5t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "169 m²/s²",
+          "hi": "169 m²/s²"
+        },
+        {
+          "en": "17 m²/s²",
+          "hi": "17 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "173 m²/s²",
+          "hi": "173 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q067",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant inside a Helmholtz coil assembly, a particle on a curved track has tangential acceleration 9 m/s² and centripetal acceleration 12 m/s². Find its net acceleration magnitude.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 9 m/s² और अभिकेंद्रीय त्वरण 12 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        },
+        {
+          "en": "15 m/s²",
+          "hi": "15 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile in a Faraday induction demonstration follows y = 111x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक प्रक्षेप्य का पथ समीकरण y = 111x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "111 m",
+          "hi": "111 m"
+        },
+        {
+          "en": "37 m",
+          "hi": "37 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "74 m",
+          "hi": "74 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q069",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 5ĵ and B = 3î + 3ĵ with a thin glass lens system, compute the scalar dot product A · B.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ सदिशों A = 2î + 5ĵ और B = 3î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q070",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 8 m/s from a 245 m high tower under steady-state laboratory conditions (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 245 m ऊँची मीनार से एक गेंद को 8 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        },
+        {
+          "en": "56 m",
+          "hi": "56 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "112 m",
+          "hi": "112 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q071",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 44 m/s at 30° above the horizontal for an Olympiad physics problem (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक वस्तु को क्षैतिज से 30° कोण पर 44 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "11/5 s",
+          "hi": "11/5 s"
+        },
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q072",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 10 N and 24 N act simultaneously on a body in a JEE Main mechanics setup. What is the magnitude of the resultant force?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक पिंड पर 10 N और 24 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q073",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 24 m/s during a high-precision sensor calibration. Find its centripetal acceleration.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 24 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "192 m/s²",
+          "hi": "192 m/s²"
+        },
+        {
+          "en": "96 m/s²",
+          "hi": "96 m/s²"
+        },
+        {
+          "en": "102 m/s²",
+          "hi": "102 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q074",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 200 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time on a low-friction air track. How long does the crossing take?",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 200 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "200/9 s",
+          "hi": "200/9 s"
+        },
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "55 s",
+          "hi": "55 s"
+        },
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q075",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 60 m/s on level ground in an evacuated glass tube (g = 10 m/s²)?",
+        "hi": "एक निर्वातित कांच की नली में समतल भूमि पर 60 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "180 m",
+          "hi": "180 m"
+        },
+        {
+          "en": "720 m",
+          "hi": "720 m"
+        },
+        {
+          "en": "370 m",
+          "hi": "370 m"
+        },
+        {
+          "en": "360 m",
+          "hi": "360 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A particle is projected with speed 10 m/s perpendicular to an inclined plane of inclination 30° from a point on the plane (g = 10 m/s²). Find the distance along the incline where it strikes the plane again.",
+        "hi": "एक कण को 30° आनति वाले आनत तल के एक बिंदु से तल के लंबवत 10 m/s की चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। यह आनत तल से पुनः कितनी दूरी पर टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "80/3 m",
+          "hi": "80/3 m"
+        },
+        {
+          "en": "40/3 m",
+          "hi": "40/3 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A particle moves on a circle of radius 4 m with tangential acceleration 3 m/s². At the instant its speed is 2 m/s, find the magnitude of its net acceleration.",
+        "hi": "एक कण 4 m त्रिज्या के वृत्त पर 3 m/s² के स्पर्शरेखीय त्वरण से गति करता है। जिस क्षण इसकी चाल 2 m/s है, इसके कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4.66",
+          "hi": "4.66"
+        },
+        {
+          "en": "3.16 m/s²",
+          "hi": "3.16 m/s²"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q078",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position across a uniform field region is r(t) = (5t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में किसी कण की स्थिति r(t) = (5t²)î + (5t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m²/s²",
+          "hi": "45 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1629 m²/s²",
+          "hi": "1629 m²/s²"
+        },
+        {
+          "en": "1625 m²/s²",
+          "hi": "1625 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q079",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile in a multi-stage experimental setup follows y = 126x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक प्रक्षेप्य का पथ समीकरण y = 126x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126 m",
+          "hi": "126 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "84 m",
+          "hi": "84 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q080",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 5ĵ and B = 3î + 7ĵ for a benchmark theoretical check, compute the scalar dot product A · B.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए सदिशों A = 6î + 5ĵ और B = 3î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q081",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 44 m/s at 30° above the horizontal along a calibrated metric scale (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक वस्तु को क्षैतिज से 30° कोण पर 44 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "11/5 s",
+          "hi": "11/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        },
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q082",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 10 N and 24 N act simultaneously on a body in a university physics demonstration. What is the magnitude of the resultant force?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक पिंड पर 10 N और 24 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q083",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 16 m/s during a controlled laboratory run. Find its centripetal acceleration.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 16 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "128 m/s²",
+          "hi": "128 m/s²"
+        },
+        {
+          "en": "68 m/s²",
+          "hi": "68 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q084",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 280 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time inside an acoustic-isolated bay. How long does the crossing take?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 280 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "280/9 s",
+          "hi": "280/9 s"
+        },
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        },
+        {
+          "en": "70 s",
+          "hi": "70 s"
+        },
+        {
+          "en": "140 s",
+          "hi": "140 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q085",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 70 m/s on level ground for a quantitative verification check (g = 10 m/s²)?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए समतल भूमि पर 70 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "245 m",
+          "hi": "245 m"
+        },
+        {
+          "en": "980 m",
+          "hi": "980 m"
+        },
+        {
+          "en": "500 m",
+          "hi": "500 m"
+        },
+        {
+          "en": "490 m",
+          "hi": "490 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q086",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position on a precision leveled platform is r(t) = (3t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक सटीक समतल मंच पर किसी कण की स्थिति r(t) = (3t²)î + (5t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 m²/s²",
+          "hi": "17 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "169 m²/s²",
+          "hi": "169 m²/s²"
+        },
+        {
+          "en": "173 m²/s²",
+          "hi": "173 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q087",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant within a shielded experimental rig, a particle on a curved track has tangential acceleration 9 m/s² and centripetal acceleration 12 m/s². Find its net acceleration magnitude.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 9 m/s² और अभिकेंद्रीय त्वरण 12 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "15 m/s²",
+          "hi": "15 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q088",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a textbook benchmark exercise follows y = 141x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक प्रक्षेप्य का पथ समीकरण y = 141x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "141 m",
+          "hi": "141 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "47 m",
+          "hi": "47 m"
+        },
+        {
+          "en": "94 m",
+          "hi": "94 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q089",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 5ĵ and B = 3î + 5ĵ in a diagnostic sensor test, compute the scalar dot product A · B.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में सदिशों A = 4î + 5ĵ और B = 3î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q090",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 8 m/s from a 180 m high tower across a calibrated measurement zone (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 180 m ऊँची मीनार से एक गेंद को 8 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 m",
+          "hi": "56 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q091",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 44 m/s at 30° above the horizontal under ambient laboratory conditions (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक वस्तु को क्षैतिज से 30° कोण पर 44 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "11/5 s",
+          "hi": "11/5 s"
+        },
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q092",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 10 N and 24 N act simultaneously on a body during a standard NCERT verification. What is the magnitude of the resultant force?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक पिंड पर 10 N और 24 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q093",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 8 m/s on a rigid steel mounting frame. Find its centripetal acceleration.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 8 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q094",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 360 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time inside a temperature-regulated hood. How long does the crossing take?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 360 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "40 s",
+          "hi": "40 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "95 s",
+          "hi": "95 s"
+        },
+        {
+          "en": "180 s",
+          "hi": "180 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q095",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 80 m/s on level ground using an automated optical tracker (g = 10 m/s²)?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके समतल भूमि पर 80 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "320 m",
+          "hi": "320 m"
+        },
+        {
+          "en": "1280 m",
+          "hi": "1280 m"
+        },
+        {
+          "en": "640 m",
+          "hi": "640 m"
+        },
+        {
+          "en": "650 m",
+          "hi": "650 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q096",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position along a smooth parabolic guideway is r(t) = (5t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश किसी कण की स्थिति r(t) = (5t²)î + (5t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1625 m²/s²",
+          "hi": "1625 m²/s²"
+        },
+        {
+          "en": "45 m²/s²",
+          "hi": "45 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1629 m²/s²",
+          "hi": "1629 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q097",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant within an undergraduate mechanics lab, a particle on a curved track has tangential acceleration 3 m/s² and centripetal acceleration 4 m/s². Find its net acceleration magnitude.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 3 m/s² और अभिकेंद्रीय त्वरण 4 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q098",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a competitive mock drill follows y = 156x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक प्रक्षेप्य का पथ समीकरण y = 156x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 m",
+          "hi": "52 m"
+        },
+        {
+          "en": "156 m",
+          "hi": "156 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "104 m",
+          "hi": "104 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q099",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 5ĵ and B = 3î + 3ĵ with a digital strobe timer, compute the scalar dot product A · B.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ सदिशों A = 2î + 5ĵ और B = 3î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q100",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 8 m/s from a 20 m high tower across a horizontal marble slab (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 20 m ऊँची मीनार से एक गेंद को 8 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q101",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 44 m/s at 30° above the horizontal in a closed cylindrical vessel (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक बंद बेलनाकार पात्र में एक वस्तु को क्षैतिज से 30° कोण पर 44 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        },
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "11/5 s",
+          "hi": "11/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q102",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 10 N and 24 N act simultaneously on a body on a friction-compensated track. What is the magnitude of the resultant force?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक पिंड पर 10 N और 24 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q103",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 30 m/s in a kinematics lab apparatus. Find its centripetal acceleration.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 30 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "150 m/s²",
+          "hi": "150 m/s²"
+        },
+        {
+          "en": "300 m/s²",
+          "hi": "300 m/s²"
+        },
+        {
+          "en": "156 m/s²",
+          "hi": "156 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q104",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 460 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time during a ballistic range measurement. How long does the crossing take?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 460 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "46 s",
+          "hi": "46 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        },
+        {
+          "en": "230 s",
+          "hi": "230 s"
+        },
+        {
+          "en": "115 s",
+          "hi": "115 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q105",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 80 m/s on level ground on a frictionless horizontal bench (g = 10 m/s²)?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर समतल भूमि पर 80 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "320 m",
+          "hi": "320 m"
+        },
+        {
+          "en": "640 m",
+          "hi": "640 m"
+        },
+        {
+          "en": "1280 m",
+          "hi": "1280 m"
+        },
+        {
+          "en": "650 m",
+          "hi": "650 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q106",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in an aerospace trajectory simulation is r(t) = (3t²)î + (6t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में किसी कण की स्थिति r(t) = (3t²)î + (6t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 m²/s²",
+          "hi": "180 m²/s²"
+        },
+        {
+          "en": "18 m²/s²",
+          "hi": "18 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "184 m²/s²",
+          "hi": "184 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q107",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant within a vacuum chamber setup, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q108",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a rigid-body dynamics trial follows y = 52x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक प्रक्षेप्य का पथ समीकरण y = 52x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 m",
+          "hi": "52 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q109",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 6ĵ and B = 4î + 7ĵ in a precision calorimetry rig, compute the scalar dot product A · B.",
+        "hi": "एक सटीक ऊष्मामिति रिग में सदिशों A = 6î + 6ĵ और B = 4î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q110",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 9 m/s from a 125 m high tower across an electromagnetic test bench (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 125 m ऊँची मीनार से एक गेंद को 9 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "90 m",
+          "hi": "90 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q111",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 15 N and 36 N act simultaneously on a body in a rotational inertia experiment. What is the magnitude of the resultant force?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक पिंड पर 15 N और 36 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "51 N",
+          "hi": "51 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "41 N",
+          "hi": "41 N"
+        },
+        {
+          "en": "39 N",
+          "hi": "39 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q112",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 220 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time inside a Helmholtz coil assembly. How long does the crossing take?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 220 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "55 s",
+          "hi": "55 s"
+        },
+        {
+          "en": "22 s",
+          "hi": "22 s"
+        },
+        {
+          "en": "60 s",
+          "hi": "60 s"
+        },
+        {
+          "en": "110 s",
+          "hi": "110 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q113",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 90 m/s on level ground in a Faraday induction demonstration (g = 10 m/s²)?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में समतल भूमि पर 90 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "810 m",
+          "hi": "810 m"
+        },
+        {
+          "en": "405 m",
+          "hi": "405 m"
+        },
+        {
+          "en": "1620 m",
+          "hi": "1620 m"
+        },
+        {
+          "en": "820 m",
+          "hi": "820 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q114",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position with a thin glass lens system is r(t) = (5t²)î + (6t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ किसी कण की स्थिति r(t) = (5t²)î + (6t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1636 m²/s²",
+          "hi": "1636 m²/s²"
+        },
+        {
+          "en": "46 m²/s²",
+          "hi": "46 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1640 m²/s²",
+          "hi": "1640 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q115",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant under steady-state laboratory conditions, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q116",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile for an Olympiad physics problem follows y = 72x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक प्रक्षेप्य का पथ समीकरण y = 72x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q117",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 6ĵ and B = 4î + 5ĵ in a JEE Main mechanics setup, compute the scalar dot product A · B.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में सदिशों A = 4î + 6ĵ और B = 4î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q118",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 9 m/s from a 320 m high tower during a high-precision sensor calibration (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 320 m ऊँची मीनार से एक गेंद को 9 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81 m",
+          "hi": "81 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        },
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        },
+        {
+          "en": "144 m",
+          "hi": "144 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q119",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 46 m/s at 30° above the horizontal on a low-friction air track (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक वस्तु को क्षैतिज से 30° कोण पर 46 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46/5 s",
+          "hi": "46/5 s"
+        },
+        {
+          "en": "23/10 s",
+          "hi": "23/10 s"
+        },
+        {
+          "en": "23/5 s",
+          "hi": "23/5 s"
+        },
+        {
+          "en": "28/5 s",
+          "hi": "28/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q120",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 15 N and 36 N act simultaneously on a body in an evacuated glass tube. What is the magnitude of the resultant force?",
+        "hi": "एक निर्वातित कांच की नली में एक पिंड पर 15 N और 36 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "51 N",
+          "hi": "51 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "41 N",
+          "hi": "41 N"
+        },
+        {
+          "en": "39 N",
+          "hi": "39 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q121",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 10 m/s across a uniform field region. Find its centripetal acceleration.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 10 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "100 m/s²",
+          "hi": "100 m/s²"
+        },
+        {
+          "en": "52 m/s²",
+          "hi": "52 m/s²"
+        },
+        {
+          "en": "50 m/s²",
+          "hi": "50 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q122",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 300 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time at a standard reference temperature. How long does the crossing take?",
+        "hi": "एक मानक संदर्भ ताप पर 300 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        },
+        {
+          "en": "150 s",
+          "hi": "150 s"
+        },
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q123",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 100 m/s on level ground in a multi-stage experimental setup (g = 10 m/s²)?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में समतल भूमि पर 100 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1000 m",
+          "hi": "1000 m"
+        },
+        {
+          "en": "500 m",
+          "hi": "500 m"
+        },
+        {
+          "en": "2000 m",
+          "hi": "2000 m"
+        },
+        {
+          "en": "1010 m",
+          "hi": "1010 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q124",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position for a benchmark theoretical check is r(t) = (3t²)î + (6t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए किसी कण की स्थिति r(t) = (3t²)î + (6t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 m²/s²",
+          "hi": "180 m²/s²"
+        },
+        {
+          "en": "18 m²/s²",
+          "hi": "18 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "184 m²/s²",
+          "hi": "184 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q125",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile along a calibrated metric scale follows y = 92x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक प्रक्षेप्य का पथ समीकरण y = 92x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92 m",
+          "hi": "92 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q126",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 6ĵ and B = 4î + 3ĵ in a university physics demonstration, compute the scalar dot product A · B.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में सदिशों A = 2î + 6ĵ और B = 4î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q127",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 9 m/s from a 80 m high tower during a controlled laboratory run (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 80 m ऊँची मीनार से एक गेंद को 9 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q128",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 46 m/s at 30° above the horizontal inside an acoustic-isolated bay (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक वस्तु को क्षैतिज से 30° कोण पर 46 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46/5 s",
+          "hi": "46/5 s"
+        },
+        {
+          "en": "23/5 s",
+          "hi": "23/5 s"
+        },
+        {
+          "en": "23/10 s",
+          "hi": "23/10 s"
+        },
+        {
+          "en": "28/5 s",
+          "hi": "28/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q129",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 30 m/s on a precision leveled platform. Find its centripetal acceleration.",
+        "hi": "एक सटीक समतल मंच पर एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 30 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 m/s²",
+          "hi": "150 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "300 m/s²",
+          "hi": "300 m/s²"
+        },
+        {
+          "en": "156 m/s²",
+          "hi": "156 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q130",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 380 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time within a shielded experimental rig. How long does the crossing take?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 380 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "38 s",
+          "hi": "38 s"
+        },
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        },
+        {
+          "en": "190 s",
+          "hi": "190 s"
+        },
+        {
+          "en": "95 s",
+          "hi": "95 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q131",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 20 m/s on level ground during a textbook benchmark exercise (g = 10 m/s²)?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान समतल भूमि पर 20 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "80 m",
+          "hi": "80 m"
+        },
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "50 m",
+          "hi": "50 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q132",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a diagnostic sensor test is r(t) = (5t²)î + (6t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में किसी कण की स्थिति r(t) = (5t²)î + (6t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m²/s²",
+          "hi": "46 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1636 m²/s²",
+          "hi": "1636 m²/s²"
+        },
+        {
+          "en": "1640 m²/s²",
+          "hi": "1640 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q133",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant across a calibrated measurement zone, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक अंशांकित मापन क्षेत्र में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile under ambient laboratory conditions follows y = 112x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक प्रक्षेप्य का पथ समीकरण y = 112x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 m",
+          "hi": "112 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "56 m",
+          "hi": "56 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q135",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 6ĵ and B = 4î + 7ĵ during a standard NCERT verification, compute the scalar dot product A · B.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान सदिशों A = 6î + 6ĵ और B = 4î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q136",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 9 m/s from a 245 m high tower on a rigid steel mounting frame (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 245 m ऊँची मीनार से एक गेंद को 9 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        },
+        {
+          "en": "31 m",
+          "hi": "31 m"
+        },
+        {
+          "en": "126 m",
+          "hi": "126 m"
+        },
+        {
+          "en": "63 m",
+          "hi": "63 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q137",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 46 m/s at 30° above the horizontal inside a temperature-regulated hood (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक वस्तु को क्षैतिज से 30° कोण पर 46 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23/5 s",
+          "hi": "23/5 s"
+        },
+        {
+          "en": "46/5 s",
+          "hi": "46/5 s"
+        },
+        {
+          "en": "23/10 s",
+          "hi": "23/10 s"
+        },
+        {
+          "en": "28/5 s",
+          "hi": "28/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q138",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 15 N and 36 N act simultaneously on a body using an automated optical tracker. What is the magnitude of the resultant force?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक पिंड पर 15 N और 36 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "51 N",
+          "hi": "51 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "39 N",
+          "hi": "39 N"
+        },
+        {
+          "en": "41 N",
+          "hi": "41 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q139",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 20 m/s along a smooth parabolic guideway. Find its centripetal acceleration.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 20 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "200 m/s²",
+          "hi": "200 m/s²"
+        },
+        {
+          "en": "100 m/s²",
+          "hi": "100 m/s²"
+        },
+        {
+          "en": "104 m/s²",
+          "hi": "104 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q140",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 460 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time within an undergraduate mechanics lab. How long does the crossing take?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 460 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "46 s",
+          "hi": "46 s"
+        },
+        {
+          "en": "115 s",
+          "hi": "115 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        },
+        {
+          "en": "230 s",
+          "hi": "230 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q141",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 30 m/s on level ground during a competitive mock drill (g = 10 m/s²)?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान समतल भूमि पर 30 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "180 m",
+          "hi": "180 m"
+        },
+        {
+          "en": "100 m",
+          "hi": "100 m"
+        },
+        {
+          "en": "90 m",
+          "hi": "90 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q142",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position with a digital strobe timer is r(t) = (3t²)î + (6t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ किसी कण की स्थिति r(t) = (3t²)î + (6t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 m²/s²",
+          "hi": "180 m²/s²"
+        },
+        {
+          "en": "18 m²/s²",
+          "hi": "18 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "184 m²/s²",
+          "hi": "184 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q143",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant across a horizontal marble slab, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile in a closed cylindrical vessel follows y = 132x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक बंद बेलनाकार पात्र में एक प्रक्षेप्य का पथ समीकरण y = 132x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "132 m",
+          "hi": "132 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "66 m",
+          "hi": "66 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q145",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 6ĵ and B = 4î + 5ĵ on a friction-compensated track, compute the scalar dot product A · B.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर सदिशों A = 4î + 6ĵ और B = 4î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q146",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 10 m/s from a 45 m high tower in a kinematics lab apparatus (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 45 m ऊँची मीनार से एक गेंद को 10 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q147",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 48 m/s at 30° above the horizontal during a ballistic range measurement (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 48 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "12/5 s",
+          "hi": "12/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        },
+        {
+          "en": "29/5 s",
+          "hi": "29/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q148",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 20 N and 48 N act simultaneously on a body on a frictionless horizontal bench. What is the magnitude of the resultant force?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक पिंड पर 20 N और 48 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "68 N",
+          "hi": "68 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q149",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 12 m/s in an aerospace trajectory simulation. Find its centripetal acceleration.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "144 m/s²",
+          "hi": "144 m/s²"
+        },
+        {
+          "en": "74 m/s²",
+          "hi": "74 m/s²"
+        },
+        {
+          "en": "72 m/s²",
+          "hi": "72 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q150",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 240 m flows at 3 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time within a vacuum chamber setup. How long does the crossing take?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 240 m चौड़ी नदी 3 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "60 s",
+          "hi": "60 s"
+        },
+        {
+          "en": "240/7 s",
+          "hi": "240/7 s"
+        },
+        {
+          "en": "65 s",
+          "hi": "65 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A projectile is launched at speed 20 m/s at 60° to the horizontal (g = 10 m/s²). Find the radius of curvature of its trajectory at the highest point.",
+        "hi": "एक प्रक्षेप्य को क्षैतिज से 60° के कोण पर 20 m/s की चाल से दागा जाता है (g = 10 m/s²)। उच्चतम बिंदु पर इसके प्रक्षेप पथ की वक्रता त्रिज्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Rain is falling vertically at 4 m/s. A cyclist rides horizontally at 3 m/s. What is the speed of the rain relative to the cyclist?",
+        "hi": "वर्षा ऊर्ध्वाधर नीचे की ओर 4 m/s की चाल से गिर रही है। एक साइकिल चालक क्षैतिज दिशा में 3 m/s की चाल से चल रहा है। साइकिल चालक के सापेक्ष वर्षा की चाल क्या है?"
+      },
+      "options": [
+        {
+          "en": "5 m/s",
+          "hi": "5 m/s"
+        },
+        {
+          "en": "2.5",
+          "hi": "2.5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q153",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 45 m/s on level ground during a rigid-body dynamics trial (g = 10 m/s²)?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान समतल भूमि पर 45 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "405/2 m",
+          "hi": "405/2 m"
+        },
+        {
+          "en": "405/4 m",
+          "hi": "405/4 m"
+        },
+        {
+          "en": "405 m",
+          "hi": "405 m"
+        },
+        {
+          "en": "425/2 m",
+          "hi": "425/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q154",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a precision calorimetry rig is r(t) = (5t²)î + (7t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक सटीक ऊष्मामिति रिग में किसी कण की स्थिति r(t) = (5t²)î + (7t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 m²/s²",
+          "hi": "47 m²/s²"
+        },
+        {
+          "en": "1649 m²/s²",
+          "hi": "1649 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1653 m²/s²",
+          "hi": "1653 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q155",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile on an optical bench alignment follows y = 39x − 1x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक प्रक्षेप्य का पथ समीकरण y = 39x − 1x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "78 m",
+          "hi": "78 m"
+        },
+        {
+          "en": "43 m",
+          "hi": "43 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q156",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 7ĵ and B = 1î + 3ĵ in a rotational inertia experiment, compute the scalar dot product A · B.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में सदिशों A = 2î + 7ĵ और B = 1î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q157",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 48 m/s at 30° above the horizontal inside a Helmholtz coil assembly (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक वस्तु को क्षैतिज से 30° कोण पर 48 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "12/5 s",
+          "hi": "12/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        },
+        {
+          "en": "29/5 s",
+          "hi": "29/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q158",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 36 m/s with a thin glass lens system. Find its centripetal acceleration.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 36 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "432 m/s²",
+          "hi": "432 m/s²"
+        },
+        {
+          "en": "216 m/s²",
+          "hi": "216 m/s²"
+        },
+        {
+          "en": "222 m/s²",
+          "hi": "222 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q159",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 55 m/s on level ground for an Olympiad physics problem (g = 10 m/s²)?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए समतल भूमि पर 55 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "605/4 m",
+          "hi": "605/4 m"
+        },
+        {
+          "en": "605/2 m",
+          "hi": "605/2 m"
+        },
+        {
+          "en": "605 m",
+          "hi": "605 m"
+        },
+        {
+          "en": "625/2 m",
+          "hi": "625/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q160",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a JEE Main mechanics setup is r(t) = (3t²)î + (7t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में किसी कण की स्थिति r(t) = (3t²)î + (7t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "193 m²/s²",
+          "hi": "193 m²/s²"
+        },
+        {
+          "en": "19 m²/s²",
+          "hi": "19 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "197 m²/s²",
+          "hi": "197 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q161",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant during a high-precision sensor calibration, a particle on a curved track has tangential acceleration 16 m/s² and centripetal acceleration 30 m/s². Find its net acceleration magnitude.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 16 m/s² और अभिकेंद्रीय त्वरण 30 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "37 m/s²",
+          "hi": "37 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile on a low-friction air track follows y = 44x − 1x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक प्रक्षेप्य का पथ समीकरण y = 44x − 1x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q163",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 7ĵ and B = 1î + 7ĵ in an evacuated glass tube, compute the scalar dot product A · B.",
+        "hi": "एक निर्वातित कांच की नली में सदिशों A = 6î + 7ĵ और B = 1î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q164",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 48 m/s at 30° above the horizontal at a standard reference temperature (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक मानक संदर्भ ताप पर एक वस्तु को क्षैतिज से 30° कोण पर 48 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "12/5 s",
+          "hi": "12/5 s"
+        },
+        {
+          "en": "29/5 s",
+          "hi": "29/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q165",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 20 N and 48 N act simultaneously on a body in a multi-stage experimental setup. What is the magnitude of the resultant force?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक पिंड पर 20 N और 48 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "68 N",
+          "hi": "68 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q166",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 24 m/s for a benchmark theoretical check. Find its centripetal acceleration.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 24 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 m/s²",
+          "hi": "144 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "288 m/s²",
+          "hi": "288 m/s²"
+        },
+        {
+          "en": "148 m/s²",
+          "hi": "148 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q167",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 65 m/s on level ground along a calibrated metric scale (g = 10 m/s²)?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश समतल भूमि पर 65 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "845/4 m",
+          "hi": "845/4 m"
+        },
+        {
+          "en": "845 m",
+          "hi": "845 m"
+        },
+        {
+          "en": "845/2 m",
+          "hi": "845/2 m"
+        },
+        {
+          "en": "865/2 m",
+          "hi": "865/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q168",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a university physics demonstration is r(t) = (5t²)î + (7t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में किसी कण की स्थिति r(t) = (5t²)î + (7t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 m²/s²",
+          "hi": "47 m²/s²"
+        },
+        {
+          "en": "1649 m²/s²",
+          "hi": "1649 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1653 m²/s²",
+          "hi": "1653 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q169",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant during a controlled laboratory run, a particle on a curved track has tangential acceleration 16 m/s² and centripetal acceleration 30 m/s². Find its net acceleration magnitude.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 16 m/s² और अभिकेंद्रीय त्वरण 30 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "37 m/s²",
+          "hi": "37 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q170",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile inside an acoustic-isolated bay follows y = 49x − 1x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक प्रक्षेप्य का पथ समीकरण y = 49x − 1x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "49 m",
+          "hi": "49 m"
+        },
+        {
+          "en": "98 m",
+          "hi": "98 m"
+        },
+        {
+          "en": "53 m",
+          "hi": "53 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q171",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 7ĵ and B = 1î + 5ĵ for a quantitative verification check, compute the scalar dot product A · B.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए सदिशों A = 4î + 7ĵ और B = 1î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q172",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 10 m/s from a 125 m high tower on a precision leveled platform (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक सटीक समतल मंच पर 125 m ऊँची मीनार से एक गेंद को 10 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "50 m",
+          "hi": "50 m"
+        },
+        {
+          "en": "100 m",
+          "hi": "100 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q173",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 48 m/s at 30° above the horizontal within a shielded experimental rig (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक वस्तु को क्षैतिज से 30° कोण पर 48 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        },
+        {
+          "en": "12/5 s",
+          "hi": "12/5 s"
+        },
+        {
+          "en": "29/5 s",
+          "hi": "29/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q174",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 20 N and 48 N act simultaneously on a body during a textbook benchmark exercise. What is the magnitude of the resultant force?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक पिंड पर 20 N और 48 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "68 N",
+          "hi": "68 N"
+        },
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q175",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 12 m/s in a diagnostic sensor test. Find its centripetal acceleration.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "144 m/s²",
+          "hi": "144 m/s²"
+        },
+        {
+          "en": "72 m/s²",
+          "hi": "72 m/s²"
+        },
+        {
+          "en": "74 m/s²",
+          "hi": "74 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q176",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 480 m flows at 3 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time across a calibrated measurement zone. How long does the crossing take?",
+        "hi": "एक अंशांकित मापन क्षेत्र में 480 m चौड़ी नदी 3 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "480/7 s",
+          "hi": "480/7 s"
+        },
+        {
+          "en": "125 s",
+          "hi": "125 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        },
+        {
+          "en": "240 s",
+          "hi": "240 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q177",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 75 m/s on level ground under ambient laboratory conditions (g = 10 m/s²)?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में समतल भूमि पर 75 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1125/2 m",
+          "hi": "1125/2 m"
+        },
+        {
+          "en": "1125/4 m",
+          "hi": "1125/4 m"
+        },
+        {
+          "en": "1125 m",
+          "hi": "1125 m"
+        },
+        {
+          "en": "1145/2 m",
+          "hi": "1145/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q178",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a standard NCERT verification is r(t) = (3t²)î + (7t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान किसी कण की स्थिति r(t) = (3t²)î + (7t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19 m²/s²",
+          "hi": "19 m²/s²"
+        },
+        {
+          "en": "193 m²/s²",
+          "hi": "193 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "197 m²/s²",
+          "hi": "197 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q179",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant on a rigid steel mounting frame, a particle on a curved track has tangential acceleration 16 m/s² and centripetal acceleration 30 m/s². Find its net acceleration magnitude.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 16 m/s² और अभिकेंद्रीय त्वरण 30 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "37 m/s²",
+          "hi": "37 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile inside a temperature-regulated hood follows y = 54x − 1x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक प्रक्षेप्य का पथ समीकरण y = 54x − 1x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        },
+        {
+          "en": "108 m",
+          "hi": "108 m"
+        },
+        {
+          "en": "58 m",
+          "hi": "58 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q181",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 7ĵ and B = 1î + 3ĵ using an automated optical tracker, compute the scalar dot product A · B.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके सदिशों A = 2î + 7ĵ और B = 1î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q182",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 10 m/s from a 320 m high tower along a smooth parabolic guideway (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 320 m ऊँची मीनार से एक गेंद को 10 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 m",
+          "hi": "90 m"
+        },
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "160 m",
+          "hi": "160 m"
+        },
+        {
+          "en": "80 m",
+          "hi": "80 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q183",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 48 m/s at 30° above the horizontal within an undergraduate mechanics lab (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक वस्तु को क्षैतिज से 30° कोण पर 48 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "12/5 s",
+          "hi": "12/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        },
+        {
+          "en": "29/5 s",
+          "hi": "29/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q184",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 20 N and 48 N act simultaneously on a body during a competitive mock drill. What is the magnitude of the resultant force?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक पिंड पर 20 N और 48 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "68 N",
+          "hi": "68 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q185",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 36 m/s with a digital strobe timer. Find its centripetal acceleration.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 36 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 m/s²",
+          "hi": "216 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "432 m/s²",
+          "hi": "432 m/s²"
+        },
+        {
+          "en": "222 m/s²",
+          "hi": "222 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q186",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 240 m flows at 3 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time across a horizontal marble slab. How long does the crossing take?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 240 m चौड़ी नदी 3 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "240/7 s",
+          "hi": "240/7 s"
+        },
+        {
+          "en": "60 s",
+          "hi": "60 s"
+        },
+        {
+          "en": "65 s",
+          "hi": "65 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q187",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 85 m/s on level ground in a closed cylindrical vessel (g = 10 m/s²)?",
+        "hi": "एक बंद बेलनाकार पात्र में समतल भूमि पर 85 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1445/4 m",
+          "hi": "1445/4 m"
+        },
+        {
+          "en": "1445 m",
+          "hi": "1445 m"
+        },
+        {
+          "en": "1465/2 m",
+          "hi": "1465/2 m"
+        },
+        {
+          "en": "1445/2 m",
+          "hi": "1445/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q188",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position on a friction-compensated track is r(t) = (5t²)î + (7t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर किसी कण की स्थिति r(t) = (5t²)î + (7t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 m²/s²",
+          "hi": "47 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1649 m²/s²",
+          "hi": "1649 m²/s²"
+        },
+        {
+          "en": "1653 m²/s²",
+          "hi": "1653 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a ballistic range measurement follows y = 30x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक प्रक्षेप्य का पथ समीकरण y = 30x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "19 m",
+          "hi": "19 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q190",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 3ĵ and B = 2î + 7ĵ on a frictionless horizontal bench, compute the scalar dot product A · B.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर सदिशों A = 6î + 3ĵ और B = 2î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q191",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 11 m/s from a 80 m high tower in an aerospace trajectory simulation (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 80 m ऊँची मीनार से एक गेंद को 11 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 m",
+          "hi": "55 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q192",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 50 m/s at 30° above the horizontal within a vacuum chamber setup (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक वस्तु को क्षैतिज से 30° कोण पर 50 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "5/2 s",
+          "hi": "5/2 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q193",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 25 N and 60 N act simultaneously on a body during a rigid-body dynamics trial. What is the magnitude of the resultant force?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक पिंड पर 25 N और 60 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        },
+        {
+          "en": "65 N",
+          "hi": "65 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q194",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 340 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time across an electromagnetic test bench. How long does the crossing take?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 340 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "85/2 s",
+          "hi": "85/2 s"
+        },
+        {
+          "en": "85 s",
+          "hi": "85 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "170 s",
+          "hi": "170 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q195",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a rotational inertia experiment is r(t) = (3t²)î + (3t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में किसी कण की स्थिति r(t) = (3t²)î + (3t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m²/s²",
+          "hi": "15 m²/s²"
+        },
+        {
+          "en": "153 m²/s²",
+          "hi": "153 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "157 m²/s²",
+          "hi": "157 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile inside a Helmholtz coil assembly follows y = 40x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक प्रक्षेप्य का पथ समीकरण y = 40x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q197",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 3ĵ and B = 2î + 5ĵ in a Faraday induction demonstration, compute the scalar dot product A · B.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में सदिशों A = 4î + 3ĵ और B = 2î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q198",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 11 m/s from a 245 m high tower with a thin glass lens system (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 245 m ऊँची मीनार से एक गेंद को 11 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        },
+        {
+          "en": "77 m",
+          "hi": "77 m"
+        },
+        {
+          "en": "38 m",
+          "hi": "38 m"
+        },
+        {
+          "en": "154 m",
+          "hi": "154 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q199",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 25 N and 60 N act simultaneously on a body for an Olympiad physics problem. What is the magnitude of the resultant force?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक पिंड पर 25 N और 60 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "65 N",
+          "hi": "65 N"
+        },
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q200",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 4 m/s in a JEE Main mechanics setup. Find its centripetal acceleration.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 4 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q201",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 420 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time during a high-precision sensor calibration. How long does the crossing take?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 420 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "105/2 s",
+          "hi": "105/2 s"
+        },
+        {
+          "en": "105 s",
+          "hi": "105 s"
+        },
+        {
+          "en": "110 s",
+          "hi": "110 s"
+        },
+        {
+          "en": "210 s",
+          "hi": "210 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q202",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in an evacuated glass tube is r(t) = (5t²)î + (3t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक निर्वातित कांच की नली में किसी कण की स्थिति r(t) = (5t²)î + (3t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43 m²/s²",
+          "hi": "43 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1609 m²/s²",
+          "hi": "1609 m²/s²"
+        },
+        {
+          "en": "1613 m²/s²",
+          "hi": "1613 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q203",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant across a uniform field region, a particle on a curved track has tangential acceleration 24 m/s² and centripetal acceleration 45 m/s². Find its net acceleration magnitude.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 24 m/s² और अभिकेंद्रीय त्वरण 45 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69 m/s²",
+          "hi": "69 m/s²"
+        },
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        },
+        {
+          "en": "51 m/s²",
+          "hi": "51 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile at a standard reference temperature follows y = 50x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक मानक संदर्भ ताप पर एक प्रक्षेप्य का पथ समीकरण y = 50x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m",
+          "hi": "50 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q205",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 3ĵ and B = 2î + 3ĵ in a multi-stage experimental setup, compute the scalar dot product A · B.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में सदिशों A = 2î + 3ĵ और B = 2î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q206",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 11 m/s from a 45 m high tower for a benchmark theoretical check (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए 45 m ऊँची मीनार से एक गेंद को 11 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "66 m",
+          "hi": "66 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q207",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 25 N and 60 N act simultaneously on a body along a calibrated metric scale. What is the magnitude of the resultant force?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक पिंड पर 25 N और 60 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "65 N",
+          "hi": "65 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q208",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 12 m/s in a university physics demonstration. Find its centripetal acceleration.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "48 m/s²",
+          "hi": "48 m/s²"
+        },
+        {
+          "en": "24 m/s²",
+          "hi": "24 m/s²"
+        },
+        {
+          "en": "30 m/s²",
+          "hi": "30 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q209",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 500 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time during a controlled laboratory run. How long does the crossing take?",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 500 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "125/2 s",
+          "hi": "125/2 s"
+        },
+        {
+          "en": "130 s",
+          "hi": "130 s"
+        },
+        {
+          "en": "250 s",
+          "hi": "250 s"
+        },
+        {
+          "en": "125 s",
+          "hi": "125 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q210",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 30 m/s on level ground inside an acoustic-isolated bay (g = 10 m/s²)?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर समतल भूमि पर 30 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "90 m",
+          "hi": "90 m"
+        },
+        {
+          "en": "180 m",
+          "hi": "180 m"
+        },
+        {
+          "en": "100 m",
+          "hi": "100 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q211",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position for a quantitative verification check is r(t) = (3t²)î + (3t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए किसी कण की स्थिति r(t) = (3t²)î + (3t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m²/s²",
+          "hi": "15 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "153 m²/s²",
+          "hi": "153 m²/s²"
+        },
+        {
+          "en": "157 m²/s²",
+          "hi": "157 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q212",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant on a precision leveled platform, a particle on a curved track has tangential acceleration 24 m/s² and centripetal acceleration 45 m/s². Find its net acceleration magnitude.",
+        "hi": "एक सटीक समतल मंच पर किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 24 m/s² और अभिकेंद्रीय त्वरण 45 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69 m/s²",
+          "hi": "69 m/s²"
+        },
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "51 m/s²",
+          "hi": "51 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile within a shielded experimental rig follows y = 60x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक प्रक्षेप्य का पथ समीकरण y = 60x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q214",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 3ĵ and B = 2î + 7ĵ during a textbook benchmark exercise, compute the scalar dot product A · B.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान सदिशों A = 6î + 3ĵ और B = 2î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q215",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 11 m/s from a 180 m high tower in a diagnostic sensor test (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 180 m ऊँची मीनार से एक गेंद को 11 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 m",
+          "hi": "77 m"
+        },
+        {
+          "en": "66 m",
+          "hi": "66 m"
+        },
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "132 m",
+          "hi": "132 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q216",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 50 m/s at 30° above the horizontal across a calibrated measurement zone (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक वस्तु को क्षैतिज से 30° कोण पर 50 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5/2 s",
+          "hi": "5/2 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q217",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 25 N and 60 N act simultaneously on a body under ambient laboratory conditions. What is the magnitude of the resultant force?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक पिंड पर 25 N और 60 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        },
+        {
+          "en": "65 N",
+          "hi": "65 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q218",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 8 m/s during a standard NCERT verification. Find its centripetal acceleration.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 8 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q219",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 260 m flows at 4 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time on a rigid steel mounting frame. How long does the crossing take?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 260 m चौड़ी नदी 4 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "65/2 s",
+          "hi": "65/2 s"
+        },
+        {
+          "en": "70 s",
+          "hi": "70 s"
+        },
+        {
+          "en": "130 s",
+          "hi": "130 s"
+        },
+        {
+          "en": "65 s",
+          "hi": "65 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q220",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 40 m/s on level ground inside a temperature-regulated hood (g = 10 m/s²)?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर समतल भूमि पर 40 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "80 m",
+          "hi": "80 m"
+        },
+        {
+          "en": "160 m",
+          "hi": "160 m"
+        },
+        {
+          "en": "320 m",
+          "hi": "320 m"
+        },
+        {
+          "en": "170 m",
+          "hi": "170 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q221",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position using an automated optical tracker is r(t) = (5t²)î + (3t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके किसी कण की स्थिति r(t) = (5t²)î + (3t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1609 m²/s²",
+          "hi": "1609 m²/s²"
+        },
+        {
+          "en": "43 m²/s²",
+          "hi": "43 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1613 m²/s²",
+          "hi": "1613 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q222",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant along a smooth parabolic guideway, a particle on a curved track has tangential acceleration 24 m/s² and centripetal acceleration 45 m/s². Find its net acceleration magnitude.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 24 m/s² और अभिकेंद्रीय त्वरण 45 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69 m/s²",
+          "hi": "69 m/s²"
+        },
+        {
+          "en": "51 m/s²",
+          "hi": "51 m/s²"
+        },
+        {
+          "en": "21 m/s²",
+          "hi": "21 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q223",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile within an undergraduate mechanics lab follows y = 70x − 2x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक प्रक्षेप्य का पथ समीकरण y = 70x − 2x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 m",
+          "hi": "70 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        },
+        {
+          "en": "35 m",
+          "hi": "35 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q224",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 3ĵ and B = 2î + 5ĵ during a competitive mock drill, compute the scalar dot product A · B.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान सदिशों A = 4î + 3ĵ और B = 2î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q225",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 11 m/s from a 20 m high tower with a digital strobe timer (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 20 m ऊँची मीनार से एक गेंद को 11 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A ball is thrown from ground level to clear two vertical walls each of height 5 m separated by a horizontal distance 10 m (g = 10 m/s²). What is the minimum possible square of launch speed u_min²?",
+        "hi": "ओलंपियाड स्तर: भूमि से एक गेंद इस प्रकार फेंकी जाती है कि वह 10 m की क्षैतिज दूरी पर स्थित 5 m ऊँचाई की दो ऊर्ध्वाधर दीवारों को ठीक पार कर जाए (g = 10 m/s²)। प्रक्षेपण चाल के वर्ग का न्यूनतम मान u_min² क्या है?"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "200 m²/s²",
+          "hi": "200 m²/s²"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: At t = 0, particle A is at (0, 10 m) moving along +x at 3 m/s, and particle B is at (0, 0) moving along +y at 4 m/s. Find the minimum distance between A and B during their motion.",
+        "hi": "ओलंपियाड स्तर: t = 0 पर कण A (0, 10 m) से +x दिशा में 3 m/s से और कण B (0, 0) से +y दिशा में 4 m/s से गति प्रारंभ करता है। गति के दौरान A और B के बीच न्यूनतम दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q228",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 50 m/s at 30° above the horizontal across a horizontal marble slab (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक वस्तु को क्षैतिज से 30° कोण पर 50 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5/2 s",
+          "hi": "5/2 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q229",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 25 N and 60 N act simultaneously on a body in a closed cylindrical vessel. What is the magnitude of the resultant force?",
+        "hi": "एक बंद बेलनाकार पात्र में एक पिंड पर 25 N और 60 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "65 N",
+          "hi": "65 N"
+        },
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q230",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 2 m at a steady speed of 4 m/s on a friction-compensated track. Find its centripetal acceleration.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक कण 2 m त्रिज्या के वृत्ताकार पथ पर 4 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q231",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 360 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time in a kinematics lab apparatus. How long does the crossing take?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 360 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "40 s",
+          "hi": "40 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "95 s",
+          "hi": "95 s"
+        },
+        {
+          "en": "180 s",
+          "hi": "180 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q232",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 40 m/s on level ground during a ballistic range measurement (g = 10 m/s²)?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान समतल भूमि पर 40 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "160 m",
+          "hi": "160 m"
+        },
+        {
+          "en": "80 m",
+          "hi": "80 m"
+        },
+        {
+          "en": "320 m",
+          "hi": "320 m"
+        },
+        {
+          "en": "170 m",
+          "hi": "170 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q233",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position on a frictionless horizontal bench is r(t) = (3t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर किसी कण की स्थिति r(t) = (3t²)î + (4t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "160 m²/s²",
+          "hi": "160 m²/s²"
+        },
+        {
+          "en": "164 m²/s²",
+          "hi": "164 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q234",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant in an aerospace trajectory simulation, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile within a vacuum chamber setup follows y = 123x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक प्रक्षेप्य का पथ समीकरण y = 123x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 m",
+          "hi": "41 m"
+        },
+        {
+          "en": "123 m",
+          "hi": "123 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "82 m",
+          "hi": "82 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q236",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 4ĵ and B = 3î + 3ĵ during a rigid-body dynamics trial, compute the scalar dot product A · B.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान सदिशों A = 2î + 4ĵ और B = 3î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q237",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 52 m/s at 30° above the horizontal across an electromagnetic test bench (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक वस्तु को क्षैतिज से 30° कोण पर 52 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52/5 s",
+          "hi": "52/5 s"
+        },
+        {
+          "en": "13/5 s",
+          "hi": "13/5 s"
+        },
+        {
+          "en": "31/5 s",
+          "hi": "31/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q238",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 18 m/s in a rotational inertia experiment. Find its centripetal acceleration.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 18 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "108 m/s²",
+          "hi": "108 m/s²"
+        },
+        {
+          "en": "60 m/s²",
+          "hi": "60 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q239",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 50 m/s on level ground inside a Helmholtz coil assembly (g = 10 m/s²)?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर समतल भूमि पर 50 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "125 m",
+          "hi": "125 m"
+        },
+        {
+          "en": "250 m",
+          "hi": "250 m"
+        },
+        {
+          "en": "500 m",
+          "hi": "500 m"
+        },
+        {
+          "en": "260 m",
+          "hi": "260 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q240",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a Faraday induction demonstration is r(t) = (5t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में किसी कण की स्थिति r(t) = (5t²)î + (4t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 m²/s²",
+          "hi": "44 m²/s²"
+        },
+        {
+          "en": "1616 m²/s²",
+          "hi": "1616 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1620 m²/s²",
+          "hi": "1620 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q241",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant with a thin glass lens system, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q242",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile under steady-state laboratory conditions follows y = 138x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक प्रक्षेप्य का पथ समीकरण y = 138x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        },
+        {
+          "en": "138 m",
+          "hi": "138 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "92 m",
+          "hi": "92 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q243",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 4ĵ and B = 3î + 7ĵ for an Olympiad physics problem, compute the scalar dot product A · B.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए सदिशों A = 6î + 4ĵ और B = 3î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q244",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 12 m/s from a 320 m high tower in a JEE Main mechanics setup (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 320 m ऊँची मीनार से एक गेंद को 12 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 m",
+          "hi": "108 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        },
+        {
+          "en": "192 m",
+          "hi": "192 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q245",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 52 m/s at 30° above the horizontal during a high-precision sensor calibration (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 52 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        },
+        {
+          "en": "52/5 s",
+          "hi": "52/5 s"
+        },
+        {
+          "en": "13/5 s",
+          "hi": "13/5 s"
+        },
+        {
+          "en": "31/5 s",
+          "hi": "31/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q246",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 12 m/s in an evacuated glass tube. Find its centripetal acceleration.",
+        "hi": "एक निर्वातित कांच की नली में एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 12 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 m/s²",
+          "hi": "36 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "72 m/s²",
+          "hi": "72 m/s²"
+        },
+        {
+          "en": "40 m/s²",
+          "hi": "40 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q247",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 520 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time across a uniform field region. How long does the crossing take?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 520 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "130 s",
+          "hi": "130 s"
+        },
+        {
+          "en": "520/9 s",
+          "hi": "520/9 s"
+        },
+        {
+          "en": "135 s",
+          "hi": "135 s"
+        },
+        {
+          "en": "260 s",
+          "hi": "260 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q248",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 60 m/s on level ground at a standard reference temperature (g = 10 m/s²)?",
+        "hi": "एक मानक संदर्भ ताप पर समतल भूमि पर 60 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "180 m",
+          "hi": "180 m"
+        },
+        {
+          "en": "360 m",
+          "hi": "360 m"
+        },
+        {
+          "en": "720 m",
+          "hi": "720 m"
+        },
+        {
+          "en": "370 m",
+          "hi": "370 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q249",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position in a multi-stage experimental setup is r(t) = (3t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में किसी कण की स्थिति r(t) = (3t²)î + (4t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "160 m²/s²",
+          "hi": "160 m²/s²"
+        },
+        {
+          "en": "164 m²/s²",
+          "hi": "164 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q250",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant for a benchmark theoretical check, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q251",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile within a shielded copper enclosure follows y = 153x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक प्रक्षेप्य का पथ समीकरण y = 153x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51 m",
+          "hi": "51 m"
+        },
+        {
+          "en": "153 m",
+          "hi": "153 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "102 m",
+          "hi": "102 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q252",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 4ĵ and B = 3î + 5ĵ along a calibrated metric scale, compute the scalar dot product A · B.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश सदिशों A = 4î + 4ĵ और B = 3î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q253",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 12 m/s from a 80 m high tower in a university physics demonstration (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 80 m ऊँची मीनार से एक गेंद को 12 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q254",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 52 m/s at 30° above the horizontal during a controlled laboratory run (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक वस्तु को क्षैतिज से 30° कोण पर 52 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52/5 s",
+          "hi": "52/5 s"
+        },
+        {
+          "en": "13/5 s",
+          "hi": "13/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        },
+        {
+          "en": "31/5 s",
+          "hi": "31/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q255",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 30 N and 72 N act simultaneously on a body inside an acoustic-isolated bay. What is the magnitude of the resultant force?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक पिंड पर 30 N और 72 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "102 N",
+          "hi": "102 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "78 N",
+          "hi": "78 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q256",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 280 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time on a precision leveled platform. How long does the crossing take?",
+        "hi": "एक सटीक समतल मंच पर 280 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "280/9 s",
+          "hi": "280/9 s"
+        },
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        },
+        {
+          "en": "140 s",
+          "hi": "140 s"
+        },
+        {
+          "en": "70 s",
+          "hi": "70 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q257",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 70 m/s on level ground within a shielded experimental rig (g = 10 m/s²)?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर समतल भूमि पर 70 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "245 m",
+          "hi": "245 m"
+        },
+        {
+          "en": "980 m",
+          "hi": "980 m"
+        },
+        {
+          "en": "500 m",
+          "hi": "500 m"
+        },
+        {
+          "en": "490 m",
+          "hi": "490 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q258",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a textbook benchmark exercise is r(t) = (5t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान किसी कण की स्थिति r(t) = (5t²)î + (4t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 m²/s²",
+          "hi": "44 m²/s²"
+        },
+        {
+          "en": "1616 m²/s²",
+          "hi": "1616 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1620 m²/s²",
+          "hi": "1620 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q259",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant in a diagnostic sensor test, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        },
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile across a calibrated measurement zone follows y = 168x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक प्रक्षेप्य का पथ समीकरण y = 168x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168 m",
+          "hi": "168 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "56 m",
+          "hi": "56 m"
+        },
+        {
+          "en": "112 m",
+          "hi": "112 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q261",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 2î + 4ĵ and B = 3î + 3ĵ under ambient laboratory conditions, compute the scalar dot product A · B.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में सदिशों A = 2î + 4ĵ और B = 3î + 3ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q262",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 12 m/s from a 245 m high tower during a standard NCERT verification (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 245 m ऊँची मीनार से एक गेंद को 12 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 m",
+          "hi": "84 m"
+        },
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "168 m",
+          "hi": "168 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q263",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 52 m/s at 30° above the horizontal on a rigid steel mounting frame (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक वस्तु को क्षैतिज से 30° कोण पर 52 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52/5 s",
+          "hi": "52/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        },
+        {
+          "en": "13/5 s",
+          "hi": "13/5 s"
+        },
+        {
+          "en": "31/5 s",
+          "hi": "31/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q264",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 30 N and 72 N act simultaneously on a body inside a temperature-regulated hood. What is the magnitude of the resultant force?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक पिंड पर 30 N और 72 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "78 N",
+          "hi": "78 N"
+        },
+        {
+          "en": "102 N",
+          "hi": "102 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q265",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 18 m/s using an automated optical tracker. Find its centripetal acceleration.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 18 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "108 m/s²",
+          "hi": "108 m/s²"
+        },
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        },
+        {
+          "en": "60 m/s²",
+          "hi": "60 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q266",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 360 m flows at 5 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time along a smooth parabolic guideway. How long does the crossing take?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 360 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "40 s",
+          "hi": "40 s"
+        },
+        {
+          "en": "95 s",
+          "hi": "95 s"
+        },
+        {
+          "en": "180 s",
+          "hi": "180 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q267",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 80 m/s on level ground within an undergraduate mechanics lab (g = 10 m/s²)?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर समतल भूमि पर 80 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "320 m",
+          "hi": "320 m"
+        },
+        {
+          "en": "1280 m",
+          "hi": "1280 m"
+        },
+        {
+          "en": "640 m",
+          "hi": "640 m"
+        },
+        {
+          "en": "650 m",
+          "hi": "650 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q268",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a competitive mock drill is r(t) = (3t²)î + (4t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान किसी कण की स्थिति r(t) = (3t²)î + (4t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "164 m²/s²",
+          "hi": "164 m²/s²"
+        },
+        {
+          "en": "160 m²/s²",
+          "hi": "160 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q269",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant with a digital strobe timer, a particle on a curved track has tangential acceleration 8 m/s² and centripetal acceleration 15 m/s². Find its net acceleration magnitude.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 8 m/s² और अभिकेंद्रीय त्वरण 15 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s²",
+          "hi": "23 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "17 m/s²",
+          "hi": "17 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile across a horizontal marble slab follows y = 48x − 3x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक प्रक्षेप्य का पथ समीकरण y = 48x − 3x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q271",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 4ĵ and B = 3î + 7ĵ in a closed cylindrical vessel, compute the scalar dot product A · B.",
+        "hi": "एक बंद बेलनाकार पात्र में सदिशों A = 6î + 4ĵ और B = 3î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q272",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 12 m/s from a 45 m high tower on a friction-compensated track (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 45 m ऊँची मीनार से एक गेंद को 12 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        },
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q273",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 54 m/s at 30° above the horizontal in a kinematics lab apparatus (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक वस्तु को क्षैतिज से 30° कोण पर 54 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "27/10 s",
+          "hi": "27/10 s"
+        },
+        {
+          "en": "32/5 s",
+          "hi": "32/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q274",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 35 N and 84 N act simultaneously on a body during a ballistic range measurement. What is the magnitude of the resultant force?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक पिंड पर 35 N और 84 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "119 N",
+          "hi": "119 N"
+        },
+        {
+          "en": "49 N",
+          "hi": "49 N"
+        },
+        {
+          "en": "93 N",
+          "hi": "93 N"
+        },
+        {
+          "en": "91 N",
+          "hi": "91 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q275",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 16 m/s on a frictionless horizontal bench. Find its centripetal acceleration.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 16 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "128 m/s²",
+          "hi": "128 m/s²"
+        },
+        {
+          "en": "68 m/s²",
+          "hi": "68 m/s²"
+        },
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q276",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 460 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time in an aerospace trajectory simulation. How long does the crossing take?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 460 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "46 s",
+          "hi": "46 s"
+        },
+        {
+          "en": "120 s",
+          "hi": "120 s"
+        },
+        {
+          "en": "230 s",
+          "hi": "230 s"
+        },
+        {
+          "en": "115 s",
+          "hi": "115 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q277",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 95 m/s on level ground within a vacuum chamber setup (g = 10 m/s²)?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर समतल भूमि पर 95 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "1805/2 m",
+          "hi": "1805/2 m"
+        },
+        {
+          "en": "1805/4 m",
+          "hi": "1805/4 m"
+        },
+        {
+          "en": "1805 m",
+          "hi": "1805 m"
+        },
+        {
+          "en": "1825/2 m",
+          "hi": "1825/2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q278",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position during a rigid-body dynamics trial is r(t) = (5t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान किसी कण की स्थिति r(t) = (5t²)î + (5t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m²/s²",
+          "hi": "45 m²/s²"
+        },
+        {
+          "en": "1625 m²/s²",
+          "hi": "1625 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1629 m²/s²",
+          "hi": "1629 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q279",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile across an electromagnetic test bench follows y = 88x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक प्रक्षेप्य का पथ समीकरण y = 88x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q280",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 4î + 5ĵ and B = 4î + 5ĵ on an optical bench alignment, compute the scalar dot product A · B.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर सदिशों A = 4î + 5ĵ और B = 4î + 5ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q281",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 13 m/s from a 180 m high tower in a rotational inertia experiment (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 180 m ऊँची मीनार से एक गेंद को 13 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91 m",
+          "hi": "91 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "156 m",
+          "hi": "156 m"
+        },
+        {
+          "en": "78 m",
+          "hi": "78 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q282",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 35 N and 84 N act simultaneously on a body inside a Helmholtz coil assembly. What is the magnitude of the resultant force?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक पिंड पर 35 N और 84 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "119 N",
+          "hi": "119 N"
+        },
+        {
+          "en": "49 N",
+          "hi": "49 N"
+        },
+        {
+          "en": "91 N",
+          "hi": "91 N"
+        },
+        {
+          "en": "93 N",
+          "hi": "93 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q283",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 540 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time with a thin glass lens system. How long does the crossing take?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 540 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "54 s",
+          "hi": "54 s"
+        },
+        {
+          "en": "140 s",
+          "hi": "140 s"
+        },
+        {
+          "en": "135 s",
+          "hi": "135 s"
+        },
+        {
+          "en": "270 s",
+          "hi": "270 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q284",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position for an Olympiad physics problem is r(t) = (3t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 2 s.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए किसी कण की स्थिति r(t) = (3t²)î + (5t)ĵ (SI मात्रक) है। t = 2 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 m²/s²",
+          "hi": "17 m²/s²"
+        },
+        {
+          "en": "169 m²/s²",
+          "hi": "169 m²/s²"
+        },
+        {
+          "en": "144 m²/s²",
+          "hi": "144 m²/s²"
+        },
+        {
+          "en": "173 m²/s²",
+          "hi": "173 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q285",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant in a JEE Main mechanics setup, a particle on a curved track has tangential acceleration 16 m/s² and centripetal acceleration 30 m/s². Find its net acceleration magnitude.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 16 m/s² और अभिकेंद्रीय त्वरण 30 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        },
+        {
+          "en": "37 m/s²",
+          "hi": "37 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q286",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a high-precision sensor calibration follows y = 108x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक प्रक्षेप्य का पथ समीकरण y = 108x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 m",
+          "hi": "108 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        },
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q287",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Horizontal Projection",
+      "question": {
+        "en": "A ball is projected horizontally at 13 m/s from a 20 m high tower in an evacuated glass tube (g = 10 m/s²). Find the horizontal distance covered before hitting ground.",
+        "hi": "एक निर्वातित कांच की नली में 20 m ऊँची मीनार से एक गेंद को 13 m/s की क्षैतिज चाल से फेंका जाता है (g = 10 m/s²)। भूमि से टकराने तक तय क्षैतिज दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "52 m",
+          "hi": "52 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q288",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 54 m/s at 30° above the horizontal across a uniform field region (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक वस्तु को क्षैतिज से 30° कोण पर 54 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        },
+        {
+          "en": "27/10 s",
+          "hi": "27/10 s"
+        },
+        {
+          "en": "32/5 s",
+          "hi": "32/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q289",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 35 N and 84 N act simultaneously on a body at a standard reference temperature. What is the magnitude of the resultant force?",
+        "hi": "एक मानक संदर्भ ताप पर एक पिंड पर 35 N और 84 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "91 N",
+          "hi": "91 N"
+        },
+        {
+          "en": "119 N",
+          "hi": "119 N"
+        },
+        {
+          "en": "49 N",
+          "hi": "49 N"
+        },
+        {
+          "en": "93 N",
+          "hi": "93 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q290",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 6 m at a steady speed of 24 m/s in a multi-stage experimental setup. Find its centripetal acceleration.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक कण 6 m त्रिज्या के वृत्ताकार पथ पर 24 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 m/s²",
+          "hi": "96 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "192 m/s²",
+          "hi": "192 m/s²"
+        },
+        {
+          "en": "102 m/s²",
+          "hi": "102 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q291",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 300 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time for a benchmark theoretical check. How long does the crossing take?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए 300 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        },
+        {
+          "en": "150 s",
+          "hi": "150 s"
+        },
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q292",
+      "difficulty": "Hard",
+      "topic": "2D Kinematics",
+      "subtopic": "Position Differentiation",
+      "question": {
+        "en": "A particle's position along a calibrated metric scale is r(t) = (5t²)î + (5t)ĵ (SI units). Find its speed squared (v²) at t = 4 s.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश किसी कण की स्थिति r(t) = (5t²)î + (5t)ĵ (SI मात्रक) है। t = 4 s पर इसकी चाल का वर्ग (v²) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m²/s²",
+          "hi": "45 m²/s²"
+        },
+        {
+          "en": "1600 m²/s²",
+          "hi": "1600 m²/s²"
+        },
+        {
+          "en": "1625 m²/s²",
+          "hi": "1625 m²/s²"
+        },
+        {
+          "en": "1629 m²/s²",
+          "hi": "1629 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q293",
+      "difficulty": "Hard",
+      "topic": "Circular Motion",
+      "subtopic": "Net Acceleration",
+      "question": {
+        "en": "At a given instant in a university physics demonstration, a particle on a curved track has tangential acceleration 16 m/s² and centripetal acceleration 30 m/s². Find its net acceleration magnitude.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में किसी क्षण एक वक्र पथ पर गतिमान कण का स्पर्शरेखीय त्वरण 16 m/s² और अभिकेंद्रीय त्वरण 30 m/s² है। कुल त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34 m/s²",
+          "hi": "34 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "37 m/s²",
+          "hi": "37 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Projectile Motion",
+      "subtopic": "Trajectory Equation",
+      "question": {
+        "en": "The trajectory of a projectile during a controlled laboratory run follows y = 128x − 4x² (meters). Determine the horizontal range R where it returns to y = 0.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक प्रक्षेप्य का पथ समीकरण y = 128x − 4x² (मीटर में) है। y = 0 पर लौटने तक इसका क्षैतिज परास R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 m",
+          "hi": "128 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q295",
+      "difficulty": "Easy",
+      "topic": "Vector Algebra",
+      "subtopic": "Dot Product",
+      "question": {
+        "en": "For vectors A = 6î + 5ĵ and B = 4î + 7ĵ inside an acoustic-isolated bay, compute the scalar dot product A · B.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर सदिशों A = 6î + 5ĵ और B = 4î + 7ĵ का अदिश गुणनफल A · B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q296",
+      "difficulty": "Easy",
+      "topic": "Projectile Motion",
+      "subtopic": "Time of Flight",
+      "question": {
+        "en": "An object is launched at 54 m/s at 30° above the horizontal on a precision leveled platform (g = 10 m/s²). Calculate its total time of flight.",
+        "hi": "एक सटीक समतल मंच पर एक वस्तु को क्षैतिज से 30° कोण पर 54 m/s चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। कुल उड्डयन काल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "27/5 s",
+          "hi": "27/5 s"
+        },
+        {
+          "en": "27/10 s",
+          "hi": "27/10 s"
+        },
+        {
+          "en": "32/5 s",
+          "hi": "32/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q297",
+      "difficulty": "Easy",
+      "topic": "Vector Addition",
+      "subtopic": "Orthogonal Resultant",
+      "question": {
+        "en": "Two orthogonal forces of 35 N and 84 N act simultaneously on a body within a shielded experimental rig. What is the magnitude of the resultant force?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक पिंड पर 35 N और 84 N के दो परस्पर लंबवत बल एक साथ कार्य करते हैं। परिणामी बल का परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "119 N",
+          "hi": "119 N"
+        },
+        {
+          "en": "49 N",
+          "hi": "49 N"
+        },
+        {
+          "en": "93 N",
+          "hi": "93 N"
+        },
+        {
+          "en": "91 N",
+          "hi": "91 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q298",
+      "difficulty": "Medium",
+      "topic": "Circular Motion",
+      "subtopic": "Centripetal Acceleration",
+      "question": {
+        "en": "A particle moves along a circular path of radius 4 m at a steady speed of 16 m/s during a textbook benchmark exercise. Find its centripetal acceleration.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक कण 4 m त्रिज्या के वृत्ताकार पथ पर 16 m/s की नियत चाल से घूम रहा है। इसका अभिकेंद्रीय त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "128 m/s²",
+          "hi": "128 m/s²"
+        },
+        {
+          "en": "68 m/s²",
+          "hi": "68 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q299",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Shortest Time Crossing",
+      "question": {
+        "en": "A river of width 380 m flows at 6 m/s. A swimmer capable of 4 m/s in still water crosses in minimum time in a diagnostic sensor test. How long does the crossing take?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 380 m चौड़ी नदी 6 m/s से बह रही है। शांत जल में 4 m/s से तैरने वाला तैराक न्यूनतम समय में नदी पार करता है। उसे कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "95 s",
+          "hi": "95 s"
+        },
+        {
+          "en": "38 s",
+          "hi": "38 s"
+        },
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        },
+        {
+          "en": "190 s",
+          "hi": "190 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-in-a-plane_Q300",
+      "difficulty": "Medium",
+      "topic": "Projectile Motion",
+      "subtopic": "Maximum Range",
+      "question": {
+        "en": "What is the maximum horizontal range achievable for a projectile launched at 35 m/s on level ground across a calibrated measurement zone (g = 10 m/s²)?",
+        "hi": "एक अंशांकित मापन क्षेत्र में समतल भूमि पर 35 m/s चाल से दागे गए प्रक्षेप्य का अधिकतम क्षैतिज परास कितना होगा (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "245/4 m",
+          "hi": "245/4 m"
+        },
+        {
+          "en": "245 m",
+          "hi": "245 m"
+        },
+        {
+          "en": "265/2 m",
+          "hi": "265/2 m"
+        },
+        {
+          "en": "245/2 m",
+          "hi": "245/2 m"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-motion-in-a-plane_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "H = u² sin²(30°)/(2g) = 20² × (1/4) / 20 = 5 m.",
+        "hi": "H = u² sin²(30°)/(2g) = 5 m।"
+      },
+      "steps": {
+        "en": [
+          "Compute vertical component u_y = 20 sin(30°).",
+          "H = u_y²/(2g) = 5 m."
+        ],
+        "hi": [
+          "ऊर्ध्वाधर घटक u_y = 20 sin(30°) निकालें।",
+          "H = u_y²/(2g) = 5 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For minimum time, the swimmer heads perpendicular to the bank, so t_min = width / v_swimmer = 120/5 = 24 s.",
+        "hi": "न्यूनतम समय के लिए तैराक को नदी के प्रवाह के लंबवत तैरना होगा: t_min = 120/5 = 24 s।"
+      },
+      "steps": {
+        "en": [
+          "Head perpendicular to river flow to maximize cross-river velocity.",
+          "t_min = 120/5 = 24 s."
+        ],
+        "hi": [
+          "प्रवाह के लंबवत दिशा में तैरें।",
+          "t_min = 120/5 = 24 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At the peak, vertical velocity v_y = 0 while horizontal velocity u cos θ remains constant throughout flight.",
+        "hi": "उच्चतम बिंदु पर ऊर्ध्वाधर वेग शून्य होता है जबकि क्षैतिज घटक u cos θ नियत रहता है।"
+      },
+      "steps": {
+        "en": [
+          "At the peak, vertical velocity v_y = 0 while horizontal velocity u cos θ remains constant throughout flight."
+        ],
+        "hi": [
+          "उच्चतम बिंदु पर ऊर्ध्वाधर वेग शून्य होता है जबकि क्षैतिज घटक u cos θ नियत रहता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In uniform circular motion, tangential acceleration is zero and centripetal acceleration points radially inward, perpendicular to tangential velocity.",
+        "hi": "एकसमान वृत्तीय गति में केवल अभिकेंद्रीय त्वरण होता है जो केंद्र की ओर त्रिज्यतः लगकर वेग के लंबवत होता है।"
+      },
+      "steps": {
+        "en": [
+          "In uniform circular motion, tangential acceleration is zero and centripetal acceleration points radially inward, perpendicular to tangential velocity."
+        ],
+        "hi": [
+          "एकसमान वृत्तीय गति में केवल अभिकेंद्रीय त्वरण होता है जो केंद्र की ओर त्रिज्यतः लगकर वेग के लंबवत होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "H₁ = u²sin²θ/(2g) and H₂ = u²cos²θ/(2g), so H₁/H₂ = tan²θ.",
+        "hi": "H₁ = u²sin²θ/(2g) तथा H₂ = u²cos²θ/(2g), अतः H₁/H₂ = tan²θ।"
+      },
+      "steps": {
+        "en": [
+          "H₁ = u²sin²θ/(2g) and H₂ = u²cos²θ/(2g), so H₁/H₂ = tan²θ."
+        ],
+        "hi": [
+          "H₁ = u²sin²θ/(2g) तथा H₂ = u²cos²θ/(2g), अतः H₁/H₂ = tan²θ।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative velocity of rain w.r.t. person is v_rm = v_r(−ĵ) − v_m(î), making angle tan⁻¹(v_m/v_r) with the vertical.",
+        "hi": "व्यक्ति के सापेक्ष वर्षा का वेग v_rm = −v_r ĵ − v_m î है, जो ऊर्ध्वाधर से tan⁻¹(v_m/v_r) कोण बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Relative velocity of rain w.r.t. person is v_rm = v_r(−ĵ) − v_m(î), making angle tan⁻¹(v_m/v_r) with the vertical."
+        ],
+        "hi": [
+          "व्यक्ति के सापेक्ष वर्षा का वेग v_rm = −v_r ĵ − v_m î है, जो ऊर्ध्वाधर से tan⁻¹(v_m/v_r) कोण बनाता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At the peak, speed is v = u cos θ and normal acceleration is a_⊥ = g, so R = v²/a_⊥ = u² cos²θ / g.",
+        "hi": "उच्चतम बिंदु पर चाल v = u cos θ और अभिलंब त्वरण g है, अतः वक्रता त्रिज्या R = v²/g = u² cos²θ / g।"
+      },
+      "steps": {
+        "en": [
+          "At the peak, speed is v = u cos θ and normal acceleration is a_⊥ = g, so R = v²/a_⊥ = u² cos²θ / g."
+        ],
+        "hi": [
+          "उच्चतम बिंदु पर चाल v = u cos θ और अभिलंब त्वरण g है, अतः वक्रता त्रिज्या R = v²/g = u² cos²θ / g।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Drift x = (u − v sin θ) d / (v cos θ). Setting dx/dθ = 0 yields sin θ = v / u when u > v.",
+        "hi": "अपवाह x = (u − v sin θ) d / (v cos θ) को न्यूनतम करने पर dx/dθ = 0 से sin θ = v / u प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Drift x = (u − v sin θ) d / (v cos θ). Setting dx/dθ = 0 yields sin θ = v / u when u > v."
+        ],
+        "hi": [
+          "अपवाह x = (u − v sin θ) d / (v cos θ) को न्यूनतम करने पर dx/dθ = 0 से sin θ = v / u प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(2) + (4)(3) = 16.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(2) + (4)(3) = 16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(2) + (4)(3) = 16."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(2) + (4)(3) = 16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 7×3 = 21 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 7×3 = 21 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 7×3 = 21 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 7×3 = 21 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(12² + 16²) = 20 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(12² + 16²) = 20 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 85²/10 = 1445/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 85²/10 = 1445/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 85²/10 = 1445/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 85²/10 = 1445/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(22 − 2x) = 0, so the non-zero root is R = 22/2 = 11 m.",
+        "hi": "y = 0 रखने पर x(22 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 22/2 = 11 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(22 − 2x) = 0, so the non-zero root is R = 22/2 = 11 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(22 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 22/2 = 11 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(2) + (4)(7) = 40.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(2) + (4)(7) = 40 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(2) + (4)(7) = 40."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(2) + (4)(7) = 40 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 7×6 = 42 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 7×6 = 42 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 7×6 = 42 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 7×6 = 42 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(12² + 16²) = 20 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(12² + 16²) = 20 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q024": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 420/4 = 105 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 420/4 = 105 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 420/4 = 105 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 420/4 = 105 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 95²/10 = 1805/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 95²/10 = 1805/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 95²/10 = 1805/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 95²/10 = 1805/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(32 − 2x) = 0, so the non-zero root is R = 32/2 = 16 m.",
+        "hi": "y = 0 रखने पर x(32 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 32/2 = 16 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(32 − 2x) = 0, so the non-zero root is R = 32/2 = 16 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(32 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 32/2 = 16 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(2) + (4)(5) = 28.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(2) + (4)(5) = 28 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(2) + (4)(5) = 28."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(2) + (4)(5) = 28 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 7×2 = 14 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 7×2 = 14 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 7×2 = 14 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 7×2 = 14 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q031": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(12² + 16²) = 20 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(12² + 16²) = 20 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 6²/2 = 18 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 6²/2 = 18 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 6²/2 = 18 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 6²/2 = 18 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 180/4 = 45 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 180/4 = 45 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 180/4 = 45 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 180/4 = 45 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 105²/10 = 2205/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 105²/10 = 2205/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 105²/10 = 2205/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 105²/10 = 2205/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(42 − 2x) = 0, so the non-zero root is R = 42/2 = 21 m.",
+        "hi": "y = 0 रखने पर x(42 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 42/2 = 21 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(42 − 2x) = 0, so the non-zero root is R = 42/2 = 21 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(42 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 42/2 = 21 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(2) + (4)(3) = 16.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(2) + (4)(3) = 16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(2) + (4)(3) = 16."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(2) + (4)(3) = 16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 7×5 = 35 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 7×5 = 35 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 7×5 = 35 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 7×5 = 35 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(12² + 16²) = 20 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(12² + 16²) = 20 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 260/4 = 65 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 260/4 = 65 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 260/4 = 65 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 260/4 = 65 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 25²/10 = 125/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 25²/10 = 125/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 25²/10 = 125/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 25²/10 = 125/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(52 − 2x) = 0, so the non-zero root is R = 52/2 = 26 m.",
+        "hi": "y = 0 रखने पर x(52 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 52/2 = 26 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(52 − 2x) = 0, so the non-zero root is R = 52/2 = 26 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(52 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 52/2 = 26 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(2) + (4)(7) = 40.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(2) + (4)(7) = 40 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(2) + (4)(7) = 40."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(2) + (4)(7) = 40 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 7×8 = 56 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 7×8 = 56 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 7×8 = 56 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 7×8 = 56 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(42)(0.5)/10 = 21/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 21/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(12² + 16²) = 20 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(12² + 16²) = 20 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(12² + 16²) = 20 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 35²/10 = 245/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 35²/10 = 245/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 35²/10 = 245/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 35²/10 = 245/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(96 − 3x) = 0, so the non-zero root is R = 96/3 = 32 m.",
+        "hi": "y = 0 रखने पर x(96 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 96/3 = 32 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(96 − 3x) = 0, so the non-zero root is R = 96/3 = 32 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(96 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 96/3 = 32 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(3) + (5)(5) = 37.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(3) + (5)(5) = 37 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(3) + (5)(5) = 37."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(3) + (5)(5) = 37 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 8×4 = 32 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 8×4 = 32 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 8×4 = 32 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 8×4 = 32 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(10² + 24²) = 26 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(10² + 24²) = 26 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 8²/2 = 32 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/2 = 32 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 8²/2 = 32 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/2 = 32 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 440/4 = 110 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 440/4 = 110 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 440/4 = 110 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 440/4 = 110 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 50²/10 = 250 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 50²/10 = 250 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 50²/10 = 250 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 50²/10 = 250 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(111 − 3x) = 0, so the non-zero root is R = 111/3 = 37 m.",
+        "hi": "y = 0 रखने पर x(111 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 111/3 = 37 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(111 − 3x) = 0, so the non-zero root is R = 111/3 = 37 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(111 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 111/3 = 37 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(3) + (5)(3) = 21.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(3) + (5)(3) = 21 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(3) + (5)(3) = 21."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(3) + (5)(3) = 21 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 8×7 = 56 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 8×7 = 56 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 8×7 = 56 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 8×7 = 56 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(10² + 24²) = 26 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(10² + 24²) = 26 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 24²/6 = 96 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/6 = 96 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 24²/6 = 96 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/6 = 96 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 200/4 = 50 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 200/4 = 50 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 200/4 = 50 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 200/4 = 50 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 60²/10 = 360 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 60²/10 = 360 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 60²/10 = 360 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 60²/10 = 360 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Taking axes along and perpendicular to the incline: T = 2u/(g cos 30°). Acceleration along incline is g sin 30°, so R = (1/2)(g sin 30°)T² = 4u²/(3g) = 40/3 m.",
+        "hi": "आनत तल के अनुदिश और लंबवत अक्ष लेने पर T = 2u/(g cos 30°) तथा R = (1/2)(g sin 30°)T² = 4u²/(3g) = 40/3 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u / (g cos 30°).",
+          "Distance along incline R = ½(g sin 30°)T² = 40/3 m."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u/(g cos 30°)।",
+          "तल के अनुदिश दूरी R = 40/3 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 1 m/s². Net a = √(a_t² + a_c²) = 3.16 m/s².",
+        "hi": "अभिकेंद्र त्वरण a_c = v²/r = 1 m/s²। कुल त्वरण a = √(a_t² + a_c²) = 3.16 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Compute a_c = 2²/4 = 1 m/s².",
+          "a_net = √(3² + a_c²) = 3.16 m/s²."
+        ],
+        "hi": [
+          "a_c = 2²/4 = 1 m/s² निकालें।",
+          "a_net = 3.16 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(126 − 3x) = 0, so the non-zero root is R = 126/3 = 42 m.",
+        "hi": "y = 0 रखने पर x(126 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 126/3 = 42 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(126 − 3x) = 0, so the non-zero root is R = 126/3 = 42 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(126 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 126/3 = 42 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(3) + (5)(7) = 53.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(3) + (5)(7) = 53 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(3) + (5)(7) = 53."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(3) + (5)(7) = 53 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(10² + 24²) = 26 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(10² + 24²) = 26 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 280/4 = 70 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 280/4 = 70 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 280/4 = 70 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 280/4 = 70 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 70²/10 = 490 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 70²/10 = 490 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 70²/10 = 490 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 70²/10 = 490 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(9² + 12²) = 15 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(9² + 12²) = 15 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(141 − 3x) = 0, so the non-zero root is R = 141/3 = 47 m.",
+        "hi": "y = 0 रखने पर x(141 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 141/3 = 47 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(141 − 3x) = 0, so the non-zero root is R = 141/3 = 47 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(141 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 141/3 = 47 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(3) + (5)(5) = 37.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(3) + (5)(5) = 37 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(3) + (5)(5) = 37."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(3) + (5)(5) = 37 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 8×6 = 48 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 8×6 = 48 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 8×6 = 48 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 8×6 = 48 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(10² + 24²) = 26 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(10² + 24²) = 26 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 8²/2 = 32 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/2 = 32 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 8²/2 = 32 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/2 = 32 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(3² + 4²) = 5 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(3² + 4²) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(156 − 3x) = 0, so the non-zero root is R = 156/3 = 52 m.",
+        "hi": "y = 0 रखने पर x(156 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 156/3 = 52 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(156 − 3x) = 0, so the non-zero root is R = 156/3 = 52 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(156 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 156/3 = 52 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(3) + (5)(3) = 21.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(3) + (5)(3) = 21 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(3) + (5)(3) = 21."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(3) + (5)(3) = 21 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 8×2 = 16 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 8×2 = 16 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 8×2 = 16 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 8×2 = 16 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(44)(0.5)/10 = 22/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 22/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(10² + 24²) = 26 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(10² + 24²) = 26 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(10² + 24²) = 26 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 30²/6 = 150 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 30²/6 = 150 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 30²/6 = 150 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 30²/6 = 150 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(52 − 4x) = 0, so the non-zero root is R = 52/4 = 13 m.",
+        "hi": "y = 0 रखने पर x(52 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 52/4 = 13 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(52 − 4x) = 0, so the non-zero root is R = 52/4 = 13 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(52 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 52/4 = 13 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(4) + (6)(7) = 66.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(4) + (6)(7) = 66 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(4) + (6)(7) = 66."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(4) + (6)(7) = 66 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 9×5 = 45 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 9×5 = 45 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 9×5 = 45 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 9×5 = 45 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(15² + 36²) = 39 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(15² + 36²) = 39 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 220/4 = 55 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 220/4 = 55 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 220/4 = 55 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 220/4 = 55 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 90²/10 = 810 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 90²/10 = 810 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 90²/10 = 810 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 90²/10 = 810 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 6ĵ. At t = 4 s, v_x = 40, v_y = 6, so v² = 40² + 6² = 1636 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 6ĵ; t = 4 s पर v² = 40² + 6² = 1636 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 6ĵ. At t = 4 s, v_x = 40, v_y = 6, so v² = 40² + 6² = 1636 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 6ĵ; t = 4 s पर v² = 40² + 6² = 1636 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(72 − 4x) = 0, so the non-zero root is R = 72/4 = 18 m.",
+        "hi": "y = 0 रखने पर x(72 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 72/4 = 18 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(72 − 4x) = 0, so the non-zero root is R = 72/4 = 18 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(72 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 72/4 = 18 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(4) + (6)(5) = 46.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(4) + (6)(5) = 46 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(4) + (6)(5) = 46."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(4) + (6)(5) = 46 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 9×8 = 72 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 9×8 = 72 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 9×8 = 72 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 9×8 = 72 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(15² + 36²) = 39 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(15² + 36²) = 39 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 10²/2 = 50 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 10²/2 = 50 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 10²/2 = 50 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 10²/2 = 50 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 300/4 = 75 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 300/4 = 75 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 300/4 = 75 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 300/4 = 75 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 100²/10 = 1000 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 100²/10 = 1000 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 100²/10 = 1000 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 100²/10 = 1000 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(92 − 4x) = 0, so the non-zero root is R = 92/4 = 23 m.",
+        "hi": "y = 0 रखने पर x(92 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 92/4 = 23 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(92 − 4x) = 0, so the non-zero root is R = 92/4 = 23 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(92 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 92/4 = 23 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(4) + (6)(3) = 26.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(4) + (6)(3) = 26 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(4) + (6)(3) = 26."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(4) + (6)(3) = 26 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 9×4 = 36 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 9×4 = 36 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 9×4 = 36 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 9×4 = 36 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 30²/6 = 150 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 30²/6 = 150 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 30²/6 = 150 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 30²/6 = 150 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 380/4 = 95 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 380/4 = 95 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 380/4 = 95 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 380/4 = 95 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 20²/10 = 40 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 20²/10 = 40 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 20²/10 = 40 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 20²/10 = 40 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 6ĵ. At t = 4 s, v_x = 40, v_y = 6, so v² = 40² + 6² = 1636 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 6ĵ; t = 4 s पर v² = 40² + 6² = 1636 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 6ĵ. At t = 4 s, v_x = 40, v_y = 6, so v² = 40² + 6² = 1636 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 6ĵ; t = 4 s पर v² = 40² + 6² = 1636 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(112 − 4x) = 0, so the non-zero root is R = 112/4 = 28 m.",
+        "hi": "y = 0 रखने पर x(112 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 112/4 = 28 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(112 − 4x) = 0, so the non-zero root is R = 112/4 = 28 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(112 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 112/4 = 28 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(4) + (6)(7) = 66.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(4) + (6)(7) = 66 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(4) + (6)(7) = 66."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(4) + (6)(7) = 66 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 9×7 = 63 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 9×7 = 63 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 9×7 = 63 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 9×7 = 63 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(46)(0.5)/10 = 23/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 23/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(15² + 36²) = 39 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(15² + 36²) = 39 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(15² + 36²) = 39 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 20²/4 = 100 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 20²/4 = 100 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 20²/4 = 100 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 20²/4 = 100 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 30²/10 = 90 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 30²/10 = 90 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 30²/10 = 90 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 30²/10 = 90 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 6ĵ. At t = 2 s, v_x = 12, v_y = 6, so v² = 12² + 6² = 180 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 6ĵ; t = 2 s पर v² = 12² + 6² = 180 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(132 − 4x) = 0, so the non-zero root is R = 132/4 = 33 m.",
+        "hi": "y = 0 रखने पर x(132 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 132/4 = 33 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(132 − 4x) = 0, so the non-zero root is R = 132/4 = 33 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(132 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 132/4 = 33 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(4) + (6)(5) = 46.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(4) + (6)(5) = 46 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(4) + (6)(5) = 46."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(4) + (6)(5) = 46 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 10×3 = 30 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 10×3 = 30 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 10×3 = 30 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 10×3 = 30 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(20² + 48²) = 52 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(20² + 48²) = 52 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/2 = 72 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/2 = 72 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/2 = 72 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/2 = 72 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 240/4 = 60 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 240/4 = 60 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 240/4 = 60 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 240/4 = 60 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At the highest point, speed v = u cos 60° = 10 m/s and normal acceleration is g. Thus R = v²/g = 10 m.",
+        "hi": "उच्चतम बिंदु पर चाल v = u cos 60° = 10 m/s तथा अभिलंब त्वरण g है। अतः R = v²/g = 10 m।"
+      },
+      "steps": {
+        "en": [
+          "Top speed v_top = 20 cos 60° = 10 m/s.",
+          "R = v_top² / g = 10 m."
+        ],
+        "hi": [
+          "शीर्ष चाल v_top = 10 m/s।",
+          "R = v_top² / g = 10 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v_rain,cyclist = √(v_r² + v_c²) = √(4² + 3²) = 5.0 m/s.",
+        "hi": "सापेक्ष चाल = √(4² + 3²) = 5.0 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Subtract horizontal velocity vector from vertical rain vector.",
+          "Magnitude = √(4² + 3²) = 5.0 m/s."
+        ],
+        "hi": [
+          "वर्षा सदिश से साइकिल वेग सदिश घटाएँ।",
+          "परिमाण = 5.0 m/s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 45²/10 = 405/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 45²/10 = 405/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 45²/10 = 405/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 45²/10 = 405/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = 0 gives x(39 − 1x) = 0, so the non-zero root is R = 39/1 = 39 m.",
+        "hi": "y = 0 रखने पर x(39 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 39/1 = 39 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(39 − 1x) = 0, so the non-zero root is R = 39/1 = 39 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(39 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 39/1 = 39 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(1) + (7)(3) = 23.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(1) + (7)(3) = 23 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(1) + (7)(3) = 23."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(1) + (7)(3) = 23 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 36²/6 = 216 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 36²/6 = 216 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 36²/6 = 216 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 36²/6 = 216 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 55²/10 = 605/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 55²/10 = 605/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 55²/10 = 605/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 55²/10 = 605/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 7ĵ. At t = 2 s, v_x = 12, v_y = 7, so v² = 12² + 7² = 193 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 7ĵ; t = 2 s पर v² = 12² + 7² = 193 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 7ĵ. At t = 2 s, v_x = 12, v_y = 7, so v² = 12² + 7² = 193 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 7ĵ; t = 2 s पर v² = 12² + 7² = 193 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = 0 gives x(44 − 1x) = 0, so the non-zero root is R = 44/1 = 44 m.",
+        "hi": "y = 0 रखने पर x(44 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 44/1 = 44 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(44 − 1x) = 0, so the non-zero root is R = 44/1 = 44 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(44 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 44/1 = 44 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(1) + (7)(7) = 55.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(1) + (7)(7) = 55 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(1) + (7)(7) = 55."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(1) + (7)(7) = 55 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(20² + 48²) = 52 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(20² + 48²) = 52 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 24²/4 = 144 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/4 = 144 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 24²/4 = 144 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/4 = 144 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q167": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 65²/10 = 845/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 65²/10 = 845/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 65²/10 = 845/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 65²/10 = 845/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(49 − 1x) = 0, so the non-zero root is R = 49/1 = 49 m.",
+        "hi": "y = 0 रखने पर x(49 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 49/1 = 49 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(49 − 1x) = 0, so the non-zero root is R = 49/1 = 49 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(49 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 49/1 = 49 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(1) + (7)(5) = 39.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(1) + (7)(5) = 39 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(1) + (7)(5) = 39."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(1) + (7)(5) = 39 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 10×5 = 50 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 10×5 = 50 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(250/10) = 5 s; range R = u·t = 10×5 = 50 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 5 s; क्षैतिज परास R = 10×5 = 50 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(20² + 48²) = 52 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(20² + 48²) = 52 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/2 = 72 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/2 = 72 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/2 = 72 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/2 = 72 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 480/4 = 120 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 480/4 = 120 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 480/4 = 120 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 480/4 = 120 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 75²/10 = 1125/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 75²/10 = 1125/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 75²/10 = 1125/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 75²/10 = 1125/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 7ĵ. At t = 2 s, v_x = 12, v_y = 7, so v² = 12² + 7² = 193 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 7ĵ; t = 2 s पर v² = 12² + 7² = 193 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 7ĵ. At t = 2 s, v_x = 12, v_y = 7, so v² = 12² + 7² = 193 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 7ĵ; t = 2 s पर v² = 12² + 7² = 193 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = 0 gives x(54 − 1x) = 0, so the non-zero root is R = 54/1 = 54 m.",
+        "hi": "y = 0 रखने पर x(54 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 54/1 = 54 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(54 − 1x) = 0, so the non-zero root is R = 54/1 = 54 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(54 − 1x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 54/1 = 54 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(1) + (7)(3) = 23.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(1) + (7)(3) = 23 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(1) + (7)(3) = 23."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(1) + (7)(3) = 23 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 10×8 = 80 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 10×8 = 80 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 10×8 = 80 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 10×8 = 80 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(48)(0.5)/10 = 24/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 24/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(20² + 48²) = 52 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(20² + 48²) = 52 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(20² + 48²) = 52 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 36²/6 = 216 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 36²/6 = 216 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 36²/6 = 216 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 36²/6 = 216 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 240/4 = 60 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 240/4 = 60 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 240/4 = 60 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 240/4 = 60 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 85²/10 = 1445/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 85²/10 = 1445/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 85²/10 = 1445/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 85²/10 = 1445/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 7ĵ. At t = 4 s, v_x = 40, v_y = 7, so v² = 40² + 7² = 1649 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 7ĵ; t = 4 s पर v² = 40² + 7² = 1649 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(30 − 2x) = 0, so the non-zero root is R = 30/2 = 15 m.",
+        "hi": "y = 0 रखने पर x(30 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 30/2 = 15 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(30 − 2x) = 0, so the non-zero root is R = 30/2 = 15 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(30 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 30/2 = 15 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(2) + (3)(7) = 33.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(2) + (3)(7) = 33 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(2) + (3)(7) = 33."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(2) + (3)(7) = 33 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 11×4 = 44 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 11×4 = 44 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 11×4 = 44 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 11×4 = 44 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(25² + 60²) = 65 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(25² + 60²) = 65 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 340/4 = 85 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 340/4 = 85 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 3ĵ. At t = 2 s, v_x = 12, v_y = 3, so v² = 12² + 3² = 153 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 3ĵ; t = 2 s पर v² = 12² + 3² = 153 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 3ĵ. At t = 2 s, v_x = 12, v_y = 3, so v² = 12² + 3² = 153 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 3ĵ; t = 2 s पर v² = 12² + 3² = 153 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(40 − 2x) = 0, so the non-zero root is R = 40/2 = 20 m.",
+        "hi": "y = 0 रखने पर x(40 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 40/2 = 20 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(40 − 2x) = 0, so the non-zero root is R = 40/2 = 20 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(40 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 40/2 = 20 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(2) + (3)(5) = 23.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(2) + (3)(5) = 23 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(2) + (3)(5) = 23."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(2) + (3)(5) = 23 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 11×7 = 77 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 11×7 = 77 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 11×7 = 77 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 11×7 = 77 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(25² + 60²) = 65 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(25² + 60²) = 65 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 4²/2 = 8 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 4²/2 = 8 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 4²/2 = 8 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 4²/2 = 8 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 420/4 = 105 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 420/4 = 105 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 420/4 = 105 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 420/4 = 105 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 3ĵ. At t = 4 s, v_x = 40, v_y = 3, so v² = 40² + 3² = 1609 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 3ĵ; t = 4 s पर v² = 40² + 3² = 1609 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 3ĵ. At t = 4 s, v_x = 40, v_y = 3, so v² = 40² + 3² = 1609 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 3ĵ; t = 4 s पर v² = 40² + 3² = 1609 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(50 − 2x) = 0, so the non-zero root is R = 50/2 = 25 m.",
+        "hi": "y = 0 रखने पर x(50 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 50/2 = 25 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(50 − 2x) = 0, so the non-zero root is R = 50/2 = 25 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(50 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 50/2 = 25 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(2) + (3)(3) = 13.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(2) + (3)(3) = 13 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(2) + (3)(3) = 13."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(2) + (3)(3) = 13 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 11×3 = 33 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 11×3 = 33 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 11×3 = 33 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 11×3 = 33 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(25² + 60²) = 65 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(25² + 60²) = 65 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/6 = 24 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/6 = 24 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/6 = 24 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/6 = 24 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 500/4 = 125 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 500/4 = 125 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 500/4 = 125 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 500/4 = 125 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 30²/10 = 90 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 30²/10 = 90 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 30²/10 = 90 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 30²/10 = 90 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 3ĵ. At t = 2 s, v_x = 12, v_y = 3, so v² = 12² + 3² = 153 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 3ĵ; t = 2 s पर v² = 12² + 3² = 153 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 3ĵ. At t = 2 s, v_x = 12, v_y = 3, so v² = 12² + 3² = 153 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 3ĵ; t = 2 s पर v² = 12² + 3² = 153 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(60 − 2x) = 0, so the non-zero root is R = 60/2 = 30 m.",
+        "hi": "y = 0 रखने पर x(60 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 60/2 = 30 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(60 − 2x) = 0, so the non-zero root is R = 60/2 = 30 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(60 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 60/2 = 30 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(2) + (3)(7) = 33.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(2) + (3)(7) = 33 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(2) + (3)(7) = 33."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(2) + (3)(7) = 33 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 11×6 = 66 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 11×6 = 66 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 11×6 = 66 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 11×6 = 66 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(25² + 60²) = 65 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(25² + 60²) = 65 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 8²/4 = 16 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/4 = 16 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 8²/4 = 16 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 8²/4 = 16 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 260/4 = 65 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 260/4 = 65 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 260/4 = 65 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 260/4 = 65 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 40²/10 = 160 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 40²/10 = 160 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 40²/10 = 160 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 40²/10 = 160 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 3ĵ. At t = 4 s, v_x = 40, v_y = 3, so v² = 40² + 3² = 1609 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 3ĵ; t = 4 s पर v² = 40² + 3² = 1609 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 3ĵ. At t = 4 s, v_x = 40, v_y = 3, so v² = 40² + 3² = 1609 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 3ĵ; t = 4 s पर v² = 40² + 3² = 1609 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(24² + 45²) = 51 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(24² + 45²) = 51 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(70 − 2x) = 0, so the non-zero root is R = 70/2 = 35 m.",
+        "hi": "y = 0 रखने पर x(70 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 70/2 = 35 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(70 − 2x) = 0, so the non-zero root is R = 70/2 = 35 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(70 − 2x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 70/2 = 35 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(2) + (3)(5) = 23.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(2) + (3)(5) = 23 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(2) + (3)(5) = 23."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(2) + (3)(5) = 23 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 11×2 = 22 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 11×2 = 22 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 11×2 = 22 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 11×2 = 22 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 5 m, the minimum speed to span horizontal range d = 10 m is v² = gd. By energy conservation, u_min² = gd + 2gh = 10(10 + 10) = 200 m²/s².",
+        "hi": "ऊँचाई h पर क्षैतिज दूरी d पार करने की न्यूनतम चाल v² = gd है। ऊर्जा संरक्षण से u_min² = gd + 2gh = 200 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 5 m, range between walls is d = 10 m, requiring v_h² ≥ gd.",
+          "Use u² = v_h² + 2gh = 200 m²/s²."
+        ],
+        "hi": [
+          "ऊँचाई h पर न्यूनतम चाल v_h² = gd।",
+          "u² = gd + 2gh = 200 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Relative velocity v_AB = (3, −4) m/s, |v_AB| = 5 m/s. Perpendicular from origin to line of relative motion gives d_min = 10·3/|v_AB| = 6 m.",
+        "hi": "आपेक्षिक वेग (3, −4) m/s का परिमाण 5 m/s है। आपेक्षिक पथ पर लंबवत दूरी d_min = 10×3/5 = 6 m।"
+      },
+      "steps": {
+        "en": [
+          "Relative position r(t) = (3t, 10 − 4t).",
+          "Minimize |r(t)|² to obtain d_min = 6 m."
+        ],
+        "hi": [
+          "आपेक्षिक स्थिति r(t) = (3t, 10 − 4t) लिखें।",
+          "|r(t)| का न्यूनतम मान 6 m निकालें।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(50)(0.5)/10 = 5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(25² + 60²) = 65 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(25² + 60²) = 65 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(25² + 60²) = 65 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 4²/2 = 8 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 4²/2 = 8 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 4²/2 = 8 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 4²/2 = 8 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 40²/10 = 160 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 40²/10 = 160 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 40²/10 = 160 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 40²/10 = 160 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(123 − 3x) = 0, so the non-zero root is R = 123/3 = 41 m.",
+        "hi": "y = 0 रखने पर x(123 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 123/3 = 41 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(123 − 3x) = 0, so the non-zero root is R = 123/3 = 41 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(123 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 123/3 = 41 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(3) + (4)(3) = 18.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(3) + (4)(3) = 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(3) + (4)(3) = 18."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(3) + (4)(3) = 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 50²/10 = 250 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 50²/10 = 250 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 50²/10 = 250 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 50²/10 = 250 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(138 − 3x) = 0, so the non-zero root is R = 138/3 = 46 m.",
+        "hi": "y = 0 रखने पर x(138 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 138/3 = 46 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(138 − 3x) = 0, so the non-zero root is R = 138/3 = 46 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(138 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 138/3 = 46 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(3) + (4)(7) = 46.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(3) + (4)(7) = 46 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(3) + (4)(7) = 46."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(3) + (4)(7) = 46 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 12×8 = 96 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 12×8 = 96 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(640/10) = 8 s; range R = u·t = 12×8 = 96 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 8 s; क्षैतिज परास R = 12×8 = 96 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 12²/4 = 36 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 12²/4 = 36 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 520/4 = 130 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 520/4 = 130 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 520/4 = 130 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 520/4 = 130 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 60²/10 = 360 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 60²/10 = 360 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 60²/10 = 360 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 60²/10 = 360 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = 0 gives x(153 − 3x) = 0, so the non-zero root is R = 153/3 = 51 m.",
+        "hi": "y = 0 रखने पर x(153 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 153/3 = 51 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(153 − 3x) = 0, so the non-zero root is R = 153/3 = 51 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(153 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 153/3 = 51 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(3) + (4)(5) = 32.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(3) + (4)(5) = 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(3) + (4)(5) = 32."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(3) + (4)(5) = 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 12×4 = 48 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 12×4 = 48 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(160/10) = 4 s; range R = u·t = 12×4 = 48 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 4 s; क्षैतिज परास R = 12×4 = 48 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(30² + 72²) = 78 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(30² + 72²) = 78 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(30² + 72²) = 78 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(30² + 72²) = 78 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 280/4 = 70 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 280/4 = 70 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 280/4 = 70 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 280/4 = 70 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 70²/10 = 490 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 70²/10 = 490 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 70²/10 = 490 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 70²/10 = 490 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 4ĵ. At t = 4 s, v_x = 40, v_y = 4, so v² = 40² + 4² = 1616 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 4ĵ; t = 4 s पर v² = 40² + 4² = 1616 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(168 − 3x) = 0, so the non-zero root is R = 168/3 = 56 m.",
+        "hi": "y = 0 रखने पर x(168 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 168/3 = 56 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(168 − 3x) = 0, so the non-zero root is R = 168/3 = 56 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(168 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 168/3 = 56 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using component dot product, A · B = (2)(3) + (4)(3) = 18.",
+        "hi": "घटक अदिश गुणनफल से A · B = (2)(3) + (4)(3) = 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (2)(3) + (4)(3) = 18."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (2)(3) + (4)(3) = 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 12×7 = 84 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 12×7 = 84 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(490/10) = 7 s; range R = u·t = 12×7 = 84 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 7 s; क्षैतिज परास R = 12×7 = 84 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(52)(0.5)/10 = 26/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 26/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(30² + 72²) = 78 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(30² + 72²) = 78 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(30² + 72²) = 78 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(30² + 72²) = 78 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 18²/6 = 54 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 18²/6 = 54 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 360/4 = 90 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 360/4 = 90 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 80²/10 = 640 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 80²/10 = 640 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 4ĵ. At t = 2 s, v_x = 12, v_y = 4, so v² = 12² + 4² = 160 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 4ĵ; t = 2 s पर v² = 12² + 4² = 160 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(8² + 15²) = 17 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(8² + 15²) = 17 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = 0 gives x(48 − 3x) = 0, so the non-zero root is R = 48/3 = 16 m.",
+        "hi": "y = 0 रखने पर x(48 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 48/3 = 16 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(48 − 3x) = 0, so the non-zero root is R = 48/3 = 16 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(48 − 3x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 48/3 = 16 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(3) + (4)(7) = 46.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(3) + (4)(7) = 46 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(3) + (4)(7) = 46."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(3) + (4)(7) = 46 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 12×3 = 36 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 12×3 = 36 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(90/10) = 3 s; range R = u·t = 12×3 = 36 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 3 s; क्षैतिज परास R = 12×3 = 36 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(35² + 84²) = 91 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(35² + 84²) = 91 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 460/4 = 115 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 460/4 = 115 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 95²/10 = 1805/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 95²/10 = 1805/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 95²/10 = 1805/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 95²/10 = 1805/2 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(88 − 4x) = 0, so the non-zero root is R = 88/4 = 22 m.",
+        "hi": "y = 0 रखने पर x(88 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 88/4 = 22 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(88 − 4x) = 0, so the non-zero root is R = 88/4 = 22 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(88 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 88/4 = 22 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using component dot product, A · B = (4)(4) + (5)(5) = 41.",
+        "hi": "घटक अदिश गुणनफल से A · B = (4)(4) + (5)(5) = 41 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (4)(4) + (5)(5) = 41."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (4)(4) + (5)(5) = 41 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 13×6 = 78 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 13×6 = 78 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(360/10) = 6 s; range R = u·t = 13×6 = 78 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 6 s; क्षैतिज परास R = 13×6 = 78 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q282": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(35² + 84²) = 91 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(35² + 84²) = 91 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 540/4 = 135 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 540/4 = 135 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 540/4 = 135 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 540/4 = 135 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s².",
+        "hi": "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (6t)î + 5ĵ. At t = 2 s, v_x = 12, v_y = 5, so v² = 12² + 5² = 169 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (6t)î + 5ĵ; t = 2 s पर v² = 12² + 5² = 169 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = 0 gives x(108 − 4x) = 0, so the non-zero root is R = 108/4 = 27 m.",
+        "hi": "y = 0 रखने पर x(108 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 108/4 = 27 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(108 − 4x) = 0, so the non-zero root is R = 108/4 = 27 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(108 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 108/4 = 27 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 13×2 = 26 m.",
+        "hi": "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 13×2 = 26 m।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight t = √(2h/g) = √(40/10) = 2 s; range R = u·t = 13×2 = 26 m."
+        ],
+        "hi": [
+          "उड्डयन काल t = √(2h/g) = 2 s; क्षैतिज परास R = 13×2 = 26 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(35² + 84²) = 91 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(35² + 84²) = 91 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 24²/6 = 96 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/6 = 96 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 24²/6 = 96 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 24²/6 = 96 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 300/4 = 75 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 300/4 = 75 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 300/4 = 75 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 300/4 = 75 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s².",
+        "hi": "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dr/dt = (10t)î + 5ĵ. At t = 4 s, v_x = 40, v_y = 5, so v² = 40² + 5² = 1625 m²/s²."
+        ],
+        "hi": [
+          "v(t) = dr/dt = (10t)î + 5ĵ; t = 4 s पर v² = 40² + 5² = 1625 m²/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s².",
+        "hi": "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Since a_t ⊥ a_c, net acceleration a = √(16² + 30²) = 34 m/s²."
+        ],
+        "hi": [
+          "चूँकि a_t ⊥ a_c, कुल त्वरण a = √(16² + 30²) = 34 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = 0 gives x(128 − 4x) = 0, so the non-zero root is R = 128/4 = 32 m.",
+        "hi": "y = 0 रखने पर x(128 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 128/4 = 32 m।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = 0 gives x(128 − 4x) = 0, so the non-zero root is R = 128/4 = 32 m."
+        ],
+        "hi": [
+          "y = 0 रखने पर x(128 − 4x) = 0 प्राप्त होता है, अतः क्षैतिज परास R = 128/4 = 32 m।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using component dot product, A · B = (6)(4) + (5)(7) = 59.",
+        "hi": "घटक अदिश गुणनफल से A · B = (6)(4) + (5)(7) = 59 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using component dot product, A · B = (6)(4) + (5)(7) = 59."
+        ],
+        "hi": [
+          "घटक अदिश गुणनफल से A · B = (6)(4) + (5)(7) = 59 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s.",
+        "hi": "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time of flight T = 2u sin 30° / g = 2(54)(0.5)/10 = 27/5 s."
+        ],
+        "hi": [
+          "उड्डयन काल T = 2u sin 30° / g = 27/5 s प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular vectors, |R| = √(35² + 84²) = 91 N.",
+        "hi": "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular vectors, |R| = √(35² + 84²) = 91 N."
+        ],
+        "hi": [
+          "लंबवत सदिशों के लिए |R| = √(35² + 84²) = 91 N।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s².",
+        "hi": "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Centripetal acceleration a_c = v²/r = 16²/4 = 64 m/s²."
+        ],
+        "hi": [
+          "अभिकेंद्रीय त्वरण a_c = v²/r = 16²/4 = 64 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 380/4 = 95 s.",
+        "hi": "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 380/4 = 95 s।"
+      },
+      "steps": {
+        "en": [
+          "Minimum crossing time occurs when swimming perpendicular to banks: t_min = d/v_s = 380/4 = 95 s."
+        ],
+        "hi": [
+          "न्यूनतम समय के लिए किनारे के लंबवत तैरना होता है: t_min = 380/4 = 95 s।"
+        ]
+      }
+    },
+    "physics-motion-in-a-plane_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum range occurs at θ = 45°: R_max = u²/g = 35²/10 = 245/2 m.",
+        "hi": "अधिकतम परास 45° पर होता है: R_max = u²/g = 35²/10 = 245/2 m।"
+      },
+      "steps": {
+        "en": [
+          "Maximum range occurs at θ = 45°: R_max = u²/g = 35²/10 = 245/2 m."
+        ],
+        "hi": [
+          "अधिकतम परास 45° पर होता है: R_max = u²/g = 35²/10 = 245/2 m।"
+        ]
+      }
+    }
+  }
+};

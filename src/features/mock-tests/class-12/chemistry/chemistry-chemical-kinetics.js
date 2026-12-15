@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-chemical-kinetics"]={"questions": [{"id": "chemistry-chemical-kinetics_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-chemical-kinetics_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.78 and pK_a2 = 10.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.78 व pK_a2 = 10.08 है। विलयन का pH होगा:"}, "options": [{"en": "6.93", "hi": "6.93"}, {"en": "5.73", "hi": "5.73"}, {"en": "10.08", "hi": "10.08"}, {"en": "3.78", "hi": "3.78"}]}, {"id": "chemistry-chemical-kinetics_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 396 K to 728 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 396 K से 728 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.006", "hi": "1.006"}, {"en": "2.012", "hi": "2.012"}, {"en": "3.512", "hi": "3.512"}, {"en": "1.099", "hi": "1.099"}]}, {"id": "chemistry-chemical-kinetics_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.1", "hi": "26.1"}, {"en": "13.1", "hi": "13.1"}, {"en": "52.2", "hi": "52.2"}, {"en": "30.6", "hi": "30.6"}]}, {"id": "chemistry-chemical-kinetics_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.77", "hi": "1.77"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.17", "hi": "2.17"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "chemistry-chemical-kinetics_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 210 mL of 2.33 M HCl with 361 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 210 mL, 2.33 M HCl को 361 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.675 M", "hi": "1.675 M"}, {"en": "1.752 M", "hi": "1.752 M"}, {"en": "0.901 M", "hi": "0.901 M"}, {"en": "1.502 M", "hi": "1.502 M"}]}, {"id": "chemistry-chemical-kinetics_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}]}, {"id": "chemistry-chemical-kinetics_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.37 and pK_a2 = 11.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.37 व pK_a2 = 11.49 है। विलयन का pH होगा:"}, "options": [{"en": "11.49", "hi": "11.49"}, {"en": "8.93", "hi": "8.93"}, {"en": "6.37", "hi": "6.37"}, {"en": "7.73", "hi": "7.73"}]}, {"id": "chemistry-chemical-kinetics_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 304 K to 792 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 304 K से 792 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "15.029", "hi": "15.029"}, {"en": "13.529", "hi": "13.529"}, {"en": "6.764", "hi": "6.764"}, {"en": "7.784", "hi": "7.784"}]}, {"id": "chemistry-chemical-kinetics_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.38 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.38 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.7", "hi": "9.7"}, {"en": "23.8", "hi": "23.8"}, {"en": "38.6", "hi": "38.6"}, {"en": "19.3", "hi": "19.3"}]}, {"id": "chemistry-chemical-kinetics_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "2.28", "hi": "2.28"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.68", "hi": "2.68"}]}, {"id": "chemistry-chemical-kinetics_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 372 mL of 1.72 M HCl with 333 mL of 0.81 M HCl yields final molarity:", "hi": "[JEE Main] 372 mL, 1.72 M HCl को 333 mL, 0.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.29 M", "hi": "1.29 M"}, {"en": "0.774 M", "hi": "0.774 M"}, {"en": "1.54 M", "hi": "1.54 M"}, {"en": "1.265 M", "hi": "1.265 M"}]}, {"id": "chemistry-chemical-kinetics_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.9 and pK_a2 = 10.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.9 व pK_a2 = 10.14 है। विलयन का pH होगा:"}, "options": [{"en": "8.02", "hi": "8.02"}, {"en": "10.14", "hi": "10.14"}, {"en": "6.82", "hi": "6.82"}, {"en": "5.9", "hi": "5.9"}]}, {"id": "chemistry-chemical-kinetics_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 328 K to 507 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 328 K से 507 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.693", "hi": "2.693"}, {"en": "1.347", "hi": "1.347"}, {"en": "4.193", "hi": "4.193"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-chemical-kinetics_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "47.8", "hi": "47.8"}, {"en": "23.9", "hi": "23.9"}, {"en": "95.6", "hi": "95.6"}, {"en": "52.3", "hi": "52.3"}]}, {"id": "chemistry-chemical-kinetics_Q016", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.21", "hi": "3.21"}, {"en": "1.87", "hi": "1.87"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "chemistry-chemical-kinetics_Q017", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 374 mL of 0.83 M HCl with 303 mL of 1.45 M HCl yields final molarity:", "hi": "[JEE Main] 374 mL, 0.83 M HCl को 303 mL, 1.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.14 M", "hi": "1.14 M"}, {"en": "1.357 M", "hi": "1.357 M"}, {"en": "0.664 M", "hi": "0.664 M"}, {"en": "1.107 M", "hi": "1.107 M"}]}, {"id": "chemistry-chemical-kinetics_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.59 and pK_a2 = 8.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.59 व pK_a2 = 8.88 है। विलयन का pH होगा:"}, "options": [{"en": "6.74", "hi": "6.74"}, {"en": "5.54", "hi": "5.54"}, {"en": "8.88", "hi": "8.88"}, {"en": "4.59", "hi": "4.59"}]}, {"id": "chemistry-chemical-kinetics_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 434 K to 580 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 434 K से 580 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.601", "hi": "4.601"}, {"en": "6.592", "hi": "6.592"}, {"en": "10.702", "hi": "10.702"}, {"en": "9.202", "hi": "9.202"}]}, {"id": "chemistry-chemical-kinetics_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "24.8", "hi": "24.8"}, {"en": "12.4", "hi": "12.4"}, {"en": "16.9", "hi": "16.9"}]}, {"id": "chemistry-chemical-kinetics_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 57% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 57% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.14", "hi": "2.14"}, {"en": "1.17", "hi": "1.17"}, {"en": "1.57", "hi": "1.57"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 441 mL of 0.11 M HCl with 120 mL of 0.24 M HCl yields final molarity:", "hi": "[JEE Main] 441 mL, 0.11 M HCl को 120 mL, 0.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.083 M", "hi": "0.083 M"}, {"en": "0.138 M", "hi": "0.138 M"}, {"en": "0.388 M", "hi": "0.388 M"}, {"en": "0.175 M", "hi": "0.175 M"}]}, {"id": "chemistry-chemical-kinetics_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-chemical-kinetics_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.55 and pK_a2 = 11.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.55 व pK_a2 = 11.48 है। विलयन का pH होगा:"}, "options": [{"en": "7.02", "hi": "7.02"}, {"en": "11.48", "hi": "11.48"}, {"en": "5.82", "hi": "5.82"}, {"en": "2.55", "hi": "2.55"}]}, {"id": "chemistry-chemical-kinetics_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 265 K to 683 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 265 K से 683 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.931", "hi": "6.931"}, {"en": "14.032", "hi": "14.032"}, {"en": "7.016", "hi": "7.016"}, {"en": "15.532", "hi": "15.532"}]}, {"id": "chemistry-chemical-kinetics_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.74 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.74 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "12.5", "hi": "12.5"}, {"en": "25.0", "hi": "25.0"}, {"en": "6.2", "hi": "6.2"}]}, {"id": "chemistry-chemical-kinetics_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.73", "hi": "2.73"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.71", "hi": "1.71"}, {"en": "3.13", "hi": "3.13"}]}, {"id": "chemistry-chemical-kinetics_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 186 mL of 2.21 M HCl with 285 mL of 1.67 M HCl yields final molarity:", "hi": "[JEE Main] 186 mL, 2.21 M HCl को 285 mL, 1.67 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.13 M", "hi": "1.13 M"}, {"en": "1.883 M", "hi": "1.883 M"}, {"en": "2.133 M", "hi": "2.133 M"}, {"en": "1.94 M", "hi": "1.94 M"}]}, {"id": "chemistry-chemical-kinetics_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.76 and pK_a2 = 10.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.76 व pK_a2 = 10.09 है। विलयन का pH होगा:"}, "options": [{"en": "6.76", "hi": "6.76"}, {"en": "10.09", "hi": "10.09"}, {"en": "7.23", "hi": "7.23"}, {"en": "8.43", "hi": "8.43"}]}, {"id": "chemistry-chemical-kinetics_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 405 K to 837 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 405 K से 837 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.094", "hi": "1.094"}, {"en": "2.188", "hi": "2.188"}, {"en": "3.688", "hi": "3.688"}, {"en": "1.099", "hi": "1.099"}]}, {"id": "chemistry-chemical-kinetics_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.8", "hi": "11.8"}, {"en": "23.7", "hi": "23.7"}, {"en": "28.2", "hi": "28.2"}, {"en": "47.4", "hi": "47.4"}]}, {"id": "chemistry-chemical-kinetics_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.8", "hi": "2.8"}, {"en": "1.6", "hi": "1.6"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.4", "hi": "2.4"}]}, {"id": "chemistry-chemical-kinetics_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 299 mL of 1.6 M HCl with 93 mL of 0.32 M HCl yields final molarity:", "hi": "[JEE Main] 299 mL, 1.6 M HCl को 93 mL, 0.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.546 M", "hi": "1.546 M"}, {"en": "0.96 M", "hi": "0.96 M"}, {"en": "0.778 M", "hi": "0.778 M"}, {"en": "1.296 M", "hi": "1.296 M"}]}, {"id": "chemistry-chemical-kinetics_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-chemical-kinetics_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.99 and pK_a2 = 11.44. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.99 व pK_a2 = 11.44 है। विलयन का pH होगा:"}, "options": [{"en": "2.99", "hi": "2.99"}, {"en": "11.44", "hi": "11.44"}, {"en": "6.01", "hi": "6.01"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "chemistry-chemical-kinetics_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 318 K to 521 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 318 K से 521 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "10.007", "hi": "10.007"}, {"en": "5.545", "hi": "5.545"}, {"en": "4.253", "hi": "4.253"}, {"en": "8.507", "hi": "8.507"}]}, {"id": "chemistry-chemical-kinetics_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.3", "hi": "5.3"}, {"en": "10.6", "hi": "10.6"}, {"en": "2.6", "hi": "2.6"}, {"en": "9.8", "hi": "9.8"}]}, {"id": "chemistry-chemical-kinetics_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 156 mL of 0.92 M HCl with 78 mL of 1.97 M HCl yields final molarity:", "hi": "[JEE Main] 156 mL, 0.92 M HCl को 78 mL, 1.97 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.762 M", "hi": "0.762 M"}, {"en": "1.27 M", "hi": "1.27 M"}, {"en": "1.52 M", "hi": "1.52 M"}, {"en": "1.445 M", "hi": "1.445 M"}]}, {"id": "chemistry-chemical-kinetics_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}]}, {"id": "chemistry-chemical-kinetics_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.47 and pK_a2 = 10.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.47 व pK_a2 = 10.23 है। विलयन का pH होगा:"}, "options": [{"en": "10.23", "hi": "10.23"}, {"en": "6.65", "hi": "6.65"}, {"en": "5.47", "hi": "5.47"}, {"en": "7.85", "hi": "7.85"}]}, {"id": "chemistry-chemical-kinetics_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 364 K to 763 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 364 K से 763 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "3.189", "hi": "3.189"}, {"en": "6.379", "hi": "6.379"}, {"en": "7.879", "hi": "7.879"}]}, {"id": "chemistry-chemical-kinetics_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.0", "hi": "57.0"}, {"en": "33.0", "hi": "33.0"}, {"en": "28.5", "hi": "28.5"}, {"en": "14.2", "hi": "14.2"}]}, {"id": "chemistry-chemical-kinetics_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.63", "hi": "1.63"}, {"en": "1.23", "hi": "1.23"}, {"en": "1.21", "hi": "1.21"}]}, {"id": "chemistry-chemical-kinetics_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 337 mL of 0.82 M HCl with 365 mL of 0.96 M HCl yields final molarity:", "hi": "[JEE Main] 337 mL, 0.82 M HCl को 365 mL, 0.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.536 M", "hi": "0.536 M"}, {"en": "0.89 M", "hi": "0.89 M"}, {"en": "1.143 M", "hi": "1.143 M"}, {"en": "0.893 M", "hi": "0.893 M"}]}, {"id": "chemistry-chemical-kinetics_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.73 and pK_a2 = 10.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.73 व pK_a2 = 10.98 है। विलयन का pH होगा:"}, "options": [{"en": "10.98", "hi": "10.98"}, {"en": "2.73", "hi": "2.73"}, {"en": "6.86", "hi": "6.86"}, {"en": "5.66", "hi": "5.66"}]}, {"id": "chemistry-chemical-kinetics_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 378 K to 874 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 378 K से 874 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "11.252", "hi": "11.252"}, {"en": "9.752", "hi": "9.752"}, {"en": "4.876", "hi": "4.876"}, {"en": "3.466", "hi": "3.466"}]}, {"id": "chemistry-chemical-kinetics_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.01 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.01 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.7", "hi": "25.7"}, {"en": "51.4", "hi": "51.4"}, {"en": "55.9", "hi": "55.9"}, {"en": "102.8", "hi": "102.8"}]}, {"id": "chemistry-chemical-kinetics_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.7", "hi": "1.7"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-chemical-kinetics_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 433 mL of 1.8 M HCl with 347 mL of 1.05 M HCl yields final molarity:", "hi": "[JEE Main] 433 mL, 1.8 M HCl को 347 mL, 1.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.88 M", "hi": "0.88 M"}, {"en": "1.425 M", "hi": "1.425 M"}, {"en": "1.466 M", "hi": "1.466 M"}, {"en": "1.716 M", "hi": "1.716 M"}]}, {"id": "chemistry-chemical-kinetics_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.01 and pK_a2 = 8.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.01 व pK_a2 = 8.72 है। विलयन का pH होगा:"}, "options": [{"en": "7.37", "hi": "7.37"}, {"en": "6.01", "hi": "6.01"}, {"en": "8.72", "hi": "8.72"}, {"en": "6.17", "hi": "6.17"}]}, {"id": "chemistry-chemical-kinetics_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 257 K to 715 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 257 K से 715 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.633", "hi": "2.633"}, {"en": "1.317", "hi": "1.317"}, {"en": "4.133", "hi": "4.133"}, {"en": "1.099", "hi": "1.099"}]}, {"id": "chemistry-chemical-kinetics_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.72 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.72 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "175.0", "hi": "175.0"}, {"en": "87.5", "hi": "87.5"}, {"en": "92.0", "hi": "92.0"}, {"en": "43.8", "hi": "43.8"}]}, {"id": "chemistry-chemical-kinetics_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.53", "hi": "1.53"}, {"en": "2.06", "hi": "2.06"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.13", "hi": "1.13"}]}, {"id": "chemistry-chemical-kinetics_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 96 mL of 2.45 M HCl with 233 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 96 mL, 2.45 M HCl को 233 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.16 M", "hi": "2.16 M"}, {"en": "2.289 M", "hi": "2.289 M"}, {"en": "2.039 M", "hi": "2.039 M"}, {"en": "1.223 M", "hi": "1.223 M"}]}, {"id": "chemistry-chemical-kinetics_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.18 and pK_a2 = 11.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.18 व pK_a2 = 11.88 है। विलयन का pH होगा:"}, "options": [{"en": "8.03", "hi": "8.03"}, {"en": "11.88", "hi": "11.88"}, {"en": "4.18", "hi": "4.18"}, {"en": "6.83", "hi": "6.83"}]}, {"id": "chemistry-chemical-kinetics_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 430 K to 556 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 430 K से 556 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.394", "hi": "4.394"}, {"en": "5.936", "hi": "5.936"}, {"en": "7.436", "hi": "7.436"}, {"en": "2.968", "hi": "2.968"}]}, {"id": "chemistry-chemical-kinetics_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.2 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.2 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.0", "hi": "61.0"}, {"en": "30.5", "hi": "30.5"}, {"en": "65.5", "hi": "65.5"}, {"en": "122.0", "hi": "122.0"}]}, {"id": "chemistry-chemical-kinetics_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.68", "hi": "1.68"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.64", "hi": "2.64"}, {"en": "3.04", "hi": "3.04"}]}, {"id": "chemistry-chemical-kinetics_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 76 mL of 2.24 M HCl with 474 mL of 1.72 M HCl yields final molarity:", "hi": "[JEE Main] 76 mL, 2.24 M HCl को 474 mL, 1.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.98 M", "hi": "1.98 M"}, {"en": "1.075 M", "hi": "1.075 M"}, {"en": "2.042 M", "hi": "2.042 M"}, {"en": "1.792 M", "hi": "1.792 M"}]}, {"id": "chemistry-chemical-kinetics_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-chemical-kinetics_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.69 and pK_a2 = 9.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.69 व pK_a2 = 9.06 है। विलयन का pH होगा:"}, "options": [{"en": "4.69", "hi": "4.69"}, {"en": "6.88", "hi": "6.88"}, {"en": "9.06", "hi": "9.06"}, {"en": "5.68", "hi": "5.68"}]}, {"id": "chemistry-chemical-kinetics_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 266 K to 862 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 266 K से 862 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.419", "hi": "7.419"}, {"en": "3.892", "hi": "3.892"}, {"en": "3.709", "hi": "3.709"}, {"en": "8.919", "hi": "8.919"}]}, {"id": "chemistry-chemical-kinetics_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.9 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.9 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.2", "hi": "15.2"}, {"en": "61.0", "hi": "61.0"}, {"en": "35.0", "hi": "35.0"}, {"en": "30.5", "hi": "30.5"}]}, {"id": "chemistry-chemical-kinetics_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.42", "hi": "1.42"}, {"en": "1.82", "hi": "1.82"}]}, {"id": "chemistry-chemical-kinetics_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 230 mL of 0.68 M HCl with 444 mL of 1.77 M HCl yields final molarity:", "hi": "[JEE Main] 230 mL, 0.68 M HCl को 444 mL, 1.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.839 M", "hi": "0.839 M"}, {"en": "1.225 M", "hi": "1.225 M"}, {"en": "1.648 M", "hi": "1.648 M"}, {"en": "1.398 M", "hi": "1.398 M"}]}, {"id": "chemistry-chemical-kinetics_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-chemical-kinetics_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.71 and pK_a2 = 12.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.71 व pK_a2 = 12.22 है। विलयन का pH होगा:"}, "options": [{"en": "12.22", "hi": "12.22"}, {"en": "8.26", "hi": "8.26"}, {"en": "9.46", "hi": "9.46"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "chemistry-chemical-kinetics_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 261 K to 843 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 261 K से 843 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.05", "hi": "5.05"}, {"en": "1.775", "hi": "1.775"}, {"en": "3.55", "hi": "3.55"}, {"en": "1.792", "hi": "1.792"}]}, {"id": "chemistry-chemical-kinetics_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.58 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.58 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.6", "hi": "53.6"}, {"en": "107.2", "hi": "107.2"}, {"en": "58.1", "hi": "58.1"}, {"en": "26.8", "hi": "26.8"}]}, {"id": "chemistry-chemical-kinetics_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.84", "hi": "2.84"}, {"en": "1.92", "hi": "1.92"}, {"en": "1.52", "hi": "1.52"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 160 mL of 0.94 M HCl with 296 mL of 1.42 M HCl yields final molarity:", "hi": "[JEE Main] 160 mL, 0.94 M HCl को 296 mL, 1.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.751 M", "hi": "0.751 M"}, {"en": "1.502 M", "hi": "1.502 M"}, {"en": "1.18 M", "hi": "1.18 M"}, {"en": "1.252 M", "hi": "1.252 M"}]}, {"id": "chemistry-chemical-kinetics_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.4 and pK_a2 = 8.81. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.4 व pK_a2 = 8.81 है। विलयन का pH होगा:"}, "options": [{"en": "5.41", "hi": "5.41"}, {"en": "6.61", "hi": "6.61"}, {"en": "8.81", "hi": "8.81"}, {"en": "4.4", "hi": "4.4"}]}, {"id": "chemistry-chemical-kinetics_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 376 K to 600 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 376 K से 600 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.657", "hi": "9.657"}, {"en": "6.931", "hi": "6.931"}, {"en": "15.363", "hi": "15.363"}, {"en": "13.863", "hi": "13.863"}]}, {"id": "chemistry-chemical-kinetics_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.5", "hi": "14.5"}, {"en": "10.0", "hi": "10.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "chemistry-chemical-kinetics_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.49", "hi": "1.49"}, {"en": "1.98", "hi": "1.98"}, {"en": "1.58", "hi": "1.58"}]}, {"id": "chemistry-chemical-kinetics_Q079", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 156 mL of 0.35 M HCl with 410 mL of 0.73 M HCl yields final molarity:", "hi": "[JEE Main] 156 mL, 0.35 M HCl को 410 mL, 0.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.625 M", "hi": "0.625 M"}, {"en": "0.875 M", "hi": "0.875 M"}, {"en": "0.54 M", "hi": "0.54 M"}, {"en": "0.375 M", "hi": "0.375 M"}]}, {"id": "chemistry-chemical-kinetics_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.62 and pK_a2 = 10.95. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.62 व pK_a2 = 10.95 है। विलयन का pH होगा:"}, "options": [{"en": "4.62", "hi": "4.62"}, {"en": "10.95", "hi": "10.95"}, {"en": "6.59", "hi": "6.59"}, {"en": "7.79", "hi": "7.79"}]}, {"id": "chemistry-chemical-kinetics_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 379 K to 558 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 379 K से 558 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.99", "hi": "3.99"}, {"en": "9.479", "hi": "9.479"}, {"en": "6.238", "hi": "6.238"}, {"en": "7.979", "hi": "7.979"}]}, {"id": "chemistry-chemical-kinetics_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.5", "hi": "33.5"}, {"en": "14.5", "hi": "14.5"}, {"en": "29.0", "hi": "29.0"}, {"en": "58.0", "hi": "58.0"}]}, {"id": "chemistry-chemical-kinetics_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.99", "hi": "0.99"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.78", "hi": "1.78"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "chemistry-chemical-kinetics_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 296 mL of 1.67 M HCl with 225 mL of 1.7 M HCl yields final molarity:", "hi": "[JEE Main] 296 mL, 1.67 M HCl को 225 mL, 1.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.685 M", "hi": "1.685 M"}, {"en": "1.933 M", "hi": "1.933 M"}, {"en": "1.01 M", "hi": "1.01 M"}, {"en": "1.683 M", "hi": "1.683 M"}]}, {"id": "chemistry-chemical-kinetics_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}]}, {"id": "chemistry-chemical-kinetics_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.51 and pK_a2 = 12.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.51 व pK_a2 = 12.41 है। विलयन का pH होगा:"}, "options": [{"en": "5.51", "hi": "5.51"}, {"en": "8.96", "hi": "8.96"}, {"en": "7.76", "hi": "7.76"}, {"en": "12.41", "hi": "12.41"}]}, {"id": "chemistry-chemical-kinetics_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 316 K to 835 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 316 K से 835 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "12.781", "hi": "12.781"}, {"en": "6.391", "hi": "6.391"}, {"en": "14.281", "hi": "14.281"}, {"en": "5.493", "hi": "5.493"}]}, {"id": "chemistry-chemical-kinetics_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "31.5", "hi": "31.5"}, {"en": "63.0", "hi": "63.0"}, {"en": "15.8", "hi": "15.8"}]}, {"id": "chemistry-chemical-kinetics_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.94", "hi": "0.94"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.68", "hi": "1.68"}]}, {"id": "chemistry-chemical-kinetics_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 85 mL of 1.75 M HCl with 248 mL of 0.88 M HCl yields final molarity:", "hi": "[JEE Main] 85 mL, 1.75 M HCl को 248 mL, 0.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.661 M", "hi": "0.661 M"}, {"en": "1.102 M", "hi": "1.102 M"}, {"en": "1.315 M", "hi": "1.315 M"}, {"en": "1.352 M", "hi": "1.352 M"}]}, {"id": "chemistry-chemical-kinetics_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.19 and pK_a2 = 10.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.19 व pK_a2 = 10.7 है। विलयन का pH होगा:"}, "options": [{"en": "7.45", "hi": "7.45"}, {"en": "4.19", "hi": "4.19"}, {"en": "6.25", "hi": "6.25"}, {"en": "10.7", "hi": "10.7"}]}, {"id": "chemistry-chemical-kinetics_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 304 K to 767 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 304 K से 767 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.497", "hi": "4.497"}, {"en": "10.493", "hi": "10.493"}, {"en": "4.828", "hi": "4.828"}, {"en": "8.993", "hi": "8.993"}]}, {"id": "chemistry-chemical-kinetics_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.34 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.34 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "90.8", "hi": "90.8"}, {"en": "22.7", "hi": "22.7"}, {"en": "45.4", "hi": "45.4"}, {"en": "49.9", "hi": "49.9"}]}, {"id": "chemistry-chemical-kinetics_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.46", "hi": "2.46"}, {"en": "1.62", "hi": "1.62"}, {"en": "2.86", "hi": "2.86"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-chemical-kinetics_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 368 mL of 0.75 M HCl with 169 mL of 1.98 M HCl yields final molarity:", "hi": "[JEE Main] 368 mL, 0.75 M HCl को 169 mL, 1.98 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.365 M", "hi": "1.365 M"}, {"en": "0.682 M", "hi": "0.682 M"}, {"en": "1.137 M", "hi": "1.137 M"}, {"en": "1.387 M", "hi": "1.387 M"}]}, {"id": "chemistry-chemical-kinetics_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.07 and pK_a2 = 11.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.07 व pK_a2 = 11.29 है। विलयन का pH होगा:"}, "options": [{"en": "5.07", "hi": "5.07"}, {"en": "8.18", "hi": "8.18"}, {"en": "11.29", "hi": "11.29"}, {"en": "6.98", "hi": "6.98"}]}, {"id": "chemistry-chemical-kinetics_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 364 K to 720 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 364 K से 720 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.784", "hi": "7.784"}, {"en": "13.376", "hi": "13.376"}, {"en": "11.876", "hi": "11.876"}, {"en": "5.938", "hi": "5.938"}]}, {"id": "chemistry-chemical-kinetics_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "66.2", "hi": "66.2"}, {"en": "30.9", "hi": "30.9"}, {"en": "123.4", "hi": "123.4"}, {"en": "61.7", "hi": "61.7"}]}, {"id": "chemistry-chemical-kinetics_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.37", "hi": "2.37"}, {"en": "1.59", "hi": "1.59"}, {"en": "2.77", "hi": "2.77"}]}, {"id": "chemistry-chemical-kinetics_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 293 mL of 1.21 M HCl with 156 mL of 1.63 M HCl yields final molarity:", "hi": "[JEE Main] 293 mL, 1.21 M HCl को 156 mL, 1.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.814 M", "hi": "0.814 M"}, {"en": "1.606 M", "hi": "1.606 M"}, {"en": "1.356 M", "hi": "1.356 M"}, {"en": "1.42 M", "hi": "1.42 M"}]}, {"id": "chemistry-chemical-kinetics_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.47 and pK_a2 = 11.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.47 व pK_a2 = 11.16 है। विलयन का pH होगा:"}, "options": [{"en": "5.47", "hi": "5.47"}, {"en": "7.11", "hi": "7.11"}, {"en": "8.31", "hi": "8.31"}, {"en": "11.16", "hi": "11.16"}]}, {"id": "chemistry-chemical-kinetics_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 426 K to 556 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 426 K से 556 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.357", "hi": "5.357"}, {"en": "4.159", "hi": "4.159"}, {"en": "2.679", "hi": "2.679"}, {"en": "6.857", "hi": "6.857"}]}, {"id": "chemistry-chemical-kinetics_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.84", "hi": "0.84"}, {"en": "1.48", "hi": "1.48"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.24", "hi": "1.24"}]}, {"id": "chemistry-chemical-kinetics_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 285 mL of 0.72 M HCl with 74 mL of 0.99 M HCl yields final molarity:", "hi": "[JEE Main] 285 mL, 0.72 M HCl को 74 mL, 0.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.855 M", "hi": "0.855 M"}, {"en": "1.026 M", "hi": "1.026 M"}, {"en": "0.466 M", "hi": "0.466 M"}, {"en": "0.776 M", "hi": "0.776 M"}]}, {"id": "chemistry-chemical-kinetics_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.31 and pK_a2 = 8.25. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.31 व pK_a2 = 8.25 है। विलयन का pH होगा:"}, "options": [{"en": "8.25", "hi": "8.25"}, {"en": "6.78", "hi": "6.78"}, {"en": "5.58", "hi": "5.58"}, {"en": "5.31", "hi": "5.31"}]}, {"id": "chemistry-chemical-kinetics_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 422 K to 763 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 422 K से 763 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.948", "hi": "7.948"}, {"en": "3.974", "hi": "3.974"}, {"en": "4.394", "hi": "4.394"}, {"en": "9.448", "hi": "9.448"}]}, {"id": "chemistry-chemical-kinetics_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.01 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.01 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.1", "hi": "17.1"}, {"en": "38.7", "hi": "38.7"}, {"en": "68.4", "hi": "68.4"}, {"en": "34.2", "hi": "34.2"}]}, {"id": "chemistry-chemical-kinetics_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.18", "hi": "1.18"}, {"en": "1.14", "hi": "1.14"}, {"en": "1.54", "hi": "1.54"}]}, {"id": "chemistry-chemical-kinetics_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 246 mL of 1.61 M HCl with 267 mL of 0.39 M HCl yields final molarity:", "hi": "[JEE Main] 246 mL, 1.61 M HCl को 267 mL, 0.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.975 M", "hi": "0.975 M"}, {"en": "1.225 M", "hi": "1.225 M"}, {"en": "0.585 M", "hi": "0.585 M"}, {"en": "1.0 M", "hi": "1.0 M"}]}, {"id": "chemistry-chemical-kinetics_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-chemical-kinetics_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.16 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.16 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "8.63", "hi": "8.63"}, {"en": "6.16", "hi": "6.16"}, {"en": "7.4", "hi": "7.4"}, {"en": "6.2", "hi": "6.2"}]}, {"id": "chemistry-chemical-kinetics_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 393 K to 816 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 393 K से 816 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.911", "hi": "6.911"}, {"en": "3.219", "hi": "3.219"}, {"en": "5.411", "hi": "5.411"}, {"en": "2.705", "hi": "2.705"}]}, {"id": "chemistry-chemical-kinetics_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.04 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.04 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.9", "hi": "52.9"}, {"en": "57.4", "hi": "57.4"}, {"en": "26.4", "hi": "26.4"}, {"en": "105.8", "hi": "105.8"}]}, {"id": "chemistry-chemical-kinetics_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.61", "hi": "1.61"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.82", "hi": "1.82"}, {"en": "2.22", "hi": "2.22"}]}, {"id": "chemistry-chemical-kinetics_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 459 mL of 0.39 M HCl with 468 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 459 mL, 0.39 M HCl को 468 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.335 M", "hi": "0.335 M"}, {"en": "0.334 M", "hi": "0.334 M"}, {"en": "0.2 M", "hi": "0.2 M"}, {"en": "0.584 M", "hi": "0.584 M"}]}, {"id": "chemistry-chemical-kinetics_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-chemical-kinetics_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.64 and pK_a2 = 10.57. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.64 व pK_a2 = 10.57 है। विलयन का pH होगा:"}, "options": [{"en": "5.41", "hi": "5.41"}, {"en": "6.61", "hi": "6.61"}, {"en": "10.57", "hi": "10.57"}, {"en": "2.64", "hi": "2.64"}]}, {"id": "chemistry-chemical-kinetics_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 333 K to 588 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 333 K से 588 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.387", "hi": "7.387"}, {"en": "16.274", "hi": "16.274"}, {"en": "14.774", "hi": "14.774"}, {"en": "9.657", "hi": "9.657"}]}, {"id": "chemistry-chemical-kinetics_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.4", "hi": "43.4"}, {"en": "10.8", "hi": "10.8"}, {"en": "21.7", "hi": "21.7"}, {"en": "26.2", "hi": "26.2"}]}, {"id": "chemistry-chemical-kinetics_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.19", "hi": "2.19"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.53", "hi": "1.53"}, {"en": "2.59", "hi": "2.59"}]}, {"id": "chemistry-chemical-kinetics_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 55 mL of 1.91 M HCl with 165 mL of 1.08 M HCl yields final molarity:", "hi": "[JEE Main] 55 mL, 1.91 M HCl को 165 mL, 1.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.773 M", "hi": "0.773 M"}, {"en": "1.538 M", "hi": "1.538 M"}, {"en": "1.288 M", "hi": "1.288 M"}, {"en": "1.495 M", "hi": "1.495 M"}]}, {"id": "chemistry-chemical-kinetics_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.92 and pK_a2 = 10.21. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.92 व pK_a2 = 10.21 है। विलयन का pH होगा:"}, "options": [{"en": "5.92", "hi": "5.92"}, {"en": "10.21", "hi": "10.21"}, {"en": "6.87", "hi": "6.87"}, {"en": "8.07", "hi": "8.07"}]}, {"id": "chemistry-chemical-kinetics_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 427 K to 769 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 427 K से 769 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.802", "hi": "7.802"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.151", "hi": "3.151"}, {"en": "6.302", "hi": "6.302"}]}, {"id": "chemistry-chemical-kinetics_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "141.4", "hi": "141.4"}, {"en": "70.7", "hi": "70.7"}, {"en": "35.4", "hi": "35.4"}, {"en": "75.2", "hi": "75.2"}]}, {"id": "chemistry-chemical-kinetics_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 256 mL of 1.0 M HCl with 342 mL of 1.73 M HCl yields final molarity:", "hi": "[JEE Main] 256 mL, 1.0 M HCl को 342 mL, 1.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.85 M", "hi": "0.85 M"}, {"en": "1.417 M", "hi": "1.417 M"}, {"en": "1.667 M", "hi": "1.667 M"}, {"en": "1.365 M", "hi": "1.365 M"}]}, {"id": "chemistry-chemical-kinetics_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}]}, {"id": "chemistry-chemical-kinetics_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.4 and pK_a2 = 9.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.4 व pK_a2 = 9.36 है। विलयन का pH होगा:"}, "options": [{"en": "9.36", "hi": "9.36"}, {"en": "7.38", "hi": "7.38"}, {"en": "6.18", "hi": "6.18"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "chemistry-chemical-kinetics_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 410 K to 654 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 410 K से 654 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.173", "hi": "4.173"}, {"en": "5.545", "hi": "5.545"}, {"en": "8.347", "hi": "8.347"}, {"en": "9.847", "hi": "9.847"}]}, {"id": "chemistry-chemical-kinetics_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.4", "hi": "24.4"}, {"en": "12.2", "hi": "12.2"}, {"en": "48.8", "hi": "48.8"}, {"en": "28.9", "hi": "28.9"}]}, {"id": "chemistry-chemical-kinetics_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.1", "hi": "2.1"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-chemical-kinetics_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 146 mL of 0.89 M HCl with 200 mL of 0.57 M HCl yields final molarity:", "hi": "[JEE Main] 146 mL, 0.89 M HCl को 200 mL, 0.57 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.73 M", "hi": "0.73 M"}, {"en": "0.423 M", "hi": "0.423 M"}, {"en": "0.705 M", "hi": "0.705 M"}, {"en": "0.955 M", "hi": "0.955 M"}]}, {"id": "chemistry-chemical-kinetics_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-chemical-kinetics_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.71 and pK_a2 = 11.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.71 व pK_a2 = 11.06 है। विलयन का pH होगा:"}, "options": [{"en": "7.68", "hi": "7.68"}, {"en": "6.71", "hi": "6.71"}, {"en": "11.06", "hi": "11.06"}, {"en": "8.88", "hi": "8.88"}]}, {"id": "chemistry-chemical-kinetics_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 356 K to 879 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 356 K से 879 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.545", "hi": "5.545"}, {"en": "5.484", "hi": "5.484"}, {"en": "10.968", "hi": "10.968"}, {"en": "12.468", "hi": "12.468"}]}, {"id": "chemistry-chemical-kinetics_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.7", "hi": "24.7"}, {"en": "10.1", "hi": "10.1"}, {"en": "20.2", "hi": "20.2"}, {"en": "40.4", "hi": "40.4"}]}, {"id": "chemistry-chemical-kinetics_Q137", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.44", "hi": "2.44"}, {"en": "1.48", "hi": "1.48"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-chemical-kinetics_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 287 mL of 1.49 M HCl with 411 mL of 0.42 M HCl yields final molarity:", "hi": "[JEE Main] 287 mL, 1.49 M HCl को 411 mL, 0.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.11 M", "hi": "1.11 M"}, {"en": "0.86 M", "hi": "0.86 M"}, {"en": "0.955 M", "hi": "0.955 M"}, {"en": "0.516 M", "hi": "0.516 M"}]}, {"id": "chemistry-chemical-kinetics_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.79 and pK_a2 = 12.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.79 व pK_a2 = 12.36 है। विलयन का pH होगा:"}, "options": [{"en": "12.36", "hi": "12.36"}, {"en": "2.79", "hi": "2.79"}, {"en": "6.37", "hi": "6.37"}, {"en": "7.57", "hi": "7.57"}]}, {"id": "chemistry-chemical-kinetics_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 301 K to 639 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 301 K से 639 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "17.932", "hi": "17.932"}, {"en": "16.432", "hi": "16.432"}, {"en": "9.657", "hi": "9.657"}, {"en": "8.216", "hi": "8.216"}]}, {"id": "chemistry-chemical-kinetics_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.8", "hi": "6.8"}, {"en": "13.6", "hi": "13.6"}, {"en": "3.4", "hi": "3.4"}, {"en": "11.3", "hi": "11.3"}]}, {"id": "chemistry-chemical-kinetics_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 72% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 72% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.44", "hi": "2.44"}, {"en": "1.32", "hi": "1.32"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.72", "hi": "1.72"}]}, {"id": "chemistry-chemical-kinetics_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 173 mL of 1.01 M HCl with 102 mL of 0.61 M HCl yields final molarity:", "hi": "[JEE Main] 173 mL, 1.01 M HCl को 102 mL, 0.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.112 M", "hi": "1.112 M"}, {"en": "0.862 M", "hi": "0.862 M"}, {"en": "0.517 M", "hi": "0.517 M"}, {"en": "0.81 M", "hi": "0.81 M"}]}, {"id": "chemistry-chemical-kinetics_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-chemical-kinetics_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.08 and pK_a2 = 9.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.08 व pK_a2 = 9.13 है। विलयन का pH होगा:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "6.08", "hi": "6.08"}, {"en": "7.61", "hi": "7.61"}, {"en": "9.13", "hi": "9.13"}]}, {"id": "chemistry-chemical-kinetics_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 431 K to 717 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 431 K से 717 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.913", "hi": "2.913"}, {"en": "1.456", "hi": "1.456"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.413", "hi": "4.413"}]}, {"id": "chemistry-chemical-kinetics_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "16.7", "hi": "16.7"}, {"en": "24.4", "hi": "24.4"}, {"en": "12.2", "hi": "12.2"}]}, {"id": "chemistry-chemical-kinetics_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.17", "hi": "1.17"}, {"en": "1.19", "hi": "1.19"}, {"en": "1.57", "hi": "1.57"}]}, {"id": "chemistry-chemical-kinetics_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 255 mL of 2.36 M HCl with 413 mL of 0.99 M HCl yields final molarity:", "hi": "[JEE Main] 255 mL, 2.36 M HCl को 413 mL, 0.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.908 M", "hi": "0.908 M"}, {"en": "1.513 M", "hi": "1.513 M"}, {"en": "1.763 M", "hi": "1.763 M"}, {"en": "1.675 M", "hi": "1.675 M"}]}, {"id": "chemistry-chemical-kinetics_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.09 and pK_a2 = 10.75. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.09 व pK_a2 = 10.75 है। विलयन का pH होगा:"}, "options": [{"en": "4.09", "hi": "4.09"}, {"en": "10.75", "hi": "10.75"}, {"en": "7.42", "hi": "7.42"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "chemistry-chemical-kinetics_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 358 K to 662 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 358 K से 662 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.425", "hi": "8.425"}, {"en": "6.925", "hi": "6.925"}, {"en": "3.462", "hi": "3.462"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-chemical-kinetics_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.88", "hi": "0.88"}, {"en": "1.28", "hi": "1.28"}, {"en": "1.56", "hi": "1.56"}]}, {"id": "chemistry-chemical-kinetics_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 387 mL of 2.32 M HCl with 449 mL of 1.95 M HCl yields final molarity:", "hi": "[JEE Main] 387 mL, 2.32 M HCl को 449 mL, 1.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.371 M", "hi": "2.371 M"}, {"en": "1.273 M", "hi": "1.273 M"}, {"en": "2.135 M", "hi": "2.135 M"}, {"en": "2.121 M", "hi": "2.121 M"}]}, {"id": "chemistry-chemical-kinetics_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.61 and pK_a2 = 12.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.61 व pK_a2 = 12.26 है। विलयन का pH होगा:"}, "options": [{"en": "12.26", "hi": "12.26"}, {"en": "6.73", "hi": "6.73"}, {"en": "7.93", "hi": "7.93"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "chemistry-chemical-kinetics_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 265 K to 546 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 265 K से 546 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.388", "hi": "5.388"}, {"en": "12.275", "hi": "12.275"}, {"en": "10.775", "hi": "10.775"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-chemical-kinetics_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "56.2", "hi": "56.2"}, {"en": "28.1", "hi": "28.1"}, {"en": "32.6", "hi": "32.6"}]}, {"id": "chemistry-chemical-kinetics_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.31", "hi": "3.31"}, {"en": "1.77", "hi": "1.77"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.91", "hi": "2.91"}]}, {"id": "chemistry-chemical-kinetics_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 215 mL of 0.92 M HCl with 286 mL of 0.84 M HCl yields final molarity:", "hi": "[JEE Main] 215 mL, 0.92 M HCl को 286 mL, 0.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.874 M", "hi": "0.874 M"}, {"en": "0.524 M", "hi": "0.524 M"}, {"en": "0.88 M", "hi": "0.88 M"}, {"en": "1.124 M", "hi": "1.124 M"}]}, {"id": "chemistry-chemical-kinetics_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.89 and pK_a2 = 10.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.89 व pK_a2 = 10.32 है। विलयन का pH होगा:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "7.61", "hi": "7.61"}, {"en": "10.32", "hi": "10.32"}, {"en": "4.89", "hi": "4.89"}]}, {"id": "chemistry-chemical-kinetics_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 349 K to 689 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 349 K से 689 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.466", "hi": "4.466"}, {"en": "1.483", "hi": "1.483"}, {"en": "2.966", "hi": "2.966"}, {"en": "1.946", "hi": "1.946"}]}, {"id": "chemistry-chemical-kinetics_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.14 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.14 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "116.0", "hi": "116.0"}, {"en": "58.0", "hi": "58.0"}, {"en": "29.0", "hi": "29.0"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "chemistry-chemical-kinetics_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 79% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 79% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.58", "hi": "2.58"}, {"en": "1.79", "hi": "1.79"}, {"en": "2.18", "hi": "2.18"}]}, {"id": "chemistry-chemical-kinetics_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 367 mL of 0.78 M HCl with 320 mL of 0.59 M HCl yields final molarity:", "hi": "[JEE Main] 367 mL, 0.78 M HCl को 320 mL, 0.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.685 M", "hi": "0.685 M"}, {"en": "0.691 M", "hi": "0.691 M"}, {"en": "0.415 M", "hi": "0.415 M"}, {"en": "0.941 M", "hi": "0.941 M"}]}, {"id": "chemistry-chemical-kinetics_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.85 and pK_a2 = 12.39. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.85 व pK_a2 = 12.39 है। विलयन का pH होगा:"}, "options": [{"en": "7.42", "hi": "7.42"}, {"en": "12.39", "hi": "12.39"}, {"en": "4.85", "hi": "4.85"}, {"en": "8.62", "hi": "8.62"}]}, {"id": "chemistry-chemical-kinetics_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 311 K to 886 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 311 K से 886 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.18", "hi": "3.18"}, {"en": "1.609", "hi": "1.609"}, {"en": "1.59", "hi": "1.59"}, {"en": "4.68", "hi": "4.68"}]}, {"id": "chemistry-chemical-kinetics_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.2", "hi": "46.2"}, {"en": "20.9", "hi": "20.9"}, {"en": "41.7", "hi": "41.7"}, {"en": "83.4", "hi": "83.4"}]}, {"id": "chemistry-chemical-kinetics_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "3.0", "hi": "3.0"}, {"en": "0.94", "hi": "0.94"}, {"en": "1.34", "hi": "1.34"}]}, {"id": "chemistry-chemical-kinetics_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 465 mL of 0.43 M HCl with 102 mL of 2.06 M HCl yields final molarity:", "hi": "[JEE Main] 465 mL, 0.43 M HCl को 102 mL, 2.06 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.434 M", "hi": "0.434 M"}, {"en": "0.973 M", "hi": "0.973 M"}, {"en": "0.723 M", "hi": "0.723 M"}, {"en": "1.245 M", "hi": "1.245 M"}]}, {"id": "chemistry-chemical-kinetics_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.91 and pK_a2 = 8.56. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.91 व pK_a2 = 8.56 है। विलयन का pH होगा:"}, "options": [{"en": "5.04", "hi": "5.04"}, {"en": "6.24", "hi": "6.24"}, {"en": "8.56", "hi": "8.56"}, {"en": "3.91", "hi": "3.91"}]}, {"id": "chemistry-chemical-kinetics_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 270 K to 718 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 270 K से 718 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.592", "hi": "6.592"}, {"en": "15.394", "hi": "15.394"}, {"en": "16.894", "hi": "16.894"}, {"en": "7.697", "hi": "7.697"}]}, {"id": "chemistry-chemical-kinetics_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.9", "hi": "14.9"}, {"en": "19.4", "hi": "19.4"}, {"en": "7.5", "hi": "7.5"}, {"en": "29.8", "hi": "29.8"}]}, {"id": "chemistry-chemical-kinetics_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 46% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 46% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "1.98", "hi": "1.98"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.46", "hi": "1.46"}]}, {"id": "chemistry-chemical-kinetics_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 409 mL of 0.36 M HCl with 252 mL of 1.97 M HCl yields final molarity:", "hi": "[JEE Main] 409 mL, 0.36 M HCl को 252 mL, 1.97 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.584 M", "hi": "0.584 M"}, {"en": "0.974 M", "hi": "0.974 M"}, {"en": "1.224 M", "hi": "1.224 M"}, {"en": "1.165 M", "hi": "1.165 M"}]}, {"id": "chemistry-chemical-kinetics_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.73 and pK_a2 = 10.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.73 व pK_a2 = 10.42 है। विलयन का pH होगा:"}, "options": [{"en": "6.73", "hi": "6.73"}, {"en": "10.42", "hi": "10.42"}, {"en": "7.37", "hi": "7.37"}, {"en": "8.57", "hi": "8.57"}]}, {"id": "chemistry-chemical-kinetics_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 408 K to 771 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 408 K से 771 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "0.824", "hi": "0.824"}, {"en": "0.693", "hi": "0.693"}, {"en": "1.648", "hi": "1.648"}, {"en": "3.148", "hi": "3.148"}]}, {"id": "chemistry-chemical-kinetics_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.7", "hi": "8.7"}, {"en": "17.3", "hi": "17.3"}, {"en": "34.6", "hi": "34.6"}, {"en": "21.8", "hi": "21.8"}]}, {"id": "chemistry-chemical-kinetics_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 44% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 44% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.88", "hi": "1.88"}, {"en": "1.04", "hi": "1.04"}, {"en": "1.44", "hi": "1.44"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 359 mL of 2.08 M HCl with 262 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 359 mL, 2.08 M HCl को 262 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.305 M", "hi": "1.305 M"}, {"en": "1.676 M", "hi": "1.676 M"}, {"en": "1.426 M", "hi": "1.426 M"}, {"en": "0.856 M", "hi": "0.856 M"}]}, {"id": "chemistry-chemical-kinetics_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.55 and pK_a2 = 12.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.55 व pK_a2 = 12.02 है। विलयन का pH होगा:"}, "options": [{"en": "5.55", "hi": "5.55"}, {"en": "7.59", "hi": "7.59"}, {"en": "12.02", "hi": "12.02"}, {"en": "8.79", "hi": "8.79"}]}, {"id": "chemistry-chemical-kinetics_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 303 K to 523 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 303 K से 523 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "13.093", "hi": "13.093"}, {"en": "5.796", "hi": "5.796"}, {"en": "8.318", "hi": "8.318"}, {"en": "11.593", "hi": "11.593"}]}, {"id": "chemistry-chemical-kinetics_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.97 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.97 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.9", "hi": "20.9"}, {"en": "16.4", "hi": "16.4"}, {"en": "32.8", "hi": "32.8"}, {"en": "8.2", "hi": "8.2"}]}, {"id": "chemistry-chemical-kinetics_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6 (alt 1)", "hi": "1.6 (alt 1)"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "1.2", "hi": "1.2"}]}, {"id": "chemistry-chemical-kinetics_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 498 mL of 1.04 M HCl with 377 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 498 mL, 1.04 M HCl को 377 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.958 M", "hi": "0.958 M"}, {"en": "0.425 M", "hi": "0.425 M"}, {"en": "0.655 M", "hi": "0.655 M"}, {"en": "0.708 M", "hi": "0.708 M"}]}, {"id": "chemistry-chemical-kinetics_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.36 and pK_a2 = 11.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.36 व pK_a2 = 11.67 है। विलयन का pH होगा:"}, "options": [{"en": "7.82", "hi": "7.82"}, {"en": "9.02", "hi": "9.02"}, {"en": "6.36", "hi": "6.36"}, {"en": "11.67", "hi": "11.67"}]}, {"id": "chemistry-chemical-kinetics_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 427 K to 820 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 427 K से 820 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.784", "hi": "7.784"}, {"en": "5.849", "hi": "5.849"}, {"en": "13.199", "hi": "13.199"}, {"en": "11.699", "hi": "11.699"}]}, {"id": "chemistry-chemical-kinetics_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.98 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.98 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.7", "hi": "37.7"}, {"en": "66.4", "hi": "66.4"}, {"en": "33.2", "hi": "33.2"}, {"en": "16.6", "hi": "16.6"}]}, {"id": "chemistry-chemical-kinetics_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "2.62", "hi": "2.62"}, {"en": "2.22", "hi": "2.22"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-chemical-kinetics_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 170 mL of 0.27 M HCl with 310 mL of 0.17 M HCl yields final molarity:", "hi": "[JEE Main] 170 mL, 0.27 M HCl को 310 mL, 0.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.455 M", "hi": "0.455 M"}, {"en": "0.123 M", "hi": "0.123 M"}, {"en": "0.22 M", "hi": "0.22 M"}, {"en": "0.205 M", "hi": "0.205 M"}]}, {"id": "chemistry-chemical-kinetics_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.75 and pK_a2 = 10.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.75 व pK_a2 = 10.98 है। विलयन का pH होगा:"}, "options": [{"en": "10.98", "hi": "10.98"}, {"en": "6.17", "hi": "6.17"}, {"en": "3.75", "hi": "3.75"}, {"en": "7.37", "hi": "7.37"}]}, {"id": "chemistry-chemical-kinetics_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 413 K to 763 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 413 K से 763 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.867", "hi": "2.867"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.367", "hi": "4.367"}, {"en": "1.433", "hi": "1.433"}]}, {"id": "chemistry-chemical-kinetics_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.9", "hi": "26.9"}, {"en": "53.9", "hi": "53.9"}, {"en": "107.8", "hi": "107.8"}, {"en": "58.4", "hi": "58.4"}]}, {"id": "chemistry-chemical-kinetics_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.64", "hi": "1.64"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.52", "hi": "1.52"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-chemical-kinetics_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 150 mL of 1.53 M HCl with 345 mL of 2.12 M HCl yields final molarity:", "hi": "[JEE Main] 150 mL, 1.53 M HCl को 345 mL, 2.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.941 M", "hi": "1.941 M"}, {"en": "1.165 M", "hi": "1.165 M"}, {"en": "1.825 M", "hi": "1.825 M"}, {"en": "2.191 M", "hi": "2.191 M"}]}, {"id": "chemistry-chemical-kinetics_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}]}, {"id": "chemistry-chemical-kinetics_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.8 and pK_a2 = 12.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.8 व pK_a2 = 12.41 है। विलयन का pH होगा:"}, "options": [{"en": "7.41", "hi": "7.41"}, {"en": "4.8", "hi": "4.8"}, {"en": "12.41", "hi": "12.41"}, {"en": "8.61", "hi": "8.61"}]}, {"id": "chemistry-chemical-kinetics_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 399 K to 604 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 399 K से 604 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "15.982", "hi": "15.982"}, {"en": "10.751", "hi": "10.751"}, {"en": "14.482", "hi": "14.482"}, {"en": "7.241", "hi": "7.241"}]}, {"id": "chemistry-chemical-kinetics_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.89 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.89 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.2", "hi": "30.2"}, {"en": "15.1", "hi": "15.1"}, {"en": "34.7", "hi": "34.7"}, {"en": "60.4", "hi": "60.4"}]}, {"id": "chemistry-chemical-kinetics_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 45% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 45% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.45", "hi": "1.45"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.9", "hi": "1.9"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "chemistry-chemical-kinetics_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 188 mL of 1.87 M HCl with 354 mL of 0.76 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 1.87 M HCl को 354 mL, 0.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.395 M", "hi": "1.395 M"}, {"en": "1.145 M", "hi": "1.145 M"}, {"en": "0.687 M", "hi": "0.687 M"}, {"en": "1.315 M", "hi": "1.315 M"}]}, {"id": "chemistry-chemical-kinetics_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-chemical-kinetics_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.59 and pK_a2 = 8.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.59 व pK_a2 = 8.98 है। विलयन का pH होगा:"}, "options": [{"en": "7.79 (alt 1)", "hi": "7.79 (alt 1)"}, {"en": "8.98", "hi": "8.98"}, {"en": "6.59", "hi": "6.59"}, {"en": "7.79", "hi": "7.79"}]}, {"id": "chemistry-chemical-kinetics_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 358 K to 512 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 358 K से 512 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "1.609", "hi": "1.609"}, {"en": "2.146", "hi": "2.146"}, {"en": "3.646", "hi": "3.646"}, {"en": "1.073", "hi": "1.073"}]}, {"id": "chemistry-chemical-kinetics_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.5", "hi": "8.5"}, {"en": "13.0", "hi": "13.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "4.2", "hi": "4.2"}]}, {"id": "chemistry-chemical-kinetics_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.49", "hi": "1.49"}, {"en": "1.09", "hi": "1.09"}, {"en": "1.98", "hi": "1.98"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 448 mL of 0.1 M HCl with 133 mL of 0.65 M HCl yields final molarity:", "hi": "[JEE Main] 448 mL, 0.1 M HCl को 133 mL, 0.65 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.226 M", "hi": "0.226 M"}, {"en": "0.375 M", "hi": "0.375 M"}, {"en": "0.476 M", "hi": "0.476 M"}, {"en": "0.136 M", "hi": "0.136 M"}]}, {"id": "chemistry-chemical-kinetics_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.99 and pK_a2 = 10.12. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.99 व pK_a2 = 10.12 है। विलयन का pH होगा:"}, "options": [{"en": "10.12", "hi": "10.12"}, {"en": "6.35", "hi": "6.35"}, {"en": "4.99", "hi": "4.99"}, {"en": "7.55", "hi": "7.55"}]}, {"id": "chemistry-chemical-kinetics_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 265 K to 742 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 265 K से 742 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.236", "hi": "5.236"}, {"en": "11.971", "hi": "11.971"}, {"en": "5.838", "hi": "5.838"}, {"en": "10.471", "hi": "10.471"}]}, {"id": "chemistry-chemical-kinetics_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.52", "hi": "2.52"}, {"en": "1.36", "hi": "1.36"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-chemical-kinetics_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 403 mL of 1.57 M HCl with 460 mL of 1.1 M HCl yields final molarity:", "hi": "[JEE Main] 403 mL, 1.57 M HCl को 460 mL, 1.1 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.335 M", "hi": "1.335 M"}, {"en": "1.569 M", "hi": "1.569 M"}, {"en": "1.319 M", "hi": "1.319 M"}, {"en": "0.791 M", "hi": "0.791 M"}]}, {"id": "chemistry-chemical-kinetics_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.02 and pK_a2 = 8.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.02 व pK_a2 = 8.74 है। विलयन का pH होगा:"}, "options": [{"en": "8.74", "hi": "8.74"}, {"en": "6.02", "hi": "6.02"}, {"en": "6.18", "hi": "6.18"}, {"en": "7.38", "hi": "7.38"}]}, {"id": "chemistry-chemical-kinetics_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 384 K to 571 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 384 K से 571 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "9.548", "hi": "9.548"}, {"en": "4.774", "hi": "4.774"}, {"en": "11.048", "hi": "11.048"}, {"en": "7.167", "hi": "7.167"}]}, {"id": "chemistry-chemical-kinetics_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.26 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.26 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.7", "hi": "17.7"}, {"en": "26.4", "hi": "26.4"}, {"en": "13.2", "hi": "13.2"}, {"en": "6.6", "hi": "6.6"}]}, {"id": "chemistry-chemical-kinetics_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.88", "hi": "1.88"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.24", "hi": "3.24"}, {"en": "3.64", "hi": "3.64"}]}, {"id": "chemistry-chemical-kinetics_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 154 mL of 0.66 M HCl with 325 mL of 1.36 M HCl yields final molarity:", "hi": "[JEE Main] 154 mL, 0.66 M HCl को 325 mL, 1.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.01 M", "hi": "1.01 M"}, {"en": "1.385 M", "hi": "1.385 M"}, {"en": "1.135 M", "hi": "1.135 M"}, {"en": "0.681 M", "hi": "0.681 M"}]}, {"id": "chemistry-chemical-kinetics_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-chemical-kinetics_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 11.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 11.05 है। विलयन का pH होगा:"}, "options": [{"en": "7.92", "hi": "7.92"}, {"en": "11.05", "hi": "11.05"}, {"en": "4.78", "hi": "4.78"}, {"en": "6.72", "hi": "6.72"}]}, {"id": "chemistry-chemical-kinetics_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 408 K to 612 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 408 K से 612 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "1.609", "hi": "1.609"}, {"en": "1.109", "hi": "1.109"}, {"en": "2.218", "hi": "2.218"}, {"en": "3.718", "hi": "3.718"}]}, {"id": "chemistry-chemical-kinetics_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.4", "hi": "21.4"}, {"en": "16.9", "hi": "16.9"}, {"en": "33.8", "hi": "33.8"}, {"en": "8.4", "hi": "8.4"}]}, {"id": "chemistry-chemical-kinetics_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.78", "hi": "1.78"}]}, {"id": "chemistry-chemical-kinetics_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 318 mL of 1.35 M HCl with 404 mL of 0.99 M HCl yields final molarity:", "hi": "[JEE Main] 318 mL, 1.35 M HCl को 404 mL, 0.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.149 M", "hi": "1.149 M"}, {"en": "0.689 M", "hi": "0.689 M"}, {"en": "1.399 M", "hi": "1.399 M"}, {"en": "1.17 M", "hi": "1.17 M"}]}, {"id": "chemistry-chemical-kinetics_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-chemical-kinetics_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.56 and pK_a2 = 10.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.56 व pK_a2 = 10.24 है। विलयन का pH होगा:"}, "options": [{"en": "10.24", "hi": "10.24"}, {"en": "5.2", "hi": "5.2"}, {"en": "2.56", "hi": "2.56"}, {"en": "6.4", "hi": "6.4"}]}, {"id": "chemistry-chemical-kinetics_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 403 K to 890 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 403 K से 890 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "2.98", "hi": "2.98"}, {"en": "7.46", "hi": "7.46"}, {"en": "3.584", "hi": "3.584"}, {"en": "5.96", "hi": "5.96"}]}, {"id": "chemistry-chemical-kinetics_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.1 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.1 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.3", "hi": "37.3"}, {"en": "41.8", "hi": "41.8"}, {"en": "18.6", "hi": "18.6"}, {"en": "74.6", "hi": "74.6"}]}, {"id": "chemistry-chemical-kinetics_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.36", "hi": "1.36"}, {"en": "1.38", "hi": "1.38"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-chemical-kinetics_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 66 mL of 0.14 M HCl with 478 mL of 1.07 M HCl yields final molarity:", "hi": "[JEE Main] 66 mL, 0.14 M HCl को 478 mL, 1.07 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.605 M", "hi": "0.605 M"}, {"en": "0.957 M", "hi": "0.957 M"}, {"en": "1.207 M", "hi": "1.207 M"}, {"en": "0.574 M", "hi": "0.574 M"}]}, {"id": "chemistry-chemical-kinetics_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.28 and pK_a2 = 8.83. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.28 व pK_a2 = 8.83 है। विलयन का pH होगा:"}, "options": [{"en": "6.35", "hi": "6.35"}, {"en": "8.83", "hi": "8.83"}, {"en": "7.55", "hi": "7.55"}, {"en": "6.28", "hi": "6.28"}]}, {"id": "chemistry-chemical-kinetics_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 347 K to 759 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 347 K से 759 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "4.06", "hi": "4.06"}, {"en": "1.386", "hi": "1.386"}, {"en": "2.56", "hi": "2.56"}]}, {"id": "chemistry-chemical-kinetics_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.0", "hi": "57.0"}, {"en": "28.5", "hi": "28.5"}, {"en": "14.2", "hi": "14.2"}, {"en": "33.0", "hi": "33.0"}]}, {"id": "chemistry-chemical-kinetics_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 360 mL of 1.57 M HCl with 447 mL of 1.83 M HCl yields final molarity:", "hi": "[JEE Main] 360 mL, 1.57 M HCl को 447 mL, 1.83 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.714 M", "hi": "1.714 M"}, {"en": "1.028 M", "hi": "1.028 M"}, {"en": "1.964 M", "hi": "1.964 M"}, {"en": "1.7 M", "hi": "1.7 M"}]}, {"id": "chemistry-chemical-kinetics_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}]}, {"id": "chemistry-chemical-kinetics_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.43 and pK_a2 = 11.34. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.43 व pK_a2 = 11.34 है। विलयन का pH होगा:"}, "options": [{"en": "6.43", "hi": "6.43"}, {"en": "7.68", "hi": "7.68"}, {"en": "8.88", "hi": "8.88"}, {"en": "11.34", "hi": "11.34"}]}, {"id": "chemistry-chemical-kinetics_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 278 K to 551 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 278 K से 551 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.472", "hi": "4.472"}, {"en": "1.486", "hi": "1.486"}, {"en": "1.946", "hi": "1.946"}, {"en": "2.972", "hi": "2.972"}]}, {"id": "chemistry-chemical-kinetics_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.45 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.45 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "45.8", "hi": "45.8"}, {"en": "11.4", "hi": "11.4"}, {"en": "27.4", "hi": "27.4"}, {"en": "22.9", "hi": "22.9"}]}, {"id": "chemistry-chemical-kinetics_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 15% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 15% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.75", "hi": "0.75"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.3", "hi": "1.3"}, {"en": "1.15", "hi": "1.15"}]}, {"id": "chemistry-chemical-kinetics_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 102 mL of 0.89 M HCl with 404 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 102 mL, 0.89 M HCl को 404 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.403 M", "hi": "0.403 M"}, {"en": "0.653 M", "hi": "0.653 M"}, {"en": "0.585 M", "hi": "0.585 M"}, {"en": "0.242 M", "hi": "0.242 M"}]}, {"id": "chemistry-chemical-kinetics_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.13 and pK_a2 = 10.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.13 व pK_a2 = 10.02 है। विलयन का pH होगा:"}, "options": [{"en": "8.07", "hi": "8.07"}, {"en": "6.87", "hi": "6.87"}, {"en": "10.02", "hi": "10.02"}, {"en": "6.13", "hi": "6.13"}]}, {"id": "chemistry-chemical-kinetics_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 374 K to 778 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 374 K से 778 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "14.684", "hi": "14.684"}, {"en": "13.184", "hi": "13.184"}, {"en": "6.592", "hi": "6.592"}, {"en": "13.184 (alt 1)", "hi": "13.184 (alt 1)"}]}, {"id": "chemistry-chemical-kinetics_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "1.3", "hi": "1.3"}, {"en": "0.9", "hi": "0.9"}]}, {"id": "chemistry-chemical-kinetics_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 298 mL of 0.14 M HCl with 98 mL of 1.05 M HCl yields final molarity:", "hi": "[JEE Main] 298 mL, 0.14 M HCl को 98 mL, 1.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.219 M", "hi": "0.219 M"}, {"en": "0.615 M", "hi": "0.615 M"}, {"en": "0.595 M", "hi": "0.595 M"}, {"en": "0.365 M", "hi": "0.365 M"}]}, {"id": "chemistry-chemical-kinetics_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.67 and pK_a2 = 11.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.67 व pK_a2 = 11.86 है। विलयन का pH होगा:"}, "options": [{"en": "6.56", "hi": "6.56"}, {"en": "11.86", "hi": "11.86"}, {"en": "7.76", "hi": "7.76"}, {"en": "3.67", "hi": "3.67"}]}, {"id": "chemistry-chemical-kinetics_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 414 K to 532 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 414 K से 532 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.971", "hi": "3.971"}, {"en": "5.471", "hi": "5.471"}, {"en": "1.986", "hi": "1.986"}, {"en": "3.219", "hi": "3.219"}]}, {"id": "chemistry-chemical-kinetics_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.03 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.03 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.8", "hi": "8.8"}, {"en": "17.5", "hi": "17.5"}, {"en": "35.0", "hi": "35.0"}, {"en": "22.0", "hi": "22.0"}]}, {"id": "chemistry-chemical-kinetics_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.36", "hi": "1.36"}, {"en": "0.96", "hi": "0.96"}, {"en": "1.72", "hi": "1.72"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 366 mL of 0.98 M HCl with 248 mL of 2.35 M HCl yields final molarity:", "hi": "[JEE Main] 366 mL, 0.98 M HCl को 248 mL, 2.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.665 M", "hi": "1.665 M"}, {"en": "0.92 M", "hi": "0.92 M"}, {"en": "1.783 M", "hi": "1.783 M"}, {"en": "1.533 M", "hi": "1.533 M"}]}, {"id": "chemistry-chemical-kinetics_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.63 and pK_a2 = 11.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.63 व pK_a2 = 11.08 है। विलयन का pH होगा:"}, "options": [{"en": "7.36", "hi": "7.36"}, {"en": "3.63", "hi": "3.63"}, {"en": "11.08", "hi": "11.08"}, {"en": "6.16", "hi": "6.16"}]}, {"id": "chemistry-chemical-kinetics_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 335 K to 637 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 335 K से 637 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.401", "hi": "9.401"}, {"en": "5.545", "hi": "5.545"}, {"en": "4.7", "hi": "4.7"}, {"en": "10.901", "hi": "10.901"}]}, {"id": "chemistry-chemical-kinetics_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.4", "hi": "61.4"}, {"en": "30.7", "hi": "30.7"}, {"en": "65.9", "hi": "65.9"}, {"en": "122.8", "hi": "122.8"}]}, {"id": "chemistry-chemical-kinetics_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "2.02", "hi": "2.02"}]}, {"id": "chemistry-chemical-kinetics_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 167 mL of 1.52 M HCl with 134 mL of 1.37 M HCl yields final molarity:", "hi": "[JEE Main] 167 mL, 1.52 M HCl को 134 mL, 1.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.872 M", "hi": "0.872 M"}, {"en": "1.703 M", "hi": "1.703 M"}, {"en": "1.453 M", "hi": "1.453 M"}, {"en": "1.445 M", "hi": "1.445 M"}]}, {"id": "chemistry-chemical-kinetics_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.97 and pK_a2 = 12.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.97 व pK_a2 = 12.36 है। विलयन का pH होगा:"}, "options": [{"en": "7.96", "hi": "7.96"}, {"en": "9.16", "hi": "9.16"}, {"en": "12.36", "hi": "12.36"}, {"en": "5.97", "hi": "5.97"}]}, {"id": "chemistry-chemical-kinetics_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 285 K to 543 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 285 K से 543 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "11.46", "hi": "11.46"}, {"en": "9.96", "hi": "9.96"}, {"en": "4.98", "hi": "4.98"}]}, {"id": "chemistry-chemical-kinetics_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.1", "hi": "8.1"}, {"en": "1.8", "hi": "1.8"}, {"en": "7.2", "hi": "7.2"}, {"en": "3.6", "hi": "3.6"}]}, {"id": "chemistry-chemical-kinetics_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 27% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 27% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "1.27", "hi": "1.27"}, {"en": "0.87", "hi": "0.87"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-chemical-kinetics_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 220 mL of 0.6 M HCl with 103 mL of 1.21 M HCl yields final molarity:", "hi": "[JEE Main] 220 mL, 0.6 M HCl को 103 mL, 1.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.905 M", "hi": "0.905 M"}, {"en": "1.045 M", "hi": "1.045 M"}, {"en": "0.477 M", "hi": "0.477 M"}, {"en": "0.795 M", "hi": "0.795 M"}]}, {"id": "chemistry-chemical-kinetics_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.59 and pK_a2 = 11.81. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.59 व pK_a2 = 11.81 है। विलयन का pH होगा:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "11.81", "hi": "11.81"}, {"en": "4.59", "hi": "4.59"}, {"en": "8.2", "hi": "8.2"}]}, {"id": "chemistry-chemical-kinetics_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 350 K to 809 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 350 K से 809 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "12.194", "hi": "12.194"}, {"en": "13.694", "hi": "13.694"}, {"en": "6.097", "hi": "6.097"}]}, {"id": "chemistry-chemical-kinetics_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "27.2", "hi": "27.2"}, {"en": "6.8", "hi": "6.8"}, {"en": "18.1", "hi": "18.1"}]}, {"id": "chemistry-chemical-kinetics_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 78 mL of 0.13 M HCl with 263 mL of 2.09 M HCl yields final molarity:", "hi": "[JEE Main] 78 mL, 0.13 M HCl को 263 mL, 2.09 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.11 M", "hi": "1.11 M"}, {"en": "0.985 M", "hi": "0.985 M"}, {"en": "1.892 M", "hi": "1.892 M"}, {"en": "1.642 M", "hi": "1.642 M"}]}, {"id": "chemistry-chemical-kinetics_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}]}, {"id": "chemistry-chemical-kinetics_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.69 and pK_a2 = 11.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.69 व pK_a2 = 11.3 है। विलयन का pH होगा:"}, "options": [{"en": "6.69", "hi": "6.69"}, {"en": "7.8", "hi": "7.8"}, {"en": "11.3", "hi": "11.3"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "chemistry-chemical-kinetics_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 365 K to 828 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 365 K से 828 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.69", "hi": "15.69"}, {"en": "7.845", "hi": "7.845"}, {"en": "17.19", "hi": "17.19"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-chemical-kinetics_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.09 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.09 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "73.8", "hi": "73.8"}, {"en": "18.4", "hi": "18.4"}, {"en": "36.9", "hi": "36.9"}, {"en": "41.4", "hi": "41.4"}]}, {"id": "chemistry-chemical-kinetics_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 334 mL of 0.61 M HCl with 166 mL of 1.53 M HCl yields final molarity:", "hi": "[JEE Main] 334 mL, 0.61 M HCl को 166 mL, 1.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.549 M", "hi": "0.549 M"}, {"en": "0.915 M", "hi": "0.915 M"}, {"en": "1.165 M", "hi": "1.165 M"}, {"en": "1.07 M", "hi": "1.07 M"}]}, {"id": "chemistry-chemical-kinetics_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.3 and pK_a2 = 8.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.3 व pK_a2 = 8.33 है। विलयन का pH होगा:"}, "options": [{"en": "8.33", "hi": "8.33"}, {"en": "5.3", "hi": "5.3"}, {"en": "6.81", "hi": "6.81"}, {"en": "5.61", "hi": "5.61"}]}, {"id": "chemistry-chemical-kinetics_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 258 K to 841 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 258 K से 841 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "12.655", "hi": "12.655"}, {"en": "5.577", "hi": "5.577"}, {"en": "5.838", "hi": "5.838"}, {"en": "11.155", "hi": "11.155"}]}, {"id": "chemistry-chemical-kinetics_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.78", "hi": "2.78"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.49", "hi": "1.49"}]}, {"id": "chemistry-chemical-kinetics_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 68 mL of 1.87 M HCl with 114 mL of 0.63 M HCl yields final molarity:", "hi": "[JEE Main] 68 mL, 1.87 M HCl को 114 mL, 0.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.25 M", "hi": "1.25 M"}, {"en": "1.343 M", "hi": "1.343 M"}, {"en": "1.093 M", "hi": "1.093 M"}, {"en": "0.656 M", "hi": "0.656 M"}]}, {"id": "chemistry-chemical-kinetics_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-chemical-kinetics_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.22 and pK_a2 = 8.69. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.22 व pK_a2 = 8.69 है। विलयन का pH होगा:"}, "options": [{"en": "6.22", "hi": "6.22"}, {"en": "6.26", "hi": "6.26"}, {"en": "8.69", "hi": "8.69"}, {"en": "7.46", "hi": "7.46"}]}, {"id": "chemistry-chemical-kinetics_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 442 K to 669 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 442 K से 669 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "14.338", "hi": "14.338"}, {"en": "6.419", "hi": "6.419"}, {"en": "12.838", "hi": "12.838"}]}, {"id": "chemistry-chemical-kinetics_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "50.8", "hi": "50.8"}, {"en": "101.6", "hi": "101.6"}, {"en": "55.3", "hi": "55.3"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-chemical-kinetics_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.82", "hi": "1.82"}, {"en": "1.01", "hi": "1.01"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "chemistry-chemical-kinetics_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 178 mL of 0.2 M HCl with 122 mL of 1.86 M HCl yields final molarity:", "hi": "[JEE Main] 178 mL, 0.2 M HCl को 122 mL, 1.86 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.125 M", "hi": "1.125 M"}, {"en": "1.03 M", "hi": "1.03 M"}, {"en": "0.525 M", "hi": "0.525 M"}, {"en": "0.875 M", "hi": "0.875 M"}]}, {"id": "chemistry-chemical-kinetics_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-chemical-kinetics_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.71 and pK_a2 = 10.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.71 व pK_a2 = 10.99 है। विलयन का pH होगा:"}, "options": [{"en": "7.85", "hi": "7.85"}, {"en": "4.71", "hi": "4.71"}, {"en": "6.65", "hi": "6.65"}, {"en": "10.99", "hi": "10.99"}]}, {"id": "chemistry-chemical-kinetics_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 279 K to 509 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 279 K से 509 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.397", "hi": "10.397"}, {"en": "16.406", "hi": "16.406"}, {"en": "14.906", "hi": "14.906"}, {"en": "7.453", "hi": "7.453"}]}, {"id": "chemistry-chemical-kinetics_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "8.2", "hi": "8.2"}, {"en": "4.1", "hi": "4.1"}, {"en": "8.6", "hi": "8.6"}]}, {"id": "chemistry-chemical-kinetics_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.96", "hi": "1.96"}, {"en": "1.08", "hi": "1.08"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.48", "hi": "1.48"}]}, {"id": "chemistry-chemical-kinetics_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 434 mL of 0.4 M HCl with 292 mL of 1.04 M HCl yields final molarity:", "hi": "[JEE Main] 434 mL, 0.4 M HCl को 292 mL, 1.04 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.907 M", "hi": "0.907 M"}, {"en": "0.657 M", "hi": "0.657 M"}, {"en": "0.72 M", "hi": "0.72 M"}, {"en": "0.394 M", "hi": "0.394 M"}]}, {"id": "chemistry-chemical-kinetics_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.65 and pK_a2 = 11.1. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.65 व pK_a2 = 11.1 है। विलयन का pH होगा:"}, "options": [{"en": "5.68", "hi": "5.68"}, {"en": "11.1", "hi": "11.1"}, {"en": "2.65", "hi": "2.65"}, {"en": "6.88", "hi": "6.88"}]}, {"id": "chemistry-chemical-kinetics_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 386 K to 861 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 386 K से 861 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.828", "hi": "4.828"}, {"en": "8.438", "hi": "8.438"}, {"en": "4.219", "hi": "4.219"}, {"en": "9.938", "hi": "9.938"}]}, {"id": "chemistry-chemical-kinetics_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.8", "hi": "30.8"}, {"en": "15.4", "hi": "15.4"}, {"en": "35.3", "hi": "35.3"}, {"en": "61.6", "hi": "61.6"}]}, {"id": "chemistry-chemical-kinetics_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.25", "hi": "1.25"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-chemical-kinetics_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 493 mL of 2.37 M HCl with 190 mL of 1.19 M HCl yields final molarity:", "hi": "[JEE Main] 493 mL, 2.37 M HCl को 190 mL, 1.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.78 M", "hi": "1.78 M"}, {"en": "1.225 M", "hi": "1.225 M"}, {"en": "2.042 M", "hi": "2.042 M"}, {"en": "2.292 M", "hi": "2.292 M"}]}, {"id": "chemistry-chemical-kinetics_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.22 and pK_a2 = 9.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.22 व pK_a2 = 9.8 है। विलयन का pH होगा:"}, "options": [{"en": "9.8", "hi": "9.8"}, {"en": "4.22", "hi": "4.22"}, {"en": "5.81", "hi": "5.81"}, {"en": "7.01", "hi": "7.01"}]}, {"id": "chemistry-chemical-kinetics_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 370 K to 762 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 370 K से 762 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.189", "hi": "7.189"}, {"en": "15.877", "hi": "15.877"}, {"en": "8.959", "hi": "8.959"}, {"en": "14.377", "hi": "14.377"}]}, {"id": "chemistry-chemical-kinetics_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.3", "hi": "16.3"}, {"en": "20.8", "hi": "20.8"}, {"en": "32.6", "hi": "32.6"}, {"en": "8.2", "hi": "8.2"}]}, {"id": "chemistry-chemical-kinetics_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.89", "hi": "0.89"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.29", "hi": "1.29"}]}, {"id": "chemistry-chemical-kinetics_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 142 mL of 0.79 M HCl with 157 mL of 2.49 M HCl yields final molarity:", "hi": "[JEE Main] 142 mL, 0.79 M HCl को 157 mL, 2.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.64 M", "hi": "1.64 M"}, {"en": "1.01 M", "hi": "1.01 M"}, {"en": "1.683 M", "hi": "1.683 M"}, {"en": "1.933 M", "hi": "1.933 M"}]}, {"id": "chemistry-chemical-kinetics_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.62 and pK_a2 = 9.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.62 व pK_a2 = 9.05 है। विलयन का pH होगा:"}, "options": [{"en": "6.34", "hi": "6.34"}, {"en": "5.14", "hi": "5.14"}, {"en": "3.62", "hi": "3.62"}, {"en": "9.05", "hi": "9.05"}]}, {"id": "chemistry-chemical-kinetics_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 295 K to 639 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 295 K से 639 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "1.609", "hi": "1.609"}, {"en": "1.385", "hi": "1.385"}, {"en": "4.269", "hi": "4.269"}, {"en": "2.769", "hi": "2.769"}]}, {"id": "chemistry-chemical-kinetics_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.3 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.3 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "26.5", "hi": "26.5"}, {"en": "22.0", "hi": "22.0"}, {"en": "44.0", "hi": "44.0"}]}, {"id": "chemistry-chemical-kinetics_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 371 mL of 2.14 M HCl with 278 mL of 0.98 M HCl yields final molarity:", "hi": "[JEE Main] 371 mL, 2.14 M HCl को 278 mL, 0.98 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.56 M", "hi": "1.56 M"}, {"en": "1.643 M", "hi": "1.643 M"}, {"en": "0.986 M", "hi": "0.986 M"}, {"en": "1.893 M", "hi": "1.893 M"}]}, {"id": "chemistry-chemical-kinetics_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}]}, {"id": "chemistry-chemical-kinetics_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.46 and pK_a2 = 8.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.46 व pK_a2 = 8.65 है। विलयन का pH होगा:"}, "options": [{"en": "7.55", "hi": "7.55"}, {"en": "6.46", "hi": "6.46"}, {"en": "8.65", "hi": "8.65"}, {"en": "6.35", "hi": "6.35"}]}, {"id": "chemistry-chemical-kinetics_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 385 K to 703 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 385 K से 703 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "14.063", "hi": "14.063"}, {"en": "6.282", "hi": "6.282"}, {"en": "8.047", "hi": "8.047"}, {"en": "12.563", "hi": "12.563"}]}, {"id": "chemistry-chemical-kinetics_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "59.4", "hi": "59.4"}, {"en": "29.7", "hi": "29.7"}, {"en": "14.8", "hi": "14.8"}, {"en": "34.2", "hi": "34.2"}]}], "answerKeys": {"chemistry-chemical-kinetics_Q001": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-chemical-kinetics_Q002": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.93।"]}}, "chemistry-chemical-kinetics_Q003": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.012.", "hi": "ΔS/R = 2.012।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.012."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.012।"]}}, "chemistry-chemical-kinetics_Q004": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.1.", "hi": "log₁₀K = 26.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.1।"]}}, "chemistry-chemical-kinetics_Q005": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-chemical-kinetics_Q006": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.502 M.", "hi": "M_mix = 1.502 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.502 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.502 M।"]}}, "chemistry-chemical-kinetics_Q007": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-chemical-kinetics_Q008": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.93।"]}}, "chemistry-chemical-kinetics_Q009": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.529.", "hi": "ΔS/R = 13.529।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.529."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.529।"]}}, "chemistry-chemical-kinetics_Q010": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.3.", "hi": "log₁₀K = 19.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.3।"]}}, "chemistry-chemical-kinetics_Q011": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.84 = 2.68.", "hi": "i = 1 + (3−1)×0.84 = 2.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-chemical-kinetics_Q012": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.29 M.", "hi": "M_mix = 1.29 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.29 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.29 M।"]}}, "chemistry-chemical-kinetics_Q013": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.02।"]}}, "chemistry-chemical-kinetics_Q014": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.693.", "hi": "ΔS/R = 2.693।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.693."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.693।"]}}, "chemistry-chemical-kinetics_Q015": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.8.", "hi": "log₁₀K = 47.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.8।"]}}, "chemistry-chemical-kinetics_Q016": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.87 = 3.61.", "hi": "i = 1 + (4−1)×0.87 = 3.61।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.61."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.61।"]}}, "chemistry-chemical-kinetics_Q017": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.107 M.", "hi": "M_mix = 1.107 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.107 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.107 M।"]}}, "chemistry-chemical-kinetics_Q018": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q019": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.74।"]}}, "chemistry-chemical-kinetics_Q020": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 9.202.", "hi": "ΔS/R = 9.202।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.202."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.202।"]}}, "chemistry-chemical-kinetics_Q021": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.4.", "hi": "log₁₀K = 12.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.4।"]}}, "chemistry-chemical-kinetics_Q022": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.57 = 1.57.", "hi": "i = 1 + (2−1)×0.57 = 1.57।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.57."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.57।"]}}, "chemistry-chemical-kinetics_Q023": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.138 M.", "hi": "M_mix = 0.138 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.138 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.138 M।"]}}, "chemistry-chemical-kinetics_Q024": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-chemical-kinetics_Q025": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.02।"]}}, "chemistry-chemical-kinetics_Q026": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.032.", "hi": "ΔS/R = 14.032।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.032."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.032।"]}}, "chemistry-chemical-kinetics_Q027": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.5.", "hi": "log₁₀K = 12.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.5।"]}}, "chemistry-chemical-kinetics_Q028": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.71 = 3.13.", "hi": "i = 1 + (4−1)×0.71 = 3.13।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.13."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.13।"]}}, "chemistry-chemical-kinetics_Q029": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.883 M.", "hi": "M_mix = 1.883 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.883 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.883 M।"]}}, "chemistry-chemical-kinetics_Q030": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q031": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.43।"]}}, "chemistry-chemical-kinetics_Q032": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.188.", "hi": "ΔS/R = 2.188।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.188."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.188।"]}}, "chemistry-chemical-kinetics_Q033": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.7.", "hi": "log₁₀K = 23.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.7।"]}}, "chemistry-chemical-kinetics_Q034": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.6 = 2.8.", "hi": "i = 1 + (4−1)×0.6 = 2.8।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.8."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.8।"]}}, "chemistry-chemical-kinetics_Q035": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.296 M.", "hi": "M_mix = 1.296 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.296 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.296 M।"]}}, "chemistry-chemical-kinetics_Q036": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-chemical-kinetics_Q037": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.21।"]}}, "chemistry-chemical-kinetics_Q038": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.507.", "hi": "ΔS/R = 8.507।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.507."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.507।"]}}, "chemistry-chemical-kinetics_Q039": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.3.", "hi": "log₁₀K = 5.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.3।"]}}, "chemistry-chemical-kinetics_Q040": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.27 M.", "hi": "M_mix = 1.27 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.27 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.27 M।"]}}, "chemistry-chemical-kinetics_Q041": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-chemical-kinetics_Q042": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.85।"]}}, "chemistry-chemical-kinetics_Q043": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.379.", "hi": "ΔS/R = 6.379।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.379."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.379।"]}}, "chemistry-chemical-kinetics_Q044": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.5.", "hi": "log₁₀K = 28.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.5।"]}}, "chemistry-chemical-kinetics_Q045": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.21 = 1.63.", "hi": "i = 1 + (4−1)×0.21 = 1.63।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.63."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-chemical-kinetics_Q046": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.893 M.", "hi": "M_mix = 0.893 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.893 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.893 M।"]}}, "chemistry-chemical-kinetics_Q047": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.86।"]}}, "chemistry-chemical-kinetics_Q048": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.752.", "hi": "ΔS/R = 9.752।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.752."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.752।"]}}, "chemistry-chemical-kinetics_Q049": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.4.", "hi": "log₁₀K = 51.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.4।"]}}, "chemistry-chemical-kinetics_Q050": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.35 = 1.7.", "hi": "i = 1 + (3−1)×0.35 = 1.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.7।"]}}, "chemistry-chemical-kinetics_Q051": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.466 M.", "hi": "M_mix = 1.466 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.466 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.466 M।"]}}, "chemistry-chemical-kinetics_Q052": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-chemical-kinetics_Q053": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-chemical-kinetics_Q054": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.633.", "hi": "ΔS/R = 2.633।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.633."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.633।"]}}, "chemistry-chemical-kinetics_Q055": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 87.5.", "hi": "log₁₀K = 87.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 87.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 87.5।"]}}, "chemistry-chemical-kinetics_Q056": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.53 = 1.53.", "hi": "i = 1 + (2−1)×0.53 = 1.53।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.53."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.53।"]}}, "chemistry-chemical-kinetics_Q057": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.039 M.", "hi": "M_mix = 2.039 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.039 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.039 M।"]}}, "chemistry-chemical-kinetics_Q058": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.03।"]}}, "chemistry-chemical-kinetics_Q059": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.936.", "hi": "ΔS/R = 5.936।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.936."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.936।"]}}, "chemistry-chemical-kinetics_Q060": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.0.", "hi": "log₁₀K = 61.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.0।"]}}, "chemistry-chemical-kinetics_Q061": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.68 = 3.04.", "hi": "i = 1 + (4−1)×0.68 = 3.04।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.04."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.04।"]}}, "chemistry-chemical-kinetics_Q062": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.792 M.", "hi": "M_mix = 1.792 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.792 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.792 M।"]}}, "chemistry-chemical-kinetics_Q063": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-chemical-kinetics_Q064": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.88।"]}}, "chemistry-chemical-kinetics_Q065": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 7.419.", "hi": "ΔS/R = 7.419।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.419."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.419।"]}}, "chemistry-chemical-kinetics_Q066": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.5.", "hi": "log₁₀K = 30.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.5।"]}}, "chemistry-chemical-kinetics_Q067": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.41 = 1.82.", "hi": "i = 1 + (3−1)×0.41 = 1.82।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.82."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.82।"]}}, "chemistry-chemical-kinetics_Q068": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.398 M.", "hi": "M_mix = 1.398 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.398 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.398 M।"]}}, "chemistry-chemical-kinetics_Q069": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-chemical-kinetics_Q070": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.46।"]}}, "chemistry-chemical-kinetics_Q071": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.55.", "hi": "ΔS/R = 3.55।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.55."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.55।"]}}, "chemistry-chemical-kinetics_Q072": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.6.", "hi": "log₁₀K = 53.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.6।"]}}, "chemistry-chemical-kinetics_Q073": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.92 = 1.92.", "hi": "i = 1 + (2−1)×0.92 = 1.92।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.92."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-chemical-kinetics_Q074": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.252 M.", "hi": "M_mix = 1.252 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.252 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.252 M।"]}}, "chemistry-chemical-kinetics_Q075": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.61।"]}}, "chemistry-chemical-kinetics_Q076": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.863.", "hi": "ΔS/R = 13.863।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.863."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.863।"]}}, "chemistry-chemical-kinetics_Q077": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.0.", "hi": "log₁₀K = 10.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.0।"]}}, "chemistry-chemical-kinetics_Q078": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.49 = 1.98.", "hi": "i = 1 + (3−1)×0.49 = 1.98।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.98."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.98।"]}}, "chemistry-chemical-kinetics_Q079": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.625 M.", "hi": "M_mix = 0.625 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.625 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.625 M।"]}}, "chemistry-chemical-kinetics_Q080": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q081": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-chemical-kinetics_Q082": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 7.979.", "hi": "ΔS/R = 7.979।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.979."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.979।"]}}, "chemistry-chemical-kinetics_Q083": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.0.", "hi": "log₁₀K = 29.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.0।"]}}, "chemistry-chemical-kinetics_Q084": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.39 = 1.39.", "hi": "i = 1 + (2−1)×0.39 = 1.39।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.39."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.39।"]}}, "chemistry-chemical-kinetics_Q085": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.683 M.", "hi": "M_mix = 1.683 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.683 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.683 M।"]}}, "chemistry-chemical-kinetics_Q086": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-chemical-kinetics_Q087": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.96।"]}}, "chemistry-chemical-kinetics_Q088": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.781.", "hi": "ΔS/R = 12.781।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.781."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.781।"]}}, "chemistry-chemical-kinetics_Q089": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 31.5.", "hi": "log₁₀K = 31.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 31.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 31.5।"]}}, "chemistry-chemical-kinetics_Q090": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.34 = 1.34.", "hi": "i = 1 + (2−1)×0.34 = 1.34।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.34."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-chemical-kinetics_Q091": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.102 M.", "hi": "M_mix = 1.102 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.102 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.102 M।"]}}, "chemistry-chemical-kinetics_Q092": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.45.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.45।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.45."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.45।"]}}, "chemistry-chemical-kinetics_Q093": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.993.", "hi": "ΔS/R = 8.993।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.993."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.993।"]}}, "chemistry-chemical-kinetics_Q094": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 45.4.", "hi": "log₁₀K = 45.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 45.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 45.4।"]}}, "chemistry-chemical-kinetics_Q095": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.62 = 2.86.", "hi": "i = 1 + (4−1)×0.62 = 2.86।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.86."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.86।"]}}, "chemistry-chemical-kinetics_Q096": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.137 M.", "hi": "M_mix = 1.137 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.137 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.137 M।"]}}, "chemistry-chemical-kinetics_Q097": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.18.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.18।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.18."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.18।"]}}, "chemistry-chemical-kinetics_Q098": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.876.", "hi": "ΔS/R = 11.876।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.876."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.876।"]}}, "chemistry-chemical-kinetics_Q099": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.7.", "hi": "log₁₀K = 61.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.7।"]}}, "chemistry-chemical-kinetics_Q100": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.59 = 2.77.", "hi": "i = 1 + (4−1)×0.59 = 2.77।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.77."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.77।"]}}, "chemistry-chemical-kinetics_Q101": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.356 M.", "hi": "M_mix = 1.356 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.356 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.356 M।"]}}, "chemistry-chemical-kinetics_Q102": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.31.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.31।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.31."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.31।"]}}, "chemistry-chemical-kinetics_Q103": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.357.", "hi": "ΔS/R = 5.357।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.357."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.357।"]}}, "chemistry-chemical-kinetics_Q104": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.24 = 1.24.", "hi": "i = 1 + (2−1)×0.24 = 1.24।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.24."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.24।"]}}, "chemistry-chemical-kinetics_Q105": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.776 M.", "hi": "M_mix = 0.776 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.776 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.776 M।"]}}, "chemistry-chemical-kinetics_Q106": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.78।"]}}, "chemistry-chemical-kinetics_Q107": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 7.948.", "hi": "ΔS/R = 7.948।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.948."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.948।"]}}, "chemistry-chemical-kinetics_Q108": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 34.2.", "hi": "log₁₀K = 34.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 34.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 34.2।"]}}, "chemistry-chemical-kinetics_Q109": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.18 = 1.54.", "hi": "i = 1 + (4−1)×0.18 = 1.54।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.54."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-chemical-kinetics_Q110": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.975 M.", "hi": "M_mix = 0.975 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.975 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.975 M।"]}}, "chemistry-chemical-kinetics_Q111": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-chemical-kinetics_Q112": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.4।"]}}, "chemistry-chemical-kinetics_Q113": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.411.", "hi": "ΔS/R = 5.411।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.411."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.411।"]}}, "chemistry-chemical-kinetics_Q114": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.9.", "hi": "log₁₀K = 52.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.9।"]}}, "chemistry-chemical-kinetics_Q115": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.61 = 2.22.", "hi": "i = 1 + (3−1)×0.61 = 2.22।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.22."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.22।"]}}, "chemistry-chemical-kinetics_Q116": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.334 M.", "hi": "M_mix = 0.334 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.334 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.334 M।"]}}, "chemistry-chemical-kinetics_Q117": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-chemical-kinetics_Q118": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.61।"]}}, "chemistry-chemical-kinetics_Q119": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.774.", "hi": "ΔS/R = 14.774।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.774."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.774।"]}}, "chemistry-chemical-kinetics_Q120": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 21.7.", "hi": "log₁₀K = 21.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 21.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 21.7।"]}}, "chemistry-chemical-kinetics_Q121": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.53 = 2.59.", "hi": "i = 1 + (4−1)×0.53 = 2.59।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.59."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.59।"]}}, "chemistry-chemical-kinetics_Q122": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.288 M.", "hi": "M_mix = 1.288 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.288 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.288 M।"]}}, "chemistry-chemical-kinetics_Q123": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.07।"]}}, "chemistry-chemical-kinetics_Q124": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.302.", "hi": "ΔS/R = 6.302।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.302."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.302।"]}}, "chemistry-chemical-kinetics_Q125": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 70.7.", "hi": "log₁₀K = 70.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 70.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 70.7।"]}}, "chemistry-chemical-kinetics_Q126": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.417 M.", "hi": "M_mix = 1.417 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.417 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.417 M।"]}}, "chemistry-chemical-kinetics_Q127": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-chemical-kinetics_Q128": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-chemical-kinetics_Q129": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.347.", "hi": "ΔS/R = 8.347।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.347."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.347।"]}}, "chemistry-chemical-kinetics_Q130": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.4.", "hi": "log₁₀K = 24.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.4।"]}}, "chemistry-chemical-kinetics_Q131": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.75 = 2.5.", "hi": "i = 1 + (3−1)×0.75 = 2.5।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.5."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.5।"]}}, "chemistry-chemical-kinetics_Q132": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.705 M.", "hi": "M_mix = 0.705 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.705 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.705 M।"]}}, "chemistry-chemical-kinetics_Q133": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-chemical-kinetics_Q134": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.88।"]}}, "chemistry-chemical-kinetics_Q135": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.968.", "hi": "ΔS/R = 10.968।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.968."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.968।"]}}, "chemistry-chemical-kinetics_Q136": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.2.", "hi": "log₁₀K = 20.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.2।"]}}, "chemistry-chemical-kinetics_Q137": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.48 = 2.44.", "hi": "i = 1 + (4−1)×0.48 = 2.44।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.44."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-chemical-kinetics_Q138": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.86 M.", "hi": "M_mix = 0.86 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.86 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.86 M।"]}}, "chemistry-chemical-kinetics_Q139": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.57।"]}}, "chemistry-chemical-kinetics_Q140": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 16.432.", "hi": "ΔS/R = 16.432।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.432."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.432।"]}}, "chemistry-chemical-kinetics_Q141": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.8.", "hi": "log₁₀K = 6.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.8।"]}}, "chemistry-chemical-kinetics_Q142": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.72 = 1.72.", "hi": "i = 1 + (2−1)×0.72 = 1.72।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.72."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-chemical-kinetics_Q143": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.862 M.", "hi": "M_mix = 0.862 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.862 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.862 M।"]}}, "chemistry-chemical-kinetics_Q144": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-chemical-kinetics_Q145": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.61।"]}}, "chemistry-chemical-kinetics_Q146": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.913.", "hi": "ΔS/R = 2.913।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.913."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.913।"]}}, "chemistry-chemical-kinetics_Q147": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-chemical-kinetics_Q148": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.19 = 1.57.", "hi": "i = 1 + (4−1)×0.19 = 1.57।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.57."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.57।"]}}, "chemistry-chemical-kinetics_Q149": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.513 M.", "hi": "M_mix = 1.513 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.513 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.513 M।"]}}, "chemistry-chemical-kinetics_Q150": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.42।"]}}, "chemistry-chemical-kinetics_Q151": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.925.", "hi": "ΔS/R = 6.925।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.925."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.925।"]}}, "chemistry-chemical-kinetics_Q152": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.28 = 1.28.", "hi": "i = 1 + (2−1)×0.28 = 1.28।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.28."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.28।"]}}, "chemistry-chemical-kinetics_Q153": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.121 M.", "hi": "M_mix = 2.121 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.121 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.121 M।"]}}, "chemistry-chemical-kinetics_Q154": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.93।"]}}, "chemistry-chemical-kinetics_Q155": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 10.775.", "hi": "ΔS/R = 10.775।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.775."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.775।"]}}, "chemistry-chemical-kinetics_Q156": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.1.", "hi": "log₁₀K = 28.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.1।"]}}, "chemistry-chemical-kinetics_Q157": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.77 = 3.31.", "hi": "i = 1 + (4−1)×0.77 = 3.31।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.31."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.31।"]}}, "chemistry-chemical-kinetics_Q158": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.874 M.", "hi": "M_mix = 0.874 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.874 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.874 M।"]}}, "chemistry-chemical-kinetics_Q159": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.61।"]}}, "chemistry-chemical-kinetics_Q160": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.966.", "hi": "ΔS/R = 2.966।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.966."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.966।"]}}, "chemistry-chemical-kinetics_Q161": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 58.0.", "hi": "log₁₀K = 58.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 58.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 58.0।"]}}, "chemistry-chemical-kinetics_Q162": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.79 = 2.58.", "hi": "i = 1 + (3−1)×0.79 = 2.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.58।"]}}, "chemistry-chemical-kinetics_Q163": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.691 M.", "hi": "M_mix = 0.691 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.691 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.691 M।"]}}, "chemistry-chemical-kinetics_Q164": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.62।"]}}, "chemistry-chemical-kinetics_Q165": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 3.18.", "hi": "ΔS/R = 3.18।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.18."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.18।"]}}, "chemistry-chemical-kinetics_Q166": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 41.7.", "hi": "log₁₀K = 41.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 41.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 41.7।"]}}, "chemistry-chemical-kinetics_Q167": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.17 = 1.34.", "hi": "i = 1 + (3−1)×0.17 = 1.34।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.34."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-chemical-kinetics_Q168": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.723 M.", "hi": "M_mix = 0.723 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.723 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.723 M।"]}}, "chemistry-chemical-kinetics_Q169": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.24.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.24।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.24."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.24।"]}}, "chemistry-chemical-kinetics_Q170": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 15.394.", "hi": "ΔS/R = 15.394।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.394."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.394।"]}}, "chemistry-chemical-kinetics_Q171": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.9.", "hi": "log₁₀K = 14.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.9।"]}}, "chemistry-chemical-kinetics_Q172": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.46 = 2.38.", "hi": "i = 1 + (4−1)×0.46 = 2.38।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.38."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.38।"]}}, "chemistry-chemical-kinetics_Q173": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.974 M.", "hi": "M_mix = 0.974 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.974 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.974 M।"]}}, "chemistry-chemical-kinetics_Q174": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.57।"]}}, "chemistry-chemical-kinetics_Q175": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 1.648.", "hi": "ΔS/R = 1.648।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.648."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.648।"]}}, "chemistry-chemical-kinetics_Q176": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.3.", "hi": "log₁₀K = 17.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.3।"]}}, "chemistry-chemical-kinetics_Q177": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.44 = 1.44.", "hi": "i = 1 + (2−1)×0.44 = 1.44।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.44."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.44।"]}}, "chemistry-chemical-kinetics_Q178": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.426 M.", "hi": "M_mix = 1.426 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.426 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.426 M।"]}}, "chemistry-chemical-kinetics_Q179": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.79।"]}}, "chemistry-chemical-kinetics_Q180": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 11.593.", "hi": "ΔS/R = 11.593।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.593."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.593।"]}}, "chemistry-chemical-kinetics_Q181": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.4.", "hi": "log₁₀K = 16.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.4।"]}}, "chemistry-chemical-kinetics_Q182": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.2 = 1.6.", "hi": "i = 1 + (4−1)×0.2 = 1.6।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.6."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-chemical-kinetics_Q183": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.708 M.", "hi": "M_mix = 0.708 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.708 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.708 M।"]}}, "chemistry-chemical-kinetics_Q184": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q185": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.02।"]}}, "chemistry-chemical-kinetics_Q186": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.699.", "hi": "ΔS/R = 11.699।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.699."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.699।"]}}, "chemistry-chemical-kinetics_Q187": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.2.", "hi": "log₁₀K = 33.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.2।"]}}, "chemistry-chemical-kinetics_Q188": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.54 = 2.62.", "hi": "i = 1 + (4−1)×0.54 = 2.62।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.62."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.62।"]}}, "chemistry-chemical-kinetics_Q189": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.205 M.", "hi": "M_mix = 0.205 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.205 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.205 M।"]}}, "chemistry-chemical-kinetics_Q190": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-chemical-kinetics_Q191": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.867.", "hi": "ΔS/R = 2.867।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.867."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.867।"]}}, "chemistry-chemical-kinetics_Q192": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-chemical-kinetics_Q193": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.52 = 2.04.", "hi": "i = 1 + (3−1)×0.52 = 2.04।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.04."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.04।"]}}, "chemistry-chemical-kinetics_Q194": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.941 M.", "hi": "M_mix = 1.941 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.941 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.941 M।"]}}, "chemistry-chemical-kinetics_Q195": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-chemical-kinetics_Q196": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.61।"]}}, "chemistry-chemical-kinetics_Q197": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.482.", "hi": "ΔS/R = 14.482।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.482."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.482।"]}}, "chemistry-chemical-kinetics_Q198": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.2.", "hi": "log₁₀K = 30.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.2।"]}}, "chemistry-chemical-kinetics_Q199": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.45 = 1.9.", "hi": "i = 1 + (3−1)×0.45 = 1.9।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.9."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-chemical-kinetics_Q200": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.145 M.", "hi": "M_mix = 1.145 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.145 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.145 M।"]}}, "chemistry-chemical-kinetics_Q201": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q202": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-chemical-kinetics_Q203": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.146.", "hi": "ΔS/R = 2.146।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.146."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.146।"]}}, "chemistry-chemical-kinetics_Q204": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 8.5.", "hi": "log₁₀K = 8.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 8.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 8.5।"]}}, "chemistry-chemical-kinetics_Q205": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-chemical-kinetics_Q206": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.226 M.", "hi": "M_mix = 0.226 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.226 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.226 M।"]}}, "chemistry-chemical-kinetics_Q207": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.55।"]}}, "chemistry-chemical-kinetics_Q208": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.471.", "hi": "ΔS/R = 10.471।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.471."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.471।"]}}, "chemistry-chemical-kinetics_Q209": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.76 = 1.76.", "hi": "i = 1 + (2−1)×0.76 = 1.76।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.76."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.76।"]}}, "chemistry-chemical-kinetics_Q210": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.319 M.", "hi": "M_mix = 1.319 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.319 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.319 M।"]}}, "chemistry-chemical-kinetics_Q211": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-chemical-kinetics_Q212": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.548.", "hi": "ΔS/R = 9.548।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.548."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.548।"]}}, "chemistry-chemical-kinetics_Q213": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.2.", "hi": "log₁₀K = 13.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.2।"]}}, "chemistry-chemical-kinetics_Q214": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.88 = 3.64.", "hi": "i = 1 + (4−1)×0.88 = 3.64।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.64."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.64।"]}}, "chemistry-chemical-kinetics_Q215": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.135 M.", "hi": "M_mix = 1.135 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.135 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.135 M।"]}}, "chemistry-chemical-kinetics_Q216": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-chemical-kinetics_Q217": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.92.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.92।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.92."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.92।"]}}, "chemistry-chemical-kinetics_Q218": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.218.", "hi": "ΔS/R = 2.218।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.218."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.218।"]}}, "chemistry-chemical-kinetics_Q219": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.9.", "hi": "log₁₀K = 16.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.9।"]}}, "chemistry-chemical-kinetics_Q220": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-chemical-kinetics_Q221": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.149 M.", "hi": "M_mix = 1.149 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.149 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.149 M।"]}}, "chemistry-chemical-kinetics_Q222": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-chemical-kinetics_Q223": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.4।"]}}, "chemistry-chemical-kinetics_Q224": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 5.96.", "hi": "ΔS/R = 5.96।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.96."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.96।"]}}, "chemistry-chemical-kinetics_Q225": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 37.3.", "hi": "log₁₀K = 37.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 37.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 37.3।"]}}, "chemistry-chemical-kinetics_Q226": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.38 = 1.76.", "hi": "i = 1 + (3−1)×0.38 = 1.76।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.76."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.76।"]}}, "chemistry-chemical-kinetics_Q227": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.957 M.", "hi": "M_mix = 0.957 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.957 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.957 M।"]}}, "chemistry-chemical-kinetics_Q228": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.55।"]}}, "chemistry-chemical-kinetics_Q229": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.56.", "hi": "ΔS/R = 2.56।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.56."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.56।"]}}, "chemistry-chemical-kinetics_Q230": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.5.", "hi": "log₁₀K = 28.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.5।"]}}, "chemistry-chemical-kinetics_Q231": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.714 M.", "hi": "M_mix = 1.714 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.714 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.714 M।"]}}, "chemistry-chemical-kinetics_Q232": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-chemical-kinetics_Q233": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.88।"]}}, "chemistry-chemical-kinetics_Q234": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.972.", "hi": "ΔS/R = 2.972।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.972."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.972।"]}}, "chemistry-chemical-kinetics_Q235": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.9.", "hi": "log₁₀K = 22.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.9।"]}}, "chemistry-chemical-kinetics_Q236": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.15 = 1.15.", "hi": "i = 1 + (2−1)×0.15 = 1.15।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.15."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.15।"]}}, "chemistry-chemical-kinetics_Q237": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.403 M.", "hi": "M_mix = 0.403 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.403 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.403 M।"]}}, "chemistry-chemical-kinetics_Q238": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.07।"]}}, "chemistry-chemical-kinetics_Q239": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 13.184.", "hi": "ΔS/R = 13.184।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.184."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.184।"]}}, "chemistry-chemical-kinetics_Q240": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.3 = 1.3.", "hi": "i = 1 + (2−1)×0.3 = 1.3।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.3."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-chemical-kinetics_Q241": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.365 M.", "hi": "M_mix = 0.365 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.365 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.365 M।"]}}, "chemistry-chemical-kinetics_Q242": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.76.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.76।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.76."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.76।"]}}, "chemistry-chemical-kinetics_Q243": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 3.971.", "hi": "ΔS/R = 3.971।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.971."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.971।"]}}, "chemistry-chemical-kinetics_Q244": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.5.", "hi": "log₁₀K = 17.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.5।"]}}, "chemistry-chemical-kinetics_Q245": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.36 = 1.36.", "hi": "i = 1 + (2−1)×0.36 = 1.36।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.36."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.36।"]}}, "chemistry-chemical-kinetics_Q246": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.533 M.", "hi": "M_mix = 1.533 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.533 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.533 M।"]}}, "chemistry-chemical-kinetics_Q247": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q248": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.36।"]}}, "chemistry-chemical-kinetics_Q249": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.401.", "hi": "ΔS/R = 9.401।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.401."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.401।"]}}, "chemistry-chemical-kinetics_Q250": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.4.", "hi": "log₁₀K = 61.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.4।"]}}, "chemistry-chemical-kinetics_Q251": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.34 = 2.02.", "hi": "i = 1 + (4−1)×0.34 = 2.02।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.02."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.02।"]}}, "chemistry-chemical-kinetics_Q252": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.453 M.", "hi": "M_mix = 1.453 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.453 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.453 M।"]}}, "chemistry-chemical-kinetics_Q253": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.16।"]}}, "chemistry-chemical-kinetics_Q254": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.96.", "hi": "ΔS/R = 9.96।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.96."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.96।"]}}, "chemistry-chemical-kinetics_Q255": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.6.", "hi": "log₁₀K = 3.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.6।"]}}, "chemistry-chemical-kinetics_Q256": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.27 = 1.27.", "hi": "i = 1 + (2−1)×0.27 = 1.27।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.27."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.27।"]}}, "chemistry-chemical-kinetics_Q257": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.795 M.", "hi": "M_mix = 0.795 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.795 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.795 M।"]}}, "chemistry-chemical-kinetics_Q258": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.2।"]}}, "chemistry-chemical-kinetics_Q259": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.194.", "hi": "ΔS/R = 12.194।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.194."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.194।"]}}, "chemistry-chemical-kinetics_Q260": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.6.", "hi": "log₁₀K = 13.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.6।"]}}, "chemistry-chemical-kinetics_Q261": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.642 M.", "hi": "M_mix = 1.642 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.642 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.642 M।"]}}, "chemistry-chemical-kinetics_Q262": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-chemical-kinetics_Q263": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.0।"]}}, "chemistry-chemical-kinetics_Q264": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 15.69.", "hi": "ΔS/R = 15.69।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.69."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.69।"]}}, "chemistry-chemical-kinetics_Q265": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.9.", "hi": "log₁₀K = 36.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.9।"]}}, "chemistry-chemical-kinetics_Q266": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.915 M.", "hi": "M_mix = 0.915 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.915 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.915 M।"]}}, "chemistry-chemical-kinetics_Q267": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.81।"]}}, "chemistry-chemical-kinetics_Q268": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.155.", "hi": "ΔS/R = 11.155।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.155."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.155।"]}}, "chemistry-chemical-kinetics_Q269": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.89 = 1.89.", "hi": "i = 1 + (2−1)×0.89 = 1.89।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.89."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.89।"]}}, "chemistry-chemical-kinetics_Q270": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.093 M.", "hi": "M_mix = 1.093 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.093 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.093 M।"]}}, "chemistry-chemical-kinetics_Q271": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-chemical-kinetics_Q272": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.46।"]}}, "chemistry-chemical-kinetics_Q273": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 12.838.", "hi": "ΔS/R = 12.838।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.838."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.838।"]}}, "chemistry-chemical-kinetics_Q274": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.8.", "hi": "log₁₀K = 50.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.8।"]}}, "chemistry-chemical-kinetics_Q275": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.41 = 1.41.", "hi": "i = 1 + (2−1)×0.41 = 1.41।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.41."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.41।"]}}, "chemistry-chemical-kinetics_Q276": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.875 M.", "hi": "M_mix = 0.875 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.875 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.875 M।"]}}, "chemistry-chemical-kinetics_Q277": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-chemical-kinetics_Q278": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.85।"]}}, "chemistry-chemical-kinetics_Q279": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.906.", "hi": "ΔS/R = 14.906।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.906."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.906।"]}}, "chemistry-chemical-kinetics_Q280": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.1.", "hi": "log₁₀K = 4.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.1।"]}}, "chemistry-chemical-kinetics_Q281": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.48 = 1.48.", "hi": "i = 1 + (2−1)×0.48 = 1.48।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.48."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-chemical-kinetics_Q282": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.657 M.", "hi": "M_mix = 0.657 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.657 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.657 M।"]}}, "chemistry-chemical-kinetics_Q283": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.88।"]}}, "chemistry-chemical-kinetics_Q284": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.438.", "hi": "ΔS/R = 8.438।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.438."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.438।"]}}, "chemistry-chemical-kinetics_Q285": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.8.", "hi": "log₁₀K = 30.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.8।"]}}, "chemistry-chemical-kinetics_Q286": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-chemical-kinetics_Q287": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.042 M.", "hi": "M_mix = 2.042 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.042 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.042 M।"]}}, "chemistry-chemical-kinetics_Q288": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.01।"]}}, "chemistry-chemical-kinetics_Q289": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.377.", "hi": "ΔS/R = 14.377।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.377."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.377।"]}}, "chemistry-chemical-kinetics_Q290": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.3.", "hi": "log₁₀K = 16.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.3।"]}}, "chemistry-chemical-kinetics_Q291": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.29 = 1.29.", "hi": "i = 1 + (2−1)×0.29 = 1.29।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.29."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.29।"]}}, "chemistry-chemical-kinetics_Q292": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.683 M.", "hi": "M_mix = 1.683 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.683 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.683 M।"]}}, "chemistry-chemical-kinetics_Q293": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.34।"]}}, "chemistry-chemical-kinetics_Q294": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.769.", "hi": "ΔS/R = 2.769।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.769."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.769।"]}}, "chemistry-chemical-kinetics_Q295": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.0.", "hi": "log₁₀K = 22.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.0।"]}}, "chemistry-chemical-kinetics_Q296": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.643 M.", "hi": "M_mix = 1.643 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.643 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.643 M।"]}}, "chemistry-chemical-kinetics_Q297": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-chemical-kinetics_Q298": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.55।"]}}, "chemistry-chemical-kinetics_Q299": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.563.", "hi": "ΔS/R = 12.563।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.563."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.563।"]}}, "chemistry-chemical-kinetics_Q300": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.7.", "hi": "log₁₀K = 29.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.7।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["chemistry-chemical-kinetics"] = {
+  "questions": [
+    {
+      "id": "chemistry-chemical-kinetics_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A first-order reaction has a half-life of 10 minutes. How long will it take for 75% of the reactant to decompose?",
+        "hi": "एक प्रथम कोटि अभिक्रिया की अर्ध-आयु 10 मिनट है। अभिकारक के 75% विघटित होने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What are the units of the rate constant k for a reaction of overall order 0 (concentration in mol/L, time in s)?",
+        "hi": "संपूर्ण कोटि 0 की अभिक्रिया के लिए वेग स्थिरांक k की इकाई क्या है (सांद्रता mol/L और समय s में)?"
+      },
+      "options": [
+        {
+          "en": "mol·L⁻¹·s⁻¹",
+          "hi": "mol·L⁻¹·s⁻¹"
+        },
+        {
+          "en": "L·mol⁻¹·s⁻¹",
+          "hi": "L·mol⁻¹·s⁻¹"
+        },
+        {
+          "en": "L²·mol⁻²·s⁻¹",
+          "hi": "L²·mol⁻²·s⁻¹"
+        },
+        {
+          "en": "s⁻¹",
+          "hi": "s⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q003",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction fluorite has a half-life of 25 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया fluorite की अर्ध-आयु 25 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q004",
+      "difficulty": "Easy",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In kinetic study halite, a reaction is found to follow overall order 2. What are the units of its rate constant k?",
+        "hi": "बलगतिकी अध्ययन halite में एक अभिक्रिया की कुल कोटि 2 पाई जाती है। इसके वेग स्थिरांक k का मात्रक क्या है?"
+      },
+      "options": [
+        {
+          "en": "mol·L⁻¹·s⁻¹",
+          "hi": "mol·L⁻¹·s⁻¹"
+        },
+        {
+          "en": "s⁻¹",
+          "hi": "s⁻¹"
+        },
+        {
+          "en": "L²·mol⁻²·s⁻¹",
+          "hi": "L²·mol⁻²·s⁻¹"
+        },
+        {
+          "en": "L·mol⁻¹·s⁻¹",
+          "hi": "L·mol⁻¹·s⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q005",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #103), step enthalpies are ΔH₁ = 20 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #103) में पद एन्थैल्पी ΔH₁ = 20 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-25 kJ",
+          "hi": "-25 kJ"
+        },
+        {
+          "en": "66 kJ",
+          "hi": "66 kJ"
+        },
+        {
+          "en": "61 kJ",
+          "hi": "61 kJ"
+        },
+        {
+          "en": "69 kJ",
+          "hi": "69 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q006",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction halite obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया halite वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q007",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction fluorite obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया fluorite वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q008",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition halite, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन halite के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q009",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition fluorite, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन fluorite के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q010",
+      "difficulty": "Easy",
+      "topic": "Chemical Kinetics",
+      "subtopic": "Order, Arrhenius & Catalysis",
+      "question": {
+        "en": "For a zero-order reaction, how does the half-life t_{1/2} depend on the initial reactant concentration [A]₀?",
+        "hi": "शून्य कोटि अभिक्रिया के लिए अर्ध-आयु t_{1/2} प्रारंभिक सांद्रता [A]₀ पर कैसे निर्भर करती है?"
+      },
+      "options": [
+        {
+          "en": "Independent of [A]₀",
+          "hi": "[A]₀ से स्वतंत्र"
+        },
+        {
+          "en": "Directly proportional to [A]₀",
+          "hi": "[A]₀ के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to [A]₀",
+          "hi": "[A]₀ के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to [A]₀²",
+          "hi": "[A]₀² के व्युत्क्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q011",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor fluorite undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर fluorite में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "35%",
+          "hi": "35%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q012",
+      "difficulty": "Easy",
+      "topic": "Chemical Kinetics",
+      "subtopic": "Order, Arrhenius & Catalysis",
+      "question": {
+        "en": "In the Arrhenius equation k = A e^(−E_a / RT), what is the slope of the linear plot of ln k versus 1/T?",
+        "hi": "आरहेनियस समीकरण k = A e^(−E_a / RT) में ln k तथा 1/T के बीच रैखिक ग्राफ की ढाल क्या होती है?"
+      },
+      "options": [
+        {
+          "en": "−E_a / R",
+          "hi": "−E_a / R"
+        },
+        {
+          "en": "+E_a / R",
+          "hi": "+E_a / R"
+        },
+        {
+          "en": "−E_a / (2.303 R)",
+          "hi": "−E_a / (2.303 R)"
+        },
+        {
+          "en": "ln A",
+          "hi": "ln A"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q013",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction galena has a half-life of 30 min. What percentage of the initial reactant remains after 90 min?",
+        "hi": "प्रथम कोटि अभिक्रिया galena की अर्ध-आयु 30 min है। 90 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q014",
+      "difficulty": "Easy",
+      "topic": "Chemical Kinetics",
+      "subtopic": "Order, Arrhenius & Catalysis",
+      "question": {
+        "en": "Which statement correctly distinguishes molecularity from order of a reaction?",
+        "hi": "अभिक्रिया की आण्विकता और कोटि में सही अंतर कौन-सा कथन बताता है?"
+      },
+      "options": [
+        {
+          "en": "Order can never be zero or fractional",
+          "hi": "कोटि कभी शून्य या भिन्नात्मक नहीं हो सकती"
+        },
+        {
+          "en": "Molecularity can be negative or fractional",
+          "hi": "आण्विकता ऋणात्मक या भिन्नात्मक हो सकती है"
+        },
+        {
+          "en": "Order is always equal to stoichiometric sum",
+          "hi": "कोटि सदैव रससमीकरणमितीय गुणांकों के योग के बराबर होती है"
+        },
+        {
+          "en": "Molecularity applies only to elementary steps and is always a positive integer",
+          "hi": "आण्विकता केवल प्राथमिक पदों पर लागू होती है और सदैव धनात्मक पूर्णांक होती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q015",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #104), 90 mL of 3 M solution is diluted to 30 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #104) में 3 M विलयन के 90 mL को 30 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q016",
+      "difficulty": "Easy",
+      "topic": "Chemical Kinetics",
+      "subtopic": "Order, Arrhenius & Catalysis",
+      "question": {
+        "en": "How does a positive catalyst accelerate a chemical reaction?",
+        "hi": "धनात्मक उत्प्रेरक रासायनिक अभिक्रिया की दर को कैसे बढ़ाता है?"
+      },
+      "options": [
+        {
+          "en": "By changing the equilibrium constant K_eq",
+          "hi": "साम्य स्थिरांक K_eq को बदलकर"
+        },
+        {
+          "en": "By increasing ΔH of the reaction",
+          "hi": "अभिक्रिया की ΔH बढ़ाकर"
+        },
+        {
+          "en": "By providing an alternate pathway with lower activation energy E_a",
+          "hi": "कम सक्रियण ऊर्जा E_a वाला वैकल्पिक पथ प्रदान करके"
+        },
+        {
+          "en": "By shifting ΔG° to more negative values",
+          "hi": "ΔG° को अधिक ऋणात्मक करके"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q017",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction galena obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया galena वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q018",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction alpha has a half-life of 5 min. What percentage of the initial reactant remains after 10 min?",
+        "hi": "प्रथम कोटि अभिक्रिया alpha की अर्ध-आयु 5 min है। 10 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q019",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition galena, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन galena के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q020",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #105) following A + 2B → C, 5 mol of A reacts with 8 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #105) में अभिक्रिया A + 2B → C के लिए 5 mol A की 8 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q021",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor galena undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर galena में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q022",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction alpha obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया alpha वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q023",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction halite has a half-life of 5 min. What percentage of the initial reactant remains after 20 min?",
+        "hi": "प्रथम कोटि अभिक्रिया halite की अर्ध-आयु 5 min है। 20 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q024",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition alpha, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन alpha के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q025",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor alpha undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर alpha में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q026",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction beta has a half-life of 10 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया beta की अर्ध-आयु 10 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q027",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #106) with first-order half-life 14 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #106) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 14 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 min",
+          "hi": "41 min"
+        },
+        {
+          "en": "42 min",
+          "hi": "42 min"
+        },
+        {
+          "en": "14 min",
+          "hi": "14 min"
+        },
+        {
+          "en": "56 min",
+          "hi": "56 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q028",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction beta obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया beta वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q029",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition beta, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन beta के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor beta undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर beta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q031",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction gamma has a half-life of 15 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया gamma की अर्ध-आयु 15 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q032",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #107), step enthalpies are ΔH₁ = 60 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #107) में पद एन्थैल्पी ΔH₁ = 60 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 kJ",
+          "hi": "15 kJ"
+        },
+        {
+          "en": "106 kJ",
+          "hi": "106 kJ"
+        },
+        {
+          "en": "101 kJ",
+          "hi": "101 kJ"
+        },
+        {
+          "en": "109 kJ",
+          "hi": "109 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q033",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction gamma obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया gamma वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q034",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition gamma, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन gamma के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q035",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor gamma undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर gamma में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        },
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        },
+        {
+          "en": "470/7%",
+          "hi": "470/7%"
+        },
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q036",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction delta has a half-life of 20 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया delta की अर्ध-आयु 20 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q037",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #108), 90 mL of 7 M solution is diluted to 70 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #108) में 7 M विलयन के 90 mL को 70 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q038",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction delta obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया delta वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q039",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition delta, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन delta के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q040",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor delta undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर delta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "145/2%",
+          "hi": "145/2%"
+        },
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        },
+        {
+          "en": "125/4%",
+          "hi": "125/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q041",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction epsilon has a half-life of 25 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया epsilon की अर्ध-आयु 25 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q042",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #109) following A + 2B → C, 9 mol of A reacts with 16 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #109) में अभिक्रिया A + 2B → C के लिए 9 mol A की 16 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q043",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction epsilon obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया epsilon वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q044",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition epsilon, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन epsilon के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q045",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor epsilon undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर epsilon में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q046",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction zeta has a half-life of 30 min. What percentage of the initial reactant remains after 90 min?",
+        "hi": "प्रथम कोटि अभिक्रिया zeta की अर्ध-आयु 30 min है। 90 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q047",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #110) with first-order half-life 18 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #110) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 18 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 min",
+          "hi": "53 min"
+        },
+        {
+          "en": "54 min",
+          "hi": "54 min"
+        },
+        {
+          "en": "18 min",
+          "hi": "18 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q048",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction zeta obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया zeta वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q049",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition zeta, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन zeta के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q050",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor zeta undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर zeta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        },
+        {
+          "en": "370/7%",
+          "hi": "370/7%"
+        },
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        },
+        {
+          "en": "150/7%",
+          "hi": "150/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q051",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction eta has a half-life of 5 min. What percentage of the initial reactant remains after 20 min?",
+        "hi": "प्रथम कोटि अभिक्रिया eta की अर्ध-आयु 5 min है। 20 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q052",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #111), step enthalpies are ΔH₁ = 100 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #111) में पद एन्थैल्पी ΔH₁ = 100 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 kJ",
+          "hi": "55 kJ"
+        },
+        {
+          "en": "146 kJ",
+          "hi": "146 kJ"
+        },
+        {
+          "en": "141 kJ",
+          "hi": "141 kJ"
+        },
+        {
+          "en": "149 kJ",
+          "hi": "149 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q053",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction eta obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया eta वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q054",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition eta, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन eta के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q055",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor eta undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर eta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q056",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction theta has a half-life of 10 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया theta की अर्ध-आयु 10 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q057",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #112), 90 mL of 11 M solution is diluted to 110 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #112) में 11 M विलयन के 90 mL को 110 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q058",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction theta obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया theta वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q059",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition theta, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन theta के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor theta undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर theta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        },
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        },
+        {
+          "en": "590/9%",
+          "hi": "590/9%"
+        },
+        {
+          "en": "250/9%",
+          "hi": "250/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q061",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction iota has a half-life of 15 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया iota की अर्ध-आयु 15 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q062",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #113) following A + 2B → C, 13 mol of A reacts with 24 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #113) में अभिक्रिया A + 2B → C के लिए 13 mol A की 24 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "37 mol",
+          "hi": "37 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q063",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction iota obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया iota वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q064",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition iota, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन iota के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q065",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor iota undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर iota में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/7%",
+          "hi": "500/7%"
+        },
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        },
+        {
+          "en": "270/7%",
+          "hi": "270/7%"
+        },
+        {
+          "en": "100/7%",
+          "hi": "100/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q066",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction kappa has a half-life of 20 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया kappa की अर्ध-आयु 20 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q067",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #114) with first-order half-life 22 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #114) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 22 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 min",
+          "hi": "65 min"
+        },
+        {
+          "en": "66 min",
+          "hi": "66 min"
+        },
+        {
+          "en": "22 min",
+          "hi": "22 min"
+        },
+        {
+          "en": "88 min",
+          "hi": "88 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q068",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction kappa obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया kappa वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q069",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition kappa, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन kappa के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q070",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor kappa undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर kappa में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        },
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "95/2%",
+          "hi": "95/2%"
+        },
+        {
+          "en": "75/4%",
+          "hi": "75/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q071",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction lambda has a half-life of 25 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया lambda की अर्ध-आयु 25 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q072",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #115), step enthalpies are ΔH₁ = 140 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #115) में पद एन्थैल्पी ΔH₁ = 140 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95 kJ",
+          "hi": "95 kJ"
+        },
+        {
+          "en": "186 kJ",
+          "hi": "186 kJ"
+        },
+        {
+          "en": "181 kJ",
+          "hi": "181 kJ"
+        },
+        {
+          "en": "189 kJ",
+          "hi": "189 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q073",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction lambda obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया lambda वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q074",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition lambda, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन lambda के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q075",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor lambda undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर lambda में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        },
+        {
+          "en": "490/9%",
+          "hi": "490/9%"
+        },
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For the reaction A + B → C, doubling [A] at constant [B] multiplies the initial rate by 2, while doubling [B] at constant [A] multiplies the initial rate by 4. What is the overall order of the reaction?",
+        "hi": "अभिक्रिया A + B → C के लिए, [B] स्थिर रखकर [A] दोगुना करने पर प्रारंभिक वेग 2 गुना हो जाता है, तथा [A] स्थिर रखकर [B] दोगुना करने पर प्रारंभिक वेग 4 गुना हो जाता है। अभिक्रिया की कुल कोटि क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "The rate constant of a reaction increases by a factor of e^2 when the temperature is raised from 300 K to 600 K. Find the activation energy E_a in terms of R.",
+        "hi": "जब ताप को 300 K से बढ़ाकर 600 K किया जाता है, तो अभिक्रिया का वेग स्थिरांक e^2 गुना हो जाता है। R के पदों में सक्रियण ऊर्जा E_a ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "2400 R",
+          "hi": "2400 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q078",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor halite undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर halite में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q079",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #116), 90 mL of 15 M solution is diluted to 150 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #116) में 15 M विलयन के 90 mL को 150 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q080",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction ilmenite has a half-life of 10 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया ilmenite की अर्ध-आयु 10 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q081",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction ilmenite obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया ilmenite वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q082",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction mu has a half-life of 30 min. What percentage of the initial reactant remains after 150 min?",
+        "hi": "प्रथम कोटि अभिक्रिया mu की अर्ध-आयु 30 min है। 150 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q083",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition ilmenite, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन ilmenite के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q084",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #117) following A + 2B → C, 17 mol of A reacts with 32 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #117) में अभिक्रिया A + 2B → C के लिए 17 mol A की 32 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "49 mol",
+          "hi": "49 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q085",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor ilmenite undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर ilmenite में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "600/11%",
+          "hi": "600/11%"
+        },
+        {
+          "en": "610/11%",
+          "hi": "610/11%"
+        },
+        {
+          "en": "250/11%",
+          "hi": "250/11%"
+        },
+        {
+          "en": "500/11%",
+          "hi": "500/11%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q086",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction mu obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया mu वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q087",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction jasper has a half-life of 15 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया jasper की अर्ध-आयु 15 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q088",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition mu, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन mu के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q089",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor mu undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर mu में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q090",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction nu has a half-life of 5 min. What percentage of the initial reactant remains after 10 min?",
+        "hi": "प्रथम कोटि अभिक्रिया nu की अर्ध-आयु 5 min है। 10 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q091",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #118) with first-order half-life 26 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #118) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 26 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 min",
+          "hi": "77 min"
+        },
+        {
+          "en": "78 min",
+          "hi": "78 min"
+        },
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "104 min",
+          "hi": "104 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q092",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction nu obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया nu वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q093",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition nu, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन nu के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor nu undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर nu में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "35%",
+          "hi": "35%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q095",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction xi has a half-life of 10 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया xi की अर्ध-आयु 10 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q096",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #119), step enthalpies are ΔH₁ = 180 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #119) में पद एन्थैल्पी ΔH₁ = 180 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 kJ",
+          "hi": "135 kJ"
+        },
+        {
+          "en": "226 kJ",
+          "hi": "226 kJ"
+        },
+        {
+          "en": "221 kJ",
+          "hi": "221 kJ"
+        },
+        {
+          "en": "229 kJ",
+          "hi": "229 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q097",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction xi obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया xi वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q098",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition xi, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन xi के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q099",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor xi undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर xi में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q100",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction omicron has a half-life of 15 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया omicron की अर्ध-आयु 15 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q101",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #120), 100 mL of 2 M solution is diluted to 20 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #120) में 2 M विलयन के 100 mL को 20 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q102",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction omicron obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया omicron वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q103",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition omicron, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन omicron के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q104",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor omicron undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर omicron में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q105",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction rho has a half-life of 20 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया rho की अर्ध-आयु 20 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q106",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #121) following A + 2B → C, 4 mol of A reacts with 6 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #121) में अभिक्रिया A + 2B → C के लिए 4 mol A की 6 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q107",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction rho obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया rho वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q108",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition rho, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन rho के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q109",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor rho undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर rho में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "600/11%",
+          "hi": "600/11%"
+        },
+        {
+          "en": "500/11%",
+          "hi": "500/11%"
+        },
+        {
+          "en": "610/11%",
+          "hi": "610/11%"
+        },
+        {
+          "en": "250/11%",
+          "hi": "250/11%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q110",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction sigma has a half-life of 25 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया sigma की अर्ध-आयु 25 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q111",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #122) with first-order half-life 14 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #122) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 14 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 min",
+          "hi": "41 min"
+        },
+        {
+          "en": "42 min",
+          "hi": "42 min"
+        },
+        {
+          "en": "14 min",
+          "hi": "14 min"
+        },
+        {
+          "en": "56 min",
+          "hi": "56 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q112",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction sigma obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया sigma वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q113",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition sigma, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन sigma के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q114",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor sigma undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर sigma में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "700/9%",
+          "hi": "700/9%"
+        },
+        {
+          "en": "290/9%",
+          "hi": "290/9%"
+        },
+        {
+          "en": "100/9%",
+          "hi": "100/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q115",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction tau has a half-life of 30 min. What percentage of the initial reactant remains after 90 min?",
+        "hi": "प्रथम कोटि अभिक्रिया tau की अर्ध-आयु 30 min है। 90 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q116",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #123), step enthalpies are ΔH₁ = 50 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #123) में पद एन्थैल्पी ΔH₁ = 50 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 kJ",
+          "hi": "0 kJ"
+        },
+        {
+          "en": "101 kJ",
+          "hi": "101 kJ"
+        },
+        {
+          "en": "96 kJ",
+          "hi": "96 kJ"
+        },
+        {
+          "en": "104 kJ",
+          "hi": "104 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q117",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction tau obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया tau वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q118",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition tau, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन tau के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor tau undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर tau में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q120",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction upsilon has a half-life of 5 min. What percentage of the initial reactant remains after 20 min?",
+        "hi": "प्रथम कोटि अभिक्रिया upsilon की अर्ध-आयु 5 min है। 20 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q121",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #124), 100 mL of 6 M solution is diluted to 60 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #124) में 6 M विलयन के 100 mL को 60 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q122",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction upsilon obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया upsilon वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q123",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition upsilon, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन upsilon के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q124",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor upsilon undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर upsilon में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "700/11%",
+          "hi": "700/11%"
+        },
+        {
+          "en": "510/11%",
+          "hi": "510/11%"
+        },
+        {
+          "en": "200/11%",
+          "hi": "200/11%"
+        },
+        {
+          "en": "400/11%",
+          "hi": "400/11%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q125",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction phi has a half-life of 10 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया phi की अर्ध-आयु 10 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q126",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #125) following A + 2B → C, 8 mol of A reacts with 14 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #125) में अभिक्रिया A + 2B → C के लिए 8 mol A की 14 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q127",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction phi obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया phi वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q128",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition phi, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन phi के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor phi undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर phi में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "125/3%",
+          "hi": "125/3%"
+        },
+        {
+          "en": "175/3%",
+          "hi": "175/3%"
+        },
+        {
+          "en": "155/3%",
+          "hi": "155/3%"
+        },
+        {
+          "en": "125/6%",
+          "hi": "125/6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q130",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction chi has a half-life of 15 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया chi की अर्ध-आयु 15 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q131",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #126) with first-order half-life 18 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #126) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 18 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 min",
+          "hi": "53 min"
+        },
+        {
+          "en": "54 min",
+          "hi": "54 min"
+        },
+        {
+          "en": "18 min",
+          "hi": "18 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q132",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction chi obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया chi वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q133",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition chi, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन chi के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor chi undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर chi में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q135",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction psi has a half-life of 20 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया psi की अर्ध-आयु 20 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q136",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #127), step enthalpies are ΔH₁ = 90 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #127) में पद एन्थैल्पी ΔH₁ = 90 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 kJ",
+          "hi": "40 kJ"
+        },
+        {
+          "en": "141 kJ",
+          "hi": "141 kJ"
+        },
+        {
+          "en": "136 kJ",
+          "hi": "136 kJ"
+        },
+        {
+          "en": "144 kJ",
+          "hi": "144 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q137",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction psi obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया psi वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q138",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition psi, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन psi के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor psi undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर psi में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q140",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction omega has a half-life of 25 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया omega की अर्ध-आयु 25 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q141",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #128), 100 mL of 10 M solution is diluted to 100 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #128) में 10 M विलयन के 100 mL को 100 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q142",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction omega obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया omega वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q143",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition omega, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन omega के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor omega undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर omega में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        },
+        {
+          "en": "470/7%",
+          "hi": "470/7%"
+        },
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        },
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q145",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction acetal has a half-life of 30 min. What percentage of the initial reactant remains after 150 min?",
+        "hi": "प्रथम कोटि अभिक्रिया acetal की अर्ध-आयु 30 min है। 150 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q146",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #129) following A + 2B → C, 12 mol of A reacts with 22 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #129) में अभिक्रिया A + 2B → C के लिए 12 mol A की 22 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q147",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction acetal obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया acetal वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q148",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition acetal, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन acetal के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q149",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor acetal undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर acetal में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "145/2%",
+          "hi": "145/2%"
+        },
+        {
+          "en": "125/4%",
+          "hi": "125/4%"
+        },
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q150",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction benzyl has a half-life of 5 min. What percentage of the initial reactant remains after 10 min?",
+        "hi": "प्रथम कोटि अभिक्रिया benzyl की अर्ध-आयु 5 min है। 10 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A undergoes two parallel first-order reactions: A → B (k₁ = 1/50 s⁻¹) and A → C (k₂ = 3/50 s⁻¹). What percentage of A is converted into B after complete reaction?",
+        "hi": "A दो समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 1/50 s⁻¹) और A → C (k₂ = 3/50 s⁻¹) से गुजरता है। पूर्ण अभिक्रिया के बाद A का कितना प्रतिशत B में परिवर्तित होगा?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "For the gas-phase first-order decomposition A(g) → 2B(g) + C(g), the initial pressure of pure A is 100 torr. At time t, the total pressure is 150 torr. What is the partial pressure of A at time t?",
+        "hi": "गैसीय प्रथम कोटि वियोजन A(g) → 2B(g) + C(g) में शुद्ध A का प्रारंभिक दाब 100 torr है। समय t पर कुल दाब 150 torr हो जाता है। समय t पर A का आंशिक दाब क्या है?"
+      },
+      "options": [
+        {
+          "en": "75 torr",
+          "hi": "75 torr"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q153",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #130) with first-order half-life 22 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #130) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 22 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 min",
+          "hi": "65 min"
+        },
+        {
+          "en": "66 min",
+          "hi": "66 min"
+        },
+        {
+          "en": "22 min",
+          "hi": "22 min"
+        },
+        {
+          "en": "88 min",
+          "hi": "88 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q154",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition jasper, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन jasper के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q155",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction jasper obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया jasper वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor jasper undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर jasper में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "700/9%",
+          "hi": "700/9%"
+        },
+        {
+          "en": "290/9%",
+          "hi": "290/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        },
+        {
+          "en": "100/9%",
+          "hi": "100/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q157",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #131), step enthalpies are ΔH₁ = 130 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #131) में पद एन्थैल्पी ΔH₁ = 130 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 kJ",
+          "hi": "80 kJ"
+        },
+        {
+          "en": "181 kJ",
+          "hi": "181 kJ"
+        },
+        {
+          "en": "176 kJ",
+          "hi": "176 kJ"
+        },
+        {
+          "en": "184 kJ",
+          "hi": "184 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q158",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction benzyl obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया benzyl वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q159",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition benzyl, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन benzyl के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q160",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor benzyl undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर benzyl में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q161",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction cumene has a half-life of 10 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया cumene की अर्ध-आयु 10 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q162",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #132), 100 mL of 14 M solution is diluted to 140 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #132) में 14 M विलयन के 100 mL को 140 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q163",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction cumene obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया cumene वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q164",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition cumene, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन cumene के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q165",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor cumene undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर cumene में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        },
+        {
+          "en": "370/7%",
+          "hi": "370/7%"
+        },
+        {
+          "en": "150/7%",
+          "hi": "150/7%"
+        },
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q166",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction decane has a half-life of 15 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया decane की अर्ध-आयु 15 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q167",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #133) following A + 2B → C, 16 mol of A reacts with 30 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #133) में अभिक्रिया A + 2B → C के लिए 16 mol A की 30 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "46 mol",
+          "hi": "46 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q168",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction decane obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया decane वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q169",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition decane, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन decane के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q170",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor decane undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर decane में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q171",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction ester has a half-life of 20 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया ester की अर्ध-आयु 20 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q172",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #134) with first-order half-life 26 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #134) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 26 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 min",
+          "hi": "77 min"
+        },
+        {
+          "en": "78 min",
+          "hi": "78 min"
+        },
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "104 min",
+          "hi": "104 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q173",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction ester obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया ester वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q174",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition ester, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन ester के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q175",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor ester undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर ester में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        },
+        {
+          "en": "590/9%",
+          "hi": "590/9%"
+        },
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        },
+        {
+          "en": "250/9%",
+          "hi": "250/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q176",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction furan has a half-life of 25 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया furan की अर्ध-आयु 25 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q177",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #135), step enthalpies are ΔH₁ = 170 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #135) में पद एन्थैल्पी ΔH₁ = 170 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kJ",
+          "hi": "120 kJ"
+        },
+        {
+          "en": "221 kJ",
+          "hi": "221 kJ"
+        },
+        {
+          "en": "216 kJ",
+          "hi": "216 kJ"
+        },
+        {
+          "en": "224 kJ",
+          "hi": "224 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q178",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction furan obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया furan वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q179",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition furan, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन furan के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor furan undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर furan में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/7%",
+          "hi": "500/7%"
+        },
+        {
+          "en": "270/7%",
+          "hi": "270/7%"
+        },
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        },
+        {
+          "en": "100/7%",
+          "hi": "100/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q181",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction glycol has a half-life of 30 min. What percentage of the initial reactant remains after 90 min?",
+        "hi": "प्रथम कोटि अभिक्रिया glycol की अर्ध-आयु 30 min है। 90 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q182",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #136), 100 mL of 18 M solution is diluted to 180 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #136) में 18 M विलयन के 100 mL को 180 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q183",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction glycol obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया glycol वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q184",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition glycol, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन glycol के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q185",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor glycol undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर glycol में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        },
+        {
+          "en": "95/2%",
+          "hi": "95/2%"
+        },
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "75/4%",
+          "hi": "75/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q186",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction heptane has a half-life of 5 min. What percentage of the initial reactant remains after 20 min?",
+        "hi": "प्रथम कोटि अभिक्रिया heptane की अर्ध-आयु 5 min है। 20 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q187",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #137) following A + 2B → C, 3 mol of A reacts with 4 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #137) में अभिक्रिया A + 2B → C के लिए 3 mol A की 4 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q188",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction heptane obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया heptane वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q189",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition heptane, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन heptane के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor heptane undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर heptane में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        },
+        {
+          "en": "490/9%",
+          "hi": "490/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        },
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q191",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction indole has a half-life of 10 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया indole की अर्ध-आयु 10 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q192",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #138) with first-order half-life 14 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #138) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 14 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 min",
+          "hi": "41 min"
+        },
+        {
+          "en": "42 min",
+          "hi": "42 min"
+        },
+        {
+          "en": "14 min",
+          "hi": "14 min"
+        },
+        {
+          "en": "56 min",
+          "hi": "56 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q193",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction indole obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया indole वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q194",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition indole, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन indole के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q195",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor indole undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर indole में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q196",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction ketone has a half-life of 15 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया ketone की अर्ध-आयु 15 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q197",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #139), step enthalpies are ΔH₁ = 40 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #139) में पद एन्थैल्पी ΔH₁ = 40 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-15 kJ",
+          "hi": "-15 kJ"
+        },
+        {
+          "en": "96 kJ",
+          "hi": "96 kJ"
+        },
+        {
+          "en": "91 kJ",
+          "hi": "91 kJ"
+        },
+        {
+          "en": "99 kJ",
+          "hi": "99 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q198",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction ketone obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया ketone वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q199",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition ketone, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन ketone के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q200",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor ketone undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर ketone में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "35%",
+          "hi": "35%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q201",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction lactone has a half-life of 20 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया lactone की अर्ध-आयु 20 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q202",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #140), 110 mL of 5 M solution is diluted to 50 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #140) में 5 M विलयन के 110 mL को 50 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q203",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction lactone obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया lactone वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q204",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition lactone, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन lactone के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor lactone undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर lactone में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        },
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q206",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction mesityl has a half-life of 25 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया mesityl की अर्ध-आयु 25 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q207",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #141) following A + 2B → C, 7 mol of A reacts with 12 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #141) में अभिक्रिया A + 2B → C के लिए 7 mol A की 12 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q208",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction mesityl obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया mesityl वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q209",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition mesityl, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन mesityl के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q210",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor mesityl undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर mesityl में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q211",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction nitrile has a half-life of 30 min. What percentage of the initial reactant remains after 150 min?",
+        "hi": "प्रथम कोटि अभिक्रिया nitrile की अर्ध-आयु 30 min है। 150 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q212",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #142) with first-order half-life 18 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #142) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 18 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 min",
+          "hi": "53 min"
+        },
+        {
+          "en": "54 min",
+          "hi": "54 min"
+        },
+        {
+          "en": "18 min",
+          "hi": "18 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q213",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction nitrile obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया nitrile वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q214",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition nitrile, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन nitrile के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q215",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor nitrile undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 6×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर nitrile में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 6×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "600/11%",
+          "hi": "600/11%"
+        },
+        {
+          "en": "610/11%",
+          "hi": "610/11%"
+        },
+        {
+          "en": "250/11%",
+          "hi": "250/11%"
+        },
+        {
+          "en": "500/11%",
+          "hi": "500/11%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q216",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction octane has a half-life of 5 min. What percentage of the initial reactant remains after 10 min?",
+        "hi": "प्रथम कोटि अभिक्रिया octane की अर्ध-आयु 5 min है। 10 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q217",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #143), step enthalpies are ΔH₁ = 80 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #143) में पद एन्थैल्पी ΔH₁ = 80 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 kJ",
+          "hi": "25 kJ"
+        },
+        {
+          "en": "136 kJ",
+          "hi": "136 kJ"
+        },
+        {
+          "en": "131 kJ",
+          "hi": "131 kJ"
+        },
+        {
+          "en": "139 kJ",
+          "hi": "139 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q218",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction octane obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया octane वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q219",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition octane, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन octane के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor octane undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर octane में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "700/9%",
+          "hi": "700/9%"
+        },
+        {
+          "en": "290/9%",
+          "hi": "290/9%"
+        },
+        {
+          "en": "100/9%",
+          "hi": "100/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q221",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction phenol has a half-life of 10 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया phenol की अर्ध-आयु 10 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q222",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #144), 110 mL of 9 M solution is diluted to 90 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #144) में 9 M विलयन के 110 mL को 90 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q223",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction phenol obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया phenol वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q224",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition phenol, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन phenol के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q225",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor phenol undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर phenol में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Consecutive reactions): In A —(k₁)→ B —(k₂)→ C, both steps are first-order with k₂ = 2k₁ and the half-life of A is 12 min. Starting with pure A, at what time does the concentration of intermediate B reach its maximum?",
+        "hi": "ओलंपियाड स्तर (क्रमागत अभिक्रियाएँ): A —(k₁)→ B —(k₂)→ C में दोनों पद प्रथम कोटि के हैं जहाँ k₂ = 2k₁ और A की अर्ध-आयु 12 min है। शुद्ध A से प्रारंभ करने पर मध्यवर्ती B की सांद्रता किस समय अधिकतम होगी?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12 min",
+          "hi": "12 min"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Steady-State Approximation): Ozone decomposes via O₃ ⇌ O₂ + O (k₁, k₋₁) followed by O + O₃ → 2O₂ (k₂). Applying SSA to [O], what are the reaction orders in the limit of high [O₂] pressure (k₋₁[O₂] ≫ k₂[O₃])?",
+        "hi": "ओलंपियाड स्तर (स्थिर-अवस्था सन्निकटन): ओजोन अपघटन O₃ ⇌ O₂ + O (k₁, k₋₁) और O + O₃ → 2O₂ (k₂) द्वारा होता है। [O] पर SSA लागू करने पर high [O₂] pressure (k₋₁[O₂] ≫ k₂[O₃]) की सीमा में अभिक्रिया की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "+2 w.r.t. O₃ and −1 w.r.t. O₂",
+          "hi": "O₃ के सापेक्ष +2 और O₂ के सापेक्ष −1"
+        },
+        {
+          "en": "+1 w.r.t. O₃ and −1 w.r.t. O₂",
+          "hi": "O₃ के सापेक्ष +1 और O₂ के सापेक्ष −1"
+        },
+        {
+          "en": "+2 w.r.t. O₃ and +1 w.r.t. O₂",
+          "hi": "O₃ के सापेक्ष +2 और O₂ के सापेक्ष +1"
+        },
+        {
+          "en": "+1 w.r.t. O₃ and 0 w.r.t. O₂",
+          "hi": "O₃ के सापेक्ष +1 और O₂ के सापेक्ष 0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q228",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction kaolin has a half-life of 20 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया kaolin की अर्ध-आयु 20 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q229",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction kaolin obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया kaolin वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q230",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #145) following A + 2B → C, 11 mol of A reacts with 20 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #145) में अभिक्रिया A + 2B → C के लिए 11 mol A की 20 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q231",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction quinone has a half-life of 15 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया quinone की अर्ध-आयु 15 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q232",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #146) with first-order half-life 22 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #146) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 22 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 min",
+          "hi": "65 min"
+        },
+        {
+          "en": "66 min",
+          "hi": "66 min"
+        },
+        {
+          "en": "22 min",
+          "hi": "22 min"
+        },
+        {
+          "en": "88 min",
+          "hi": "88 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q233",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction quinone obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया quinone वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q234",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition quinone, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन quinone के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor quinone undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर quinone में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "700/11%",
+          "hi": "700/11%"
+        },
+        {
+          "en": "400/11%",
+          "hi": "400/11%"
+        },
+        {
+          "en": "510/11%",
+          "hi": "510/11%"
+        },
+        {
+          "en": "200/11%",
+          "hi": "200/11%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q236",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction resorcin has a half-life of 20 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया resorcin की अर्ध-आयु 20 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q237",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #147), step enthalpies are ΔH₁ = 120 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #147) में पद एन्थैल्पी ΔH₁ = 120 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 kJ",
+          "hi": "65 kJ"
+        },
+        {
+          "en": "176 kJ",
+          "hi": "176 kJ"
+        },
+        {
+          "en": "171 kJ",
+          "hi": "171 kJ"
+        },
+        {
+          "en": "179 kJ",
+          "hi": "179 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q238",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction resorcin obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया resorcin वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q239",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition resorcin, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन resorcin के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q240",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor resorcin undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 7×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर resorcin में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 7×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "175/3%",
+          "hi": "175/3%"
+        },
+        {
+          "en": "125/3%",
+          "hi": "125/3%"
+        },
+        {
+          "en": "155/3%",
+          "hi": "155/3%"
+        },
+        {
+          "en": "125/6%",
+          "hi": "125/6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q241",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction styrene has a half-life of 25 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया styrene की अर्ध-आयु 25 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q242",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #148), 110 mL of 13 M solution is diluted to 130 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #148) में 13 M विलयन के 110 mL को 130 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q243",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction styrene obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया styrene वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q244",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition styrene, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन styrene के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor styrene undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर styrene में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q246",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction toluene has a half-life of 30 min. What percentage of the initial reactant remains after 90 min?",
+        "hi": "प्रथम कोटि अभिक्रिया toluene की अर्ध-आयु 30 min है। 90 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q247",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #149) following A + 2B → C, 15 mol of A reacts with 28 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #149) में अभिक्रिया A + 2B → C के लिए 15 mol A की 28 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "43 mol",
+          "hi": "43 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q248",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction toluene obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया toluene वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q249",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition toluene, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन toluene के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor toluene undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर toluene में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q251",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction urea has a half-life of 5 min. What percentage of the initial reactant remains after 20 min?",
+        "hi": "प्रथम कोटि अभिक्रिया urea की अर्ध-आयु 5 min है। 20 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q252",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #150) with first-order half-life 26 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #150) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 26 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 min",
+          "hi": "77 min"
+        },
+        {
+          "en": "78 min",
+          "hi": "78 min"
+        },
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "104 min",
+          "hi": "104 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q253",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction urea obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया urea वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q254",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition urea, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन urea के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q255",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor urea undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर urea में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        },
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        },
+        {
+          "en": "470/7%",
+          "hi": "470/7%"
+        },
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q256",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction vinyl has a half-life of 10 min. What percentage of the initial reactant remains after 50 min?",
+        "hi": "प्रथम कोटि अभिक्रिया vinyl की अर्ध-आयु 10 min है। 50 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q257",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #151), step enthalpies are ΔH₁ = 160 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #151) में पद एन्थैल्पी ΔH₁ = 160 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105 kJ",
+          "hi": "105 kJ"
+        },
+        {
+          "en": "216 kJ",
+          "hi": "216 kJ"
+        },
+        {
+          "en": "211 kJ",
+          "hi": "211 kJ"
+        },
+        {
+          "en": "219 kJ",
+          "hi": "219 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q258",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction vinyl obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया vinyl वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q259",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition vinyl, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन vinyl के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor vinyl undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 3×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर vinyl में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 3×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "145/2%",
+          "hi": "145/2%"
+        },
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        },
+        {
+          "en": "125/4%",
+          "hi": "125/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q261",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction xylene has a half-life of 15 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया xylene की अर्ध-आयु 15 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q262",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #152), 110 mL of 17 M solution is diluted to 170 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #152) में 17 M विलयन के 110 mL को 170 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q263",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction xylene obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया xylene वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q264",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition xylene, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन xylene के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor xylene undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर xylene में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "100/3%",
+          "hi": "100/3%"
+        },
+        {
+          "en": "200/3%",
+          "hi": "200/3%"
+        },
+        {
+          "en": "130/3%",
+          "hi": "130/3%"
+        },
+        {
+          "en": "50/3%",
+          "hi": "50/3%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q266",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction ylide has a half-life of 20 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया ylide की अर्ध-आयु 20 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q267",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #153) following A + 2B → C, 19 mol of A reacts with 36 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #153) में अभिक्रिया A + 2B → C के लिए 19 mol A की 36 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "55 mol",
+          "hi": "55 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q268",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction ylide obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया ylide वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q269",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition ylide, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन ylide के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor ylide undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर ylide में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/7%",
+          "hi": "400/7%"
+        },
+        {
+          "en": "370/7%",
+          "hi": "370/7%"
+        },
+        {
+          "en": "150/7%",
+          "hi": "150/7%"
+        },
+        {
+          "en": "300/7%",
+          "hi": "300/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q271",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction zircon has a half-life of 25 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया zircon की अर्ध-आयु 25 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q272",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #154) with first-order half-life 14 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #154) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 14 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 min",
+          "hi": "41 min"
+        },
+        {
+          "en": "42 min",
+          "hi": "42 min"
+        },
+        {
+          "en": "14 min",
+          "hi": "14 min"
+        },
+        {
+          "en": "56 min",
+          "hi": "56 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q273",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction zircon obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया zircon वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q274",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition zircon, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन zircon के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor zircon undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर zircon में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q276",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction alumina has a half-life of 30 min. What percentage of the initial reactant remains after 150 min?",
+        "hi": "प्रथम कोटि अभिक्रिया alumina की अर्ध-आयु 30 min है। 150 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q277",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #155), step enthalpies are ΔH₁ = 30 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #155) में पद एन्थैल्पी ΔH₁ = 30 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-30 kJ",
+          "hi": "-30 kJ"
+        },
+        {
+          "en": "91 kJ",
+          "hi": "91 kJ"
+        },
+        {
+          "en": "86 kJ",
+          "hi": "86 kJ"
+        },
+        {
+          "en": "94 kJ",
+          "hi": "94 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q278",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction alumina obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया alumina वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q279",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition alumina, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन alumina के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q280",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor alumina undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 4×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर alumina में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 4×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        },
+        {
+          "en": "590/9%",
+          "hi": "590/9%"
+        },
+        {
+          "en": "250/9%",
+          "hi": "250/9%"
+        },
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q281",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction baryta has a half-life of 5 min. What percentage of the initial reactant remains after 10 min?",
+        "hi": "प्रथम कोटि अभिक्रिया baryta की अर्ध-आयु 5 min है। 10 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q282",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #156), 120 mL of 4 M solution is diluted to 40 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #156) में 4 M विलयन के 120 mL को 40 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q283",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction baryta obeys rate = k [A]^1 [B]^1. If [A] is multiplied by 2 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया baryta वेग = k [A]^1 [B]^1 का पालन करती है। यदि [A] को 2 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "1 times",
+          "hi": "1 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q284",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition baryta, what is the ratio of time required for 75% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन baryta के लिए 75% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q285",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor baryta undergoes parallel first-order decay: A → B (k₁ = 2×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर baryta में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 2×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "200/7%",
+          "hi": "200/7%"
+        },
+        {
+          "en": "500/7%",
+          "hi": "500/7%"
+        },
+        {
+          "en": "270/7%",
+          "hi": "270/7%"
+        },
+        {
+          "en": "100/7%",
+          "hi": "100/7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q286",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction calcite has a half-life of 10 min. What percentage of the initial reactant remains after 30 min?",
+        "hi": "प्रथम कोटि अभिक्रिया calcite की अर्ध-आयु 10 min है। 30 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "175/2%",
+          "hi": "175/2%"
+        },
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q287",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #157) following A + 2B → C, 6 mol of A reacts with 10 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #157) में अभिक्रिया A + 2B → C के लिए 6 mol A की 10 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q288",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction calcite obeys rate = k [A]^2 [B]^1. If [A] is multiplied by 3 and [B] is multiplied by 2, by what factor does the rate increase?",
+        "hi": "अभिक्रिया calcite वेग = k [A]^2 [B]^1 का पालन करती है। यदि [A] को 3 गुना और [B] को 2 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q289",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition calcite, what is the ratio of time required for 87.5% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन calcite के लिए 87.5% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor calcite undergoes parallel first-order decay: A → B (k₁ = 3×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर calcite में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 3×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "125/2%",
+          "hi": "125/2%"
+        },
+        {
+          "en": "75/2%",
+          "hi": "75/2%"
+        },
+        {
+          "en": "95/2%",
+          "hi": "95/2%"
+        },
+        {
+          "en": "75/4%",
+          "hi": "75/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q291",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction dolomite has a half-life of 15 min. What percentage of the initial reactant remains after 60 min?",
+        "hi": "प्रथम कोटि अभिक्रिया dolomite की अर्ध-आयु 15 min है। 60 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/2%",
+          "hi": "25/2%"
+        },
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "375/4%",
+          "hi": "375/4%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q292",
+      "difficulty": "Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #158) with first-order half-life 18 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #158) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 18 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 min",
+          "hi": "53 min"
+        },
+        {
+          "en": "54 min",
+          "hi": "54 min"
+        },
+        {
+          "en": "18 min",
+          "hi": "18 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q293",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction dolomite obeys rate = k [A]^1 [B]^2. If [A] is multiplied by 2 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया dolomite वेग = k [A]^1 [B]^2 का पालन करती है। यदि [A] को 2 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "36 times",
+          "hi": "36 गुना"
+        },
+        {
+          "en": "9 times",
+          "hi": "9 गुना"
+        },
+        {
+          "en": "18 times",
+          "hi": "18 गुना"
+        },
+        {
+          "en": "5 times",
+          "hi": "5 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q294",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition dolomite, what is the ratio of time required for 99.9% completion to that for 50% completion?",
+        "hi": "प्रथम कोटि अपघटन dolomite के लिए 99.9% पूर्ण होने में लगे समय तथा 50% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor dolomite undergoes parallel first-order decay: A → B (k₁ = 4×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर dolomite में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 4×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "500/9%",
+          "hi": "500/9%"
+        },
+        {
+          "en": "490/9%",
+          "hi": "490/9%"
+        },
+        {
+          "en": "400/9%",
+          "hi": "400/9%"
+        },
+        {
+          "en": "200/9%",
+          "hi": "200/9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q296",
+      "difficulty": "Easy",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Half-Life Decay",
+      "question": {
+        "en": "First-order reaction epsom has a half-life of 20 min. What percentage of the initial reactant remains after 100 min?",
+        "hi": "प्रथम कोटि अभिक्रिया epsom की अर्ध-आयु 20 min है। 100 min बाद प्रारंभिक अभिकारक का कितने प्रतिशत शेष बचेगा?"
+      },
+      "options": [
+        {
+          "en": "25/8%",
+          "hi": "25/8%"
+        },
+        {
+          "en": "25/4%",
+          "hi": "25/4%"
+        },
+        {
+          "en": "25/16%",
+          "hi": "25/16%"
+        },
+        {
+          "en": "775/8%",
+          "hi": "775/8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q297",
+      "difficulty": "Very Hard",
+      "topic": "Rate Law",
+      "subtopic": "Units of Rate Constant",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #159), step enthalpies are ΔH₁ = 70 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 4 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #159) में पद एन्थैल्पी ΔH₁ = 70 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 4 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 kJ",
+          "hi": "10 kJ"
+        },
+        {
+          "en": "131 kJ",
+          "hi": "131 kJ"
+        },
+        {
+          "en": "126 kJ",
+          "hi": "126 kJ"
+        },
+        {
+          "en": "134 kJ",
+          "hi": "134 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q298",
+      "difficulty": "Medium",
+      "topic": "Rate Law",
+      "subtopic": "Differential Rate Scaling",
+      "question": {
+        "en": "Reaction epsom obeys rate = k [A]^2 [B]^2. If [A] is multiplied by 3 and [B] is multiplied by 3, by what factor does the rate increase?",
+        "hi": "अभिक्रिया epsom वेग = k [A]^2 [B]^2 का पालन करती है। यदि [A] को 3 गुना और [B] को 3 गुना कर दिया जाए, तो वेग कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "162 times",
+          "hi": "162 गुना"
+        },
+        {
+          "en": "40 times",
+          "hi": "40 गुना"
+        },
+        {
+          "en": "6 times",
+          "hi": "6 गुना"
+        },
+        {
+          "en": "81 times",
+          "hi": "81 गुना"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q299",
+      "difficulty": "Hard",
+      "topic": "First-Order Kinetics",
+      "subtopic": "Completion Time Ratios",
+      "question": {
+        "en": "For first-order decomposition epsom, what is the ratio of time required for 99% completion to that for 90% completion?",
+        "hi": "प्रथम कोटि अपघटन epsom के लिए 99% पूर्ण होने में लगे समय तथा 90% पूर्ण होने में लगे समय का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-chemical-kinetics_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Complex Kinetics",
+      "subtopic": "Parallel First-Order Pathways",
+      "question": {
+        "en": "[Pro Max] Reactant A in reactor epsom undergoes parallel first-order decay: A → B (k₁ = 5×10⁻³ s⁻¹) and A → C (k₂ = 5×10⁻³ s⁻¹). What percentage of product is B?",
+        "hi": "[Pro Max] रिएक्टर epsom में अभिकारक A समानांतर प्रथम कोटि अभिक्रियाओं A → B (k₁ = 5×10⁻³ s⁻¹) और A → C (k₂ = 5×10⁻³ s⁻¹) से गुजरता है। उत्पाद में B का प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-chemical-kinetics_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Remaining fraction = 100% − 75% = (1/2)^2, so t = 2 × t₁/₂ = 2 × 10 = 20 min.",
+        "hi": "शेष अंश = (1/2)^2, अतः t = 2 × 10 = 20 मिनट।"
+      },
+      "steps": {
+        "en": [
+          "Fraction remaining corresponds to 2 half-lives.",
+          "t = 2 × 10 = 20 min."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2।",
+          "t = 20 मिनट।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Units of k = (mol/L)^(1−n) s⁻¹. For n = 0, units are mol·L⁻¹·s⁻¹.",
+        "hi": "k की इकाई = (mol/L)^(1−0) s⁻¹ = mol·L⁻¹·s⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Use general formula mol^(1−n) L^(n−1) s⁻¹.",
+          "Substitute n = 0 ⇒ mol·L⁻¹·s⁻¹."
+        ],
+        "hi": [
+          "सूत्र mol^(1−n) L^(n−1) s⁻¹ का प्रयोग करें।",
+          "उत्तर: mol·L⁻¹·s⁻¹।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 2, units of k are (mol·L⁻¹)^(1−2)·s⁻¹ = L·mol⁻¹·s⁻¹.",
+        "hi": "n = 2 कोटि के लिए k का मात्रक (mol·L⁻¹)^(1−2)·s⁻¹ = L·mol⁻¹·s⁻¹ होता है।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 2, units of k are (mol·L⁻¹)^(1−2)·s⁻¹ = L·mol⁻¹·s⁻¹."
+        ],
+        "hi": [
+          "n = 2 कोटि के लिए k का मात्रक (mol·L⁻¹)^(1−2)·s⁻¹ = L·mol⁻¹·s⁻¹ होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 20 + 45 − 4 = 61 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 20 + 45 − 4 = 61 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 20 + 45 − 4 = 61 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 20 + 45 − 4 = 61 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For zero-order kinetics, t_{1/2} = [A]₀ / (2k), which is directly proportional to [A]₀.",
+        "hi": "शून्य कोटि के लिए t_{1/2} = [A]₀ / (2k), अर्थात [A]₀ के अनुक्रमानुपाती।"
+      },
+      "steps": {
+        "en": [
+          "For zero-order kinetics, t_{1/2} = [A]₀ / (2k), which is directly proportional to [A]₀."
+        ],
+        "hi": [
+          "शून्य कोटि के लिए t_{1/2} = [A]₀ / (2k), अर्थात [A]₀ के अनुक्रमानुपाती।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking natural log gives ln k = ln A − (E_a/R)(1/T), so slope = −E_a / R.",
+        "hi": "प्राकृतिक लघुगणक लेने पर ln k = ln A − (E_a/R)(1/T), अतः ढाल = −E_a / R।"
+      },
+      "steps": {
+        "en": [
+          "Taking natural log gives ln k = ln A − (E_a/R)(1/T), so slope = −E_a / R."
+        ],
+        "hi": [
+          "प्राकृतिक लघुगणक लेने पर ln k = ln A − (E_a/R)(1/T), अतः ढाल = −E_a / R।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molecularity is theoretical for an elementary collision (1, 2, or 3), whereas order is experimental.",
+        "hi": "आण्विकता प्राथमिक पद के लिए सदैव धनात्मक पूर्णांक होती है, जबकि कोटि प्रायोगिक राशि है।"
+      },
+      "steps": {
+        "en": [
+          "Molecularity is theoretical for an elementary collision (1, 2, or 3), whereas order is experimental."
+        ],
+        "hi": [
+          "आण्विकता प्राथमिक पद के लिए सदैव धनात्मक पूर्णांक होती है, जबकि कोटि प्रायोगिक राशि है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (3 × 90) / 30 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (3 × 90) / 30 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (3 × 90) / 30 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (3 × 90) / 30 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A catalyst lowers E_a equally for forward and reverse paths without altering ΔH, ΔG°, or K_eq.",
+        "hi": "उत्प्रेरक ΔG° या K_eq बदले बिना सक्रियण ऊर्जा E_a को कम कर देता है।"
+      },
+      "steps": {
+        "en": [
+          "A catalyst lowers E_a equally for forward and reverse paths without altering ΔH, ΔG°, or K_eq."
+        ],
+        "hi": [
+          "उत्प्रेरक ΔG° या K_eq बदले बिना सक्रियण ऊर्जा E_a को कम कर देता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol.",
+        "hi": "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 60 + 45 − 4 = 101 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 60 + 45 − 4 = 101 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 60 + 45 − 4 = 101 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 60 + 45 − 4 = 101 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (7 × 90) / 70 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (7 × 90) / 70 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (7 × 90) / 70 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (7 × 90) / 70 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol.",
+        "hi": "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 100 + 45 − 4 = 141 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 100 + 45 − 4 = 141 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 100 + 45 − 4 = 141 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 100 + 45 − 4 = 141 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (11 × 90) / 110 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (11 × 90) / 110 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (11 × 90) / 110 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (11 × 90) / 110 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol.",
+        "hi": "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 140 + 45 − 4 = 181 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 140 + 45 − 4 = 181 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 140 + 45 − 4 = 181 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 140 + 45 − 4 = 181 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^a = 2 ⇒ a = 1; 2^b = 4 ⇒ b = 2. Overall order = a + b = 3.",
+        "hi": "2^a = 2 ⇒ a = 1; 2^b = 4 ⇒ b = 2। कुल कोटि = 1 + 2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Order w.r.t. A is 1; w.r.t. B is 2.",
+          "Total order = 1 + 2 = 3."
+        ],
+        "hi": [
+          "A के सापेक्ष कोटि = 1, B के सापेक्ष = 2।",
+          "कुल कोटि = 3।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ln(k₂/k₁) = (E_a/R)(1/300 − 1/600) ⇒ 2 = E_a/(2×300R) ⇒ E_a = 1200 R.",
+        "hi": "ln(k₂/k₁) = (E_a/R)(1/300 − 1/600) से E_a = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "Substitute ln(k₂/k₁) = 2, T₁ = 300, T₂ = 600.",
+          "E_a = 1200 R."
+        ],
+        "hi": [
+          "आर्हीनियस समीकरण में मान रखें।",
+          "E_a = 1200 R।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (15 × 90) / 150 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (15 × 90) / 150 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (15 × 90) / 150 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (15 × 90) / 150 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol.",
+        "hi": "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 180 + 45 − 4 = 221 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 180 + 45 − 4 = 221 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 180 + 45 − 4 = 221 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 180 + 45 − 4 = 221 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (2 × 100) / 20 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (2 × 100) / 20 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (2 × 100) / 20 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (2 × 100) / 20 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol.",
+        "hi": "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 50 + 50 − 4 = 96 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 50 + 50 − 4 = 96 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 50 + 50 − 4 = 96 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 50 + 50 − 4 = 96 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+7) = 30%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 30%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+7) = 30%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 30%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (6 × 100) / 60 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (6 × 100) / 60 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (6 × 100) / 60 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (6 × 100) / 60 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+7) = 400/11%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/11%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+7) = 400/11%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/11%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol.",
+        "hi": "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q128": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+7) = 125/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+7) = 125/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 90 + 50 − 4 = 136 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 90 + 50 − 4 = 136 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 90 + 50 − 4 = 136 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 90 + 50 − 4 = 136 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (10 × 100) / 100 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (10 × 100) / 100 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (10 × 100) / 100 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (10 × 100) / 100 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol.",
+        "hi": "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Selectivity for B = k₁/(k₁ + k₂) × 100% = 1/50/2/25 × 100% = 25%.",
+        "hi": "B का प्रतिशत = k₁/(k₁+k₂) × 100% = 25%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order paths, [B]_∞/[A]₀ = k₁/(k₁+k₂).",
+          "%B = 25%."
+        ],
+        "hi": [
+          "समानांतर पथों में [B]_∞/[A]₀ = k₁/(k₁+k₂)।",
+          "%B = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "If A drops by x, total pressure is P₀ − x + 3x = P₀ + 2x = 150 ⇒ x = 25 torr. Thus P_A = 100 − 25 = 75 torr.",
+        "hi": "P_कुल = P₀ + 2x = 150 ⇒ x = 25 torr। अतः P_A = 100 − 25 = 75 torr।"
+      },
+      "steps": {
+        "en": [
+          "Set P₀ + 2x = 150 ⇒ x = 25.",
+          "P_A = P₀ − x = 75 torr."
+        ],
+        "hi": [
+          "P₀ + 2x = 150 से x = 25 निकालें।",
+          "P_A = 75 torr।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 130 + 50 − 4 = 176 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 130 + 50 − 4 = 176 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 130 + 50 − 4 = 176 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 130 + 50 − 4 = 176 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (14 × 100) / 140 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (14 × 100) / 140 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (14 × 100) / 140 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (14 × 100) / 140 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol.",
+        "hi": "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 170 + 50 − 4 = 216 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 170 + 50 − 4 = 216 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 170 + 50 − 4 = 216 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 170 + 50 − 4 = 216 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (18 × 100) / 180 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (18 × 100) / 180 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (18 × 100) / 180 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (18 × 100) / 180 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol.",
+        "hi": "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 40 + 55 − 4 = 91 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 40 + 55 − 4 = 91 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 40 + 55 − 4 = 91 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 40 + 55 − 4 = 91 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+6) = 25%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (5 × 110) / 50 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (5 × 110) / 50 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (5 × 110) / 50 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (5 × 110) / 50 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+6) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol.",
+        "hi": "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+6) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+6) = 500/11%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/11%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 80 + 55 − 4 = 131 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 80 + 55 − 4 = 131 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 80 + 55 − 4 = 131 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 80 + 55 − 4 = 131 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+7) = 200/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (9 × 110) / 90 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (9 × 110) / 90 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (9 × 110) / 90 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (9 × 110) / 90 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+7) = 30%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 30%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+7) = 30%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 30%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum [B] occurs at t_max = ln(k₂/k₁)/(k₂ − k₁) = ln(2)/(2k₁ − k₁) = ln(2)/k₁ = t₁/₂(A) = 12 min.",
+        "hi": "अधिकतम [B] के लिए t_max = ln(k₂/k₁)/(k₂−k₁) = ln(2)/k₁ = t₁/₂(A) = 12 min।"
+      },
+      "steps": {
+        "en": [
+          "Use t_max = ln(k₂/k₁) / (k₂ − k₁).",
+          "Since k₂ = 2k₁, t_max = ln(2)/k₁ = 12 min."
+        ],
+        "hi": [
+          "t_max = ln(k₂/k₁)/(k₂ − k₁) का प्रयोग करें।",
+          "t_max = 12 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SSA gives [O] = k₁[O₃]/(k₋₁[O₂] + k₂[O₃]) and rate ∝ k₂[O][O₃]. In the limit high [O₂] pressure (k₋₁[O₂] ≫ k₂[O₃]), the orders are +2 w.r.t. O₃ and −1 w.r.t. O₂.",
+        "hi": "SSA से [O] = k₁[O₃]/(k₋₁[O₂]+k₂[O₃]) और वेग ∝ k₂[O][O₃]। दी गई सीमा में कोटि +2 w.r.t. O₃ and −1 w.r.t. O₂ है।"
+      },
+      "steps": {
+        "en": [
+          "Set d[O]/dt = 0 to find [O]_ss.",
+          "Take the limiting regime ⇒ +2 w.r.t. O₃ and −1 w.r.t. O₂."
+        ],
+        "hi": [
+          "d[O]/dt = 0 रखकर [O]_ss निकालें।",
+          "उत्तर: +2 w.r.t. O₃ and −1 w.r.t. O₂।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol.",
+        "hi": "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 22 = 66 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 22 = 66 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+7) = 400/11%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/11%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+7) = 400/11%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/11%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 120 + 55 − 4 = 171 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 120 + 55 − 4 = 171 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 120 + 55 − 4 = 171 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 120 + 55 − 4 = 171 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+7) = 125/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+7) = 125/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/25 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (13 × 110) / 130 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (13 × 110) / 130 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (13 × 110) / 130 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (13 × 110) / 130 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+3) = 40%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 40%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 90/30 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol.",
+        "hi": "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+3) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 20/5 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 26 = 78 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 26 = 78 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+3) = 400/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 50/10 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 160 + 55 − 4 = 211 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 160 + 55 − 4 = 211 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 160 + 55 − 4 = 211 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 160 + 55 − 4 = 211 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q258": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+3) = 125/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 125/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/15 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (17 × 110) / 170 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (17 × 110) / 170 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (17 × 110) / 170 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (17 × 110) / 170 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+4) = 100/3%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 100/3%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/20 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q267": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol.",
+        "hi": "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+4) = 300/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 300/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/25 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 14 = 42 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 14 = 42 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+4) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 150/30 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 30 + 60 − 4 = 86 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 30 + 60 − 4 = 86 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 30 + 60 − 4 = 86 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 30 + 60 − 4 = 86 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+4) = 500/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 500/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%.",
+        "hi": "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 10/5 = 2. Remaining = 100% / 2^2 = 25%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 2, अतः शेष मात्रा = 100% / 2^2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (4 × 120) / 40 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (4 × 120) / 40 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (4 × 120) / 40 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (4 × 120) / 40 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (2)^1 = 4 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (2)^1 = 4 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (2)^1 = 4 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.75 = 1 − (1/2)², the ratio t_75% / t_50% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_75% / t_50% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 2×100/(2+5) = 200/7%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 200/7%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%.",
+        "hi": "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 30/10 = 3. Remaining = 100% / 2^3 = 25/2%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 3, अतः शेष मात्रा = 100% / 2^3 = 25/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol.",
+        "hi": "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (2)^1 = 18 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (2)^1 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (2)^1 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and 0.875 = 1 − (1/2)³, the ratio t_87.5% / t_50% = 3."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_87.5% / t_50% = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 3×100/(3+5) = 75/2%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 75/2%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%.",
+        "hi": "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 60/15 = 4. Remaining = 100% / 2^4 = 25/4%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 4, अतः शेष मात्रा = 100% / 2^4 = 25/4%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 18 = 54 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 18 = 54 min।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "New rate factor = (2)^1 × (3)^2 = 18 times.",
+        "hi": "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (2)^1 × (3)^2 = 18 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (2)^1 × (3)^2 = 18 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(1000)/log(2) ≈ 10, the ratio t_99.9% / t_50% = 10."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99.9% / t_50% = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 4×100/(4+5) = 400/9%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 400/9%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%.",
+        "hi": "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+      },
+      "steps": {
+        "en": [
+          "Number of half-lives = 100/20 = 5. Remaining = 100% / 2^5 = 25/8%."
+        ],
+        "hi": [
+          "अर्ध-आयु की संख्या = 5, अतः शेष मात्रा = 100% / 2^5 = 25/8%।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 70 + 60 − 4 = 126 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 70 + 60 − 4 = 126 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 70 + 60 − 4 = 126 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 70 + 60 − 4 = 126 kJ।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "New rate factor = (3)^2 × (3)^2 = 81 times.",
+        "hi": "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+      },
+      "steps": {
+        "en": [
+          "New rate factor = (3)^2 × (3)^2 = 81 times."
+        ],
+        "hi": [
+          "नया वेग गुणक = (3)^2 × (3)^2 = 81 गुना।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2.",
+        "hi": "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since t_x = (2.303/k)log(100/(100−x)) and log(100)/log(10) = 2, the ratio t_99% / t_90% = 2."
+        ],
+        "hi": [
+          "प्रथम कोटि सूत्र t_x = (2.303/k)log(100/(100−x)) से अनुपात t_99% / t_90% = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-chemical-kinetics_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%.",
+        "hi": "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+      },
+      "steps": {
+        "en": [
+          "For parallel first-order steps, % yield of B = [k₁ / (k₁ + k₂)] × 100 = 5×100/(5+5) = 50%."
+        ],
+        "hi": [
+          "समानांतर प्रथम कोटि अभिक्रिया में B का प्रतिशत = [k₁ / (k₁ + k₂)] × 100 = 50%।"
+        ]
+      }
+    }
+  }
+};
+})(window);

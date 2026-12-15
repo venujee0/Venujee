@@ -1,0 +1,22 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s6",{"en":"3D · Common coordination geometries: linear, tetrahedral, square planar and octahedral.","hi":"3D · सामान्य उपसहसंयोजन ज्यामितियाँ: रैखिक, चतुष्फलकीय, वर्ग समतलीय तथा अष्टफलकीय।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s9",{"en":"3D · Isomerism overview: structural and stereoisomerism.","hi":"3D · समावयवता का समग्र परिचय: संरचनात्मक (Structural) एवं त्रिविम (Stereoisomerism) समावयवता।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s13",{"en":"3D · Geometrical isomerism: cis/trans and fac/mer cases.","hi":"3D · ज्यामितीय समावयवता: वर्ग समतलीय (cis/trans) तथा अष्टफलकीय (cis/trans एवं fac/mer)।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s14",{"en":"3D · Optical isomerism; chirality and enantiomer pairs.","hi":"3D · प्रकाशिक समावयवता (Optical Isomerism); कायरलता तथा प्रतिबिंब रूप (Enantiomers)।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s16",{"en":"3D · Valence Bond Theory: hybridisation, geometry and inner/outer orbital complexes.","hi":"3D · संयोजकता बंध सिद्धांत (VBT): संकरण, ज्यामिति तथा आंतरिक व बाह्य कक्षक संकुल।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s18",{"en":"3D · Crystal Field Theory: octahedral and tetrahedral splitting (Advanced/ISC/JEE).","hi":"3D · क्रिस्टल क्षेत्र सिद्धांत (CFT): अष्टफलकीय (Δ_o) तथा चतुष्फलकीय (Δ_t) विपाटन।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s19",{"en":"3D · Crystal-field splitting energy; factors affecting Δ; spectrochemical series (Advanced).","hi":"3D · क्रिस्टल क्षेत्र विपाटन ऊर्जा (Δ) को प्रभावित करने वाले कारक एवं स्पेक्ट्रमीरासायनिक श्रेणी।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s20",{"en":"3D · Colour of coordination compounds; d–d transition concept.","hi":"3D · उपसहसंयोजन यौगिकों का रंग; d–d संक्रमण, अवशोषित व पूरक रंग।","baseKind":"cft3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-coordination-compounds_s28",{"en":"3D · Olympiad: Jahn–Teller Distortion in Coordination Complexes","hi":"3D · ओलंपियाड: उपसहसंयोजन यौगिकों में यान-टेलर विरूपण (Jahn–Teller Distortion: d⁹ व उच्च-चक्रण d⁴)।","baseKind":"cft3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="chemistry-coordination-compounds";});
+  if(ch&&ch.sections&&ch.sections[6])ch.sections[6].d3="d3_chemistry-coordination-compounds_s6";
+  if(ch&&ch.sections&&ch.sections[9])ch.sections[9].d3="d3_chemistry-coordination-compounds_s9";
+  if(ch&&ch.sections&&ch.sections[13])ch.sections[13].d3="d3_chemistry-coordination-compounds_s13";
+  if(ch&&ch.sections&&ch.sections[14])ch.sections[14].d3="d3_chemistry-coordination-compounds_s14";
+  if(ch&&ch.sections&&ch.sections[16])ch.sections[16].d3="d3_chemistry-coordination-compounds_s16";
+  if(ch&&ch.sections&&ch.sections[18])ch.sections[18].d3="d3_chemistry-coordination-compounds_s18";
+  if(ch&&ch.sections&&ch.sections[19])ch.sections[19].d3="d3_chemistry-coordination-compounds_s19";
+  if(ch&&ch.sections&&ch.sections[20])ch.sections[20].d3="d3_chemistry-coordination-compounds_s20";
+  if(ch&&ch.sections&&ch.sections[28])ch.sections[28].d3="d3_chemistry-coordination-compounds_s28";
+})();

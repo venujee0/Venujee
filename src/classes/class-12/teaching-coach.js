@@ -52,6 +52,7 @@ maths:[ 'State the definition and domain first. Select a theorem or identity who
 var count=0,unmatched=[];
 chapters.filter(function(c){return c.cls===12&&bank[c.subject];}).forEach(function(ch){
  (ch.sections||[]).forEach(function(s){
+  if(s.coached||(s.body&&typeof s.body.en==='string'&&s.body.en.indexOf('Topic reasoning and solving method')!==-1)){s.coached=true;return;}
   var title=(s.h&&s.h.en)||'',match=(bank[ch.subject]||[]).find(function(rule){return rule[0].test(title);});
   if(!match){unmatched.push(ch.id+': '+title);match=[/.*/,fallback[ch.subject]];}
   var v=match[1],en='<div class="good"><h3>Topic reasoning and solving method</h3><p>'+v[0]+'</p><p><b>Common trap:</b> '+v[2]+'</p></div>',hi='<div class="good"><h3>अवधारणा और प्रश्न हल करने की विधि</h3><p>'+v[1]+'</p><p><b>सामान्य गलती:</b> '+v[3]+'</p></div>';

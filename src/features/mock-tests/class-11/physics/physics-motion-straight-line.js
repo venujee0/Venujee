@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-motion-straight-line"]={"questions": [{"id": "physics-motion-straight-line_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.4 m", "hi": "14.4 m"}, {"en": "7.2 m", "hi": "7.2 m"}, {"en": "7.2 m (alt 1)", "hi": "7.2 m (alt 1)"}, {"en": "3.6 m", "hi": "3.6 m"}]}, {"id": "physics-motion-straight-line_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.0 N", "hi": "55.0 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "67.0 N", "hi": "67.0 N"}]}, {"id": "physics-motion-straight-line_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1002 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 1002 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.54%", "hi": "77.54%"}, {"en": "22.46%", "hi": "22.46%"}, {"en": "90.04%", "hi": "90.04%"}, {"en": "58.16%", "hi": "58.16%"}]}, {"id": "physics-motion-straight-line_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.83", "hi": "2.83"}, {"en": "20.65", "hi": "20.65"}, {"en": "11.3", "hi": "11.3"}, {"en": "5.65", "hi": "5.65"}]}, {"id": "physics-motion-straight-line_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (344 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 344 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "300.67 Hz", "hi": "300.67 Hz"}, {"en": "419.92 Hz", "hi": "419.92 Hz"}, {"en": "344 Hz", "hi": "344 Hz"}, {"en": "401.92 Hz", "hi": "401.92 Hz"}]}, {"id": "physics-motion-straight-line_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}]}, {"id": "physics-motion-straight-line_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^2 / C^1 with % errors 1.6%, 2.8%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 2.8%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "14.6%", "hi": "14.6%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-motion-straight-line_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "429.94 m", "hi": "429.94 m"}, {"en": "230.4 m", "hi": "230.4 m"}, {"en": "214.97 m", "hi": "214.97 m"}, {"en": "107.48 m", "hi": "107.48 m"}]}, {"id": "physics-motion-straight-line_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "85.29 N", "hi": "85.29 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "97.29 N", "hi": "97.29 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-motion-straight-line_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1112 K and 343 K. Its maximum efficiency is:", "hi": "[JEE Main] 1112 K व 343 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.86%", "hi": "51.86%"}, {"en": "69.15%", "hi": "69.15%"}, {"en": "81.65%", "hi": "81.65%"}, {"en": "30.85%", "hi": "30.85%"}]}, {"id": "physics-motion-straight-line_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 80 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 80 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.12", "hi": "6.12"}, {"en": "12.24", "hi": "12.24"}, {"en": "3.06", "hi": "3.06"}, {"en": "21.12", "hi": "21.12"}]}, {"id": "physics-motion-straight-line_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (778 Hz) approaches a stationary listener at 46 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 778 Hz ध्वनि स्रोत 46 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "685.28 Hz", "hi": "685.28 Hz"}, {"en": "899.73 Hz", "hi": "899.73 Hz"}, {"en": "778 Hz", "hi": "778 Hz"}, {"en": "917.73 Hz", "hi": "917.73 Hz"}]}, {"id": "physics-motion-straight-line_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "5.972 m/s²", "hi": "5.972 m/s²"}, {"en": "2.986 m/s²", "hi": "2.986 m/s²"}, {"en": "4.545 m/s²", "hi": "4.545 m/s²"}]}, {"id": "physics-motion-straight-line_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^3 / C^2 with % errors 0.4%, 2.2%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 2.2%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.9%", "hi": "2.9%"}, {"en": "9.6%", "hi": "9.6%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "3.6%", "hi": "3.6%"}]}, {"id": "physics-motion-straight-line_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "220.9 m", "hi": "220.9 m"}, {"en": "55.23 m", "hi": "55.23 m"}, {"en": "110.45 m (alt 1)", "hi": "110.45 m (alt 1)"}, {"en": "110.45 m", "hi": "110.45 m"}]}, {"id": "physics-motion-straight-line_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235 N", "hi": "235 N"}, {"en": "216.26 N", "hi": "216.26 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "204.26 N", "hi": "204.26 N"}]}, {"id": "physics-motion-straight-line_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}, {"en": "4356.0 kg·m²", "hi": "4356.0 kg·m²"}, {"en": "3630.0 kg·m²", "hi": "3630.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 790 K and 324 K. Its maximum efficiency is:", "hi": "[JEE Main] 790 K व 324 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.01%", "hi": "41.01%"}, {"en": "58.99%", "hi": "58.99%"}, {"en": "44.24%", "hi": "44.24%"}, {"en": "71.49%", "hi": "71.49%"}]}, {"id": "physics-motion-straight-line_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.57", "hi": "23.57"}, {"en": "17.14", "hi": "17.14"}, {"en": "8.57", "hi": "8.57"}, {"en": "4.29", "hi": "4.29"}]}, {"id": "physics-motion-straight-line_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (847 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 847 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "941.11 Hz", "hi": "941.11 Hz"}, {"en": "959.11 Hz", "hi": "959.11 Hz"}, {"en": "847 Hz", "hi": "847 Hz"}, {"en": "770.0 Hz", "hi": "770.0 Hz"}]}, {"id": "physics-motion-straight-line_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-straight-line_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^2 / C^4 with % errors 1.1%, 1.2%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 1.2%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "13.0%", "hi": "13.0%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-motion-straight-line_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "522.5 m", "hi": "522.5 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "130.62 m", "hi": "130.62 m"}, {"en": "261.25 m", "hi": "261.25 m"}]}, {"id": "physics-motion-straight-line_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.53 N", "hi": "183.53 N"}, {"en": "195.53 N", "hi": "195.53 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-motion-straight-line_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1108 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 1108 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.32%", "hi": "47.32%"}, {"en": "75.59%", "hi": "75.59%"}, {"en": "63.09%", "hi": "63.09%"}, {"en": "36.91%", "hi": "36.91%"}]}, {"id": "physics-motion-straight-line_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "124.22", "hi": "124.22"}, {"en": "77.11", "hi": "77.11"}, {"en": "31.05", "hi": "31.05"}, {"en": "62.11", "hi": "62.11"}]}, {"id": "physics-motion-straight-line_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (648 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 648 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "816.26 Hz", "hi": "816.26 Hz"}, {"en": "545.35 Hz", "hi": "545.35 Hz"}, {"en": "798.26 Hz", "hi": "798.26 Hz"}, {"en": "648 Hz", "hi": "648 Hz"}]}, {"id": "physics-motion-straight-line_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}]}, {"id": "physics-motion-straight-line_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^2 / C^1 with % errors 2.3%, 2.9%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 2.9%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.5%", "hi": "4.5%"}, {"en": "17.5%", "hi": "17.5%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "16.1%", "hi": "16.1%"}]}, {"id": "physics-motion-straight-line_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "220.9 m", "hi": "220.9 m"}, {"en": "7.4 m", "hi": "7.4 m"}, {"en": "29.6 m", "hi": "29.6 m"}, {"en": "14.8 m", "hi": "14.8 m"}]}, {"id": "physics-motion-straight-line_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "73.33 N", "hi": "73.33 N"}, {"en": "85.33 N", "hi": "85.33 N"}, {"en": "240 N", "hi": "240 N"}]}, {"id": "physics-motion-straight-line_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "4500.0 kg·m²", "hi": "4500.0 kg·m²"}, {"en": "5400.0 kg·m²", "hi": "5400.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1145 K and 317 K. Its maximum efficiency is:", "hi": "[JEE Main] 1145 K व 317 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.69%", "hi": "27.69%"}, {"en": "54.23%", "hi": "54.23%"}, {"en": "72.31%", "hi": "72.31%"}, {"en": "84.81%", "hi": "84.81%"}]}, {"id": "physics-motion-straight-line_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.1", "hi": "5.1"}, {"en": "10.2", "hi": "10.2"}, {"en": "20.4", "hi": "20.4"}, {"en": "25.2", "hi": "25.2"}]}, {"id": "physics-motion-straight-line_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (529 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 529 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "605.78 Hz", "hi": "605.78 Hz"}, {"en": "480.91 Hz", "hi": "480.91 Hz"}, {"en": "587.78 Hz", "hi": "587.78 Hz"}, {"en": "529 Hz", "hi": "529 Hz"}]}, {"id": "physics-motion-straight-line_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.169 m/s²", "hi": "1.169 m/s²"}, {"en": "2.338 m/s²", "hi": "2.338 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}]}, {"id": "physics-motion-straight-line_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^4 / C^1 with % errors 2.2%, 2.3%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.2%, 2.3%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.8%", "hi": "4.8%"}, {"en": "23.2%", "hi": "23.2%"}, {"en": "24.6%", "hi": "24.6%"}, {"en": "7.5%", "hi": "7.5%"}]}, {"id": "physics-motion-straight-line_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.9 m", "hi": "28.9 m"}, {"en": "57.8 m (alt 1)", "hi": "57.8 m (alt 1)"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "57.8 m", "hi": "57.8 m"}]}, {"id": "physics-motion-straight-line_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "126.21 N", "hi": "126.21 N"}, {"en": "114.21 N", "hi": "114.21 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-motion-straight-line_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}]}, {"id": "physics-motion-straight-line_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1085 K and 353 K. Its maximum efficiency is:", "hi": "[JEE Main] 1085 K व 353 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.47%", "hi": "67.47%"}, {"en": "50.6%", "hi": "50.6%"}, {"en": "79.97%", "hi": "79.97%"}, {"en": "32.53%", "hi": "32.53%"}]}, {"id": "physics-motion-straight-line_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "377.96", "hi": "377.96"}, {"en": "203.98", "hi": "203.98"}, {"en": "94.49", "hi": "94.49"}, {"en": "188.98", "hi": "188.98"}]}, {"id": "physics-motion-straight-line_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (375 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 375 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "430.74 Hz", "hi": "430.74 Hz"}, {"en": "332.03 Hz", "hi": "332.03 Hz"}, {"en": "375 Hz", "hi": "375 Hz"}, {"en": "448.74 Hz", "hi": "448.74 Hz"}]}, {"id": "physics-motion-straight-line_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.246 m/s²", "hi": "3.246 m/s²"}, {"en": "1.623 m/s²", "hi": "1.623 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}]}, {"id": "physics-motion-straight-line_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^2 B^2 / C^4 with % errors 1.7%, 3.4%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 3.4%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.0%", "hi": "15.0%"}, {"en": "1.4%", "hi": "1.4%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-motion-straight-line_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "474.66 m", "hi": "474.66 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "237.33 m", "hi": "237.33 m"}, {"en": "118.67 m", "hi": "118.67 m"}]}, {"id": "physics-motion-straight-line_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "244.29 N", "hi": "244.29 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "256.29 N", "hi": "256.29 N"}]}, {"id": "physics-motion-straight-line_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1167 K and 306 K. Its maximum efficiency is:", "hi": "[JEE Main] 1167 K व 306 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.34%", "hi": "55.34%"}, {"en": "73.78%", "hi": "73.78%"}, {"en": "86.28%", "hi": "86.28%"}, {"en": "26.22%", "hi": "26.22%"}]}, {"id": "physics-motion-straight-line_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "44.19", "hi": "44.19"}, {"en": "22.09", "hi": "22.09"}, {"en": "88.38", "hi": "88.38"}, {"en": "59.19", "hi": "59.19"}]}, {"id": "physics-motion-straight-line_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (290 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 290 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "383.66 Hz", "hi": "383.66 Hz"}, {"en": "401.66 Hz", "hi": "401.66 Hz"}, {"en": "233.1 Hz", "hi": "233.1 Hz"}, {"en": "290 Hz", "hi": "290 Hz"}]}, {"id": "physics-motion-straight-line_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.315 m/s²", "hi": "0.315 m/s²"}, {"en": "0.63 m/s²", "hi": "0.63 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}]}, {"id": "physics-motion-straight-line_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^3 B^5 / C^2 with % errors 2.5%, 3.3%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 3.3%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.8%", "hi": "28.8%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "27.4%", "hi": "27.4%"}]}, {"id": "physics-motion-straight-line_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "87.8 N", "hi": "87.8 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "99.8 N", "hi": "99.8 N"}]}, {"id": "physics-motion-straight-line_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 947 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 947 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.19%", "hi": "43.19%"}, {"en": "69.31%", "hi": "69.31%"}, {"en": "56.81%", "hi": "56.81%"}, {"en": "42.61%", "hi": "42.61%"}]}, {"id": "physics-motion-straight-line_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.57", "hi": "22.57"}, {"en": "90.26", "hi": "90.26"}, {"en": "45.13", "hi": "45.13"}, {"en": "60.13", "hi": "60.13"}]}, {"id": "physics-motion-straight-line_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (467 Hz) approaches a stationary listener at 52 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 467 Hz ध्वनि स्रोत 52 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "551.32 Hz", "hi": "551.32 Hz"}, {"en": "569.32 Hz", "hi": "569.32 Hz"}, {"en": "405.05 Hz", "hi": "405.05 Hz"}, {"en": "467 Hz", "hi": "467 Hz"}]}, {"id": "physics-motion-straight-line_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}]}, {"id": "physics-motion-straight-line_Q063", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^3 B^4 / C^2 with % errors 2.4%, 2.3%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^3 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 2.3%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.8%", "hi": "18.8%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "17.4%", "hi": "17.4%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-motion-straight-line_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "204.8 m", "hi": "204.8 m"}, {"en": "51.2 m", "hi": "51.2 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-motion-straight-line_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "102.44 N", "hi": "102.44 N"}, {"en": "114.44 N", "hi": "114.44 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-motion-straight-line_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}, {"en": "35.0 kg·m²", "hi": "35.0 kg·m²"}, {"en": "42.0 kg·m²", "hi": "42.0 kg·m²"}, {"en": "7.0 kg·m²", "hi": "7.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1069 K and 263 K. Its maximum efficiency is:", "hi": "[JEE Main] 1069 K व 263 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.55%", "hi": "56.55%"}, {"en": "87.9%", "hi": "87.9%"}, {"en": "24.6%", "hi": "24.6%"}, {"en": "75.4%", "hi": "75.4%"}]}, {"id": "physics-motion-straight-line_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 26 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 26 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "69.39", "hi": "69.39"}, {"en": "27.2", "hi": "27.2"}, {"en": "54.39", "hi": "54.39"}, {"en": "108.78", "hi": "108.78"}]}, {"id": "physics-motion-straight-line_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (264 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 264 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "211.7 Hz", "hi": "211.7 Hz"}, {"en": "350.62 Hz", "hi": "350.62 Hz"}, {"en": "264 Hz", "hi": "264 Hz"}, {"en": "368.62 Hz", "hi": "368.62 Hz"}]}, {"id": "physics-motion-straight-line_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.343 m/s²", "hi": "3.343 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "6.686 m/s²", "hi": "6.686 m/s²"}]}, {"id": "physics-motion-straight-line_Q071", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^3 B^2 / C^1 with % errors 3.2%, 0.5%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 0.5%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.6%", "hi": "14.6%"}, {"en": "11.2%", "hi": "11.2%"}, {"en": "13.2%", "hi": "13.2%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-motion-straight-line_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.36 m", "hi": "18.36 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "4.59 m", "hi": "4.59 m"}, {"en": "9.18 m", "hi": "9.18 m"}]}, {"id": "physics-motion-straight-line_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "204.89 N", "hi": "204.89 N"}, {"en": "192.89 N", "hi": "192.89 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "225 N", "hi": "225 N"}]}, {"id": "physics-motion-straight-line_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 630 K and 209 K. Its maximum efficiency is:", "hi": "[JEE Main] 630 K व 209 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.83%", "hi": "66.83%"}, {"en": "33.17%", "hi": "33.17%"}, {"en": "50.12%", "hi": "50.12%"}, {"en": "79.33%", "hi": "79.33%"}]}, {"id": "physics-motion-straight-line_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.26", "hi": "32.26"}, {"en": "8.06", "hi": "8.06"}, {"en": "31.13", "hi": "31.13"}, {"en": "16.13", "hi": "16.13"}]}, {"id": "physics-motion-straight-line_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (944 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 944 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "896.54 Hz", "hi": "896.54 Hz"}, {"en": "944 Hz", "hi": "944 Hz"}, {"en": "996.77 Hz", "hi": "996.77 Hz"}, {"en": "1014.77 Hz", "hi": "1014.77 Hz"}]}, {"id": "physics-motion-straight-line_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-straight-line_Q079", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^2 / C^4 with % errors 0.3%, 2.0%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 2.0%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.3%", "hi": "3.3%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "1.5%", "hi": "1.5%"}, {"en": "9.5%", "hi": "9.5%"}]}, {"id": "physics-motion-straight-line_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "114.81 m", "hi": "114.81 m"}, {"en": "459.22 m", "hi": "459.22 m"}, {"en": "229.61 m", "hi": "229.61 m"}]}, {"id": "physics-motion-straight-line_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235.38 N", "hi": "235.38 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "247.38 N", "hi": "247.38 N"}, {"en": "260 N", "hi": "260 N"}]}, {"id": "physics-motion-straight-line_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.5 kg·m²", "hi": "10.5 kg·m²"}, {"en": "1.75 kg·m²", "hi": "1.75 kg·m²"}, {"en": "8.75 kg·m²", "hi": "8.75 kg·m²"}, {"en": "3.5 kg·m²", "hi": "3.5 kg·m²"}]}, {"id": "physics-motion-straight-line_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 632 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 632 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.06%", "hi": "27.06%"}, {"en": "48.58%", "hi": "48.58%"}, {"en": "63.92%", "hi": "63.92%"}, {"en": "36.08%", "hi": "36.08%"}]}, {"id": "physics-motion-straight-line_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "48.22", "hi": "48.22"}, {"en": "24.11", "hi": "24.11"}, {"en": "12.05", "hi": "12.05"}, {"en": "39.11", "hi": "39.11"}]}, {"id": "physics-motion-straight-line_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (857 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 857 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "857 Hz", "hi": "857 Hz"}, {"en": "785.39 Hz", "hi": "785.39 Hz"}, {"en": "960.98 Hz", "hi": "960.98 Hz"}, {"en": "942.98 Hz", "hi": "942.98 Hz"}]}, {"id": "physics-motion-straight-line_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.55 m/s²", "hi": "0.55 m/s²"}, {"en": "0.275 m/s²", "hi": "0.275 m/s²"}]}, {"id": "physics-motion-straight-line_Q087", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^2 B^2 / C^3 with % errors 3.2%, 1.8%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 3.2%, 1.8%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.3%", "hi": "18.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-motion-straight-line_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.9 m", "hi": "16.9 m"}, {"en": "2.26 m", "hi": "2.26 m"}, {"en": "0.56 m", "hi": "0.56 m"}, {"en": "1.13 m", "hi": "1.13 m"}]}, {"id": "physics-motion-straight-line_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "223.06 N", "hi": "223.06 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "211.06 N", "hi": "211.06 N"}, {"en": "235 N", "hi": "235 N"}]}, {"id": "physics-motion-straight-line_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "392.0 kg·m²", "hi": "392.0 kg·m²"}, {"en": "196.0 kg·m²", "hi": "196.0 kg·m²"}, {"en": "980.0 kg·m²", "hi": "980.0 kg·m²"}, {"en": "1176.0 kg·m²", "hi": "1176.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1069 K and 203 K. Its maximum efficiency is:", "hi": "[JEE Main] 1069 K व 203 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.99%", "hi": "18.99%"}, {"en": "81.01%", "hi": "81.01%"}, {"en": "60.76%", "hi": "60.76%"}, {"en": "93.51%", "hi": "93.51%"}]}, {"id": "physics-motion-straight-line_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "63.88", "hi": "63.88"}, {"en": "31.94", "hi": "31.94"}, {"en": "15.97", "hi": "15.97"}, {"en": "46.94", "hi": "46.94"}]}, {"id": "physics-motion-straight-line_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (932 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 932 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "763.57 Hz", "hi": "763.57 Hz"}, {"en": "1213.77 Hz", "hi": "1213.77 Hz"}, {"en": "1195.77 Hz", "hi": "1195.77 Hz"}, {"en": "932 Hz", "hi": "932 Hz"}]}, {"id": "physics-motion-straight-line_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-motion-straight-line_Q095", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^3 B^3 / C^4 with % errors 0.3%, 2.7%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^3 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 2.7%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "12.8%", "hi": "12.8%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "11.4%", "hi": "11.4%"}]}, {"id": "physics-motion-straight-line_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.6 m", "hi": "67.6 m"}, {"en": "2.27 m", "hi": "2.27 m"}, {"en": "4.53 m", "hi": "4.53 m"}, {"en": "9.06 m", "hi": "9.06 m"}]}, {"id": "physics-motion-straight-line_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "38.1 N", "hi": "38.1 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "50.1 N", "hi": "50.1 N"}]}, {"id": "physics-motion-straight-line_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "735.0 kg·m²", "hi": "735.0 kg·m²"}, {"en": "612.5 kg·m²", "hi": "612.5 kg·m²"}, {"en": "122.5 kg·m²", "hi": "122.5 kg·m²"}, {"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 878 K and 341 K. Its maximum efficiency is:", "hi": "[JEE Main] 878 K व 341 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.16%", "hi": "61.16%"}, {"en": "73.66%", "hi": "73.66%"}, {"en": "38.84%", "hi": "38.84%"}, {"en": "45.87%", "hi": "45.87%"}]}, {"id": "physics-motion-straight-line_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.1", "hi": "9.1"}, {"en": "2.27", "hi": "2.27"}, {"en": "19.55", "hi": "19.55"}, {"en": "4.55", "hi": "4.55"}]}, {"id": "physics-motion-straight-line_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (891 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 891 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1070.46 Hz", "hi": "1070.46 Hz"}, {"en": "891 Hz", "hi": "891 Hz"}, {"en": "763.07 Hz", "hi": "763.07 Hz"}, {"en": "1088.46 Hz", "hi": "1088.46 Hz"}]}, {"id": "physics-motion-straight-line_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-motion-straight-line_Q103", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^3 / C^3 with % errors 2.5%, 1.8%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.5%, 1.8%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.4%", "hi": "18.4%"}, {"en": "19.8%", "hi": "19.8%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-motion-straight-line_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "100.0 m", "hi": "100.0 m"}, {"en": "50.0 m", "hi": "50.0 m"}, {"en": "78.4 m", "hi": "78.4 m"}, {"en": "25.0 m", "hi": "25.0 m"}]}, {"id": "physics-motion-straight-line_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160.72 N", "hi": "160.72 N"}, {"en": "148.72 N", "hi": "148.72 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-motion-straight-line_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "484.0 kg·m²", "hi": "484.0 kg·m²"}, {"en": "1210.0 kg·m²", "hi": "1210.0 kg·m²"}, {"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}, {"en": "242.0 kg·m²", "hi": "242.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 488 K and 297 K. Its maximum efficiency is:", "hi": "[JEE Main] 488 K व 297 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.64%", "hi": "51.64%"}, {"en": "39.14%", "hi": "39.14%"}, {"en": "60.86%", "hi": "60.86%"}, {"en": "29.36%", "hi": "29.36%"}]}, {"id": "physics-motion-straight-line_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.15", "hi": "30.15"}, {"en": "15.15", "hi": "15.15"}, {"en": "30.3", "hi": "30.3"}, {"en": "7.58", "hi": "7.58"}]}, {"id": "physics-motion-straight-line_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (539 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 539 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "523.6 Hz", "hi": "523.6 Hz"}, {"en": "539 Hz", "hi": "539 Hz"}, {"en": "555.33 Hz", "hi": "555.33 Hz"}, {"en": "573.33 Hz", "hi": "573.33 Hz"}]}, {"id": "physics-motion-straight-line_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.7 m/s²", "hi": "0.7 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.4 m/s²", "hi": "1.4 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}]}, {"id": "physics-motion-straight-line_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^5 / C^3 with % errors 3.5%, 0.5%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.5%, 0.5%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.7%", "hi": "28.7%"}, {"en": "35.1%", "hi": "35.1%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "33.7%", "hi": "33.7%"}]}, {"id": "physics-motion-straight-line_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "240.1 m", "hi": "240.1 m"}, {"en": "60.02 m", "hi": "60.02 m"}, {"en": "120.05 m (alt 1)", "hi": "120.05 m (alt 1)"}, {"en": "120.05 m", "hi": "120.05 m"}]}, {"id": "physics-motion-straight-line_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100.1 N", "hi": "100.1 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "88.1 N", "hi": "88.1 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-motion-straight-line_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 753 K and 298 K. Its maximum efficiency is:", "hi": "[JEE Main] 753 K व 298 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "72.92%", "hi": "72.92%"}, {"en": "60.42%", "hi": "60.42%"}, {"en": "45.31%", "hi": "45.31%"}, {"en": "39.58%", "hi": "39.58%"}]}, {"id": "physics-motion-straight-line_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.13", "hi": "16.13"}, {"en": "31.13", "hi": "31.13"}, {"en": "32.26", "hi": "32.26"}, {"en": "8.06", "hi": "8.06"}]}, {"id": "physics-motion-straight-line_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (703 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 703 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "582.98 Hz", "hi": "582.98 Hz"}, {"en": "885.26 Hz", "hi": "885.26 Hz"}, {"en": "903.26 Hz", "hi": "903.26 Hz"}, {"en": "703 Hz", "hi": "703 Hz"}]}, {"id": "physics-motion-straight-line_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-motion-straight-line_Q119", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^2 B^4 / C^4 with % errors 1.2%, 1.6%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 1.6%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.2%", "hi": "1.2%"}, {"en": "14.0%", "hi": "14.0%"}, {"en": "15.4%", "hi": "15.4%"}, {"en": "4.1%", "hi": "4.1%"}]}, {"id": "physics-motion-straight-line_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "148.35 m", "hi": "148.35 m"}, {"en": "296.7 m", "hi": "296.7 m"}, {"en": "74.17 m", "hi": "74.17 m"}]}, {"id": "physics-motion-straight-line_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "122.3 N", "hi": "122.3 N"}, {"en": "110.3 N", "hi": "110.3 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-motion-straight-line_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "247.5 kg·m²", "hi": "247.5 kg·m²"}, {"en": "49.5 kg·m²", "hi": "49.5 kg·m²"}, {"en": "297.0 kg·m²", "hi": "297.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 911 K and 271 K. Its maximum efficiency is:", "hi": "[JEE Main] 911 K व 271 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.75%", "hi": "82.75%"}, {"en": "70.25%", "hi": "70.25%"}, {"en": "29.75%", "hi": "29.75%"}, {"en": "52.69%", "hi": "52.69%"}]}, {"id": "physics-motion-straight-line_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "39.92", "hi": "39.92"}, {"en": "19.96", "hi": "19.96"}, {"en": "34.96", "hi": "34.96"}, {"en": "9.98", "hi": "9.98"}]}, {"id": "physics-motion-straight-line_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (416 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 416 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "516.03 Hz", "hi": "516.03 Hz"}, {"en": "498.03 Hz", "hi": "498.03 Hz"}, {"en": "416 Hz", "hi": "416 Hz"}, {"en": "357.17 Hz", "hi": "357.17 Hz"}]}, {"id": "physics-motion-straight-line_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "0.656 m/s²", "hi": "0.656 m/s²"}, {"en": "0.328 m/s²", "hi": "0.328 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-motion-straight-line_Q127", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^1 B^4 / C^2 with % errors 1.7%, 3.2%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 3.2%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "18.3%", "hi": "18.3%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "19.7%", "hi": "19.7%"}]}, {"id": "physics-motion-straight-line_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "69.34 m", "hi": "69.34 m"}, {"en": "277.36 m", "hi": "277.36 m"}, {"en": "184.9 m", "hi": "184.9 m"}, {"en": "138.68 m", "hi": "138.68 m"}]}, {"id": "physics-motion-straight-line_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "121.38 N", "hi": "121.38 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "109.38 N", "hi": "109.38 N"}]}, {"id": "physics-motion-straight-line_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1331.0 kg·m²", "hi": "1331.0 kg·m²"}, {"en": "3993.0 kg·m²", "hi": "3993.0 kg·m²"}, {"en": "3327.5 kg·m²", "hi": "3327.5 kg·m²"}, {"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}]}, {"id": "physics-motion-straight-line_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 464 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 464 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "15.73%", "hi": "15.73%"}, {"en": "11.8%", "hi": "11.8%"}, {"en": "84.27%", "hi": "84.27%"}, {"en": "28.23%", "hi": "28.23%"}]}, {"id": "physics-motion-straight-line_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.88", "hi": "6.88"}, {"en": "28.75", "hi": "28.75"}, {"en": "27.5", "hi": "27.5"}, {"en": "13.75", "hi": "13.75"}]}, {"id": "physics-motion-straight-line_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (327 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 327 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "267.26 Hz", "hi": "267.26 Hz"}, {"en": "421.14 Hz", "hi": "421.14 Hz"}, {"en": "439.14 Hz", "hi": "439.14 Hz"}, {"en": "327 Hz", "hi": "327 Hz"}]}, {"id": "physics-motion-straight-line_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "5.882 m/s²", "hi": "5.882 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}]}, {"id": "physics-motion-straight-line_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^1 / C^4 with % errors 2.8%, 2.2%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 2.2%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.4%", "hi": "25.4%"}, {"en": "29.8%", "hi": "29.8%"}, {"en": "31.2%", "hi": "31.2%"}, {"en": "7.7%", "hi": "7.7%"}]}, {"id": "physics-motion-straight-line_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "122.58 m", "hi": "122.58 m"}, {"en": "96.1 m", "hi": "96.1 m"}, {"en": "30.64 m", "hi": "30.64 m"}, {"en": "61.29 m", "hi": "61.29 m"}]}, {"id": "physics-motion-straight-line_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "123.18 N", "hi": "123.18 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "111.18 N", "hi": "111.18 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-motion-straight-line_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 770 K and 261 K. Its maximum efficiency is:", "hi": "[JEE Main] 770 K व 261 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.9%", "hi": "33.9%"}, {"en": "66.1%", "hi": "66.1%"}, {"en": "78.6%", "hi": "78.6%"}, {"en": "49.57%", "hi": "49.57%"}]}, {"id": "physics-motion-straight-line_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.26", "hi": "37.26"}, {"en": "33.63", "hi": "33.63"}, {"en": "18.63", "hi": "18.63"}, {"en": "9.31", "hi": "9.31"}]}, {"id": "physics-motion-straight-line_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (779 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 779 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "897.83 Hz", "hi": "897.83 Hz"}, {"en": "915.83 Hz", "hi": "915.83 Hz"}, {"en": "779 Hz", "hi": "779 Hz"}, {"en": "687.95 Hz", "hi": "687.95 Hz"}]}, {"id": "physics-motion-straight-line_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "1.732 m/s²", "hi": "1.732 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-motion-straight-line_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^4 / C^1 with % errors 0.5%, 1.2%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.5%, 1.2%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.5%", "hi": "7.5%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "2.1%", "hi": "2.1%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-motion-straight-line_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "40.0 m", "hi": "40.0 m"}, {"en": "37.32 m", "hi": "37.32 m"}, {"en": "74.64 m", "hi": "74.64 m"}, {"en": "18.66 m", "hi": "18.66 m"}]}, {"id": "physics-motion-straight-line_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "36.8 N", "hi": "36.8 N"}, {"en": "125 N", "hi": "125 N"}, {"en": "48.8 N", "hi": "48.8 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-motion-straight-line_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2571.25 kg·m²", "hi": "2571.25 kg·m²"}, {"en": "3085.5 kg·m²", "hi": "3085.5 kg·m²"}, {"en": "1028.5 kg·m²", "hi": "1028.5 kg·m²"}, {"en": "514.25 kg·m²", "hi": "514.25 kg·m²"}]}, {"id": "physics-motion-straight-line_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 749 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 749 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.4%", "hi": "47.4%"}, {"en": "65.1%", "hi": "65.1%"}, {"en": "52.6%", "hi": "52.6%"}, {"en": "39.45%", "hi": "39.45%"}]}, {"id": "physics-motion-straight-line_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.2", "hi": "27.2"}, {"en": "69.39", "hi": "69.39"}, {"en": "54.39", "hi": "54.39"}, {"en": "108.78", "hi": "108.78"}]}, {"id": "physics-motion-straight-line_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (794 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 794 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "952.12 Hz", "hi": "952.12 Hz"}, {"en": "794 Hz", "hi": "794 Hz"}, {"en": "934.12 Hz", "hi": "934.12 Hz"}, {"en": "690.43 Hz", "hi": "690.43 Hz"}]}, {"id": "physics-motion-straight-line_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}]}, {"id": "physics-motion-straight-line_Q150", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^2 / C^2 with % errors 2.5%, 0.9%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 0.9%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "15.9%", "hi": "15.9%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-motion-straight-line_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "39.68 m", "hi": "39.68 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "19.84 m", "hi": "19.84 m"}, {"en": "79.36 m", "hi": "79.36 m"}]}, {"id": "physics-motion-straight-line_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "145.53 N", "hi": "145.53 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "157.53 N", "hi": "157.53 N"}]}, {"id": "physics-motion-straight-line_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "1920.0 kg·m²", "hi": "1920.0 kg·m²"}, {"en": "1600.0 kg·m²", "hi": "1600.0 kg·m²"}, {"en": "640.0 kg·m²", "hi": "640.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 881 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 881 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.27%", "hi": "44.27%"}, {"en": "40.98%", "hi": "40.98%"}, {"en": "71.52%", "hi": "71.52%"}, {"en": "59.02%", "hi": "59.02%"}]}, {"id": "physics-motion-straight-line_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "38.5", "hi": "38.5"}, {"en": "34.25", "hi": "34.25"}, {"en": "19.25", "hi": "19.25"}, {"en": "9.62", "hi": "9.62"}]}, {"id": "physics-motion-straight-line_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (651 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 651 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "853.25 Hz", "hi": "853.25 Hz"}, {"en": "835.25 Hz", "hi": "835.25 Hz"}, {"en": "651 Hz", "hi": "651 Hz"}, {"en": "533.35 Hz", "hi": "533.35 Hz"}]}, {"id": "physics-motion-straight-line_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}]}, {"id": "physics-motion-straight-line_Q158", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^1 / C^1 with % errors 2.6%, 2.9%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 2.9%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.7%", "hi": "7.7%"}, {"en": "15.5%", "hi": "15.5%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "16.9%", "hi": "16.9%"}]}, {"id": "physics-motion-straight-line_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "38.4 m", "hi": "38.4 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "76.8 m", "hi": "76.8 m"}, {"en": "153.6 m", "hi": "153.6 m"}]}, {"id": "physics-motion-straight-line_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "172.0 N", "hi": "172.0 N"}, {"en": "160.0 N", "hi": "160.0 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-motion-straight-line_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "368.0 kg·m²", "hi": "368.0 kg·m²"}, {"en": "2208.0 kg·m²", "hi": "2208.0 kg·m²"}, {"en": "1840.0 kg·m²", "hi": "1840.0 kg·m²"}, {"en": "736.0 kg·m²", "hi": "736.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 809 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 809 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.75%", "hi": "55.75%"}, {"en": "41.81%", "hi": "41.81%"}, {"en": "44.25%", "hi": "44.25%"}, {"en": "68.25%", "hi": "68.25%"}]}, {"id": "physics-motion-straight-line_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.78", "hi": "35.78"}, {"en": "17.89", "hi": "17.89"}, {"en": "50.78", "hi": "50.78"}, {"en": "71.56", "hi": "71.56"}]}, {"id": "physics-motion-straight-line_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (261 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 261 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "217.5 Hz", "hi": "217.5 Hz"}, {"en": "326.25 Hz", "hi": "326.25 Hz"}, {"en": "344.25 Hz", "hi": "344.25 Hz"}, {"en": "261 Hz", "hi": "261 Hz"}]}, {"id": "physics-motion-straight-line_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.896 m/s²", "hi": "0.896 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.792 m/s²", "hi": "1.792 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-motion-straight-line_Q166", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^4 / C^4 with % errors 1.0%, 2.4%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 2.4%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.6%", "hi": "25.6%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-motion-straight-line_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.4 m", "hi": "32.4 m"}, {"en": "1.08 m", "hi": "1.08 m"}, {"en": "4.34 m", "hi": "4.34 m"}, {"en": "2.17 m", "hi": "2.17 m"}]}, {"id": "physics-motion-straight-line_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "219.58 N", "hi": "219.58 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "231.58 N", "hi": "231.58 N"}]}, {"id": "physics-motion-straight-line_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1075 K and 383 K. Its maximum efficiency is:", "hi": "[JEE Main] 1075 K व 383 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.63%", "hi": "35.63%"}, {"en": "64.37%", "hi": "64.37%"}, {"en": "48.28%", "hi": "48.28%"}, {"en": "76.87%", "hi": "76.87%"}]}, {"id": "physics-motion-straight-line_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.84", "hi": "24.84"}, {"en": "12.42", "hi": "12.42"}, {"en": "6.21", "hi": "6.21"}, {"en": "27.42", "hi": "27.42"}]}, {"id": "physics-motion-straight-line_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (538 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 538 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "716.17 Hz", "hi": "716.17 Hz"}, {"en": "698.17 Hz", "hi": "698.17 Hz"}, {"en": "437.61 Hz", "hi": "437.61 Hz"}, {"en": "538 Hz", "hi": "538 Hz"}]}, {"id": "physics-motion-straight-line_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.806 m/s²", "hi": "0.806 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "0.403 m/s²", "hi": "0.403 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-motion-straight-line_Q174", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^2 B^1 / C^4 with % errors 2.0%, 1.3%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^2 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.0%, 1.3%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.3%", "hi": "12.3%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-motion-straight-line_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.32 m", "hi": "11.32 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "22.64 m", "hi": "22.64 m"}, {"en": "45.28 m", "hi": "45.28 m"}]}, {"id": "physics-motion-straight-line_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "91.17 N", "hi": "91.17 N"}, {"en": "79.17 N", "hi": "79.17 N"}]}, {"id": "physics-motion-straight-line_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}, {"en": "121.0 kg·m²", "hi": "121.0 kg·m²"}, {"en": "60.5 kg·m²", "hi": "60.5 kg·m²"}, {"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 952 K and 247 K. Its maximum efficiency is:", "hi": "[JEE Main] 952 K व 247 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "86.55%", "hi": "86.55%"}, {"en": "25.95%", "hi": "25.95%"}, {"en": "55.54%", "hi": "55.54%"}, {"en": "74.05%", "hi": "74.05%"}]}, {"id": "physics-motion-straight-line_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.92", "hi": "19.92"}, {"en": "4.98", "hi": "4.98"}, {"en": "24.96", "hi": "24.96"}, {"en": "9.96", "hi": "9.96"}]}, {"id": "physics-motion-straight-line_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (637 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 637 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "731.69 Hz", "hi": "731.69 Hz"}, {"en": "564.01 Hz", "hi": "564.01 Hz"}, {"en": "637 Hz", "hi": "637 Hz"}, {"en": "749.69 Hz", "hi": "749.69 Hz"}]}, {"id": "physics-motion-straight-line_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}]}, {"id": "physics-motion-straight-line_Q182", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^4 / C^2 with % errors 1.5%, 1.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 1.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.4%", "hi": "19.4%"}, {"en": "20.8%", "hi": "20.8%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "4.2%", "hi": "4.2%"}]}, {"id": "physics-motion-straight-line_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "58.97 m", "hi": "58.97 m"}, {"en": "235.86 m", "hi": "235.86 m"}, {"en": "184.9 m", "hi": "184.9 m"}, {"en": "117.93 m", "hi": "117.93 m"}]}, {"id": "physics-motion-straight-line_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "203.02 N", "hi": "203.02 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "191.02 N", "hi": "191.02 N"}]}, {"id": "physics-motion-straight-line_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}, {"en": "1250.0 kg·m²", "hi": "1250.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 531 K and 359 K. Its maximum efficiency is:", "hi": "[JEE Main] 531 K व 359 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.89%", "hi": "44.89%"}, {"en": "67.61%", "hi": "67.61%"}, {"en": "24.29%", "hi": "24.29%"}, {"en": "32.39%", "hi": "32.39%"}]}, {"id": "physics-motion-straight-line_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.15", "hi": "43.15"}, {"en": "56.3", "hi": "56.3"}, {"en": "14.07", "hi": "14.07"}, {"en": "28.15", "hi": "28.15"}]}, {"id": "physics-motion-straight-line_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (503 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 503 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "503 Hz", "hi": "503 Hz"}, {"en": "434.06 Hz", "hi": "434.06 Hz"}, {"en": "597.97 Hz", "hi": "597.97 Hz"}, {"en": "615.97 Hz", "hi": "615.97 Hz"}]}, {"id": "physics-motion-straight-line_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-motion-straight-line_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^5 / C^2 with % errors 0.7%, 1.6%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.6%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.4%", "hi": "15.4%"}, {"en": "0.6%", "hi": "0.6%"}, {"en": "16.8%", "hi": "16.8%"}, {"en": "3.9%", "hi": "3.9%"}]}, {"id": "physics-motion-straight-line_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.1 m", "hi": "12.1 m"}, {"en": "11.29 m", "hi": "11.29 m"}, {"en": "22.58 m", "hi": "22.58 m"}, {"en": "5.64 m", "hi": "5.64 m"}]}, {"id": "physics-motion-straight-line_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "84.38 N", "hi": "84.38 N"}, {"en": "96.38 N", "hi": "96.38 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-motion-straight-line_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1175 K and 410 K. Its maximum efficiency is:", "hi": "[JEE Main] 1175 K व 410 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.61%", "hi": "77.61%"}, {"en": "48.83%", "hi": "48.83%"}, {"en": "65.11%", "hi": "65.11%"}, {"en": "34.89%", "hi": "34.89%"}]}, {"id": "physics-motion-straight-line_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.5", "hi": "50.5"}, {"en": "25.25", "hi": "25.25"}, {"en": "12.62", "hi": "12.62"}, {"en": "40.25", "hi": "40.25"}]}, {"id": "physics-motion-straight-line_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (390 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 390 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "428.53 Hz", "hi": "428.53 Hz"}, {"en": "371.43 Hz", "hi": "371.43 Hz"}, {"en": "390 Hz", "hi": "390 Hz"}, {"en": "410.53 Hz", "hi": "410.53 Hz"}]}, {"id": "physics-motion-straight-line_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}]}, {"id": "physics-motion-straight-line_Q197", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^2 B^2 / C^1 with % errors 0.7%, 2.8%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^2 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.7%, 2.8%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "1.2%", "hi": "1.2%"}]}, {"id": "physics-motion-straight-line_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.6 m", "hi": "57.6 m"}, {"en": "28.8 m", "hi": "28.8 m"}, {"en": "7.2 m", "hi": "7.2 m"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-motion-straight-line_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "243.72 N", "hi": "243.72 N"}, {"en": "231.72 N", "hi": "231.72 N"}, {"en": "290 N", "hi": "290 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-motion-straight-line_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1015 K and 389 K. Its maximum efficiency is:", "hi": "[JEE Main] 1015 K व 389 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.67%", "hi": "61.67%"}, {"en": "74.17%", "hi": "74.17%"}, {"en": "46.25%", "hi": "46.25%"}, {"en": "38.33%", "hi": "38.33%"}]}, {"id": "physics-motion-straight-line_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "51.07", "hi": "51.07"}, {"en": "36.07", "hi": "36.07"}, {"en": "72.14", "hi": "72.14"}, {"en": "18.04", "hi": "18.04"}]}, {"id": "physics-motion-straight-line_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (412 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 412 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "549.33 Hz", "hi": "549.33 Hz"}, {"en": "412 Hz", "hi": "412 Hz"}, {"en": "329.6 Hz", "hi": "329.6 Hz"}, {"en": "567.33 Hz", "hi": "567.33 Hz"}]}, {"id": "physics-motion-straight-line_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.559 m/s²", "hi": "0.559 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}]}, {"id": "physics-motion-straight-line_Q205", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^2 / C^1 with % errors 1.4%, 2.4%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.4%, 2.4%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "17.8%", "hi": "17.8%"}]}, {"id": "physics-motion-straight-line_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "52.9 m", "hi": "52.9 m"}, {"en": "33.74 m", "hi": "33.74 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "16.87 m", "hi": "16.87 m"}]}, {"id": "physics-motion-straight-line_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "161.54 N", "hi": "161.54 N"}, {"en": "173.54 N", "hi": "173.54 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-motion-straight-line_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "425.0 kg·m²", "hi": "425.0 kg·m²"}, {"en": "2550.0 kg·m²", "hi": "2550.0 kg·m²"}, {"en": "2125.0 kg·m²", "hi": "2125.0 kg·m²"}, {"en": "850.0 kg·m²", "hi": "850.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1001 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 1001 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.94%", "hi": "60.94%"}, {"en": "73.44%", "hi": "73.44%"}, {"en": "45.7%", "hi": "45.7%"}, {"en": "39.06%", "hi": "39.06%"}]}, {"id": "physics-motion-straight-line_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "68.97", "hi": "68.97"}, {"en": "137.94", "hi": "137.94"}, {"en": "83.97", "hi": "83.97"}, {"en": "34.48", "hi": "34.48"}]}, {"id": "physics-motion-straight-line_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (265 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 265 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "265 Hz", "hi": "265 Hz"}, {"en": "219.76 Hz", "hi": "219.76 Hz"}, {"en": "333.7 Hz", "hi": "333.7 Hz"}, {"en": "351.7 Hz", "hi": "351.7 Hz"}]}, {"id": "physics-motion-straight-line_Q212", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}]}, {"id": "physics-motion-straight-line_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^1 B^5 / C^1 with % errors 2.7%, 2.8%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^1 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.7%, 2.8%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.7%", "hi": "10.7%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "18.7%", "hi": "18.7%"}, {"en": "17.3%", "hi": "17.3%"}]}, {"id": "physics-motion-straight-line_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "252.34 N", "hi": "252.34 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "290 N", "hi": "290 N"}, {"en": "240.34 N", "hi": "240.34 N"}]}, {"id": "physics-motion-straight-line_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 622 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 622 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.65%", "hi": "59.65%"}, {"en": "40.35%", "hi": "40.35%"}, {"en": "30.26%", "hi": "30.26%"}, {"en": "52.85%", "hi": "52.85%"}]}, {"id": "physics-motion-straight-line_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.18", "hi": "18.18"}, {"en": "36.36", "hi": "36.36"}, {"en": "9.09", "hi": "9.09"}, {"en": "33.18", "hi": "33.18"}]}, {"id": "physics-motion-straight-line_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (684 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 684 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "684 Hz", "hi": "684 Hz"}, {"en": "864.54 Hz", "hi": "864.54 Hz"}, {"en": "565.84 Hz", "hi": "565.84 Hz"}, {"en": "882.54 Hz", "hi": "882.54 Hz"}]}, {"id": "physics-motion-straight-line_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.792 m/s²", "hi": "1.792 m/s²"}, {"en": "0.896 m/s²", "hi": "0.896 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}]}, {"id": "physics-motion-straight-line_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^1 / C^4 with % errors 3.3%, 2.7%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 2.7%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.7%", "hi": "27.7%"}, {"en": "22.3%", "hi": "22.3%"}, {"en": "29.1%", "hi": "29.1%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-motion-straight-line_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "27.12 m", "hi": "27.12 m"}, {"en": "6.78 m", "hi": "6.78 m"}, {"en": "13.56 m", "hi": "13.56 m"}, {"en": "202.5 m", "hi": "202.5 m"}]}, {"id": "physics-motion-straight-line_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "102.86 N", "hi": "102.86 N"}, {"en": "114.86 N", "hi": "114.86 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-motion-straight-line_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "918.0 kg·m²", "hi": "918.0 kg·m²"}, {"en": "765.0 kg·m²", "hi": "765.0 kg·m²"}, {"en": "153.0 kg·m²", "hi": "153.0 kg·m²"}, {"en": "306.0 kg·m²", "hi": "306.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 766 K and 329 K. Its maximum efficiency is:", "hi": "[JEE Main] 766 K व 329 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.05%", "hi": "57.05%"}, {"en": "42.95%", "hi": "42.95%"}, {"en": "42.79%", "hi": "42.79%"}, {"en": "69.55%", "hi": "69.55%"}]}, {"id": "physics-motion-straight-line_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.68", "hi": "5.68"}, {"en": "26.36", "hi": "26.36"}, {"en": "22.72", "hi": "22.72"}, {"en": "11.36", "hi": "11.36"}]}, {"id": "physics-motion-straight-line_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (498 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 498 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "404.11 Hz", "hi": "404.11 Hz"}, {"en": "666.74 Hz", "hi": "666.74 Hz"}, {"en": "498 Hz", "hi": "498 Hz"}, {"en": "648.74 Hz", "hi": "648.74 Hz"}]}, {"id": "physics-motion-straight-line_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "4.616 m/s²", "hi": "4.616 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}]}, {"id": "physics-motion-straight-line_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^1 / C^1 with % errors 1.3%, 1.3%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.3%, 1.3%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.4%", "hi": "9.4%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-motion-straight-line_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "99.22 m", "hi": "99.22 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "198.45 m (alt 1)", "hi": "198.45 m (alt 1)"}, {"en": "198.45 m", "hi": "198.45 m"}]}, {"id": "physics-motion-straight-line_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "54.19 N", "hi": "54.19 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "66.19 N", "hi": "66.19 N"}]}, {"id": "physics-motion-straight-line_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 962 K and 203 K. Its maximum efficiency is:", "hi": "[JEE Main] 962 K व 203 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.1%", "hi": "21.1%"}, {"en": "78.9%", "hi": "78.9%"}, {"en": "59.18%", "hi": "59.18%"}, {"en": "91.4%", "hi": "91.4%"}]}, {"id": "physics-motion-straight-line_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "288.68", "hi": "288.68"}, {"en": "144.34", "hi": "144.34"}, {"en": "72.17", "hi": "72.17"}, {"en": "159.34", "hi": "159.34"}]}, {"id": "physics-motion-straight-line_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (736 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 736 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "700.95 Hz", "hi": "700.95 Hz"}, {"en": "792.74 Hz", "hi": "792.74 Hz"}, {"en": "774.74 Hz", "hi": "774.74 Hz"}, {"en": "736 Hz", "hi": "736 Hz"}]}, {"id": "physics-motion-straight-line_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.335 m/s²", "hi": "0.335 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "0.67 m/s²", "hi": "0.67 m/s²"}]}, {"id": "physics-motion-straight-line_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^1 / C^1 with % errors 1.6%, 1.4%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 1.4%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.2%", "hi": "9.2%"}, {"en": "13.4%", "hi": "13.4%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "12.0%", "hi": "12.0%"}]}, {"id": "physics-motion-straight-line_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "42.02 m", "hi": "42.02 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "84.05 m", "hi": "84.05 m"}, {"en": "84.05 m (alt 1)", "hi": "84.05 m (alt 1)"}]}, {"id": "physics-motion-straight-line_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "208.73 N", "hi": "208.73 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "220.73 N", "hi": "220.73 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-motion-straight-line_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "23.0 kg·m²", "hi": "23.0 kg·m²"}, {"en": "138.0 kg·m²", "hi": "138.0 kg·m²"}, {"en": "115.0 kg·m²", "hi": "115.0 kg·m²"}, {"en": "46.0 kg·m²", "hi": "46.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 575 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 575 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.13%", "hi": "45.13%"}, {"en": "39.83%", "hi": "39.83%"}, {"en": "60.17%", "hi": "60.17%"}, {"en": "72.67%", "hi": "72.67%"}]}, {"id": "physics-motion-straight-line_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.41", "hi": "24.41"}, {"en": "18.82", "hi": "18.82"}, {"en": "9.41", "hi": "9.41"}, {"en": "4.71", "hi": "4.71"}]}, {"id": "physics-motion-straight-line_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (802 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 802 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1079.01 Hz", "hi": "1079.01 Hz"}, {"en": "1061.01 Hz", "hi": "1061.01 Hz"}, {"en": "802 Hz", "hi": "802 Hz"}, {"en": "644.63 Hz", "hi": "644.63 Hz"}]}, {"id": "physics-motion-straight-line_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-motion-straight-line_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^1 B^5 / C^3 with % errors 0.4%, 3.2%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^1 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 3.2%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.6%", "hi": "23.6%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "25.0%", "hi": "25.0%"}]}, {"id": "physics-motion-straight-line_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "148.84 m", "hi": "148.84 m"}, {"en": "595.36 m", "hi": "595.36 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "297.68 m", "hi": "297.68 m"}]}, {"id": "physics-motion-straight-line_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "111.43 N", "hi": "111.43 N"}, {"en": "99.43 N", "hi": "99.43 N"}]}, {"id": "physics-motion-straight-line_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1286.25 kg·m²", "hi": "1286.25 kg·m²"}, {"en": "1543.5 kg·m²", "hi": "1543.5 kg·m²"}, {"en": "257.25 kg·m²", "hi": "257.25 kg·m²"}, {"en": "514.5 kg·m²", "hi": "514.5 kg·m²"}]}, {"id": "physics-motion-straight-line_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 717 K and 217 K. Its maximum efficiency is:", "hi": "[JEE Main] 717 K व 217 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.74%", "hi": "69.74%"}, {"en": "30.26%", "hi": "30.26%"}, {"en": "82.24%", "hi": "82.24%"}, {"en": "52.3%", "hi": "52.3%"}]}, {"id": "physics-motion-straight-line_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.54", "hi": "17.54"}, {"en": "35.08", "hi": "35.08"}, {"en": "8.77", "hi": "8.77"}, {"en": "32.54", "hi": "32.54"}]}, {"id": "physics-motion-straight-line_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (557 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 557 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "677.86 Hz", "hi": "677.86 Hz"}, {"en": "557 Hz", "hi": "557 Hz"}, {"en": "659.86 Hz", "hi": "659.86 Hz"}, {"en": "481.88 Hz", "hi": "481.88 Hz"}]}, {"id": "physics-motion-straight-line_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}]}, {"id": "physics-motion-straight-line_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^4 / C^3 with % errors 1.8%, 0.5%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.8%, 0.5%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "10.3%", "hi": "10.3%"}, {"en": "15.7%", "hi": "15.7%"}, {"en": "14.3%", "hi": "14.3%"}]}, {"id": "physics-motion-straight-line_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "20.26 m", "hi": "20.26 m"}, {"en": "10.13 m", "hi": "10.13 m"}, {"en": "40.52 m", "hi": "40.52 m"}, {"en": "302.5 m", "hi": "302.5 m"}]}, {"id": "physics-motion-straight-line_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "128.67 N", "hi": "128.67 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "116.67 N", "hi": "116.67 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-motion-straight-line_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 904 K and 419 K. Its maximum efficiency is:", "hi": "[JEE Main] 904 K व 419 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.35%", "hi": "46.35%"}, {"en": "66.15%", "hi": "66.15%"}, {"en": "53.65%", "hi": "53.65%"}, {"en": "40.24%", "hi": "40.24%"}]}, {"id": "physics-motion-straight-line_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "52.63", "hi": "52.63"}, {"en": "210.52", "hi": "210.52"}, {"en": "120.26", "hi": "120.26"}, {"en": "105.26", "hi": "105.26"}]}, {"id": "physics-motion-straight-line_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (444 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 444 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "506.58 Hz", "hi": "506.58 Hz"}, {"en": "444 Hz", "hi": "444 Hz"}, {"en": "395.18 Hz", "hi": "395.18 Hz"}, {"en": "524.58 Hz", "hi": "524.58 Hz"}]}, {"id": "physics-motion-straight-line_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}]}, {"id": "physics-motion-straight-line_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^1 / C^2 with % errors 0.9%, 0.9%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.9%, 0.9%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-motion-straight-line_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "24.3 m", "hi": "24.3 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "48.6 m", "hi": "48.6 m"}, {"en": "12.15 m", "hi": "12.15 m"}]}, {"id": "physics-motion-straight-line_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "184.62 N", "hi": "184.62 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "196.62 N", "hi": "196.62 N"}]}, {"id": "physics-motion-straight-line_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1047 K and 402 K. Its maximum efficiency is:", "hi": "[JEE Main] 1047 K व 402 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.1%", "hi": "74.1%"}, {"en": "61.6%", "hi": "61.6%"}, {"en": "38.4%", "hi": "38.4%"}, {"en": "46.2%", "hi": "46.2%"}]}, {"id": "physics-motion-straight-line_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.43", "hi": "36.43"}, {"en": "21.43", "hi": "21.43"}, {"en": "42.86", "hi": "42.86"}, {"en": "10.71", "hi": "10.71"}]}, {"id": "physics-motion-straight-line_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (477 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 477 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "433.64 Hz", "hi": "433.64 Hz"}, {"en": "548.0 Hz", "hi": "548.0 Hz"}, {"en": "477 Hz", "hi": "477 Hz"}, {"en": "530.0 Hz", "hi": "530.0 Hz"}]}, {"id": "physics-motion-straight-line_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.693 m/s²", "hi": "0.693 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "1.386 m/s²", "hi": "1.386 m/s²"}]}, {"id": "physics-motion-straight-line_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^4 B^5 / C^4 with % errors 2.9%, 2.6%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^4 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.9%, 2.6%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "38.0%", "hi": "38.0%"}, {"en": "36.6%", "hi": "36.6%"}, {"en": "10.6%", "hi": "10.6%"}]}, {"id": "physics-motion-straight-line_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.34 m", "hi": "4.34 m"}, {"en": "129.6 m", "hi": "129.6 m"}, {"en": "17.36 m", "hi": "17.36 m"}, {"en": "8.68 m", "hi": "8.68 m"}]}, {"id": "physics-motion-straight-line_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "126.0 N", "hi": "126.0 N"}, {"en": "138.0 N", "hi": "138.0 N"}]}, {"id": "physics-motion-straight-line_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "420.0 kg·m²", "hi": "420.0 kg·m²"}, {"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 667 K and 275 K. Its maximum efficiency is:", "hi": "[JEE Main] 667 K व 275 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.23%", "hi": "41.23%"}, {"en": "58.77%", "hi": "58.77%"}, {"en": "44.08%", "hi": "44.08%"}, {"en": "71.27%", "hi": "71.27%"}]}, {"id": "physics-motion-straight-line_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "33.03", "hi": "33.03"}, {"en": "36.06", "hi": "36.06"}, {"en": "9.02", "hi": "9.02"}, {"en": "18.03", "hi": "18.03"}]}, {"id": "physics-motion-straight-line_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (406 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 406 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "406 Hz", "hi": "406 Hz"}, {"en": "343.38 Hz", "hi": "343.38 Hz"}, {"en": "514.55 Hz", "hi": "514.55 Hz"}, {"en": "496.55 Hz", "hi": "496.55 Hz"}]}, {"id": "physics-motion-straight-line_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-motion-straight-line_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^5 / C^2 with % errors 0.4%, 1.0%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 1.0%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "2.7%", "hi": "2.7%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "0.0%", "hi": "0.0%"}]}, {"id": "physics-motion-straight-line_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "694.34 m", "hi": "694.34 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "347.17 m", "hi": "347.17 m"}, {"en": "173.59 m", "hi": "173.59 m"}]}, {"id": "physics-motion-straight-line_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "206.78 N", "hi": "206.78 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "194.78 N", "hi": "194.78 N"}]}, {"id": "physics-motion-straight-line_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}, {"en": "441.0 kg·m²", "hi": "441.0 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "1323.0 kg·m²", "hi": "1323.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 815 K and 372 K. Its maximum efficiency is:", "hi": "[JEE Main] 815 K व 372 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.36%", "hi": "54.36%"}, {"en": "40.77%", "hi": "40.77%"}, {"en": "45.64%", "hi": "45.64%"}, {"en": "66.86%", "hi": "66.86%"}]}, {"id": "physics-motion-straight-line_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.56", "hi": "21.56"}, {"en": "3.28", "hi": "3.28"}, {"en": "13.12", "hi": "13.12"}, {"en": "6.56", "hi": "6.56"}]}, {"id": "physics-motion-straight-line_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (582 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 582 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "660.47 Hz", "hi": "660.47 Hz"}, {"en": "582 Hz", "hi": "582 Hz"}, {"en": "642.47 Hz", "hi": "642.47 Hz"}, {"en": "531.94 Hz", "hi": "531.94 Hz"}]}, {"id": "physics-motion-straight-line_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "1.0 m/s²", "hi": "1.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-motion-straight-line_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^3 B^3 / C^1 with % errors 0.3%, 1.4%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^3 B^3 / C^1 में % त्रुटियाँ क्रमशः 0.3%, 1.4%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.5%", "hi": "7.5%"}, {"en": "0.9%", "hi": "0.9%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "4.1%", "hi": "4.1%"}]}, {"id": "physics-motion-straight-line_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "108.9 m", "hi": "108.9 m"}, {"en": "40.84 m", "hi": "40.84 m"}, {"en": "81.67 m", "hi": "81.67 m"}, {"en": "163.34 m", "hi": "163.34 m"}]}, {"id": "physics-motion-straight-line_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "196.6 N", "hi": "196.6 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "208.6 N", "hi": "208.6 N"}]}, {"id": "physics-motion-straight-line_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "16.25 kg·m²", "hi": "16.25 kg·m²"}, {"en": "19.5 kg·m²", "hi": "19.5 kg·m²"}, {"en": "3.25 kg·m²", "hi": "3.25 kg·m²"}, {"en": "6.5 kg·m²", "hi": "6.5 kg·m²"}]}, {"id": "physics-motion-straight-line_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 618 K and 317 K. Its maximum efficiency is:", "hi": "[JEE Main] 618 K व 317 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.21%", "hi": "61.21%"}, {"en": "51.29%", "hi": "51.29%"}, {"en": "48.71%", "hi": "48.71%"}, {"en": "36.53%", "hi": "36.53%"}]}, {"id": "physics-motion-straight-line_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.26", "hi": "9.26"}, {"en": "33.52", "hi": "33.52"}, {"en": "37.04", "hi": "37.04"}, {"en": "18.52", "hi": "18.52"}]}, {"id": "physics-motion-straight-line_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (562 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 562 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "480.1 Hz", "hi": "480.1 Hz"}, {"en": "562 Hz", "hi": "562 Hz"}, {"en": "695.59 Hz", "hi": "695.59 Hz"}, {"en": "677.59 Hz", "hi": "677.59 Hz"}]}, {"id": "physics-motion-straight-line_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}]}, {"id": "physics-motion-straight-line_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^5 B^3 / C^4 with % errors 0.7%, 1.0%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.7%, 1.0%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.5%", "hi": "10.5%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-motion-straight-line_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "240.1 m", "hi": "240.1 m"}, {"en": "180.08 m", "hi": "180.08 m"}, {"en": "90.04 m", "hi": "90.04 m"}, {"en": "360.16 m", "hi": "360.16 m"}]}, {"id": "physics-motion-straight-line_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "91.2 N", "hi": "91.2 N"}, {"en": "125 N", "hi": "125 N"}, {"en": "103.2 N", "hi": "103.2 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-motion-straight-line_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}]}, {"id": "physics-motion-straight-line_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 953 K and 383 K. Its maximum efficiency is:", "hi": "[JEE Main] 953 K व 383 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.81%", "hi": "59.81%"}, {"en": "44.86%", "hi": "44.86%"}, {"en": "40.19%", "hi": "40.19%"}, {"en": "72.31%", "hi": "72.31%"}]}, {"id": "physics-motion-straight-line_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.02", "hi": "27.02"}, {"en": "108.1", "hi": "108.1"}, {"en": "54.05", "hi": "54.05"}, {"en": "69.05", "hi": "69.05"}]}, {"id": "physics-motion-straight-line_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (476 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 476 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "608.42 Hz", "hi": "608.42 Hz"}, {"en": "390.92 Hz", "hi": "390.92 Hz"}, {"en": "476 Hz", "hi": "476 Hz"}, {"en": "626.42 Hz", "hi": "626.42 Hz"}]}, {"id": "physics-motion-straight-line_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}]}, {"id": "physics-motion-straight-line_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Motion in a Straight Line: if Z = A^6 B^3 / C^4 with % errors 2.1%, 1.1%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] सरल रेखा में गति: यदि Z = A^6 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.1%, 1.1%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.7%", "hi": "24.7%"}, {"en": "26.1%", "hi": "26.1%"}, {"en": "18.1%", "hi": "18.1%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-motion-straight-line_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.23 m", "hi": "18.23 m"}, {"en": "36.46 m", "hi": "36.46 m"}, {"en": "9.12 m", "hi": "9.12 m"}, {"en": "72.9 m", "hi": "72.9 m"}]}, {"id": "physics-motion-straight-line_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "155.29 N", "hi": "155.29 N"}, {"en": "167.29 N", "hi": "167.29 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "170 N", "hi": "170 N"}]}], "answerKeys": {"physics-motion-straight-line_Q001": {"correctOption": 1, "explanation": {"en": "v_top = 12 cos45°, R = v_top²/g = 7.2 m.", "hi": "R = (u cos45°)²/g = 7.2 m।"}, "steps": {"en": ["At peak, v = 12 cos45°.", "R = v²/10 = 7.2 m."], "hi": ["शीर्ष पर v = 12 cos45°।", "R = 7.2 m।"]}}, "physics-motion-straight-line_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.0 N।"]}}, "physics-motion-straight-line_Q003": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 450.0 kg·m².", "hi": "I = 1.25 MR² = 450.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 450.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 450.0 kg·m²।"]}}, "physics-motion-straight-line_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 225/1002)×100% = 77.54%.", "hi": "η = (1 − 225/1002)×100% = 77.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.54%।"]}}, "physics-motion-straight-line_Q005": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 5.65.", "hi": "Q = (1/R)√(L/C) = 5.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.65।"]}}, "physics-motion-straight-line_Q006": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 401.92 Hz.", "hi": "f′ = 401.92 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 401.92 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 401.92 Hz।"]}}, "physics-motion-straight-line_Q007": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.909 m/s².", "hi": "a_w = 0.909 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.909 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.909 m/s²।"]}}, "physics-motion-straight-line_Q008": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 2(2.8%) + 1(1.0%) = 14.6%.", "hi": "ΔZ/Z = 14.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+2(2.8)+1(1.0).", "Total = 14.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.6%।"]}}, "physics-motion-straight-line_Q009": {"correctOption": 2, "explanation": {"en": "v_top = 48 cos15°, R = v_top²/g = 214.97 m.", "hi": "R = (u cos15°)²/g = 214.97 m।"}, "steps": {"en": ["At peak, v = 48 cos15°.", "R = v²/10 = 214.97 m."], "hi": ["शीर्ष पर v = 48 cos15°।", "R = 214.97 m।"]}}, "physics-motion-straight-line_Q010": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 85.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 85.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 85.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 85.29 N।"]}}, "physics-motion-straight-line_Q011": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 112.5 kg·m².", "hi": "I = 1.25 MR² = 112.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 112.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 112.5 kg·m²।"]}}, "physics-motion-straight-line_Q012": {"correctOption": 1, "explanation": {"en": "η = (1 − 343/1112)×100% = 69.15%.", "hi": "η = (1 − 343/1112)×100% = 69.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.15%।"]}}, "physics-motion-straight-line_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.12.", "hi": "Q = (1/R)√(L/C) = 6.12।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.12."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.12।"]}}, "physics-motion-straight-line_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 899.73 Hz.", "hi": "f′ = 899.73 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 899.73 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 899.73 Hz।"]}}, "physics-motion-straight-line_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.986 m/s².", "hi": "a_w = 2.986 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.986 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.986 m/s²।"]}}, "physics-motion-straight-line_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 3(2.2%) + 2(0.3%) = 9.6%.", "hi": "ΔZ/Z = 9.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+3(2.2)+2(0.3).", "Total = 9.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.6%।"]}}, "physics-motion-straight-line_Q017": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos45°, R = v_top²/g = 110.45 m.", "hi": "R = (u cos45°)²/g = 110.45 m।"}, "steps": {"en": ["At peak, v = 47 cos45°.", "R = v²/10 = 110.45 m."], "hi": ["शीर्ष पर v = 47 cos45°।", "R = 110.45 m।"]}}, "physics-motion-straight-line_Q018": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 204.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 204.26 N।"]}}, "physics-motion-straight-line_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3630.0 kg·m².", "hi": "I = 1.25 MR² = 3630.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3630.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3630.0 kg·m²।"]}}, "physics-motion-straight-line_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 324/790)×100% = 58.99%.", "hi": "η = (1 − 324/790)×100% = 58.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.99%।"]}}, "physics-motion-straight-line_Q021": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.57.", "hi": "Q = (1/R)√(L/C) = 8.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.57।"]}}, "physics-motion-straight-line_Q022": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 941.11 Hz.", "hi": "f′ = 941.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 941.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 941.11 Hz।"]}}, "physics-motion-straight-line_Q023": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-motion-straight-line_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 2(1.2%) + 4(1.0%) = 13.0%.", "hi": "ΔZ/Z = 13.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+2(1.2)+4(1.0).", "Total = 13.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.0%।"]}}, "physics-motion-straight-line_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 64 cos37°, R = v_top²/g = 261.25 m.", "hi": "R = (u cos37°)²/g = 261.25 m।"}, "steps": {"en": ["At peak, v = 64 cos37°.", "R = v²/10 = 261.25 m."], "hi": ["शीर्ष पर v = 64 cos37°।", "R = 261.25 m।"]}}, "physics-motion-straight-line_Q026": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.53 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.53 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.53 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.53 N।"]}}, "physics-motion-straight-line_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1800.0 kg·m².", "hi": "I = 1.25 MR² = 1800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1800.0 kg·m²।"]}}, "physics-motion-straight-line_Q028": {"correctOption": 2, "explanation": {"en": "η = (1 − 409/1108)×100% = 63.09%.", "hi": "η = (1 − 409/1108)×100% = 63.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.09%।"]}}, "physics-motion-straight-line_Q029": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 62.11.", "hi": "Q = (1/R)√(L/C) = 62.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 62.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 62.11।"]}}, "physics-motion-straight-line_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 798.26 Hz.", "hi": "f′ = 798.26 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 798.26 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 798.26 Hz।"]}}, "physics-motion-straight-line_Q031": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.625 m/s².", "hi": "a_w = 0.625 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.625 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.625 m/s²।"]}}, "physics-motion-straight-line_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.3%) + 2(2.9%) + 1(1.1%) = 16.1%.", "hi": "ΔZ/Z = 16.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.3)+2(2.9)+1(1.1).", "Total = 16.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.1%।"]}}, "physics-motion-straight-line_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos75°, R = v_top²/g = 14.8 m.", "hi": "R = (u cos75°)²/g = 14.8 m।"}, "steps": {"en": ["At peak, v = 47 cos75°.", "R = v²/10 = 14.8 m."], "hi": ["शीर्ष पर v = 47 cos75°।", "R = 14.8 m।"]}}, "physics-motion-straight-line_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 73.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 73.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 73.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 73.33 N।"]}}, "physics-motion-straight-line_Q035": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4500.0 kg·m².", "hi": "I = 1.25 MR² = 4500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4500.0 kg·m²।"]}}, "physics-motion-straight-line_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 317/1145)×100% = 72.31%.", "hi": "η = (1 − 317/1145)×100% = 72.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.31%।"]}}, "physics-motion-straight-line_Q037": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.2.", "hi": "Q = (1/R)√(L/C) = 10.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.2।"]}}, "physics-motion-straight-line_Q038": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 587.78 Hz.", "hi": "f′ = 587.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 587.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 587.78 Hz।"]}}, "physics-motion-straight-line_Q039": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.169 m/s².", "hi": "a_w = 1.169 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.169 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.169 m/s²।"]}}, "physics-motion-straight-line_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.2%) + 4(2.3%) + 1(3.0%) = 23.2%.", "hi": "ΔZ/Z = 23.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.2)+4(2.3)+1(3.0).", "Total = 23.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.2%।"]}}, "physics-motion-straight-line_Q041": {"correctOption": 3, "explanation": {"en": "v_top = 34 cos45°, R = v_top²/g = 57.8 m.", "hi": "R = (u cos45°)²/g = 57.8 m।"}, "steps": {"en": ["At peak, v = 34 cos45°.", "R = v²/10 = 57.8 m."], "hi": ["शीर्ष पर v = 34 cos45°।", "R = 57.8 m।"]}}, "physics-motion-straight-line_Q042": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 114.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 114.21 N।"]}}, "physics-motion-straight-line_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-motion-straight-line_Q044": {"correctOption": 0, "explanation": {"en": "η = (1 − 353/1085)×100% = 67.47%.", "hi": "η = (1 − 353/1085)×100% = 67.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.47%।"]}}, "physics-motion-straight-line_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 188.98.", "hi": "Q = (1/R)√(L/C) = 188.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 188.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 188.98।"]}}, "physics-motion-straight-line_Q046": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 430.74 Hz.", "hi": "f′ = 430.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 430.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 430.74 Hz।"]}}, "physics-motion-straight-line_Q047": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.623 m/s².", "hi": "a_w = 1.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.623 m/s²।"]}}, "physics-motion-straight-line_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 2(3.4%) + 4(1.2%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+2(3.4)+4(1.2).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-motion-straight-line_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 61 cos37°, R = v_top²/g = 237.33 m.", "hi": "R = (u cos37°)²/g = 237.33 m।"}, "steps": {"en": ["At peak, v = 61 cos37°.", "R = v²/10 = 237.33 m."], "hi": ["शीर्ष पर v = 61 cos37°।", "R = 237.33 m।"]}}, "physics-motion-straight-line_Q050": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 244.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 244.29 N।"]}}, "physics-motion-straight-line_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 400.0 kg·m².", "hi": "I = 1.25 MR² = 400.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 400.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 400.0 kg·m²।"]}}, "physics-motion-straight-line_Q052": {"correctOption": 1, "explanation": {"en": "η = (1 − 306/1167)×100% = 73.78%.", "hi": "η = (1 − 306/1167)×100% = 73.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.78%।"]}}, "physics-motion-straight-line_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 44.19.", "hi": "Q = (1/R)√(L/C) = 44.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.19।"]}}, "physics-motion-straight-line_Q054": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 383.66 Hz.", "hi": "f′ = 383.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 383.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 383.66 Hz।"]}}, "physics-motion-straight-line_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.315 m/s².", "hi": "a_w = 0.315 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.315 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.315 m/s²।"]}}, "physics-motion-straight-line_Q056": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.5%) + 5(3.3%) + 2(1.7%) = 27.4%.", "hi": "ΔZ/Z = 27.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.5)+5(3.3)+2(1.7).", "Total = 27.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.4%।"]}}, "physics-motion-straight-line_Q057": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.8 N।"]}}, "physics-motion-straight-line_Q058": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 20.0 kg·m².", "hi": "I = 1.25 MR² = 20.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 20.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 20.0 kg·m²।"]}}, "physics-motion-straight-line_Q059": {"correctOption": 2, "explanation": {"en": "η = (1 − 409/947)×100% = 56.81%.", "hi": "η = (1 − 409/947)×100% = 56.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.81%।"]}}, "physics-motion-straight-line_Q060": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 45.13.", "hi": "Q = (1/R)√(L/C) = 45.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 45.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 45.13।"]}}, "physics-motion-straight-line_Q061": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 551.32 Hz.", "hi": "f′ = 551.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 551.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 551.32 Hz।"]}}, "physics-motion-straight-line_Q062": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-motion-straight-line_Q063": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 4(2.3%) + 2(0.5%) = 17.4%.", "hi": "ΔZ/Z = 17.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+4(2.3)+2(0.5).", "Total = 17.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.4%।"]}}, "physics-motion-straight-line_Q064": {"correctOption": 3, "explanation": {"en": "v_top = 64 cos60°, R = v_top²/g = 102.4 m.", "hi": "R = (u cos60°)²/g = 102.4 m।"}, "steps": {"en": ["At peak, v = 64 cos60°.", "R = v²/10 = 102.4 m."], "hi": ["शीर्ष पर v = 64 cos60°।", "R = 102.4 m।"]}}, "physics-motion-straight-line_Q065": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.44 N।"]}}, "physics-motion-straight-line_Q066": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 35.0 kg·m².", "hi": "I = 1.25 MR² = 35.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 35.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 35.0 kg·m²।"]}}, "physics-motion-straight-line_Q067": {"correctOption": 3, "explanation": {"en": "η = (1 − 263/1069)×100% = 75.4%.", "hi": "η = (1 − 263/1069)×100% = 75.4%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.4%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.4%।"]}}, "physics-motion-straight-line_Q068": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 54.39.", "hi": "Q = (1/R)√(L/C) = 54.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.39।"]}}, "physics-motion-straight-line_Q069": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 350.62 Hz.", "hi": "f′ = 350.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 350.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 350.62 Hz।"]}}, "physics-motion-straight-line_Q070": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.343 m/s².", "hi": "a_w = 3.343 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.343 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.343 m/s²।"]}}, "physics-motion-straight-line_Q071": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(3.2%) + 2(0.5%) + 1(2.6%) = 13.2%.", "hi": "ΔZ/Z = 13.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.2)+2(0.5)+1(2.6).", "Total = 13.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.2%।"]}}, "physics-motion-straight-line_Q072": {"correctOption": 3, "explanation": {"en": "v_top = 12 cos37°, R = v_top²/g = 9.18 m.", "hi": "R = (u cos37°)²/g = 9.18 m।"}, "steps": {"en": ["At peak, v = 12 cos37°.", "R = v²/10 = 9.18 m."], "hi": ["शीर्ष पर v = 12 cos37°।", "R = 9.18 m।"]}}, "physics-motion-straight-line_Q073": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 192.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 192.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 192.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 192.89 N।"]}}, "physics-motion-straight-line_Q074": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-motion-straight-line_Q075": {"correctOption": 0, "explanation": {"en": "η = (1 − 209/630)×100% = 66.83%.", "hi": "η = (1 − 209/630)×100% = 66.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.83%।"]}}, "physics-motion-straight-line_Q076": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 16.13.", "hi": "Q = (1/R)√(L/C) = 16.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.13।"]}}, "physics-motion-straight-line_Q077": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 996.77 Hz.", "hi": "f′ = 996.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 996.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 996.77 Hz।"]}}, "physics-motion-straight-line_Q078": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-motion-straight-line_Q079": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(0.3%) + 2(2.0%) + 4(1.0%) = 9.5%.", "hi": "ΔZ/Z = 9.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.3)+2(2.0)+4(1.0).", "Total = 9.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.5%।"]}}, "physics-motion-straight-line_Q080": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos37°, R = v_top²/g = 229.61 m.", "hi": "R = (u cos37°)²/g = 229.61 m।"}, "steps": {"en": ["At peak, v = 60 cos37°.", "R = v²/10 = 229.61 m."], "hi": ["शीर्ष पर v = 60 cos37°।", "R = 229.61 m।"]}}, "physics-motion-straight-line_Q081": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 235.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 235.38 N।"]}}, "physics-motion-straight-line_Q082": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 8.75 kg·m².", "hi": "I = 1.25 MR² = 8.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 8.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 8.75 kg·m²।"]}}, "physics-motion-straight-line_Q083": {"correctOption": 3, "explanation": {"en": "η = (1 − 404/632)×100% = 36.08%.", "hi": "η = (1 − 404/632)×100% = 36.08%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 36.08%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 36.08%।"]}}, "physics-motion-straight-line_Q084": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 24.11.", "hi": "Q = (1/R)√(L/C) = 24.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 24.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 24.11।"]}}, "physics-motion-straight-line_Q085": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 942.98 Hz.", "hi": "f′ = 942.98 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 942.98 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 942.98 Hz।"]}}, "physics-motion-straight-line_Q086": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.275 m/s².", "hi": "a_w = 0.275 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.275 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.275 m/s²।"]}}, "physics-motion-straight-line_Q087": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.2%) + 2(1.8%) + 3(2.3%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.2)+2(1.8)+3(2.3).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-motion-straight-line_Q088": {"correctOption": 3, "explanation": {"en": "v_top = 13 cos75°, R = v_top²/g = 1.13 m.", "hi": "R = (u cos75°)²/g = 1.13 m।"}, "steps": {"en": ["At peak, v = 13 cos75°.", "R = v²/10 = 1.13 m."], "hi": ["शीर्ष पर v = 13 cos75°।", "R = 1.13 m।"]}}, "physics-motion-straight-line_Q089": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.06 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.06 N।"]}}, "physics-motion-straight-line_Q090": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 980.0 kg·m².", "hi": "I = 1.25 MR² = 980.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 980.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 980.0 kg·m²।"]}}, "physics-motion-straight-line_Q091": {"correctOption": 1, "explanation": {"en": "η = (1 − 203/1069)×100% = 81.01%.", "hi": "η = (1 − 203/1069)×100% = 81.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.01%।"]}}, "physics-motion-straight-line_Q092": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 31.94.", "hi": "Q = (1/R)√(L/C) = 31.94।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.94."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.94।"]}}, "physics-motion-straight-line_Q093": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1195.77 Hz.", "hi": "f′ = 1195.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1195.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1195.77 Hz।"]}}, "physics-motion-straight-line_Q094": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-motion-straight-line_Q095": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.3%) + 3(2.7%) + 4(0.6%) = 11.4%.", "hi": "ΔZ/Z = 11.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.3)+3(2.7)+4(0.6).", "Total = 11.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.4%।"]}}, "physics-motion-straight-line_Q096": {"correctOption": 2, "explanation": {"en": "v_top = 26 cos75°, R = v_top²/g = 4.53 m.", "hi": "R = (u cos75°)²/g = 4.53 m।"}, "steps": {"en": ["At peak, v = 26 cos75°.", "R = v²/10 = 4.53 m."], "hi": ["शीर्ष पर v = 26 cos75°।", "R = 4.53 m।"]}}, "physics-motion-straight-line_Q097": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.1 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.1 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.1 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.1 N।"]}}, "physics-motion-straight-line_Q098": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 612.5 kg·m².", "hi": "I = 1.25 MR² = 612.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 612.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 612.5 kg·m²।"]}}, "physics-motion-straight-line_Q099": {"correctOption": 0, "explanation": {"en": "η = (1 − 341/878)×100% = 61.16%.", "hi": "η = (1 − 341/878)×100% = 61.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.16%।"]}}, "physics-motion-straight-line_Q100": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 4.55.", "hi": "Q = (1/R)√(L/C) = 4.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.55।"]}}, "physics-motion-straight-line_Q101": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1070.46 Hz.", "hi": "f′ = 1070.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1070.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1070.46 Hz।"]}}, "physics-motion-straight-line_Q102": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.5 m/s².", "hi": "a_w = 2.5 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.5 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.5 m/s²।"]}}, "physics-motion-straight-line_Q103": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.5%) + 3(1.8%) + 3(1.0%) = 18.4%.", "hi": "ΔZ/Z = 18.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.5)+3(1.8)+3(1.0).", "Total = 18.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.4%।"]}}, "physics-motion-straight-line_Q104": {"correctOption": 1, "explanation": {"en": "v_top = 28 cos37°, R = v_top²/g = 50.0 m.", "hi": "R = (u cos37°)²/g = 50.0 m।"}, "steps": {"en": ["At peak, v = 28 cos37°.", "R = v²/10 = 50.0 m."], "hi": ["शीर्ष पर v = 28 cos37°।", "R = 50.0 m।"]}}, "physics-motion-straight-line_Q105": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.72 N।"]}}, "physics-motion-straight-line_Q106": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1210.0 kg·m².", "hi": "I = 1.25 MR² = 1210.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1210.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1210.0 kg·m²।"]}}, "physics-motion-straight-line_Q107": {"correctOption": 1, "explanation": {"en": "η = (1 − 297/488)×100% = 39.14%.", "hi": "η = (1 − 297/488)×100% = 39.14%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.14%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.14%।"]}}, "physics-motion-straight-line_Q108": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 15.15.", "hi": "Q = (1/R)√(L/C) = 15.15।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.15."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.15।"]}}, "physics-motion-straight-line_Q109": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 555.33 Hz.", "hi": "f′ = 555.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 555.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 555.33 Hz।"]}}, "physics-motion-straight-line_Q110": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.7 m/s².", "hi": "a_w = 0.7 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.7 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.7 m/s²।"]}}, "physics-motion-straight-line_Q111": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(3.5%) + 5(0.5%) + 3(3.4%) = 33.7%.", "hi": "ΔZ/Z = 33.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.5)+5(0.5)+3(3.4).", "Total = 33.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 33.7%।"]}}, "physics-motion-straight-line_Q112": {"correctOption": 3, "explanation": {"en": "v_top = 49 cos45°, R = v_top²/g = 120.05 m.", "hi": "R = (u cos45°)²/g = 120.05 m।"}, "steps": {"en": ["At peak, v = 49 cos45°.", "R = v²/10 = 120.05 m."], "hi": ["शीर्ष पर v = 49 cos45°।", "R = 120.05 m।"]}}, "physics-motion-straight-line_Q113": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.1 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.1 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.1 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.1 N।"]}}, "physics-motion-straight-line_Q114": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-motion-straight-line_Q115": {"correctOption": 1, "explanation": {"en": "η = (1 − 298/753)×100% = 60.42%.", "hi": "η = (1 − 298/753)×100% = 60.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.42%।"]}}, "physics-motion-straight-line_Q116": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.13.", "hi": "Q = (1/R)√(L/C) = 16.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.13।"]}}, "physics-motion-straight-line_Q117": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 885.26 Hz.", "hi": "f′ = 885.26 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 885.26 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 885.26 Hz।"]}}, "physics-motion-straight-line_Q118": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-motion-straight-line_Q119": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 4(1.6%) + 4(1.3%) = 14.0%.", "hi": "ΔZ/Z = 14.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+4(1.6)+4(1.3).", "Total = 14.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.0%।"]}}, "physics-motion-straight-line_Q120": {"correctOption": 1, "explanation": {"en": "v_top = 64 cos53°, R = v_top²/g = 148.35 m.", "hi": "R = (u cos53°)²/g = 148.35 m।"}, "steps": {"en": ["At peak, v = 64 cos53°.", "R = v²/10 = 148.35 m."], "hi": ["शीर्ष पर v = 64 cos53°।", "R = 148.35 m।"]}}, "physics-motion-straight-line_Q121": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 110.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 110.3 N।"]}}, "physics-motion-straight-line_Q122": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 247.5 kg·m².", "hi": "I = 1.25 MR² = 247.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 247.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 247.5 kg·m²।"]}}, "physics-motion-straight-line_Q123": {"correctOption": 1, "explanation": {"en": "η = (1 − 271/911)×100% = 70.25%.", "hi": "η = (1 − 271/911)×100% = 70.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.25%।"]}}, "physics-motion-straight-line_Q124": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 19.96.", "hi": "Q = (1/R)√(L/C) = 19.96।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.96."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.96।"]}}, "physics-motion-straight-line_Q125": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 498.03 Hz.", "hi": "f′ = 498.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 498.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 498.03 Hz।"]}}, "physics-motion-straight-line_Q126": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.328 m/s².", "hi": "a_w = 0.328 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.328 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.328 m/s²।"]}}, "physics-motion-straight-line_Q127": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.7%) + 4(3.2%) + 2(1.9%) = 18.3%.", "hi": "ΔZ/Z = 18.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.7)+4(3.2)+2(1.9).", "Total = 18.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.3%।"]}}, "physics-motion-straight-line_Q128": {"correctOption": 3, "explanation": {"en": "v_top = 43 cos30°, R = v_top²/g = 138.68 m.", "hi": "R = (u cos30°)²/g = 138.68 m।"}, "steps": {"en": ["At peak, v = 43 cos30°.", "R = v²/10 = 138.68 m."], "hi": ["शीर्ष पर v = 43 cos30°।", "R = 138.68 m।"]}}, "physics-motion-straight-line_Q129": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 109.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 109.38 N।"]}}, "physics-motion-straight-line_Q130": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3327.5 kg·m².", "hi": "I = 1.25 MR² = 3327.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3327.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3327.5 kg·m²।"]}}, "physics-motion-straight-line_Q131": {"correctOption": 0, "explanation": {"en": "η = (1 − 391/464)×100% = 15.73%.", "hi": "η = (1 − 391/464)×100% = 15.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 15.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 15.73%।"]}}, "physics-motion-straight-line_Q132": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 13.75.", "hi": "Q = (1/R)√(L/C) = 13.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.75।"]}}, "physics-motion-straight-line_Q133": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 421.14 Hz.", "hi": "f′ = 421.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 421.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 421.14 Hz।"]}}, "physics-motion-straight-line_Q134": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.941 m/s².", "hi": "a_w = 2.941 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.941 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.941 m/s²।"]}}, "physics-motion-straight-line_Q135": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.8%) + 1(2.2%) + 4(2.7%) = 29.8%.", "hi": "ΔZ/Z = 29.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.8)+1(2.2)+4(2.7).", "Total = 29.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.8%।"]}}, "physics-motion-straight-line_Q136": {"correctOption": 3, "explanation": {"en": "v_top = 31 cos37°, R = v_top²/g = 61.29 m.", "hi": "R = (u cos37°)²/g = 61.29 m।"}, "steps": {"en": ["At peak, v = 31 cos37°.", "R = v²/10 = 61.29 m."], "hi": ["शीर्ष पर v = 31 cos37°।", "R = 61.29 m।"]}}, "physics-motion-straight-line_Q137": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 111.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 111.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 111.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 111.18 N।"]}}, "physics-motion-straight-line_Q138": {"correctOption": 1, "explanation": {"en": "η = (1 − 261/770)×100% = 66.1%.", "hi": "η = (1 − 261/770)×100% = 66.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.1%।"]}}, "physics-motion-straight-line_Q139": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 18.63.", "hi": "Q = (1/R)√(L/C) = 18.63।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.63."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.63।"]}}, "physics-motion-straight-line_Q140": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 897.83 Hz.", "hi": "f′ = 897.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 897.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 897.83 Hz।"]}}, "physics-motion-straight-line_Q141": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.732 m/s².", "hi": "a_w = 1.732 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.732 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.732 m/s²।"]}}, "physics-motion-straight-line_Q142": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.5%) + 4(1.2%) + 1(0.7%) = 7.5%.", "hi": "ΔZ/Z = 7.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.5)+4(1.2)+1(0.7).", "Total = 7.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.5%।"]}}, "physics-motion-straight-line_Q143": {"correctOption": 1, "explanation": {"en": "v_top = 20 cos15°, R = v_top²/g = 37.32 m.", "hi": "R = (u cos15°)²/g = 37.32 m।"}, "steps": {"en": ["At peak, v = 20 cos15°.", "R = v²/10 = 37.32 m."], "hi": ["शीर्ष पर v = 20 cos15°।", "R = 37.32 m।"]}}, "physics-motion-straight-line_Q144": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.8 N।"]}}, "physics-motion-straight-line_Q145": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2571.25 kg·m².", "hi": "I = 1.25 MR² = 2571.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2571.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2571.25 kg·m²।"]}}, "physics-motion-straight-line_Q146": {"correctOption": 2, "explanation": {"en": "η = (1 − 355/749)×100% = 52.6%.", "hi": "η = (1 − 355/749)×100% = 52.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.6%।"]}}, "physics-motion-straight-line_Q147": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 54.39.", "hi": "Q = (1/R)√(L/C) = 54.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.39।"]}}, "physics-motion-straight-line_Q148": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 934.12 Hz.", "hi": "f′ = 934.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 934.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 934.12 Hz।"]}}, "physics-motion-straight-line_Q149": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-motion-straight-line_Q150": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.5%) + 2(0.9%) + 2(0.8%) = 15.9%.", "hi": "ΔZ/Z = 15.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.5)+2(0.9)+2(0.8).", "Total = 15.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.9%।"]}}, "physics-motion-straight-line_Q151": {"correctOption": 0, "explanation": {"en": "v_top = 23 cos30°, R = v_top²/g = 39.68 m.", "hi": "R = (u cos30°)²/g = 39.68 m।"}, "steps": {"en": ["At peak, v = 23 cos30°.", "R = v²/10 = 39.68 m."], "hi": ["शीर्ष पर v = 23 cos30°।", "R = 39.68 m।"]}}, "physics-motion-straight-line_Q152": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 145.53 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 145.53 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 145.53 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 145.53 N।"]}}, "physics-motion-straight-line_Q153": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1600.0 kg·m².", "hi": "I = 1.25 MR² = 1600.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1600.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1600.0 kg·m²।"]}}, "physics-motion-straight-line_Q154": {"correctOption": 3, "explanation": {"en": "η = (1 − 361/881)×100% = 59.02%.", "hi": "η = (1 − 361/881)×100% = 59.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.02%।"]}}, "physics-motion-straight-line_Q155": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 19.25.", "hi": "Q = (1/R)√(L/C) = 19.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.25।"]}}, "physics-motion-straight-line_Q156": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 835.25 Hz.", "hi": "f′ = 835.25 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 835.25 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 835.25 Hz।"]}}, "physics-motion-straight-line_Q157": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-motion-straight-line_Q158": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(2.6%) + 1(2.9%) + 1(2.2%) = 15.5%.", "hi": "ΔZ/Z = 15.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.6)+1(2.9)+1(2.2).", "Total = 15.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.5%।"]}}, "physics-motion-straight-line_Q159": {"correctOption": 2, "explanation": {"en": "v_top = 32 cos30°, R = v_top²/g = 76.8 m.", "hi": "R = (u cos30°)²/g = 76.8 m।"}, "steps": {"en": ["At peak, v = 32 cos30°.", "R = v²/10 = 76.8 m."], "hi": ["शीर्ष पर v = 32 cos30°।", "R = 76.8 m।"]}}, "physics-motion-straight-line_Q160": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.0 N।"]}}, "physics-motion-straight-line_Q161": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1840.0 kg·m².", "hi": "I = 1.25 MR² = 1840.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1840.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1840.0 kg·m²।"]}}, "physics-motion-straight-line_Q162": {"correctOption": 0, "explanation": {"en": "η = (1 − 358/809)×100% = 55.75%.", "hi": "η = (1 − 358/809)×100% = 55.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.75%।"]}}, "physics-motion-straight-line_Q163": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 35.78.", "hi": "Q = (1/R)√(L/C) = 35.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.78।"]}}, "physics-motion-straight-line_Q164": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 326.25 Hz.", "hi": "f′ = 326.25 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 326.25 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 326.25 Hz।"]}}, "physics-motion-straight-line_Q165": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.896 m/s².", "hi": "a_w = 0.896 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.896 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.896 m/s²।"]}}, "physics-motion-straight-line_Q166": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.0%) + 4(2.4%) + 4(2.4%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.0)+4(2.4)+4(2.4).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-motion-straight-line_Q167": {"correctOption": 3, "explanation": {"en": "v_top = 18 cos75°, R = v_top²/g = 2.17 m.", "hi": "R = (u cos75°)²/g = 2.17 m।"}, "steps": {"en": ["At peak, v = 18 cos75°.", "R = v²/10 = 2.17 m."], "hi": ["शीर्ष पर v = 18 cos75°।", "R = 2.17 m।"]}}, "physics-motion-straight-line_Q168": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 219.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 219.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 219.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 219.58 N।"]}}, "physics-motion-straight-line_Q169": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 180.0 kg·m².", "hi": "I = 1.25 MR² = 180.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 180.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 180.0 kg·m²।"]}}, "physics-motion-straight-line_Q170": {"correctOption": 1, "explanation": {"en": "η = (1 − 383/1075)×100% = 64.37%.", "hi": "η = (1 − 383/1075)×100% = 64.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.37%।"]}}, "physics-motion-straight-line_Q171": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.42.", "hi": "Q = (1/R)√(L/C) = 12.42।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.42."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.42।"]}}, "physics-motion-straight-line_Q172": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 698.17 Hz.", "hi": "f′ = 698.17 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 698.17 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 698.17 Hz।"]}}, "physics-motion-straight-line_Q173": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.403 m/s².", "hi": "a_w = 0.403 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.403 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.403 m/s²।"]}}, "physics-motion-straight-line_Q174": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.0%) + 1(1.3%) + 4(1.4%) = 10.9%.", "hi": "ΔZ/Z = 10.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.0)+1(1.3)+4(1.4).", "Total = 10.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.9%।"]}}, "physics-motion-straight-line_Q175": {"correctOption": 2, "explanation": {"en": "v_top = 25 cos53°, R = v_top²/g = 22.64 m.", "hi": "R = (u cos53°)²/g = 22.64 m।"}, "steps": {"en": ["At peak, v = 25 cos53°.", "R = v²/10 = 22.64 m."], "hi": ["शीर्ष पर v = 25 cos53°।", "R = 22.64 m।"]}}, "physics-motion-straight-line_Q176": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 79.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 79.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 79.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 79.17 N।"]}}, "physics-motion-straight-line_Q177": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 302.5 kg·m².", "hi": "I = 1.25 MR² = 302.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 302.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 302.5 kg·m²।"]}}, "physics-motion-straight-line_Q178": {"correctOption": 3, "explanation": {"en": "η = (1 − 247/952)×100% = 74.05%.", "hi": "η = (1 − 247/952)×100% = 74.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.05%।"]}}, "physics-motion-straight-line_Q179": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.96.", "hi": "Q = (1/R)√(L/C) = 9.96।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.96."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.96।"]}}, "physics-motion-straight-line_Q180": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 731.69 Hz.", "hi": "f′ = 731.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 731.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 731.69 Hz।"]}}, "physics-motion-straight-line_Q181": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-motion-straight-line_Q182": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.5%) + 4(1.9%) + 2(1.4%) = 19.4%.", "hi": "ΔZ/Z = 19.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.5)+4(1.9)+2(1.4).", "Total = 19.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.4%।"]}}, "physics-motion-straight-line_Q183": {"correctOption": 3, "explanation": {"en": "v_top = 43 cos37°, R = v_top²/g = 117.93 m.", "hi": "R = (u cos37°)²/g = 117.93 m।"}, "steps": {"en": ["At peak, v = 43 cos37°.", "R = v²/10 = 117.93 m."], "hi": ["शीर्ष पर v = 43 cos37°।", "R = 117.93 m।"]}}, "physics-motion-straight-line_Q184": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.02 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.02 N।"]}}, "physics-motion-straight-line_Q185": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1250.0 kg·m².", "hi": "I = 1.25 MR² = 1250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1250.0 kg·m²।"]}}, "physics-motion-straight-line_Q186": {"correctOption": 3, "explanation": {"en": "η = (1 − 359/531)×100% = 32.39%.", "hi": "η = (1 − 359/531)×100% = 32.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.39%।"]}}, "physics-motion-straight-line_Q187": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.15.", "hi": "Q = (1/R)√(L/C) = 28.15।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.15."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.15।"]}}, "physics-motion-straight-line_Q188": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 597.97 Hz.", "hi": "f′ = 597.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 597.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 597.97 Hz।"]}}, "physics-motion-straight-line_Q189": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-motion-straight-line_Q190": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(0.7%) + 5(1.6%) + 2(1.6%) = 15.4%.", "hi": "ΔZ/Z = 15.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.7)+5(1.6)+2(1.6).", "Total = 15.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.4%।"]}}, "physics-motion-straight-line_Q191": {"correctOption": 1, "explanation": {"en": "v_top = 11 cos15°, R = v_top²/g = 11.29 m.", "hi": "R = (u cos15°)²/g = 11.29 m।"}, "steps": {"en": ["At peak, v = 11 cos15°.", "R = v²/10 = 11.29 m."], "hi": ["शीर्ष पर v = 11 cos15°।", "R = 11.29 m।"]}}, "physics-motion-straight-line_Q192": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 84.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 84.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 84.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 84.38 N।"]}}, "physics-motion-straight-line_Q193": {"correctOption": 2, "explanation": {"en": "η = (1 − 410/1175)×100% = 65.11%.", "hi": "η = (1 − 410/1175)×100% = 65.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.11%।"]}}, "physics-motion-straight-line_Q194": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.25.", "hi": "Q = (1/R)√(L/C) = 25.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.25।"]}}, "physics-motion-straight-line_Q195": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 410.53 Hz.", "hi": "f′ = 410.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 410.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 410.53 Hz।"]}}, "physics-motion-straight-line_Q196": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-motion-straight-line_Q197": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 2(2.8%) + 1(3.0%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+2(2.8)+1(3.0).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-motion-straight-line_Q198": {"correctOption": 3, "explanation": {"en": "v_top = 24 cos60°, R = v_top²/g = 14.4 m.", "hi": "R = (u cos60°)²/g = 14.4 m।"}, "steps": {"en": ["At peak, v = 24 cos60°.", "R = v²/10 = 14.4 m."], "hi": ["शीर्ष पर v = 24 cos60°।", "R = 14.4 m।"]}}, "physics-motion-straight-line_Q199": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 231.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 231.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 231.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 231.72 N।"]}}, "physics-motion-straight-line_Q200": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-motion-straight-line_Q201": {"correctOption": 0, "explanation": {"en": "η = (1 − 389/1015)×100% = 61.67%.", "hi": "η = (1 − 389/1015)×100% = 61.67%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.67%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.67%।"]}}, "physics-motion-straight-line_Q202": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 36.07.", "hi": "Q = (1/R)√(L/C) = 36.07।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.07."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.07।"]}}, "physics-motion-straight-line_Q203": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 549.33 Hz.", "hi": "f′ = 549.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 549.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 549.33 Hz।"]}}, "physics-motion-straight-line_Q204": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-motion-straight-line_Q205": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.4%) + 2(2.4%) + 1(3.2%) = 16.4%.", "hi": "ΔZ/Z = 16.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.4)+2(2.4)+1(3.2).", "Total = 16.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.4%।"]}}, "physics-motion-straight-line_Q206": {"correctOption": 1, "explanation": {"en": "v_top = 23 cos37°, R = v_top²/g = 33.74 m.", "hi": "R = (u cos37°)²/g = 33.74 m।"}, "steps": {"en": ["At peak, v = 23 cos37°.", "R = v²/10 = 33.74 m."], "hi": ["शीर्ष पर v = 23 cos37°।", "R = 33.74 m।"]}}, "physics-motion-straight-line_Q207": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 161.54 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 161.54 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 161.54 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 161.54 N।"]}}, "physics-motion-straight-line_Q208": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2125.0 kg·m².", "hi": "I = 1.25 MR² = 2125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2125.0 kg·m²।"]}}, "physics-motion-straight-line_Q209": {"correctOption": 0, "explanation": {"en": "η = (1 − 391/1001)×100% = 60.94%.", "hi": "η = (1 − 391/1001)×100% = 60.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.94%।"]}}, "physics-motion-straight-line_Q210": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 68.97.", "hi": "Q = (1/R)√(L/C) = 68.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 68.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 68.97।"]}}, "physics-motion-straight-line_Q211": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 333.7 Hz.", "hi": "f′ = 333.7 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 333.7 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 333.7 Hz।"]}}, "physics-motion-straight-line_Q212": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-motion-straight-line_Q213": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.7%) + 5(2.8%) + 1(0.6%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.7)+5(2.8)+1(0.6).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-motion-straight-line_Q214": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 240.34 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 240.34 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 240.34 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 240.34 N।"]}}, "physics-motion-straight-line_Q215": {"correctOption": 1, "explanation": {"en": "η = (1 − 371/622)×100% = 40.35%.", "hi": "η = (1 − 371/622)×100% = 40.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.35%।"]}}, "physics-motion-straight-line_Q216": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 18.18.", "hi": "Q = (1/R)√(L/C) = 18.18।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.18."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.18।"]}}, "physics-motion-straight-line_Q217": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 864.54 Hz.", "hi": "f′ = 864.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 864.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 864.54 Hz।"]}}, "physics-motion-straight-line_Q218": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.896 m/s².", "hi": "a_w = 0.896 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.896 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.896 m/s²।"]}}, "physics-motion-straight-line_Q219": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(3.3%) + 1(2.7%) + 4(1.3%) = 27.7%.", "hi": "ΔZ/Z = 27.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.3)+1(2.7)+4(1.3).", "Total = 27.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.7%।"]}}, "physics-motion-straight-line_Q220": {"correctOption": 2, "explanation": {"en": "v_top = 45 cos75°, R = v_top²/g = 13.56 m.", "hi": "R = (u cos75°)²/g = 13.56 m।"}, "steps": {"en": ["At peak, v = 45 cos75°.", "R = v²/10 = 13.56 m."], "hi": ["शीर्ष पर v = 45 cos75°।", "R = 13.56 m।"]}}, "physics-motion-straight-line_Q221": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.86 N।"]}}, "physics-motion-straight-line_Q222": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 765.0 kg·m².", "hi": "I = 1.25 MR² = 765.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 765.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 765.0 kg·m²।"]}}, "physics-motion-straight-line_Q223": {"correctOption": 0, "explanation": {"en": "η = (1 − 329/766)×100% = 57.05%.", "hi": "η = (1 − 329/766)×100% = 57.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.05%।"]}}, "physics-motion-straight-line_Q224": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.36.", "hi": "Q = (1/R)√(L/C) = 11.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.36।"]}}, "physics-motion-straight-line_Q225": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 648.74 Hz.", "hi": "f′ = 648.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 648.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 648.74 Hz।"]}}, "physics-motion-straight-line_Q226": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.308 m/s².", "hi": "a_w = 2.308 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.308 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.308 m/s²।"]}}, "physics-motion-straight-line_Q227": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.3%) + 1(1.3%) + 1(1.5%) = 8.0%.", "hi": "ΔZ/Z = 8.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.3)+1(1.3)+1(1.5).", "Total = 8.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.0%।"]}}, "physics-motion-straight-line_Q228": {"correctOption": 3, "explanation": {"en": "v_top = 63 cos45°, R = v_top²/g = 198.45 m.", "hi": "R = (u cos45°)²/g = 198.45 m।"}, "steps": {"en": ["At peak, v = 63 cos45°.", "R = v²/10 = 198.45 m."], "hi": ["शीर्ष पर v = 63 cos45°।", "R = 198.45 m।"]}}, "physics-motion-straight-line_Q229": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.19 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.19 N।"]}}, "physics-motion-straight-line_Q230": {"correctOption": 1, "explanation": {"en": "η = (1 − 203/962)×100% = 78.9%.", "hi": "η = (1 − 203/962)×100% = 78.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.9%।"]}}, "physics-motion-straight-line_Q231": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 144.34.", "hi": "Q = (1/R)√(L/C) = 144.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 144.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 144.34।"]}}, "physics-motion-straight-line_Q232": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 774.74 Hz.", "hi": "f′ = 774.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 774.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 774.74 Hz।"]}}, "physics-motion-straight-line_Q233": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.335 m/s².", "hi": "a_w = 0.335 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.335 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.335 m/s²।"]}}, "physics-motion-straight-line_Q234": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 1(1.4%) + 1(2.6%) = 12.0%.", "hi": "ΔZ/Z = 12.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+1(1.4)+1(2.6).", "Total = 12.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.0%।"]}}, "physics-motion-straight-line_Q235": {"correctOption": 2, "explanation": {"en": "v_top = 41 cos45°, R = v_top²/g = 84.05 m.", "hi": "R = (u cos45°)²/g = 84.05 m।"}, "steps": {"en": ["At peak, v = 41 cos45°.", "R = v²/10 = 84.05 m."], "hi": ["शीर्ष पर v = 41 cos45°।", "R = 84.05 m।"]}}, "physics-motion-straight-line_Q236": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.73 N।"]}}, "physics-motion-straight-line_Q237": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 115.0 kg·m².", "hi": "I = 1.25 MR² = 115.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 115.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 115.0 kg·m²।"]}}, "physics-motion-straight-line_Q238": {"correctOption": 2, "explanation": {"en": "η = (1 − 229/575)×100% = 60.17%.", "hi": "η = (1 − 229/575)×100% = 60.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.17%।"]}}, "physics-motion-straight-line_Q239": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 9.41.", "hi": "Q = (1/R)√(L/C) = 9.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.41।"]}}, "physics-motion-straight-line_Q240": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1061.01 Hz.", "hi": "f′ = 1061.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1061.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1061.01 Hz।"]}}, "physics-motion-straight-line_Q241": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-motion-straight-line_Q242": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.4%) + 5(3.2%) + 3(2.4%) = 23.6%.", "hi": "ΔZ/Z = 23.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.4)+5(3.2)+3(2.4).", "Total = 23.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.6%।"]}}, "physics-motion-straight-line_Q243": {"correctOption": 3, "explanation": {"en": "v_top = 63 cos30°, R = v_top²/g = 297.68 m.", "hi": "R = (u cos30°)²/g = 297.68 m।"}, "steps": {"en": ["At peak, v = 63 cos30°.", "R = v²/10 = 297.68 m."], "hi": ["शीर्ष पर v = 63 cos30°।", "R = 297.68 m।"]}}, "physics-motion-straight-line_Q244": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 99.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 99.43 N।"]}}, "physics-motion-straight-line_Q245": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1286.25 kg·m².", "hi": "I = 1.25 MR² = 1286.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1286.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1286.25 kg·m²।"]}}, "physics-motion-straight-line_Q246": {"correctOption": 0, "explanation": {"en": "η = (1 − 217/717)×100% = 69.74%.", "hi": "η = (1 − 217/717)×100% = 69.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.74%।"]}}, "physics-motion-straight-line_Q247": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.54.", "hi": "Q = (1/R)√(L/C) = 17.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.54।"]}}, "physics-motion-straight-line_Q248": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 659.86 Hz.", "hi": "f′ = 659.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 659.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 659.86 Hz।"]}}, "physics-motion-straight-line_Q249": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-motion-straight-line_Q250": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 4(0.5%) + 3(1.7%) = 14.3%.", "hi": "ΔZ/Z = 14.3%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+4(0.5)+3(1.7).", "Total = 14.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.3%।"]}}, "physics-motion-straight-line_Q251": {"correctOption": 0, "explanation": {"en": "v_top = 55 cos75°, R = v_top²/g = 20.26 m.", "hi": "R = (u cos75°)²/g = 20.26 m।"}, "steps": {"en": ["At peak, v = 55 cos75°.", "R = v²/10 = 20.26 m."], "hi": ["शीर्ष पर v = 55 cos75°।", "R = 20.26 m।"]}}, "physics-motion-straight-line_Q252": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 116.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 116.67 N।"]}}, "physics-motion-straight-line_Q253": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-motion-straight-line_Q254": {"correctOption": 2, "explanation": {"en": "η = (1 − 419/904)×100% = 53.65%.", "hi": "η = (1 − 419/904)×100% = 53.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.65%।"]}}, "physics-motion-straight-line_Q255": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 105.26.", "hi": "Q = (1/R)√(L/C) = 105.26।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 105.26."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 105.26।"]}}, "physics-motion-straight-line_Q256": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 506.58 Hz.", "hi": "f′ = 506.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 506.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 506.58 Hz।"]}}, "physics-motion-straight-line_Q257": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-motion-straight-line_Q258": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.9%) + 1(0.9%) + 2(2.0%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.9)+1(0.9)+2(2.0).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-motion-straight-line_Q259": {"correctOption": 0, "explanation": {"en": "v_top = 18 cos30°, R = v_top²/g = 24.3 m.", "hi": "R = (u cos30°)²/g = 24.3 m।"}, "steps": {"en": ["At peak, v = 18 cos30°.", "R = v²/10 = 24.3 m."], "hi": ["शीर्ष पर v = 18 cos30°।", "R = 24.3 m।"]}}, "physics-motion-straight-line_Q260": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.62 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.62 N।"]}}, "physics-motion-straight-line_Q261": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 480.0 kg·m².", "hi": "I = 1.25 MR² = 480.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 480.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 480.0 kg·m²।"]}}, "physics-motion-straight-line_Q262": {"correctOption": 1, "explanation": {"en": "η = (1 − 402/1047)×100% = 61.6%.", "hi": "η = (1 − 402/1047)×100% = 61.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.6%।"]}}, "physics-motion-straight-line_Q263": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 21.43.", "hi": "Q = (1/R)√(L/C) = 21.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.43।"]}}, "physics-motion-straight-line_Q264": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 530.0 Hz.", "hi": "f′ = 530.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 530.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 530.0 Hz।"]}}, "physics-motion-straight-line_Q265": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.693 m/s².", "hi": "a_w = 0.693 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.693 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.693 m/s²।"]}}, "physics-motion-straight-line_Q266": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(2.9%) + 5(2.6%) + 4(3.0%) = 36.6%.", "hi": "ΔZ/Z = 36.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.9)+5(2.6)+4(3.0).", "Total = 36.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 36.6%।"]}}, "physics-motion-straight-line_Q267": {"correctOption": 3, "explanation": {"en": "v_top = 36 cos75°, R = v_top²/g = 8.68 m.", "hi": "R = (u cos75°)²/g = 8.68 m।"}, "steps": {"en": ["At peak, v = 36 cos75°.", "R = v²/10 = 8.68 m."], "hi": ["शीर्ष पर v = 36 cos75°।", "R = 8.68 m।"]}}, "physics-motion-straight-line_Q268": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 126.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 126.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 126.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 126.0 N।"]}}, "physics-motion-straight-line_Q269": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 420.0 kg·m².", "hi": "I = 1.25 MR² = 420.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 420.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 420.0 kg·m²।"]}}, "physics-motion-straight-line_Q270": {"correctOption": 1, "explanation": {"en": "η = (1 − 275/667)×100% = 58.77%.", "hi": "η = (1 − 275/667)×100% = 58.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.77%।"]}}, "physics-motion-straight-line_Q271": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.03.", "hi": "Q = (1/R)√(L/C) = 18.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.03।"]}}, "physics-motion-straight-line_Q272": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 496.55 Hz.", "hi": "f′ = 496.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 496.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 496.55 Hz।"]}}, "physics-motion-straight-line_Q273": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-motion-straight-line_Q274": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 5(1.0%) + 2(1.3%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+5(1.0)+2(1.3).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-motion-straight-line_Q275": {"correctOption": 2, "explanation": {"en": "v_top = 61 cos15°, R = v_top²/g = 347.17 m.", "hi": "R = (u cos15°)²/g = 347.17 m।"}, "steps": {"en": ["At peak, v = 61 cos15°.", "R = v²/10 = 347.17 m."], "hi": ["शीर्ष पर v = 61 cos15°।", "R = 347.17 m।"]}}, "physics-motion-straight-line_Q276": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 194.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 194.78 N।"]}}, "physics-motion-straight-line_Q277": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1102.5 kg·m².", "hi": "I = 1.25 MR² = 1102.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1102.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1102.5 kg·m²।"]}}, "physics-motion-straight-line_Q278": {"correctOption": 0, "explanation": {"en": "η = (1 − 372/815)×100% = 54.36%.", "hi": "η = (1 − 372/815)×100% = 54.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.36%।"]}}, "physics-motion-straight-line_Q279": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.56.", "hi": "Q = (1/R)√(L/C) = 6.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.56।"]}}, "physics-motion-straight-line_Q280": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 642.47 Hz.", "hi": "f′ = 642.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 642.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 642.47 Hz।"]}}, "physics-motion-straight-line_Q281": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.0 m/s².", "hi": "a_w = 1.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.0 m/s²।"]}}, "physics-motion-straight-line_Q282": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(0.3%) + 3(1.4%) + 1(2.4%) = 7.5%.", "hi": "ΔZ/Z = 7.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.3)+3(1.4)+1(2.4).", "Total = 7.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.5%।"]}}, "physics-motion-straight-line_Q283": {"correctOption": 2, "explanation": {"en": "v_top = 33 cos30°, R = v_top²/g = 81.67 m.", "hi": "R = (u cos30°)²/g = 81.67 m।"}, "steps": {"en": ["At peak, v = 33 cos30°.", "R = v²/10 = 81.67 m."], "hi": ["शीर्ष पर v = 33 cos30°।", "R = 81.67 m।"]}}, "physics-motion-straight-line_Q284": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 196.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 196.6 N।"]}}, "physics-motion-straight-line_Q285": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 16.25 kg·m².", "hi": "I = 1.25 MR² = 16.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 16.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 16.25 kg·m²।"]}}, "physics-motion-straight-line_Q286": {"correctOption": 2, "explanation": {"en": "η = (1 − 317/618)×100% = 48.71%.", "hi": "η = (1 − 317/618)×100% = 48.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.71%।"]}}, "physics-motion-straight-line_Q287": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.52.", "hi": "Q = (1/R)√(L/C) = 18.52।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.52."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.52।"]}}, "physics-motion-straight-line_Q288": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 677.59 Hz.", "hi": "f′ = 677.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 677.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 677.59 Hz।"]}}, "physics-motion-straight-line_Q289": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-motion-straight-line_Q290": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.7%) + 3(1.0%) + 4(2.5%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.7)+3(1.0)+4(2.5).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-motion-straight-line_Q291": {"correctOption": 1, "explanation": {"en": "v_top = 49 cos30°, R = v_top²/g = 180.08 m.", "hi": "R = (u cos30°)²/g = 180.08 m।"}, "steps": {"en": ["At peak, v = 49 cos30°.", "R = v²/10 = 180.08 m."], "hi": ["शीर्ष पर v = 49 cos30°।", "R = 180.08 m।"]}}, "physics-motion-straight-line_Q292": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 91.2 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 91.2 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 91.2 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 91.2 N।"]}}, "physics-motion-straight-line_Q293": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-motion-straight-line_Q294": {"correctOption": 0, "explanation": {"en": "η = (1 − 383/953)×100% = 59.81%.", "hi": "η = (1 − 383/953)×100% = 59.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.81%।"]}}, "physics-motion-straight-line_Q295": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 54.05.", "hi": "Q = (1/R)√(L/C) = 54.05।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.05."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.05।"]}}, "physics-motion-straight-line_Q296": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 608.42 Hz.", "hi": "f′ = 608.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 608.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 608.42 Hz।"]}}, "physics-motion-straight-line_Q297": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.222 m/s².", "hi": "a_w = 2.222 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.222 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.222 m/s²।"]}}, "physics-motion-straight-line_Q298": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.1%) + 3(1.1%) + 4(2.2%) = 24.7%.", "hi": "ΔZ/Z = 24.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.1)+3(1.1)+4(2.2).", "Total = 24.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.7%।"]}}, "physics-motion-straight-line_Q299": {"correctOption": 0, "explanation": {"en": "v_top = 27 cos60°, R = v_top²/g = 18.23 m.", "hi": "R = (u cos60°)²/g = 18.23 m।"}, "steps": {"en": ["At peak, v = 27 cos60°.", "R = v²/10 = 18.23 m."], "hi": ["शीर्ष पर v = 27 cos60°।", "R = 18.23 m।"]}}, "physics-motion-straight-line_Q300": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 155.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 155.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 155.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 155.29 N।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-motion-straight-line"] = {
+  "questions": [
+    {
+      "id": "physics-motion-straight-line_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A car travels the first half of a straight-line distance at 20 m/s and the second half at 40 m/s. Find its average speed over the entire journey.",
+        "hi": "एक कार सीधी रेखा में कुल दूरी का पहला आधा भाग 20 m/s की चाल से और दूसरा आधा भाग 40 m/s की चाल से तय करती है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92/3",
+          "hi": "92/3"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "71/3",
+          "hi": "71/3"
+        },
+        {
+          "en": "80/3 m/s",
+          "hi": "80/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A particle starts with initial velocity 4 m/s and constant acceleration 2 m/s². Find the distance covered by it in the 3th second of its motion.",
+        "hi": "एक कण 4 m/s के प्रारंभिक वेग और 2 m/s² के नियत त्वरण से गति प्रारंभ करता है। अपनी गति के 3वें सेकंड में कण द्वारा तय की गई दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q003",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station germanium, two trains of lengths 180 m and 120 m move in opposite directions at 20 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन germanium पर समानांतर पटरियों पर 180 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26/3 s",
+          "hi": "26/3 s"
+        },
+        {
+          "en": "32/3 s",
+          "hi": "32/3 s"
+        },
+        {
+          "en": "20/3 s",
+          "hi": "20/3 s"
+        },
+        {
+          "en": "14/3 s",
+          "hi": "14/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q004",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station titanium, two trains of lengths 140 m and 140 m move in opposite directions at 15 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन titanium पर समानांतर पटरियों पर 140 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56/5 s",
+          "hi": "56/5 s"
+        },
+        {
+          "en": "66/5 s",
+          "hi": "66/5 s"
+        },
+        {
+          "en": "76/5 s",
+          "hi": "76/5 s"
+        },
+        {
+          "en": "46/5 s",
+          "hi": "46/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q005",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station cobalt, two trains of lengths 100 m and 140 m move in opposite directions at 25 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन cobalt पर समानांतर पटरियों पर 100 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34/5 s",
+          "hi": "34/5 s"
+        },
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        },
+        {
+          "en": "14/5 s",
+          "hi": "14/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q006",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station tungsten, two trains of lengths 160 m and 140 m move in opposite directions at 20 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन tungsten पर समानांतर पटरियों पर 160 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q007",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station nickel, two trains of lengths 120 m and 140 m move in opposite directions at 30 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन nickel पर समानांतर पटरियों पर 120 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52/11 s",
+          "hi": "52/11 s"
+        },
+        {
+          "en": "74/11 s",
+          "hi": "74/11 s"
+        },
+        {
+          "en": "96/11 s",
+          "hi": "96/11 s"
+        },
+        {
+          "en": "30/11 s",
+          "hi": "30/11 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q008",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station platinum, two trains of lengths 180 m and 140 m move in opposite directions at 25 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन platinum पर समानांतर पटरियों पर 180 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78/7 s",
+          "hi": "78/7 s"
+        },
+        {
+          "en": "92/7 s",
+          "hi": "92/7 s"
+        },
+        {
+          "en": "50/7 s",
+          "hi": "50/7 s"
+        },
+        {
+          "en": "64/7 s",
+          "hi": "64/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q009",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "If the velocity-time graph of a particle is a straight line with a negative slope crossing the time axis, what happens to its acceleration?",
+        "hi": "यदि किसी कण का वेग-समय ग्राफ ऋणात्मक ढाल वाली सीधी रेखा है जो समय अक्ष को काटती है, तो इसके त्वरण का क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "It changes sign when velocity crosses zero",
+          "hi": "वेग शून्य होने पर इसका चिह्न बदल जाता है"
+        },
+        {
+          "en": "It remains constant and negative",
+          "hi": "यह नियत और ऋणात्मक रहता है"
+        },
+        {
+          "en": "It becomes zero at the time-axis intercept",
+          "hi": "समय-अक्ष कटान पर यह शून्य हो जाता है"
+        },
+        {
+          "en": "It increases linearly with time",
+          "hi": "यह समय के साथ रैखिक रूप से बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q010",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "Under what condition does the magnitude of average velocity equal average speed over a finite time interval?",
+        "hi": "किसी परिमित समय अंतराल में औसत वेग का परिमाण औसत चाल के बराबर कब होता है?"
+      },
+      "options": [
+        {
+          "en": "Whenever speed is constant along any curved path",
+          "hi": "जब किसी भी वक्र पथ पर चाल नियत हो"
+        },
+        {
+          "en": "When the particle moves along a straight line without reversing direction",
+          "hi": "जब कण बिना दिशा बदले एक सीधी रेखा में गति करता है"
+        },
+        {
+          "en": "Whenever acceleration is zero at the midpoint",
+          "hi": "जब मध्य बिंदु पर त्वरण शून्य हो"
+        },
+        {
+          "en": "Whenever initial and final velocities are equal",
+          "hi": "जब प्रारंभिक और अंतिम वेग समान हों"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q011",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "A ball is thrown vertically upward in vacuum. At the highest point, what are its velocity and acceleration?",
+        "hi": "निर्वात में एक गेंद ऊर्ध्वाधर ऊपर फेंकी जाती है। उच्चतम बिंदु पर इसका वेग और त्वरण क्या होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Both velocity and acceleration are zero",
+          "hi": "वेग और त्वरण दोनों शून्य होते हैं"
+        },
+        {
+          "en": "Velocity is g and acceleration is zero",
+          "hi": "वेग g और त्वरण शून्य होता है"
+        },
+        {
+          "en": "Velocity is zero and acceleration is g downward",
+          "hi": "वेग शून्य और त्वरण नीचे की ओर g होता है"
+        },
+        {
+          "en": "Velocity is zero and acceleration is g upward",
+          "hi": "वेग शून्य और त्वरण ऊपर की ओर g होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q012",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "The area enclosed between the acceleration-time (a-t) curve and the time axis over [t₁, t₂] represents:",
+        "hi": "अंतराल [t₁, t₂] में त्वरण-समय (a-t) वक्र और समय अक्ष के बीच घिरा क्षेत्रफल क्या दर्शाता है?"
+      },
+      "options": [
+        {
+          "en": "Total displacement",
+          "hi": "कुल विस्थापन"
+        },
+        {
+          "en": "Change in velocity (v₂ − v₁)",
+          "hi": "वेग में परिवर्तन (v₂ − v₁)"
+        },
+        {
+          "en": "Average acceleration",
+          "hi": "औसत त्वरण"
+        },
+        {
+          "en": "Change in kinetic energy",
+          "hi": "गतिज ऊर्जा में परिवर्तन"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q013",
+      "difficulty": "Medium",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "If the displacement-time relation of a particle is x ∝ t^(3/2), how does its acceleration vary with time t?",
+        "hi": "यदि किसी कण का विस्थापन-समय संबंध x ∝ t^(3/2) है, तो इसका त्वरण समय t के साथ कैसे बदलता है?"
+      },
+      "options": [
+        {
+          "en": "a ∝ t^(1/2)",
+          "hi": "a ∝ t^(1/2)"
+        },
+        {
+          "en": "a ∝ t^(−1/2)",
+          "hi": "a ∝ t^(−1/2)"
+        },
+        {
+          "en": "a is constant",
+          "hi": "a नियत है"
+        },
+        {
+          "en": "a ∝ t^(−3/2)",
+          "hi": "a ∝ t^(−3/2)"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q014",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "A particle starts from rest with uniform acceleration. What is the ratio of distances travelled in the 1st, 2nd, and 3rd seconds?",
+        "hi": "एक कण विराम से एकसमान त्वरण से चलना शुरू करता है। 1ले, 2रे और 3रे सेकंड में तय की गई दूरियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "1 : 2 : 3",
+          "hi": "1 : 2 : 3"
+        },
+        {
+          "en": "1 : 4 : 9",
+          "hi": "1 : 4 : 9"
+        },
+        {
+          "en": "1 : 3 : 5",
+          "hi": "1 : 3 : 5"
+        },
+        {
+          "en": "1 : 2 : 4",
+          "hi": "1 : 2 : 4"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q015",
+      "difficulty": "Easy",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "For a particle moving with constant retardation, if its initial speed is doubled, by what factor does its stopping distance increase?",
+        "hi": "नियत मंदन से गतिमान कण की प्रारंभिक चाल दोगुनी कर देने पर उसकी रुकने की दूरी कितने गुना हो जाती है?"
+      },
+      "options": [
+        {
+          "en": "2 times",
+          "hi": "2 गुना"
+        },
+        {
+          "en": "8 times",
+          "hi": "8 गुना"
+        },
+        {
+          "en": "4 times",
+          "hi": "4 गुना"
+        },
+        {
+          "en": "√2 times",
+          "hi": "√2 गुना"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q016",
+      "difficulty": "Medium",
+      "topic": "1D Kinematics",
+      "subtopic": "Conceptual Graphs & Laws",
+      "question": {
+        "en": "Which quantity is given by the slope of the tangent to a velocity-displacement (v-x) curve multiplied by v?",
+        "hi": "वेग-विस्थापन (v-x) वक्र की स्पर्शरेखा की ढाल को v से गुणा करने पर कौन-सी राशि प्राप्त होती है?"
+      },
+      "options": [
+        {
+          "en": "Instantaneous jerk",
+          "hi": "तात्क्षणिक जर्क"
+        },
+        {
+          "en": "Average velocity",
+          "hi": "औसत वेग"
+        },
+        {
+          "en": "Kinetic energy per unit mass",
+          "hi": "प्रति इकाई द्रव्यमान गतिज ऊर्जा"
+        },
+        {
+          "en": "Instantaneous acceleration a",
+          "hi": "तात्क्षणिक त्वरण a"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q017",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A drone moves along the x-axis according to x(t) = 1t³ − 3t² + 3t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक ड्रोन x-अक्ष के अनुदिश x(t) = 1t³ − 3t² + 3t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "-3 m/s",
+          "hi": "-3 m/s"
+        },
+        {
+          "en": "0 m/s",
+          "hi": "0 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q018",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a drone on a straight track is x(t) = 1t³ − 3t² + 3t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक ड्रोन की स्थिति x(t) = 1t³ − 3t² + 3t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "-4 m/s²",
+          "hi": "-4 m/s²"
+        },
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q019",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a drone obeying x(t) = 1t³ − 3t² + 3t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक ड्रोन जो x(t) = 1t³ − 3t² + 3t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "-3 m/s",
+          "hi": "-3 m/s"
+        },
+        {
+          "en": "0 m/s",
+          "hi": "0 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q020",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A probe moves along the x-axis according to x(t) = 2t³ − 4t² + 4t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक प्रोब x-अक्ष के अनुदिश x(t) = 2t³ − 4t² + 4t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q021",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a probe on a straight track is x(t) = 2t³ − 4t² + 4t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक प्रोब की स्थिति x(t) = 2t³ − 4t² + 4t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "22 m/s²",
+          "hi": "22 m/s²"
+        },
+        {
+          "en": "12 m/s²",
+          "hi": "12 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q022",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a probe obeying x(t) = 2t³ − 12t² + 4t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक प्रोब जो x(t) = 2t³ − 12t² + 4t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-17 m/s",
+          "hi": "-17 m/s"
+        },
+        {
+          "en": "-23 m/s",
+          "hi": "-23 m/s"
+        },
+        {
+          "en": "-20 m/s",
+          "hi": "-20 m/s"
+        },
+        {
+          "en": "-14 m/s",
+          "hi": "-14 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q023",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A sled moves along the x-axis according to x(t) = 3t³ − 5t² + 5t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक स्लेज x-अक्ष के अनुदिश x(t) = 3t³ − 5t² + 5t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "53 m/s",
+          "hi": "53 m/s"
+        },
+        {
+          "en": "56 m/s",
+          "hi": "56 m/s"
+        },
+        {
+          "en": "64 m/s",
+          "hi": "64 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q024",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a sled on a straight track is x(t) = 3t³ − 5t² + 5t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक स्लेज की स्थिति x(t) = 3t³ − 5t² + 5t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "44 m/s²",
+          "hi": "44 m/s²"
+        },
+        {
+          "en": "50 m/s²",
+          "hi": "50 m/s²"
+        },
+        {
+          "en": "40 m/s²",
+          "hi": "40 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q025",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a sled obeying x(t) = 3t³ − 27t² + 5t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक स्लेज जो x(t) = 3t³ − 27t² + 5t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-73 m/s",
+          "hi": "-73 m/s"
+        },
+        {
+          "en": "-79 m/s",
+          "hi": "-79 m/s"
+        },
+        {
+          "en": "-70 m/s",
+          "hi": "-70 m/s"
+        },
+        {
+          "en": "-76 m/s",
+          "hi": "-76 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q026",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A rocket moves along the x-axis according to x(t) = 1t³ − 2t² + 6t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक रॉकेट x-अक्ष के अनुदिश x(t) = 1t³ − 2t² + 6t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s",
+          "hi": "5 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "13 m/s",
+          "hi": "13 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q027",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a rocket on a straight track is x(t) = 1t³ − 2t² + 6t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक रॉकेट की स्थिति x(t) = 1t³ − 2t² + 6t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "-2 m/s²",
+          "hi": "-2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q028",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a rocket obeying x(t) = 1t³ − 3t² + 6t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक रॉकेट जो x(t) = 1t³ − 3t² + 6t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "0 m/s",
+          "hi": "0 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q029",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A cart moves along the x-axis according to x(t) = 2t³ − 3t² + 7t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक गाड़ी x-अक्ष के अनुदिश x(t) = 2t³ − 3t² + 7t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 m/s",
+          "hi": "23 m/s"
+        },
+        {
+          "en": "19 m/s",
+          "hi": "19 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q030",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a cart on a straight track is x(t) = 2t³ − 3t² + 7t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक गाड़ी की स्थिति x(t) = 2t³ − 3t² + 7t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 m/s²",
+          "hi": "24 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q031",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a cart obeying x(t) = 2t³ − 12t² + 7t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक गाड़ी जो x(t) = 2t³ − 12t² + 7t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-14 m/s",
+          "hi": "-14 m/s"
+        },
+        {
+          "en": "-20 m/s",
+          "hi": "-20 m/s"
+        },
+        {
+          "en": "-11 m/s",
+          "hi": "-11 m/s"
+        },
+        {
+          "en": "-17 m/s",
+          "hi": "-17 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q032",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A glider moves along the x-axis according to x(t) = 3t³ − 4t² + 3t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक ग्लाइडर x-अक्ष के अनुदिश x(t) = 3t³ − 4t² + 3t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 m/s",
+          "hi": "64 m/s"
+        },
+        {
+          "en": "57 m/s",
+          "hi": "57 m/s"
+        },
+        {
+          "en": "68 m/s",
+          "hi": "68 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q033",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a glider on a straight track is x(t) = 3t³ − 4t² + 3t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक ग्लाइडर की स्थिति x(t) = 3t³ − 4t² + 3t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "52 m/s²",
+          "hi": "52 m/s²"
+        },
+        {
+          "en": "42 m/s²",
+          "hi": "42 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "48 m/s²",
+          "hi": "48 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q034",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a glider obeying x(t) = 3t³ − 27t² + 3t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक ग्लाइडर जो x(t) = 3t³ − 27t² + 3t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-78 m/s",
+          "hi": "-78 m/s"
+        },
+        {
+          "en": "-75 m/s",
+          "hi": "-75 m/s"
+        },
+        {
+          "en": "-81 m/s",
+          "hi": "-81 m/s"
+        },
+        {
+          "en": "-72 m/s",
+          "hi": "-72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q035",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A rover moves along the x-axis according to x(t) = 1t³ − 5t² + 4t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक रोवर x-अक्ष के अनुदिश x(t) = 1t³ − 5t² + 4t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "-6 m/s",
+          "hi": "-6 m/s"
+        },
+        {
+          "en": "5 m/s",
+          "hi": "5 m/s"
+        },
+        {
+          "en": "-3 m/s",
+          "hi": "-3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q036",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a rover on a straight track is x(t) = 1t³ − 5t² + 4t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक रोवर की स्थिति x(t) = 1t³ − 5t² + 4t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "-8 m/s²",
+          "hi": "-8 m/s²"
+        },
+        {
+          "en": "-2 m/s²",
+          "hi": "-2 m/s²"
+        },
+        {
+          "en": "-4 m/s²",
+          "hi": "-4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q037",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a rover obeying x(t) = 1t³ − 3t² + 4t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक रोवर जो x(t) = 1t³ − 3t² + 4t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "-2 m/s",
+          "hi": "-2 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q038",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A capsule moves along the x-axis according to x(t) = 2t³ − 2t² + 5t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक कैप्सूल x-अक्ष के अनुदिश x(t) = 2t³ − 2t² + 5t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "21 m/s",
+          "hi": "21 m/s"
+        },
+        {
+          "en": "29 m/s",
+          "hi": "29 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q039",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a capsule on a straight track is x(t) = 2t³ − 2t² + 5t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक कैप्सूल की स्थिति x(t) = 2t³ − 2t² + 5t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "26 m/s²",
+          "hi": "26 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "22 m/s²",
+          "hi": "22 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q040",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a capsule obeying x(t) = 2t³ − 12t² + 5t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक कैप्सूल जो x(t) = 2t³ − 12t² + 5t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-19 m/s",
+          "hi": "-19 m/s"
+        },
+        {
+          "en": "-16 m/s",
+          "hi": "-16 m/s"
+        },
+        {
+          "en": "-22 m/s",
+          "hi": "-22 m/s"
+        },
+        {
+          "en": "-13 m/s",
+          "hi": "-13 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q041",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A shuttle moves along the x-axis according to x(t) = 3t³ − 3t² + 6t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक शटल x-अक्ष के अनुदिश x(t) = 3t³ − 3t² + 6t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "73 m/s",
+          "hi": "73 m/s"
+        },
+        {
+          "en": "66 m/s",
+          "hi": "66 m/s"
+        },
+        {
+          "en": "69 m/s",
+          "hi": "69 m/s"
+        },
+        {
+          "en": "77 m/s",
+          "hi": "77 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q042",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a shuttle on a straight track is x(t) = 3t³ − 3t² + 6t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक शटल की स्थिति x(t) = 3t³ − 3t² + 6t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "54 m/s²",
+          "hi": "54 m/s²"
+        },
+        {
+          "en": "48 m/s²",
+          "hi": "48 m/s²"
+        },
+        {
+          "en": "44 m/s²",
+          "hi": "44 m/s²"
+        },
+        {
+          "en": "50 m/s²",
+          "hi": "50 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q043",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a shuttle obeying x(t) = 3t³ − 27t² + 6t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक शटल जो x(t) = 3t³ − 27t² + 6t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-72 m/s",
+          "hi": "-72 m/s"
+        },
+        {
+          "en": "-78 m/s",
+          "hi": "-78 m/s"
+        },
+        {
+          "en": "-69 m/s",
+          "hi": "-69 m/s"
+        },
+        {
+          "en": "-75 m/s",
+          "hi": "-75 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q044",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A missile moves along the x-axis according to x(t) = 1t³ − 4t² + 7t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक मिसाइल x-अक्ष के अनुदिश x(t) = 1t³ − 4t² + 7t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "-1 m/s",
+          "hi": "-1 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q045",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a missile on a straight track is x(t) = 1t³ − 4t² + 7t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक मिसाइल की स्थिति x(t) = 1t³ − 4t² + 7t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "-6 m/s²",
+          "hi": "-6 m/s²"
+        },
+        {
+          "en": "-2 m/s²",
+          "hi": "-2 m/s²"
+        },
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q046",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a missile obeying x(t) = 1t³ − 3t² + 7t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक मिसाइल जो x(t) = 1t³ − 3t² + 7t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q047",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A buggy moves along the x-axis according to x(t) = 2t³ − 5t² + 3t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक बग्गी x-अक्ष के अनुदिश x(t) = 2t³ − 5t² + 3t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "15 m/s",
+          "hi": "15 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q048",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a buggy on a straight track is x(t) = 2t³ − 5t² + 3t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक बग्गी की स्थिति x(t) = 2t³ − 5t² + 3t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q049",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a buggy obeying x(t) = 2t³ − 12t² + 3t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक बग्गी जो x(t) = 2t³ − 12t² + 3t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-18 m/s",
+          "hi": "-18 m/s"
+        },
+        {
+          "en": "-24 m/s",
+          "hi": "-24 m/s"
+        },
+        {
+          "en": "-15 m/s",
+          "hi": "-15 m/s"
+        },
+        {
+          "en": "-21 m/s",
+          "hi": "-21 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q050",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A trolley moves along the x-axis according to x(t) = 3t³ − 2t² + 4t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक ट्रॉली x-अक्ष के अनुदिश x(t) = 3t³ − 2t² + 4t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 m/s",
+          "hi": "77 m/s"
+        },
+        {
+          "en": "73 m/s",
+          "hi": "73 m/s"
+        },
+        {
+          "en": "70 m/s",
+          "hi": "70 m/s"
+        },
+        {
+          "en": "81 m/s",
+          "hi": "81 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q051",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a trolley on a straight track is x(t) = 3t³ − 2t² + 4t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक ट्रॉली की स्थिति x(t) = 3t³ − 2t² + 4t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "50 m/s²",
+          "hi": "50 m/s²"
+        },
+        {
+          "en": "56 m/s²",
+          "hi": "56 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "52 m/s²",
+          "hi": "52 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q052",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a trolley obeying x(t) = 3t³ − 27t² + 4t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक ट्रॉली जो x(t) = 3t³ − 27t² + 4t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-77 m/s",
+          "hi": "-77 m/s"
+        },
+        {
+          "en": "-74 m/s",
+          "hi": "-74 m/s"
+        },
+        {
+          "en": "-80 m/s",
+          "hi": "-80 m/s"
+        },
+        {
+          "en": "-71 m/s",
+          "hi": "-71 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q053",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A elevator moves along the x-axis according to x(t) = 1t³ − 3t² + 5t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक लिफ्ट x-अक्ष के अनुदिश x(t) = 1t³ − 3t² + 5t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "-1 m/s",
+          "hi": "-1 m/s"
+        },
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q054",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a elevator on a straight track is x(t) = 1t³ − 3t² + 5t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक लिफ्ट की स्थिति x(t) = 1t³ − 3t² + 5t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "-4 m/s²",
+          "hi": "-4 m/s²"
+        },
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q055",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a elevator obeying x(t) = 1t³ − 3t² + 5t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक लिफ्ट जो x(t) = 1t³ − 3t² + 5t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "5 m/s",
+          "hi": "5 m/s"
+        },
+        {
+          "en": "-1 m/s",
+          "hi": "-1 m/s"
+        },
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q056",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A pendulum-bob moves along the x-axis according to x(t) = 2t³ − 4t² + 6t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक लोलक x-अक्ष के अनुदिश x(t) = 2t³ − 4t² + 6t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "22 m/s",
+          "hi": "22 m/s"
+        },
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q057",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a pendulum-bob on a straight track is x(t) = 2t³ − 4t² + 6t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक लोलक की स्थिति x(t) = 2t³ − 4t² + 6t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "22 m/s²",
+          "hi": "22 m/s²"
+        },
+        {
+          "en": "12 m/s²",
+          "hi": "12 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q058",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a pendulum-bob obeying x(t) = 2t³ − 12t² + 6t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक लोलक जो x(t) = 2t³ − 12t² + 6t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-15 m/s",
+          "hi": "-15 m/s"
+        },
+        {
+          "en": "-21 m/s",
+          "hi": "-21 m/s"
+        },
+        {
+          "en": "-12 m/s",
+          "hi": "-12 m/s"
+        },
+        {
+          "en": "-18 m/s",
+          "hi": "-18 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q059",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A piston moves along the x-axis according to x(t) = 3t³ − 5t² + 7t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक पिस्टन x-अक्ष के अनुदिश x(t) = 3t³ − 5t² + 7t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 m/s",
+          "hi": "62 m/s"
+        },
+        {
+          "en": "58 m/s",
+          "hi": "58 m/s"
+        },
+        {
+          "en": "55 m/s",
+          "hi": "55 m/s"
+        },
+        {
+          "en": "66 m/s",
+          "hi": "66 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q060",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a piston on a straight track is x(t) = 3t³ − 5t² + 7t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक पिस्टन की स्थिति x(t) = 3t³ − 5t² + 7t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "44 m/s²",
+          "hi": "44 m/s²"
+        },
+        {
+          "en": "50 m/s²",
+          "hi": "50 m/s²"
+        },
+        {
+          "en": "40 m/s²",
+          "hi": "40 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q061",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a piston obeying x(t) = 3t³ − 27t² + 7t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक पिस्टन जो x(t) = 3t³ − 27t² + 7t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-74 m/s",
+          "hi": "-74 m/s"
+        },
+        {
+          "en": "-71 m/s",
+          "hi": "-71 m/s"
+        },
+        {
+          "en": "-77 m/s",
+          "hi": "-77 m/s"
+        },
+        {
+          "en": "-68 m/s",
+          "hi": "-68 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q062",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A projectile moves along the x-axis according to x(t) = 1t³ − 2t² + 3t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक प्रक्षेप्य x-अक्ष के अनुदिश x(t) = 1t³ − 2t² + 3t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "-1 m/s",
+          "hi": "-1 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q063",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a projectile on a straight track is x(t) = 1t³ − 2t² + 3t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक प्रक्षेप्य की स्थिति x(t) = 1t³ − 2t² + 3t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "-2 m/s²",
+          "hi": "-2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q064",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a projectile obeying x(t) = 1t³ − 3t² + 3t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक प्रक्षेप्य जो x(t) = 1t³ − 3t² + 3t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "0 m/s",
+          "hi": "0 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "-3 m/s",
+          "hi": "-3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q065",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A train moves along the x-axis according to x(t) = 2t³ − 3t² + 4t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक ट्रेन x-अक्ष के अनुदिश x(t) = 2t³ − 3t² + 4t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "13 m/s",
+          "hi": "13 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q066",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a train on a straight track is x(t) = 2t³ − 3t² + 4t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक ट्रेन की स्थिति x(t) = 2t³ − 3t² + 4t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 m/s²",
+          "hi": "24 m/s²"
+        },
+        {
+          "en": "14 m/s²",
+          "hi": "14 m/s²"
+        },
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "18 m/s²",
+          "hi": "18 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q067",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a train obeying x(t) = 2t³ − 12t² + 4t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक ट्रेन जो x(t) = 2t³ − 12t² + 4t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-17 m/s",
+          "hi": "-17 m/s"
+        },
+        {
+          "en": "-20 m/s",
+          "hi": "-20 m/s"
+        },
+        {
+          "en": "-23 m/s",
+          "hi": "-23 m/s"
+        },
+        {
+          "en": "-14 m/s",
+          "hi": "-14 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q068",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A metro moves along the x-axis according to x(t) = 3t³ − 4t² + 5t (in SI units). Find its instantaneous velocity at t = 3 s.",
+        "hi": "एक मेट्रो x-अक्ष के अनुदिश x(t) = 3t³ − 4t² + 5t (SI मात्रक) के अनुसार चलता है। t = 3 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 m/s",
+          "hi": "66 m/s"
+        },
+        {
+          "en": "59 m/s",
+          "hi": "59 m/s"
+        },
+        {
+          "en": "62 m/s",
+          "hi": "62 m/s"
+        },
+        {
+          "en": "70 m/s",
+          "hi": "70 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q069",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a metro on a straight track is x(t) = 3t³ − 4t² + 5t m. What is its acceleration at t = 3 s?",
+        "hi": "सीधे पथ पर एक मेट्रो की स्थिति x(t) = 3t³ − 4t² + 5t m है। t = 3 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "52 m/s²",
+          "hi": "52 m/s²"
+        },
+        {
+          "en": "46 m/s²",
+          "hi": "46 m/s²"
+        },
+        {
+          "en": "42 m/s²",
+          "hi": "42 m/s²"
+        },
+        {
+          "en": "48 m/s²",
+          "hi": "48 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q070",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a metro obeying x(t) = 3t³ − 27t² + 5t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक मेट्रो जो x(t) = 3t³ − 27t² + 5t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-73 m/s",
+          "hi": "-73 m/s"
+        },
+        {
+          "en": "-79 m/s",
+          "hi": "-79 m/s"
+        },
+        {
+          "en": "-70 m/s",
+          "hi": "-70 m/s"
+        },
+        {
+          "en": "-76 m/s",
+          "hi": "-76 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q071",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A boat moves along the x-axis according to x(t) = 1t³ − 5t² + 6t (in SI units). Find its instantaneous velocity at t = 1 s.",
+        "hi": "एक नाव x-अक्ष के अनुदिश x(t) = 1t³ − 5t² + 6t (SI मात्रक) के अनुसार चलता है। t = 1 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1 m/s",
+          "hi": "-1 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "-4 m/s",
+          "hi": "-4 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q072",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a boat on a straight track is x(t) = 1t³ − 5t² + 6t m. What is its acceleration at t = 1 s?",
+        "hi": "सीधे पथ पर एक नाव की स्थिति x(t) = 1t³ − 5t² + 6t m है। t = 1 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "-8 m/s²",
+          "hi": "-8 m/s²"
+        },
+        {
+          "en": "-2 m/s²",
+          "hi": "-2 m/s²"
+        },
+        {
+          "en": "-4 m/s²",
+          "hi": "-4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q073",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a boat obeying x(t) = 1t³ − 3t² + 6t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक नाव जो x(t) = 1t³ − 3t² + 6t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "0 m/s",
+          "hi": "0 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q074",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Velocity",
+      "question": {
+        "en": "A skater moves along the x-axis according to x(t) = 2t³ − 2t² + 7t (in SI units). Find its instantaneous velocity at t = 2 s.",
+        "hi": "एक स्केटर x-अक्ष के अनुदिश x(t) = 2t³ − 2t² + 7t (SI मात्रक) के अनुसार चलता है। t = 2 s पर इसका तात्क्षणिक वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "31 m/s",
+          "hi": "31 m/s"
+        },
+        {
+          "en": "23 m/s",
+          "hi": "23 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q075",
+      "difficulty": "Medium",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Instantaneous Acceleration",
+      "question": {
+        "en": "The position of a skater on a straight track is x(t) = 2t³ − 2t² + 7t m. What is its acceleration at t = 2 s?",
+        "hi": "सीधे पथ पर एक स्केटर की स्थिति x(t) = 2t³ − 2t² + 7t m है। t = 2 s पर इसका त्वरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s²",
+          "hi": "20 m/s²"
+        },
+        {
+          "en": "26 m/s²",
+          "hi": "26 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "22 m/s²",
+          "hi": "22 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "The velocity of a particle moving along the x-axis varies with position x as v(x) = √(9 + 6x) m/s. Find its acceleration at x = 2 m.",
+        "hi": "x-अक्ष के अनुदिश गतिशील एक कण का वेग स्थिति x के साथ v(x) = √(9 + 6x) m/s के अनुसार परिवर्तित होता है। x = 2 m पर इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Water drops fall at regular intervals from a tap 16 m above the ground. The third drop is leaving the tap at the instant the first drop touches the ground. How high above the ground is the second drop at that instant?",
+        "hi": "भूमि से 16 m ऊँचाई पर स्थित एक नल से नियमित समय अंतराल पर पानी की बूँदें गिरती हैं। जिस क्षण पहली बूँद भूमि को स्पर्श करती है, तीसरी बूँद नल से गिरना शुरू करती है। उस क्षण दूसरी बूँद भूमि से कितनी ऊँचाई पर है?"
+      },
+      "options": [
+        {
+          "en": "32/3 m",
+          "hi": "32/3 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q078",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station silver, two trains of lengths 100 m and 160 m move in opposite directions at 30 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन silver पर समानांतर पटरियों पर 100 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/2 s",
+          "hi": "17/2 s"
+        },
+        {
+          "en": "21/2 s",
+          "hi": "21/2 s"
+        },
+        {
+          "en": "9/2 s",
+          "hi": "9/2 s"
+        },
+        {
+          "en": "13/2 s",
+          "hi": "13/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q079",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle epsilon starts with initial velocity 12 m/s and uniform acceleration 2 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन epsilon 12 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "70 m",
+          "hi": "70 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        },
+        {
+          "en": "76 m",
+          "hi": "76 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q080",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station bronze, two trains of lengths 120 m and 160 m move in opposite directions at 15 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन bronze पर समानांतर पटरियों पर 120 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34/3 s",
+          "hi": "34/3 s"
+        },
+        {
+          "en": "40/3 s",
+          "hi": "40/3 s"
+        },
+        {
+          "en": "28/3 s",
+          "hi": "28/3 s"
+        },
+        {
+          "en": "22/3 s",
+          "hi": "22/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q081",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle zeta starts with initial velocity 4 m/s and uniform acceleration 6 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन zeta 4 m/s के प्रारंभिक वेग और 6 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "101 m",
+          "hi": "101 m"
+        },
+        {
+          "en": "107 m",
+          "hi": "107 m"
+        },
+        {
+          "en": "91 m",
+          "hi": "91 m"
+        },
+        {
+          "en": "95 m",
+          "hi": "95 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q082",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station brass, two trains of lengths 140 m and 160 m move in opposite directions at 20 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन brass पर समानांतर पटरियों पर 140 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74/7 s",
+          "hi": "74/7 s"
+        },
+        {
+          "en": "88/7 s",
+          "hi": "88/7 s"
+        },
+        {
+          "en": "46/7 s",
+          "hi": "46/7 s"
+        },
+        {
+          "en": "60/7 s",
+          "hi": "60/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q083",
+      "difficulty": "Hard",
+      "topic": "Calculus Kinematics",
+      "subtopic": "Minimum/Maximum Velocity",
+      "question": {
+        "en": "For a skater obeying x(t) = 2t³ − 12t² + 7t (SI units), find its velocity at the instant when its acceleration vanishes.",
+        "hi": "एक स्केटर जो x(t) = 2t³ − 12t² + 7t (SI मात्रक) का पालन करता है, उस क्षण वेग ज्ञात कीजिए जब इसका त्वरण शून्य होता है।"
+      },
+      "options": [
+        {
+          "en": "-14 m/s",
+          "hi": "-14 m/s"
+        },
+        {
+          "en": "-20 m/s",
+          "hi": "-20 m/s"
+        },
+        {
+          "en": "-17 m/s",
+          "hi": "-17 m/s"
+        },
+        {
+          "en": "-11 m/s",
+          "hi": "-11 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q084",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station invar, two trains of lengths 160 m and 160 m move in opposite directions at 25 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन invar पर समानांतर पटरियों पर 160 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q085",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial alpha, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण alpha में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "21 m/s",
+          "hi": "21 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q086",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station steel, two trains of lengths 180 m and 160 m move in opposite directions at 30 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन steel पर समानांतर पटरियों पर 180 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "86/9 s",
+          "hi": "86/9 s"
+        },
+        {
+          "en": "68/9 s",
+          "hi": "68/9 s"
+        },
+        {
+          "en": "104/9 s",
+          "hi": "104/9 s"
+        },
+        {
+          "en": "50/9 s",
+          "hi": "50/9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q087",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower alpha of height 15 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "15 m ऊँचे alpha टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q088",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station carbon, two trains of lengths 100 m and 180 m move in opposite directions at 15 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन carbon पर समानांतर पटरियों पर 100 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q089",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle alpha starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण alpha t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q090",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station graphite, two trains of lengths 120 m and 180 m move in opposite directions at 20 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन graphite पर समानांतर पटरियों पर 120 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/2 s",
+          "hi": "19/2 s"
+        },
+        {
+          "en": "15/2 s",
+          "hi": "15/2 s"
+        },
+        {
+          "en": "23/2 s",
+          "hi": "23/2 s"
+        },
+        {
+          "en": "11/2 s",
+          "hi": "11/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q091",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial beta, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण beta में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q092",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station diamond, two trains of lengths 140 m and 180 m move in opposite directions at 25 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन diamond पर समानांतर पटरियों पर 140 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82/9 s",
+          "hi": "82/9 s"
+        },
+        {
+          "en": "100/9 s",
+          "hi": "100/9 s"
+        },
+        {
+          "en": "46/9 s",
+          "hi": "46/9 s"
+        },
+        {
+          "en": "64/9 s",
+          "hi": "64/9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q093",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower beta of height 60 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "60 m ऊँचे beta टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q094",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station boron, two trains of lengths 160 m and 180 m move in opposite directions at 30 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन boron पर समानांतर पटरियों पर 160 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "34/5 s",
+          "hi": "34/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q095",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle beta starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण beta t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q096",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station argon, two trains of lengths 180 m and 180 m move in opposite directions at 15 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन argon पर समानांतर पटरियों पर 180 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "13 s",
+          "hi": "13 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q097",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial gamma, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण gamma में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q098",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station neon, two trains of lengths 100 m and 200 m move in opposite directions at 20 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन neon पर समानांतर पटरियों पर 100 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26/3 s",
+          "hi": "26/3 s"
+        },
+        {
+          "en": "20/3 s",
+          "hi": "20/3 s"
+        },
+        {
+          "en": "32/3 s",
+          "hi": "32/3 s"
+        },
+        {
+          "en": "14/3 s",
+          "hi": "14/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q099",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower gamma of height 135 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "135 m ऊँचे gamma टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q100",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station xenon, two trains of lengths 120 m and 200 m move in opposite directions at 25 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन xenon पर समानांतर पटरियों पर 120 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 s",
+          "hi": "42/5 s"
+        },
+        {
+          "en": "52/5 s",
+          "hi": "52/5 s"
+        },
+        {
+          "en": "22/5 s",
+          "hi": "22/5 s"
+        },
+        {
+          "en": "32/5 s",
+          "hi": "32/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q101",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle gamma starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण gamma t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q102",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station krypton, two trains of lengths 140 m and 200 m move in opposite directions at 30 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन krypton पर समानांतर पटरियों पर 140 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68/11 s",
+          "hi": "68/11 s"
+        },
+        {
+          "en": "90/11 s",
+          "hi": "90/11 s"
+        },
+        {
+          "en": "112/11 s",
+          "hi": "112/11 s"
+        },
+        {
+          "en": "46/11 s",
+          "hi": "46/11 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q103",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial delta, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण delta में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q104",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station helium, two trains of lengths 160 m and 200 m move in opposite directions at 15 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन helium पर समानांतर पटरियों पर 160 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72/5 s",
+          "hi": "72/5 s"
+        },
+        {
+          "en": "82/5 s",
+          "hi": "82/5 s"
+        },
+        {
+          "en": "92/5 s",
+          "hi": "92/5 s"
+        },
+        {
+          "en": "62/5 s",
+          "hi": "62/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q105",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower delta of height 120 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "120 m ऊँचे delta टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q106",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station lithium, two trains of lengths 180 m and 200 m move in opposite directions at 20 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन lithium पर समानांतर पटरियों पर 180 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38/3 s",
+          "hi": "38/3 s"
+        },
+        {
+          "en": "44/3 s",
+          "hi": "44/3 s"
+        },
+        {
+          "en": "50/3 s",
+          "hi": "50/3 s"
+        },
+        {
+          "en": "32/3 s",
+          "hi": "32/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle delta starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण delta t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q108",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle alpha starts with initial velocity 4 m/s and uniform acceleration 2 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन alpha 4 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        },
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q109",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial epsilon, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण epsilon में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "89/3 m/s",
+          "hi": "89/3 m/s"
+        },
+        {
+          "en": "80/3 m/s",
+          "hi": "80/3 m/s"
+        },
+        {
+          "en": "71/3 m/s",
+          "hi": "71/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q110",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle beta starts with initial velocity 6 m/s and uniform acceleration 3 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन beta 6 m/s के प्रारंभिक वेग और 3 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q111",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower epsilon of height 25 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "25 m ऊँचे epsilon टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q112",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle gamma starts with initial velocity 8 m/s and uniform acceleration 4 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन gamma 8 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "96 m",
+          "hi": "96 m"
+        },
+        {
+          "en": "90 m",
+          "hi": "90 m"
+        },
+        {
+          "en": "102 m",
+          "hi": "102 m"
+        },
+        {
+          "en": "86 m",
+          "hi": "86 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q113",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle epsilon starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण epsilon t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        },
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q114",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle delta starts with initial velocity 10 m/s and uniform acceleration 10 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन delta 10 m/s के प्रारंभिक वेग और 10 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "81 m",
+          "hi": "81 m"
+        },
+        {
+          "en": "75 m",
+          "hi": "75 m"
+        },
+        {
+          "en": "87 m",
+          "hi": "87 m"
+        },
+        {
+          "en": "71 m",
+          "hi": "71 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q115",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial zeta, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण zeta में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q116",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower zeta of height 80 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "80 m ऊँचे zeta टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle zeta starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण zeta t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q118",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial eta, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण eta में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q119",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower eta of height 75 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "75 m ऊँचे eta टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q120",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle eta starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण eta t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q121",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial theta, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण theta में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q122",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower theta of height 160 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "160 m ऊँचे theta टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q123",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle theta starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण theta t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q124",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial iota, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण iota में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "221/7 m/s",
+          "hi": "221/7 m/s"
+        },
+        {
+          "en": "200/7 m/s",
+          "hi": "200/7 m/s"
+        },
+        {
+          "en": "179/7 m/s",
+          "hi": "179/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q125",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower iota of height 35 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "35 m ऊँचे iota टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q126",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle iota starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण iota t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q127",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial kappa, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण kappa में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q128",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower kappa of height 40 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "40 m ऊँचे kappa टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle kappa starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण kappa t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q130",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial lambda, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण lambda में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q131",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower lambda of height 105 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "105 m ऊँचे lambda टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q132",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle lambda starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण lambda t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q133",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial mu, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 70 m/s. Calculate its average speed.",
+        "hi": "परीक्षण mu में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 70 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "184/3 m/s",
+          "hi": "184/3 m/s"
+        },
+        {
+          "en": "175/3 m/s",
+          "hi": "175/3 m/s"
+        },
+        {
+          "en": "166/3 m/s",
+          "hi": "166/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q134",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower mu of height 200 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "200 m ऊँचे mu टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q135",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle mu starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण mu t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q136",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial nu, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण nu में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "33 m/s",
+          "hi": "33 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q137",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower nu of height 15 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "15 m ऊँचे nu टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q138",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle nu starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण nu t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q139",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial xi, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण xi में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "43 m/s",
+          "hi": "43 m/s"
+        },
+        {
+          "en": "37 m/s",
+          "hi": "37 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q140",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower xi of height 60 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "60 m ऊँचे xi टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle xi starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण xi t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q142",
+      "difficulty": "Easy",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial omicron, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण omicron में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q143",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower omicron of height 135 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "135 m ऊँचे omicron टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle omicron starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण omicron t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q145",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial rho, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण rho में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600/11 m/s",
+          "hi": "600/11 m/s"
+        },
+        {
+          "en": "55 m/s",
+          "hi": "55 m/s"
+        },
+        {
+          "en": "633/11 m/s",
+          "hi": "633/11 m/s"
+        },
+        {
+          "en": "567/11 m/s",
+          "hi": "567/11 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q146",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower rho of height 120 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "120 m ऊँचे rho टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle rho starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण rho t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        },
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q148",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial sigma, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण sigma में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "21 m/s",
+          "hi": "21 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q149",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower sigma of height 25 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "25 m ऊँचे sigma टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q150",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle sigma starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण sigma t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Car A moving at 20 m/s is behind Car B moving at 10 m/s in the same direction on a straight track. Car A applies brakes producing constant retardation 2 m/s². Find the minimum initial separation between them to avoid a collision.",
+        "hi": "एक सीधी पटरी पर कार A (20 m/s) उसी दिशा में चलती कार B (10 m/s) के पीछे है। कार A ब्रेक लगाकर 2 m/s² का नियत मंदन उत्पन्न करती है। टक्कर से बचने के लिए दोनों के बीच न्यूनतम प्रारंभिक दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "100 m",
+          "hi": "100 m"
+        },
+        {
+          "en": "50 m",
+          "hi": "50 m"
+        },
+        {
+          "en": "35 m",
+          "hi": "35 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A particle moving with initial speed v₀ = 10 m/s experiences a resistive deceleration a = −k v² where k = 1/10 m⁻¹. Find the time taken for its speed to reduce to v₀/3.",
+        "hi": "प्रारंभिक चाल v₀ = 10 m/s से गतिशील एक कण पर मंदन a = −k v² लगता है जहाँ k = 1/10 m⁻¹ है। इसकी चाल को घटकर v₀/3 होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "0 s",
+          "hi": "0 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q153",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle eta starts with initial velocity 6 m/s and uniform acceleration 4 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन eta 6 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        },
+        {
+          "en": "42 m",
+          "hi": "42 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q154",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle tau starts with initial velocity 8 m/s and uniform acceleration 6 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन tau 8 m/s के प्रारंभिक वेग और 6 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "121 m",
+          "hi": "121 m"
+        },
+        {
+          "en": "127 m",
+          "hi": "127 m"
+        },
+        {
+          "en": "115 m",
+          "hi": "115 m"
+        },
+        {
+          "en": "111 m",
+          "hi": "111 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q155",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle theta starts with initial velocity 8 m/s and uniform acceleration 5 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन theta 8 m/s के प्रारंभिक वेग और 5 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "78 m",
+          "hi": "78 m"
+        },
+        {
+          "en": "72 m",
+          "hi": "72 m"
+        },
+        {
+          "en": "84 m",
+          "hi": "84 m"
+        },
+        {
+          "en": "68 m",
+          "hi": "68 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q156",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle upsilon starts with initial velocity 10 m/s and uniform acceleration 4 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन upsilon 10 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q157",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle iota starts with initial velocity 10 m/s and uniform acceleration 2 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन iota 10 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "81 m",
+          "hi": "81 m"
+        },
+        {
+          "en": "87 m",
+          "hi": "87 m"
+        },
+        {
+          "en": "75 m",
+          "hi": "75 m"
+        },
+        {
+          "en": "71 m",
+          "hi": "71 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q158",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial tau, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण tau में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q159",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle kappa starts with initial velocity 12 m/s and uniform acceleration 6 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन kappa 12 m/s के प्रारंभिक वेग और 6 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "63 m",
+          "hi": "63 m"
+        },
+        {
+          "en": "69 m",
+          "hi": "69 m"
+        },
+        {
+          "en": "75 m",
+          "hi": "75 m"
+        },
+        {
+          "en": "59 m",
+          "hi": "59 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q160",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower tau of height 80 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "80 m ऊँचे tau टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q161",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle lambda starts with initial velocity 4 m/s and uniform acceleration 4 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन lambda 4 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "48 m",
+          "hi": "48 m"
+        },
+        {
+          "en": "54 m",
+          "hi": "54 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "44 m",
+          "hi": "44 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle tau starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण tau t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q163",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle mu starts with initial velocity 6 m/s and uniform acceleration 10 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन mu 6 m/s के प्रारंभिक वेग और 10 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "161 m",
+          "hi": "161 m"
+        },
+        {
+          "en": "167 m",
+          "hi": "167 m"
+        },
+        {
+          "en": "151 m",
+          "hi": "151 m"
+        },
+        {
+          "en": "155 m",
+          "hi": "155 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q164",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial upsilon, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण upsilon में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q165",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle nu starts with initial velocity 8 m/s and uniform acceleration 2 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन nu 8 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "33 m",
+          "hi": "33 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q166",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower upsilon of height 75 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "75 m ऊँचे upsilon टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q167",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle xi starts with initial velocity 10 m/s and uniform acceleration 3 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन xi 10 m/s के प्रारंभिक वेग और 3 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "70 m",
+          "hi": "70 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        },
+        {
+          "en": "76 m",
+          "hi": "76 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q168",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle upsilon starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण upsilon t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q169",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle omicron starts with initial velocity 12 m/s and uniform acceleration 4 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन omicron 12 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "116 m",
+          "hi": "116 m"
+        },
+        {
+          "en": "110 m",
+          "hi": "110 m"
+        },
+        {
+          "en": "122 m",
+          "hi": "122 m"
+        },
+        {
+          "en": "106 m",
+          "hi": "106 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q170",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial phi, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण phi में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q171",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle rho starts with initial velocity 4 m/s and uniform acceleration 10 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन rho 4 m/s के प्रारंभिक वेग और 10 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "63 m",
+          "hi": "63 m"
+        },
+        {
+          "en": "69 m",
+          "hi": "69 m"
+        },
+        {
+          "en": "53 m",
+          "hi": "53 m"
+        },
+        {
+          "en": "57 m",
+          "hi": "57 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q172",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower phi of height 160 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "160 m ऊँचे phi टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q173",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle sigma starts with initial velocity 6 m/s and uniform acceleration 2 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन sigma 6 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "46 m",
+          "hi": "46 m"
+        },
+        {
+          "en": "52 m",
+          "hi": "52 m"
+        },
+        {
+          "en": "36 m",
+          "hi": "36 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle phi starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण phi t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q175",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial chi, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण chi में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "80/3 m/s",
+          "hi": "80/3 m/s"
+        },
+        {
+          "en": "89/3 m/s",
+          "hi": "89/3 m/s"
+        },
+        {
+          "en": "71/3 m/s",
+          "hi": "71/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q176",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower chi of height 35 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "35 m ऊँचे chi टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle chi starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण chi t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q178",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial psi, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण psi में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q179",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower psi of height 40 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "40 m ऊँचे psi टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle psi starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण psi t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q181",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial omega, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण omega में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q182",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower omega of height 105 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "105 m ऊँचे omega टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q183",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle omega starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण omega t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q184",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial auric, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण auric में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        },
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q185",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower auric of height 200 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "200 m ऊँचे auric टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q186",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle auric starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण auric t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q187",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial ferric, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण ferric में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200/7 m/s",
+          "hi": "200/7 m/s"
+        },
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "221/7 m/s",
+          "hi": "221/7 m/s"
+        },
+        {
+          "en": "179/7 m/s",
+          "hi": "179/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q188",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower ferric of height 15 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "15 m ऊँचे ferric टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle ferric starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण ferric t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q190",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial cupric, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण cupric में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q191",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower cupric of height 60 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "60 m ऊँचे cupric टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q192",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle cupric starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण cupric t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q193",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial zinc, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण zinc में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        },
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q194",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower zinc of height 135 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "135 m ऊँचे zinc टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q195",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle zinc starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण zinc t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q196",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial quartz, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 70 m/s. Calculate its average speed.",
+        "hi": "परीक्षण quartz में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 70 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "175/3 m/s",
+          "hi": "175/3 m/s"
+        },
+        {
+          "en": "184/3 m/s",
+          "hi": "184/3 m/s"
+        },
+        {
+          "en": "166/3 m/s",
+          "hi": "166/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q197",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower quartz of height 120 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "120 m ऊँचे quartz टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q198",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle quartz starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण quartz t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q199",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial silicon, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण silicon में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "33 m/s",
+          "hi": "33 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q200",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower silicon of height 25 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "25 m ऊँचे silicon टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q201",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle silicon starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण silicon t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q202",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial germanium, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण germanium में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "43 m/s",
+          "hi": "43 m/s"
+        },
+        {
+          "en": "37 m/s",
+          "hi": "37 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q203",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower germanium of height 80 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "80 m ऊँचे germanium टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle germanium starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण germanium t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q205",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial cobalt, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण cobalt में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q206",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower cobalt of height 75 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "75 m ऊँचे cobalt टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q207",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle cobalt starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण cobalt t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q208",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial nickel, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण nickel में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 m/s",
+          "hi": "55 m/s"
+        },
+        {
+          "en": "633/11 m/s",
+          "hi": "633/11 m/s"
+        },
+        {
+          "en": "600/11 m/s",
+          "hi": "600/11 m/s"
+        },
+        {
+          "en": "567/11 m/s",
+          "hi": "567/11 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q209",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower nickel of height 160 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "160 m ऊँचे nickel टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q210",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle nickel starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण nickel t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q211",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial titanium, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण titanium में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "21 m/s",
+          "hi": "21 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q212",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower titanium of height 35 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "35 m ऊँचे titanium टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle titanium starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण titanium t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q214",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial tungsten, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण tungsten में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q215",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower tungsten of height 40 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "40 m ऊँचे tungsten टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q216",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle tungsten starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण tungsten t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q217",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial platinum, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण platinum में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q218",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower platinum of height 105 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "105 m ऊँचे platinum टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle platinum starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण platinum t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q220",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial silver, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण silver में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q221",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower silver of height 200 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "200 m ऊँचे silver टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q222",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle silver starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण silver t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q223",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial bronze, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण bronze में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80/3 m/s",
+          "hi": "80/3 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "89/3 m/s",
+          "hi": "89/3 m/s"
+        },
+        {
+          "en": "71/3 m/s",
+          "hi": "71/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q224",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower bronze of height 15 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "15 m ऊँचे bronze टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q225",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle bronze starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण bronze t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A particle moves along the x-axis according to x(t) = t³ − 6t² + 9t (in meters). Find the total distance traveled (not displacement) between t = 0 and t = 4 s.",
+        "hi": "ओलंपियाड स्तर: एक कण x-अक्ष के अनुदिश x(t) = t³ − 6t² + 9t (मीटर में) के अनुसार गति करता है। t = 0 से t = 4 s के बीच तय की गई कुल दूरी (विस्थापन नहीं) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A particle starts from rest, travels a distance 24 m along a straight line, and comes to rest. Its acceleration cannot exceed 2 m/s² and its retardation cannot exceed 4 m/s². Find the minimum possible time for the journey.",
+        "hi": "ओलंपियाड स्तर: एक कण विरामावस्था से चलकर सीधी रेखा में 24 m दूरी तय कर पुनः विराम में आता है। इसका त्वरण 2 m/s² से अधिक और मंदन 4 m/s² से अधिक नहीं हो सकता। यात्रा का न्यूनतम संभव समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q228",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle phi starts with initial velocity 12 m/s and uniform acceleration 5 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन phi 12 m/s के प्रारंभिक वेग और 5 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        },
+        {
+          "en": "94 m",
+          "hi": "94 m"
+        },
+        {
+          "en": "100 m",
+          "hi": "100 m"
+        },
+        {
+          "en": "84 m",
+          "hi": "84 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q229",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle chi starts with initial velocity 4 m/s and uniform acceleration 2 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन chi 4 m/s के प्रारंभिक वेग और 2 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "51 m",
+          "hi": "51 m"
+        },
+        {
+          "en": "57 m",
+          "hi": "57 m"
+        },
+        {
+          "en": "41 m",
+          "hi": "41 m"
+        },
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q230",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial brass, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण brass में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "261/7 m/s",
+          "hi": "261/7 m/s"
+        },
+        {
+          "en": "240/7 m/s",
+          "hi": "240/7 m/s"
+        },
+        {
+          "en": "219/7 m/s",
+          "hi": "219/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q231",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle psi starts with initial velocity 6 m/s and uniform acceleration 6 m/s². How far does it travel in 3 s?",
+        "hi": "वाहन psi 6 m/s के प्रारंभिक वेग और 6 m/s² के एकसमान त्वरण से चलता है। 3 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "45 m",
+          "hi": "45 m"
+        },
+        {
+          "en": "51 m",
+          "hi": "51 m"
+        },
+        {
+          "en": "57 m",
+          "hi": "57 m"
+        },
+        {
+          "en": "41 m",
+          "hi": "41 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q232",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower brass of height 60 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "60 m ऊँचे brass टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q233",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle omega starts with initial velocity 8 m/s and uniform acceleration 4 m/s². How far does it travel in 4 s?",
+        "hi": "वाहन omega 8 m/s के प्रारंभिक वेग और 4 m/s² के एकसमान त्वरण से चलता है। 4 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "70 m",
+          "hi": "70 m"
+        },
+        {
+          "en": "76 m",
+          "hi": "76 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "64 m",
+          "hi": "64 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q234",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle brass starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण brass t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q235",
+      "difficulty": "Easy",
+      "topic": "Uniform Acceleration",
+      "subtopic": "Kinematics Equations",
+      "question": {
+        "en": "Vehicle auric starts with initial velocity 10 m/s and uniform acceleration 10 m/s². How far does it travel in 5 s?",
+        "hi": "वाहन auric 10 m/s के प्रारंभिक वेग और 10 m/s² के एकसमान त्वरण से चलता है। 5 s में यह कितनी दूरी तय करेगा?"
+      },
+      "options": [
+        {
+          "en": "175 m",
+          "hi": "175 m"
+        },
+        {
+          "en": "181 m",
+          "hi": "181 m"
+        },
+        {
+          "en": "187 m",
+          "hi": "187 m"
+        },
+        {
+          "en": "171 m",
+          "hi": "171 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q236",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial invar, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण invar में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q237",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower invar of height 135 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "135 m ऊँचे invar टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q238",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle invar starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण invar t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q239",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial steel, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 40 m/s. Calculate its average speed.",
+        "hi": "परीक्षण steel में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 40 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        },
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q240",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower steel of height 120 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "120 m ऊँचे steel टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q241",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle steel starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण steel t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        },
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q242",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial carbon, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण carbon में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 m/s",
+          "hi": "35 m/s"
+        },
+        {
+          "en": "221/7 m/s",
+          "hi": "221/7 m/s"
+        },
+        {
+          "en": "200/7 m/s",
+          "hi": "200/7 m/s"
+        },
+        {
+          "en": "179/7 m/s",
+          "hi": "179/7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q243",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower carbon of height 25 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "25 m ऊँचे carbon टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q244",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle carbon starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण carbon t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q245",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial graphite, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण graphite में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q246",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower graphite of height 80 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "80 m ऊँचे graphite टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q247",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle graphite starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण graphite t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q248",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial diamond, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण diamond में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "400/9 m/s",
+          "hi": "400/9 m/s"
+        },
+        {
+          "en": "427/9 m/s",
+          "hi": "427/9 m/s"
+        },
+        {
+          "en": "373/9 m/s",
+          "hi": "373/9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q249",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower diamond of height 75 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "75 m ऊँचे diamond टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle diamond starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण diamond t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q251",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial boron, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 70 m/s. Calculate its average speed.",
+        "hi": "परीक्षण boron में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 70 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "184/3 m/s",
+          "hi": "184/3 m/s"
+        },
+        {
+          "en": "175/3 m/s",
+          "hi": "175/3 m/s"
+        },
+        {
+          "en": "166/3 m/s",
+          "hi": "166/3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q252",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower boron of height 160 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "160 m ऊँचे boron टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle boron starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण boron t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q254",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial argon, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण argon में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "33 m/s",
+          "hi": "33 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q255",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower argon of height 35 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "35 m ऊँचे argon टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q256",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle argon starts from rest at t = 0 with acceleration a(t) = 18t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण argon t = 0 पर विराम से त्वरण a(t) = 18t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "245 m/s",
+          "hi": "245 m/s"
+        },
+        {
+          "en": "243 m/s",
+          "hi": "243 m/s"
+        },
+        {
+          "en": "486 m/s",
+          "hi": "486 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q257",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial neon, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण neon में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "43 m/s",
+          "hi": "43 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "37 m/s",
+          "hi": "37 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q258",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower neon of height 40 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "40 m ऊँचे neon टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle neon starts from rest at t = 0 with acceleration a(t) = 6t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण neon t = 0 पर विराम से त्वरण a(t) = 6t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "17/4 m/s",
+          "hi": "17/4 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        },
+        {
+          "en": "9/8 m/s",
+          "hi": "9/8 m/s"
+        },
+        {
+          "en": "9/4 m/s",
+          "hi": "9/4 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q260",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial xenon, a vehicle covers the first half of a straight journey at 40 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण xenon में एक वाहन सीधी यात्रा की पहली आधी दूरी 40 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "51 m/s",
+          "hi": "51 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q261",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower xenon of height 105 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "105 m ऊँचे xenon टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q262",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle xenon starts from rest at t = 0 with acceleration a(t) = 12t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण xenon t = 0 पर विराम से त्वरण a(t) = 12t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q263",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial krypton, a vehicle covers the first half of a straight journey at 50 m/s and the second half at 60 m/s. Calculate its average speed.",
+        "hi": "परीक्षण krypton में एक वाहन सीधी यात्रा की पहली आधी दूरी 50 m/s से और दूसरी आधी दूरी 60 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 m/s",
+          "hi": "55 m/s"
+        },
+        {
+          "en": "633/11 m/s",
+          "hi": "633/11 m/s"
+        },
+        {
+          "en": "567/11 m/s",
+          "hi": "567/11 m/s"
+        },
+        {
+          "en": "600/11 m/s",
+          "hi": "600/11 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q264",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower krypton of height 200 m, a stone is projected vertically upward at 30 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "200 m ऊँचे krypton टावर के शीर्ष से एक पत्थर 30 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle krypton starts from rest at t = 0 with acceleration a(t) = 18t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण krypton t = 0 पर विराम से त्वरण a(t) = 18t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "243/4 m/s",
+          "hi": "243/4 m/s"
+        },
+        {
+          "en": "251/4 m/s",
+          "hi": "251/4 m/s"
+        },
+        {
+          "en": "243/2 m/s",
+          "hi": "243/2 m/s"
+        },
+        {
+          "en": "243/8 m/s",
+          "hi": "243/8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q266",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial helium, a vehicle covers the first half of a straight journey at 20 m/s and the second half at 30 m/s. Calculate its average speed.",
+        "hi": "परीक्षण helium में एक वाहन सीधी यात्रा की पहली आधी दूरी 20 m/s से और दूसरी आधी दूरी 30 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "21 m/s",
+          "hi": "21 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q267",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower helium of height 15 m, a stone is projected vertically upward at 10 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "15 m ऊँचे helium टावर के शीर्ष से एक पत्थर 10 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q268",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle helium starts from rest at t = 0 with acceleration a(t) = 6t − 2t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण helium t = 0 पर विराम से त्वरण a(t) = 6t − 2t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "9/2 m/s",
+          "hi": "9/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q269",
+      "difficulty": "Medium",
+      "topic": "Average Speed",
+      "subtopic": "Harmonic Mean Motion",
+      "question": {
+        "en": "In trial lithium, a vehicle covers the first half of a straight journey at 30 m/s and the second half at 50 m/s. Calculate its average speed.",
+        "hi": "परीक्षण lithium में एक वाहन सीधी यात्रा की पहली आधी दूरी 30 m/s से और दूसरी आधी दूरी 50 m/s से तय करता है। इसकी औसत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "81/2 m/s",
+          "hi": "81/2 m/s"
+        },
+        {
+          "en": "75/2 m/s",
+          "hi": "75/2 m/s"
+        },
+        {
+          "en": "69/2 m/s",
+          "hi": "69/2 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q270",
+      "difficulty": "Hard",
+      "topic": "Motion Under Gravity",
+      "subtopic": "Vertical Projection from Tower",
+      "question": {
+        "en": "From the top of tower lithium of height 60 m, a stone is projected vertically upward at 20 m/s (g = 10 m/s²). After how many seconds does it strike the ground?",
+        "hi": "60 m ऊँचे lithium टावर के शीर्ष से एक पत्थर 20 m/s की चाल से ऊर्ध्वाधर ऊपर फेंका जाता है (g = 10 m/s²)। यह कितने सेकंड बाद जमीन से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q271",
+      "difficulty": "Pro Max",
+      "topic": "Variable Acceleration",
+      "subtopic": "Integration of a(t)",
+      "question": {
+        "en": "[Pro Max] Particle lithium starts from rest at t = 0 with acceleration a(t) = 12t − 4t² m/s². What is the maximum velocity attained by it?",
+        "hi": "[Pro Max] कण lithium t = 0 पर विराम से त्वरण a(t) = 12t − 4t² m/s² के साथ चलना प्रारंभ करता है। इसके द्वारा प्राप्त अधिकतम वेग क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q272",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station alpha, two trains of lengths 100 m and 120 m move in opposite directions at 15 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन alpha पर समानांतर पटरियों पर 100 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "64/5 s",
+          "hi": "64/5 s"
+        },
+        {
+          "en": "34/5 s",
+          "hi": "34/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q273",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station beta, two trains of lengths 120 m and 120 m move in opposite directions at 20 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन beta पर समानांतर पटरियों पर 120 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q274",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station gamma, two trains of lengths 140 m and 120 m move in opposite directions at 25 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन gamma पर समानांतर पटरियों पर 140 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66/7 s",
+          "hi": "66/7 s"
+        },
+        {
+          "en": "80/7 s",
+          "hi": "80/7 s"
+        },
+        {
+          "en": "52/7 s",
+          "hi": "52/7 s"
+        },
+        {
+          "en": "38/7 s",
+          "hi": "38/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q275",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station delta, two trains of lengths 160 m and 120 m move in opposite directions at 30 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन delta पर समानांतर पटरियों पर 160 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q276",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station epsilon, two trains of lengths 180 m and 120 m move in opposite directions at 15 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन epsilon पर समानांतर पटरियों पर 180 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q277",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station zeta, two trains of lengths 100 m and 140 m move in opposite directions at 20 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन zeta पर समानांतर पटरियों पर 100 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/7 s",
+          "hi": "62/7 s"
+        },
+        {
+          "en": "76/7 s",
+          "hi": "76/7 s"
+        },
+        {
+          "en": "48/7 s",
+          "hi": "48/7 s"
+        },
+        {
+          "en": "34/7 s",
+          "hi": "34/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q278",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station eta, two trains of lengths 120 m and 140 m move in opposite directions at 25 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन eta पर समानांतर पटरियों पर 120 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/2 s",
+          "hi": "17/2 s"
+        },
+        {
+          "en": "21/2 s",
+          "hi": "21/2 s"
+        },
+        {
+          "en": "13/2 s",
+          "hi": "13/2 s"
+        },
+        {
+          "en": "9/2 s",
+          "hi": "9/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q279",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station theta, two trains of lengths 140 m and 140 m move in opposite directions at 30 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन theta पर समानांतर पटरियों पर 140 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74/9 s",
+          "hi": "74/9 s"
+        },
+        {
+          "en": "92/9 s",
+          "hi": "92/9 s"
+        },
+        {
+          "en": "56/9 s",
+          "hi": "56/9 s"
+        },
+        {
+          "en": "38/9 s",
+          "hi": "38/9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q280",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station iota, two trains of lengths 160 m and 140 m move in opposite directions at 15 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन iota पर समानांतर पटरियों पर 160 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74/7 s",
+          "hi": "74/7 s"
+        },
+        {
+          "en": "88/7 s",
+          "hi": "88/7 s"
+        },
+        {
+          "en": "46/7 s",
+          "hi": "46/7 s"
+        },
+        {
+          "en": "60/7 s",
+          "hi": "60/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q281",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station kappa, two trains of lengths 180 m and 140 m move in opposite directions at 20 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन kappa पर समानांतर पटरियों पर 180 m और 140 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q282",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station lambda, two trains of lengths 100 m and 160 m move in opposite directions at 25 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन lambda पर समानांतर पटरियों पर 100 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70/9 s",
+          "hi": "70/9 s"
+        },
+        {
+          "en": "88/9 s",
+          "hi": "88/9 s"
+        },
+        {
+          "en": "34/9 s",
+          "hi": "34/9 s"
+        },
+        {
+          "en": "52/9 s",
+          "hi": "52/9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q283",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station mu, two trains of lengths 120 m and 160 m move in opposite directions at 30 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन mu पर समानांतर पटरियों पर 120 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38/5 s",
+          "hi": "38/5 s"
+        },
+        {
+          "en": "28/5 s",
+          "hi": "28/5 s"
+        },
+        {
+          "en": "48/5 s",
+          "hi": "48/5 s"
+        },
+        {
+          "en": "18/5 s",
+          "hi": "18/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q284",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station nu, two trains of lengths 140 m and 160 m move in opposite directions at 15 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन nu पर समानांतर पटरियों पर 140 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/2 s",
+          "hi": "15/2 s"
+        },
+        {
+          "en": "19/2 s",
+          "hi": "19/2 s"
+        },
+        {
+          "en": "23/2 s",
+          "hi": "23/2 s"
+        },
+        {
+          "en": "11/2 s",
+          "hi": "11/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q285",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station xi, two trains of lengths 160 m and 160 m move in opposite directions at 20 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन xi पर समानांतर पटरियों पर 160 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82/9 s",
+          "hi": "82/9 s"
+        },
+        {
+          "en": "100/9 s",
+          "hi": "100/9 s"
+        },
+        {
+          "en": "46/9 s",
+          "hi": "46/9 s"
+        },
+        {
+          "en": "64/9 s",
+          "hi": "64/9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q286",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station omicron, two trains of lengths 180 m and 160 m move in opposite directions at 25 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन omicron पर समानांतर पटरियों पर 180 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34/5 s",
+          "hi": "34/5 s"
+        },
+        {
+          "en": "44/5 s",
+          "hi": "44/5 s"
+        },
+        {
+          "en": "54/5 s",
+          "hi": "54/5 s"
+        },
+        {
+          "en": "24/5 s",
+          "hi": "24/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q287",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station rho, two trains of lengths 100 m and 180 m move in opposite directions at 30 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन rho पर समानांतर पटरियों पर 100 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56/11 s",
+          "hi": "56/11 s"
+        },
+        {
+          "en": "78/11 s",
+          "hi": "78/11 s"
+        },
+        {
+          "en": "100/11 s",
+          "hi": "100/11 s"
+        },
+        {
+          "en": "34/11 s",
+          "hi": "34/11 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q288",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station sigma, two trains of lengths 120 m and 180 m move in opposite directions at 15 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन sigma पर समानांतर पटरियों पर 120 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q289",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station tau, two trains of lengths 140 m and 180 m move in opposite directions at 20 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन tau पर समानांतर पटरियों पर 140 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38/3 s",
+          "hi": "38/3 s"
+        },
+        {
+          "en": "44/3 s",
+          "hi": "44/3 s"
+        },
+        {
+          "en": "26/3 s",
+          "hi": "26/3 s"
+        },
+        {
+          "en": "32/3 s",
+          "hi": "32/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q290",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station upsilon, two trains of lengths 160 m and 180 m move in opposite directions at 25 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन upsilon पर समानांतर पटरियों पर 160 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82/7 s",
+          "hi": "82/7 s"
+        },
+        {
+          "en": "68/7 s",
+          "hi": "68/7 s"
+        },
+        {
+          "en": "96/7 s",
+          "hi": "96/7 s"
+        },
+        {
+          "en": "54/7 s",
+          "hi": "54/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q291",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station phi, two trains of lengths 180 m and 180 m move in opposite directions at 30 m/s and 10 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन phi पर समानांतर पटरियों पर 180 m और 180 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 10 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "13 s",
+          "hi": "13 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q292",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station chi, two trains of lengths 100 m and 200 m move in opposite directions at 15 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन chi पर समानांतर पटरियों पर 100 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q293",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station psi, two trains of lengths 120 m and 200 m move in opposite directions at 20 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन psi पर समानांतर पटरियों पर 120 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78/7 s",
+          "hi": "78/7 s"
+        },
+        {
+          "en": "64/7 s",
+          "hi": "64/7 s"
+        },
+        {
+          "en": "92/7 s",
+          "hi": "92/7 s"
+        },
+        {
+          "en": "50/7 s",
+          "hi": "50/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q294",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station omega, two trains of lengths 140 m and 200 m move in opposite directions at 25 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन omega पर समानांतर पटरियों पर 140 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/2 s",
+          "hi": "17/2 s"
+        },
+        {
+          "en": "21/2 s",
+          "hi": "21/2 s"
+        },
+        {
+          "en": "25/2 s",
+          "hi": "25/2 s"
+        },
+        {
+          "en": "13/2 s",
+          "hi": "13/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q295",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station auric, two trains of lengths 160 m and 200 m move in opposite directions at 30 m/s and 15 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन auric पर समानांतर पटरियों पर 160 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 15 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q296",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station ferric, two trains of lengths 180 m and 200 m move in opposite directions at 15 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन ferric पर समानांतर पटरियों पर 180 m और 200 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "76/7 s",
+          "hi": "76/7 s"
+        },
+        {
+          "en": "90/7 s",
+          "hi": "90/7 s"
+        },
+        {
+          "en": "104/7 s",
+          "hi": "104/7 s"
+        },
+        {
+          "en": "62/7 s",
+          "hi": "62/7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q297",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station cupric, two trains of lengths 100 m and 120 m move in opposite directions at 20 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन cupric पर समानांतर पटरियों पर 100 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 20 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/2 s",
+          "hi": "15/2 s"
+        },
+        {
+          "en": "19/2 s",
+          "hi": "19/2 s"
+        },
+        {
+          "en": "7/2 s",
+          "hi": "7/2 s"
+        },
+        {
+          "en": "11/2 s",
+          "hi": "11/2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q298",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station zinc, two trains of lengths 120 m and 120 m move in opposite directions at 25 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन zinc पर समानांतर पटरियों पर 120 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 25 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22/3 s",
+          "hi": "22/3 s"
+        },
+        {
+          "en": "28/3 s",
+          "hi": "28/3 s"
+        },
+        {
+          "en": "10/3 s",
+          "hi": "10/3 s"
+        },
+        {
+          "en": "16/3 s",
+          "hi": "16/3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q299",
+      "difficulty": "Medium",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station quartz, two trains of lengths 140 m and 120 m move in opposite directions at 30 m/s and 20 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन quartz पर समानांतर पटरियों पर 140 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 30 m/s और 20 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 s",
+          "hi": "36/5 s"
+        },
+        {
+          "en": "46/5 s",
+          "hi": "46/5 s"
+        },
+        {
+          "en": "16/5 s",
+          "hi": "16/5 s"
+        },
+        {
+          "en": "26/5 s",
+          "hi": "26/5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-motion-straight-line_Q300",
+      "difficulty": "Easy",
+      "topic": "Relative Motion",
+      "subtopic": "Crossing Trains",
+      "question": {
+        "en": "On parallel tracks at station silicon, two trains of lengths 160 m and 120 m move in opposite directions at 15 m/s and 25 m/s. Find the time taken to completely cross each other.",
+        "hi": "स्टेशन silicon पर समानांतर पटरियों पर 160 m और 120 m लंबी दो ट्रेनें विपरीत दिशाओं में 15 m/s और 25 m/s से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-motion-straight-line_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v_avg = 2v₁v₂/(v₁ + v₂) = 2(20)(40)/(20+40) = 80/3 m/s.",
+        "hi": "औसत चाल v_avg = 2v₁v₂/(v₁ + v₂) = 80/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Total time t = (d/2)/v₁ + (d/2)/v₂.",
+          "v_avg = d/t = 80/3 m/s."
+        ],
+        "hi": [
+          "कुल समय t = (d/2)/v₁ + (d/2)/v₂।",
+          "v_avg = d/t = 80/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "s_n = u + (a/2)(2n − 1) = 4 + (2/2)(5) = 9 m.",
+        "hi": "s_n = u + (a/2)(2n − 1) = 4 + (2/2)(5) = 9 m।"
+      },
+      "steps": {
+        "en": [
+          "Use s_n = u + (a/2)(2n − 1).",
+          "Substitute u=4, a=2, n=3 to get 9 m."
+        ],
+        "hi": [
+          "s_n = u + (a/2)(2n − 1) का उपयोग करें।",
+          "मान रखने पर 9 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 180 + 120 = 300 m; relative speed = 20 + 25 = 45 m/s. Time = 20/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 45 m/s। अतः समय = 20/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 120 = 300 m; relative speed = 20 + 25 = 45 m/s. Time = 20/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 45 m/s। अतः समय = 20/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 140 + 140 = 280 m; relative speed = 15 + 10 = 25 m/s. Time = 56/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 25 m/s। अतः समय = 56/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 140 = 280 m; relative speed = 15 + 10 = 25 m/s. Time = 56/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 25 m/s। अतः समय = 56/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 100 + 140 = 240 m; relative speed = 25 + 25 = 50 m/s. Time = 24/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 50 m/s। अतः समय = 24/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 140 = 240 m; relative speed = 25 + 25 = 50 m/s. Time = 24/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 50 m/s। अतः समय = 24/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 160 + 140 = 300 m; relative speed = 20 + 10 = 30 m/s. Time = 10 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 140 = 300 m; relative speed = 20 + 10 = 30 m/s. Time = 10 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 120 + 140 = 260 m; relative speed = 30 + 25 = 55 m/s. Time = 52/11 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 55 m/s। अतः समय = 52/11 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 140 = 260 m; relative speed = 30 + 25 = 55 m/s. Time = 52/11 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 55 m/s। अतः समय = 52/11 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 180 + 140 = 320 m; relative speed = 25 + 10 = 35 m/s. Time = 64/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 35 m/s। अतः समय = 64/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 140 = 320 m; relative speed = 25 + 10 = 35 m/s. Time = 64/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 35 m/s। अतः समय = 64/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The slope dv/dt of a straight line is constant; negative slope means constant negative acceleration even as v passes through zero.",
+        "hi": "सीधी रेखा की ढाल dv/dt नियत होती है; ऋणात्मक ढाल का अर्थ नियत ऋणात्मक त्वरण है।"
+      },
+      "steps": {
+        "en": [
+          "The slope dv/dt of a straight line is constant; negative slope means constant negative acceleration even as v passes through zero."
+        ],
+        "hi": [
+          "सीधी रेखा की ढाल dv/dt नियत होती है; ऋणात्मक ढाल का अर्थ नियत ऋणात्मक त्वरण है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance equals |displacement| if and only if motion is unidirectional along a straight line.",
+        "hi": "दूरी = |विस्थापन| तभी होता है जब गति एक ही दिशा में सरल रेखीय हो।"
+      },
+      "steps": {
+        "en": [
+          "Distance equals |displacement| if and only if motion is unidirectional along a straight line."
+        ],
+        "hi": [
+          "दूरी = |विस्थापन| तभी होता है जब गति एक ही दिशा में सरल रेखीय हो।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At the apex v = 0 instantaneously, while gravity continues to act with constant downward acceleration g.",
+        "hi": "उच्चतम बिंदु पर क्षणिक वेग v = 0 होता है, परंतु गुरुत्वीय त्वरण नीचे की ओर g बना रहता है।"
+      },
+      "steps": {
+        "en": [
+          "At the apex v = 0 instantaneously, while gravity continues to act with constant downward acceleration g."
+        ],
+        "hi": [
+          "उच्चतम बिंदु पर क्षणिक वेग v = 0 होता है, परंतु गुरुत्वीय त्वरण नीचे की ओर g बना रहता है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since a = dv/dt, integrating ∫a dt from t₁ to t₂ yields v₂ − v₁.",
+        "hi": "a = dv/dt से ∫a dt = v₂ − v₁ (वेग में परिवर्तन)।"
+      },
+      "steps": {
+        "en": [
+          "Since a = dv/dt, integrating ∫a dt from t₁ to t₂ yields v₂ − v₁."
+        ],
+        "hi": [
+          "a = dv/dt से ∫a dt = v₂ − v₁ (वेग में परिवर्तन)।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v = dx/dt ∝ t^(1/2), and a = dv/dt ∝ t^(−1/2).",
+        "hi": "v = dx/dt ∝ t^(1/2) तथा a = dv/dt ∝ t^(−1/2)।"
+      },
+      "steps": {
+        "en": [
+          "v = dx/dt ∝ t^(1/2), and a = dv/dt ∝ t^(−1/2)."
+        ],
+        "hi": [
+          "v = dx/dt ∝ t^(1/2) तथा a = dv/dt ∝ t^(−1/2)।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q014": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Galileo's law of odd numbers: s_n = u + a(n − ½) = ½a(2n − 1) gives 1 : 3 : 5.",
+        "hi": "गैलीलियो के विषम अंक नियम s_n = ½a(2n − 1) से अनुपात 1 : 3 : 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Galileo's law of odd numbers: s_n = u + a(n − ½) = ½a(2n − 1) gives 1 : 3 : 5."
+        ],
+        "hi": [
+          "गैलीलियो के विषम अंक नियम s_n = ½a(2n − 1) से अनुपात 1 : 3 : 5 होता है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Stopping distance d = u²/(2a) ∝ u². Doubling u increases d by 2² = 4 times.",
+        "hi": "रुकने की दूरी d = u²/(2a) ∝ u²। u दोगुना करने पर d चार गुना हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Stopping distance d = u²/(2a) ∝ u². Doubling u increases d by 2² = 4 times."
+        ],
+        "hi": [
+          "रुकने की दूरी d = u²/(2a) ∝ u²। u दोगुना करने पर d चार गुना हो जाती है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By chain rule, a = dv/dt = (dv/dx)(dx/dt) = v(dv/dx).",
+        "hi": "शृंखला नियम से a = v(dv/dx) तात्क्षणिक त्वरण देता है।"
+      },
+      "steps": {
+        "en": [
+          "By chain rule, a = dv/dt = (dv/dx)(dx/dt) = v(dv/dx)."
+        ],
+        "hi": [
+          "शृंखला नियम से a = v(dv/dx) तात्क्षणिक त्वरण देता है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 6t + 3. At t = 1 s, v = 3(1) − 6(1) + 3 = 0 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 6t + 3। t = 1 s पर v = 0 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 6t + 3. At t = 1 s, v = 3(1) − 6(1) + 3 = 0 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 6t + 3। t = 1 s पर v = 0 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 6. At t = 1 s, a = 6(1) − 6 = 0 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 6। t = 1 s पर a = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 6. At t = 1 s, a = 6(1) − 6 = 0 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 6। t = 1 s पर a = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 3 gives v = 0 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 0 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 3 gives v = 0 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 0 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 8t + 4. At t = 2 s, v = 6(4) − 8(2) + 4 = 12 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 8t + 4। t = 2 s पर v = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 8t + 4. At t = 2 s, v = 6(4) − 8(2) + 4 = 12 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 8t + 4। t = 2 s पर v = 12 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 8. At t = 2 s, a = 12(2) − 8 = 16 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 8। t = 2 s पर a = 16 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 8. At t = 2 s, a = 12(2) − 8 = 16 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 8। t = 2 s पर a = 16 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 4 gives v = -20 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -20 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 4 gives v = -20 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -20 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 10t + 5. At t = 3 s, v = 9(9) − 10(3) + 5 = 56 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 10t + 5। t = 3 s पर v = 56 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 10t + 5. At t = 3 s, v = 9(9) − 10(3) + 5 = 56 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 10t + 5। t = 3 s पर v = 56 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 10. At t = 3 s, a = 18(3) − 10 = 44 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 10। t = 3 s पर a = 44 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 10. At t = 3 s, a = 18(3) − 10 = 44 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 10। t = 3 s पर a = 44 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 5 gives v = -76 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -76 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 5 gives v = -76 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -76 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 4t + 6. At t = 1 s, v = 3(1) − 4(1) + 6 = 5 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 4t + 6। t = 1 s पर v = 5 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 4t + 6. At t = 1 s, v = 3(1) − 4(1) + 6 = 5 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 4t + 6। t = 1 s पर v = 5 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 4. At t = 1 s, a = 6(1) − 4 = 2 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 4। t = 1 s पर a = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 4. At t = 1 s, a = 6(1) − 4 = 2 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 4। t = 1 s पर a = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 6 gives v = 3 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 6 gives v = 3 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 6t + 7. At t = 2 s, v = 6(4) − 6(2) + 7 = 19 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 6t + 7। t = 2 s पर v = 19 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 6t + 7. At t = 2 s, v = 6(4) − 6(2) + 7 = 19 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 6t + 7। t = 2 s पर v = 19 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 6. At t = 2 s, a = 12(2) − 6 = 18 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 6। t = 2 s पर a = 18 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 6. At t = 2 s, a = 12(2) − 6 = 18 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 6। t = 2 s पर a = 18 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 7 gives v = -17 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -17 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 7 gives v = -17 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -17 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 8t + 3. At t = 3 s, v = 9(9) − 8(3) + 3 = 60 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 8t + 3। t = 3 s पर v = 60 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 8t + 3. At t = 3 s, v = 9(9) − 8(3) + 3 = 60 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 8t + 3। t = 3 s पर v = 60 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 8. At t = 3 s, a = 18(3) − 8 = 46 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 8। t = 3 s पर a = 46 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 8. At t = 3 s, a = 18(3) − 8 = 46 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 8। t = 3 s पर a = 46 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 3 gives v = -78 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -78 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 3 gives v = -78 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -78 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 10t + 4. At t = 1 s, v = 3(1) − 10(1) + 4 = -3 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 10t + 4। t = 1 s पर v = -3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 10t + 4. At t = 1 s, v = 3(1) − 10(1) + 4 = -3 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 10t + 4। t = 1 s पर v = -3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 10. At t = 1 s, a = 6(1) − 10 = -4 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 10। t = 1 s पर a = -4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 10. At t = 1 s, a = 6(1) − 10 = -4 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 10। t = 1 s पर a = -4 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 4 gives v = 1 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 1 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 4 gives v = 1 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 1 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 4t + 5. At t = 2 s, v = 6(4) − 4(2) + 5 = 21 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 4t + 5। t = 2 s पर v = 21 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 4t + 5. At t = 2 s, v = 6(4) − 4(2) + 5 = 21 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 4t + 5। t = 2 s पर v = 21 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 4. At t = 2 s, a = 12(2) − 4 = 20 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 4। t = 2 s पर a = 20 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 4. At t = 2 s, a = 12(2) − 4 = 20 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 4। t = 2 s पर a = 20 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 5 gives v = -19 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -19 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 5 gives v = -19 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -19 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 6t + 6. At t = 3 s, v = 9(9) − 6(3) + 6 = 69 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 6t + 6। t = 3 s पर v = 69 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 6t + 6. At t = 3 s, v = 9(9) − 6(3) + 6 = 69 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 6t + 6। t = 3 s पर v = 69 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 6. At t = 3 s, a = 18(3) − 6 = 48 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 6। t = 3 s पर a = 48 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 6. At t = 3 s, a = 18(3) − 6 = 48 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 6। t = 3 s पर a = 48 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 6 gives v = -75 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -75 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 6 gives v = -75 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -75 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 8t + 7. At t = 1 s, v = 3(1) − 8(1) + 7 = 2 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 8t + 7। t = 1 s पर v = 2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 8t + 7. At t = 1 s, v = 3(1) − 8(1) + 7 = 2 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 8t + 7। t = 1 s पर v = 2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 8. At t = 1 s, a = 6(1) − 8 = -2 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 8। t = 1 s पर a = -2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 8. At t = 1 s, a = 6(1) − 8 = -2 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 8। t = 1 s पर a = -2 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 7 gives v = 4 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 7 gives v = 4 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 10t + 3. At t = 2 s, v = 6(4) − 10(2) + 3 = 7 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 10t + 3। t = 2 s पर v = 7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 10t + 3. At t = 2 s, v = 6(4) − 10(2) + 3 = 7 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 10t + 3। t = 2 s पर v = 7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 10. At t = 2 s, a = 12(2) − 10 = 14 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 10। t = 2 s पर a = 14 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 10. At t = 2 s, a = 12(2) − 10 = 14 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 10। t = 2 s पर a = 14 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 3 gives v = -21 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -21 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 3 gives v = -21 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -21 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 4t + 4. At t = 3 s, v = 9(9) − 4(3) + 4 = 73 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 4t + 4। t = 3 s पर v = 73 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 4t + 4. At t = 3 s, v = 9(9) − 4(3) + 4 = 73 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 4t + 4। t = 3 s पर v = 73 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 4. At t = 3 s, a = 18(3) − 4 = 50 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 4। t = 3 s पर a = 50 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 4. At t = 3 s, a = 18(3) − 4 = 50 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 4। t = 3 s पर a = 50 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 4 gives v = -77 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -77 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 4 gives v = -77 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -77 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 6t + 5. At t = 1 s, v = 3(1) − 6(1) + 5 = 2 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 6t + 5। t = 1 s पर v = 2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 6t + 5. At t = 1 s, v = 3(1) − 6(1) + 5 = 2 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 6t + 5। t = 1 s पर v = 2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 6. At t = 1 s, a = 6(1) − 6 = 0 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 6। t = 1 s पर a = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 6. At t = 1 s, a = 6(1) − 6 = 0 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 6। t = 1 s पर a = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 5 gives v = 2 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 5 gives v = 2 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 8t + 6. At t = 2 s, v = 6(4) − 8(2) + 6 = 14 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 8t + 6। t = 2 s पर v = 14 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 8t + 6. At t = 2 s, v = 6(4) − 8(2) + 6 = 14 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 8t + 6। t = 2 s पर v = 14 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 8. At t = 2 s, a = 12(2) − 8 = 16 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 8। t = 2 s पर a = 16 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 8. At t = 2 s, a = 12(2) − 8 = 16 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 8। t = 2 s पर a = 16 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 6 gives v = -18 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 6 gives v = -18 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 10t + 7. At t = 3 s, v = 9(9) − 10(3) + 7 = 58 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 10t + 7। t = 3 s पर v = 58 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 10t + 7. At t = 3 s, v = 9(9) − 10(3) + 7 = 58 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 10t + 7। t = 3 s पर v = 58 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 10. At t = 3 s, a = 18(3) − 10 = 44 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 10। t = 3 s पर a = 44 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 10. At t = 3 s, a = 18(3) − 10 = 44 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 10। t = 3 s पर a = 44 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 7 gives v = -74 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -74 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 7 gives v = -74 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -74 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 4t + 3. At t = 1 s, v = 3(1) − 4(1) + 3 = 2 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 4t + 3। t = 1 s पर v = 2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 4t + 3. At t = 1 s, v = 3(1) − 4(1) + 3 = 2 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 4t + 3। t = 1 s पर v = 2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 4. At t = 1 s, a = 6(1) − 4 = 2 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 4। t = 1 s पर a = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 4. At t = 1 s, a = 6(1) − 4 = 2 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 4। t = 1 s पर a = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 3 gives v = 0 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 0 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 3 gives v = 0 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 0 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 6t + 4. At t = 2 s, v = 6(4) − 6(2) + 4 = 16 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 6t + 4। t = 2 s पर v = 16 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 6t + 4. At t = 2 s, v = 6(4) − 6(2) + 4 = 16 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 6t + 4। t = 2 s पर v = 16 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 6. At t = 2 s, a = 12(2) − 6 = 18 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 6। t = 2 s पर a = 18 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 6. At t = 2 s, a = 12(2) − 6 = 18 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 6। t = 2 s पर a = 18 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 4 gives v = -20 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -20 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 4 gives v = -20 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -20 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "v(t) = dx/dt = 9t² − 8t + 5. At t = 3 s, v = 9(9) − 8(3) + 5 = 62 m/s.",
+        "hi": "v(t) = dx/dt = 9t² − 8t + 5। t = 3 s पर v = 62 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 9t² − 8t + 5. At t = 3 s, v = 9(9) − 8(3) + 5 = 62 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 9t² − 8t + 5। t = 3 s पर v = 62 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 18t − 8. At t = 3 s, a = 18(3) − 8 = 46 m/s².",
+        "hi": "a(t) = d²x/dt² = 18t − 8। t = 3 s पर a = 46 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 18t − 8. At t = 3 s, a = 18(3) − 8 = 46 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 18t − 8। t = 3 s पर a = 46 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 5 gives v = -76 m/s.",
+        "hi": "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -76 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 18t − 54 = 0 at t = 3 s. Substituting into v(t) = 9t² − 54t + 5 gives v = -76 m/s."
+        ],
+        "hi": [
+          "a(t) = 18t − 54 = 0 ⇒ t = 3 s। v(t) में रखने पर v = -76 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v(t) = dx/dt = 3t² − 10t + 6. At t = 1 s, v = 3(1) − 10(1) + 6 = -1 m/s.",
+        "hi": "v(t) = dx/dt = 3t² − 10t + 6। t = 1 s पर v = -1 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 3t² − 10t + 6. At t = 1 s, v = 3(1) − 10(1) + 6 = -1 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 3t² − 10t + 6। t = 1 s पर v = -1 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 6t − 10. At t = 1 s, a = 6(1) − 10 = -4 m/s².",
+        "hi": "a(t) = d²x/dt² = 6t − 10। t = 1 s पर a = -4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 6t − 10. At t = 1 s, a = 6(1) − 10 = -4 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 6t − 10। t = 1 s पर a = -4 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 6 gives v = 3 m/s.",
+        "hi": "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 6t − 6 = 0 at t = 1 s. Substituting into v(t) = 3t² − 6t + 6 gives v = 3 m/s."
+        ],
+        "hi": [
+          "a(t) = 6t − 6 = 0 ⇒ t = 1 s। v(t) में रखने पर v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = dx/dt = 6t² − 4t + 7. At t = 2 s, v = 6(4) − 4(2) + 7 = 23 m/s.",
+        "hi": "v(t) = dx/dt = 6t² − 4t + 7। t = 2 s पर v = 23 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v(t) = dx/dt = 6t² − 4t + 7. At t = 2 s, v = 6(4) − 4(2) + 7 = 23 m/s."
+        ],
+        "hi": [
+          "v(t) = dx/dt = 6t² − 4t + 7। t = 2 s पर v = 23 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a(t) = d²x/dt² = 12t − 4. At t = 2 s, a = 12(2) − 4 = 20 m/s².",
+        "hi": "a(t) = d²x/dt² = 12t − 4। t = 2 s पर a = 20 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = d²x/dt² = 12t − 4. At t = 2 s, a = 12(2) − 4 = 20 m/s²."
+        ],
+        "hi": [
+          "a(t) = d²x/dt² = 12t − 4। t = 2 s पर a = 20 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Squaring gives v² = 9 + 6x. Differentiating with respect to x: 2v(dv/dx) = 6 ⇒ a = v(dv/dx) = 6/2 = 3 m/s².",
+        "hi": "वर्ग करने पर v² = 9 + 6x। अवकलन करने पर a = v(dv/dx) = 6/2 = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "v² = 9 + 6x ⇒ 2v(dv/dx) = 6.",
+          "a = v(dv/dx) = 3 m/s² (independent of x)."
+        ],
+        "hi": [
+          "v² = 9 + 6x से 2v(dv/dx) = 6।",
+          "a = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "If the interval is τ, the 1st drop fell for 2τ (distance 16 m), so the 2nd drop fell for τ, covering 16/4 = 4 m. Height = 16 − 4 = 12 m.",
+        "hi": "समय अंतराल τ मानें तो पहली बूँद 2τ में 16 m गिरी, अतः दूसरी बूँद τ में 16/4 m गिरी। भूमि से ऊँचाई = 12 m।"
+      },
+      "steps": {
+        "en": [
+          "Distance fallen ∝ t², so y₂/y₁ = (τ/2τ)² = 1/4.",
+          "Height above ground = 16 − 16/4 = 12 m."
+        ],
+        "hi": [
+          "तय दूरी ∝ t², अतः y₂ = 16/4 m।",
+          "भूमि से ऊँचाई = 12 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 100 + 160 = 260 m; relative speed = 30 + 10 = 40 m/s. Time = 13/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 40 m/s। अतः समय = 13/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 160 = 260 m; relative speed = 30 + 10 = 40 m/s. Time = 13/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 40 m/s। अतः समय = 13/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 12(4) + ½(2)(4)² = 64 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 12(4) + ½(2)(4)² = 64 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 120 + 160 = 280 m; relative speed = 15 + 15 = 30 m/s. Time = 28/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 30 m/s। अतः समय = 28/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 160 = 280 m; relative speed = 15 + 15 = 30 m/s. Time = 28/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 30 m/s। अतः समय = 28/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 4(5) + ½(6)(5)² = 95 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 95 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 4(5) + ½(6)(5)² = 95 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 95 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 140 + 160 = 300 m; relative speed = 20 + 15 = 35 m/s. Time = 60/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 35 m/s। अतः समय = 60/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 160 = 300 m; relative speed = 20 + 15 = 35 m/s. Time = 60/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 35 m/s। अतः समय = 60/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 7 gives v = -17 m/s.",
+        "hi": "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -17 m/s।"
+      },
+      "steps": {
+        "en": [
+          "a(t) = 12t − 24 = 0 at t = 2 s. Substituting into v(t) = 6t² − 24t + 7 gives v = -17 m/s."
+        ],
+        "hi": [
+          "a(t) = 12t − 24 = 0 ⇒ t = 2 s। v(t) में रखने पर v = -17 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 160 + 160 = 320 m; relative speed = 25 + 15 = 40 m/s. Time = 8 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 40 m/s। अतः समय = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 160 = 320 m; relative speed = 25 + 15 = 40 m/s. Time = 8 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 40 m/s। अतः समय = 8 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 180 + 160 = 340 m; relative speed = 30 + 15 = 45 m/s. Time = 68/9 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 45 m/s। अतः समय = 68/9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 160 = 340 m; relative speed = 30 + 15 = 45 m/s. Time = 68/9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 45 m/s। अतः समय = 68/9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s.",
+        "hi": "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s."
+        ],
+        "hi": [
+          "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 100 + 180 = 280 m; relative speed = 15 + 20 = 35 m/s. Time = 8 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 35 m/s। अतः समय = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 180 = 280 m; relative speed = 15 + 20 = 35 m/s. Time = 8 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 35 m/s। अतः समय = 8 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 120 + 180 = 300 m; relative speed = 20 + 20 = 40 m/s. Time = 15/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 40 m/s। अतः समय = 15/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 180 = 300 m; relative speed = 20 + 20 = 40 m/s. Time = 15/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 40 m/s। अतः समय = 15/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 140 + 180 = 320 m; relative speed = 25 + 20 = 45 m/s. Time = 64/9 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 45 m/s। अतः समय = 64/9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 180 = 320 m; relative speed = 25 + 20 = 45 m/s. Time = 64/9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 45 m/s। अतः समय = 64/9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 160 + 180 = 340 m; relative speed = 30 + 20 = 50 m/s. Time = 34/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 50 m/s। अतः समय = 34/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 180 = 340 m; relative speed = 30 + 20 = 50 m/s. Time = 34/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 50 m/s। अतः समय = 34/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 180 + 180 = 360 m; relative speed = 15 + 25 = 40 m/s. Time = 9 s.",
+        "hi": "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 40 m/s। अतः समय = 9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 180 = 360 m; relative speed = 15 + 25 = 40 m/s. Time = 9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 40 m/s। अतः समय = 9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 100 + 200 = 300 m; relative speed = 20 + 25 = 45 m/s. Time = 20/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 45 m/s। अतः समय = 20/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 200 = 300 m; relative speed = 20 + 25 = 45 m/s. Time = 20/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 45 m/s। अतः समय = 20/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s.",
+        "hi": "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s."
+        ],
+        "hi": [
+          "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 120 + 200 = 320 m; relative speed = 25 + 25 = 50 m/s. Time = 32/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 50 m/s। अतः समय = 32/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 200 = 320 m; relative speed = 25 + 25 = 50 m/s. Time = 32/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 50 m/s। अतः समय = 32/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 140 + 200 = 340 m; relative speed = 30 + 25 = 55 m/s. Time = 68/11 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 55 m/s। अतः समय = 68/11 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 200 = 340 m; relative speed = 30 + 25 = 55 m/s. Time = 68/11 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 55 m/s। अतः समय = 68/11 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 160 + 200 = 360 m; relative speed = 15 + 10 = 25 m/s. Time = 72/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 25 m/s। अतः समय = 72/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 200 = 360 m; relative speed = 15 + 10 = 25 m/s. Time = 72/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 25 m/s। अतः समय = 72/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 180 + 200 = 380 m; relative speed = 20 + 10 = 30 m/s. Time = 38/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 380 m और सापेक्ष चाल = 30 m/s। अतः समय = 38/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 200 = 380 m; relative speed = 20 + 10 = 30 m/s. Time = 38/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 380 m और सापेक्ष चाल = 30 m/s। अतः समय = 38/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 4(3) + ½(2)(3)² = 21 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 21 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 4(3) + ½(2)(3)² = 21 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 21 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 6(4) + ½(3)(4)² = 48 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 6(4) + ½(3)(4)² = 48 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 8(5) + ½(4)(5)² = 90 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 90 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 8(5) + ½(4)(5)² = 90 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 90 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 10(3) + ½(10)(3)² = 75 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 75 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 10(3) + ½(10)(3)² = 75 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 75 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s.",
+        "hi": "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s."
+        ],
+        "hi": [
+          "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s.",
+        "hi": "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s."
+        ],
+        "hi": [
+          "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s.",
+        "hi": "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s."
+        ],
+        "hi": [
+          "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s.",
+        "hi": "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s."
+        ],
+        "hi": [
+          "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In B's frame, initial relative velocity is v_rel = 20 − 10 = 10 m/s and relative retardation is 2 m/s². Stopping distance = v_rel²/(2a) = 25 m.",
+        "hi": "B के फ्रेम में आपेक्षिक वेग 10 m/s तथा मंदन 2 m/s² है। न्यूनतम दूरी = v_rel²/(2a) = 25 m।"
+      },
+      "steps": {
+        "en": [
+          "Relative initial speed = 10 m/s.",
+          "d_min = (10)² / (2×2) = 25 m."
+        ],
+        "hi": [
+          "आपेक्षिक वेग = 10 m/s।",
+          "न्यूनतम दूरी = 25 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dv/v² = −k dt ⇒ 1/v − 1/v₀ = kt. Putting v = v₀/3 gives (3−1)/v₀ = kt ⇒ t = 2 s.",
+        "hi": "dv/v² = −k dt के समाकलन से 1/v − 1/v₀ = kt। v = v₀/3 रखने पर t = 2 s प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Integrate ∫ dv/v² = −∫ k dt.",
+          "Evaluate t = (3−1)/(k v₀) = 2 s."
+        ],
+        "hi": [
+          "∫ dv/v² = −∫ k dt का समाकलन करें।",
+          "t = 2 s प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 6(3) + ½(4)(3)² = 36 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 36 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 6(3) + ½(4)(3)² = 36 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 36 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 8(5) + ½(6)(5)² = 115 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 115 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 8(5) + ½(6)(5)² = 115 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 115 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 8(4) + ½(5)(4)² = 72 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 72 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 8(4) + ½(5)(4)² = 72 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 72 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 10(3) + ½(4)(3)² = 48 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 10(3) + ½(4)(3)² = 48 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 10(5) + ½(2)(5)² = 75 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 75 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 10(5) + ½(2)(5)² = 75 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 75 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 12(3) + ½(6)(3)² = 63 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 63 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 12(3) + ½(6)(3)² = 63 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 63 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 4(4) + ½(4)(4)² = 48 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 4(4) + ½(4)(4)² = 48 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 48 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 6(5) + ½(10)(5)² = 155 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 155 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 6(5) + ½(10)(5)² = 155 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 155 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 8(3) + ½(2)(3)² = 33 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 33 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 8(3) + ½(2)(3)² = 33 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 33 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 10(4) + ½(3)(4)² = 64 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 10(4) + ½(3)(4)² = 64 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 12(5) + ½(4)(5)² = 110 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 110 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 12(5) + ½(4)(5)² = 110 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 110 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 4(3) + ½(10)(3)² = 57 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 57 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 4(3) + ½(10)(3)² = 57 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 57 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 6(4) + ½(2)(4)² = 40 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 40 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 6(4) + ½(2)(4)² = 40 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 40 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s.",
+        "hi": "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s."
+        ],
+        "hi": [
+          "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s.",
+        "hi": "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s."
+        ],
+        "hi": [
+          "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s.",
+        "hi": "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s."
+        ],
+        "hi": [
+          "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s.",
+        "hi": "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s."
+        ],
+        "hi": [
+          "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s.",
+        "hi": "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s."
+        ],
+        "hi": [
+          "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×30/(40+30) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×30/(50+30) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s.",
+        "hi": "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s."
+        ],
+        "hi": [
+          "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×40/(20+40) = 80/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 80/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s.",
+        "hi": "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s."
+        ],
+        "hi": [
+          "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v(t) = 3(t − 1)(t − 3) changes sign at t = 1 s and t = 3 s. Distance = |x(1)−x(0)| + |x(3)−x(1)| + |x(4)−x(3)| = 12 m.",
+        "hi": "v(t) = 3(t − 1)(t − 3), जो t = 1 s और t = 3 s पर चिह्न बदलता है। कुल दूरी = 12 m।"
+      },
+      "steps": {
+        "en": [
+          "Find turning points where v(t) = 0: t = 1 s and t = 3 s.",
+          "Sum |Δx| over [0,1], [1,3], [3,4] to get 12 m."
+        ],
+        "hi": [
+          "v(t) = 0 से मुड़ने के बिंदु t = 1 s, 3 s निकालें।",
+          "तीनों अंतरालों में |Δx| जोड़कर 12 m प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Minimum time occurs with bang-bang control (max acceleration 2, then max retardation 4): t_min = √[2D(1/a₁ + 1/a₂)] = √[2(24)(3/4)] = 6 s.",
+        "hi": "न्यूनतम समय हेतु अधिकतम त्वरण और अधिकतम मंदन आवश्यक है: t_min = √[2D(1/a₁ + 1/a₂)] = 6 s।"
+      },
+      "steps": {
+        "en": [
+          "Use v-t triangle with slopes a₁ and −a₂ and area D.",
+          "t_min = √[2(24)(1/2 + 1/4)] = 6 s."
+        ],
+        "hi": [
+          "v-t त्रिभुज का क्षेत्रफल D और ढाल a₁, −a₂ लें।",
+          "t_min = 6 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 12(4) + ½(5)(4)² = 88 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 88 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 12(4) + ½(5)(4)² = 88 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 88 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 4(5) + ½(2)(5)² = 45 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 45 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 4(5) + ½(2)(5)² = 45 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 45 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×40/(30+40) = 240/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 240/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 6(3) + ½(6)(3)² = 45 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 45 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 6(3) + ½(6)(3)² = 45 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 45 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 8(4) + ½(4)(4)² = 64 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 8(4) + ½(4)(4)² = 64 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 64 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using the second kinematic equation, s = u t + ½ a t² = 10(5) + ½(10)(5)² = 175 m.",
+        "hi": "गति के द्वितीय समीकरण से s = u t + ½ a t² = 175 m।"
+      },
+      "steps": {
+        "en": [
+          "Using the second kinematic equation, s = u t + ½ a t² = 10(5) + ½(10)(5)² = 175 m."
+        ],
+        "hi": [
+          "गति के द्वितीय समीकरण से s = u t + ½ a t² = 175 m।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s.",
+        "hi": "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0. Taking the positive root gives t = 9 s."
+        ],
+        "hi": [
+          "समीकरण −135 = 30t − 5t² ⇒ 5t² − 30t − 135 = 0 का धनात्मक मूल t = 9 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×40/(50+40) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −120 = 10t − 5t² ⇒ 5t² − 10t − 120 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×50/(20+50) = 200/7 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 200/7 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −25 = 20t − 5t² ⇒ 5t² − 20t − 25 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −80 = 30t − 5t² ⇒ 5t² − 30t − 80 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×50/(40+50) = 400/9 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 400/9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s.",
+        "hi": "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0. Taking the positive root gives t = 5 s."
+        ],
+        "hi": [
+          "समीकरण −75 = 10t − 5t² ⇒ 5t² − 10t − 75 = 0 का धनात्मक मूल t = 5 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×70/(50+70) = 175/3 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 175/3 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s.",
+        "hi": "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0. Taking the positive root gives t = 8 s."
+        ],
+        "hi": [
+          "समीकरण −160 = 20t − 5t² ⇒ 5t² − 20t − 160 = 0 का धनात्मक मूल t = 8 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×60/(20+60) = 30 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 30 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −35 = 30t − 5t² ⇒ 5t² − 30t − 35 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9 s. Integrating v = ∫(18t − 2t²)dt = 9t² − (2/3)t³ gives v_max = 243 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9 s। समाकलन v = ∫a dt से v_max = 243 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×60/(30+60) = 40 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 40 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s.",
+        "hi": "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0. Taking the positive root gives t = 4 s."
+        ],
+        "hi": [
+          "समीकरण −40 = 10t − 5t² ⇒ 5t² − 10t − 40 = 0 का धनात्मक मूल t = 4 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3/2 s. Integrating v = ∫(6t − 4t²)dt = 3t² − (4/3)t³ gives v_max = 9/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3/2 s। समाकलन v = ∫a dt से v_max = 9/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×40×60/(40+60) = 48 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 48 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s.",
+        "hi": "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0. Taking the positive root gives t = 7 s."
+        ],
+        "hi": [
+          "समीकरण −105 = 20t − 5t² ⇒ 5t² − 20t − 105 = 0 का धनात्मक मूल t = 7 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 6 s. Integrating v = ∫(12t − 2t²)dt = 6t² − (2/3)t³ gives v_max = 72 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 6 s। समाकलन v = ∫a dt से v_max = 72 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×50×60/(50+60) = 600/11 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 600/11 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s.",
+        "hi": "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0. Taking the positive root gives t = 10 s."
+        ],
+        "hi": [
+          "समीकरण −200 = 30t − 5t² ⇒ 5t² − 30t − 200 = 0 का धनात्मक मूल t = 10 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 9/2 s. Integrating v = ∫(18t − 4t²)dt = 9t² − (4/3)t³ gives v_max = 243/4 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 9/2 s। समाकलन v = ∫a dt से v_max = 243/4 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×20×30/(20+30) = 24 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 24 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s.",
+        "hi": "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0. Taking the positive root gives t = 3 s."
+        ],
+        "hi": [
+          "समीकरण −15 = 10t − 5t² ⇒ 5t² − 10t − 15 = 0 का धनात्मक मूल t = 3 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(6t − 2t²)dt = 3t² − (2/3)t³ gives v_max = 9 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 9 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s.",
+        "hi": "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+      },
+      "steps": {
+        "en": [
+          "For equal distances, v_avg = 2 v₁ v₂ / (v₁ + v₂) = 2×30×50/(30+50) = 75/2 m/s."
+        ],
+        "hi": [
+          "समान दूरियों के लिए औसत चाल v_avg = 2 v₁ v₂ / (v₁ + v₂) = 75/2 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s.",
+        "hi": "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+      },
+      "steps": {
+        "en": [
+          "Using −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0. Taking the positive root gives t = 6 s."
+        ],
+        "hi": [
+          "समीकरण −60 = 20t − 5t² ⇒ 5t² − 20t − 60 = 0 का धनात्मक मूल t = 6 s है।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s.",
+        "hi": "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Velocity is maximum when a(t) = 0 ⇒ t = 3 s. Integrating v = ∫(12t − 4t²)dt = 6t² − (4/3)t³ gives v_max = 18 m/s."
+        ],
+        "hi": [
+          "अधिकतम वेग पर a(t) = 0 ⇒ t = 3 s। समाकलन v = ∫a dt से v_max = 18 m/s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 100 + 120 = 220 m; relative speed = 15 + 10 = 25 m/s. Time = 44/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 220 m और सापेक्ष चाल = 25 m/s। अतः समय = 44/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 120 = 220 m; relative speed = 15 + 10 = 25 m/s. Time = 44/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 220 m और सापेक्ष चाल = 25 m/s। अतः समय = 44/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 120 + 120 = 240 m; relative speed = 20 + 10 = 30 m/s. Time = 8 s.",
+        "hi": "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 30 m/s। अतः समय = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 120 = 240 m; relative speed = 20 + 10 = 30 m/s. Time = 8 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 30 m/s। अतः समय = 8 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 140 + 120 = 260 m; relative speed = 25 + 10 = 35 m/s. Time = 52/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 35 m/s। अतः समय = 52/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 120 = 260 m; relative speed = 25 + 10 = 35 m/s. Time = 52/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 35 m/s। अतः समय = 52/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 160 + 120 = 280 m; relative speed = 30 + 10 = 40 m/s. Time = 7 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 40 m/s। अतः समय = 7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 120 = 280 m; relative speed = 30 + 10 = 40 m/s. Time = 7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 40 m/s। अतः समय = 7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 180 + 120 = 300 m; relative speed = 15 + 15 = 30 m/s. Time = 10 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 120 = 300 m; relative speed = 15 + 15 = 30 m/s. Time = 10 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 100 + 140 = 240 m; relative speed = 20 + 15 = 35 m/s. Time = 48/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 35 m/s। अतः समय = 48/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 140 = 240 m; relative speed = 20 + 15 = 35 m/s. Time = 48/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 35 m/s। अतः समय = 48/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 120 + 140 = 260 m; relative speed = 25 + 15 = 40 m/s. Time = 13/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 40 m/s। अतः समय = 13/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 140 = 260 m; relative speed = 25 + 15 = 40 m/s. Time = 13/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 40 m/s। अतः समय = 13/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total relative distance = 140 + 140 = 280 m; relative speed = 30 + 15 = 45 m/s. Time = 56/9 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 45 m/s। अतः समय = 56/9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 140 = 280 m; relative speed = 30 + 15 = 45 m/s. Time = 56/9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 45 m/s। अतः समय = 56/9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 160 + 140 = 300 m; relative speed = 15 + 20 = 35 m/s. Time = 60/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 35 m/s। अतः समय = 60/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 140 = 300 m; relative speed = 15 + 20 = 35 m/s. Time = 60/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 35 m/s। अतः समय = 60/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 180 + 140 = 320 m; relative speed = 20 + 20 = 40 m/s. Time = 8 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 40 m/s। अतः समय = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 140 = 320 m; relative speed = 20 + 20 = 40 m/s. Time = 8 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 40 m/s। अतः समय = 8 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 100 + 160 = 260 m; relative speed = 25 + 20 = 45 m/s. Time = 52/9 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 45 m/s। अतः समय = 52/9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 160 = 260 m; relative speed = 25 + 20 = 45 m/s. Time = 52/9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 45 m/s। अतः समय = 52/9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 120 + 160 = 280 m; relative speed = 30 + 20 = 50 m/s. Time = 28/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 50 m/s। अतः समय = 28/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 160 = 280 m; relative speed = 30 + 20 = 50 m/s. Time = 28/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 50 m/s। अतः समय = 28/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 140 + 160 = 300 m; relative speed = 15 + 25 = 40 m/s. Time = 15/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 40 m/s। अतः समय = 15/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 160 = 300 m; relative speed = 15 + 25 = 40 m/s. Time = 15/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 40 m/s। अतः समय = 15/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 160 + 160 = 320 m; relative speed = 20 + 25 = 45 m/s. Time = 64/9 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 45 m/s। अतः समय = 64/9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 160 = 320 m; relative speed = 20 + 25 = 45 m/s. Time = 64/9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 45 m/s। अतः समय = 64/9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 180 + 160 = 340 m; relative speed = 25 + 25 = 50 m/s. Time = 34/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 50 m/s। अतः समय = 34/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 160 = 340 m; relative speed = 25 + 25 = 50 m/s. Time = 34/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 50 m/s। अतः समय = 34/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 100 + 180 = 280 m; relative speed = 30 + 25 = 55 m/s. Time = 56/11 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 55 m/s। अतः समय = 56/11 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 180 = 280 m; relative speed = 30 + 25 = 55 m/s. Time = 56/11 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 55 m/s। अतः समय = 56/11 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 120 + 180 = 300 m; relative speed = 15 + 10 = 25 m/s. Time = 12 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 25 m/s। अतः समय = 12 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 180 = 300 m; relative speed = 15 + 10 = 25 m/s. Time = 12 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 25 m/s। अतः समय = 12 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 140 + 180 = 320 m; relative speed = 20 + 10 = 30 m/s. Time = 32/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 30 m/s। अतः समय = 32/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 180 = 320 m; relative speed = 20 + 10 = 30 m/s. Time = 32/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 30 m/s। अतः समय = 32/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 160 + 180 = 340 m; relative speed = 25 + 10 = 35 m/s. Time = 68/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 35 m/s। अतः समय = 68/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 180 = 340 m; relative speed = 25 + 10 = 35 m/s. Time = 68/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 35 m/s। अतः समय = 68/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 180 + 180 = 360 m; relative speed = 30 + 10 = 40 m/s. Time = 9 s.",
+        "hi": "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 40 m/s। अतः समय = 9 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 180 = 360 m; relative speed = 30 + 10 = 40 m/s. Time = 9 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 40 m/s। अतः समय = 9 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 100 + 200 = 300 m; relative speed = 15 + 15 = 30 m/s. Time = 10 s.",
+        "hi": "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 200 = 300 m; relative speed = 15 + 15 = 30 m/s. Time = 10 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 300 m और सापेक्ष चाल = 30 m/s। अतः समय = 10 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 120 + 200 = 320 m; relative speed = 20 + 15 = 35 m/s. Time = 64/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 35 m/s। अतः समय = 64/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 200 = 320 m; relative speed = 20 + 15 = 35 m/s. Time = 64/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 320 m और सापेक्ष चाल = 35 m/s। अतः समय = 64/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 140 + 200 = 340 m; relative speed = 25 + 15 = 40 m/s. Time = 17/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 40 m/s। अतः समय = 17/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 200 = 340 m; relative speed = 25 + 15 = 40 m/s. Time = 17/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 340 m और सापेक्ष चाल = 40 m/s। अतः समय = 17/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 160 + 200 = 360 m; relative speed = 30 + 15 = 45 m/s. Time = 8 s.",
+        "hi": "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 45 m/s। अतः समय = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 200 = 360 m; relative speed = 30 + 15 = 45 m/s. Time = 8 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 360 m और सापेक्ष चाल = 45 m/s। अतः समय = 8 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total relative distance = 180 + 200 = 380 m; relative speed = 15 + 20 = 35 m/s. Time = 76/7 s.",
+        "hi": "कुल सापेक्ष दूरी = 380 m और सापेक्ष चाल = 35 m/s। अतः समय = 76/7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 180 + 200 = 380 m; relative speed = 15 + 20 = 35 m/s. Time = 76/7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 380 m और सापेक्ष चाल = 35 m/s। अतः समय = 76/7 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 100 + 120 = 220 m; relative speed = 20 + 20 = 40 m/s. Time = 11/2 s.",
+        "hi": "कुल सापेक्ष दूरी = 220 m और सापेक्ष चाल = 40 m/s। अतः समय = 11/2 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 100 + 120 = 220 m; relative speed = 20 + 20 = 40 m/s. Time = 11/2 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 220 m और सापेक्ष चाल = 40 m/s। अतः समय = 11/2 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 120 + 120 = 240 m; relative speed = 25 + 20 = 45 m/s. Time = 16/3 s.",
+        "hi": "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 45 m/s। अतः समय = 16/3 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 120 + 120 = 240 m; relative speed = 25 + 20 = 45 m/s. Time = 16/3 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 240 m और सापेक्ष चाल = 45 m/s। अतः समय = 16/3 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total relative distance = 140 + 120 = 260 m; relative speed = 30 + 20 = 50 m/s. Time = 26/5 s.",
+        "hi": "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 50 m/s। अतः समय = 26/5 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 140 + 120 = 260 m; relative speed = 30 + 20 = 50 m/s. Time = 26/5 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 260 m और सापेक्ष चाल = 50 m/s। अतः समय = 26/5 s।"
+        ]
+      }
+    },
+    "physics-motion-straight-line_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total relative distance = 160 + 120 = 280 m; relative speed = 15 + 25 = 40 m/s. Time = 7 s.",
+        "hi": "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 40 m/s। अतः समय = 7 s।"
+      },
+      "steps": {
+        "en": [
+          "Total relative distance = 160 + 120 = 280 m; relative speed = 15 + 25 = 40 m/s. Time = 7 s."
+        ],
+        "hi": [
+          "कुल सापेक्ष दूरी = 280 m और सापेक्ष चाल = 40 m/s। अतः समय = 7 s।"
+        ]
+      }
+    }
+  }
+};
+})(window);

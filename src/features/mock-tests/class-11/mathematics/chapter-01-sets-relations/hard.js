@@ -1676,1792 +1676,1630 @@
   {
     "id": "Q216",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 6} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "30",
+        "hi": "30"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "15",
+        "hi": "15"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "36",
+        "hi": "36"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "21",
+        "hi": "21"
       }
     ]
   },
   {
     "id": "Q217",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 6} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "35",
+        "hi": "35"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "120",
+        "hi": "120"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "20",
+        "hi": "20"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "216",
+        "hi": "216"
       }
     ]
   },
   {
     "id": "Q218",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 6} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "1296",
+        "hi": "1296"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "35",
+        "hi": "35"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "360",
+        "hi": "360"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "15",
+        "hi": "15"
       }
     ]
   },
   {
     "id": "Q219",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 6} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "6",
+        "hi": "6"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "7776",
+        "hi": "7776"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "21",
+        "hi": "21"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "720",
+        "hi": "720"
       }
     ]
   },
   {
     "id": "Q220",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 7} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
-      },
-      {
-        "en": "120",
-        "hi": "120"
+        "en": "42",
+        "hi": "42"
       },
       {
         "en": "21",
         "hi": "21"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "49",
+        "hi": "49"
+      },
+      {
+        "en": "28",
+        "hi": "28"
       }
     ]
   },
   {
     "id": "Q221",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 7} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "210",
+        "hi": "210"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "35",
+        "hi": "35"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "343",
+        "hi": "343"
       }
     ]
   },
   {
     "id": "Q222",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 7} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "2401",
+        "hi": "2401"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "70",
+        "hi": "70"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "840",
+        "hi": "840"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "35",
+        "hi": "35"
       }
     ]
   },
   {
     "id": "Q223",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 7} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "21",
+        "hi": "21"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "16807",
+        "hi": "16807"
       },
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "2520",
+        "hi": "2520"
       }
     ]
   },
   {
     "id": "Q224",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 8} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "28",
+        "hi": "28"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "64",
+        "hi": "64"
       },
       {
-        "en": "3125",
-        "hi": "3125"
+        "en": "36",
+        "hi": "36"
       }
     ]
   },
   {
     "id": "Q225",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 8} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "84",
+        "hi": "84"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "336",
+        "hi": "336"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "512",
+        "hi": "512"
       }
     ]
   },
   {
     "id": "Q226",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 8} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "4096",
+        "hi": "4096"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "1680",
+        "hi": "1680"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "70",
+        "hi": "70"
       }
     ]
   },
   {
     "id": "Q227",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 8} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "32768",
+        "hi": "32768"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "6720",
+        "hi": "6720"
       }
     ]
   },
   {
     "id": "Q228",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 9} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "72",
+        "hi": "72"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "36",
+        "hi": "36"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "81",
+        "hi": "81"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "45",
+        "hi": "45"
       }
     ]
   },
   {
     "id": "Q229",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 9} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "120",
+        "hi": "120"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "504",
+        "hi": "504"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "84",
+        "hi": "84"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "729",
+        "hi": "729"
       }
     ]
   },
   {
     "id": "Q230",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 9} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "6561",
+        "hi": "6561"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "210",
+        "hi": "210"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "3024",
+        "hi": "3024"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "126",
+        "hi": "126"
       }
     ]
   },
   {
     "id": "Q231",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 9} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "59049",
+        "hi": "59049"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "252",
+        "hi": "252"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "15120",
+        "hi": "15120"
       }
     ]
   },
   {
     "id": "Q232",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 10} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 10} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "90",
+        "hi": "90"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "45",
+        "hi": "45"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "100",
+        "hi": "100"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "55",
+        "hi": "55"
       }
     ]
   },
   {
     "id": "Q233",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 10} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 10} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "165",
+        "hi": "165"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "720",
+        "hi": "720"
       },
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "120",
+        "hi": "120"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "1000",
+        "hi": "1000"
       }
     ]
   },
   {
     "id": "Q234",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 10} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 10} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "10000",
+        "hi": "10000"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "330",
+        "hi": "330"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "5040",
+        "hi": "5040"
       },
       {
-        "en": "3125",
-        "hi": "3125"
+        "en": "210",
+        "hi": "210"
       }
     ]
   },
   {
     "id": "Q235",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 10} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 10} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "252",
+        "hi": "252"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "100000",
+        "hi": "100000"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "462",
+        "hi": "462"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "30240",
+        "hi": "30240"
       }
     ]
   },
   {
     "id": "Q236",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 11} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 11} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "110",
+        "hi": "110"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "55",
+        "hi": "55"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "121",
+        "hi": "121"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "66",
+        "hi": "66"
       }
     ]
   },
   {
     "id": "Q237",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 11} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 11} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "220",
+        "hi": "220"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "990",
+        "hi": "990"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "165",
+        "hi": "165"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "1331",
+        "hi": "1331"
       }
     ]
   },
   {
     "id": "Q238",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 11} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 11} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "14641",
+        "hi": "14641"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "495",
+        "hi": "495"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "7920",
+        "hi": "7920"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "330",
+        "hi": "330"
       }
     ]
   },
   {
     "id": "Q239",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 11} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 11} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "462",
+        "hi": "462"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "161051",
+        "hi": "161051"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "792",
+        "hi": "792"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "55440",
+        "hi": "55440"
       }
     ]
   },
   {
     "id": "Q240",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 12} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 12} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "132",
+        "hi": "132"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "66",
+        "hi": "66"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "144",
+        "hi": "144"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "78",
+        "hi": "78"
       }
     ]
   },
   {
     "id": "Q241",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 12} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 12} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "286",
+        "hi": "286"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "1320",
+        "hi": "1320"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "220",
+        "hi": "220"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "1728",
+        "hi": "1728"
       }
     ]
   },
   {
     "id": "Q242",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 12} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 12} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "20736",
+        "hi": "20736"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "715",
+        "hi": "715"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "11880",
+        "hi": "11880"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "495",
+        "hi": "495"
       }
     ]
   },
   {
     "id": "Q243",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 12} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 12} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "792",
+        "hi": "792"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "248832",
+        "hi": "248832"
       },
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "1287",
+        "hi": "1287"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "95040",
+        "hi": "95040"
       }
     ]
   },
   {
     "id": "Q244",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 13} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 13} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "156",
+        "hi": "156"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "78",
+        "hi": "78"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "169",
+        "hi": "169"
       },
       {
-        "en": "3125",
-        "hi": "3125"
+        "en": "91",
+        "hi": "91"
       }
     ]
   },
   {
     "id": "Q245",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 13} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 13} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "364",
+        "hi": "364"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "1716",
+        "hi": "1716"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "286",
+        "hi": "286"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "2197",
+        "hi": "2197"
       }
     ]
   },
   {
     "id": "Q246",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 13} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 13} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "28561",
+        "hi": "28561"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "1001",
+        "hi": "1001"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "17160",
+        "hi": "17160"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "715",
+        "hi": "715"
       }
     ]
   },
   {
     "id": "Q247",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 13} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 13} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "1287",
+        "hi": "1287"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "371293",
+        "hi": "371293"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "2002",
+        "hi": "2002"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "154440",
+        "hi": "154440"
       }
     ]
   },
   {
     "id": "Q248",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 14} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 14} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "182",
+        "hi": "182"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "91",
+        "hi": "91"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "196",
+        "hi": "196"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "105",
+        "hi": "105"
       }
     ]
   },
   {
     "id": "Q249",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 14} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 14} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "455",
+        "hi": "455"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "2184",
+        "hi": "2184"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "364",
+        "hi": "364"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "2744",
+        "hi": "2744"
       }
     ]
   },
   {
     "id": "Q250",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 14} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 14} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "38416",
+        "hi": "38416"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "1365",
+        "hi": "1365"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "24024",
+        "hi": "24024"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "1001",
+        "hi": "1001"
       }
     ]
   },
   {
     "id": "Q251",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 14} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 14} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "2002",
+        "hi": "2002"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "537824",
+        "hi": "537824"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "3003",
+        "hi": "3003"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "240240",
+        "hi": "240240"
       }
     ]
   },
   {
     "id": "Q252",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 2} to {1, 2, ..., 15} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 15} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "210",
+        "hi": "210"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "105",
+        "hi": "105"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "225",
+        "hi": "225"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "120",
+        "hi": "120"
       }
     ]
   },
   {
     "id": "Q253",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 3} to {1, 2, ..., 15} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 15} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "560",
+        "hi": "560"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "2730",
+        "hi": "2730"
       },
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "455",
+        "hi": "455"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "3375",
+        "hi": "3375"
       }
     ]
   },
   {
     "id": "Q254",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 4} to {1, 2, ..., 15} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 15} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "50625",
+        "hi": "50625"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "1820",
+        "hi": "1820"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "32760",
+        "hi": "32760"
       },
       {
-        "en": "3125",
-        "hi": "3125"
+        "en": "1365",
+        "hi": "1365"
       }
     ]
   },
   {
     "id": "Q255",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of strictly increasing functions from {1, 2, ..., 5} to {1, 2, ..., 15} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 15} में निरंतर वर्धमान (strictly increasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "3003",
+        "hi": "3003"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "759375",
+        "hi": "759375"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "4368",
+        "hi": "4368"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "360360",
+        "hi": "360360"
       }
     ]
   },
   {
     "id": "Q256",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 4} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 4} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "16",
+        "hi": "16"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "10",
+        "hi": "10"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "6",
+        "hi": "6"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "15",
+        "hi": "15"
       }
     ]
   },
   {
     "id": "Q257",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 4} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 4} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "35",
+        "hi": "35"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "64",
+        "hi": "64"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "20",
+        "hi": "20"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "4",
+        "hi": "4"
       }
     ]
   },
   {
     "id": "Q258",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 4} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 4} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "1",
+        "hi": "1"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "70",
+        "hi": "70"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "256",
+        "hi": "256"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "35",
+        "hi": "35"
       }
     ]
   },
   {
     "id": "Q259",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 4} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 4} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "56",
+        "hi": "56"
+      },
+      {
+        "en": "0",
+        "hi": "0"
+      },
+      {
+        "en": "126",
+        "hi": "126"
       },
       {
         "en": "1024",
         "hi": "1024"
-      },
-      {
-        "en": "31",
-        "hi": "31"
-      },
-      {
-        "en": "255",
-        "hi": "255"
       }
     ]
   },
   {
     "id": "Q260",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 4} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 4} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "4096",
+        "hi": "4096"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "84",
+        "hi": "84"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "0",
+        "hi": "0"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "210",
+        "hi": "210"
       }
     ]
   },
   {
     "id": "Q261",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 5} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 5} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "21",
+        "hi": "21"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "25",
+        "hi": "25"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "15",
+        "hi": "15"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "10",
+        "hi": "10"
       }
     ]
   },
   {
     "id": "Q262",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 5} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 5} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "10",
+        "hi": "10"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "125",
+        "hi": "125"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "35",
+        "hi": "35"
       }
     ]
   },
   {
     "id": "Q263",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 5} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 5} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "70",
+        "hi": "70"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "5",
+        "hi": "5"
       },
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "625",
+        "hi": "625"
       }
     ]
   },
   {
     "id": "Q264",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 5} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 5} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
-      },
-      {
-        "en": "33554432",
-        "hi": "33554432"
-      },
-      {
-        "en": "32",
-        "hi": "32"
-      },
-      {
         "en": "3125",
         "hi": "3125"
+      },
+      {
+        "en": "126",
+        "hi": "126"
+      },
+      {
+        "en": "1",
+        "hi": "1"
+      },
+      {
+        "en": "252",
+        "hi": "252"
       }
     ]
   },
   {
     "id": "Q265",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 5} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 5} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "462",
+        "hi": "462"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "15625",
+        "hi": "15625"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "210",
+        "hi": "210"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "0",
+        "hi": "0"
       }
     ]
   },
   {
     "id": "Q266",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 6} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "15",
+        "hi": "15"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "28",
+        "hi": "28"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "36",
+        "hi": "36"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "21",
+        "hi": "21"
       }
     ]
   },
   {
     "id": "Q267",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 6} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "56",
+        "hi": "56"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "20",
+        "hi": "20"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "84",
+        "hi": "84"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "216",
+        "hi": "216"
       }
     ]
   },
   {
     "id": "Q268",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 6} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "1296",
+        "hi": "1296"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "15",
+        "hi": "15"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "210",
+        "hi": "210"
       }
     ]
   },
   {
     "id": "Q269",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 6} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "462",
+        "hi": "462"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "7776",
+        "hi": "7776"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "252",
+        "hi": "252"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "6",
+        "hi": "6"
       }
     ]
   },
   {
     "id": "Q270",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 6} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 6} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "1",
+        "hi": "1"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "924",
+        "hi": "924"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "46656",
+        "hi": "46656"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "462",
+        "hi": "462"
       }
     ]
   },
   {
     "id": "Q271",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 7} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
-      },
-      {
-        "en": "3",
-        "hi": "3"
-      },
-      {
-        "en": "8",
-        "hi": "8"
-      },
-      {
-        "en": "4",
-        "hi": "4"
-      }
-    ]
-  },
-  {
-    "id": "Q272",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "64",
-        "hi": "64"
-      },
-      {
-        "en": "512",
-        "hi": "512"
-      },
-      {
-        "en": "4",
-        "hi": "4"
-      },
-      {
-        "en": "27",
-        "hi": "27"
-      }
-    ]
-  },
-  {
-    "id": "Q273",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "1024",
-        "hi": "1024"
-      },
-      {
-        "en": "65536",
-        "hi": "65536"
-      },
-      {
-        "en": "4096",
-        "hi": "4096"
-      },
-      {
-        "en": "16",
-        "hi": "16"
-      }
-    ]
-  },
-  {
-    "id": "Q274",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "1048576",
-        "hi": "1048576"
-      },
-      {
-        "en": "33554432",
-        "hi": "33554432"
-      },
-      {
-        "en": "32",
-        "hi": "32"
-      },
-      {
-        "en": "3125",
-        "hi": "3125"
-      }
-    ]
-  },
-  {
-    "id": "Q275",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
-    },
-    "options": [
-      {
-        "en": "203",
-        "hi": "203"
-      },
-      {
-        "en": "1",
-        "hi": "1"
-      },
-      {
-        "en": "2",
-        "hi": "2"
-      },
-      {
-        "en": "10",
-        "hi": "10"
-      }
-    ]
-  },
-  {
-    "id": "Q276",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
-    },
-    "options": [
-      {
-        "en": "155",
-        "hi": "155"
-      },
-      {
-        "en": "145",
-        "hi": "145"
-      },
-      {
-        "en": "160",
-        "hi": "160"
-      },
-      {
-        "en": "150",
-        "hi": "150"
-      }
-    ]
-  },
-  {
-    "id": "Q277",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "4231",
-        "hi": "4231"
-      },
-      {
-        "en": "2048",
-        "hi": "2048"
-      },
-      {
-        "en": "65536",
-        "hi": "65536"
-      },
-      {
-        "en": "1024",
-        "hi": "1024"
-      }
-    ]
-  },
-  {
-    "id": "Q278",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
-    },
-    "options": [
-      {
-        "en": "22",
-        "hi": "22"
-      },
-      {
-        "en": "18",
-        "hi": "18"
-      },
-      {
-        "en": "24",
-        "hi": "24"
-      },
-      {
-        "en": "20",
-        "hi": "20"
-      }
-    ]
-  },
-  {
-    "id": "Q279",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "1023",
-        "hi": "1023"
-      },
-      {
-        "en": "1024",
-        "hi": "1024"
-      },
-      {
-        "en": "31",
-        "hi": "31"
-      },
-      {
-        "en": "255",
-        "hi": "255"
-      }
-    ]
-  },
-  {
-    "id": "Q280",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "56",
-        "hi": "56"
-      },
-      {
-        "en": "120",
-        "hi": "120"
+        "en": "28",
+        "hi": "28"
       },
       {
         "en": "21",
         "hi": "21"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "36",
+        "hi": "36"
+      },
+      {
+        "en": "49",
+        "hi": "49"
       }
     ]
   },
   {
-    "id": "Q281",
+    "id": "Q272",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 7} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "343",
+        "hi": "343"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "84",
+        "hi": "84"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "35",
+        "hi": "35"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "120",
+        "hi": "120"
       }
     ]
   },
   {
-    "id": "Q282",
+    "id": "Q273",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 7} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "330",
+        "hi": "330"
+      },
+      {
+        "en": "2401",
+        "hi": "2401"
+      },
+      {
+        "en": "210",
+        "hi": "210"
+      },
+      {
+        "en": "35",
+        "hi": "35"
+      }
+    ]
+  },
+  {
+    "id": "Q274",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 7} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "21",
+        "hi": "21"
+      },
+      {
+        "en": "792",
+        "hi": "792"
+      },
+      {
+        "en": "16807",
+        "hi": "16807"
+      },
+      {
+        "en": "462",
+        "hi": "462"
+      }
+    ]
+  },
+  {
+    "id": "Q275",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 7} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 7} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "924",
+        "hi": "924"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "1716",
+        "hi": "1716"
+      },
+      {
+        "en": "117649",
+        "hi": "117649"
+      }
+    ]
+  },
+  {
+    "id": "Q276",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 8} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
@@ -3469,178 +3307,340 @@
         "hi": "64"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "36",
+        "hi": "36"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "28",
+        "hi": "28"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "45",
+        "hi": "45"
       }
     ]
   },
   {
-    "id": "Q283",
+    "id": "Q277",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 8} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "165",
+        "hi": "165"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "512",
+        "hi": "512"
+      },
+      {
+        "en": "120",
+        "hi": "120"
+      },
+      {
+        "en": "56",
+        "hi": "56"
+      }
+    ]
+  },
+  {
+    "id": "Q278",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 8} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "70",
+        "hi": "70"
+      },
+      {
+        "en": "495",
+        "hi": "495"
       },
       {
         "en": "4096",
         "hi": "4096"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "330",
+        "hi": "330"
+      }
+    ]
+  },
+  {
+    "id": "Q279",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 8} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "792",
+        "hi": "792"
+      },
+      {
+        "en": "56",
+        "hi": "56"
+      },
+      {
+        "en": "1287",
+        "hi": "1287"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      }
+    ]
+  },
+  {
+    "id": "Q280",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 8} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 8} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "262144",
+        "hi": "262144"
+      },
+      {
+        "en": "1716",
+        "hi": "1716"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      },
+      {
+        "en": "3003",
+        "hi": "3003"
+      }
+    ]
+  },
+  {
+    "id": "Q281",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 2} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 2} से {1, 2, ..., 9} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "55",
+        "hi": "55"
+      },
+      {
+        "en": "81",
+        "hi": "81"
+      },
+      {
+        "en": "45",
+        "hi": "45"
+      },
+      {
+        "en": "36",
+        "hi": "36"
+      }
+    ]
+  },
+  {
+    "id": "Q282",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 3} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 3} से {1, 2, ..., 9} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "84",
+        "hi": "84"
+      },
+      {
+        "en": "220",
+        "hi": "220"
+      },
+      {
+        "en": "729",
+        "hi": "729"
+      },
+      {
+        "en": "165",
+        "hi": "165"
+      }
+    ]
+  },
+  {
+    "id": "Q283",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-decreasing functions from {1, 2, ..., 4} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 4} से {1, 2, ..., 9} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "495",
+        "hi": "495"
+      },
+      {
+        "en": "126",
+        "hi": "126"
+      },
+      {
+        "en": "715",
+        "hi": "715"
+      },
+      {
+        "en": "6561",
+        "hi": "6561"
       }
     ]
   },
   {
     "id": "Q284",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 5} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 5} से {1, 2, ..., 9} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "59049",
+        "hi": "59049"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "1287",
+        "hi": "1287"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "3125",
-        "hi": "3125"
+        "en": "2002",
+        "hi": "2002"
       }
     ]
   },
   {
     "id": "Q285",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
+      "en": "The number of non-decreasing functions from {1, 2, ..., 6} to {1, 2, ..., 9} is:",
+      "hi": "{1, 2, ..., 6} से {1, 2, ..., 9} में अ-ह्रासमान (non-decreasing) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "203",
-        "hi": "203"
+        "en": "5005",
+        "hi": "5005"
       },
       {
-        "en": "1",
-        "hi": "1"
+        "en": "531441",
+        "hi": "531441"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "3003",
+        "hi": "3003"
       },
       {
-        "en": "10",
-        "hi": "10"
+        "en": "84",
+        "hi": "84"
       }
     ]
   },
   {
     "id": "Q286",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 7} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 7} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "155",
-        "hi": "155"
+        "en": "64",
+        "hi": "64"
       },
       {
-        "en": "145",
-        "hi": "145"
+        "en": "46",
+        "hi": "46"
       },
       {
-        "en": "160",
-        "hi": "160"
+        "en": "42",
+        "hi": "42"
       },
       {
-        "en": "150",
-        "hi": "150"
+        "en": "44",
+        "hi": "44"
       }
     ]
   },
   {
     "id": "Q287",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 8} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 8} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "4231",
-        "hi": "4231"
+        "en": "88",
+        "hi": "88"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "128",
+        "hi": "128"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "90",
+        "hi": "90"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "85",
+        "hi": "85"
       }
     ]
   },
   {
     "id": "Q288",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 9} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 9} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "170",
+        "hi": "170"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "176",
+        "hi": "176"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "256",
+        "hi": "256"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "178",
+        "hi": "178"
       }
     ]
   },
@@ -3674,297 +3674,297 @@
   {
     "id": "Q290",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 10} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 10} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "346",
+        "hi": "346"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "341",
+        "hi": "341"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "344",
+        "hi": "344"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "512",
+        "hi": "512"
       }
     ]
   },
   {
     "id": "Q291",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "For a set with 2 elements, the number of subsets is:",
-      "hi": " 2 अवयवों वाले समुच्चय के उपसमुच्चयों की संख्या है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 11} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 11} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "1024",
+        "hi": "1024"
       },
       {
-        "en": "3",
-        "hi": "3"
+        "en": "690",
+        "hi": "690"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "682",
+        "hi": "682"
       },
       {
-        "en": "4",
-        "hi": "4"
+        "en": "688",
+        "hi": "688"
       }
     ]
   },
   {
     "id": "Q292",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of reflexive relations on a set of 3 elements is:",
-      "hi": "3 अवयवों वाले समुच्चय पर स्वतुल्य संबंधों की संख्या है:"
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 12} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 12} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
-      },
-      {
-        "en": "512",
-        "hi": "512"
-      },
-      {
-        "en": "4",
-        "hi": "4"
-      },
-      {
-        "en": "27",
-        "hi": "27"
-      }
-    ]
-  },
-  {
-    "id": "Q293",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of symmetric relations on a set of 4 elements is:",
-      "hi": "4 अवयवों वाले समुच्चय पर सममित संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "1024",
-        "hi": "1024"
-      },
-      {
-        "en": "65536",
-        "hi": "65536"
-      },
-      {
-        "en": "4096",
-        "hi": "4096"
-      },
-      {
-        "en": "16",
-        "hi": "16"
-      }
-    ]
-  },
-  {
-    "id": "Q294",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of irreflexive relations on a set of 5 elements is:",
-      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य-विरोधी संबंधों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "1048576",
-        "hi": "1048576"
-      },
-      {
-        "en": "33554432",
-        "hi": "33554432"
-      },
-      {
-        "en": "32",
-        "hi": "32"
-      },
-      {
-        "en": "3125",
-        "hi": "3125"
-      }
-    ]
-  },
-  {
-    "id": "Q295",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of equivalence relations on a set of 6 elements is the Bell number:",
-      "hi": " 6 अवयवों वाले समुच्चय पर तुल्यता संबंधों की संख्या बेल संख्या है:"
-    },
-    "options": [
-      {
-        "en": "203",
-        "hi": "203"
-      },
-      {
-        "en": "1",
-        "hi": "1"
-      },
-      {
-        "en": "2",
-        "hi": "2"
-      },
-      {
-        "en": "10",
-        "hi": "10"
-      }
-    ]
-  },
-  {
-    "id": "Q296",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of 3-element subsets of {1,...,15} whose sum is divisible by 3 is:",
-      "hi": "{1,...,15} के ऐसे 3-अवयवी उपसमुच्चयों की संख्या जिनका योग 3 से विभाज्य है:"
-    },
-    "options": [
-      {
-        "en": "155",
-        "hi": "155"
-      },
-      {
-        "en": "145",
-        "hi": "145"
-      },
-      {
-        "en": "160",
-        "hi": "160"
-      },
-      {
-        "en": "150",
-        "hi": "150"
-      }
-    ]
-  },
-  {
-    "id": "Q297",
-    "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
-    "question": {
-      "en": "The number of partial orders on a labelled 5-element set is:",
-      "hi": "5 लेबल वाले अवयवों के समुच्चय पर आंशिक क्रमों की संख्या है:"
-    },
-    "options": [
-      {
-        "en": "4231",
-        "hi": "4231"
+        "en": "1376",
+        "hi": "1376"
       },
       {
         "en": "2048",
         "hi": "2048"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "1378",
+        "hi": "1378"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "1365",
+        "hi": "1365"
+      }
+    ]
+  },
+  {
+    "id": "Q293",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 13} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 13} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
+    },
+    "options": [
+      {
+        "en": "2730",
+        "hi": "2730"
+      },
+      {
+        "en": "2736",
+        "hi": "2736"
+      },
+      {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
+        "en": "2738",
+        "hi": "2738"
+      }
+    ]
+  },
+  {
+    "id": "Q294",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 14} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 14} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
+    },
+    "options": [
+      {
+        "en": "5474",
+        "hi": "5474"
+      },
+      {
+        "en": "5461",
+        "hi": "5461"
+      },
+      {
+        "en": "5472",
+        "hi": "5472"
+      },
+      {
+        "en": "8192",
+        "hi": "8192"
+      }
+    ]
+  },
+  {
+    "id": "Q295",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 15} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 15} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
+    },
+    "options": [
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "10946",
+        "hi": "10946"
+      },
+      {
+        "en": "10922",
+        "hi": "10922"
+      },
+      {
+        "en": "10944",
+        "hi": "10944"
+      }
+    ]
+  },
+  {
+    "id": "Q296",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of subsets (including empty set) of {1, 2, ..., 16} whose element-sum is divisible by 3 is:",
+      "hi": "{1, 2, ..., 16} के उन उपसमुच्चयों (रिक्त समुच्चय सहित) की संख्या जिनका योगफल 3 से विभाज्य है:"
+    },
+    "options": [
+      {
+        "en": "21856",
+        "hi": "21856"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "21858",
+        "hi": "21858"
+      },
+      {
+        "en": "21845",
+        "hi": "21845"
+      }
+    ]
+  },
+  {
+    "id": "Q297",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 6 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "16384",
+        "hi": "16384"
+      },
+      {
+        "en": "32767",
+        "hi": "32767"
+      },
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "2097151",
+        "hi": "2097151"
       }
     ]
   },
   {
     "id": "Q298",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of subsets of {1,...,6} whose element-sum is divisible by 3 is:",
-      "hi": "{1,...,6} के ऐसे उपसमुच्चयों की संख्या जिनके अवयवों का योग 3 से विभाज्य है:"
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 7 elements is:",
+      "hi": "7 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
     },
     "options": [
       {
-        "en": "22",
-        "hi": "22"
+        "en": "268435455",
+        "hi": "268435455"
       },
       {
-        "en": "18",
-        "hi": "18"
+        "en": "1048576",
+        "hi": "1048576"
       },
       {
-        "en": "24",
-        "hi": "24"
+        "en": "2097151",
+        "hi": "2097151"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "2097152",
+        "hi": "2097152"
       }
     ]
   },
   {
     "id": "Q299",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of nonempty symmetric irreflexive relations on a 5-element set is:",
-      "hi": "5 अवयवों वाले समुच्चय पर अशून्य सममित और स्वतुल्य-विरोधी संबंधों की संख्या है:"
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 8 elements is:",
+      "hi": "8 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
     },
     "options": [
       {
-        "en": "1023",
-        "hi": "1023"
+        "en": "268435456",
+        "hi": "268435456"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "68719476735",
+        "hi": "68719476735"
       },
       {
-        "en": "31",
-        "hi": "31"
+        "en": "134217728",
+        "hi": "134217728"
       },
       {
-        "en": "255",
-        "hi": "255"
+        "en": "268435455",
+        "hi": "268435455"
       }
     ]
   },
   {
     "id": "Q300",
     "difficulty": "hard",
-    "source": "PDF Part 3 (mathematically verified; options corrected)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "The number of strictly increasing functions from a 5-element chain to an 8-element chain is:",
-      "hi": "5 अवयवों की श्रृंखला से 8 अवयवों की श्रृंखला तक सख्ती से वर्धमान फलनों की संख्या है:"
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 9 elements is:",
+      "hi": "9 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
     },
     "options": [
       {
-        "en": "56",
-        "hi": "56"
+        "en": "68719476735",
+        "hi": "68719476735"
       },
       {
-        "en": "120",
-        "hi": "120"
+        "en": "68719476736",
+        "hi": "68719476736"
       },
       {
-        "en": "21",
-        "hi": "21"
+        "en": "35184372088831",
+        "hi": "35184372088831"
       },
       {
-        "en": "6720",
-        "hi": "6720"
+        "en": "34359738368",
+        "hi": "34359738368"
       }
     ]
   },
@@ -5861,37 +5861,91 @@
   {
     "id": "Q356",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 2 elements?",
-      "hi": " 2 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 10 elements is:",
+      "hi": "10 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "17592186044416",
+        "hi": "17592186044416"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "35184372088831",
+        "hi": "35184372088831"
       },
       {
-        "en": "9",
-        "hi": "9"
+        "en": "35184372088832",
+        "hi": "35184372088832"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
       }
     ]
   },
   {
     "id": "Q357",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 3 elements?",
-      "hi": " 3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 11 elements is:",
+      "hi": "11 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "73786976294838210000",
+        "hi": "73786976294838210000"
+      },
+      {
+        "en": "18014398509481984",
+        "hi": "18014398509481984"
+      },
+      {
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
+      },
+      {
+        "en": "36028797018963976",
+        "hi": "36028797018963976"
+      }
+    ]
+  },
+  {
+    "id": "Q358",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of non-empty symmetric and irreflexive relations on a set with 12 elements is:",
+      "hi": "12 अवयवों वाले समुच्चय पर अरिक्त सममित तथा अस्वतुल्य (irreflexive) संबंधों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "73786976294838220000",
+        "hi": "73786976294838220000"
+      },
+      {
+        "en": "3.022314549036573e+23",
+        "hi": "3.022314549036573e+23"
+      },
+      {
+        "en": "36893488147419103000",
+        "hi": "36893488147419103000"
+      },
+      {
+        "en": "73786976294838210000",
+        "hi": "73786976294838210000"
+      }
+    ]
+  },
+  {
+    "id": "Q359",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of reflexive and symmetric relations on a set of 4 elements is:",
+      "hi": "4 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
@@ -5899,12 +5953,39 @@
         "hi": "64"
       },
       {
+        "en": "4096",
+        "hi": "4096"
+      },
+      {
         "en": "32",
         "hi": "32"
       },
       {
-        "en": "729",
-        "hi": "729"
+        "en": "1024",
+        "hi": "1024"
+      }
+    ]
+  },
+  {
+    "id": "Q360",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of reflexive and symmetric relations on a set of 5 elements is:",
+      "hi": "5 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
+    },
+    "options": [
+      {
+        "en": "32768",
+        "hi": "32768"
+      },
+      {
+        "en": "1024",
+        "hi": "1024"
+      },
+      {
+        "en": "1048576",
+        "hi": "1048576"
       },
       {
         "en": "512",
@@ -5913,93 +5994,39 @@
     ]
   },
   {
-    "id": "Q358",
+    "id": "Q361",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 4 elements?",
-      "hi": " 4 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 6 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "16384",
+        "hi": "16384"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "2097152",
+        "hi": "2097152"
       },
       {
-        "en": "531441",
-        "hi": "531441"
+        "en": "32768",
+        "hi": "32768"
       },
-      {
-        "en": "65536",
-        "hi": "65536"
-      }
-    ]
-  },
-  {
-    "id": "Q359",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many reflexive relations are possible on a set with 5 elements?",
-      "hi": " 5 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
-    },
-    "options": [
-      {
-        "en": "1048576",
-        "hi": "1048576"
-      },
-      {
-        "en": "524288",
-        "hi": "524288"
-      },
-      {
-        "en": "3486784401",
-        "hi": "3486784401"
-      },
-      {
-        "en": "33554432",
-        "hi": "33554432"
-      }
-    ]
-  },
-  {
-    "id": "Q360",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many reflexive relations are possible on a set with 6 elements?",
-      "hi": " 6 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
-    },
-    "options": [
       {
         "en": "1073741824",
         "hi": "1073741824"
-      },
-      {
-        "en": "536870912",
-        "hi": "536870912"
-      },
-      {
-        "en": "205891132094649",
-        "hi": "205891132094649"
-      },
-      {
-        "en": "68719476736",
-        "hi": "68719476736"
       }
     ]
   },
   {
-    "id": "Q361",
+    "id": "Q362",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 7 elements?",
-      "hi": " 7 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 7 elements is:",
+      "hi": "7 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
@@ -6007,178 +6034,151 @@
         "hi": "4398046511104"
       },
       {
-        "en": "2199023255552",
-        "hi": "2199023255552"
+        "en": "1048576",
+        "hi": "1048576"
       },
       {
-        "en": "109418989131512370000",
-        "hi": "109418989131512370000"
+        "en": "268435456",
+        "hi": "268435456"
       },
       {
-        "en": "562949953421312",
-        "hi": "562949953421312"
-      }
-    ]
-  },
-  {
-    "id": "Q362",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many reflexive relations are possible on a set with 8 elements?",
-      "hi": " 8 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
-    },
-    "options": [
-      {
-        "en": "72057594037927940",
-        "hi": "72057594037927940"
-      },
-      {
-        "en": "36028797018963970",
-        "hi": "36028797018963970"
-      },
-      {
-        "en": "5.233476330273606e+26",
-        "hi": "5.233476330273606e+26"
-      },
-      {
-        "en": "18446744073709552000",
-        "hi": "18446744073709552000"
+        "en": "2097152",
+        "hi": "2097152"
       }
     ]
   },
   {
     "id": "Q363",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 2 elements?",
-      "hi": " 2 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 8 elements is:",
+      "hi": "8 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "268435456",
+        "hi": "268435456"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "72057594037927940",
+        "hi": "72057594037927940"
       },
       {
-        "en": "9",
-        "hi": "9"
+        "en": "134217728",
+        "hi": "134217728"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "68719476736",
+        "hi": "68719476736"
       }
     ]
   },
   {
     "id": "Q364",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 3 elements?",
-      "hi": " 3 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 9 elements is:",
+      "hi": "9 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "35184372088832",
+        "hi": "35184372088832"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "68719476736",
+        "hi": "68719476736"
       },
       {
-        "en": "729",
-        "hi": "729"
+        "en": "4.722366482869645e+21",
+        "hi": "4.722366482869645e+21"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "34359738368",
+        "hi": "34359738368"
       }
     ]
   },
   {
     "id": "Q365",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 4 elements?",
-      "hi": " 4 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 10 elements is:",
+      "hi": "10 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "17592186044416",
+        "hi": "17592186044416"
       },
       {
-        "en": "2048",
-        "hi": "2048"
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
       },
       {
-        "en": "531441",
-        "hi": "531441"
+        "en": "35184372088832",
+        "hi": "35184372088832"
       },
       {
-        "en": "65536",
-        "hi": "65536"
+        "en": "1.2379400392853803e+27",
+        "hi": "1.2379400392853803e+27"
       }
     ]
   },
   {
     "id": "Q366",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 5 elements?",
-      "hi": " 5 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The number of reflexive and symmetric relations on a set of 11 elements is:",
+      "hi": "11 अवयवों वाले समुच्चय पर स्वतुल्य तथा सममित संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "1.298074214633707e+33",
+        "hi": "1.298074214633707e+33"
       },
       {
-        "en": "524288",
-        "hi": "524288"
+        "en": "18014398509481984",
+        "hi": "18014398509481984"
       },
       {
-        "en": "3486784401",
-        "hi": "3486784401"
+        "en": "73786976294838210000",
+        "hi": "73786976294838210000"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "36028797018963970",
+        "hi": "36028797018963970"
       }
     ]
   },
   {
     "id": "Q367",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many reflexive relations are possible on a set with 6 elements?",
-      "hi": " 6 अवयवों वाले समुच्चय पर कितने स्वतुल्य संबंध संभव हैं?"
+      "en": "The total number of antisymmetric relations on a set with 2 elements is:",
+      "hi": "2 अवयवों वाले समुच्चय पर प्रतिसममित (antisymmetric) संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "1073741824",
-        "hi": "1073741824"
+        "en": "12",
+        "hi": "12"
       },
       {
-        "en": "536870912",
-        "hi": "536870912"
+        "en": "3",
+        "hi": "3"
       },
       {
-        "en": "205891132094649",
-        "hi": "205891132094649"
+        "en": "16",
+        "hi": "16"
       },
       {
-        "en": "68719476736",
-        "hi": "68719476736"
+        "en": "18",
+        "hi": "18"
       }
     ]
   },
@@ -6374,324 +6374,324 @@
   {
     "id": "Q375",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 2 elements?",
-      "hi": " 2 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The total number of antisymmetric relations on a set with 3 elements is:",
+      "hi": "3 अवयवों वाले समुच्चय पर प्रतिसममित (antisymmetric) संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "8",
-        "hi": "8"
+        "en": "220",
+        "hi": "220"
       },
       {
-        "en": "16",
-        "hi": "16"
+        "en": "216",
+        "hi": "216"
       },
       {
         "en": "27",
         "hi": "27"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "512",
+        "hi": "512"
       }
     ]
   },
   {
     "id": "Q376",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 3 elements?",
-      "hi": " 3 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The total number of antisymmetric relations on a set with 4 elements is:",
+      "hi": "4 अवयवों वाले समुच्चय पर प्रतिसममित (antisymmetric) संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "65536",
+        "hi": "65536"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "5184",
+        "hi": "5184"
+      },
+      {
+        "en": "11664",
+        "hi": "11664"
       },
       {
         "en": "729",
         "hi": "729"
-      },
-      {
-        "en": "8",
-        "hi": "8"
       }
     ]
   },
   {
     "id": "Q377",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 4 elements?",
-      "hi": " 4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The total number of antisymmetric relations on a set with 5 elements is:",
+      "hi": "5 अवयवों वाले समुच्चय पर प्रतिसममित (antisymmetric) संबंधों की कुल संख्या है:"
     },
     "options": [
-      {
-        "en": "1024",
-        "hi": "1024"
-      },
-      {
-        "en": "65536",
-        "hi": "65536"
-      },
       {
         "en": "59049",
         "hi": "59049"
       },
       {
-        "en": "64",
-        "hi": "64"
+        "en": "33554432",
+        "hi": "33554432"
+      },
+      {
+        "en": "248832",
+        "hi": "248832"
+      },
+      {
+        "en": "1889568",
+        "hi": "1889568"
       }
     ]
   },
   {
     "id": "Q378",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 5 elements?",
-      "hi": " 5 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The total number of antisymmetric relations on a set with 6 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय पर प्रतिसममित (antisymmetric) संबंधों की कुल संख्या है:"
     },
     "options": [
       {
-        "en": "32768",
-        "hi": "32768"
-      },
-      {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "918330048",
+        "hi": "918330048"
       },
       {
         "en": "14348907",
         "hi": "14348907"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "68719476736",
+        "hi": "68719476736"
+      },
+      {
+        "en": "23887872",
+        "hi": "23887872"
       }
     ]
   },
   {
     "id": "Q379",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 6 elements?",
-      "hi": " 6 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 4 elements onto a set of 2 elements is:",
+      "hi": "4 अवयवों वाले समुच्चय से 2 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "2097152",
-        "hi": "2097152"
+        "en": "12",
+        "hi": "12"
       },
       {
-        "en": "68719476736",
-        "hi": "68719476736"
-      },
-      {
-        "en": "10460353203",
-        "hi": "10460353203"
-      },
-      {
-        "en": "32768",
-        "hi": "32768"
-      }
-    ]
-  },
-  {
-    "id": "Q380",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many symmetric relations are possible on a set with 7 elements?",
-      "hi": " 7 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
-    },
-    "options": [
-      {
-        "en": "268435456",
-        "hi": "268435456"
-      },
-      {
-        "en": "562949953421312",
-        "hi": "562949953421312"
-      },
-      {
-        "en": "22876792454961",
-        "hi": "22876792454961"
-      },
-      {
-        "en": "2097152",
-        "hi": "2097152"
-      }
-    ]
-  },
-  {
-    "id": "Q381",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many symmetric relations are possible on a set with 8 elements?",
-      "hi": " 8 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
-    },
-    "options": [
-      {
-        "en": "68719476736",
-        "hi": "68719476736"
-      },
-      {
-        "en": "18446744073709552000",
-        "hi": "18446744073709552000"
-      },
-      {
-        "en": "150094635296999140",
-        "hi": "150094635296999140"
-      },
-      {
-        "en": "268435456",
-        "hi": "268435456"
-      }
-    ]
-  },
-  {
-    "id": "Q382",
-    "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
-    "question": {
-      "en": "How many symmetric relations are possible on a set with 2 elements?",
-      "hi": " 2 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "hi": "8"
+        "en": "14",
+        "hi": "14"
       },
       {
         "en": "16",
         "hi": "16"
       },
       {
-        "en": "27",
-        "hi": "27"
+        "en": "17",
+        "hi": "17"
+      }
+    ]
+  },
+  {
+    "id": "Q380",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of surjective (onto) functions from a set of 4 elements onto a set of 3 elements is:",
+      "hi": "4 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "78",
+        "hi": "78"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "24",
+        "hi": "24"
+      },
+      {
+        "en": "36",
+        "hi": "36"
+      },
+      {
+        "en": "81",
+        "hi": "81"
+      }
+    ]
+  },
+  {
+    "id": "Q381",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of surjective (onto) functions from a set of 4 elements onto a set of 4 elements is:",
+      "hi": "4 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "256",
+        "hi": "256"
+      },
+      {
+        "en": "252",
+        "hi": "252"
+      },
+      {
+        "en": "28",
+        "hi": "28"
+      },
+      {
+        "en": "24",
+        "hi": "24"
+      }
+    ]
+  },
+  {
+    "id": "Q382",
+    "difficulty": "hard",
+    "source": "STEP 7C Verified Sets & Relations Bank",
+    "question": {
+      "en": "The number of surjective (onto) functions from a set of 5 elements onto a set of 2 elements is:",
+      "hi": "5 अवयवों वाले समुच्चय से 2 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
+    },
+    "options": [
+      {
+        "en": "30",
+        "hi": "30"
+      },
+      {
+        "en": "32",
+        "hi": "32"
+      },
+      {
+        "en": "33",
+        "hi": "33"
+      },
+      {
+        "en": "20",
+        "hi": "20"
       }
     ]
   },
   {
     "id": "Q383",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 3 elements?",
-      "hi": " 3 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 5 elements onto a set of 3 elements is:",
+      "hi": "5 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "60",
+        "hi": "60"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "150",
+        "hi": "150"
       },
       {
-        "en": "729",
-        "hi": "729"
+        "en": "243",
+        "hi": "243"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "240",
+        "hi": "240"
       }
     ]
   },
   {
     "id": "Q384",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 4 elements?",
-      "hi": " 4 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 5 elements onto a set of 4 elements is:",
+      "hi": "5 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
+        "en": "1020",
+        "hi": "1020"
+      },
+      {
+        "en": "120",
+        "hi": "120"
+      },
+      {
+        "en": "240",
+        "hi": "240"
+      },
+      {
         "en": "1024",
         "hi": "1024"
-      },
-      {
-        "en": "65536",
-        "hi": "65536"
-      },
-      {
-        "en": "59049",
-        "hi": "59049"
-      },
-      {
-        "en": "64",
-        "hi": "64"
       }
     ]
   },
   {
     "id": "Q385",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 5 elements?",
-      "hi": " 5 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 6 elements onto a set of 2 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय से 2 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "32768",
-        "hi": "32768"
+        "en": "64",
+        "hi": "64"
       },
       {
-        "en": "33554432",
-        "hi": "33554432"
+        "en": "65",
+        "hi": "65"
       },
       {
-        "en": "14348907",
-        "hi": "14348907"
+        "en": "30",
+        "hi": "30"
       },
       {
-        "en": "1024",
-        "hi": "1024"
+        "en": "62",
+        "hi": "62"
       }
     ]
   },
   {
     "id": "Q386",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many symmetric relations are possible on a set with 6 elements?",
-      "hi": " 6 अवयवों वाले समुच्चय पर कितने सममित संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 6 elements onto a set of 3 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "2097152",
-        "hi": "2097152"
+        "en": "540",
+        "hi": "540"
       },
       {
-        "en": "68719476736",
-        "hi": "68719476736"
+        "en": "729",
+        "hi": "729"
       },
       {
-        "en": "10460353203",
-        "hi": "10460353203"
+        "en": "726",
+        "hi": "726"
       },
       {
-        "en": "32768",
-        "hi": "32768"
+        "en": "120",
+        "hi": "120"
       }
     ]
   },
@@ -7022,189 +7022,189 @@
   {
     "id": "Q399",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 2-element set A to an 1-element set B?",
-      "hi": " 2 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 6 elements onto a set of 4 elements is:",
+      "hi": "6 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4",
-        "hi": "4"
+        "en": "360",
+        "hi": "360"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "1560",
+        "hi": "1560"
       },
       {
-        "en": "2",
-        "hi": "2"
+        "en": "4096",
+        "hi": "4096"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "4092",
+        "hi": "4092"
       }
     ]
   },
   {
     "id": "Q400",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 3-element set A to an 2-element set B?",
-      "hi": " 3 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 7 elements onto a set of 2 elements is:",
+      "hi": "7 अवयवों वाले समुच्चय से 2 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "129",
+        "hi": "129"
       },
       {
-        "en": "6",
-        "hi": "6"
+        "en": "42",
+        "hi": "42"
       },
       {
-        "en": "9",
-        "hi": "9"
+        "en": "126",
+        "hi": "126"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "128",
+        "hi": "128"
       }
     ]
   },
   {
     "id": "Q401",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 4-element set A to an 3-element set B?",
-      "hi": " 4 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 7 elements onto a set of 3 elements is:",
+      "hi": "7 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "4096",
-        "hi": "4096"
+        "en": "2187",
+        "hi": "2187"
       },
       {
-        "en": "12",
-        "hi": "12"
+        "en": "2184",
+        "hi": "2184"
       },
       {
-        "en": "64",
-        "hi": "64"
+        "en": "210",
+        "hi": "210"
       },
       {
-        "en": "128",
-        "hi": "128"
+        "en": "1806",
+        "hi": "1806"
       }
     ]
   },
   {
     "id": "Q402",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 5-element set A to an 4-element set B?",
-      "hi": " 5 अवयवों वाले A से 4 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "The number of surjective (onto) functions from a set of 7 elements onto a set of 4 elements is:",
+      "hi": "7 अवयवों वाले समुच्चय से 4 अवयवों वाले समुच्चय पर आच्छादक (onto) फलनों की संख्या है:"
     },
     "options": [
       {
-        "en": "1048576",
-        "hi": "1048576"
+        "en": "8400",
+        "hi": "8400"
       },
       {
-        "en": "20",
-        "hi": "20"
+        "en": "16384",
+        "hi": "16384"
       },
       {
-        "en": "625",
-        "hi": "625"
+        "en": "16380",
+        "hi": "16380"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "840",
+        "hi": "840"
       }
     ]
   },
   {
     "id": "Q403",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 6-element set A to an 1-element set B?",
-      "hi": " 6 अवयवों वाले A से 1 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "In a survey, n(A) = 40, n(B) = 35, n(C) = 30, n(A∩B) = 12, n(B∩C) = 10, n(C∩A) = 8, and n(A∩B∩C) = 4. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=40, n(B)=35, n(C)=30, n(A∩B)=12, n(B∩C)=10, n(C∩A)=8 तथा n(A∩B∩C)=4 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "105",
+        "hi": "105"
       },
       {
-        "en": "6",
-        "hi": "6"
+        "en": "79",
+        "hi": "79"
       },
       {
-        "en": "6",
-        "hi": "6"
+        "en": "71",
+        "hi": "71"
       },
       {
-        "en": "128",
-        "hi": "128"
+        "en": "83",
+        "hi": "83"
       }
     ]
   },
   {
     "id": "Q404",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 7-element set A to an 2-element set B?",
-      "hi": " 7 अवयवों वाले A से 2 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "In a survey, n(A) = 42, n(B) = 37, n(C) = 31, n(A∩B) = 13, n(B∩C) = 11, n(C∩A) = 9, and n(A∩B∩C) = 5. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=42, n(B)=37, n(C)=31, n(A∩B)=13, n(B∩C)=11, n(C∩A)=9 तथा n(A∩B∩C)=5 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "16384",
-        "hi": "16384"
+        "en": "87",
+        "hi": "87"
       },
       {
-        "en": "14",
-        "hi": "14"
+        "en": "110",
+        "hi": "110"
       },
       {
-        "en": "49",
-        "hi": "49"
+        "en": "82",
+        "hi": "82"
       },
       {
-        "en": "512",
-        "hi": "512"
+        "en": "72",
+        "hi": "72"
       }
     ]
   },
   {
     "id": "Q405",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many relations are possible from an 2-element set A to an 3-element set B?",
-      "hi": " 2 अवयवों वाले A से 3 अवयवों वाले B तक कितने संबंध संभव हैं?"
+      "en": "In a survey, n(A) = 44, n(B) = 39, n(C) = 32, n(A∩B) = 14, n(B∩C) = 12, n(C∩A) = 10, and n(A∩B∩C) = 6. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=44, n(B)=39, n(C)=32, n(A∩B)=14, n(B∩C)=12, n(C∩A)=10 तथा n(A∩B∩C)=6 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "64",
-        "hi": "64"
+        "en": "73",
+        "hi": "73"
       },
       {
-        "en": "6",
-        "hi": "6"
+        "en": "91",
+        "hi": "91"
       },
       {
-        "en": "8",
-        "hi": "8"
+        "en": "115",
+        "hi": "115"
       },
       {
-        "en": "32",
-        "hi": "32"
+        "en": "85",
+        "hi": "85"
       }
     ]
   },
@@ -7616,108 +7616,108 @@
   {
     "id": "Q421",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many one-one functions are there from an 2-element set to an 3-element set?",
-      "hi": " 2 अवयवों वाले समुच्चय से 3 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+      "en": "In a survey, n(A) = 46, n(B) = 41, n(C) = 33, n(A∩B) = 15, n(B∩C) = 13, n(C∩A) = 8, and n(A∩B∩C) = 4. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=46, n(B)=41, n(C)=33, n(A∩B)=15, n(B∩C)=13, n(C∩A)=8 तथा n(A∩B∩C)=4 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "6",
-        "hi": "6"
+        "en": "88",
+        "hi": "88"
       },
       {
-        "en": "9",
-        "hi": "9"
+        "en": "80",
+        "hi": "80"
       },
       {
-        "en": "12",
-        "hi": "12"
+        "en": "92",
+        "hi": "92"
       },
       {
-        "en": "7",
-        "hi": "7"
+        "en": "120",
+        "hi": "120"
       }
     ]
   },
   {
     "id": "Q422",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many one-one functions are there from an 3-element set to an 5-element set?",
-      "hi": " 3 अवयवों वाले समुच्चय से 5 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+      "en": "In a survey, n(A) = 48, n(B) = 43, n(C) = 34, n(A∩B) = 16, n(B∩C) = 10, n(C∩A) = 9, and n(A∩B∩C) = 5. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=48, n(B)=43, n(C)=34, n(A∩B)=16, n(B∩C)=10, n(C∩A)=9 तथा n(A∩B∩C)=5 है। n(A∪B∪C) का मान है:"
     },
     "options": [
-      {
-        "en": "60",
-        "hi": "60"
-      },
       {
         "en": "125",
         "hi": "125"
       },
       {
-        "en": "180",
-        "hi": "180"
+        "en": "95",
+        "hi": "95"
       },
       {
-        "en": "61",
-        "hi": "61"
+        "en": "85",
+        "hi": "85"
+      },
+      {
+        "en": "100",
+        "hi": "100"
       }
     ]
   },
   {
     "id": "Q423",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many one-one functions are there from an 4-element set to an 7-element set?",
-      "hi": " 4 अवयवों वाले समुच्चय से 7 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+      "en": "In a survey, n(A) = 50, n(B) = 45, n(C) = 35, n(A∩B) = 12, n(B∩C) = 11, n(C∩A) = 10, and n(A∩B∩C) = 6. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=50, n(B)=45, n(C)=35, n(A∩B)=12, n(B∩C)=11, n(C∩A)=10 तथा n(A∩B∩C)=6 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "840",
-        "hi": "840"
+        "en": "109",
+        "hi": "109"
       },
       {
-        "en": "2401",
-        "hi": "2401"
+        "en": "130",
+        "hi": "130"
       },
       {
-        "en": "3360",
-        "hi": "3360"
+        "en": "103",
+        "hi": "103"
       },
       {
-        "en": "841",
-        "hi": "841"
+        "en": "91",
+        "hi": "91"
       }
     ]
   },
   {
     "id": "Q424",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many one-one functions are there from an 5-element set to an 6-element set?",
-      "hi": " 5 अवयवों वाले समुच्चय से 6 अवयवों वाले समुच्चय में कितने एकैकी फलन हैं?"
+      "en": "In a survey, n(A) = 52, n(B) = 47, n(C) = 36, n(A∩B) = 13, n(B∩C) = 12, n(C∩A) = 8, and n(A∩B∩C) = 4. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=52, n(B)=47, n(C)=36, n(A∩B)=13, n(B∩C)=12, n(C∩A)=8 तथा n(A∩B∩C)=4 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "720",
-        "hi": "720"
+        "en": "98",
+        "hi": "98"
       },
       {
-        "en": "7776",
-        "hi": "7776"
+        "en": "110",
+        "hi": "110"
       },
       {
-        "en": "3600",
-        "hi": "3600"
+        "en": "135",
+        "hi": "135"
       },
       {
-        "en": "721",
-        "hi": "721"
+        "en": "106",
+        "hi": "106"
       }
     ]
   },
@@ -8372,27 +8372,27 @@
   {
     "id": "Q449",
     "difficulty": "hard",
-    "source": "Original VenuJEE (verified)",
+    "source": "STEP 7C Verified Sets & Relations Bank",
     "question": {
-      "en": "How many subsets of {1,2,...,8} contain no two consecutive integers?",
-      "hi": "{1,2,...,8} के कितने उपसमुच्चयों में कोई दो क्रमागत पूर्णांक नहीं हैं?"
+      "en": "In a survey, n(A) = 54, n(B) = 49, n(C) = 37, n(A∩B) = 14, n(B∩C) = 13, n(C∩A) = 9, and n(A∩B∩C) = 5. What is n(A∪B∪C)?",
+      "hi": "एक सर्वेक्षण में n(A)=54, n(B)=49, n(C)=37, n(A∩B)=14, n(B∩C)=13, n(C∩A)=9 तथा n(A∩B∩C)=5 है। n(A∪B∪C) का मान है:"
     },
     "options": [
       {
-        "en": "89",
-        "hi": "89"
+        "en": "109",
+        "hi": "109"
       },
       {
-        "en": "88",
-        "hi": "88"
+        "en": "99",
+        "hi": "99"
       },
       {
-        "en": "90",
-        "hi": "90"
+        "en": "114",
+        "hi": "114"
       },
       {
-        "en": "256",
-        "hi": "256"
+        "en": "140",
+        "hi": "140"
       }
     ]
   },
@@ -9773,4 +9773,4 @@
       }
     ]
   }
-];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=='undefined'?globalThis:this);
+];if(typeof module!=="undefined"&&module.exports)module.exports=bank;(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).hard=bank;})(typeof globalThis!=="undefined"?globalThis:this);

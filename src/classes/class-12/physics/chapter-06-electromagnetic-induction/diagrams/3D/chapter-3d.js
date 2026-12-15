@@ -1,0 +1,26 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s0",{"en":"3D · Magnetic flux; area vector; orientation; SI unit.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s1",{"en":"3D · Discovery and phenomenon of electromagnetic induction.","hi":"3D · Discovery and phenomenon of electromagnetic induction. — अवधारणा","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s2",{"en":"3D · Faraday's experiments; changing flux by changing B, area or angle.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s3",{"en":"3D · Faraday's first and second laws; induced emf and rate of flux change.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s4",{"en":"3D · Lenz's law; direction of induced current; conservation of energy explanation.","hi":"3D · फैराडे-लेंज़ नियम, गतिक EMF, भँवर धाराएँ एवं स्व/अन्योन्य प्रेरकत्व","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s7",{"en":"3D · Flux linkage and N-turn coil.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s9",{"en":"3D · Eddy currents: cause, direction, heating, damping and applications.","hi":"3D · जूल तापन प्रभाव एवं विद्युत शक्ति ($P = VI = I^2R = V^2/R$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s16",{"en":"3D · Generator principle link; flux-time and emf-time graphs.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s17",{"en":"3D · Rotating coil and changing flux; sign and peak emf (bridge to AC).","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s18",{"en":"3D · Applications: induction cooktop, transformer principle, magnetic braking.","hi":"3D · प्रत्यावर्ती धारा, RMS मान, प्रतिघात, श्रेणी LCR अनुनाद एवं ट्रांसफॉर्मर","baseKind":"emi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-electromagnetic-induction_s19",{"en":"3D · Flux linkage, coil orientation and graph-based numerical problems.","hi":"3D · विद्युत फ्लक्स एवं गाउस का नियम ($\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{enc}}/\\varepsilon_0$)","baseKind":"emi3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-electromagnetic-induction";});
+  if(ch&&ch.sections&&ch.sections[0])ch.sections[0].d3="d3_physics-electromagnetic-induction_s0";
+  if(ch&&ch.sections&&ch.sections[1])ch.sections[1].d3="d3_physics-electromagnetic-induction_s1";
+  if(ch&&ch.sections&&ch.sections[2])ch.sections[2].d3="d3_physics-electromagnetic-induction_s2";
+  if(ch&&ch.sections&&ch.sections[3])ch.sections[3].d3="d3_physics-electromagnetic-induction_s3";
+  if(ch&&ch.sections&&ch.sections[4])ch.sections[4].d3="d3_physics-electromagnetic-induction_s4";
+  if(ch&&ch.sections&&ch.sections[7])ch.sections[7].d3="d3_physics-electromagnetic-induction_s7";
+  if(ch&&ch.sections&&ch.sections[9])ch.sections[9].d3="d3_physics-electromagnetic-induction_s9";
+  if(ch&&ch.sections&&ch.sections[16])ch.sections[16].d3="d3_physics-electromagnetic-induction_s16";
+  if(ch&&ch.sections&&ch.sections[17])ch.sections[17].d3="d3_physics-electromagnetic-induction_s17";
+  if(ch&&ch.sections&&ch.sections[18])ch.sections[18].d3="d3_physics-electromagnetic-induction_s18";
+  if(ch&&ch.sections&&ch.sections[19])ch.sections[19].d3="d3_physics-electromagnetic-induction_s19";
+})();

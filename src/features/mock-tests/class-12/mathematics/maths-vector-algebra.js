@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-vector-algebra"]={"questions": [{"id": "maths-vector-algebra_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + 3i)| ≤ 2, maximum value of |z − (6 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 3i)| ≤ 2 हो, तो |z − (6 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "20.56", "hi": "20.56"}, {"en": "17.56", "hi": "17.56"}, {"en": "13.56", "hi": "13.56"}, {"en": "15.56", "hi": "15.56"}]}, {"id": "maths-vector-algebra_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^561 is divided by prime 19:", "hi": "[ओलंपियाड] 2^561 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-vector-algebra_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-vector-algebra_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}]}, {"id": "maths-vector-algebra_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "240240", "hi": "240240"}, {"en": "2002", "hi": "2002"}, {"en": "2016", "hi": "2016"}, {"en": "1997", "hi": "1997"}]}, {"id": "maths-vector-algebra_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 0i)| ≤ 6, maximum value of |z − (-11 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 0i)| ≤ 6 हो, तो |z − (-11 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "29.81", "hi": "29.81"}, {"en": "14.81", "hi": "14.81"}, {"en": "20.81", "hi": "20.81"}, {"en": "26.81", "hi": "26.81"}]}, {"id": "maths-vector-algebra_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^50 is divided by prime 5:", "hi": "[ओलंपियाड] 4^50 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "10648", "hi": "10648"}, {"en": "11.0", "hi": "11.0"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}]}, {"id": "maths-vector-algebra_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}]}, {"id": "maths-vector-algebra_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "160392960", "hi": "160392960"}, {"en": "31842", "hi": "31842"}, {"en": "31824", "hi": "31824"}, {"en": "31817", "hi": "31817"}]}, {"id": "maths-vector-algebra_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + 4i)| ≤ 3, maximum value of |z − (12 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 4i)| ≤ 3 हो, तो |z − (12 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "21.23", "hi": "21.23"}, {"en": "18.23", "hi": "18.23"}, {"en": "15.23", "hi": "15.23"}, {"en": "12.23", "hi": "12.23"}]}, {"id": "maths-vector-algebra_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^354 is divided by prime 11:", "hi": "[ओलंपियाड] 4^354 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "5.0", "hi": "5.0"}, {"en": "1000", "hi": "1000"}]}, {"id": "maths-vector-algebra_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}]}, {"id": "maths-vector-algebra_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "21", "hi": "21"}, {"en": "19", "hi": "19"}, {"en": "28", "hi": "28"}]}, {"id": "maths-vector-algebra_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (4 + 5i)| ≤ 3, maximum value of |z − (9 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 5i)| ≤ 3 हो, तो |z − (9 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "3.4", "hi": "3.4"}, {"en": "9.4", "hi": "9.4"}, {"en": "12.4", "hi": "12.4"}]}, {"id": "maths-vector-algebra_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^113 is divided by prime 11:", "hi": "[ओलंपियाड] 6^113 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "562.5", "hi": "562.5"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "3375", "hi": "3375"}, {"en": "7.5", "hi": "7.5"}]}, {"id": "maths-vector-algebra_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "360", "hi": "360"}, {"en": "11", "hi": "11"}, {"en": "21", "hi": "21"}]}, {"id": "maths-vector-algebra_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -12i)| ≤ 1, maximum value of |z − (-6 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -12i)| ≤ 1 हो, तो |z − (-6 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "17.79", "hi": "17.79"}, {"en": "18.79", "hi": "18.79"}, {"en": "22.79", "hi": "22.79"}, {"en": "19.79", "hi": "19.79"}]}, {"id": "maths-vector-algebra_Q025", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^487 is divided by prime 11:", "hi": "[ओलंपियाड] 7^487 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "20.83", "hi": "20.83"}, {"en": "125", "hi": "125"}, {"en": "62.5", "hi": "62.5"}, {"en": "2.5", "hi": "2.5"}]}, {"id": "maths-vector-algebra_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}]}, {"id": "maths-vector-algebra_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1836", "hi": "1836"}, {"en": "1816", "hi": "1816"}, {"en": "1820", "hi": "1820"}, {"en": "43680", "hi": "43680"}]}, {"id": "maths-vector-algebra_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + -1i)| ≤ 4, maximum value of |z − (12 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -1i)| ≤ 4 हो, तो |z − (12 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "4.06", "hi": "4.06"}, {"en": "12.06", "hi": "12.06"}, {"en": "15.06", "hi": "15.06"}, {"en": "8.06", "hi": "8.06"}]}, {"id": "maths-vector-algebra_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^219 is divided by prime 11:", "hi": "[ओलंपियाड] 4^219 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}, {"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}]}, {"id": "maths-vector-algebra_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}]}, {"id": "maths-vector-algebra_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q035", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -1i)| ≤ 2, maximum value of |z − (-5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -1i)| ≤ 2 हो, तो |z − (-5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "3.0 (alt 1)", "hi": "3.0 (alt 1)"}]}, {"id": "maths-vector-algebra_Q036", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^1016 is divided by prime 19:", "hi": "[ओलंपियाड] 4^1016 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}]}, {"id": "maths-vector-algebra_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}]}, {"id": "maths-vector-algebra_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "240", "hi": "240"}, {"en": "118", "hi": "118"}, {"en": "136", "hi": "136"}, {"en": "120", "hi": "120"}]}, {"id": "maths-vector-algebra_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (2 + 12i)| ≤ 6, maximum value of |z − (-9 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 12i)| ≤ 6 हो, तो |z − (-9 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "20.18", "hi": "20.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "17.18", "hi": "17.18"}, {"en": "5.18", "hi": "5.18"}]}, {"id": "maths-vector-algebra_Q042", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^645 is divided by prime 17:", "hi": "[ओलंपियाड] 5^645 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}]}, {"id": "maths-vector-algebra_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "247", "hi": "247"}, {"en": "30240", "hi": "30240"}, {"en": "262", "hi": "262"}, {"en": "252", "hi": "252"}]}, {"id": "maths-vector-algebra_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + 8i)| ≤ 1, maximum value of |z − (3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 8i)| ≤ 1 हो, तो |z − (3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "13.85", "hi": "13.85"}, {"en": "10.85", "hi": "10.85"}, {"en": "9.85", "hi": "9.85"}, {"en": "8.85", "hi": "8.85"}]}, {"id": "maths-vector-algebra_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^125 is divided by prime 5:", "hi": "[ओलंपियाड] 4^125 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "4000.0", "hi": "4000.0"}, {"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-vector-algebra_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}]}, {"id": "maths-vector-algebra_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (4 + 9i)| ≤ 4, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 9i)| ≤ 4 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "0.39", "hi": "0.39"}, {"en": "3.61", "hi": "3.61"}, {"en": "7.61", "hi": "7.61"}, {"en": "10.61", "hi": "10.61"}]}, {"id": "maths-vector-algebra_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^696 is divided by prime 11:", "hi": "[ओलंपियाड] 9^696 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-vector-algebra_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "12.5", "hi": "12.5"}, {"en": "15625", "hi": "15625"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "7812.5", "hi": "7812.5"}]}, {"id": "maths-vector-algebra_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 5, maximum value of |z − (11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 5 हो, तो |z − (11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "22.0", "hi": "22.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-vector-algebra_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^247 is divided by prime 7:", "hi": "[ओलंपियाड] 5^247 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "8", "hi": "8"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-vector-algebra_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + -8i)| ≤ 6, maximum value of |z − (-2 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -8i)| ≤ 6 हो, तो |z − (-2 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "11.83", "hi": "11.83"}, {"en": "3.17", "hi": "3.17"}, {"en": "2.83", "hi": "2.83"}, {"en": "8.83", "hi": "8.83"}]}, {"id": "maths-vector-algebra_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^74 is divided by prime 7:", "hi": "[ओलंपियाड] 4^74 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}]}, {"id": "maths-vector-algebra_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -9i)| ≤ 3, maximum value of |z − (11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -9i)| ≤ 3 हो, तो |z − (11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "23.02", "hi": "23.02"}, {"en": "29.02", "hi": "29.02"}, {"en": "20.02", "hi": "20.02"}, {"en": "26.02", "hi": "26.02"}]}, {"id": "maths-vector-algebra_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^246 is divided by prime 5:", "hi": "[ओलंपियाड] 2^246 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}]}, {"id": "maths-vector-algebra_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "680", "hi": "680"}, {"en": "4080", "hi": "4080"}, {"en": "697", "hi": "697"}, {"en": "677", "hi": "677"}]}, {"id": "maths-vector-algebra_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -5i)| ≤ 4, maximum value of |z − (-8 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -5i)| ≤ 4 हो, तो |z − (-8 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "17.46", "hi": "17.46"}, {"en": "24.46", "hi": "24.46"}, {"en": "21.46", "hi": "21.46"}, {"en": "13.46", "hi": "13.46"}]}, {"id": "maths-vector-algebra_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^46 is divided by prime 5:", "hi": "[ओलंपियाड] 2^46 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}]}, {"id": "maths-vector-algebra_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 1i)| ≤ 3, maximum value of |z − (-1 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 1i)| ≤ 3 हो, तो |z − (-1 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "5.39", "hi": "5.39"}, {"en": "2.39", "hi": "2.39"}, {"en": "8.39", "hi": "8.39"}, {"en": "11.39", "hi": "11.39"}]}, {"id": "maths-vector-algebra_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^307 is divided by prime 19:", "hi": "[ओलंपियाड] 17^307 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "13.5", "hi": "13.5"}, {"en": "27", "hi": "27"}, {"en": "1.5", "hi": "1.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-vector-algebra_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}]}, {"id": "maths-vector-algebra_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "117", "hi": "117"}, {"en": "720", "hi": "720"}, {"en": "130", "hi": "130"}, {"en": "120", "hi": "120"}]}, {"id": "maths-vector-algebra_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 6i)| ≤ 5, maximum value of |z − (8 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 6i)| ≤ 5 हो, तो |z − (8 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "20.03", "hi": "20.03"}, {"en": "10.03", "hi": "10.03"}, {"en": "15.03", "hi": "15.03"}, {"en": "23.03", "hi": "23.03"}]}, {"id": "maths-vector-algebra_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^398 is divided by prime 11:", "hi": "[ओलंपियाड] 9^398 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "364.5", "hi": "364.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "729", "hi": "729"}, {"en": "121.5", "hi": "121.5"}]}, {"id": "maths-vector-algebra_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}]}, {"id": "maths-vector-algebra_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "21", "hi": "21"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "30", "hi": "30"}]}, {"id": "maths-vector-algebra_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 5i)| ≤ 2, maximum value of |z − (12 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 5i)| ≤ 2 हो, तो |z − (12 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "21.41", "hi": "21.41"}, {"en": "23.41", "hi": "23.41"}, {"en": "25.41", "hi": "25.41"}, {"en": "28.41", "hi": "28.41"}]}, {"id": "maths-vector-algebra_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^229 is divided by prime 5:", "hi": "[ओलंपियाड] 3^229 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}]}, {"id": "maths-vector-algebra_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1680", "hi": "1680"}, {"en": "78", "hi": "78"}, {"en": "70", "hi": "70"}, {"en": "66", "hi": "66"}]}, {"id": "maths-vector-algebra_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 0i)| ≤ 1, maximum value of |z − (-3 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 0i)| ≤ 1 हो, तो |z − (-3 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "11.37", "hi": "11.37"}, {"en": "13.37", "hi": "13.37"}, {"en": "16.37", "hi": "16.37"}, {"en": "12.37", "hi": "12.37"}]}, {"id": "maths-vector-algebra_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^44 is divided by prime 7:", "hi": "[ओलंपियाड] 5^44 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "216", "hi": "216"}]}, {"id": "maths-vector-algebra_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}]}, {"id": "maths-vector-algebra_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "217", "hi": "217"}, {"en": "232", "hi": "232"}, {"en": "1320", "hi": "1320"}, {"en": "220", "hi": "220"}]}, {"id": "maths-vector-algebra_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 11i)| ≤ 2, maximum value of |z − (3 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 11i)| ≤ 2 हो, तो |z − (3 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "25.35", "hi": "25.35"}, {"en": "21.35", "hi": "21.35"}, {"en": "28.35", "hi": "28.35"}, {"en": "23.35", "hi": "23.35"}]}, {"id": "maths-vector-algebra_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^803 is divided by prime 13:", "hi": "[ओलंपियाड] 11^803 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-vector-algebra_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4368", "hi": "4368"}, {"en": "524160", "hi": "524160"}, {"en": "4384", "hi": "4384"}, {"en": "4363", "hi": "4363"}]}, {"id": "maths-vector-algebra_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -3i)| ≤ 3, maximum value of |z − (-9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -3i)| ≤ 3 हो, तो |z − (-9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "14.4", "hi": "14.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "17.4", "hi": "17.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-vector-algebra_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^330 is divided by prime 19:", "hi": "[ओलंपियाड] 11^330 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}]}, {"id": "maths-vector-algebra_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q103", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "34", "hi": "34"}, {"en": "72", "hi": "72"}, {"en": "36", "hi": "36"}]}, {"id": "maths-vector-algebra_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -12i)| ≤ 4, maximum value of |z − (2 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -12i)| ≤ 4 हो, तो |z − (2 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.64", "hi": "16.64"}, {"en": "23.64", "hi": "23.64"}, {"en": "12.64", "hi": "12.64"}, {"en": "20.64", "hi": "20.64"}]}, {"id": "maths-vector-algebra_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^670 is divided by prime 19:", "hi": "[ओलंपियाड] 4^670 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-vector-algebra_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}]}, {"id": "maths-vector-algebra_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3446", "hi": "3446"}, {"en": "17297280", "hi": "17297280"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}]}, {"id": "maths-vector-algebra_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 3i)| ≤ 6, maximum value of |z − (1 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 3i)| ≤ 6 हो, तो |z − (1 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "8.24", "hi": "8.24"}, {"en": "11.24", "hi": "11.24"}, {"en": "3.76", "hi": "3.76"}, {"en": "2.24", "hi": "2.24"}]}, {"id": "maths-vector-algebra_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^191 is divided by prime 5:", "hi": "[ओलंपियाड] 2^191 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "9.5", "hi": "9.5"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "1143.17", "hi": "1143.17"}, {"en": "6859", "hi": "6859"}]}, {"id": "maths-vector-algebra_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}]}, {"id": "maths-vector-algebra_Q113", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5040", "hi": "5040"}, {"en": "7", "hi": "7"}, {"en": "1", "hi": "1"}, {"en": "14", "hi": "14"}]}, {"id": "maths-vector-algebra_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -10i)| ≤ 4, maximum value of |z − (-2 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -10i)| ≤ 4 हो, तो |z − (-2 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "20.88", "hi": "20.88"}, {"en": "24.88", "hi": "24.88"}, {"en": "27.88", "hi": "27.88"}, {"en": "16.88", "hi": "16.88"}]}, {"id": "maths-vector-algebra_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^206 is divided by prime 5:", "hi": "[ओलंपियाड] 3^206 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}]}, {"id": "maths-vector-algebra_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 1i)| ≤ 6, maximum value of |z − (-8 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 1i)| ≤ 6 हो, तो |z − (-8 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "20.25", "hi": "20.25"}, {"en": "26.25", "hi": "26.25"}, {"en": "14.25", "hi": "14.25"}, {"en": "29.25", "hi": "29.25"}]}, {"id": "maths-vector-algebra_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^280 is divided by prime 13:", "hi": "[ओलंपियाड] 8^280 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "5832", "hi": "5832"}, {"en": "972.0", "hi": "972.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-vector-algebra_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-vector-algebra_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "24024", "hi": "24024"}, {"en": "997", "hi": "997"}, {"en": "1015", "hi": "1015"}, {"en": "1001", "hi": "1001"}]}, {"id": "maths-vector-algebra_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 5i)| ≤ 6, maximum value of |z − (9 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 5i)| ≤ 6 हो, तो |z − (9 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-vector-algebra_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^1287 is divided by prime 17:", "hi": "[ओलंपियाड] 11^1287 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "32.0", "hi": "32.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-vector-algebra_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -7i)| ≤ 3, maximum value of |z − (0 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -7i)| ≤ 3 हो, तो |z − (0 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "12.49", "hi": "12.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "15.49", "hi": "15.49"}, {"en": "6.49", "hi": "6.49"}]}, {"id": "maths-vector-algebra_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^769 is divided by prime 13:", "hi": "[ओलंपियाड] 5^769 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -10i)| ≤ 6, maximum value of |z − (-1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -10i)| ≤ 6 हो, तो |z − (-1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "19.45", "hi": "19.45"}, {"en": "7.45", "hi": "7.45"}, {"en": "13.45", "hi": "13.45"}, {"en": "22.45", "hi": "22.45"}]}, {"id": "maths-vector-algebra_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^1394 is divided by prime 19:", "hi": "[ओलंपियाड] 13^1394 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}]}, {"id": "maths-vector-algebra_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-vector-algebra_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "90", "hi": "90"}, {"en": "43", "hi": "43"}, {"en": "45", "hi": "45"}]}, {"id": "maths-vector-algebra_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -5i)| ≤ 3, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -5i)| ≤ 3 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "8.66", "hi": "8.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "17.66", "hi": "17.66"}, {"en": "14.66", "hi": "14.66"}]}, {"id": "maths-vector-algebra_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^62 is divided by prime 13:", "hi": "[ओलंपियाड] 4^62 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "2456.5", "hi": "2456.5"}, {"en": "8.5", "hi": "8.5"}, {"en": "818.83", "hi": "818.83"}, {"en": "4913", "hi": "4913"}]}, {"id": "maths-vector-algebra_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}]}, {"id": "maths-vector-algebra_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "286", "hi": "286"}, {"en": "1716", "hi": "1716"}, {"en": "283", "hi": "283"}, {"en": "299", "hi": "299"}]}, {"id": "maths-vector-algebra_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 9i)| ≤ 4, maximum value of |z − (8 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 9i)| ≤ 4 हो, तो |z − (8 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "24.26", "hi": "24.26"}, {"en": "13.26", "hi": "13.26"}, {"en": "21.26", "hi": "21.26"}, {"en": "17.26", "hi": "17.26"}]}, {"id": "maths-vector-algebra_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^109 is divided by prime 11:", "hi": "[ओलंपियाड] 9^109 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}]}, {"id": "maths-vector-algebra_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 11i)| ≤ 4, maximum value of |z − (-2 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 11i)| ≤ 4 हो, तो |z − (-2 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "23.42", "hi": "23.42"}, {"en": "15.42", "hi": "15.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "26.42", "hi": "26.42"}]}, {"id": "maths-vector-algebra_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^405 is divided by prime 11:", "hi": "[ओलंपियाड] 7^405 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}]}, {"id": "maths-vector-algebra_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}]}, {"id": "maths-vector-algebra_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "792", "hi": "792"}, {"en": "785", "hi": "785"}, {"en": "804", "hi": "804"}, {"en": "3991680", "hi": "3991680"}]}, {"id": "maths-vector-algebra_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 12i)| ≤ 3, maximum value of |z − (-1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 12i)| ≤ 3 हो, तो |z − (-1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "18.65", "hi": "18.65"}, {"en": "12.65", "hi": "12.65"}, {"en": "15.65", "hi": "15.65"}, {"en": "9.65", "hi": "9.65"}]}, {"id": "maths-vector-algebra_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^258 is divided by prime 5:", "hi": "[ओलंपियाड] 3^258 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 2i)| ≤ 3, maximum value of |z − (8 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 2i)| ≤ 3 हो, तो |z − (8 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "28.36", "hi": "28.36"}, {"en": "25.36", "hi": "25.36"}, {"en": "22.36", "hi": "22.36"}, {"en": "19.36", "hi": "19.36"}]}, {"id": "maths-vector-algebra_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^209 is divided by prime 7:", "hi": "[ओलंपियाड] 6^209 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-vector-algebra_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "7920", "hi": "7920"}, {"en": "330", "hi": "330"}, {"en": "326", "hi": "326"}]}, {"id": "maths-vector-algebra_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 11i)| ≤ 1, maximum value of |z − (-7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 11i)| ≤ 1 हो, तो |z − (-7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "maths-vector-algebra_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^159 is divided by prime 19:", "hi": "[ओलंपियाड] 9^159 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-vector-algebra_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}]}, {"id": "maths-vector-algebra_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17160", "hi": "17160"}, {"en": "711", "hi": "711"}, {"en": "715", "hi": "715"}, {"en": "728", "hi": "728"}]}, {"id": "maths-vector-algebra_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -12i)| ≤ 4, maximum value of |z − (11 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -12i)| ≤ 4 हो, तो |z − (11 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-vector-algebra_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^285 is divided by prime 19:", "hi": "[ओलंपियाड] 17^285 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-vector-algebra_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "1543.5", "hi": "1543.5"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "9261", "hi": "9261"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-vector-algebra_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 5i)| ≤ 5, maximum value of |z − (-3 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 5i)| ≤ 5 हो, तो |z − (-3 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "2.07", "hi": "2.07"}, {"en": "15.07", "hi": "15.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "12.07", "hi": "12.07"}]}, {"id": "maths-vector-algebra_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^505 is divided by prime 11:", "hi": "[ओलंपियाड] 5^505 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1710", "hi": "1710"}, {"en": "1235520", "hi": "1235520"}, {"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}]}, {"id": "maths-vector-algebra_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -3i)| ≤ 5, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -3i)| ≤ 5 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "15.13", "hi": "15.13"}, {"en": "10.13", "hi": "10.13"}, {"en": "20.13", "hi": "20.13"}, {"en": "23.13", "hi": "23.13"}]}, {"id": "maths-vector-algebra_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^322 is divided by prime 7:", "hi": "[ओलंपियाड] 4^322 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}, {"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}]}, {"id": "maths-vector-algebra_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}]}, {"id": "maths-vector-algebra_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2520", "hi": "2520"}, {"en": "21", "hi": "21"}, {"en": "16", "hi": "16"}, {"en": "28", "hi": "28"}]}, {"id": "maths-vector-algebra_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -12i)| ≤ 3, maximum value of |z − (-8 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -12i)| ≤ 3 हो, तो |z − (-8 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "20.8", "hi": "20.8"}, {"en": "23.8", "hi": "23.8"}, {"en": "14.8", "hi": "14.8"}, {"en": "17.8", "hi": "17.8"}]}, {"id": "maths-vector-algebra_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^281 is divided by prime 7:", "hi": "[ओलंपियाड] 6^281 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "364", "hi": "364"}, {"en": "378", "hi": "378"}, {"en": "361", "hi": "361"}, {"en": "2184", "hi": "2184"}]}, {"id": "maths-vector-algebra_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -4i)| ≤ 2, maximum value of |z − (8 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -4i)| ≤ 2 हो, तो |z − (8 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-vector-algebra_Q176", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^163 is divided by prime 7:", "hi": "[ओलंपियाड] 2^163 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "323", "hi": "323"}, {"en": "1663200", "hi": "1663200"}, {"en": "330", "hi": "330"}, {"en": "341", "hi": "341"}]}, {"id": "maths-vector-algebra_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 10i)| ≤ 6, maximum value of |z − (2 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 10i)| ≤ 6 हो, तो |z − (2 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "13.93", "hi": "13.93"}, {"en": "7.93", "hi": "7.93"}, {"en": "22.93", "hi": "22.93"}, {"en": "19.93", "hi": "19.93"}]}, {"id": "maths-vector-algebra_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^77 is divided by prime 5:", "hi": "[ओलंपियाड] 2^77 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4896", "hi": "4896"}, {"en": "834", "hi": "834"}, {"en": "816", "hi": "816"}, {"en": "813", "hi": "813"}]}, {"id": "maths-vector-algebra_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -9i)| ≤ 5, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -9i)| ≤ 5 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "29.59", "hi": "29.59"}, {"en": "21.59", "hi": "21.59"}, {"en": "16.59", "hi": "16.59"}, {"en": "26.59", "hi": "26.59"}]}, {"id": "maths-vector-algebra_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^305 is divided by prime 13:", "hi": "[ओलंपियाड] 6^305 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6", "hi": "6"}, {"en": "720", "hi": "720"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -11i)| ≤ 3, maximum value of |z − (12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -11i)| ≤ 3 हो, तो |z − (12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "26.1", "hi": "26.1"}, {"en": "20.1", "hi": "20.1"}, {"en": "23.1", "hi": "23.1"}, {"en": "17.1", "hi": "17.1"}]}, {"id": "maths-vector-algebra_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^227 is divided by prime 7:", "hi": "[ओलंपियाड] 2^227 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}]}, {"id": "maths-vector-algebra_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8586", "hi": "8586"}, {"en": "8563", "hi": "8563"}, {"en": "8568", "hi": "8568"}, {"en": "1028160", "hi": "1028160"}]}, {"id": "maths-vector-algebra_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -8i)| ≤ 5, maximum value of |z − (-2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -8i)| ≤ 5 हो, तो |z − (-2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "24.4", "hi": "24.4"}, {"en": "16.4", "hi": "16.4"}, {"en": "21.4", "hi": "21.4"}]}, {"id": "maths-vector-algebra_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^319 is divided by prime 13:", "hi": "[ओलंपियाड] 4^319 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 12i)| ≤ 1, maximum value of |z − (7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 12i)| ≤ 1 हो, तो |z − (7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "14.6", "hi": "14.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "12.6", "hi": "12.6"}, {"en": "17.6", "hi": "17.6"}]}, {"id": "maths-vector-algebra_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^110 is divided by prime 5:", "hi": "[ओलंपियाड] 4^110 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-vector-algebra_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 12i)| ≤ 5, maximum value of |z − (-6 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 12i)| ≤ 5 हो, तो |z − (-6 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "24.65", "hi": "24.65"}, {"en": "14.65", "hi": "14.65"}, {"en": "27.65", "hi": "27.65"}, {"en": "19.65", "hi": "19.65"}]}, {"id": "maths-vector-algebra_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^97 is divided by prime 5:", "hi": "[ओलंपियाड] 3^97 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}]}, {"id": "maths-vector-algebra_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -7i)| ≤ 5, maximum value of |z − (2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -7i)| ≤ 5 हो, तो |z − (2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "12.46", "hi": "12.46"}, {"en": "22.46", "hi": "22.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "25.46", "hi": "25.46"}]}, {"id": "maths-vector-algebra_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^226 is divided by prime 11:", "hi": "[ओलंपियाड] 2^226 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}, {"en": "336", "hi": "336"}]}, {"id": "maths-vector-algebra_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 11i)| ≤ 4, maximum value of |z − (7 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 11i)| ≤ 4 हो, तो |z − (7 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "22.3", "hi": "22.3"}, {"en": "19.3", "hi": "19.3"}, {"en": "15.3", "hi": "15.3"}, {"en": "11.3", "hi": "11.3"}]}, {"id": "maths-vector-algebra_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^134 is divided by prime 7:", "hi": "[ओलंपियाड] 5^134 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 11i)| ≤ 2, maximum value of |z − (2 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 11i)| ≤ 2 हो, तो |z − (2 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "6.06", "hi": "6.06"}, {"en": "10.06", "hi": "10.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "13.06", "hi": "13.06"}]}, {"id": "maths-vector-algebra_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^348 is divided by prime 17:", "hi": "[ओलंपियाड] 11^348 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "16", "hi": "16"}]}, {"id": "maths-vector-algebra_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 1i)| ≤ 1, maximum value of |z − (7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 1i)| ≤ 1 हो, तो |z − (7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "19.59", "hi": "19.59"}, {"en": "20.59", "hi": "20.59"}, {"en": "21.59", "hi": "21.59"}, {"en": "24.59", "hi": "24.59"}]}, {"id": "maths-vector-algebra_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19465", "hi": "19465"}, {"en": "98017920", "hi": "98017920"}, {"en": "19448", "hi": "19448"}, {"en": "19441", "hi": "19441"}]}, {"id": "maths-vector-algebra_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -12i)| ≤ 5, maximum value of |z − (-1 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -12i)| ≤ 5 हो, तो |z − (-1 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "16.31", "hi": "16.31"}, {"en": "11.31", "hi": "11.31"}, {"en": "6.31", "hi": "6.31"}, {"en": "19.31", "hi": "19.31"}]}, {"id": "maths-vector-algebra_Q212", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^1259 is divided by prime 17:", "hi": "[ओलंपियाड] 5^1259 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}]}, {"id": "maths-vector-algebra_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "91", "hi": "91"}, {"en": "76", "hi": "76"}, {"en": "78", "hi": "78"}, {"en": "156", "hi": "156"}]}, {"id": "maths-vector-algebra_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -10i)| ≤ 1, maximum value of |z − (-11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -10i)| ≤ 1 हो, तो |z − (-11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "24.6", "hi": "24.6"}, {"en": "22.6", "hi": "22.6"}, {"en": "27.6", "hi": "27.6"}, {"en": "23.6", "hi": "23.6"}]}, {"id": "maths-vector-algebra_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^214 is divided by prime 5:", "hi": "[ओलंपियाड] 2^214 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "288.0", "hi": "288.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "1728", "hi": "1728"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-vector-algebra_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}]}, {"id": "maths-vector-algebra_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3056", "hi": "3056"}, {"en": "3078", "hi": "3078"}, {"en": "73440", "hi": "73440"}, {"en": "3060", "hi": "3060"}]}, {"id": "maths-vector-algebra_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 10i)| ≤ 6, maximum value of |z − (7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 10i)| ≤ 6 हो, तो |z − (7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "28.65", "hi": "28.65"}, {"en": "25.65", "hi": "25.65"}, {"en": "13.65", "hi": "13.65"}, {"en": "19.65", "hi": "19.65"}]}, {"id": "maths-vector-algebra_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 15^632 is divided by prime 17:", "hi": "[ओलंपियाड] 15^632 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}]}, {"id": "maths-vector-algebra_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -3i)| ≤ 5, maximum value of |z − (9 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -3i)| ≤ 5 हो, तो |z − (9 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "26.38", "hi": "26.38"}, {"en": "23.38", "hi": "23.38"}, {"en": "13.38", "hi": "13.38"}, {"en": "18.38", "hi": "18.38"}]}, {"id": "maths-vector-algebra_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^553 is divided by prime 17:", "hi": "[ओलंपियाड] 5^553 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}]}, {"id": "maths-vector-algebra_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-vector-algebra_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11880", "hi": "11880"}, {"en": "507", "hi": "507"}, {"en": "495", "hi": "495"}, {"en": "491", "hi": "491"}]}, {"id": "maths-vector-algebra_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + -5i)| ≤ 5, maximum value of |z − (11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -5i)| ≤ 5 हो, तो |z − (11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "21.42", "hi": "21.42"}, {"en": "13.42", "hi": "13.42"}, {"en": "18.42", "hi": "18.42"}, {"en": "8.42", "hi": "8.42"}]}, {"id": "maths-vector-algebra_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^846 is divided by prime 13:", "hi": "[ओलंपियाड] 9^846 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 8i)| ≤ 1, maximum value of |z − (-10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 8i)| ≤ 1 हो, तो |z − (-10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "20.49", "hi": "20.49"}, {"en": "15.49", "hi": "15.49"}, {"en": "16.49", "hi": "16.49"}, {"en": "17.49", "hi": "17.49"}]}, {"id": "maths-vector-algebra_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^254 is divided by prime 11:", "hi": "[ओलंपियाड] 4^254 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 9i)| ≤ 6, maximum value of |z − (-11 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 9i)| ≤ 6 हो, तो |z − (-11 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "29.59", "hi": "29.59"}, {"en": "26.59", "hi": "26.59"}, {"en": "14.59", "hi": "14.59"}, {"en": "20.59", "hi": "20.59"}]}, {"id": "maths-vector-algebra_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^422 is divided by prime 7:", "hi": "[ओलंपियाड] 5^422 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "1372.0", "hi": "1372.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "2744", "hi": "2744"}]}, {"id": "maths-vector-algebra_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "918", "hi": "918"}, {"en": "936", "hi": "936"}, {"en": "665280", "hi": "665280"}, {"en": "924", "hi": "924"}]}, {"id": "maths-vector-algebra_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -9i)| ≤ 3, maximum value of |z − (2 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -9i)| ≤ 3 हो, तो |z − (2 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "22.12", "hi": "22.12"}, {"en": "13.12", "hi": "13.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "19.12", "hi": "19.12"}]}, {"id": "maths-vector-algebra_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^356 is divided by prime 17:", "hi": "[ओलंपियाड] 8^356 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "16", "hi": "16"}]}, {"id": "maths-vector-algebra_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}, {"en": "57.17", "hi": "57.17"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-vector-algebra_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "26", "hi": "26"}, {"en": "36", "hi": "36"}, {"en": "56", "hi": "56"}, {"en": "28", "hi": "28"}]}, {"id": "maths-vector-algebra_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -11i)| ≤ 3, maximum value of |z − (0 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -11i)| ≤ 3 हो, तो |z − (0 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "15.08", "hi": "15.08"}, {"en": "12.08", "hi": "12.08"}, {"en": "9.08", "hi": "9.08"}, {"en": "18.08", "hi": "18.08"}]}, {"id": "maths-vector-algebra_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^508 is divided by prime 11:", "hi": "[ओलंपियाड] 4^508 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}]}, {"id": "maths-vector-algebra_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -1i)| ≤ 5, maximum value of |z − (-5 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -1i)| ≤ 5 हो, तो |z − (-5 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "7.28", "hi": "7.28"}, {"en": "12.28", "hi": "12.28"}, {"en": "2.28", "hi": "2.28"}, {"en": "15.28", "hi": "15.28"}]}, {"id": "maths-vector-algebra_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^170 is divided by prime 5:", "hi": "[ओलंपियाड] 2^170 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151", "hi": "151"}, {"en": "306", "hi": "306"}, {"en": "171", "hi": "171"}, {"en": "153", "hi": "153"}]}, {"id": "maths-vector-algebra_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 7i)| ≤ 3, maximum value of |z − (-2 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 7i)| ≤ 3 हो, तो |z − (-2 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "11.14", "hi": "11.14"}, {"en": "20.14", "hi": "20.14"}, {"en": "14.14", "hi": "14.14"}, {"en": "17.14", "hi": "17.14"}]}, {"id": "maths-vector-algebra_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^301 is divided by prime 5:", "hi": "[ओलंपियाड] 3^301 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 9i)| ≤ 1, maximum value of |z − (2 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 9i)| ≤ 1 हो, तो |z − (2 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "20.93", "hi": "20.93"}, {"en": "25.93", "hi": "25.93"}, {"en": "21.93", "hi": "21.93"}, {"en": "22.93", "hi": "22.93"}]}, {"id": "maths-vector-algebra_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^161 is divided by prime 5:", "hi": "[ओलंपियाड] 2^161 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}]}, {"id": "maths-vector-algebra_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5765760", "hi": "5765760"}, {"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-vector-algebra_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -9i)| ≤ 6, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -9i)| ≤ 6 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "24.44", "hi": "24.44"}, {"en": "18.44", "hi": "18.44"}, {"en": "27.44", "hi": "27.44"}, {"en": "12.44", "hi": "12.44"}]}, {"id": "maths-vector-algebra_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^464 is divided by prime 7:", "hi": "[ओलंपियाड] 4^464 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}]}, {"id": "maths-vector-algebra_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -12i)| ≤ 5, maximum value of |z − (-3 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -12i)| ≤ 5 हो, तो |z − (-3 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "23.19", "hi": "23.19"}, {"en": "31.19", "hi": "31.19"}, {"en": "18.19", "hi": "18.19"}, {"en": "28.19", "hi": "28.19"}]}, {"id": "maths-vector-algebra_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^821 is divided by prime 19:", "hi": "[ओलंपियाड] 8^821 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-vector-algebra_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "64", "hi": "64"}, {"en": "132", "hi": "132"}]}, {"id": "maths-vector-algebra_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 2i)| ≤ 2, maximum value of |z − (5 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 2i)| ≤ 2 हो, तो |z − (5 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "15.0", "hi": "15.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-vector-algebra_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^178 is divided by prime 7:", "hi": "[ओलंपियाड] 3^178 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "473", "hi": "473"}, {"en": "456", "hi": "456"}, {"en": "462", "hi": "462"}, {"en": "332640", "hi": "332640"}]}, {"id": "maths-vector-algebra_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 7i)| ≤ 4, maximum value of |z − (-2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 7i)| ≤ 4 हो, तो |z − (-2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "16.37", "hi": "16.37"}, {"en": "8.37", "hi": "8.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "19.37", "hi": "19.37"}]}, {"id": "maths-vector-algebra_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^275 is divided by prime 13:", "hi": "[ओलंपियाड] 9^275 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 5, maximum value of |z − (12 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 5 हो, तो |z − (12 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "19.1", "hi": "19.1"}, {"en": "24.1", "hi": "24.1"}, {"en": "27.1", "hi": "27.1"}]}, {"id": "maths-vector-algebra_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^424 is divided by prime 19:", "hi": "[ओलंपियाड] 14^424 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-vector-algebra_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}]}, {"id": "maths-vector-algebra_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}, {"en": "110", "hi": "110"}]}, {"id": "maths-vector-algebra_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -7i)| ≤ 5, maximum value of |z − (10 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -7i)| ≤ 5 हो, तो |z − (10 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "21.49", "hi": "21.49"}, {"en": "11.49", "hi": "11.49"}, {"en": "16.49", "hi": "16.49"}, {"en": "24.49", "hi": "24.49"}]}, {"id": "maths-vector-algebra_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^280 is divided by prime 19:", "hi": "[ओलंपियाड] 18^280 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "840", "hi": "840"}, {"en": "42", "hi": "42"}, {"en": "31", "hi": "31"}]}, {"id": "maths-vector-algebra_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 11i)| ≤ 5, maximum value of |z − (-10 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 11i)| ≤ 5 हो, तो |z − (-10 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "21.97", "hi": "21.97"}, {"en": "11.97", "hi": "11.97"}, {"en": "24.97", "hi": "24.97"}, {"en": "16.97", "hi": "16.97"}]}, {"id": "maths-vector-algebra_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^312 is divided by prime 11:", "hi": "[ओलंपियाड] 5^312 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}]}, {"id": "maths-vector-algebra_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 2i)| ≤ 2, maximum value of |z − (9 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 2i)| ≤ 2 हो, तो |z − (9 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "4.4", "hi": "4.4"}]}, {"id": "maths-vector-algebra_Q278", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^893 is divided by prime 17:", "hi": "[ओलंपियाड] 9^893 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-vector-algebra_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-vector-algebra_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -8i)| ≤ 3, maximum value of |z − (4 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -8i)| ≤ 3 हो, तो |z − (4 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "15.22", "hi": "15.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "12.22", "hi": "12.22"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "maths-vector-algebra_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^650 is divided by prime 13:", "hi": "[ओलंपियाड] 8^650 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}]}, {"id": "maths-vector-algebra_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-vector-algebra_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 8i)| ≤ 1, maximum value of |z − (11 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 8i)| ≤ 1 हो, तो |z − (11 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "21.54", "hi": "21.54"}, {"en": "20.54", "hi": "20.54"}, {"en": "22.54", "hi": "22.54"}, {"en": "25.54", "hi": "25.54"}]}, {"id": "maths-vector-algebra_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^83 is divided by prime 5:", "hi": "[ओलंपियाड] 2^83 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-vector-algebra_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "29", "hi": "29"}, {"en": "36", "hi": "36"}, {"en": "45", "hi": "45"}, {"en": "181440", "hi": "181440"}]}, {"id": "maths-vector-algebra_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 12i)| ≤ 1, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 12i)| ≤ 1 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "17.49", "hi": "17.49"}, {"en": "20.49", "hi": "20.49"}, {"en": "15.49", "hi": "15.49"}, {"en": "16.49", "hi": "16.49"}]}, {"id": "maths-vector-algebra_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^191 is divided by prime 5:", "hi": "[ओलंपियाड] 3^191 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-vector-algebra_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 6i)| ≤ 3, maximum value of |z − (3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 6i)| ≤ 3 हो, तो |z − (3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "3.08", "hi": "3.08"}, {"en": "6.08", "hi": "6.08"}, {"en": "9.08", "hi": "9.08"}, {"en": "12.08", "hi": "12.08"}]}, {"id": "maths-vector-algebra_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^689 is divided by prime 11:", "hi": "[ओलंपियाड] 7^689 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-vector-algebra_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-vector-algebra_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 11i)| ≤ 5, maximum value of |z − (-1 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 11i)| ≤ 5 हो, तो |z − (-1 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "14.7", "hi": "14.7"}, {"en": "27.7", "hi": "27.7"}, {"en": "19.7", "hi": "19.7"}, {"en": "24.7", "hi": "24.7"}]}, {"id": "maths-vector-algebra_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^187 is divided by prime 5:", "hi": "[ओलंपियाड] 3^187 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-vector-algebra_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}, {"en": "6.5", "hi": "6.5"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-vector-algebra_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 5i)| ≤ 2, maximum value of |z − (11 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 5i)| ≤ 2 हो, तो |z − (11 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "13.3", "hi": "13.3"}, {"en": "20.3", "hi": "20.3"}, {"en": "17.3", "hi": "17.3"}, {"en": "15.3", "hi": "15.3"}]}, {"id": "maths-vector-algebra_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^251 is divided by prime 17:", "hi": "[ओलंपियाड] 5^251 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-vector-algebra_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "84", "hi": "84"}, {"en": "93", "hi": "93"}, {"en": "504", "hi": "504"}, {"en": "81", "hi": "81"}]}, {"id": "maths-vector-algebra_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -10i)| ≤ 3, maximum value of |z − (6 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -10i)| ≤ 3 हो, तो |z − (6 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "20.87", "hi": "20.87"}, {"en": "11.87", "hi": "11.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "17.87", "hi": "17.87"}]}, {"id": "maths-vector-algebra_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^674 is divided by prime 13:", "hi": "[ओलंपियाड] 2^674 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-vector-algebra_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 3i)| ≤ 4, maximum value of |z − (-3 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 3i)| ≤ 4 हो, तो |z − (-3 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "21.49", "hi": "21.49"}, {"en": "13.49", "hi": "13.49"}, {"en": "24.49", "hi": "24.49"}, {"en": "17.49", "hi": "17.49"}]}], "answerKeys": {"maths-vector-algebra_Q001": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.56 + 2 = 17.56.", "hi": "अधिकतम = 15.56 + 2 = 17.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.56।"]}}, "maths-vector-algebra_Q002": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^561 ≡ 2^3 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 2^561 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-vector-algebra_Q003": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-vector-algebra_Q004": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-vector-algebra_Q005": {"correctOption": 2, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q006": {"correctOption": 1, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-vector-algebra_Q007": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.81 + 6 = 26.81.", "hi": "अधिकतम = 20.81 + 6 = 26.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.81।"]}}, "maths-vector-algebra_Q008": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^50 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^50 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q009": {"correctOption": 3, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-vector-algebra_Q010": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-vector-algebra_Q011": {"correctOption": 2, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q012": {"correctOption": 2, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-vector-algebra_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.23 + 3 = 18.23.", "hi": "अधिकतम = 15.23 + 3 = 18.23।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.23."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.23।"]}}, "maths-vector-algebra_Q014": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^354 ≡ 4^4 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^354 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q015": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-vector-algebra_Q016": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-vector-algebra_Q017": {"correctOption": 0, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q018": {"correctOption": 1, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-vector-algebra_Q019": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.4 + 3 = 9.4.", "hi": "अधिकतम = 6.4 + 3 = 9.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.4।"]}}, "maths-vector-algebra_Q020": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^113 ≡ 6^3 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 6^113 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-vector-algebra_Q021": {"correctOption": 1, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-vector-algebra_Q022": {"correctOption": 1, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q023": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-vector-algebra_Q024": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.79 + 1 = 19.79.", "hi": "अधिकतम = 18.79 + 1 = 19.79।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.79."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.79।"]}}, "maths-vector-algebra_Q025": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^487 ≡ 7^7 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 7^487 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-vector-algebra_Q026": {"correctOption": 2, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-vector-algebra_Q027": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-vector-algebra_Q028": {"correctOption": 3, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q029": {"correctOption": 2, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-vector-algebra_Q030": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.06 + 4 = 12.06.", "hi": "अधिकतम = 8.06 + 4 = 12.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.06।"]}}, "maths-vector-algebra_Q031": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^219 ≡ 4^9 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^219 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q032": {"correctOption": 1, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-vector-algebra_Q033": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-vector-algebra_Q034": {"correctOption": 2, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q035": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 1.0 + 2 = 3.0.", "hi": "अधिकतम = 1.0 + 2 = 3.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.0।"]}}, "maths-vector-algebra_Q036": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^1016 ≡ 4^8 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 4^1016 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-vector-algebra_Q037": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-vector-algebra_Q038": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-vector-algebra_Q039": {"correctOption": 3, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q040": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-vector-algebra_Q041": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.18 + 6 = 17.18.", "hi": "अधिकतम = 11.18 + 6 = 17.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.18।"]}}, "maths-vector-algebra_Q042": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^645 ≡ 5^5 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 5^645 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-vector-algebra_Q043": {"correctOption": 2, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q044": {"correctOption": 3, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-vector-algebra_Q045": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.85 + 1 = 10.85.", "hi": "अधिकतम = 9.85 + 1 = 10.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.85।"]}}, "maths-vector-algebra_Q046": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^125 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^125 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q047": {"correctOption": 0, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-vector-algebra_Q048": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-vector-algebra_Q049": {"correctOption": 3, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q050": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.61 + 4 = 7.61.", "hi": "अधिकतम = 3.61 + 4 = 7.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.61।"]}}, "maths-vector-algebra_Q051": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^696 ≡ 9^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 9^696 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-vector-algebra_Q052": {"correctOption": 3, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-vector-algebra_Q053": {"correctOption": 0, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q054": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 5 = 19.0.", "hi": "अधिकतम = 14.0 + 5 = 19.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.0।"]}}, "maths-vector-algebra_Q055": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^247 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^247 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-vector-algebra_Q056": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-vector-algebra_Q057": {"correctOption": 2, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q058": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.83 + 6 = 8.83.", "hi": "अधिकतम = 2.83 + 6 = 8.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.83।"]}}, "maths-vector-algebra_Q059": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^74 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^74 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q060": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-vector-algebra_Q061": {"correctOption": 2, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q062": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.02 + 3 = 26.02.", "hi": "अधिकतम = 23.02 + 3 = 26.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.02।"]}}, "maths-vector-algebra_Q063": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^246 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^246 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q064": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-vector-algebra_Q065": {"correctOption": 2, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q066": {"correctOption": 0, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-vector-algebra_Q067": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-vector-algebra_Q068": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^46 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^46 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q069": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-vector-algebra_Q070": {"correctOption": 3, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q071": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.39 + 3 = 8.39.", "hi": "अधिकतम = 5.39 + 3 = 8.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.39।"]}}, "maths-vector-algebra_Q072": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^307 ≡ 17^1 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 17^307 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-vector-algebra_Q073": {"correctOption": 0, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-vector-algebra_Q074": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-vector-algebra_Q075": {"correctOption": 2, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-vector-algebra_Q076": {"correctOption": 3, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-vector-algebra_Q077": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.03 + 5 = 20.03.", "hi": "अधिकतम = 15.03 + 5 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-vector-algebra_Q078": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^398 ≡ 9^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 9^398 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q079": {"correctOption": 0, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-vector-algebra_Q080": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-vector-algebra_Q081": {"correctOption": 0, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q082": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-vector-algebra_Q083": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 23.41 + 2 = 25.41.", "hi": "अधिकतम = 23.41 + 2 = 25.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.41।"]}}, "maths-vector-algebra_Q084": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^229 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^229 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q085": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-vector-algebra_Q086": {"correctOption": 3, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q087": {"correctOption": 2, "explanation": {"en": "C(8, 4) = 70.", "hi": "C(8, 4) = 70।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,4) = 70."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 70।"]}}, "maths-vector-algebra_Q088": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.37 + 1 = 13.37.", "hi": "अधिकतम = 12.37 + 1 = 13.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.37।"]}}, "maths-vector-algebra_Q089": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^44 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^44 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q090": {"correctOption": 1, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-vector-algebra_Q091": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-vector-algebra_Q092": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q093": {"correctOption": 3, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-vector-algebra_Q094": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.35 + 2 = 25.35.", "hi": "अधिकतम = 23.35 + 2 = 25.35।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.35."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.35।"]}}, "maths-vector-algebra_Q095": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^803 ≡ 11^11 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 11^803 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-vector-algebra_Q096": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-vector-algebra_Q097": {"correctOption": 3, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q098": {"correctOption": 0, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-vector-algebra_Q099": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.4 + 3 = 14.4.", "hi": "अधिकतम = 11.4 + 3 = 14.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.4।"]}}, "maths-vector-algebra_Q100": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^330 ≡ 11^6 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 11^330 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q101": {"correctOption": 0, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-vector-algebra_Q102": {"correctOption": 3, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q103": {"correctOption": 3, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-vector-algebra_Q104": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.64 + 4 = 20.64.", "hi": "अधिकतम = 16.64 + 4 = 20.64।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.64."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.64।"]}}, "maths-vector-algebra_Q105": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^670 ≡ 4^4 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 4^670 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-vector-algebra_Q106": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-vector-algebra_Q107": {"correctOption": 0, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q108": {"correctOption": 3, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-vector-algebra_Q109": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 6 = 8.24.", "hi": "अधिकतम = 2.24 + 6 = 8.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.24।"]}}, "maths-vector-algebra_Q110": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^191 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^191 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q111": {"correctOption": 1, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-vector-algebra_Q112": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-vector-algebra_Q113": {"correctOption": 1, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q114": {"correctOption": 1, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-vector-algebra_Q115": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.88 + 4 = 24.88.", "hi": "अधिकतम = 20.88 + 4 = 24.88।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.88."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.88।"]}}, "maths-vector-algebra_Q116": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^206 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^206 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q117": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-vector-algebra_Q118": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.25 + 6 = 26.25.", "hi": "अधिकतम = 20.25 + 6 = 26.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.25।"]}}, "maths-vector-algebra_Q119": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^280 ≡ 8^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 8^280 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q120": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-vector-algebra_Q121": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-vector-algebra_Q122": {"correctOption": 3, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-vector-algebra_Q123": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.0 + 6 = 17.0.", "hi": "अधिकतम = 11.0 + 6 = 17.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.0।"]}}, "maths-vector-algebra_Q124": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^1287 ≡ 11^7 ≡ 3 (mod 17).", "hi": "फर्मा प्रमेय से 11^1287 ≡ 3 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q125": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-vector-algebra_Q126": {"correctOption": 2, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q127": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.49 + 3 = 12.49.", "hi": "अधिकतम = 9.49 + 3 = 12.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.49।"]}}, "maths-vector-algebra_Q128": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^769 ≡ 5^1 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 5^769 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-vector-algebra_Q129": {"correctOption": 0, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q130": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.45 + 6 = 19.45.", "hi": "अधिकतम = 13.45 + 6 = 19.45।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.45."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.45।"]}}, "maths-vector-algebra_Q131": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^1394 ≡ 13^8 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 13^1394 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-vector-algebra_Q132": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-vector-algebra_Q133": {"correctOption": 0, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q134": {"correctOption": 3, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-vector-algebra_Q135": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.66 + 3 = 14.66.", "hi": "अधिकतम = 11.66 + 3 = 14.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.66।"]}}, "maths-vector-algebra_Q136": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^62 ≡ 4^2 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 4^62 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q137": {"correctOption": 0, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-vector-algebra_Q138": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-vector-algebra_Q139": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q140": {"correctOption": 0, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-vector-algebra_Q141": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.26 + 4 = 21.26.", "hi": "अधिकतम = 17.26 + 4 = 21.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.26।"]}}, "maths-vector-algebra_Q142": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^109 ≡ 9^9 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 9^109 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-vector-algebra_Q143": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 4 = 23.42.", "hi": "अधिकतम = 19.42 + 4 = 23.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.42।"]}}, "maths-vector-algebra_Q144": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^405 ≡ 7^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 7^405 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-vector-algebra_Q145": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-vector-algebra_Q146": {"correctOption": 3, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q147": {"correctOption": 0, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-vector-algebra_Q148": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.65 + 3 = 15.65.", "hi": "अधिकतम = 12.65 + 3 = 15.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.65।"]}}, "maths-vector-algebra_Q149": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^258 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^258 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q150": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.36 + 3 = 25.36.", "hi": "अधिकतम = 22.36 + 3 = 25.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.36।"]}}, "maths-vector-algebra_Q151": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^209 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^209 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-vector-algebra_Q152": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-vector-algebra_Q153": {"correctOption": 2, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-vector-algebra_Q154": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.0 + 1 = 21.0.", "hi": "अधिकतम = 20.0 + 1 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-vector-algebra_Q155": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^159 ≡ 9^15 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 9^159 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-vector-algebra_Q156": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-vector-algebra_Q157": {"correctOption": 1, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q158": {"correctOption": 2, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-vector-algebra_Q159": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.0 + 4 = 12.0.", "hi": "अधिकतम = 8.0 + 4 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-vector-algebra_Q160": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^285 ≡ 17^15 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 17^285 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-vector-algebra_Q161": {"correctOption": 1, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-vector-algebra_Q162": {"correctOption": 1, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q163": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.07 + 5 = 12.07.", "hi": "अधिकतम = 7.07 + 5 = 12.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.07।"]}}, "maths-vector-algebra_Q164": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^505 ≡ 5^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 5^505 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q165": {"correctOption": 2, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-vector-algebra_Q166": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.13 + 5 = 20.13.", "hi": "अधिकतम = 15.13 + 5 = 20.13।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.13."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.13।"]}}, "maths-vector-algebra_Q167": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^322 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^322 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q168": {"correctOption": 2, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-vector-algebra_Q169": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-vector-algebra_Q170": {"correctOption": 0, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q171": {"correctOption": 1, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-vector-algebra_Q172": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.8 + 3 = 20.8.", "hi": "अधिकतम = 17.8 + 3 = 20.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.8।"]}}, "maths-vector-algebra_Q173": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^281 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^281 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-vector-algebra_Q174": {"correctOption": 0, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-vector-algebra_Q175": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.0 + 2 = 12.0.", "hi": "अधिकतम = 10.0 + 2 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-vector-algebra_Q176": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^163 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^163 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q177": {"correctOption": 2, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-vector-algebra_Q178": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.93 + 6 = 19.93.", "hi": "अधिकतम = 13.93 + 6 = 19.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.93।"]}}, "maths-vector-algebra_Q179": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^77 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^77 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q180": {"correctOption": 0, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q181": {"correctOption": 2, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-vector-algebra_Q182": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.59 + 5 = 26.59.", "hi": "अधिकतम = 21.59 + 5 = 26.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.59।"]}}, "maths-vector-algebra_Q183": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^305 ≡ 6^5 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 6^305 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q184": {"correctOption": 0, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-vector-algebra_Q185": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.1 + 3 = 23.1.", "hi": "अधिकतम = 20.1 + 3 = 23.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.1।"]}}, "maths-vector-algebra_Q186": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^227 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^227 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q187": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-vector-algebra_Q188": {"correctOption": 0, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q189": {"correctOption": 2, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-vector-algebra_Q190": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.4 + 5 = 21.4.", "hi": "अधिकतम = 16.4 + 5 = 21.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.4।"]}}, "maths-vector-algebra_Q191": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^319 ≡ 4^7 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^319 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q192": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.6 + 1 = 14.6.", "hi": "अधिकतम = 13.6 + 1 = 14.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.6।"]}}, "maths-vector-algebra_Q193": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^110 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^110 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q194": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-vector-algebra_Q195": {"correctOption": 0, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q196": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.65 + 5 = 24.65.", "hi": "अधिकतम = 19.65 + 5 = 24.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.65।"]}}, "maths-vector-algebra_Q197": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^97 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^97 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q198": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-vector-algebra_Q199": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.46 + 5 = 22.46.", "hi": "अधिकतम = 17.46 + 5 = 22.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.46।"]}}, "maths-vector-algebra_Q200": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^226 ≡ 2^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 2^226 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-vector-algebra_Q201": {"correctOption": 0, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q202": {"correctOption": 2, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-vector-algebra_Q203": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.3 + 4 = 19.3.", "hi": "अधिकतम = 15.3 + 4 = 19.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.3।"]}}, "maths-vector-algebra_Q204": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^134 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^134 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q205": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.06 + 2 = 10.06.", "hi": "अधिकतम = 8.06 + 2 = 10.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.06।"]}}, "maths-vector-algebra_Q206": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^348 ≡ 11^12 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 11^348 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-vector-algebra_Q207": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q208": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.59 + 1 = 21.59.", "hi": "अधिकतम = 20.59 + 1 = 21.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.59।"]}}, "maths-vector-algebra_Q209": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q210": {"correctOption": 2, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-vector-algebra_Q211": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.31 + 5 = 16.31.", "hi": "अधिकतम = 11.31 + 5 = 16.31।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.31."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.31।"]}}, "maths-vector-algebra_Q212": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^1259 ≡ 5^11 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 5^1259 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-vector-algebra_Q213": {"correctOption": 3, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q214": {"correctOption": 2, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-vector-algebra_Q215": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.6 + 1 = 24.6.", "hi": "अधिकतम = 23.6 + 1 = 24.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.6।"]}}, "maths-vector-algebra_Q216": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^214 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^214 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q217": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-vector-algebra_Q218": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-vector-algebra_Q219": {"correctOption": 3, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-vector-algebra_Q220": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.65 + 6 = 25.65.", "hi": "अधिकतम = 19.65 + 6 = 25.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.65।"]}}, "maths-vector-algebra_Q221": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^632 ≡ 15^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 15^632 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q222": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-vector-algebra_Q223": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.38 + 5 = 23.38.", "hi": "अधिकतम = 18.38 + 5 = 23.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.38।"]}}, "maths-vector-algebra_Q224": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^553 ≡ 5^9 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 5^553 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-vector-algebra_Q225": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-vector-algebra_Q226": {"correctOption": 2, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-vector-algebra_Q227": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.42 + 5 = 18.42.", "hi": "अधिकतम = 13.42 + 5 = 18.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.42।"]}}, "maths-vector-algebra_Q228": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^846 ≡ 9^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 9^846 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q229": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-vector-algebra_Q230": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.49 + 1 = 17.49.", "hi": "अधिकतम = 16.49 + 1 = 17.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.49।"]}}, "maths-vector-algebra_Q231": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^254 ≡ 4^4 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^254 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q232": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.59 + 6 = 26.59.", "hi": "अधिकतम = 20.59 + 6 = 26.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.59।"]}}, "maths-vector-algebra_Q233": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^422 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^422 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q234": {"correctOption": 0, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-vector-algebra_Q235": {"correctOption": 3, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-vector-algebra_Q236": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.12 + 3 = 19.12.", "hi": "अधिकतम = 16.12 + 3 = 19.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.12।"]}}, "maths-vector-algebra_Q237": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^356 ≡ 8^4 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 8^356 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-vector-algebra_Q238": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-vector-algebra_Q239": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-vector-algebra_Q240": {"correctOption": 3, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-vector-algebra_Q241": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.08 + 3 = 15.08.", "hi": "अधिकतम = 12.08 + 3 = 15.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.08।"]}}, "maths-vector-algebra_Q242": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^508 ≡ 4^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^508 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-vector-algebra_Q243": {"correctOption": 3, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q244": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.28 + 5 = 12.28.", "hi": "अधिकतम = 7.28 + 5 = 12.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.28।"]}}, "maths-vector-algebra_Q245": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^170 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^170 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q246": {"correctOption": 3, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-vector-algebra_Q247": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.14 + 3 = 17.14.", "hi": "अधिकतम = 14.14 + 3 = 17.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.14।"]}}, "maths-vector-algebra_Q248": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^301 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^301 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q249": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.93 + 1 = 22.93.", "hi": "अधिकतम = 21.93 + 1 = 22.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.93।"]}}, "maths-vector-algebra_Q250": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^161 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^161 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q251": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-vector-algebra_Q252": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-vector-algebra_Q253": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.44 + 6 = 24.44.", "hi": "अधिकतम = 18.44 + 6 = 24.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.44।"]}}, "maths-vector-algebra_Q254": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^464 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^464 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q255": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-vector-algebra_Q256": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.19 + 5 = 28.19.", "hi": "अधिकतम = 23.19 + 5 = 28.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.19।"]}}, "maths-vector-algebra_Q257": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^821 ≡ 8^11 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 8^821 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-vector-algebra_Q258": {"correctOption": 3, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q259": {"correctOption": 0, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-vector-algebra_Q260": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.0 + 2 = 12.0.", "hi": "अधिकतम = 10.0 + 2 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-vector-algebra_Q261": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^178 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^178 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q262": {"correctOption": 2, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-vector-algebra_Q263": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 4 = 16.37.", "hi": "अधिकतम = 12.37 + 4 = 16.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.37।"]}}, "maths-vector-algebra_Q264": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^275 ≡ 9^11 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^275 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q265": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.1 + 5 = 24.1.", "hi": "अधिकतम = 19.1 + 5 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-vector-algebra_Q266": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^424 ≡ 14^10 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 14^424 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-vector-algebra_Q267": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-vector-algebra_Q268": {"correctOption": 3, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q269": {"correctOption": 2, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-vector-algebra_Q270": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.49 + 5 = 21.49.", "hi": "अधिकतम = 16.49 + 5 = 21.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.49।"]}}, "maths-vector-algebra_Q271": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^280 ≡ 18^10 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^280 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-vector-algebra_Q272": {"correctOption": 0, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-vector-algebra_Q273": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.97 + 5 = 21.97.", "hi": "अधिकतम = 16.97 + 5 = 21.97।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.97."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.97।"]}}, "maths-vector-algebra_Q274": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^312 ≡ 5^2 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^312 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q275": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-vector-algebra_Q276": {"correctOption": 0, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q277": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.4 + 2 = 8.4.", "hi": "अधिकतम = 6.4 + 2 = 8.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.4।"]}}, "maths-vector-algebra_Q278": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^893 ≡ 9^13 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 9^893 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-vector-algebra_Q279": {"correctOption": 2, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q280": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.22 + 3 = 12.22.", "hi": "अधिकतम = 9.22 + 3 = 12.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.22।"]}}, "maths-vector-algebra_Q281": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^650 ≡ 8^2 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 8^650 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-vector-algebra_Q282": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-vector-algebra_Q283": {"correctOption": 2, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-vector-algebra_Q284": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.54 + 1 = 22.54.", "hi": "अधिकतम = 21.54 + 1 = 22.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.54।"]}}, "maths-vector-algebra_Q285": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^83 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^83 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-vector-algebra_Q286": {"correctOption": 1, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-vector-algebra_Q287": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.49 + 1 = 17.49.", "hi": "अधिकतम = 16.49 + 1 = 17.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.49।"]}}, "maths-vector-algebra_Q288": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^191 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^191 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q289": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.08 + 3 = 9.08.", "hi": "अधिकतम = 6.08 + 3 = 9.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.08।"]}}, "maths-vector-algebra_Q290": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^689 ≡ 7^9 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 7^689 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-vector-algebra_Q291": {"correctOption": 3, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-vector-algebra_Q292": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.7 + 5 = 24.7.", "hi": "अधिकतम = 19.7 + 5 = 24.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.7।"]}}, "maths-vector-algebra_Q293": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^187 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^187 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-vector-algebra_Q294": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-vector-algebra_Q295": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.3 + 2 = 17.3.", "hi": "अधिकतम = 15.3 + 2 = 17.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.3।"]}}, "maths-vector-algebra_Q296": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^251 ≡ 5^11 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 5^251 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-vector-algebra_Q297": {"correctOption": 0, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-vector-algebra_Q298": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.87 + 3 = 17.87.", "hi": "अधिकतम = 14.87 + 3 = 17.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.87।"]}}, "maths-vector-algebra_Q299": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^674 ≡ 2^2 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 2^674 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-vector-algebra_Q300": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.49 + 4 = 21.49.", "hi": "अधिकतम = 17.49 + 4 = 21.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.49।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["maths-vector-algebra"] = {
+  "questions": [
+    {
+      "id": "maths-vector-algebra_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the area of the parallelogram spanned by the vectors a = 1(2i + j − 2k) and b = (i + 2j + 2k).",
+        "hi": "सदिशों a = 1(2i + j − 2k) और b = (i + 2j + 2k) द्वारा निर्मित समांतर चतुर्भुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the scalar projection of vector a = (2i + 1j + 5k) onto vector b = (3i + 4j).",
+        "hi": "सदिश a = (2i + 1j + 5k) का सदिश b = (3i + 4j) पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q003",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "Sum of Squares Identity",
+      "question": {
+        "en": "If l, m, n are the direction cosines of a vector in 3D space, what is the value of l² + m² + n²?",
+        "hi": "यदि 3D समष्टि में किसी सदिश की दिक्-कोज्याएँ l, m, n हैं, तो l² + m² + n² का मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "√3",
+          "hi": "√3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q004",
+      "difficulty": "Easy",
+      "topic": "Cross Product",
+      "subtopic": "Anti-Commutativity",
+      "question": {
+        "en": "For any two 3D vectors a and b, how is b × a related to a × b?",
+        "hi": "किन्हीं दो 3D सदिशों a और b के लिए b × a का a × b से क्या संबंध होता है?"
+      },
+      "options": [
+        {
+          "en": "b × a = −(a × b)",
+          "hi": "b × a = −(a × b)"
+        },
+        {
+          "en": "b × a = a × b",
+          "hi": "b × a = a × b"
+        },
+        {
+          "en": "b × a = 0",
+          "hi": "b × a = 0"
+        },
+        {
+          "en": "|b × a| = −|a × b|",
+          "hi": "|b × a| = −|a × b|"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q005",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Coplanarity Criterion",
+      "question": {
+        "en": "Three vectors a, b, c are coplanar if and only if their scalar triple product [a b c] = a · (b × c) equals:",
+        "hi": "तीन सदिश a, b, c समतलीय होते हैं यदि और केवल यदि उनका अदिश त्रिक गुणनफल [a b c] बराबर हो:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "|a||b||c|",
+          "hi": "|a||b||c|"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q006",
+      "difficulty": "Medium",
+      "topic": "Vector Triple Product",
+      "subtopic": "BAC-CAB Identity",
+      "question": {
+        "en": "Which expansion equals the vector triple product a × (b × c)?",
+        "hi": "सदिश त्रिक गुणनफल a × (b × c) निम्नलिखित में से किसके बराबर होता है?"
+      },
+      "options": [
+        {
+          "en": "(a · b)c − (b · c)a",
+          "hi": "(a · b)c − (b · c)a"
+        },
+        {
+          "en": "(a · b)b − (a · c)c",
+          "hi": "(a · b)b − (a · c)c"
+        },
+        {
+          "en": "(a · c)b − (a · b)c",
+          "hi": "(a · c)b − (a · b)c"
+        },
+        {
+          "en": "(a × b) · c",
+          "hi": "(a × b) · c"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q007",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot and Cross Squares",
+      "question": {
+        "en": "For any two vectors a and b, what does |a × b|² + (a · b)² simplify to?",
+        "hi": "किन्हीं दो सदिशों a और b के लिए |a × b|² + (a · b)² किसके बराबर सरल होता है?"
+      },
+      "options": [
+        {
+          "en": "2|a||b|",
+          "hi": "2|a||b|"
+        },
+        {
+          "en": "|a|² + |b|²",
+          "hi": "|a|² + |b|²"
+        },
+        {
+          "en": "|a|² |b|²",
+          "hi": "|a|² |b|²"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Unit Vectors Sum",
+      "subtopic": "Equilateral Triangle Sum",
+      "question": {
+        "en": "If three unit vectors a, b, c satisfy a + b + c = 0, what is the value of a·b + b·c + c·a?",
+        "hi": "यदि तीन एकांक सदिश a, b, c संबंध a + b + c = 0 को संतुष्ट करते हैं, तो a·b + b·c + c·a का मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "−3/2",
+          "hi": "−3/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "−3",
+          "hi": "−3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q009",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 1î + 2ĵ + 2k̂ in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिश v = 1î + 2ĵ + 2k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q010",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 1ĵ + 3k̂ and b = 3î + 4ĵ + 1k̂ in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिशों a = 2î + 1ĵ + 3k̂ तथा b = 3î + 4ĵ + 1k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q011",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 1î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in an algebraic exercise. Find λ.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिश 1î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q012",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 3î + 4ĵ + 2k̂ onto b = 3î + 4ĵ in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिश a = 3î + 4ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q013",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in an algebraic exercise are a = 2î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक बीजगणितीय अभ्यास में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 2î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q014",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 2k̂ and v = 5î + 12ĵ in an algebraic exercise. Find the triangle's area.",
+        "hi": "एक बीजगणितीय अभ्यास में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 2k̂ और v = 5î + 12ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q015",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 2, 3), and c = (1, 1, 4) in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में a = (1, 2, 1), b = (0, 2, 3) और c = (1, 1, 4) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-9",
+          "hi": "-9"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q016",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 2, |b| = 4, and a·b = 4 in an algebraic exercise. Find the angle between them.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिशों a और b के लिए |a| = 2, |b| = 4 तथा a·b = 4 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q017",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 3 and |b| = 5 with angle 60° between them in an algebraic exercise, find |a + b|.",
+        "hi": "एक बीजगणितीय अभ्यास में यदि |a| = 3 और |b| = 5 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q018",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 2, and |a × b| = 6 in an algebraic exercise, calculate |a · b|.",
+        "hi": "एक बीजगणितीय अभ्यास में यदि |a| = 5, |b| = 2 तथा |a × b| = 6 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q019",
+      "difficulty": "Hard",
+      "topic": "Coplanar Vectors",
+      "subtopic": "Coplanarity Condition",
+      "question": {
+        "en": "Vectors î + k̂, ĵ + 2k̂, and 2î + 1ĵ + λk̂ are coplanar in an algebraic exercise. Find λ.",
+        "hi": "एक बीजगणितीय अभ्यास में सदिश î + k̂, ĵ + 2k̂ और 2î + 1ĵ + λk̂ समतलीय हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 3 in an algebraic exercise, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक बीजगणितीय अभ्यास में परिमाण 3 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q021",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 2î + 3ĵ + 6k̂ for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सदिश v = 2î + 3ĵ + 6k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q022",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 1ĵ + 4k̂ and b = 4î + 4ĵ + 2k̂ for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सदिशों a = 3î + 1ĵ + 4k̂ तथा b = 4î + 4ĵ + 2k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q023",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 2î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a coordinate geometry problem. Find λ.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सदिश 2î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "-10",
+          "hi": "-10"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q024",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 6î + 8ĵ + 2k̂ onto b = 3î + 4ĵ for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सदिश a = 6î + 8ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q025",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a coordinate geometry problem are a = 3î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 3î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q026",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ for a coordinate geometry problem. Find the triangle's area.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q027",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 2, 3), and c = (1, 1, 5) for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में a = (2, 2, 1), b = (0, 2, 3) और c = (1, 1, 5) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "-18",
+          "hi": "-18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q028",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 3, |b| = 4, and a·b = 6 for a coordinate geometry problem. Find the angle between them.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सदिशों a और b के लिए |a| = 3, |b| = 4 तथा a·b = 6 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q029",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 10 and |b| = 16 with angle 120° between them for a coordinate geometry problem, find |a + b|.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि |a| = 10 और |b| = 16 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q030",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 3, and |a × b| = 9 for a coordinate geometry problem, calculate |a · b|.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि |a| = 5, |b| = 3 तथा |a × b| = 9 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q031",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 4 for a coordinate geometry problem, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में परिमाण 4 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q032",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 1î + 4ĵ + 8k̂ during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सदिश v = 1î + 4ĵ + 8k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q033",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 1ĵ + 5k̂ and b = 5î + 4ĵ + 3k̂ during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सदिशों a = 4î + 1ĵ + 5k̂ तथा b = 5î + 4ĵ + 3k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q034",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 3î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular during an analytical derivation. Find λ.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सदिश 3î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "-12",
+          "hi": "-12"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q035",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 9î + 12ĵ + 2k̂ onto b = 3î + 4ĵ during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सदिश a = 9î + 12ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q036",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram during an analytical derivation are a = 4î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 4î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "92",
+          "hi": "92"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q037",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 6k̂ and v = 6î + 8ĵ during an analytical derivation. Find the triangle's area.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान एक शीर्ष से त्रिभुज की दो भुजाएँ u = 6k̂ और v = 6î + 8ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q038",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 2, 3), and c = (1, 1, 6) during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान a = (3, 2, 1), b = (0, 2, 3) और c = (1, 1, 6) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "-31",
+          "hi": "-31"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q039",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 4, |b| = 4, and a·b = 8 during an analytical derivation. Find the angle between them.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सदिशों a और b के लिए |a| = 4, |b| = 4 तथा a·b = 8 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q040",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 9 and |b| = 15 with angle 60° between them during an analytical derivation, find |a + b|.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि |a| = 9 और |b| = 15 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q041",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 4, and |a × b| = 12 during an analytical derivation, calculate |a · b|.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि |a| = 5, |b| = 4 तथा |a × b| = 12 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 5 during an analytical derivation, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान परिमाण 5 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q043",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 4î + 4ĵ + 7k̂ in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सदिश v = 4î + 4ĵ + 7k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q044",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 1ĵ + 3k̂ and b = 3î + 5ĵ + 4k̂ in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सदिशों a = 5î + 1ĵ + 3k̂ तथा b = 3î + 5ĵ + 4k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q045",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 4î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in a standard JEE practice problem. Find λ.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सदिश 4î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "-14",
+          "hi": "-14"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q046",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 12î + 16ĵ + 2k̂ onto b = 3î + 4ĵ in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सदिश a = 12î + 16ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q047",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in a standard JEE practice problem are a = 5î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 5î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q048",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ in a standard JEE practice problem. Find the triangle's area.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q049",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 3, 3), and c = (1, 1, 7) in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में a = (1, 2, 1), b = (0, 3, 3) और c = (1, 1, 7) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "-21",
+          "hi": "-21"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q050",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 5, |b| = 4, and a·b = 10 in a standard JEE practice problem. Find the angle between them.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सदिशों a और b के लिए |a| = 5, |b| = 4 तथा a·b = 10 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q051",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 20 and |b| = 32 with angle 120° between them in a standard JEE practice problem, find |a + b|.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि |a| = 20 और |b| = 32 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q052",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 5, and |a × b| = 15 in a standard JEE practice problem, calculate |a · b|.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि |a| = 5, |b| = 5 तथा |a × b| = 15 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q053",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 6 in a standard JEE practice problem, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में परिमाण 6 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q054",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 2î + 6ĵ + 9k̂ within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में सदिश v = 2î + 6ĵ + 9k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q055",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 2ĵ + 4k̂ and b = 4î + 5ĵ + 5k̂ within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में सदिशों a = 2î + 2ĵ + 4k̂ तथा b = 4î + 5ĵ + 5k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q056",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 5î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular within a discrete mathematical model. Find λ.",
+        "hi": "एक विविक्त गणितीय मॉडल में सदिश 5î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "-16",
+          "hi": "-16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q057",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 15î + 20ĵ + 2k̂ onto b = 3î + 4ĵ within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में सदिश a = 15î + 20ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q058",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram within a discrete mathematical model are a = 6î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक विविक्त गणितीय मॉडल में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 6î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q059",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 2k̂ and v = 5î + 12ĵ within a discrete mathematical model. Find the triangle's area.",
+        "hi": "एक विविक्त गणितीय मॉडल में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 2k̂ और v = 5î + 12ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q060",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 3, 3), and c = (1, 1, 8) within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में a = (2, 2, 1), b = (0, 3, 3) और c = (1, 1, 8) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "-45",
+          "hi": "-45"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q061",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 6, |b| = 4, and a·b = 12 within a discrete mathematical model. Find the angle between them.",
+        "hi": "एक विविक्त गणितीय मॉडल में सदिशों a और b के लिए |a| = 6, |b| = 4 तथा a·b = 12 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q062",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 15 and |b| = 25 with angle 60° between them within a discrete mathematical model, find |a + b|.",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि |a| = 15 और |b| = 25 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q063",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 6, and |a × b| = 18 within a discrete mathematical model, calculate |a · b|.",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि |a| = 5, |b| = 6 तथा |a × b| = 18 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q064",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 7 within a discrete mathematical model, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक विविक्त गणितीय मॉडल में परिमाण 7 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q065",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 3î + 4ĵ + 12k̂ for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सदिश v = 3î + 4ĵ + 12k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q066",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 2ĵ + 5k̂ and b = 5î + 5ĵ + 1k̂ for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सदिशों a = 3î + 2ĵ + 5k̂ तथा b = 5î + 5ĵ + 1k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q067",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 6î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a competitive exam test item. Find λ.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सदिश 6î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "-18",
+          "hi": "-18"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q068",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 18î + 24ĵ + 2k̂ onto b = 3î + 4ĵ for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सदिश a = 18î + 24ĵ + 2k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q069",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a competitive exam test item are a = 2î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 2î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q070",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ for a competitive exam test item. Find the triangle's area.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q071",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 3, 3), and c = (1, 1, 4) for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में a = (3, 2, 1), b = (0, 3, 3) और c = (1, 1, 4) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "-30",
+          "hi": "-30"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q072",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 2, |b| = 6, and a·b = 6 for a competitive exam test item. Find the angle between them.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सदिशों a और b के लिए |a| = 2, |b| = 6 तथा a·b = 6 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q073",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 30 and |b| = 48 with angle 120° between them for a competitive exam test item, find |a + b|.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि |a| = 30 और |b| = 48 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q074",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 7, and |a × b| = 21 for a competitive exam test item, calculate |a · b|.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि |a| = 5, |b| = 7 तथा |a × b| = 21 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q075",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 8 for a competitive exam test item, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में परिमाण 8 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find λ so that the three vectors a = i + j + 1k, b = i + 2j + 3k, and c = 2i + 3j + λk are coplanar.",
+        "hi": "λ का मान ज्ञात कीजिए ताकि तीन सदिश a = i + j + 1k, b = i + 2j + 3k और c = 2i + 3j + λk समतलीय हों।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "If vectors a, b, c satisfy a + b + c = 0 with |a| = 3, |b| = 4, and |c| = 5, find a·b + b·c + c·a.",
+        "hi": "यदि सदिश a, b, c समीकरण a + b + c = 0 को संतुष्ट करते हैं जहाँ |a| = 3, |b| = 4 और |c| = 5 है, तो a·b + b·c + c·a ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-25",
+          "hi": "-25"
+        },
+        {
+          "en": "-50",
+          "hi": "-50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q078",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 2î + 4ĵ + 4k̂ in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सदिश v = 2î + 4ĵ + 4k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q079",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 2ĵ + 3k̂ and b = 3î + 6ĵ + 2k̂ in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सदिशों a = 4î + 2ĵ + 3k̂ तथा b = 3î + 6ĵ + 2k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q080",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 7î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in a geometric vector configuration. Find λ.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सदिश 7î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "-20",
+          "hi": "-20"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q081",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 3î + 4ĵ + 3k̂ onto b = 3î + 4ĵ in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सदिश a = 3î + 4ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q082",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in a geometric vector configuration are a = 3î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 3î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q083",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 6k̂ and v = 6î + 8ĵ in a geometric vector configuration. Find the triangle's area.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 6k̂ और v = 6î + 8ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q084",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 4, 3), and c = (1, 1, 5) in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में a = (1, 2, 1), b = (0, 4, 3) और c = (1, 1, 5) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "-19",
+          "hi": "-19"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q085",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 3, |b| = 6, and a·b = 9 in a geometric vector configuration. Find the angle between them.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सदिशों a और b के लिए |a| = 3, |b| = 6 तथा a·b = 9 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q086",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 21 and |b| = 35 with angle 60° between them in a geometric vector configuration, find |a + b|.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि |a| = 21 और |b| = 35 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q087",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 8, and |a × b| = 24 in a geometric vector configuration, calculate |a · b|.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि |a| = 5, |b| = 8 तथा |a × b| = 24 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q088",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 9 in a geometric vector configuration, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक ज्यामितीय सदिश विन्यास में परिमाण 9 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "166",
+          "hi": "166"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q089",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 4î + 6ĵ + 12k̂ during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सदिश v = 4î + 6ĵ + 12k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q090",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 2ĵ + 4k̂ and b = 4î + 6ĵ + 3k̂ during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सदिशों a = 5î + 2ĵ + 4k̂ तथा b = 4î + 6ĵ + 3k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q091",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 8î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular during a calculus boundary analysis. Find λ.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सदिश 8î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "-22",
+          "hi": "-22"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q092",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 6î + 8ĵ + 3k̂ onto b = 3î + 4ĵ during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सदिश a = 6î + 8ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q093",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram during a calculus boundary analysis are a = 4î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 4î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q094",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ during a calculus boundary analysis. Find the triangle's area.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q095",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 4, 3), and c = (1, 1, 6) during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान a = (2, 2, 1), b = (0, 4, 3) और c = (1, 1, 6) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "-44",
+          "hi": "-44"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q096",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 4, |b| = 6, and a·b = 12 during a calculus boundary analysis. Find the angle between them.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सदिशों a और b के लिए |a| = 4, |b| = 6 तथा a·b = 12 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q097",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 40 and |b| = 64 with angle 120° between them during a calculus boundary analysis, find |a + b|.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि |a| = 40 और |b| = 64 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q098",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 9, and |a × b| = 27 during a calculus boundary analysis, calculate |a · b|.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि |a| = 5, |b| = 9 तथा |a × b| = 27 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q099",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 10 during a calculus boundary analysis, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान परिमाण 10 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        },
+        {
+          "en": "204",
+          "hi": "204"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q100",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 2î + 8ĵ + 16k̂ in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सदिश v = 2î + 8ĵ + 16k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q101",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 3ĵ + 5k̂ and b = 5î + 6ĵ + 4k̂ in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सदिशों a = 2î + 3ĵ + 5k̂ तथा b = 5î + 6ĵ + 4k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q102",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 9î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in a combinatorics counting task. Find λ.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सदिश 9î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "-24",
+          "hi": "-24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q103",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 9î + 12ĵ + 3k̂ onto b = 3î + 4ĵ in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सदिश a = 9î + 12ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q104",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in a combinatorics counting task are a = 5î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 5î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q105",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 2k̂ and v = 5î + 12ĵ in a combinatorics counting task. Find the triangle's area.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 2k̂ और v = 5î + 12ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q106",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 4, 3), and c = (1, 1, 7) in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में a = (3, 2, 1), b = (0, 4, 3) और c = (1, 1, 7) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "-77",
+          "hi": "-77"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q107",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 5, |b| = 6, and a·b = 15 in a combinatorics counting task. Find the angle between them.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सदिशों a और b के लिए |a| = 5, |b| = 6 तथा a·b = 15 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q108",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 27 and |b| = 45 with angle 60° between them in a combinatorics counting task, find |a + b|.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि |a| = 27 और |b| = 45 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q109",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 10, and |a × b| = 30 in a combinatorics counting task, calculate |a · b|.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि |a| = 5, |b| = 10 तथा |a × b| = 30 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q110",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 11 in a combinatorics counting task, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक क्रमचय-संचय गणना कार्य में परिमाण 11 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "242",
+          "hi": "242"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "363",
+          "hi": "363"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q111",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 8î + 8ĵ + 14k̂ for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए सदिश v = 8î + 8ĵ + 14k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q112",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 3ĵ + 3k̂ and b = 3î + 7ĵ + 5k̂ for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए सदिशों a = 3î + 3ĵ + 3k̂ तथा b = 3î + 7ĵ + 5k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q113",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 10î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a probability experiment. Find λ.",
+        "hi": "एक प्रायिकता प्रयोग के लिए सदिश 10î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "-26",
+          "hi": "-26"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q114",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 12î + 16ĵ + 3k̂ onto b = 3î + 4ĵ for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए सदिश a = 12î + 16ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q115",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a probability experiment are a = 6î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "एक प्रायिकता प्रयोग के लिए एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 6î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q116",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ for a probability experiment. Find the triangle's area.",
+        "hi": "एक प्रायिकता प्रयोग के लिए एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q117",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 5, 3), and c = (1, 1, 8) for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए a = (1, 2, 1), b = (0, 5, 3) और c = (1, 1, 8) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "-38",
+          "hi": "-38"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q118",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 6, |b| = 6, and a·b = 18 for a probability experiment. Find the angle between them.",
+        "hi": "एक प्रायिकता प्रयोग के लिए सदिशों a और b के लिए |a| = 6, |b| = 6 तथा a·b = 18 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q119",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 50 and |b| = 80 with angle 120° between them for a probability experiment, find |a + b|.",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि |a| = 50 और |b| = 80 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130",
+          "hi": "130"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q120",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 11, and |a × b| = 33 for a probability experiment, calculate |a · b|.",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि |a| = 5, |b| = 11 तथा |a × b| = 33 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q121",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 12 for a probability experiment, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक प्रायिकता प्रयोग के लिए परिमाण 12 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        },
+        {
+          "en": "432",
+          "hi": "432"
+        },
+        {
+          "en": "292",
+          "hi": "292"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q122",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 4î + 12ĵ + 18k̂ in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सदिश v = 4î + 12ĵ + 18k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q123",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 3ĵ + 4k̂ and b = 4î + 7ĵ + 1k̂ in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सदिशों a = 4î + 3ĵ + 4k̂ तथा b = 4î + 7ĵ + 1k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q124",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 11î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in an Olympiad warm-up question. Find λ.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सदिश 11î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "-28",
+          "hi": "-28"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q125",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 15î + 20ĵ + 3k̂ onto b = 3î + 4ĵ in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सदिश a = 15î + 20ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q126",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in an Olympiad warm-up question are a = 2î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 2î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q127",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 6k̂ and v = 6î + 8ĵ in an Olympiad warm-up question. Find the triangle's area.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 6k̂ और v = 6î + 8ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q128",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 5, 3), and c = (1, 1, 4) in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में a = (2, 2, 1), b = (0, 5, 3) और c = (1, 1, 4) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "-35",
+          "hi": "-35"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q129",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 2, |b| = 8, and a·b = 8 in an Olympiad warm-up question. Find the angle between them.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सदिशों a और b के लिए |a| = 2, |b| = 8 तथा a·b = 8 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q130",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 33 and |b| = 55 with angle 60° between them in an Olympiad warm-up question, find |a + b|.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि |a| = 33 और |b| = 55 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q131",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 12, and |a × b| = 36 in an Olympiad warm-up question, calculate |a · b|.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि |a| = 5, |b| = 12 तथा |a × b| = 36 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q132",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 13 in an Olympiad warm-up question, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में परिमाण 13 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "507",
+          "hi": "507"
+        },
+        {
+          "en": "342",
+          "hi": "342"
+        },
+        {
+          "en": "338",
+          "hi": "338"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q133",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 6î + 8ĵ + 24k̂ within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सदिश v = 6î + 8ĵ + 24k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q134",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 3ĵ + 5k̂ and b = 5î + 7ĵ + 2k̂ within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सदिशों a = 5î + 3ĵ + 5k̂ तथा b = 5î + 7ĵ + 2k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q135",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 12î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular within a linear transformation study. Find λ.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सदिश 12î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "-30",
+          "hi": "-30"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q136",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 18î + 24ĵ + 3k̂ onto b = 3î + 4ĵ within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सदिश a = 18î + 24ĵ + 3k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q137",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram within a linear transformation study are a = 3î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 3î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q138",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ within a linear transformation study. Find the triangle's area.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q139",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 5, 3), and c = (1, 1, 5) within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में a = (3, 2, 1), b = (0, 5, 3) और c = (1, 1, 5) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71",
+          "hi": "71"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "-67",
+          "hi": "-67"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q140",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 3, |b| = 8, and a·b = 12 within a linear transformation study. Find the angle between them.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सदिशों a और b के लिए |a| = 3, |b| = 8 तथा a·b = 12 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q141",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 60 and |b| = 96 with angle 120° between them within a linear transformation study, find |a + b|.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि |a| = 60 और |b| = 96 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156",
+          "hi": "156"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q142",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 13, and |a × b| = 39 within a linear transformation study, calculate |a · b|.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि |a| = 5, |b| = 13 तथा |a × b| = 39 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q143",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 14 within a linear transformation study, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में परिमाण 14 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "392",
+          "hi": "392"
+        },
+        {
+          "en": "588",
+          "hi": "588"
+        },
+        {
+          "en": "396",
+          "hi": "396"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q144",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 3î + 6ĵ + 6k̂ for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सदिश v = 3î + 6ĵ + 6k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q145",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 1ĵ + 3k̂ and b = 3î + 4ĵ + 3k̂ for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सदिशों a = 2î + 1ĵ + 3k̂ तथा b = 3î + 4ĵ + 3k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q146",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 13î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a real-valued function domain. Find λ.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सदिश 13î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "-32",
+          "hi": "-32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q147",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 3î + 4ĵ + 4k̂ onto b = 3î + 4ĵ for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सदिश a = 3î + 4ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q148",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a real-valued function domain are a = 4î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 4î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q149",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 2k̂ and v = 5î + 12ĵ for a real-valued function domain. Find the triangle's area.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए एक शीर्ष से त्रिभुज की दो भुजाएँ u = 2k̂ और v = 5î + 12ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q150",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 2, 3), and c = (1, 1, 6) for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए a = (1, 2, 1), b = (0, 2, 3) और c = (1, 1, 6) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "-13",
+          "hi": "-13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "For any 3D vector a with |a| = 3, evaluate |a × i|² + |a × j|² + |a × k|².",
+        "hi": "किसी त्रिविमीय सदिश a (|a| = 3) के लिए |a × i|² + |a × j|² + |a × k|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the volume of the tetrahedron whose coterminous edges from one vertex are a = 6i, b = 2j, and c = i + j + 1k.",
+        "hi": "उस चतुष्फलक का आयतन ज्ञात कीजिए जिसकी एक शीर्ष से जाने वाली संलग्न भुजाएँ a = 6i, b = 2j और c = i + j + 1k हैं।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q153",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 4, |b| = 8, and a·b = 16 for a real-valued function domain. Find the angle between them.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सदिशों a और b के लिए |a| = 4, |b| = 8 तथा a·b = 16 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q154",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 39 and |b| = 65 with angle 60° between them for a real-valued function domain, find |a + b|.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि |a| = 39 और |b| = 65 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91",
+          "hi": "91"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q155",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 14, and |a × b| = 42 for a real-valued function domain, calculate |a · b|.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि |a| = 5, |b| = 14 तथा |a × b| = 42 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 15 for a real-valued function domain, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक वास्तविक फलन प्रांत के लिए परिमाण 15 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "450",
+          "hi": "450"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "675",
+          "hi": "675"
+        },
+        {
+          "en": "454",
+          "hi": "454"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q157",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 6î + 9ĵ + 18k̂ during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सदिश v = 6î + 9ĵ + 18k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q158",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 1ĵ + 4k̂ and b = 4î + 4ĵ + 4k̂ during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सदिशों a = 3î + 1ĵ + 4k̂ तथा b = 4î + 4ĵ + 4k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q159",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 14î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular during a sequence convergence check. Find λ.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सदिश 14î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "-34",
+          "hi": "-34"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q160",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 6î + 8ĵ + 4k̂ onto b = 3î + 4ĵ during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सदिश a = 6î + 8ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q161",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram during a sequence convergence check are a = 5î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 5î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q162",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ during a sequence convergence check. Find the triangle's area.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q163",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 2, 3), and c = (1, 1, 7) during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान a = (2, 2, 1), b = (0, 2, 3) और c = (1, 1, 7) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "-26",
+          "hi": "-26"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q164",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 5, |b| = 8, and a·b = 20 during a sequence convergence check. Find the angle between them.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सदिशों a और b के लिए |a| = 5, |b| = 8 तथा a·b = 20 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q165",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 70 and |b| = 112 with angle 120° between them during a sequence convergence check, find |a + b|.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि |a| = 70 और |b| = 112 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "182",
+          "hi": "182"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q166",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 15, and |a × b| = 45 during a sequence convergence check, calculate |a · b|.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि |a| = 5, |b| = 15 तथा |a × b| = 45 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 16 during a sequence convergence check, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान परिमाण 16 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "768",
+          "hi": "768"
+        },
+        {
+          "en": "516",
+          "hi": "516"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q168",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 3î + 12ĵ + 24k̂ in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सदिश v = 3î + 12ĵ + 24k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q169",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 1ĵ + 5k̂ and b = 5î + 4ĵ + 5k̂ in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सदिशों a = 4î + 1ĵ + 5k̂ तथा b = 5î + 4ĵ + 5k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q170",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 15î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in a planar locus investigation. Find λ.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सदिश 15î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "-36",
+          "hi": "-36"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q171",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 9î + 12ĵ + 4k̂ onto b = 3î + 4ĵ in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सदिश a = 9î + 12ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q172",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in a planar locus investigation are a = 6î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 6î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "138",
+          "hi": "138"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q173",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 6k̂ and v = 6î + 8ĵ in a planar locus investigation. Find the triangle's area.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 6k̂ और v = 6î + 8ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q174",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 2, 3), and c = (1, 1, 8) in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में a = (3, 2, 1), b = (0, 2, 3) और c = (1, 1, 8) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "-43",
+          "hi": "-43"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q175",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 6, |b| = 8, and a·b = 24 in a planar locus investigation. Find the angle between them.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सदिशों a और b के लिए |a| = 6, |b| = 8 तथा a·b = 24 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q176",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 45 and |b| = 75 with angle 60° between them in a planar locus investigation, find |a + b|.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि |a| = 45 और |b| = 75 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "107",
+          "hi": "107"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q177",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 16, and |a × b| = 48 in a planar locus investigation, calculate |a · b|.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि |a| = 5, |b| = 16 तथा |a × b| = 48 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 17 in a planar locus investigation, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक समतलीय बिंदुपथ जाँच में परिमाण 17 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "867",
+          "hi": "867"
+        },
+        {
+          "en": "578",
+          "hi": "578"
+        },
+        {
+          "en": "582",
+          "hi": "582"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q179",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 12î + 12ĵ + 21k̂ for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सदिश v = 12î + 12ĵ + 21k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q180",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 1ĵ + 3k̂ and b = 3î + 5ĵ + 1k̂ for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सदिशों a = 5î + 1ĵ + 3k̂ तथा b = 3î + 5ĵ + 1k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q181",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 16î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for an initial-value differential system. Find λ.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सदिश 16î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "-38",
+          "hi": "-38"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q182",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 12î + 16ĵ + 4k̂ onto b = 3î + 4ĵ for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सदिश a = 12î + 16ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q183",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for an initial-value differential system are a = 2î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 2î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q184",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ for an initial-value differential system. Find the triangle's area.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q185",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 3, 3), and c = (1, 1, 4) for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए a = (1, 2, 1), b = (0, 3, 3) और c = (1, 1, 4) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "-12",
+          "hi": "-12"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q186",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 2, |b| = 10, and a·b = 10 for an initial-value differential system. Find the angle between them.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सदिशों a और b के लिए |a| = 2, |b| = 10 तथा a·b = 10 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q187",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 80 and |b| = 128 with angle 120° between them for an initial-value differential system, find |a + b|.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि |a| = 80 और |b| = 128 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "208",
+          "hi": "208"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q188",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 17, and |a × b| = 51 for an initial-value differential system, calculate |a · b|.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि |a| = 5, |b| = 17 तथा |a × b| = 51 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 18 for an initial-value differential system, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए परिमाण 18 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "648",
+          "hi": "648"
+        },
+        {
+          "en": "972",
+          "hi": "972"
+        },
+        {
+          "en": "652",
+          "hi": "652"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q190",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 6î + 18ĵ + 27k̂ within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सदिश v = 6î + 18ĵ + 27k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q191",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 2ĵ + 4k̂ and b = 4î + 5ĵ + 2k̂ within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सदिशों a = 2î + 2ĵ + 4k̂ तथा b = 4î + 5ĵ + 2k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q192",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 17î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular within a symmetric algebraic identity. Find λ.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सदिश 17î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "-40",
+          "hi": "-40"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q193",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 15î + 20ĵ + 4k̂ onto b = 3î + 4ĵ within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सदिश a = 15î + 20ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q194",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram within a symmetric algebraic identity are a = 3î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 3î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q195",
+      "difficulty": "Medium",
+      "topic": "Vector Algebra",
+      "subtopic": "Vector Projection",
+      "question": {
+        "en": "What is the scalar projection of vector a = 2î + 3ĵ + 6k̂ onto vector b = î + 2ĵ + 2k̂?",
+        "hi": "सदिश a = 2î + 3ĵ + 6k̂ का सदिश b = î + 2ĵ + 2k̂ पर अदिश प्रक्षेप (scalar projection) क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 / 7",
+          "hi": "20 / 7"
+        },
+        {
+          "en": "20 / 3",
+          "hi": "20 / 3"
+        },
+        {
+          "en": "10 / 3",
+          "hi": "10 / 3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q196",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 3, 3), and c = (1, 1, 5) within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में a = (2, 2, 1), b = (0, 3, 3) और c = (1, 1, 5) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "-27",
+          "hi": "-27"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q197",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 3, |b| = 10, and a·b = 15 within a symmetric algebraic identity. Find the angle between them.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सदिशों a और b के लिए |a| = 3, |b| = 10 तथा a·b = 15 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q198",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 51 and |b| = 85 with angle 60° between them within a symmetric algebraic identity, find |a + b|.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि |a| = 51 और |b| = 85 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "136",
+          "hi": "136"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "119",
+          "hi": "119"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q199",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 18, and |a × b| = 54 within a symmetric algebraic identity, calculate |a · b|.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि |a| = 5, |b| = 18 तथा |a × b| = 54 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q200",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 19 within a symmetric algebraic identity, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में परिमाण 19 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "722",
+          "hi": "722"
+        },
+        {
+          "en": "1083",
+          "hi": "1083"
+        },
+        {
+          "en": "726",
+          "hi": "726"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q201",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 9î + 12ĵ + 36k̂ during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सदिश v = 9î + 12ĵ + 36k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q202",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 2ĵ + 5k̂ and b = 5î + 5ĵ + 3k̂ during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सदिशों a = 3î + 2ĵ + 5k̂ तथा b = 5î + 5ĵ + 3k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q203",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 18î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular during a quantitative reasoning drill. Find λ.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सदिश 18î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "-42",
+          "hi": "-42"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q204",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 18î + 24ĵ + 4k̂ onto b = 3î + 4ĵ during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सदिश a = 18î + 24ĵ + 4k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q205",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram during a quantitative reasoning drill are a = 4î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 4î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q206",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ during a quantitative reasoning drill. Find the triangle's area.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q207",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 3, 3), and c = (1, 1, 6) during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान a = (3, 2, 1), b = (0, 3, 3) और c = (1, 1, 6) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "-48",
+          "hi": "-48"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q208",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 4, |b| = 10, and a·b = 20 during a quantitative reasoning drill. Find the angle between them.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सदिशों a और b के लिए |a| = 4, |b| = 10 तथा a·b = 20 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q209",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 90 and |b| = 144 with angle 120° between them during a quantitative reasoning drill, find |a + b|.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि |a| = 90 और |b| = 144 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "234",
+          "hi": "234"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q210",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 19, and |a × b| = 57 during a quantitative reasoning drill, calculate |a · b|.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि |a| = 5, |b| = 19 तथा |a × b| = 57 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 20 during a quantitative reasoning drill, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान परिमाण 20 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "800",
+          "hi": "800"
+        },
+        {
+          "en": "1200",
+          "hi": "1200"
+        },
+        {
+          "en": "804",
+          "hi": "804"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q212",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 4î + 8ĵ + 8k̂ in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में सदिश v = 4î + 8ĵ + 8k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q213",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 2ĵ + 3k̂ and b = 3î + 6ĵ + 4k̂ in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में सदिशों a = 4î + 2ĵ + 3k̂ तथा b = 3î + 6ĵ + 4k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q214",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 19î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in an Euclidean plane construction. Find λ.",
+        "hi": "एक यूक्लिडीय समतल रचना में सदिश 19î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "-44",
+          "hi": "-44"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q215",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 3î + 4ĵ + 5k̂ onto b = 3î + 4ĵ in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में सदिश a = 3î + 4ĵ + 5k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q216",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in an Euclidean plane construction are a = 5î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक यूक्लिडीय समतल रचना में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 5î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q217",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 6k̂ and v = 6î + 8ĵ in an Euclidean plane construction. Find the triangle's area.",
+        "hi": "एक यूक्लिडीय समतल रचना में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 6k̂ और v = 6î + 8ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q218",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 4, 3), and c = (1, 1, 7) in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में a = (1, 2, 1), b = (0, 4, 3) और c = (1, 1, 7) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "-27",
+          "hi": "-27"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q219",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 5, |b| = 10, and a·b = 25 in an Euclidean plane construction. Find the angle between them.",
+        "hi": "एक यूक्लिडीय समतल रचना में सदिशों a और b के लिए |a| = 5, |b| = 10 तथा a·b = 25 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q220",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 57 and |b| = 95 with angle 60° between them in an Euclidean plane construction, find |a + b|.",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि |a| = 57 और |b| = 95 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "152",
+          "hi": "152"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "135",
+          "hi": "135"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q221",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 20, and |a × b| = 60 in an Euclidean plane construction, calculate |a · b|.",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि |a| = 5, |b| = 20 तथा |a × b| = 60 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q222",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 21 in an Euclidean plane construction, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक यूक्लिडीय समतल रचना में परिमाण 21 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "1323",
+          "hi": "1323"
+        },
+        {
+          "en": "886",
+          "hi": "886"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q223",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 8î + 12ĵ + 24k̂ for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सदिश v = 8î + 12ĵ + 24k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q224",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 2ĵ + 4k̂ and b = 4î + 6ĵ + 5k̂ for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सदिशों a = 5î + 2ĵ + 4k̂ तथा b = 4î + 6ĵ + 5k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q225",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 20î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a stochastic trial evaluation. Find λ.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सदिश 20î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "-46",
+          "hi": "-46"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Vector identities): If the scalar triple product [a b c] = 3, find [a × b, b × c, c × a].",
+        "hi": "ओलंपियाड स्तर: यदि अदिश त्रिक गुणनफल [a b c] = 3 है, तो [a × b, b × c, c × a] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Vector norm inequality): Let u₁, u₂, ..., u_4 be 4 unit vectors in ℝ³. What is the minimum possible value of ∑_{1 ≤ i < j ≤ 4} (u_i · u_j)?",
+        "hi": "ओलंपियाड स्तर: ℝ³ में 4 इकाई सदिशों u₁, ..., u_4 के लिए ∑_{1 ≤ i < j ≤ 4} (u_i · u_j) का न्यूनतम संभव मान क्या है?"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q228",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 6î + 8ĵ + 5k̂ onto b = 3î + 4ĵ for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सदिश a = 6î + 8ĵ + 5k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q229",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a stochastic trial evaluation are a = 6î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 6î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q230",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ for a stochastic trial evaluation. Find the triangle's area.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q231",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 4, 3), and c = (1, 1, 8) for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में a = (2, 2, 1), b = (0, 4, 3) और c = (1, 1, 8) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "-60",
+          "hi": "-60"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q232",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 6, |b| = 10, and a·b = 30 for a stochastic trial evaluation. Find the angle between them.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सदिशों a और b के लिए |a| = 6, |b| = 10 तथा a·b = 30 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q233",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 100 and |b| = 160 with angle 120° between them for a stochastic trial evaluation, find |a + b|.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि |a| = 100 और |b| = 160 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "142",
+          "hi": "142"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q234",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 21, and |a × b| = 63 for a stochastic trial evaluation, calculate |a · b|.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि |a| = 5, |b| = 21 तथा |a × b| = 63 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 22 for a stochastic trial evaluation, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में परिमाण 22 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "484",
+          "hi": "484"
+        },
+        {
+          "en": "1452",
+          "hi": "1452"
+        },
+        {
+          "en": "972",
+          "hi": "972"
+        },
+        {
+          "en": "968",
+          "hi": "968"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q236",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 4î + 16ĵ + 32k̂ within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में सदिश v = 4î + 16ĵ + 32k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q237",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 2î + 3ĵ + 5k̂ and b = 5î + 6ĵ + 1k̂ within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में सदिशों a = 2î + 3ĵ + 5k̂ तथा b = 5î + 6ĵ + 1k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q238",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 21î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular within a finite series summation. Find λ.",
+        "hi": "एक परिमित श्रेणी योगफल में सदिश 21î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "-48",
+          "hi": "-48"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q239",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 9î + 12ĵ + 5k̂ onto b = 3î + 4ĵ within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में सदिश a = 9î + 12ĵ + 5k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q240",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram within a finite series summation are a = 2î and b = 3ĵ + 4k̂. Compute its area.",
+        "hi": "एक परिमित श्रेणी योगफल में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 2î और b = 3ĵ + 4k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q241",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 2k̂ and v = 5î + 12ĵ within a finite series summation. Find the triangle's area.",
+        "hi": "एक परिमित श्रेणी योगफल में एक शीर्ष से त्रिभुज की दो भुजाएँ u = 2k̂ और v = 5î + 12ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q242",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 4, 3), and c = (1, 1, 4) within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में a = (3, 2, 1), b = (0, 4, 3) और c = (1, 1, 4) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "-41",
+          "hi": "-41"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q243",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 2, |b| = 12, and a·b = 12 within a finite series summation. Find the angle between them.",
+        "hi": "एक परिमित श्रेणी योगफल में सदिशों a और b के लिए |a| = 2, |b| = 12 तथा a·b = 12 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q244",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 63 and |b| = 105 with angle 60° between them within a finite series summation, find |a + b|.",
+        "hi": "एक परिमित श्रेणी योगफल में यदि |a| = 63 और |b| = 105 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q245",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 22, and |a × b| = 66 within a finite series summation, calculate |a · b|.",
+        "hi": "एक परिमित श्रेणी योगफल में यदि |a| = 5, |b| = 22 तथा |a × b| = 66 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "110",
+          "hi": "110"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "91",
+          "hi": "91"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q246",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 23 within a finite series summation, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक परिमित श्रेणी योगफल में परिमाण 23 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "529",
+          "hi": "529"
+        },
+        {
+          "en": "1587",
+          "hi": "1587"
+        },
+        {
+          "en": "1062",
+          "hi": "1062"
+        },
+        {
+          "en": "1058",
+          "hi": "1058"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q247",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 16î + 16ĵ + 28k̂ during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सदिश v = 16î + 16ĵ + 28k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q248",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 3î + 3ĵ + 3k̂ and b = 3î + 7ĵ + 2k̂ during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सदिशों a = 3î + 3ĵ + 3k̂ तथा b = 3î + 7ĵ + 2k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q249",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 22î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular during an optimization problem. Find λ.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सदिश 22î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "-50",
+          "hi": "-50"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q250",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 12î + 16ĵ + 5k̂ onto b = 3î + 4ĵ during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सदिश a = 12î + 16ĵ + 5k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q251",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram during an optimization problem are a = 3î and b = 5ĵ + 12k̂. Compute its area.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 3î और b = 5ĵ + 12k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q252",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 4k̂ and v = 8î + 15ĵ during an optimization problem. Find the triangle's area.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान एक शीर्ष से त्रिभुज की दो भुजाएँ u = 4k̂ और v = 8î + 15ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q253",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (1, 2, 1), b = (0, 5, 3), and c = (1, 1, 5) during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान a = (1, 2, 1), b = (0, 5, 3) और c = (1, 1, 5) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "-23",
+          "hi": "-23"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q254",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 3, |b| = 12, and a·b = 18 during an optimization problem. Find the angle between them.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सदिशों a और b के लिए |a| = 3, |b| = 12 तथा a·b = 18 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q255",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 110 and |b| = 176 with angle 120° between them during an optimization problem, find |a + b|.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि |a| = 110 और |b| = 176 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "286",
+          "hi": "286"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q256",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 23, and |a × b| = 69 during an optimization problem, calculate |a · b|.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि |a| = 5, |b| = 23 तथा |a × b| = 69 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "92",
+          "hi": "92"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q257",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 24 during an optimization problem, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान परिमाण 24 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "576",
+          "hi": "576"
+        },
+        {
+          "en": "1728",
+          "hi": "1728"
+        },
+        {
+          "en": "1156",
+          "hi": "1156"
+        },
+        {
+          "en": "1152",
+          "hi": "1152"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q258",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 8î + 24ĵ + 36k̂ in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में सदिश v = 8î + 24ĵ + 36k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q259",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 4î + 3ĵ + 4k̂ and b = 4î + 7ĵ + 3k̂ in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में सदिशों a = 4î + 3ĵ + 4k̂ तथा b = 4î + 7ĵ + 3k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q260",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 23î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular in a vector space projection. Find λ.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में सदिश 23î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "-52",
+          "hi": "-52"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q261",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram in a vector space projection are a = 4î and b = 8ĵ + 15k̂. Compute its area.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 4î और b = 8ĵ + 15k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "92",
+          "hi": "92"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q262",
+      "difficulty": "Hard",
+      "topic": "Vector Algebra",
+      "subtopic": "Lagrange Vector Identity",
+      "question": {
+        "en": "For any two vectors a and b, what is the value of |a × b|² + (a · b)²?",
+        "hi": "किन्हीं दो सदिशों a और b के लिए |a × b|² + (a · b)² का मान किसके बराबर होता है?"
+      },
+      "options": [
+        {
+          "en": "|a|² + |b|²",
+          "hi": "|a|² + |b|²"
+        },
+        {
+          "en": "2 |a| |b|",
+          "hi": "2 |a| |b|"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "|a|² |b|²",
+          "hi": "|a|² |b|²"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q263",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (2, 2, 1), b = (0, 5, 3), and c = (1, 1, 6) in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में a = (2, 2, 1), b = (0, 5, 3) और c = (1, 1, 6) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "-55",
+          "hi": "-55"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q264",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 4, |b| = 12, and a·b = 24 in a vector space projection. Find the angle between them.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में सदिशों a और b के लिए |a| = 4, |b| = 12 तथा a·b = 24 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q265",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 69 and |b| = 115 with angle 60° between them in a vector space projection, find |a + b|.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि |a| = 69 और |b| = 115 के बीच का कोण 60° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "184",
+          "hi": "184"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "161",
+          "hi": "161"
+        },
+        {
+          "en": "163",
+          "hi": "163"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q266",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 24, and |a × b| = 72 in a vector space projection, calculate |a · b|.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि |a| = 5, |b| = 24 तथा |a × b| = 72 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q267",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 25 in a vector space projection, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक सदिश समष्टि प्रक्षेप में परिमाण 25 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "1875",
+          "hi": "1875"
+        },
+        {
+          "en": "1250",
+          "hi": "1250"
+        },
+        {
+          "en": "1254",
+          "hi": "1254"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q268",
+      "difficulty": "Easy",
+      "topic": "Vector Magnitude",
+      "subtopic": "3D Euclidean Norm",
+      "question": {
+        "en": "Find the magnitude of the vector v = 12î + 16ĵ + 48k̂ for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए सदिश v = 12î + 16ĵ + 48k̂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q269",
+      "difficulty": "Easy",
+      "topic": "Scalar Product",
+      "subtopic": "3D Dot Product",
+      "question": {
+        "en": "Compute the dot product of a = 5î + 3ĵ + 5k̂ and b = 5î + 7ĵ + 4k̂ for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए सदिशों a = 5î + 3ĵ + 5k̂ तथा b = 5î + 7ĵ + 4k̂ का अदिश गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q270",
+      "difficulty": "Easy",
+      "topic": "Orthogonal Vectors",
+      "subtopic": "Perpendicularity Parameter",
+      "question": {
+        "en": "Vectors 24î + 2ĵ + λk̂ and 2î + 3ĵ − k̂ are perpendicular for a differential family curve. Find λ.",
+        "hi": "एक अवकल वक्र कुल के लिए सदिश 24î + 2ĵ + λk̂ और 2î + 3ĵ − k̂ परस्पर लंबवत हैं। λ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "-54",
+          "hi": "-54"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q271",
+      "difficulty": "Medium",
+      "topic": "Vector Projection",
+      "subtopic": "Scalar Projection of a on b",
+      "question": {
+        "en": "Find the scalar projection of a = 18î + 24ĵ + 5k̂ onto b = 3î + 4ĵ for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए सदिश a = 18î + 24ĵ + 5k̂ का b = 3î + 4ĵ पर अदिश प्रक्षेप ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q272",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Parallelogram Area",
+      "question": {
+        "en": "Adjacent sides of a parallelogram for a differential family curve are a = 5î and b = 6ĵ + 8k̂. Compute its area.",
+        "hi": "एक अवकल वक्र कुल के लिए एक समानांतर चतुर्भुज की संलग्न भुजाएँ a = 5î और b = 6ĵ + 8k̂ हैं। इसका क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q273",
+      "difficulty": "Medium",
+      "topic": "Cross Product",
+      "subtopic": "Triangle Area",
+      "question": {
+        "en": "Two sides of a triangle from one vertex are u = 8k̂ and v = 3î + 4ĵ for a differential family curve. Find the triangle's area.",
+        "hi": "एक अवकल वक्र कुल के लिए एक शीर्ष से त्रिभुज की दो भुजाएँ u = 8k̂ और v = 3î + 4ĵ हैं। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q274",
+      "difficulty": "Medium",
+      "topic": "Scalar Triple Product",
+      "subtopic": "Parallelepiped Signed Volume",
+      "question": {
+        "en": "Evaluate [a b c] for a = (3, 2, 1), b = (0, 5, 3), and c = (1, 1, 7) for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए a = (3, 2, 1), b = (0, 5, 3) और c = (1, 1, 7) के लिए [a b c] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "-97",
+          "hi": "-97"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q275",
+      "difficulty": "Easy",
+      "topic": "Angle Between Vectors",
+      "subtopic": "Dot-Product Angle",
+      "question": {
+        "en": "Vectors a and b satisfy |a| = 5, |b| = 12, and a·b = 30 for a differential family curve. Find the angle between them.",
+        "hi": "एक अवकल वक्र कुल के लिए सदिशों a और b के लिए |a| = 5, |b| = 12 तथा a·b = 30 है। इनके बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q276",
+      "difficulty": "Hard",
+      "topic": "Vector Addition",
+      "subtopic": "Resultant Magnitude",
+      "question": {
+        "en": "If |a| = 120 and |b| = 192 with angle 120° between them for a differential family curve, find |a + b|.",
+        "hi": "एक अवकल वक्र कुल के लिए यदि |a| = 120 और |b| = 192 के बीच का कोण 120° है, तो |a + b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "312",
+          "hi": "312"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q277",
+      "difficulty": "Hard",
+      "topic": "Lagrange Identity",
+      "subtopic": "Dot from Cross Magnitude",
+      "question": {
+        "en": "If |a| = 5, |b| = 25, and |a × b| = 75 for a differential family curve, calculate |a · b|.",
+        "hi": "एक अवकल वक्र कुल के लिए यदि |a| = 5, |b| = 25 तथा |a × b| = 75 है, तो |a · b| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Vector Identities",
+      "subtopic": "Basis Cross-Product Sum",
+      "question": {
+        "en": "For a vector a of magnitude 26 for a differential family curve, evaluate |a × î|² + |a × ĵ|² + |a × k̂|².",
+        "hi": "एक अवकल वक्र कुल के लिए परिमाण 26 वाले सदिश a के लिए |a × î|² + |a × ĵ|² + |a × k̂|² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "676",
+          "hi": "676"
+        },
+        {
+          "en": "2028",
+          "hi": "2028"
+        },
+        {
+          "en": "1356",
+          "hi": "1356"
+        },
+        {
+          "en": "1352",
+          "hi": "1352"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q279",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,6,9) in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में शीर्षों (0,0,0), (3,0,0) और (0,6,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 2, 3)",
+          "hi": "(2, 2, 3)"
+        },
+        {
+          "en": "(2, 1, 3)",
+          "hi": "(2, 1, 3)"
+        },
+        {
+          "en": "(3, 6, 9)",
+          "hi": "(3, 6, 9)"
+        },
+        {
+          "en": "(1, 2, 3)",
+          "hi": "(1, 2, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q280",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,6,12) for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में शीर्षों (0,0,0), (3,0,0) और (3,6,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 2, 4)",
+          "hi": "(3, 2, 4)"
+        },
+        {
+          "en": "(2, 2, 4)",
+          "hi": "(2, 2, 4)"
+        },
+        {
+          "en": "(6, 6, 12)",
+          "hi": "(6, 6, 12)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q281",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (6,6,15) during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान शीर्षों (0,0,0), (3,0,0) और (6,6,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 2, 5)",
+          "hi": "(3, 2, 5)"
+        },
+        {
+          "en": "(4, 2, 5)",
+          "hi": "(4, 2, 5)"
+        },
+        {
+          "en": "(2, 3, 5)",
+          "hi": "(2, 3, 5)"
+        },
+        {
+          "en": "(9, 6, 15)",
+          "hi": "(9, 6, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q282",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (9,6,9) in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में शीर्षों (0,0,0), (3,0,0) और (9,6,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 2, 3)",
+          "hi": "(5, 2, 3)"
+        },
+        {
+          "en": "(4, 2, 3)",
+          "hi": "(4, 2, 3)"
+        },
+        {
+          "en": "(2, 4, 3)",
+          "hi": "(2, 4, 3)"
+        },
+        {
+          "en": "(12, 6, 9)",
+          "hi": "(12, 6, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q283",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,9,12) within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में शीर्षों (0,0,0), (3,0,0) और (0,9,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, 3, 4)",
+          "hi": "(1, 3, 4)"
+        },
+        {
+          "en": "(2, 3, 4)",
+          "hi": "(2, 3, 4)"
+        },
+        {
+          "en": "(3, 1, 4)",
+          "hi": "(3, 1, 4)"
+        },
+        {
+          "en": "(3, 9, 12)",
+          "hi": "(3, 9, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q284",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,9,15) for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में शीर्षों (0,0,0), (3,0,0) और (3,9,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 3, 5)",
+          "hi": "(2, 3, 5)"
+        },
+        {
+          "en": "(3, 3, 5)",
+          "hi": "(3, 3, 5)"
+        },
+        {
+          "en": "(3, 2, 5)",
+          "hi": "(3, 2, 5)"
+        },
+        {
+          "en": "(6, 9, 15)",
+          "hi": "(6, 9, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q285",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (6,9,9) in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में शीर्षों (0,0,0), (3,0,0) और (6,9,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 3, 3)",
+          "hi": "(4, 3, 3)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        },
+        {
+          "en": "(3, 3, 3)",
+          "hi": "(3, 3, 3)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q286",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (9,9,12) during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान शीर्षों (0,0,0), (3,0,0) और (9,9,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 3, 4)",
+          "hi": "(5, 3, 4)"
+        },
+        {
+          "en": "(3, 4, 4)",
+          "hi": "(3, 4, 4)"
+        },
+        {
+          "en": "(12, 9, 12)",
+          "hi": "(12, 9, 12)"
+        },
+        {
+          "en": "(4, 3, 4)",
+          "hi": "(4, 3, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q287",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,12,15) in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में शीर्षों (0,0,0), (3,0,0) और (0,12,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4, 5)",
+          "hi": "(2, 4, 5)"
+        },
+        {
+          "en": "(1, 4, 5)",
+          "hi": "(1, 4, 5)"
+        },
+        {
+          "en": "(4, 1, 5)",
+          "hi": "(4, 1, 5)"
+        },
+        {
+          "en": "(3, 12, 15)",
+          "hi": "(3, 12, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q288",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,12,9) for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए शीर्षों (0,0,0), (3,0,0) और (3,12,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4, 3)",
+          "hi": "(2, 4, 3)"
+        },
+        {
+          "en": "(3, 4, 3)",
+          "hi": "(3, 4, 3)"
+        },
+        {
+          "en": "(4, 2, 3)",
+          "hi": "(4, 2, 3)"
+        },
+        {
+          "en": "(6, 12, 9)",
+          "hi": "(6, 12, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q289",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (6,12,12) in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में शीर्षों (0,0,0), (3,0,0) और (6,12,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 4, 4)",
+          "hi": "(4, 4, 4)"
+        },
+        {
+          "en": "(4, 3, 4)",
+          "hi": "(4, 3, 4)"
+        },
+        {
+          "en": "(9, 12, 12)",
+          "hi": "(9, 12, 12)"
+        },
+        {
+          "en": "(3, 4, 4)",
+          "hi": "(3, 4, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q290",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (9,12,15) within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में शीर्षों (0,0,0), (3,0,0) और (9,12,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 4, 5)",
+          "hi": "(5, 4, 5)"
+        },
+        {
+          "en": "(12, 12, 15)",
+          "hi": "(12, 12, 15)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(4, 4, 5)",
+          "hi": "(4, 4, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q291",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,15,9) for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए शीर्षों (0,0,0), (3,0,0) और (0,15,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 5, 3)",
+          "hi": "(2, 5, 3)"
+        },
+        {
+          "en": "(1, 5, 3)",
+          "hi": "(1, 5, 3)"
+        },
+        {
+          "en": "(5, 1, 3)",
+          "hi": "(5, 1, 3)"
+        },
+        {
+          "en": "(3, 15, 9)",
+          "hi": "(3, 15, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q292",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,15,12) during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान शीर्षों (0,0,0), (3,0,0) और (3,15,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 5, 4)",
+          "hi": "(3, 5, 4)"
+        },
+        {
+          "en": "(5, 2, 4)",
+          "hi": "(5, 2, 4)"
+        },
+        {
+          "en": "(6, 15, 12)",
+          "hi": "(6, 15, 12)"
+        },
+        {
+          "en": "(2, 5, 4)",
+          "hi": "(2, 5, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q293",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (6,15,15) in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में शीर्षों (0,0,0), (3,0,0) और (6,15,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 5, 5)",
+          "hi": "(4, 5, 5)"
+        },
+        {
+          "en": "(3, 5, 5)",
+          "hi": "(3, 5, 5)"
+        },
+        {
+          "en": "(5, 3, 5)",
+          "hi": "(5, 3, 5)"
+        },
+        {
+          "en": "(9, 15, 15)",
+          "hi": "(9, 15, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q294",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (9,15,9) for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए शीर्षों (0,0,0), (3,0,0) और (9,15,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 5, 3)",
+          "hi": "(4, 5, 3)"
+        },
+        {
+          "en": "(5, 5, 3)",
+          "hi": "(5, 5, 3)"
+        },
+        {
+          "en": "(5, 4, 3)",
+          "hi": "(5, 4, 3)"
+        },
+        {
+          "en": "(12, 15, 9)",
+          "hi": "(12, 15, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q295",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,18,12) within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में शीर्षों (0,0,0), (3,0,0) और (0,18,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, 6, 4)",
+          "hi": "(1, 6, 4)"
+        },
+        {
+          "en": "(2, 6, 4)",
+          "hi": "(2, 6, 4)"
+        },
+        {
+          "en": "(6, 1, 4)",
+          "hi": "(6, 1, 4)"
+        },
+        {
+          "en": "(3, 18, 12)",
+          "hi": "(3, 18, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q296",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,18,15) during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान शीर्षों (0,0,0), (3,0,0) और (3,18,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 6, 5)",
+          "hi": "(2, 6, 5)"
+        },
+        {
+          "en": "(3, 6, 5)",
+          "hi": "(3, 6, 5)"
+        },
+        {
+          "en": "(6, 2, 5)",
+          "hi": "(6, 2, 5)"
+        },
+        {
+          "en": "(6, 18, 15)",
+          "hi": "(6, 18, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q297",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (6,18,9) in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में शीर्षों (0,0,0), (3,0,0) और (6,18,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 6, 3)",
+          "hi": "(4, 6, 3)"
+        },
+        {
+          "en": "(6, 3, 3)",
+          "hi": "(6, 3, 3)"
+        },
+        {
+          "en": "(9, 18, 9)",
+          "hi": "(9, 18, 9)"
+        },
+        {
+          "en": "(3, 6, 3)",
+          "hi": "(3, 6, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q298",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (9,18,12) for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में शीर्षों (0,0,0), (3,0,0) और (9,18,12) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 6, 4)",
+          "hi": "(5, 6, 4)"
+        },
+        {
+          "en": "(6, 4, 4)",
+          "hi": "(6, 4, 4)"
+        },
+        {
+          "en": "(12, 18, 12)",
+          "hi": "(12, 18, 12)"
+        },
+        {
+          "en": "(4, 6, 4)",
+          "hi": "(4, 6, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q299",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (0,21,15) within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में शीर्षों (0,0,0), (3,0,0) और (0,21,15) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, 7, 5)",
+          "hi": "(1, 7, 5)"
+        },
+        {
+          "en": "(2, 7, 5)",
+          "hi": "(2, 7, 5)"
+        },
+        {
+          "en": "(7, 1, 5)",
+          "hi": "(7, 1, 5)"
+        },
+        {
+          "en": "(3, 21, 15)",
+          "hi": "(3, 21, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-vector-algebra_Q300",
+      "difficulty": "Easy",
+      "topic": "Position Vectors",
+      "subtopic": "3D Triangle Centroid",
+      "question": {
+        "en": "Find the centroid position vector of the triangle with vertices (0,0,0), (3,0,0), and (3,21,9) during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान शीर्षों (0,0,0), (3,0,0) और (3,21,9) वाले त्रिभुज के केंद्रक का स्थिति सदिश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 7, 3)",
+          "hi": "(3, 7, 3)"
+        },
+        {
+          "en": "(7, 2, 3)",
+          "hi": "(7, 2, 3)"
+        },
+        {
+          "en": "(6, 21, 9)",
+          "hi": "(6, 21, 9)"
+        },
+        {
+          "en": "(2, 7, 3)",
+          "hi": "(2, 7, 3)"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-vector-algebra_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Note that a · b = 1(2 + 2 − 4) = 0 (orthogonal!), |a| = 3, and |b| = 3. Area = |a × b| = 3 × 3 = 9.",
+        "hi": "a · b = 0 (परस्पर लंबवत), |a| = 3 और |b| = 3 ⇒ क्षेत्रफल = |a × b| = 9।"
+      },
+      "steps": {
+        "en": [
+          "Compute a × b (or check a · b = 0).",
+          "|a × b| = 9."
+        ],
+        "hi": [
+          "a × b निकालें।",
+          "क्षेत्रफल = 9।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar projection = (a · b)/|b| = (6 + 4)/√(3² + 4²) = 10/5 = 2.",
+        "hi": "अदिश प्रक्षेप = (a · b)/|b| = 10/5 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Compute a · b and |b| = 5.",
+          "Projection = 2."
+        ],
+        "hi": [
+          "a · b को |b| से भाग दें।",
+          "प्रक्षेप = 2।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direction cosines are components of the unit vector û = lî + mĵ + nk̂, so l² + m² + n² = |û|² = 1.",
+        "hi": "दिक्-कोज्याएँ एकांक सदिश के घटक होती हैं, अतः l² + m² + n² = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Direction cosines are components of the unit vector û = lî + mĵ + nk̂, so l² + m² + n² = |û|² = 1."
+        ],
+        "hi": [
+          "दिक्-कोज्याएँ एकांक सदिश के घटक होती हैं, अतः l² + m² + n² = 1 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vector cross product is anti-commutative: reversing order reverses the right-hand-rule direction.",
+        "hi": "सदिश गुणनफल क्रम-विनिमेय विरोधी होता है: b × a = −(a × b)।"
+      },
+      "steps": {
+        "en": [
+          "The vector cross product is anti-commutative: reversing order reverses the right-hand-rule direction."
+        ],
+        "hi": [
+          "सदिश गुणनफल क्रम-विनिमेय विरोधी होता है: b × a = −(a × b)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|[a b c]| equals the volume of the parallelepiped spanned by a, b, c; zero volume means the three vectors lie in one plane.",
+        "hi": "[a b c] समानांतर षट्फलक का आयतन देता है; शून्य आयतन का अर्थ है कि तीनों सदिश एक ही तल में हैं।"
+      },
+      "steps": {
+        "en": [
+          "|[a b c]| equals the volume of the parallelepiped spanned by a, b, c; zero volume means the three vectors lie in one plane."
+        ],
+        "hi": [
+          "[a b c] समानांतर षट्फलक का आयतन देता है; शून्य आयतन का अर्थ है कि तीनों सदिश एक ही तल में हैं।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the BAC–CAB rule, a × (b × c) = b(a·c) − c(a·b), lying in the plane of b and c.",
+        "hi": "BAC–CAB नियम के अनुसार a × (b × c) = (a·c)b − (a·b)c होता है।"
+      },
+      "steps": {
+        "en": [
+          "By the BAC–CAB rule, a × (b × c) = b(a·c) − c(a·b), lying in the plane of b and c."
+        ],
+        "hi": [
+          "BAC–CAB नियम के अनुसार a × (b × c) = (a·c)b − (a·b)c होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a×b|² + (a·b)² = |a|²|b|²(sin²θ + cos²θ) = |a|²|b|² (Lagrange's identity).",
+        "hi": "|a×b|² + (a·b)² = |a|²|b|²(sin²θ + cos²θ) = |a|²|b|² (लाग्रांज सर्वसमिका)।"
+      },
+      "steps": {
+        "en": [
+          "|a×b|² + (a·b)² = |a|²|b|²(sin²θ + cos²θ) = |a|²|b|² (Lagrange's identity)."
+        ],
+        "hi": [
+          "|a×b|² + (a·b)² = |a|²|b|²(sin²θ + cos²θ) = |a|²|b|² (लाग्रांज सर्वसमिका)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Squaring |a + b + c|² = 0 gives 1 + 1 + 1 + 2(a·b + b·c + c·a) = 0 ⇒ a·b + b·c + c·a = −3/2.",
+        "hi": "|a + b + c|² = 0 का विस्तार करने पर 3 + 2(a·b + b·c + c·a) = 0 ⇒ −3/2 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Squaring |a + b + c|² = 0 gives 1 + 1 + 1 + 2(a·b + b·c + c·a) = 0 ⇒ a·b + b·c + c·a = −3/2."
+        ],
+        "hi": [
+          "|a + b + c|² = 0 का विस्तार करने पर 3 + 2(a·b + b·c + c·a) = 0 ⇒ −3/2 मिलता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(1² + 2² + 2²) = √(9) = 3.",
+        "hi": "|v| = √(1² + 2² + 2²) = 3।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(1² + 2² + 2²) = √(9) = 3."
+        ],
+        "hi": [
+          "|v| = √(1² + 2² + 2²) = 3।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(3) + (1)(4) + (3)(1) = 13.",
+        "hi": "अदिश गुणनफल a·b = 6 + 4 + 3 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(3) + (1)(4) + (3)(1) = 13."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 6 + 4 + 3 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (1)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 2 + 6 = 8.",
+        "hi": "लंबवत होने से 2 + 6 − λ = 0 ⇒ λ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (1)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 2 + 6 = 8."
+        ],
+        "hi": [
+          "लंबवत होने से 2 + 6 − λ = 0 ⇒ λ = 8।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a × b = 6k̂ − 8ĵ, so area = |a × b| = 2√(3²+4²) = 10.",
+        "hi": "क्षेत्रफल = |a × b| = 2 × 5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 6k̂ − 8ĵ, so area = |a × b| = 2√(3²+4²) = 10."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 2 × 5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 9.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 9."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 4/(2×4) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 4/(2×4) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 4/(2×4) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 4/(2×4) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|a + b| = √(3² + 5² + 2(3)(5)cos 60°) = √(49) = 7.",
+        "hi": "|a + b| = √(3² + 5² + 2·3·5·cos 60°) = 7।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(3² + 5² + 2(3)(5)cos 60°) = √(49) = 7."
+        ],
+        "hi": [
+          "|a + b| = √(3² + 5² + 2·3·5·cos 60°) = 7।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(100 − 36) = 8.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(100 − 36) = 8।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(100 − 36) = 8."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(100 − 36) = 8।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting the scalar triple product determinant to zero gives λ − 2(1) − 2 = 0 ⇒ λ = 4.",
+        "hi": "अदिश त्रिक गुणनफल शून्य रखने पर λ = 2 + 2(1) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Setting the scalar triple product determinant to zero gives λ − 2(1) − 2 = 0 ⇒ λ = 4."
+        ],
+        "hi": [
+          "अदिश त्रिक गुणनफल शून्य रखने पर λ = 2 + 2(1) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(3²) = 18.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(3²) = 18 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(3²) = 18."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(3²) = 18 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(2² + 3² + 6²) = √(49) = 7.",
+        "hi": "|v| = √(2² + 3² + 6²) = 7।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(2² + 3² + 6²) = √(49) = 7."
+        ],
+        "hi": [
+          "|v| = √(2² + 3² + 6²) = 7।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(4) + (1)(4) + (4)(2) = 24.",
+        "hi": "अदिश गुणनफल a·b = 12 + 4 + 8 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(4) + (1)(4) + (4)(2) = 24."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 12 + 4 + 8 = 24।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (2)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 4 + 6 = 10.",
+        "hi": "लंबवत होने से 4 + 6 − λ = 0 ⇒ λ = 10।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (2)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 4 + 6 = 10."
+        ],
+        "hi": [
+          "लंबवत होने से 4 + 6 − λ = 0 ⇒ λ = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a × b = 15k̂ − 36ĵ, so area = |a × b| = 3√(5²+12²) = 39.",
+        "hi": "क्षेत्रफल = |a × b| = 3 × 13 = 39।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 15k̂ − 36ĵ, so area = |a × b| = 3√(5²+12²) = 39."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 3 × 13 = 39।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 18.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 18."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 6/(3×4) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 6/(3×4) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 6/(3×4) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 6/(3×4) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(10² + 16² + 2(10)(16)cos 120°) = √(196) = 14.",
+        "hi": "|a + b| = √(10² + 16² + 2·10·16·cos 120°) = 14।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(10² + 16² + 2(10)(16)cos 120°) = √(196) = 14."
+        ],
+        "hi": [
+          "|a + b| = √(10² + 16² + 2·10·16·cos 120°) = 14।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(225 − 81) = 12.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(225 − 81) = 12।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(225 − 81) = 12."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(225 − 81) = 12।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(4²) = 32.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(4²) = 32 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(4²) = 32."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(4²) = 32 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|v| = √(1² + 4² + 8²) = √(81) = 9.",
+        "hi": "|v| = √(1² + 4² + 8²) = 9।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(1² + 4² + 8²) = √(81) = 9."
+        ],
+        "hi": [
+          "|v| = √(1² + 4² + 8²) = 9।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(5) + (1)(4) + (5)(3) = 39.",
+        "hi": "अदिश गुणनफल a·b = 20 + 4 + 15 = 39।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(5) + (1)(4) + (5)(3) = 39."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 20 + 4 + 15 = 39।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (3)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 6 + 6 = 12.",
+        "hi": "लंबवत होने से 6 + 6 − λ = 0 ⇒ λ = 12।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (3)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 6 + 6 = 12."
+        ],
+        "hi": [
+          "लंबवत होने से 6 + 6 − λ = 0 ⇒ λ = 12।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a × b = 32k̂ − 60ĵ, so area = |a × b| = 4√(8²+15²) = 68.",
+        "hi": "क्षेत्रफल = |a × b| = 4 × 17 = 68।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 32k̂ − 60ĵ, so area = |a × b| = 4√(8²+15²) = 68."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 4 × 17 = 68।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 31.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 31 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 31."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 31 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 8/(4×4) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 8/(4×4) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 8/(4×4) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 8/(4×4) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(9² + 15² + 2(9)(15)cos 60°) = √(441) = 21.",
+        "hi": "|a + b| = √(9² + 15² + 2·9·15·cos 60°) = 21।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(9² + 15² + 2(9)(15)cos 60°) = √(441) = 21."
+        ],
+        "hi": [
+          "|a + b| = √(9² + 15² + 2·9·15·cos 60°) = 21।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(400 − 144) = 16.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(400 − 144) = 16।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(400 − 144) = 16."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(400 − 144) = 16।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(5²) = 50.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(5²) = 50 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(5²) = 50."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(5²) = 50 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(4² + 4² + 7²) = √(81) = 9.",
+        "hi": "|v| = √(4² + 4² + 7²) = 9।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(4² + 4² + 7²) = √(81) = 9."
+        ],
+        "hi": [
+          "|v| = √(4² + 4² + 7²) = 9।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(3) + (1)(5) + (3)(4) = 32.",
+        "hi": "अदिश गुणनफल a·b = 15 + 5 + 12 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(3) + (1)(5) + (3)(4) = 32."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 15 + 5 + 12 = 32।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (4)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 8 + 6 = 14.",
+        "hi": "लंबवत होने से 8 + 6 − λ = 0 ⇒ λ = 14।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (4)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 8 + 6 = 14."
+        ],
+        "hi": [
+          "लंबवत होने से 8 + 6 − λ = 0 ⇒ λ = 14।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 30k̂ − 40ĵ, so area = |a × b| = 5√(6²+8²) = 50.",
+        "hi": "क्षेत्रफल = |a × b| = 5 × 10 = 50।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 30k̂ − 40ĵ, so area = |a × b| = 5√(6²+8²) = 50."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 5 × 10 = 50।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 21.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 21 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 21."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 21 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 10/(5×4) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 10/(5×4) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 10/(5×4) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 10/(5×4) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(20² + 32² + 2(20)(32)cos 120°) = √(784) = 28.",
+        "hi": "|a + b| = √(20² + 32² + 2·20·32·cos 120°) = 28।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(20² + 32² + 2(20)(32)cos 120°) = √(784) = 28."
+        ],
+        "hi": [
+          "|a + b| = √(20² + 32² + 2·20·32·cos 120°) = 28।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(625 − 225) = 20.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(625 − 225) = 20।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(625 − 225) = 20."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(625 − 225) = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(6²) = 72.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(6²) = 72 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(6²) = 72."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(6²) = 72 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(2² + 6² + 9²) = √(121) = 11.",
+        "hi": "|v| = √(2² + 6² + 9²) = 11।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(2² + 6² + 9²) = √(121) = 11."
+        ],
+        "hi": [
+          "|v| = √(2² + 6² + 9²) = 11।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(4) + (2)(5) + (4)(5) = 38.",
+        "hi": "अदिश गुणनफल a·b = 8 + 10 + 20 = 38।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(4) + (2)(5) + (4)(5) = 38."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 8 + 10 + 20 = 38।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (5)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 10 + 6 = 16.",
+        "hi": "लंबवत होने से 10 + 6 − λ = 0 ⇒ λ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (5)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 10 + 6 = 16."
+        ],
+        "hi": [
+          "लंबवत होने से 10 + 6 − λ = 0 ⇒ λ = 16।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 18k̂ − 24ĵ, so area = |a × b| = 6√(3²+4²) = 30.",
+        "hi": "क्षेत्रफल = |a × b| = 6 × 5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 18k̂ − 24ĵ, so area = |a × b| = 6√(3²+4²) = 30."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 6 × 5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 45.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 45 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 45."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 45 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 12/(6×4) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 12/(6×4) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 12/(6×4) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 12/(6×4) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(15² + 25² + 2(15)(25)cos 60°) = √(1225) = 35.",
+        "hi": "|a + b| = √(15² + 25² + 2·15·25·cos 60°) = 35।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(15² + 25² + 2(15)(25)cos 60°) = √(1225) = 35."
+        ],
+        "hi": [
+          "|a + b| = √(15² + 25² + 2·15·25·cos 60°) = 35।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(900 − 324) = 24.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(900 − 324) = 24।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(900 − 324) = 24."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(900 − 324) = 24।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(7²) = 98.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(7²) = 98 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(7²) = 98."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(7²) = 98 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(3² + 4² + 12²) = √(169) = 13.",
+        "hi": "|v| = √(3² + 4² + 12²) = 13।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(3² + 4² + 12²) = √(169) = 13."
+        ],
+        "hi": [
+          "|v| = √(3² + 4² + 12²) = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(5) + (2)(5) + (5)(1) = 30.",
+        "hi": "अदिश गुणनफल a·b = 15 + 10 + 5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(5) + (2)(5) + (5)(1) = 30."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 15 + 10 + 5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Orthogonality gives (6)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 12 + 6 = 18.",
+        "hi": "लंबवत होने से 12 + 6 − λ = 0 ⇒ λ = 18।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (6)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 12 + 6 = 18."
+        ],
+        "hi": [
+          "लंबवत होने से 12 + 6 − λ = 0 ⇒ λ = 18।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 10k̂ − 24ĵ, so area = |a × b| = 2√(5²+12²) = 26.",
+        "hi": "क्षेत्रफल = |a × b| = 2 × 13 = 26।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 10k̂ − 24ĵ, so area = |a × b| = 2√(5²+12²) = 26."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 2 × 13 = 26।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 30.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 30 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 30."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 30 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 6/(2×6) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 6/(2×6) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 6/(2×6) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 6/(2×6) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(30² + 48² + 2(30)(48)cos 120°) = √(1764) = 42.",
+        "hi": "|a + b| = √(30² + 48² + 2·30·48·cos 120°) = 42।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(30² + 48² + 2(30)(48)cos 120°) = √(1764) = 42."
+        ],
+        "hi": [
+          "|a + b| = √(30² + 48² + 2·30·48·cos 120°) = 42।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(1225 − 441) = 28.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(1225 − 441) = 28।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(1225 − 441) = 28."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(1225 − 441) = 28।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(8²) = 128.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(8²) = 128 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(8²) = 128."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(8²) = 128 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Coplanarity requires [a b c] = det([[1,1,1],[1,2,3],[2,3,λ]]) = 0 ⇒ λ − (1+3) = 0 ⇒ λ = 4.",
+        "hi": "समतलीयता के लिए [a b c] = 0 रखने पर λ = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Set scalar triple product [a b c] = 0.",
+          "Solve for λ = 4."
+        ],
+        "hi": [
+          "अदिश त्रिक गुणनफल [a b c] = 0 रखें।",
+          "λ = 4।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Squaring a + b + c = 0 gives |a|² + |b|² + |c|² + 2(a·b + b·c + c·a) = 0 ⇒ −(50)/2 = -25.",
+        "hi": "|a + b + c|² = 0 से a·b + b·c + c·a = −(50)/2 = -25।"
+      },
+      "steps": {
+        "en": [
+          "Square |a + b + c| = 0.",
+          "Result = −(|a|²+|b|²+|c|²)/2 = -25."
+        ],
+        "hi": [
+          "|a + b + c|² = 0 का प्रसार करें।",
+          "मान = -25।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(2² + 4² + 4²) = √(36) = 6.",
+        "hi": "|v| = √(2² + 4² + 4²) = 6।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(2² + 4² + 4²) = √(36) = 6."
+        ],
+        "hi": [
+          "|v| = √(2² + 4² + 4²) = 6।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(3) + (2)(6) + (3)(2) = 30.",
+        "hi": "अदिश गुणनफल a·b = 12 + 12 + 6 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(3) + (2)(6) + (3)(2) = 30."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 12 + 12 + 6 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (7)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 14 + 6 = 20.",
+        "hi": "लंबवत होने से 14 + 6 − λ = 0 ⇒ λ = 20।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (7)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 14 + 6 = 20."
+        ],
+        "hi": [
+          "लंबवत होने से 14 + 6 − λ = 0 ⇒ λ = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 24k̂ − 45ĵ, so area = |a × b| = 3√(8²+15²) = 51.",
+        "hi": "क्षेत्रफल = |a × b| = 3 × 17 = 51।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 24k̂ − 45ĵ, so area = |a × b| = 3√(8²+15²) = 51."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 3 × 17 = 51।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 19.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 19 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 19."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 19 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 9/(3×6) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 9/(3×6) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 9/(3×6) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 9/(3×6) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(21² + 35² + 2(21)(35)cos 60°) = √(2401) = 49.",
+        "hi": "|a + b| = √(21² + 35² + 2·21·35·cos 60°) = 49।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(21² + 35² + 2(21)(35)cos 60°) = √(2401) = 49."
+        ],
+        "hi": [
+          "|a + b| = √(21² + 35² + 2·21·35·cos 60°) = 49।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(1600 − 576) = 32.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(1600 − 576) = 32।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(1600 − 576) = 32."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(1600 − 576) = 32।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(9²) = 162.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(9²) = 162 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(9²) = 162."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(9²) = 162 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|v| = √(4² + 6² + 12²) = √(196) = 14.",
+        "hi": "|v| = √(4² + 6² + 12²) = 14।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(4² + 6² + 12²) = √(196) = 14."
+        ],
+        "hi": [
+          "|v| = √(4² + 6² + 12²) = 14।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(4) + (2)(6) + (4)(3) = 44.",
+        "hi": "अदिश गुणनफल a·b = 20 + 12 + 12 = 44।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(4) + (2)(6) + (4)(3) = 44."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 20 + 12 + 12 = 44।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Orthogonality gives (8)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 16 + 6 = 22.",
+        "hi": "लंबवत होने से 16 + 6 − λ = 0 ⇒ λ = 22।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (8)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 16 + 6 = 22."
+        ],
+        "hi": [
+          "लंबवत होने से 16 + 6 − λ = 0 ⇒ λ = 22।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 24k̂ − 32ĵ, so area = |a × b| = 4√(6²+8²) = 40.",
+        "hi": "क्षेत्रफल = |a × b| = 4 × 10 = 40।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 24k̂ − 32ĵ, so area = |a × b| = 4√(6²+8²) = 40."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 4 × 10 = 40।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 44.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 44 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 44."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 44 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 12/(4×6) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 12/(4×6) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 12/(4×6) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 12/(4×6) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(40² + 64² + 2(40)(64)cos 120°) = √(3136) = 56.",
+        "hi": "|a + b| = √(40² + 64² + 2·40·64·cos 120°) = 56।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(40² + 64² + 2(40)(64)cos 120°) = √(3136) = 56."
+        ],
+        "hi": [
+          "|a + b| = √(40² + 64² + 2·40·64·cos 120°) = 56।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(2025 − 729) = 36.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(2025 − 729) = 36।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(2025 − 729) = 36."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(2025 − 729) = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(10²) = 200.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(10²) = 200 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(10²) = 200."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(10²) = 200 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(2² + 8² + 16²) = √(324) = 18.",
+        "hi": "|v| = √(2² + 8² + 16²) = 18।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(2² + 8² + 16²) = √(324) = 18."
+        ],
+        "hi": [
+          "|v| = √(2² + 8² + 16²) = 18।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(5) + (3)(6) + (5)(4) = 48.",
+        "hi": "अदिश गुणनफल a·b = 10 + 18 + 20 = 48।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(5) + (3)(6) + (5)(4) = 48."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 10 + 18 + 20 = 48।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (9)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 18 + 6 = 24.",
+        "hi": "लंबवत होने से 18 + 6 − λ = 0 ⇒ λ = 24।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (9)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 18 + 6 = 24."
+        ],
+        "hi": [
+          "लंबवत होने से 18 + 6 − λ = 0 ⇒ λ = 24।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a × b = 15k̂ − 20ĵ, so area = |a × b| = 5√(3²+4²) = 25.",
+        "hi": "क्षेत्रफल = |a × b| = 5 × 5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 15k̂ − 20ĵ, so area = |a × b| = 5√(3²+4²) = 25."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 5 × 5 = 25।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 77.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 77 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 77."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 77 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 15/(5×6) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 15/(5×6) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 15/(5×6) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 15/(5×6) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(27² + 45² + 2(27)(45)cos 60°) = √(3969) = 63.",
+        "hi": "|a + b| = √(27² + 45² + 2·27·45·cos 60°) = 63।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(27² + 45² + 2(27)(45)cos 60°) = √(3969) = 63."
+        ],
+        "hi": [
+          "|a + b| = √(27² + 45² + 2·27·45·cos 60°) = 63।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(2500 − 900) = 40.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(2500 − 900) = 40।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(2500 − 900) = 40."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(2500 − 900) = 40।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(11²) = 242.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(11²) = 242 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(11²) = 242."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(11²) = 242 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(8² + 8² + 14²) = √(324) = 18.",
+        "hi": "|v| = √(8² + 8² + 14²) = 18।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(8² + 8² + 14²) = √(324) = 18."
+        ],
+        "hi": [
+          "|v| = √(8² + 8² + 14²) = 18।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(3) + (3)(7) + (3)(5) = 45.",
+        "hi": "अदिश गुणनफल a·b = 9 + 21 + 15 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(3) + (3)(7) + (3)(5) = 45."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 9 + 21 + 15 = 45।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (10)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 20 + 6 = 26.",
+        "hi": "लंबवत होने से 20 + 6 − λ = 0 ⇒ λ = 26।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (10)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 20 + 6 = 26."
+        ],
+        "hi": [
+          "लंबवत होने से 20 + 6 − λ = 0 ⇒ λ = 26।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 30k̂ − 72ĵ, so area = |a × b| = 6√(5²+12²) = 78.",
+        "hi": "क्षेत्रफल = |a × b| = 6 × 13 = 78।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 30k̂ − 72ĵ, so area = |a × b| = 6√(5²+12²) = 78."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 6 × 13 = 78।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 38.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 38 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 38."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 38 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 18/(6×6) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 18/(6×6) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 18/(6×6) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 18/(6×6) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(50² + 80² + 2(50)(80)cos 120°) = √(4900) = 70.",
+        "hi": "|a + b| = √(50² + 80² + 2·50·80·cos 120°) = 70।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(50² + 80² + 2(50)(80)cos 120°) = √(4900) = 70."
+        ],
+        "hi": [
+          "|a + b| = √(50² + 80² + 2·50·80·cos 120°) = 70।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(3025 − 1089) = 44.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(3025 − 1089) = 44।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(3025 − 1089) = 44."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(3025 − 1089) = 44।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(12²) = 288.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(12²) = 288 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(12²) = 288."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(12²) = 288 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(4² + 12² + 18²) = √(484) = 22.",
+        "hi": "|v| = √(4² + 12² + 18²) = 22।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(4² + 12² + 18²) = √(484) = 22."
+        ],
+        "hi": [
+          "|v| = √(4² + 12² + 18²) = 22।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(4) + (3)(7) + (4)(1) = 41.",
+        "hi": "अदिश गुणनफल a·b = 16 + 21 + 4 = 41।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(4) + (3)(7) + (4)(1) = 41."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 16 + 21 + 4 = 41।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Orthogonality gives (11)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 22 + 6 = 28.",
+        "hi": "लंबवत होने से 22 + 6 − λ = 0 ⇒ λ = 28।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (11)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 22 + 6 = 28."
+        ],
+        "hi": [
+          "लंबवत होने से 22 + 6 − λ = 0 ⇒ λ = 28।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 16k̂ − 30ĵ, so area = |a × b| = 2√(8²+15²) = 34.",
+        "hi": "क्षेत्रफल = |a × b| = 2 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 16k̂ − 30ĵ, so area = |a × b| = 2√(8²+15²) = 34."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 2 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 35.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 35 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 35."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 35 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 8/(2×8) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 8/(2×8) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 8/(2×8) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 8/(2×8) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|a + b| = √(33² + 55² + 2(33)(55)cos 60°) = √(5929) = 77.",
+        "hi": "|a + b| = √(33² + 55² + 2·33·55·cos 60°) = 77।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(33² + 55² + 2(33)(55)cos 60°) = √(5929) = 77."
+        ],
+        "hi": [
+          "|a + b| = √(33² + 55² + 2·33·55·cos 60°) = 77।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(3600 − 1296) = 48.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(3600 − 1296) = 48।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(3600 − 1296) = 48."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(3600 − 1296) = 48।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(13²) = 338.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(13²) = 338 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(13²) = 338."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(13²) = 338 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(6² + 8² + 24²) = √(676) = 26.",
+        "hi": "|v| = √(6² + 8² + 24²) = 26।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(6² + 8² + 24²) = √(676) = 26."
+        ],
+        "hi": [
+          "|v| = √(6² + 8² + 24²) = 26।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(5) + (3)(7) + (5)(2) = 56.",
+        "hi": "अदिश गुणनफल a·b = 25 + 21 + 10 = 56।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(5) + (3)(7) + (5)(2) = 56."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 25 + 21 + 10 = 56।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (12)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 24 + 6 = 30.",
+        "hi": "लंबवत होने से 24 + 6 − λ = 0 ⇒ λ = 30।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (12)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 24 + 6 = 30."
+        ],
+        "hi": [
+          "लंबवत होने से 24 + 6 − λ = 0 ⇒ λ = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 18k̂ − 24ĵ, so area = |a × b| = 3√(6²+8²) = 30.",
+        "hi": "क्षेत्रफल = |a × b| = 3 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 18k̂ − 24ĵ, so area = |a × b| = 3√(6²+8²) = 30."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 3 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 67.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 67 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 67."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 67 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 12/(3×8) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 12/(3×8) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 12/(3×8) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 12/(3×8) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(60² + 96² + 2(60)(96)cos 120°) = √(7056) = 84.",
+        "hi": "|a + b| = √(60² + 96² + 2·60·96·cos 120°) = 84।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(60² + 96² + 2(60)(96)cos 120°) = √(7056) = 84."
+        ],
+        "hi": [
+          "|a + b| = √(60² + 96² + 2·60·96·cos 120°) = 84।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(4225 − 1521) = 52.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(4225 − 1521) = 52।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(4225 − 1521) = 52."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(4225 − 1521) = 52।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(14²) = 392.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(14²) = 392 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(14²) = 392."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(14²) = 392 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(3² + 6² + 6²) = √(81) = 9.",
+        "hi": "|v| = √(3² + 6² + 6²) = 9।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(3² + 6² + 6²) = √(81) = 9."
+        ],
+        "hi": [
+          "|v| = √(3² + 6² + 6²) = 9।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(3) + (1)(4) + (3)(3) = 19.",
+        "hi": "अदिश गुणनफल a·b = 6 + 4 + 9 = 19।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(3) + (1)(4) + (3)(3) = 19."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 6 + 4 + 9 = 19।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Orthogonality gives (13)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 26 + 6 = 32.",
+        "hi": "लंबवत होने से 26 + 6 − λ = 0 ⇒ λ = 32।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (13)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 26 + 6 = 32."
+        ],
+        "hi": [
+          "लंबवत होने से 26 + 6 − λ = 0 ⇒ λ = 32।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a × b = 12k̂ − 16ĵ, so area = |a × b| = 4√(3²+4²) = 20.",
+        "hi": "क्षेत्रफल = |a × b| = 4 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 12k̂ − 16ĵ, so area = |a × b| = 4√(3²+4²) = 20."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 4 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 13.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 13 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 13."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 13 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "If a = (a₁, a₂, a₃), then |a × i|² = a₂² + a₃², etc. Summing all three gives 2(a₁² + a₂² + a₃²) = 2|a|² = 2(3²) = 18.",
+        "hi": "|a × i|² + |a × j|² + |a × k|² = 2|a|² = 2(3²) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Compute components of a × i, a × j, a × k.",
+          "Sum of squares = 2|a|² = 18."
+        ],
+        "hi": [
+          "तीनों सदिश गुणनफलों के वर्ग जोड़ें।",
+          "मान = 18।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[a b c] = det([[6,0,0],[0,2,0],[1,1,1]]) = 12·1. Tetrahedron volume = (1/6)|[a b c]| = 2.",
+        "hi": "[a b c] = 12·1। चतुष्फलक का आयतन = (1/6)|[a b c]| = 2।"
+      },
+      "steps": {
+        "en": [
+          "Compute [a b c] = 12k.",
+          "Volume = (1/6)(12·1) = 2."
+        ],
+        "hi": [
+          "[a b c] = 12k निकालें।",
+          "आयतन = 2।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 16/(4×8) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 16/(4×8) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 16/(4×8) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 16/(4×8) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|a + b| = √(39² + 65² + 2(39)(65)cos 60°) = √(8281) = 91.",
+        "hi": "|a + b| = √(39² + 65² + 2·39·65·cos 60°) = 91।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(39² + 65² + 2(39)(65)cos 60°) = √(8281) = 91."
+        ],
+        "hi": [
+          "|a + b| = √(39² + 65² + 2·39·65·cos 60°) = 91।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(4900 − 1764) = 56.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(4900 − 1764) = 56।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(4900 − 1764) = 56."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(4900 − 1764) = 56।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(15²) = 450.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(15²) = 450 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(15²) = 450."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(15²) = 450 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|v| = √(6² + 9² + 18²) = √(441) = 21.",
+        "hi": "|v| = √(6² + 9² + 18²) = 21।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(6² + 9² + 18²) = √(441) = 21."
+        ],
+        "hi": [
+          "|v| = √(6² + 9² + 18²) = 21।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(4) + (1)(4) + (4)(4) = 32.",
+        "hi": "अदिश गुणनफल a·b = 12 + 4 + 16 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(4) + (1)(4) + (4)(4) = 32."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 12 + 4 + 16 = 32।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Orthogonality gives (14)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 28 + 6 = 34.",
+        "hi": "लंबवत होने से 28 + 6 − λ = 0 ⇒ λ = 34।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (14)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 28 + 6 = 34."
+        ],
+        "hi": [
+          "लंबवत होने से 28 + 6 − λ = 0 ⇒ λ = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a × b = 25k̂ − 60ĵ, so area = |a × b| = 5√(5²+12²) = 65.",
+        "hi": "क्षेत्रफल = |a × b| = 5 × 13 = 65।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 25k̂ − 60ĵ, so area = |a × b| = 5√(5²+12²) = 65."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 5 × 13 = 65।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 26.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 26 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 26."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 26 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 20/(5×8) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 20/(5×8) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 20/(5×8) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 20/(5×8) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(70² + 112² + 2(70)(112)cos 120°) = √(9604) = 98.",
+        "hi": "|a + b| = √(70² + 112² + 2·70·112·cos 120°) = 98।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(70² + 112² + 2(70)(112)cos 120°) = √(9604) = 98."
+        ],
+        "hi": [
+          "|a + b| = √(70² + 112² + 2·70·112·cos 120°) = 98।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(5625 − 2025) = 60.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(5625 − 2025) = 60।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(5625 − 2025) = 60."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(5625 − 2025) = 60।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(16²) = 512.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(16²) = 512 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(16²) = 512."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(16²) = 512 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(3² + 12² + 24²) = √(729) = 27.",
+        "hi": "|v| = √(3² + 12² + 24²) = 27।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(3² + 12² + 24²) = √(729) = 27."
+        ],
+        "hi": [
+          "|v| = √(3² + 12² + 24²) = 27।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(5) + (1)(4) + (5)(5) = 49.",
+        "hi": "अदिश गुणनफल a·b = 20 + 4 + 25 = 49।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(5) + (1)(4) + (5)(5) = 49."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 20 + 4 + 25 = 49।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Orthogonality gives (15)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 30 + 6 = 36.",
+        "hi": "लंबवत होने से 30 + 6 − λ = 0 ⇒ λ = 36।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (15)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 30 + 6 = 36."
+        ],
+        "hi": [
+          "लंबवत होने से 30 + 6 − λ = 0 ⇒ λ = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 48k̂ − 90ĵ, so area = |a × b| = 6√(8²+15²) = 102.",
+        "hi": "क्षेत्रफल = |a × b| = 6 × 17 = 102।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 48k̂ − 90ĵ, so area = |a × b| = 6√(8²+15²) = 102."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 6 × 17 = 102।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 43.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 43 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 43."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 43 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 24/(6×8) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 24/(6×8) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 24/(6×8) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 24/(6×8) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|a + b| = √(45² + 75² + 2(45)(75)cos 60°) = √(11025) = 105.",
+        "hi": "|a + b| = √(45² + 75² + 2·45·75·cos 60°) = 105।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(45² + 75² + 2(45)(75)cos 60°) = √(11025) = 105."
+        ],
+        "hi": [
+          "|a + b| = √(45² + 75² + 2·45·75·cos 60°) = 105।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(6400 − 2304) = 64.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(6400 − 2304) = 64।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(6400 − 2304) = 64."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(6400 − 2304) = 64।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(17²) = 578.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(17²) = 578 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(17²) = 578."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(17²) = 578 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(12² + 12² + 21²) = √(729) = 27.",
+        "hi": "|v| = √(12² + 12² + 21²) = 27।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(12² + 12² + 21²) = √(729) = 27."
+        ],
+        "hi": [
+          "|v| = √(12² + 12² + 21²) = 27।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(3) + (1)(5) + (3)(1) = 23.",
+        "hi": "अदिश गुणनफल a·b = 15 + 5 + 3 = 23।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(3) + (1)(5) + (3)(1) = 23."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 15 + 5 + 3 = 23।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (16)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 32 + 6 = 38.",
+        "hi": "लंबवत होने से 32 + 6 − λ = 0 ⇒ λ = 38।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (16)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 32 + 6 = 38."
+        ],
+        "hi": [
+          "लंबवत होने से 32 + 6 − λ = 0 ⇒ λ = 38।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 12k̂ − 16ĵ, so area = |a × b| = 2√(6²+8²) = 20.",
+        "hi": "क्षेत्रफल = |a × b| = 2 × 10 = 20।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 12k̂ − 16ĵ, so area = |a × b| = 2√(6²+8²) = 20."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 2 × 10 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 12.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 12 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 12."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 12 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 10/(2×10) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 10/(2×10) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 10/(2×10) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 10/(2×10) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(80² + 128² + 2(80)(128)cos 120°) = √(12544) = 112.",
+        "hi": "|a + b| = √(80² + 128² + 2·80·128·cos 120°) = 112।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(80² + 128² + 2(80)(128)cos 120°) = √(12544) = 112."
+        ],
+        "hi": [
+          "|a + b| = √(80² + 128² + 2·80·128·cos 120°) = 112।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(7225 − 2601) = 68.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(7225 − 2601) = 68।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(7225 − 2601) = 68."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(7225 − 2601) = 68।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(18²) = 648.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(18²) = 648 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(18²) = 648."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(18²) = 648 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(6² + 18² + 27²) = √(1089) = 33.",
+        "hi": "|v| = √(6² + 18² + 27²) = 33।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(6² + 18² + 27²) = √(1089) = 33."
+        ],
+        "hi": [
+          "|v| = √(6² + 18² + 27²) = 33।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(4) + (2)(5) + (4)(2) = 26.",
+        "hi": "अदिश गुणनफल a·b = 8 + 10 + 8 = 26।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(4) + (2)(5) + (4)(2) = 26."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 8 + 10 + 8 = 26।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (17)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 34 + 6 = 40.",
+        "hi": "लंबवत होने से 34 + 6 − λ = 0 ⇒ λ = 40।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (17)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 34 + 6 = 40."
+        ],
+        "hi": [
+          "लंबवत होने से 34 + 6 − λ = 0 ⇒ λ = 40।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (45 + 80 + 0) / √(3²+4²) = 125/5 = 25."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 125/5 = 25।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 9k̂ − 12ĵ, so area = |a × b| = 3√(3²+4²) = 15.",
+        "hi": "क्षेत्रफल = |a × b| = 3 × 5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 9k̂ − 12ĵ, so area = |a × b| = 3√(3²+4²) = 15."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 3 × 5 = 15।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar projection = (a · b) / |b| = (2×1 + 3×2 + 6×2) / √(1² + 2² + 2²) = (2 + 6 + 12) / 3 = 20/3.",
+        "hi": "अदिश प्रक्षेप = (a · b) / |b| = (2 + 6 + 12) / √(1 + 4 + 4) = 20 / 3।"
+      },
+      "steps": {
+        "en": [
+          "Scalar projection = (a · b) / |b| = (2×1 + 3×2 + 6×2) / √(1² + 2² + 2²) = (2 + 6 + 12) / 3 = 20/3."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a · b) / |b| = (2 + 6 + 12) / √(1 + 4 + 4) = 20 / 3।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 27.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 27 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 27."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 27 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 15/(3×10) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 15/(3×10) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 15/(3×10) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 15/(3×10) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(51² + 85² + 2(51)(85)cos 60°) = √(14161) = 119.",
+        "hi": "|a + b| = √(51² + 85² + 2·51·85·cos 60°) = 119।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(51² + 85² + 2(51)(85)cos 60°) = √(14161) = 119."
+        ],
+        "hi": [
+          "|a + b| = √(51² + 85² + 2·51·85·cos 60°) = 119।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(8100 − 2916) = 72.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(8100 − 2916) = 72।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(8100 − 2916) = 72."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(8100 − 2916) = 72।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(19²) = 722.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(19²) = 722 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(19²) = 722."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(19²) = 722 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|v| = √(9² + 12² + 36²) = √(1521) = 39.",
+        "hi": "|v| = √(9² + 12² + 36²) = 39।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(9² + 12² + 36²) = √(1521) = 39."
+        ],
+        "hi": [
+          "|v| = √(9² + 12² + 36²) = 39।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(5) + (2)(5) + (5)(3) = 40.",
+        "hi": "अदिश गुणनफल a·b = 15 + 10 + 15 = 40।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(5) + (2)(5) + (5)(3) = 40."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 15 + 10 + 15 = 40।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (18)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 36 + 6 = 42.",
+        "hi": "लंबवत होने से 36 + 6 − λ = 0 ⇒ λ = 42।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (18)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 36 + 6 = 42."
+        ],
+        "hi": [
+          "लंबवत होने से 36 + 6 − λ = 0 ⇒ λ = 42।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 20k̂ − 48ĵ, so area = |a × b| = 4√(5²+12²) = 52.",
+        "hi": "क्षेत्रफल = |a × b| = 4 × 13 = 52।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 20k̂ − 48ĵ, so area = |a × b| = 4√(5²+12²) = 52."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 4 × 13 = 52।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 48.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 48 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 48."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 48 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 20/(4×10) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 20/(4×10) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 20/(4×10) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 20/(4×10) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(90² + 144² + 2(90)(144)cos 120°) = √(15876) = 126.",
+        "hi": "|a + b| = √(90² + 144² + 2·90·144·cos 120°) = 126।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(90² + 144² + 2(90)(144)cos 120°) = √(15876) = 126."
+        ],
+        "hi": [
+          "|a + b| = √(90² + 144² + 2·90·144·cos 120°) = 126।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(9025 − 3249) = 76.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(9025 − 3249) = 76।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(9025 − 3249) = 76."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(9025 − 3249) = 76।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(20²) = 800.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(20²) = 800 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(20²) = 800."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(20²) = 800 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|v| = √(4² + 8² + 8²) = √(144) = 12.",
+        "hi": "|v| = √(4² + 8² + 8²) = 12।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(4² + 8² + 8²) = √(144) = 12."
+        ],
+        "hi": [
+          "|v| = √(4² + 8² + 8²) = 12।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(3) + (2)(6) + (3)(4) = 36.",
+        "hi": "अदिश गुणनफल a·b = 12 + 12 + 12 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(3) + (2)(6) + (3)(4) = 36."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 12 + 12 + 12 = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (19)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 38 + 6 = 44.",
+        "hi": "लंबवत होने से 38 + 6 − λ = 0 ⇒ λ = 44।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (19)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 38 + 6 = 44."
+        ],
+        "hi": [
+          "लंबवत होने से 38 + 6 − λ = 0 ⇒ λ = 44।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (9 + 16 + 0) / √(3²+4²) = 25/5 = 5."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 25/5 = 5।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a × b = 40k̂ − 75ĵ, so area = |a × b| = 5√(8²+15²) = 85.",
+        "hi": "क्षेत्रफल = |a × b| = 5 × 17 = 85।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 40k̂ − 75ĵ, so area = |a × b| = 5√(8²+15²) = 85."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 5 × 17 = 85।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(6)√(6²+8²) = ½(6)(10) = 30."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 6 × 10 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 27.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 27 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 27."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 27 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 25/(5×10) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 25/(5×10) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 25/(5×10) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 25/(5×10) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|a + b| = √(57² + 95² + 2(57)(95)cos 60°) = √(17689) = 133.",
+        "hi": "|a + b| = √(57² + 95² + 2·57·95·cos 60°) = 133।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(57² + 95² + 2(57)(95)cos 60°) = √(17689) = 133."
+        ],
+        "hi": [
+          "|a + b| = √(57² + 95² + 2·57·95·cos 60°) = 133।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(10000 − 3600) = 80.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(10000 − 3600) = 80।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(10000 − 3600) = 80."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(10000 − 3600) = 80।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(21²) = 882.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(21²) = 882 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(21²) = 882."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(21²) = 882 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(8² + 12² + 24²) = √(784) = 28.",
+        "hi": "|v| = √(8² + 12² + 24²) = 28।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(8² + 12² + 24²) = √(784) = 28."
+        ],
+        "hi": [
+          "|v| = √(8² + 12² + 24²) = 28।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(4) + (2)(6) + (4)(5) = 52.",
+        "hi": "अदिश गुणनफल a·b = 20 + 12 + 20 = 52।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(4) + (2)(6) + (4)(5) = 52."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 20 + 12 + 20 = 52।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (20)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 40 + 6 = 46.",
+        "hi": "लंबवत होने से 40 + 6 − λ = 0 ⇒ λ = 46।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (20)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 40 + 6 = 46."
+        ],
+        "hi": [
+          "लंबवत होने से 40 + 6 − λ = 0 ⇒ λ = 46।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using (a × b) · [(b × c) × (c × a)] = (a × b) · ([b c a] c) = [a b c]², the value is 3² = 9.",
+        "hi": "सर्वसमिका [a × b, b × c, c × a] = [a b c]² से मान 3² = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Expand (b × c) × (c × a) = [b c a] c.",
+          "Dot with (a × b) ⇒ [a b c]² = 9."
+        ],
+        "hi": [
+          "(b×c)×(c×a) का प्रसार करें।",
+          "मान = 9।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|u₁ + ... + u_4|² = 4 + 2 ∑_{i<j} (u_i · u_j) ≥ 0 ⇒ ∑_{i<j} (u_i · u_j) ≥ −4/2 = -2 (attained when ∑ u_i = 0).",
+        "hi": "|∑ u_i|² = 4 + 2 ∑_{i<j} (u_i · u_j) ≥ 0 ⇒ न्यूनतम मान = −4/2 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Expand |∑ u_i|² ≥ 0.",
+          "∑_{i<j} u_i·u_j ≥ −4/2 = -2."
+        ],
+        "hi": [
+          "|∑ u_i|² ≥ 0 का प्रसार करें।",
+          "न्यूनतम मान = -2।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (18 + 32 + 0) / √(3²+4²) = 50/5 = 10."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 50/5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 36k̂ − 48ĵ, so area = |a × b| = 6√(6²+8²) = 60.",
+        "hi": "क्षेत्रफल = |a × b| = 6 × 10 = 60।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 36k̂ − 48ĵ, so area = |a × b| = 6√(6²+8²) = 60."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 6 × 10 = 60।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 60.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 60 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 60."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 60 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 30/(6×10) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 30/(6×10) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 30/(6×10) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 30/(6×10) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|a + b| = √(100² + 160² + 2(100)(160)cos 120°) = √(19600) = 140.",
+        "hi": "|a + b| = √(100² + 160² + 2·100·160·cos 120°) = 140।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(100² + 160² + 2(100)(160)cos 120°) = √(19600) = 140."
+        ],
+        "hi": [
+          "|a + b| = √(100² + 160² + 2·100·160·cos 120°) = 140।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(11025 − 3969) = 84.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(11025 − 3969) = 84।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(11025 − 3969) = 84."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(11025 − 3969) = 84।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(22²) = 968.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(22²) = 968 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(22²) = 968."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(22²) = 968 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(4² + 16² + 32²) = √(1296) = 36.",
+        "hi": "|v| = √(4² + 16² + 32²) = 36।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(4² + 16² + 32²) = √(1296) = 36."
+        ],
+        "hi": [
+          "|v| = √(4² + 16² + 32²) = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar dot product a·b = (2)(5) + (3)(6) + (5)(1) = 33.",
+        "hi": "अदिश गुणनफल a·b = 10 + 18 + 5 = 33।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (2)(5) + (3)(6) + (5)(1) = 33."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 10 + 18 + 5 = 33।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Orthogonality gives (21)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 42 + 6 = 48.",
+        "hi": "लंबवत होने से 42 + 6 − λ = 0 ⇒ λ = 48।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (21)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 42 + 6 = 48."
+        ],
+        "hi": [
+          "लंबवत होने से 42 + 6 − λ = 0 ⇒ λ = 48।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (27 + 48 + 0) / √(3²+4²) = 75/5 = 15."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 75/5 = 15।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 6k̂ − 8ĵ, so area = |a × b| = 2√(3²+4²) = 10.",
+        "hi": "क्षेत्रफल = |a × b| = 2 × 5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 6k̂ − 8ĵ, so area = |a × b| = 2√(3²+4²) = 10."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 2 × 5 = 10।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(2)√(5²+12²) = ½(2)(13) = 13."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 2 × 13 = 13।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 41.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 41 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 41."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 41 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 12/(2×12) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 12/(2×12) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 12/(2×12) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 12/(2×12) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(63² + 105² + 2(63)(105)cos 60°) = √(21609) = 147.",
+        "hi": "|a + b| = √(63² + 105² + 2·63·105·cos 60°) = 147।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(63² + 105² + 2(63)(105)cos 60°) = √(21609) = 147."
+        ],
+        "hi": [
+          "|a + b| = √(63² + 105² + 2·63·105·cos 60°) = 147।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(12100 − 4356) = 88.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(12100 − 4356) = 88।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(12100 − 4356) = 88."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(12100 − 4356) = 88।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(23²) = 1058.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(23²) = 1058 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(23²) = 1058."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(23²) = 1058 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|v| = √(16² + 16² + 28²) = √(1296) = 36.",
+        "hi": "|v| = √(16² + 16² + 28²) = 36।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(16² + 16² + 28²) = √(1296) = 36."
+        ],
+        "hi": [
+          "|v| = √(16² + 16² + 28²) = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar dot product a·b = (3)(3) + (3)(7) + (3)(2) = 36.",
+        "hi": "अदिश गुणनफल a·b = 9 + 21 + 6 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (3)(3) + (3)(7) + (3)(2) = 36."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 9 + 21 + 6 = 36।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (22)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 44 + 6 = 50.",
+        "hi": "लंबवत होने से 44 + 6 − λ = 0 ⇒ λ = 50।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (22)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 44 + 6 = 50."
+        ],
+        "hi": [
+          "लंबवत होने से 44 + 6 − λ = 0 ⇒ λ = 50।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (36 + 64 + 0) / √(3²+4²) = 100/5 = 20."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 100/5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 15k̂ − 36ĵ, so area = |a × b| = 3√(5²+12²) = 39.",
+        "hi": "क्षेत्रफल = |a × b| = 3 × 13 = 39।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 15k̂ − 36ĵ, so area = |a × b| = 3√(5²+12²) = 39."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 3 × 13 = 39।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(4)√(8²+15²) = ½(4)(17) = 34."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 4 × 17 = 34।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 23.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 23 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 23."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 23 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 18/(3×12) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 18/(3×12) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 18/(3×12) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 18/(3×12) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(110² + 176² + 2(110)(176)cos 120°) = √(23716) = 154.",
+        "hi": "|a + b| = √(110² + 176² + 2·110·176·cos 120°) = 154।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(110² + 176² + 2(110)(176)cos 120°) = √(23716) = 154."
+        ],
+        "hi": [
+          "|a + b| = √(110² + 176² + 2·110·176·cos 120°) = 154।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(13225 − 4761) = 92.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(13225 − 4761) = 92।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(13225 − 4761) = 92."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(13225 − 4761) = 92।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(24²) = 1152.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(24²) = 1152 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(24²) = 1152."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(24²) = 1152 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(8² + 24² + 36²) = √(1936) = 44.",
+        "hi": "|v| = √(8² + 24² + 36²) = 44।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(8² + 24² + 36²) = √(1936) = 44."
+        ],
+        "hi": [
+          "|v| = √(8² + 24² + 36²) = 44।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar dot product a·b = (4)(4) + (3)(7) + (4)(3) = 49.",
+        "hi": "अदिश गुणनफल a·b = 16 + 21 + 12 = 49।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (4)(4) + (3)(7) + (4)(3) = 49."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 16 + 21 + 12 = 49।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Orthogonality gives (23)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 46 + 6 = 52.",
+        "hi": "लंबवत होने से 46 + 6 − λ = 0 ⇒ λ = 52।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (23)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 46 + 6 = 52."
+        ],
+        "hi": [
+          "लंबवत होने से 46 + 6 − λ = 0 ⇒ λ = 52।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a × b = 32k̂ − 60ĵ, so area = |a × b| = 4√(8²+15²) = 68.",
+        "hi": "क्षेत्रफल = |a × b| = 4 × 17 = 68।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 32k̂ − 60ĵ, so area = |a × b| = 4√(8²+15²) = 68."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 4 × 17 = 68।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |a × b|² = |a|²|b|² sin²θ and (a · b)² = |a|²|b|² cos²θ, summing them gives |a|²|b|²(sin²θ + cos²θ) = |a|²|b|².",
+        "hi": "चूँकि |a × b|² = |a|²|b|² sin²θ तथा (a · b)² = |a|²|b|² cos²θ, दोनों का योग |a|²|b|² होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since |a × b|² = |a|²|b|² sin²θ and (a · b)² = |a|²|b|² cos²θ, summing them gives |a|²|b|²(sin²θ + cos²θ) = |a|²|b|²."
+        ],
+        "hi": [
+          "चूँकि |a × b|² = |a|²|b|² sin²θ तथा (a · b)² = |a|²|b|² cos²θ, दोनों का योग |a|²|b|² होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 55.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 55 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 55."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 55 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 24/(4×12) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 24/(4×12) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 24/(4×12) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 24/(4×12) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|a + b| = √(69² + 115² + 2(69)(115)cos 60°) = √(25921) = 161.",
+        "hi": "|a + b| = √(69² + 115² + 2·69·115·cos 60°) = 161।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(69² + 115² + 2(69)(115)cos 60°) = √(25921) = 161."
+        ],
+        "hi": [
+          "|a + b| = √(69² + 115² + 2·69·115·cos 60°) = 161।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(14400 − 5184) = 96.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(14400 − 5184) = 96।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(14400 − 5184) = 96."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(14400 − 5184) = 96।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(25²) = 1250.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(25²) = 1250 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(25²) = 1250."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(25²) = 1250 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|v| = √(12² + 16² + 48²) = √(2704) = 52.",
+        "hi": "|v| = √(12² + 16² + 48²) = 52।"
+      },
+      "steps": {
+        "en": [
+          "|v| = √(12² + 16² + 48²) = √(2704) = 52."
+        ],
+        "hi": [
+          "|v| = √(12² + 16² + 48²) = 52।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar dot product a·b = (5)(5) + (3)(7) + (5)(4) = 66.",
+        "hi": "अदिश गुणनफल a·b = 25 + 21 + 20 = 66।"
+      },
+      "steps": {
+        "en": [
+          "Scalar dot product a·b = (5)(5) + (3)(7) + (5)(4) = 66."
+        ],
+        "hi": [
+          "अदिश गुणनफल a·b = 25 + 21 + 20 = 66।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Orthogonality gives (24)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 48 + 6 = 54.",
+        "hi": "लंबवत होने से 48 + 6 − λ = 0 ⇒ λ = 54।"
+      },
+      "steps": {
+        "en": [
+          "Orthogonality gives (24)(2) + (2)(3) + λ(−1) = 0 ⇒ λ = 48 + 6 = 54."
+        ],
+        "hi": [
+          "लंबवत होने से 48 + 6 − λ = 0 ⇒ λ = 54।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30.",
+        "hi": "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Projection = (a·b)/|b| = (54 + 96 + 0) / √(3²+4²) = 150/5 = 30."
+        ],
+        "hi": [
+          "अदिश प्रक्षेप = (a·b)/|b| = 150/5 = 30।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a × b = 30k̂ − 40ĵ, so area = |a × b| = 5√(6²+8²) = 50.",
+        "hi": "क्षेत्रफल = |a × b| = 5 × 10 = 50।"
+      },
+      "steps": {
+        "en": [
+          "a × b = 30k̂ − 40ĵ, so area = |a × b| = 5√(6²+8²) = 50."
+        ],
+        "hi": [
+          "क्षेत्रफल = |a × b| = 5 × 10 = 50।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20.",
+        "hi": "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Triangle area = ½|u × v| = ½(8)√(3²+4²) = ½(8)(5) = 20."
+        ],
+        "hi": [
+          "त्रिभुज का क्षेत्रफल = ½|u × v| = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 97.",
+        "hi": "3×3 सारणिक का मान निकालने पर [a b c] = 97 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Computing the 3×3 determinant of rows a, b, c yields [a b c] = 97."
+        ],
+        "hi": [
+          "3×3 सारणिक का मान निकालने पर [a b c] = 97 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = (a·b)/(|a||b|) = 30/(5×12) = 1/2, so θ = 60°.",
+        "hi": "कोण सूत्र cos θ = 30/(5×12) = 1/2 से θ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = (a·b)/(|a||b|) = 30/(5×12) = 1/2, so θ = 60°."
+        ],
+        "hi": [
+          "कोण सूत्र cos θ = 30/(5×12) = 1/2 से θ = 60°।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|a + b| = √(120² + 192² + 2(120)(192)cos 120°) = √(28224) = 168.",
+        "hi": "|a + b| = √(120² + 192² + 2·120·192·cos 120°) = 168।"
+      },
+      "steps": {
+        "en": [
+          "|a + b| = √(120² + 192² + 2(120)(192)cos 120°) = √(28224) = 168."
+        ],
+        "hi": [
+          "|a + b| = √(120² + 192² + 2·120·192·cos 120°) = 168।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(15625 − 5625) = 100.",
+        "hi": "लाग्रांज सर्वसमिका से |a·b| = √(15625 − 5625) = 100।"
+      },
+      "steps": {
+        "en": [
+          "By Lagrange's identity, |a·b| = √(|a|²|b|² − |a×b|²) = √(15625 − 5625) = 100."
+        ],
+        "hi": [
+          "लाग्रांज सर्वसमिका से |a·b| = √(15625 − 5625) = 100।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(26²) = 1352.",
+        "hi": "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(26²) = 1352 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any vector a = (a₁,a₂,a₃), |a×î|² + |a×ĵ|² + |a×k̂|² = 2(a₁²+a₂²+a₃²) = 2|a|² = 2(26²) = 1352."
+        ],
+        "hi": [
+          "किसी भी सदिश हेतु |a×î|² + |a×ĵ|² + |a×k̂|² = 2|a|² = 2(26²) = 1352 होता है।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 6/3, 9/3) = (1, 2, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 2, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 6/3, 9/3) = (1, 2, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 2, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 6/3, 12/3) = (2, 2, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 2, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 6/3, 12/3) = (2, 2, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 2, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 6/3, 15/3) = (3, 2, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 2, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 6/3, 15/3) = (3, 2, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 2, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 6/3, 9/3) = (4, 2, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 2, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 6/3, 9/3) = (4, 2, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 2, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 9/3, 12/3) = (1, 3, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 3, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 9/3, 12/3) = (1, 3, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 3, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 9/3, 15/3) = (2, 3, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 3, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 9/3, 15/3) = (2, 3, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 3, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 9/3, 9/3) = (3, 3, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 3, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 9/3, 9/3) = (3, 3, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 3, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 9/3, 12/3) = (4, 3, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 3, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 9/3, 12/3) = (4, 3, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 3, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 12/3, 15/3) = (1, 4, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 4, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 12/3, 15/3) = (1, 4, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 4, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 12/3, 9/3) = (2, 4, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 4, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 12/3, 9/3) = (2, 4, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 4, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 12/3, 12/3) = (3, 4, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 4, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 12/3, 12/3) = (3, 4, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 4, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 12/3, 15/3) = (4, 4, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 4, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 12/3, 15/3) = (4, 4, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 4, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 15/3, 9/3) = (1, 5, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 5, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 15/3, 9/3) = (1, 5, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 5, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 15/3, 12/3) = (2, 5, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 5, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 15/3, 12/3) = (2, 5, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 5, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 15/3, 15/3) = (3, 5, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 5, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 15/3, 15/3) = (3, 5, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 5, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 15/3, 9/3) = (4, 5, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 5, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 15/3, 9/3) = (4, 5, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 5, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 18/3, 12/3) = (1, 6, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 6, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 18/3, 12/3) = (1, 6, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 6, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 18/3, 15/3) = (2, 6, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 6, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 18/3, 15/3) = (2, 6, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 6, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 18/3, 9/3) = (3, 6, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 6, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (9/3, 18/3, 9/3) = (3, 6, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (3, 6, 3)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 18/3, 12/3) = (4, 6, 4).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 6, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (12/3, 18/3, 12/3) = (4, 6, 4)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (4, 6, 4)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 21/3, 15/3) = (1, 7, 5).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 7, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (3/3, 21/3, 15/3) = (1, 7, 5)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (1, 7, 5)।"
+        ]
+      }
+    },
+    "maths-vector-algebra_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 21/3, 9/3) = (2, 7, 3).",
+        "hi": "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 7, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = (r₁ + r₂ + r₃)/3 = (6/3, 21/3, 9/3) = (2, 7, 3)."
+        ],
+        "hi": [
+          "केंद्रक = (r₁ + r₂ + r₃)/3 = (2, 7, 3)।"
+        ]
+      }
+    }
+  }
+};

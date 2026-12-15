@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-hydrocarbons"]={"questions": [{"id": "chemistry-hydrocarbons_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}]}, {"id": "chemistry-hydrocarbons_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.01 and pK_a2 = 12.07. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.01 व pK_a2 = 12.07 है। विलयन का pH होगा:"}, "options": [{"en": "6.01", "hi": "6.01"}, {"en": "12.07", "hi": "12.07"}, {"en": "7.84", "hi": "7.84"}, {"en": "9.04", "hi": "9.04"}]}, {"id": "chemistry-hydrocarbons_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 401 K to 608 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 401 K से 608 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "11.164", "hi": "11.164"}, {"en": "9.664", "hi": "9.664"}, {"en": "4.832", "hi": "4.832"}]}, {"id": "chemistry-hydrocarbons_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.3", "hi": "32.3"}, {"en": "13.9", "hi": "13.9"}, {"en": "27.8", "hi": "27.8"}, {"en": "55.6", "hi": "55.6"}]}, {"id": "chemistry-hydrocarbons_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.16", "hi": "1.16"}, {"en": "1.32", "hi": "1.32"}, {"en": "3.0", "hi": "3.0"}, {"en": "0.92", "hi": "0.92"}]}, {"id": "chemistry-hydrocarbons_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 240 mL of 1.92 M HCl with 324 mL of 1.62 M HCl yields final molarity:", "hi": "[JEE Main] 240 mL, 1.92 M HCl को 324 mL, 1.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.77 M", "hi": "1.77 M"}, {"en": "1.998 M", "hi": "1.998 M"}, {"en": "1.748 M", "hi": "1.748 M"}, {"en": "1.049 M", "hi": "1.049 M"}]}, {"id": "chemistry-hydrocarbons_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.56 and pK_a2 = 10.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.56 व pK_a2 = 10.93 है। विलयन का pH होगा:"}, "options": [{"en": "7.04", "hi": "7.04"}, {"en": "5.56", "hi": "5.56"}, {"en": "10.93", "hi": "10.93"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "chemistry-hydrocarbons_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 433 K to 544 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 433 K से 544 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "1.036", "hi": "1.036"}, {"en": "3.571", "hi": "3.571"}, {"en": "2.071", "hi": "2.071"}]}, {"id": "chemistry-hydrocarbons_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.92 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.92 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.8", "hi": "46.8"}, {"en": "93.6", "hi": "93.6"}, {"en": "23.4", "hi": "23.4"}, {"en": "51.3", "hi": "51.3"}]}, {"id": "chemistry-hydrocarbons_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 37% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 37% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.11", "hi": "2.11"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.71", "hi": "1.71"}, {"en": "1.37", "hi": "1.37"}]}, {"id": "chemistry-hydrocarbons_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 85 mL of 0.82 M HCl with 402 mL of 1.98 M HCl yields final molarity:", "hi": "[JEE Main] 85 mL, 0.82 M HCl को 402 mL, 1.98 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.778 M", "hi": "1.778 M"}, {"en": "1.067 M", "hi": "1.067 M"}, {"en": "1.4 M", "hi": "1.4 M"}, {"en": "2.028 M", "hi": "2.028 M"}]}, {"id": "chemistry-hydrocarbons_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.25 and pK_a2 = 10.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.25 व pK_a2 = 10.68 है। विलयन का pH होगा:"}, "options": [{"en": "6.76", "hi": "6.76"}, {"en": "5.25", "hi": "5.25"}, {"en": "10.68", "hi": "10.68"}, {"en": "7.96", "hi": "7.96"}]}, {"id": "chemistry-hydrocarbons_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 410 K to 815 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 410 K से 815 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "9.967", "hi": "9.967"}, {"en": "4.234", "hi": "4.234"}, {"en": "8.467", "hi": "8.467"}, {"en": "5.375", "hi": "5.375"}]}, {"id": "chemistry-hydrocarbons_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.14 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.14 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "116.0", "hi": "116.0"}, {"en": "62.5", "hi": "62.5"}, {"en": "58.0", "hi": "58.0"}, {"en": "29.0", "hi": "29.0"}]}, {"id": "chemistry-hydrocarbons_Q016", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 78% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 78% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "1.78", "hi": "1.78"}, {"en": "2.56", "hi": "2.56"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-hydrocarbons_Q017", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 134 mL of 2.5 M HCl with 389 mL of 2.14 M HCl yields final molarity:", "hi": "[JEE Main] 134 mL, 2.5 M HCl को 389 mL, 2.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.32 M", "hi": "2.32 M"}, {"en": "2.482 M", "hi": "2.482 M"}, {"en": "1.339 M", "hi": "1.339 M"}, {"en": "2.232 M", "hi": "2.232 M"}]}, {"id": "chemistry-hydrocarbons_Q018", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.74 and pK_a2 = 8.25. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.74 व pK_a2 = 8.25 है। विलयन का pH होगा:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "3.74", "hi": "3.74"}, {"en": "8.25", "hi": "8.25"}, {"en": "4.8", "hi": "4.8"}]}, {"id": "chemistry-hydrocarbons_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 258 K to 886 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 258 K से 886 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.856", "hi": "4.856"}, {"en": "11.211", "hi": "11.211"}, {"en": "9.711", "hi": "9.711"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-hydrocarbons_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "66.5", "hi": "66.5"}, {"en": "62.0", "hi": "62.0"}, {"en": "31.0", "hi": "31.0"}, {"en": "124.0", "hi": "124.0"}]}, {"id": "chemistry-hydrocarbons_Q021", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.1", "hi": "2.1"}, {"en": "2.5", "hi": "2.5"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-hydrocarbons_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 416 mL of 1.76 M HCl with 371 mL of 1.22 M HCl yields final molarity:", "hi": "[JEE Main] 416 mL, 1.76 M HCl को 371 mL, 1.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.505 M", "hi": "1.505 M"}, {"en": "1.755 M", "hi": "1.755 M"}, {"en": "0.903 M", "hi": "0.903 M"}, {"en": "1.49 M", "hi": "1.49 M"}]}, {"id": "chemistry-hydrocarbons_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.97 and pK_a2 = 9.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.97 व pK_a2 = 9.67 है। विलयन का pH होगा:"}, "options": [{"en": "9.67", "hi": "9.67"}, {"en": "3.97", "hi": "3.97"}, {"en": "5.62", "hi": "5.62"}, {"en": "6.82", "hi": "6.82"}]}, {"id": "chemistry-hydrocarbons_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 327 K to 598 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 327 K से 598 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.959", "hi": "8.959"}, {"en": "14.986", "hi": "14.986"}, {"en": "6.743", "hi": "6.743"}, {"en": "13.486", "hi": "13.486"}]}, {"id": "chemistry-hydrocarbons_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.2 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.2 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.8", "hi": "24.8"}, {"en": "10.2", "hi": "10.2"}, {"en": "20.3", "hi": "20.3"}, {"en": "40.6", "hi": "40.6"}]}, {"id": "chemistry-hydrocarbons_Q027", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.82", "hi": "1.82"}, {"en": "1.61", "hi": "1.61"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.22", "hi": "2.22"}]}, {"id": "chemistry-hydrocarbons_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 173 mL of 1.88 M HCl with 101 mL of 0.77 M HCl yields final molarity:", "hi": "[JEE Main] 173 mL, 1.88 M HCl को 101 mL, 0.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.471 M", "hi": "1.471 M"}, {"en": "1.721 M", "hi": "1.721 M"}, {"en": "0.883 M", "hi": "0.883 M"}, {"en": "1.325 M", "hi": "1.325 M"}]}, {"id": "chemistry-hydrocarbons_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}]}, {"id": "chemistry-hydrocarbons_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.46 and pK_a2 = 12.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.46 व pK_a2 = 12.29 है। विलयन का pH होगा:"}, "options": [{"en": "5.46", "hi": "5.46"}, {"en": "8.88", "hi": "8.88"}, {"en": "7.68", "hi": "7.68"}, {"en": "12.29", "hi": "12.29"}]}, {"id": "chemistry-hydrocarbons_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 270 K to 832 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 270 K से 832 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "10.902", "hi": "10.902"}, {"en": "23.304", "hi": "23.304"}, {"en": "11.675", "hi": "11.675"}, {"en": "21.804", "hi": "21.804"}]}, {"id": "chemistry-hydrocarbons_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.5", "hi": "15.5"}, {"en": "5.5", "hi": "5.5"}, {"en": "22.0", "hi": "22.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "chemistry-hydrocarbons_Q033", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "1.62", "hi": "1.62"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.02", "hi": "2.02"}]}, {"id": "chemistry-hydrocarbons_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 114 mL of 0.36 M HCl with 448 mL of 2.11 M HCl yields final molarity:", "hi": "[JEE Main] 114 mL, 0.36 M HCl को 448 mL, 2.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.755 M", "hi": "1.755 M"}, {"en": "2.005 M", "hi": "2.005 M"}, {"en": "1.235 M", "hi": "1.235 M"}, {"en": "1.053 M", "hi": "1.053 M"}]}, {"id": "chemistry-hydrocarbons_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.0 and pK_a2 = 11.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.0 व pK_a2 = 11.49 है। विलयन का pH होगा:"}, "options": [{"en": "11.49", "hi": "11.49"}, {"en": "7.55", "hi": "7.55"}, {"en": "6.0", "hi": "6.0"}, {"en": "8.75", "hi": "8.75"}]}, {"id": "chemistry-hydrocarbons_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 309 K to 605 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 309 K से 605 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "5.599", "hi": "5.599"}, {"en": "12.698", "hi": "12.698"}, {"en": "11.198", "hi": "11.198"}]}, {"id": "chemistry-hydrocarbons_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.5", "hi": "27.5"}, {"en": "32.0", "hi": "32.0"}, {"en": "13.8", "hi": "13.8"}, {"en": "55.0", "hi": "55.0"}]}, {"id": "chemistry-hydrocarbons_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.21", "hi": "1.21"}, {"en": "1.63", "hi": "1.63"}, {"en": "1.23", "hi": "1.23"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 205 mL of 0.4 M HCl with 418 mL of 2.27 M HCl yields final molarity:", "hi": "[JEE Main] 205 mL, 0.4 M HCl को 418 mL, 2.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.993 M", "hi": "0.993 M"}, {"en": "1.905 M", "hi": "1.905 M"}, {"en": "1.335 M", "hi": "1.335 M"}, {"en": "1.655 M", "hi": "1.655 M"}]}, {"id": "chemistry-hydrocarbons_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.9 and pK_a2 = 8.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.9 व pK_a2 = 8.89 है। विलयन का pH होगा:"}, "options": [{"en": "5.7", "hi": "5.7"}, {"en": "4.9", "hi": "4.9"}, {"en": "6.9", "hi": "6.9"}, {"en": "8.89", "hi": "8.89"}]}, {"id": "chemistry-hydrocarbons_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 386 K to 886 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 386 K से 886 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.898", "hi": "7.898"}, {"en": "3.949", "hi": "3.949"}, {"en": "9.398", "hi": "9.398"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-hydrocarbons_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "66.0", "hi": "66.0"}, {"en": "61.5", "hi": "61.5"}, {"en": "123.0", "hi": "123.0"}, {"en": "30.8", "hi": "30.8"}]}, {"id": "chemistry-hydrocarbons_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.52", "hi": "1.52"}, {"en": "2.04", "hi": "2.04"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-hydrocarbons_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 392 mL of 0.56 M HCl with 341 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 392 mL, 0.56 M HCl को 341 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.464 M", "hi": "0.464 M"}, {"en": "0.774 M", "hi": "0.774 M"}, {"en": "1.024 M", "hi": "1.024 M"}, {"en": "0.79 M", "hi": "0.79 M"}]}, {"id": "chemistry-hydrocarbons_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-hydrocarbons_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.46 and pK_a2 = 9.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.46 व pK_a2 = 9.47 है। विलयन का pH होगा:"}, "options": [{"en": "7.46", "hi": "7.46"}, {"en": "6.26", "hi": "6.26"}, {"en": "9.47", "hi": "9.47"}, {"en": "5.46", "hi": "5.46"}]}, {"id": "chemistry-hydrocarbons_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 386 K to 853 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 386 K से 853 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.397", "hi": "10.397"}, {"en": "17.844", "hi": "17.844"}, {"en": "8.172", "hi": "8.172"}, {"en": "16.344", "hi": "16.344"}]}, {"id": "chemistry-hydrocarbons_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "64.0", "hi": "64.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "36.5", "hi": "36.5"}, {"en": "32.0", "hi": "32.0"}]}, {"id": "chemistry-hydrocarbons_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.02", "hi": "1.02"}, {"en": "1.21", "hi": "1.21"}, {"en": "1.42", "hi": "1.42"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrocarbons_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 104 mL of 0.24 M HCl with 280 mL of 0.93 M HCl yields final molarity:", "hi": "[JEE Main] 104 mL, 0.24 M HCl को 280 mL, 0.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.585 M", "hi": "0.585 M"}, {"en": "0.743 M", "hi": "0.743 M"}, {"en": "0.446 M", "hi": "0.446 M"}, {"en": "0.993 M", "hi": "0.993 M"}]}, {"id": "chemistry-hydrocarbons_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-hydrocarbons_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.73 and pK_a2 = 10.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.73 व pK_a2 = 10.19 है। विलयन का pH होगा:"}, "options": [{"en": "3.73", "hi": "3.73"}, {"en": "10.19", "hi": "10.19"}, {"en": "6.96", "hi": "6.96"}, {"en": "5.76", "hi": "5.76"}]}, {"id": "chemistry-hydrocarbons_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 322 K to 874 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 322 K से 874 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.099", "hi": "1.099"}, {"en": "2.596", "hi": "2.596"}, {"en": "4.096", "hi": "4.096"}, {"en": "1.298", "hi": "1.298"}]}, {"id": "chemistry-hydrocarbons_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.7", "hi": "29.7"}, {"en": "59.4", "hi": "59.4"}, {"en": "34.2", "hi": "34.2"}, {"en": "14.8", "hi": "14.8"}]}, {"id": "chemistry-hydrocarbons_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 78% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 78% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.78", "hi": "1.78"}, {"en": "2.94", "hi": "2.94"}, {"en": "3.34", "hi": "3.34"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 338 mL of 0.25 M HCl with 177 mL of 0.4 M HCl yields final molarity:", "hi": "[JEE Main] 338 mL, 0.25 M HCl को 177 mL, 0.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.181 M", "hi": "0.181 M"}, {"en": "0.325 M", "hi": "0.325 M"}, {"en": "0.552 M", "hi": "0.552 M"}, {"en": "0.302 M", "hi": "0.302 M"}]}, {"id": "chemistry-hydrocarbons_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.95 and pK_a2 = 10.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.95 व pK_a2 = 10.6 है। विलयन का pH होगा:"}, "options": [{"en": "4.95", "hi": "4.95"}, {"en": "10.6", "hi": "10.6"}, {"en": "7.78", "hi": "7.78"}, {"en": "6.58", "hi": "6.58"}]}, {"id": "chemistry-hydrocarbons_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 394 K to 899 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 394 K से 899 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.367", "hi": "6.367"}, {"en": "7.867", "hi": "7.867"}, {"en": "3.892", "hi": "3.892"}, {"en": "3.183", "hi": "3.183"}]}, {"id": "chemistry-hydrocarbons_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.1", "hi": "9.1"}, {"en": "18.1", "hi": "18.1"}, {"en": "22.6", "hi": "22.6"}, {"en": "36.2", "hi": "36.2"}]}, {"id": "chemistry-hydrocarbons_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6 (alt 1)", "hi": "1.6 (alt 1)"}, {"en": "1.2", "hi": "1.2"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.6", "hi": "1.6"}]}, {"id": "chemistry-hydrocarbons_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 342 mL of 2.46 M HCl with 272 mL of 0.67 M HCl yields final molarity:", "hi": "[JEE Main] 342 mL, 2.46 M HCl को 272 mL, 0.67 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.917 M", "hi": "1.917 M"}, {"en": "1.667 M", "hi": "1.667 M"}, {"en": "1.0 M", "hi": "1.0 M"}, {"en": "1.565 M", "hi": "1.565 M"}]}, {"id": "chemistry-hydrocarbons_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}]}, {"id": "chemistry-hydrocarbons_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.76 and pK_a2 = 8.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.76 व pK_a2 = 8.72 है। विलयन का pH होगा:"}, "options": [{"en": "8.72", "hi": "8.72"}, {"en": "2.76", "hi": "2.76"}, {"en": "4.54", "hi": "4.54"}, {"en": "5.74", "hi": "5.74"}]}, {"id": "chemistry-hydrocarbons_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 332 K to 522 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 332 K से 522 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "8.61", "hi": "8.61"}, {"en": "4.394", "hi": "4.394"}, {"en": "7.11", "hi": "7.11"}, {"en": "3.555", "hi": "3.555"}]}, {"id": "chemistry-hydrocarbons_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.45 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.45 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.6", "hi": "7.6"}, {"en": "12.1", "hi": "12.1"}, {"en": "3.8", "hi": "3.8"}, {"en": "15.2", "hi": "15.2"}]}, {"id": "chemistry-hydrocarbons_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.88", "hi": "2.88"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.28", "hi": "3.28"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-hydrocarbons_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 89 mL of 2.29 M HCl with 69 mL of 0.44 M HCl yields final molarity:", "hi": "[JEE Main] 89 mL, 2.29 M HCl को 69 mL, 0.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.365 M", "hi": "1.365 M"}, {"en": "1.482 M", "hi": "1.482 M"}, {"en": "0.889 M", "hi": "0.889 M"}, {"en": "1.732 M", "hi": "1.732 M"}]}, {"id": "chemistry-hydrocarbons_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.81 and pK_a2 = 10.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.81 व pK_a2 = 10.05 है। विलयन का pH होगा:"}, "options": [{"en": "4.81", "hi": "4.81"}, {"en": "10.05", "hi": "10.05"}, {"en": "6.23", "hi": "6.23"}, {"en": "7.43", "hi": "7.43"}]}, {"id": "chemistry-hydrocarbons_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 296 K to 721 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 296 K से 721 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "18.763", "hi": "18.763"}, {"en": "9.382", "hi": "9.382"}, {"en": "20.263", "hi": "20.263"}]}, {"id": "chemistry-hydrocarbons_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.7", "hi": "9.7"}, {"en": "38.6", "hi": "38.6"}, {"en": "23.8", "hi": "23.8"}, {"en": "19.3", "hi": "19.3"}]}, {"id": "chemistry-hydrocarbons_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "2.32", "hi": "2.32"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.26", "hi": "1.26"}]}, {"id": "chemistry-hydrocarbons_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 496 mL of 0.38 M HCl with 444 mL of 0.85 M HCl yields final molarity:", "hi": "[JEE Main] 496 mL, 0.38 M HCl को 444 mL, 0.85 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.361 M", "hi": "0.361 M"}, {"en": "0.615 M", "hi": "0.615 M"}, {"en": "0.602 M", "hi": "0.602 M"}, {"en": "0.852 M", "hi": "0.852 M"}]}, {"id": "chemistry-hydrocarbons_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-hydrocarbons_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.5 and pK_a2 = 9.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.5 व pK_a2 = 9.79 है। विलयन का pH होगा:"}, "options": [{"en": "9.79", "hi": "9.79"}, {"en": "6.5", "hi": "6.5"}, {"en": "6.94", "hi": "6.94"}, {"en": "8.14", "hi": "8.14"}]}, {"id": "chemistry-hydrocarbons_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 435 K to 613 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 435 K से 613 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.702", "hi": "5.702"}, {"en": "11.405", "hi": "11.405"}, {"en": "12.905", "hi": "12.905"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-hydrocarbons_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "88.0", "hi": "88.0"}, {"en": "44.0", "hi": "44.0"}, {"en": "92.5", "hi": "92.5"}, {"en": "176.0", "hi": "176.0"}]}, {"id": "chemistry-hydrocarbons_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.48", "hi": "1.48"}, {"en": "0.84", "hi": "0.84"}, {"en": "1.24", "hi": "1.24"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-hydrocarbons_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 434 mL of 1.55 M HCl with 161 mL of 1.84 M HCl yields final molarity:", "hi": "[JEE Main] 434 mL, 1.55 M HCl को 161 mL, 1.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.695 M", "hi": "1.695 M"}, {"en": "1.628 M", "hi": "1.628 M"}, {"en": "1.878 M", "hi": "1.878 M"}, {"en": "0.977 M", "hi": "0.977 M"}]}, {"id": "chemistry-hydrocarbons_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.57 and pK_a2 = 10.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.57 व pK_a2 = 10.36 है। विलयन का pH होगा:"}, "options": [{"en": "10.36", "hi": "10.36"}, {"en": "7.46", "hi": "7.46"}, {"en": "6.26", "hi": "6.26"}, {"en": "4.57", "hi": "4.57"}]}, {"id": "chemistry-hydrocarbons_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 428 K to 776 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 428 K से 776 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "11.456", "hi": "11.456"}, {"en": "5.493", "hi": "5.493"}, {"en": "9.956", "hi": "9.956"}, {"en": "4.978", "hi": "4.978"}]}, {"id": "chemistry-hydrocarbons_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "7.6", "hi": "7.6"}, {"en": "6.2", "hi": "6.2"}, {"en": "3.1", "hi": "3.1"}]}, {"id": "chemistry-hydrocarbons_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 85% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 85% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.45", "hi": "1.45"}, {"en": "2.7", "hi": "2.7"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.85", "hi": "1.85"}]}, {"id": "chemistry-hydrocarbons_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 73 mL of 1.07 M HCl with 399 mL of 0.66 M HCl yields final molarity:", "hi": "[JEE Main] 73 mL, 1.07 M HCl को 399 mL, 0.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.973 M", "hi": "0.973 M"}, {"en": "0.434 M", "hi": "0.434 M"}, {"en": "0.723 M", "hi": "0.723 M"}, {"en": "0.865 M", "hi": "0.865 M"}]}, {"id": "chemistry-hydrocarbons_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-hydrocarbons_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.18 and pK_a2 = 8.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.18 व pK_a2 = 8.93 है। विलयन का pH होगा:"}, "options": [{"en": "3.18", "hi": "3.18"}, {"en": "8.93", "hi": "8.93"}, {"en": "4.85", "hi": "4.85"}, {"en": "6.05", "hi": "6.05"}]}, {"id": "chemistry-hydrocarbons_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 285 K to 655 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 285 K से 655 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "19.74", "hi": "19.74"}, {"en": "9.12", "hi": "9.12"}, {"en": "10.751", "hi": "10.751"}, {"en": "18.24", "hi": "18.24"}]}, {"id": "chemistry-hydrocarbons_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.09 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.09 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.5", "hi": "18.5"}, {"en": "9.2", "hi": "9.2"}, {"en": "37.0", "hi": "37.0"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "chemistry-hydrocarbons_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.18", "hi": "1.18"}, {"en": "1.14", "hi": "1.14"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.54", "hi": "1.54"}]}, {"id": "chemistry-hydrocarbons_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 138 mL of 1.77 M HCl with 121 mL of 1.94 M HCl yields final molarity:", "hi": "[JEE Main] 138 mL, 1.77 M HCl को 121 mL, 1.94 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.109 M", "hi": "1.109 M"}, {"en": "1.855 M", "hi": "1.855 M"}, {"en": "2.099 M", "hi": "2.099 M"}, {"en": "1.849 M", "hi": "1.849 M"}]}, {"id": "chemistry-hydrocarbons_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-hydrocarbons_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.12 and pK_a2 = 10.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.12 व pK_a2 = 10.59 है। विलयन का pH होगा:"}, "options": [{"en": "6.16", "hi": "6.16"}, {"en": "4.12", "hi": "4.12"}, {"en": "7.36", "hi": "7.36"}, {"en": "10.59", "hi": "10.59"}]}, {"id": "chemistry-hydrocarbons_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 270 K to 736 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 270 K से 736 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "18.843", "hi": "18.843"}, {"en": "8.318", "hi": "8.318"}, {"en": "8.671", "hi": "8.671"}, {"en": "17.343", "hi": "17.343"}]}, {"id": "chemistry-hydrocarbons_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.7", "hi": "24.7"}, {"en": "12.3", "hi": "12.3"}, {"en": "29.2", "hi": "29.2"}, {"en": "49.4", "hi": "49.4"}]}, {"id": "chemistry-hydrocarbons_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 91% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 91% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.42", "hi": "2.42"}, {"en": "2.82", "hi": "2.82"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.91", "hi": "1.91"}]}, {"id": "chemistry-hydrocarbons_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 89 mL of 0.56 M HCl with 180 mL of 0.61 M HCl yields final molarity:", "hi": "[JEE Main] 89 mL, 0.56 M HCl को 180 mL, 0.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.585 M", "hi": "0.585 M"}, {"en": "0.593 M", "hi": "0.593 M"}, {"en": "0.356 M", "hi": "0.356 M"}, {"en": "0.843 M", "hi": "0.843 M"}]}, {"id": "chemistry-hydrocarbons_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrocarbons_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.63 and pK_a2 = 11.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.63 व pK_a2 = 11.72 है। विलयन का pH होगा:"}, "options": [{"en": "8.68", "hi": "8.68"}, {"en": "11.72", "hi": "11.72"}, {"en": "7.48", "hi": "7.48"}, {"en": "5.63", "hi": "5.63"}]}, {"id": "chemistry-hydrocarbons_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 440 K to 719 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 440 K से 719 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.764", "hi": "12.764"}, {"en": "8.318", "hi": "8.318"}, {"en": "5.632", "hi": "5.632"}, {"en": "11.264", "hi": "11.264"}]}, {"id": "chemistry-hydrocarbons_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.4", "hi": "21.4"}, {"en": "25.9", "hi": "25.9"}, {"en": "42.8", "hi": "42.8"}, {"en": "10.7", "hi": "10.7"}]}, {"id": "chemistry-hydrocarbons_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 74% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 74% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.34", "hi": "1.34"}, {"en": "2.48", "hi": "2.48"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.74", "hi": "1.74"}]}, {"id": "chemistry-hydrocarbons_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 292 mL of 0.97 M HCl with 459 mL of 1.12 M HCl yields final molarity:", "hi": "[JEE Main] 292 mL, 0.97 M HCl को 459 mL, 1.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.312 M", "hi": "1.312 M"}, {"en": "0.637 M", "hi": "0.637 M"}, {"en": "1.045 M", "hi": "1.045 M"}, {"en": "1.062 M", "hi": "1.062 M"}]}, {"id": "chemistry-hydrocarbons_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-hydrocarbons_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.09 and pK_a2 = 9.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.09 व pK_a2 = 9.19 है। विलयन का pH होगा:"}, "options": [{"en": "9.19", "hi": "9.19"}, {"en": "7.14", "hi": "7.14"}, {"en": "5.94", "hi": "5.94"}, {"en": "5.09", "hi": "5.09"}]}, {"id": "chemistry-hydrocarbons_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 319 K to 850 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 319 K से 850 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.782", "hi": "15.782"}, {"en": "14.282", "hi": "14.282"}, {"en": "6.931", "hi": "6.931"}, {"en": "7.141", "hi": "7.141"}]}, {"id": "chemistry-hydrocarbons_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "118.6", "hi": "118.6"}, {"en": "63.8", "hi": "63.8"}, {"en": "29.6", "hi": "29.6"}, {"en": "59.3", "hi": "59.3"}]}, {"id": "chemistry-hydrocarbons_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.25", "hi": "1.25"}, {"en": "1.35", "hi": "1.35"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-hydrocarbons_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 281 mL of 0.92 M HCl with 155 mL of 0.64 M HCl yields final molarity:", "hi": "[JEE Main] 281 mL, 0.92 M HCl को 155 mL, 0.64 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.82 M", "hi": "0.82 M"}, {"en": "1.07 M", "hi": "1.07 M"}, {"en": "0.78 M", "hi": "0.78 M"}, {"en": "0.492 M", "hi": "0.492 M"}]}, {"id": "chemistry-hydrocarbons_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.54 and pK_a2 = 12.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.54 व pK_a2 = 12.47 है। विलयन का pH होगा:"}, "options": [{"en": "3.54", "hi": "3.54"}, {"en": "6.81", "hi": "6.81"}, {"en": "12.47", "hi": "12.47"}, {"en": "8.01", "hi": "8.01"}]}, {"id": "chemistry-hydrocarbons_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 405 K to 850 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 405 K से 850 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.443", "hi": "5.443"}, {"en": "12.386", "hi": "12.386"}, {"en": "6.438", "hi": "6.438"}, {"en": "10.886", "hi": "10.886"}]}, {"id": "chemistry-hydrocarbons_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.93 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.93 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "51.8", "hi": "51.8"}, {"en": "47.3", "hi": "47.3"}, {"en": "94.6", "hi": "94.6"}, {"en": "23.6", "hi": "23.6"}]}, {"id": "chemistry-hydrocarbons_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.07", "hi": "2.07"}, {"en": "1.49", "hi": "1.49"}, {"en": "2.47", "hi": "2.47"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 272 mL of 1.83 M HCl with 366 mL of 2.26 M HCl yields final molarity:", "hi": "[JEE Main] 272 mL, 1.83 M HCl को 366 mL, 2.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.246 M", "hi": "1.246 M"}, {"en": "2.327 M", "hi": "2.327 M"}, {"en": "2.077 M", "hi": "2.077 M"}, {"en": "2.045 M", "hi": "2.045 M"}]}, {"id": "chemistry-hydrocarbons_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.62 and pK_a2 = 8.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.62 व pK_a2 = 8.24 है। विलयन का pH होगा:"}, "options": [{"en": "6.23", "hi": "6.23"}, {"en": "6.62", "hi": "6.62"}, {"en": "7.43", "hi": "7.43"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "chemistry-hydrocarbons_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 372 K to 635 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 372 K से 635 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.202", "hi": "7.202"}, {"en": "2.851", "hi": "2.851"}, {"en": "5.702", "hi": "5.702"}, {"en": "3.296", "hi": "3.296"}]}, {"id": "chemistry-hydrocarbons_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.33 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.33 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.2", "hi": "11.2"}, {"en": "5.6", "hi": "5.6"}, {"en": "22.4", "hi": "22.4"}, {"en": "15.7", "hi": "15.7"}]}, {"id": "chemistry-hydrocarbons_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.78", "hi": "1.78"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrocarbons_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 162 mL of 0.56 M HCl with 56 mL of 2.27 M HCl yields final molarity:", "hi": "[JEE Main] 162 mL, 0.56 M HCl को 56 mL, 2.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.599 M", "hi": "0.599 M"}, {"en": "1.415 M", "hi": "1.415 M"}, {"en": "0.999 M", "hi": "0.999 M"}, {"en": "1.249 M", "hi": "1.249 M"}]}, {"id": "chemistry-hydrocarbons_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.11 and pK_a2 = 9.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.11 व pK_a2 = 9.68 है। विलयन का pH होगा:"}, "options": [{"en": "6.39", "hi": "6.39"}, {"en": "3.11", "hi": "3.11"}, {"en": "5.19", "hi": "5.19"}, {"en": "9.68", "hi": "9.68"}]}, {"id": "chemistry-hydrocarbons_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 443 K to 892 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 443 K से 892 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.648", "hi": "3.648"}, {"en": "2.148", "hi": "2.148"}, {"en": "1.074", "hi": "1.074"}, {"en": "1.099", "hi": "1.099"}]}, {"id": "chemistry-hydrocarbons_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.08 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.08 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "54.9", "hi": "54.9"}, {"en": "109.8", "hi": "109.8"}, {"en": "27.4", "hi": "27.4"}, {"en": "59.4", "hi": "59.4"}]}, {"id": "chemistry-hydrocarbons_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.64", "hi": "1.64"}, {"en": "1.24", "hi": "1.24"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.32", "hi": "1.32"}]}, {"id": "chemistry-hydrocarbons_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 358 mL of 0.53 M HCl with 151 mL of 0.74 M HCl yields final molarity:", "hi": "[JEE Main] 358 mL, 0.53 M HCl को 151 mL, 0.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.355 M", "hi": "0.355 M"}, {"en": "0.592 M", "hi": "0.592 M"}, {"en": "0.635 M", "hi": "0.635 M"}, {"en": "0.842 M", "hi": "0.842 M"}]}, {"id": "chemistry-hydrocarbons_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.19 and pK_a2 = 10.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.19 व pK_a2 = 10.96 है। विलयन का pH होगा:"}, "options": [{"en": "10.96", "hi": "10.96"}, {"en": "6.19", "hi": "6.19"}, {"en": "7.38", "hi": "7.38"}, {"en": "8.58", "hi": "8.58"}]}, {"id": "chemistry-hydrocarbons_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 256 K to 617 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 256 K से 617 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.117", "hi": "8.117"}, {"en": "9.617", "hi": "9.617"}, {"en": "4.159", "hi": "4.159"}, {"en": "4.059", "hi": "4.059"}]}, {"id": "chemistry-hydrocarbons_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "99.0", "hi": "99.0"}, {"en": "24.8", "hi": "24.8"}, {"en": "54.0", "hi": "54.0"}, {"en": "49.5", "hi": "49.5"}]}, {"id": "chemistry-hydrocarbons_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.12", "hi": "2.12"}, {"en": "1.76", "hi": "1.76"}, {"en": "2.52", "hi": "2.52"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrocarbons_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 494 mL of 2.1 M HCl with 131 mL of 1.84 M HCl yields final molarity:", "hi": "[JEE Main] 494 mL, 2.1 M HCl को 131 mL, 1.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.046 M", "hi": "2.046 M"}, {"en": "2.296 M", "hi": "2.296 M"}, {"en": "1.97 M", "hi": "1.97 M"}, {"en": "1.228 M", "hi": "1.228 M"}]}, {"id": "chemistry-hydrocarbons_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.18 and pK_a2 = 10.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.18 व pK_a2 = 10.28 है। विलयन का pH होगा:"}, "options": [{"en": "7.73", "hi": "7.73"}, {"en": "5.18", "hi": "5.18"}, {"en": "10.28", "hi": "10.28"}, {"en": "6.53", "hi": "6.53"}]}, {"id": "chemistry-hydrocarbons_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 259 K to 874 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 259 K से 874 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.424", "hi": "5.424"}, {"en": "5.375", "hi": "5.375"}, {"en": "10.848", "hi": "10.848"}, {"en": "12.348", "hi": "12.348"}]}, {"id": "chemistry-hydrocarbons_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.0", "hi": "58.0"}, {"en": "33.5", "hi": "33.5"}, {"en": "14.5", "hi": "14.5"}, {"en": "29.0", "hi": "29.0"}]}, {"id": "chemistry-hydrocarbons_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.3", "hi": "1.3"}, {"en": "1.5", "hi": "1.5"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-hydrocarbons_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 61 mL of 1.66 M HCl with 409 mL of 1.47 M HCl yields final molarity:", "hi": "[JEE Main] 61 mL, 1.66 M HCl को 409 mL, 1.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.565 M", "hi": "1.565 M"}, {"en": "1.745 M", "hi": "1.745 M"}, {"en": "0.897 M", "hi": "0.897 M"}, {"en": "1.495 M", "hi": "1.495 M"}]}, {"id": "chemistry-hydrocarbons_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.65 and pK_a2 = 11.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.65 व pK_a2 = 11.96 है। विलयन का pH होगा:"}, "options": [{"en": "8.1", "hi": "8.1"}, {"en": "6.65", "hi": "6.65"}, {"en": "9.3", "hi": "9.3"}, {"en": "11.96", "hi": "11.96"}]}, {"id": "chemistry-hydrocarbons_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 263 K to 642 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 263 K से 642 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.08", "hi": "5.08"}, {"en": "11.659", "hi": "11.659"}, {"en": "3.466", "hi": "3.466"}, {"en": "10.159", "hi": "10.159"}]}, {"id": "chemistry-hydrocarbons_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.91 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.91 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.9", "hi": "19.9"}, {"en": "7.7", "hi": "7.7"}, {"en": "15.4", "hi": "15.4"}, {"en": "30.8", "hi": "30.8"}]}, {"id": "chemistry-hydrocarbons_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.79", "hi": "0.79"}, {"en": "1.38", "hi": "1.38"}, {"en": "1.19", "hi": "1.19"}]}, {"id": "chemistry-hydrocarbons_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 385 mL of 2.38 M HCl with 289 mL of 1.01 M HCl yields final molarity:", "hi": "[JEE Main] 385 mL, 2.38 M HCl को 289 mL, 1.01 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.076 M", "hi": "1.076 M"}, {"en": "2.043 M", "hi": "2.043 M"}, {"en": "1.793 M", "hi": "1.793 M"}, {"en": "1.695 M", "hi": "1.695 M"}]}, {"id": "chemistry-hydrocarbons_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-hydrocarbons_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.4 and pK_a2 = 9.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.4 व pK_a2 = 9.64 है। विलयन का pH होगा:"}, "options": [{"en": "5.32", "hi": "5.32"}, {"en": "9.64", "hi": "9.64"}, {"en": "3.4", "hi": "3.4"}, {"en": "6.52", "hi": "6.52"}]}, {"id": "chemistry-hydrocarbons_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 287 K to 744 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 287 K से 744 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.375", "hi": "5.375"}, {"en": "11.162", "hi": "11.162"}, {"en": "9.662", "hi": "9.662"}, {"en": "4.831", "hi": "4.831"}]}, {"id": "chemistry-hydrocarbons_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.4", "hi": "58.4"}, {"en": "26.9", "hi": "26.9"}, {"en": "53.9", "hi": "53.9"}, {"en": "107.8", "hi": "107.8"}]}, {"id": "chemistry-hydrocarbons_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "1.43", "hi": "1.43"}, {"en": "1.46", "hi": "1.46"}]}, {"id": "chemistry-hydrocarbons_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 139 mL of 1.65 M HCl with 382 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 139 mL, 1.65 M HCl को 382 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.896 M", "hi": "0.896 M"}, {"en": "0.965 M", "hi": "0.965 M"}, {"en": "0.646 M", "hi": "0.646 M"}, {"en": "0.388 M", "hi": "0.388 M"}]}, {"id": "chemistry-hydrocarbons_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}]}, {"id": "chemistry-hydrocarbons_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.43 and pK_a2 = 11.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.43 व pK_a2 = 11.23 है। विलयन का pH होगा:"}, "options": [{"en": "6.13", "hi": "6.13"}, {"en": "7.33", "hi": "7.33"}, {"en": "3.43", "hi": "3.43"}, {"en": "11.23", "hi": "11.23"}]}, {"id": "chemistry-hydrocarbons_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 342 K to 730 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 342 K से 730 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "20.801", "hi": "20.801"}, {"en": "12.477", "hi": "12.477"}, {"en": "19.301", "hi": "19.301"}, {"en": "9.65", "hi": "9.65"}]}, {"id": "chemistry-hydrocarbons_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.4", "hi": "4.4"}, {"en": "17.6", "hi": "17.6"}, {"en": "13.3", "hi": "13.3"}, {"en": "8.8", "hi": "8.8"}]}, {"id": "chemistry-hydrocarbons_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 367 mL of 1.66 M HCl with 263 mL of 1.09 M HCl yields final molarity:", "hi": "[JEE Main] 367 mL, 1.66 M HCl को 263 mL, 1.09 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.672 M", "hi": "1.672 M"}, {"en": "1.422 M", "hi": "1.422 M"}, {"en": "0.853 M", "hi": "0.853 M"}, {"en": "1.375 M", "hi": "1.375 M"}]}, {"id": "chemistry-hydrocarbons_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.41 and pK_a2 = 10.35. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.41 व pK_a2 = 10.35 है। विलयन का pH होगा:"}, "options": [{"en": "3.41", "hi": "3.41"}, {"en": "6.88", "hi": "6.88"}, {"en": "5.68", "hi": "5.68"}, {"en": "10.35", "hi": "10.35"}]}, {"id": "chemistry-hydrocarbons_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 251 K to 782 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 251 K से 782 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.314", "hi": "3.314"}, {"en": "1.657", "hi": "1.657"}, {"en": "4.814", "hi": "4.814"}, {"en": "1.609", "hi": "1.609"}]}, {"id": "chemistry-hydrocarbons_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.3", "hi": "25.3"}, {"en": "10.4", "hi": "10.4"}, {"en": "41.6", "hi": "41.6"}, {"en": "20.8", "hi": "20.8"}]}, {"id": "chemistry-hydrocarbons_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.49", "hi": "1.49"}, {"en": "1.09", "hi": "1.09"}, {"en": "1.98", "hi": "1.98"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-hydrocarbons_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 445 mL of 0.99 M HCl with 132 mL of 1.16 M HCl yields final molarity:", "hi": "[JEE Main] 445 mL, 0.99 M HCl को 132 mL, 1.16 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.617 M", "hi": "0.617 M"}, {"en": "1.279 M", "hi": "1.279 M"}, {"en": "1.029 M", "hi": "1.029 M"}, {"en": "1.075 M", "hi": "1.075 M"}]}, {"id": "chemistry-hydrocarbons_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.87 and pK_a2 = 10.11. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.87 व pK_a2 = 10.11 है। विलयन का pH होगा:"}, "options": [{"en": "2.87", "hi": "2.87"}, {"en": "10.11", "hi": "10.11"}, {"en": "5.29", "hi": "5.29"}, {"en": "6.49", "hi": "6.49"}]}, {"id": "chemistry-hydrocarbons_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 266 K to 576 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 266 K से 576 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "11.288", "hi": "11.288"}, {"en": "12.788", "hi": "12.788"}, {"en": "5.644", "hi": "5.644"}, {"en": "5.493", "hi": "5.493"}]}, {"id": "chemistry-hydrocarbons_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.61 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.61 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.7", "hi": "13.7"}, {"en": "31.8", "hi": "31.8"}, {"en": "54.6", "hi": "54.6"}, {"en": "27.3", "hi": "27.3"}]}, {"id": "chemistry-hydrocarbons_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.76", "hi": "2.76"}, {"en": "2.36", "hi": "2.36"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.88", "hi": "1.88"}]}, {"id": "chemistry-hydrocarbons_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 337 mL of 1.91 M HCl with 110 mL of 1.74 M HCl yields final molarity:", "hi": "[JEE Main] 337 mL, 1.91 M HCl को 110 mL, 1.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.868 M", "hi": "1.868 M"}, {"en": "1.121 M", "hi": "1.121 M"}, {"en": "1.825 M", "hi": "1.825 M"}, {"en": "2.118 M", "hi": "2.118 M"}]}, {"id": "chemistry-hydrocarbons_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-hydrocarbons_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.75 and pK_a2 = 9.46. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.75 व pK_a2 = 9.46 है। विलयन का pH होगा:"}, "options": [{"en": "6.61", "hi": "6.61"}, {"en": "3.75", "hi": "3.75"}, {"en": "5.41", "hi": "5.41"}, {"en": "9.46", "hi": "9.46"}]}, {"id": "chemistry-hydrocarbons_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 338 K to 816 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 338 K से 816 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.7", "hi": "1.7"}, {"en": "2.079", "hi": "2.079"}, {"en": "4.901", "hi": "4.901"}, {"en": "3.401", "hi": "3.401"}]}, {"id": "chemistry-hydrocarbons_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.1 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.1 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.9", "hi": "55.9"}, {"en": "27.9", "hi": "27.9"}, {"en": "60.4", "hi": "60.4"}, {"en": "111.8", "hi": "111.8"}]}, {"id": "chemistry-hydrocarbons_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.52", "hi": "1.52"}, {"en": "2.56", "hi": "2.56"}, {"en": "2.16", "hi": "2.16"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 112 mL of 0.16 M HCl with 448 mL of 0.26 M HCl yields final molarity:", "hi": "[JEE Main] 112 mL, 0.16 M HCl को 448 mL, 0.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.24 M", "hi": "0.24 M"}, {"en": "0.49 M", "hi": "0.49 M"}, {"en": "0.144 M", "hi": "0.144 M"}, {"en": "0.21 M", "hi": "0.21 M"}]}, {"id": "chemistry-hydrocarbons_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.67 and pK_a2 = 11.52. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.67 व pK_a2 = 11.52 है। विलयन का pH होगा:"}, "options": [{"en": "3.67", "hi": "3.67"}, {"en": "6.39", "hi": "6.39"}, {"en": "11.52", "hi": "11.52"}, {"en": "7.59", "hi": "7.59"}]}, {"id": "chemistry-hydrocarbons_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 294 K to 699 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 294 K से 699 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "8.257", "hi": "8.257"}, {"en": "6.757", "hi": "6.757"}, {"en": "3.378", "hi": "3.378"}]}, {"id": "chemistry-hydrocarbons_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "60.5", "hi": "60.5"}, {"en": "121.0", "hi": "121.0"}, {"en": "30.2", "hi": "30.2"}, {"en": "65.0", "hi": "65.0"}]}, {"id": "chemistry-hydrocarbons_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 70% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 70% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.7", "hi": "2.7"}, {"en": "3.1", "hi": "3.1"}, {"en": "1.7", "hi": "1.7"}]}, {"id": "chemistry-hydrocarbons_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 291 mL of 1.2 M HCl with 99 mL of 2.22 M HCl yields final molarity:", "hi": "[JEE Main] 291 mL, 1.2 M HCl को 99 mL, 2.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.459 M", "hi": "1.459 M"}, {"en": "1.71 M", "hi": "1.71 M"}, {"en": "1.709 M", "hi": "1.709 M"}, {"en": "0.875 M", "hi": "0.875 M"}]}, {"id": "chemistry-hydrocarbons_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-hydrocarbons_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.09 and pK_a2 = 11.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.09 व pK_a2 = 11.79 है। विलयन का pH होगा:"}, "options": [{"en": "11.79", "hi": "11.79"}, {"en": "6.24", "hi": "6.24"}, {"en": "7.44", "hi": "7.44"}, {"en": "3.09", "hi": "3.09"}]}, {"id": "chemistry-hydrocarbons_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 381 K to 735 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 381 K से 735 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "9.195", "hi": "9.195"}, {"en": "12.477", "hi": "12.477"}, {"en": "18.39", "hi": "18.39"}, {"en": "19.89", "hi": "19.89"}]}, {"id": "chemistry-hydrocarbons_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.2", "hi": "12.2"}, {"en": "16.7", "hi": "16.7"}, {"en": "24.4", "hi": "24.4"}, {"en": "6.1", "hi": "6.1"}]}, {"id": "chemistry-hydrocarbons_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.12", "hi": "1.12"}, {"en": "1.52", "hi": "1.52"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-hydrocarbons_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 464 mL of 1.93 M HCl with 276 mL of 2.32 M HCl yields final molarity:", "hi": "[JEE Main] 464 mL, 1.93 M HCl को 276 mL, 2.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.125 M", "hi": "2.125 M"}, {"en": "2.075 M", "hi": "2.075 M"}, {"en": "1.245 M", "hi": "1.245 M"}, {"en": "2.325 M", "hi": "2.325 M"}]}, {"id": "chemistry-hydrocarbons_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.97 and pK_a2 = 10.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.97 व pK_a2 = 10.99 है। विलयन का pH होगा:"}, "options": [{"en": "6.28", "hi": "6.28"}, {"en": "10.99", "hi": "10.99"}, {"en": "7.48", "hi": "7.48"}, {"en": "3.97", "hi": "3.97"}]}, {"id": "chemistry-hydrocarbons_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 377 K to 523 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 377 K से 523 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "0.795", "hi": "0.795"}, {"en": "1.099", "hi": "1.099"}, {"en": "1.59", "hi": "1.59"}, {"en": "3.09", "hi": "3.09"}]}, {"id": "chemistry-hydrocarbons_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.2", "hi": "22.2"}, {"en": "44.4", "hi": "44.4"}, {"en": "88.8", "hi": "88.8"}, {"en": "48.9", "hi": "48.9"}]}, {"id": "chemistry-hydrocarbons_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.83", "hi": "1.83"}, {"en": "2.66", "hi": "2.66"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.43", "hi": "1.43"}]}, {"id": "chemistry-hydrocarbons_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 261 mL of 1.24 M HCl with 491 mL of 1.66 M HCl yields final molarity:", "hi": "[JEE Main] 261 mL, 1.24 M HCl को 491 mL, 1.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.908 M", "hi": "0.908 M"}, {"en": "1.764 M", "hi": "1.764 M"}, {"en": "1.514 M", "hi": "1.514 M"}, {"en": "1.45 M", "hi": "1.45 M"}]}, {"id": "chemistry-hydrocarbons_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.78 and pK_a2 = 8.44. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.78 व pK_a2 = 8.44 है। विलयन का pH होगा:"}, "options": [{"en": "6.78", "hi": "6.78"}, {"en": "7.61", "hi": "7.61"}, {"en": "6.41", "hi": "6.41"}, {"en": "8.44", "hi": "8.44"}]}, {"id": "chemistry-hydrocarbons_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 265 K to 629 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 265 K से 629 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "9.949", "hi": "9.949"}, {"en": "3.466", "hi": "3.466"}, {"en": "4.974", "hi": "4.974"}, {"en": "11.449", "hi": "11.449"}]}, {"id": "chemistry-hydrocarbons_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "153.6", "hi": "153.6"}, {"en": "38.4", "hi": "38.4"}, {"en": "81.3", "hi": "81.3"}, {"en": "76.8", "hi": "76.8"}]}, {"id": "chemistry-hydrocarbons_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 95% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 95% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.95", "hi": "1.95"}, {"en": "3.45", "hi": "3.45"}, {"en": "3.85", "hi": "3.85"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 440 mL of 0.21 M HCl with 138 mL of 2.22 M HCl yields final molarity:", "hi": "[JEE Main] 440 mL, 0.21 M HCl को 138 mL, 2.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.414 M", "hi": "0.414 M"}, {"en": "1.215 M", "hi": "1.215 M"}, {"en": "0.69 M", "hi": "0.69 M"}, {"en": "0.94 M", "hi": "0.94 M"}]}, {"id": "chemistry-hydrocarbons_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 4 angular", "hi": "6 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-hydrocarbons_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.25 and pK_a2 = 10.18. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.25 व pK_a2 = 10.18 है। विलयन का pH होगा:"}, "options": [{"en": "4.25", "hi": "4.25"}, {"en": "10.18", "hi": "10.18"}, {"en": "7.21", "hi": "7.21"}, {"en": "6.01", "hi": "6.01"}]}, {"id": "chemistry-hydrocarbons_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 252 K to 669 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 252 K से 669 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.675", "hi": "11.675"}, {"en": "10.232", "hi": "10.232"}, {"en": "20.463", "hi": "20.463"}, {"en": "21.963", "hi": "21.963"}]}, {"id": "chemistry-hydrocarbons_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.72 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.72 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.7", "hi": "16.7"}, {"en": "6.1", "hi": "6.1"}, {"en": "24.4", "hi": "24.4"}, {"en": "12.2", "hi": "12.2"}]}, {"id": "chemistry-hydrocarbons_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "1.48", "hi": "1.48"}, {"en": "1.96", "hi": "1.96"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrocarbons_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 407 mL of 0.13 M HCl with 354 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 407 mL, 0.13 M HCl को 354 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.939 M", "hi": "0.939 M"}, {"en": "1.189 M", "hi": "1.189 M"}, {"en": "1.0 M", "hi": "1.0 M"}, {"en": "0.563 M", "hi": "0.563 M"}]}, {"id": "chemistry-hydrocarbons_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.89 and pK_a2 = 10.95. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.89 व pK_a2 = 10.95 है। विलयन का pH होगा:"}, "options": [{"en": "7.22", "hi": "7.22"}, {"en": "5.89", "hi": "5.89"}, {"en": "8.42", "hi": "8.42"}, {"en": "10.95", "hi": "10.95"}]}, {"id": "chemistry-hydrocarbons_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 378 K to 521 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 378 K से 521 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "6.819", "hi": "6.819"}, {"en": "13.638", "hi": "13.638"}, {"en": "10.751", "hi": "10.751"}, {"en": "15.138", "hi": "15.138"}]}, {"id": "chemistry-hydrocarbons_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 56% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 56% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.28", "hi": "2.28"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.68", "hi": "2.68"}, {"en": "1.56", "hi": "1.56"}]}, {"id": "chemistry-hydrocarbons_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 417 mL of 0.86 M HCl with 324 mL of 1.75 M HCl yields final molarity:", "hi": "[JEE Main] 417 mL, 0.86 M HCl को 324 mL, 1.75 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.499 M", "hi": "1.499 M"}, {"en": "0.749 M", "hi": "0.749 M"}, {"en": "1.249 M", "hi": "1.249 M"}, {"en": "1.305 M", "hi": "1.305 M"}]}, {"id": "chemistry-hydrocarbons_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.38 and pK_a2 = 9.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.38 व pK_a2 = 9.28 है। विलयन का pH होगा:"}, "options": [{"en": "7.33", "hi": "7.33"}, {"en": "6.13", "hi": "6.13"}, {"en": "9.28", "hi": "9.28"}, {"en": "5.38", "hi": "5.38"}]}, {"id": "chemistry-hydrocarbons_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 330 K to 819 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 330 K से 819 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "12.499", "hi": "12.499"}, {"en": "5.545", "hi": "5.545"}, {"en": "10.999", "hi": "10.999"}]}, {"id": "chemistry-hydrocarbons_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.6", "hi": "17.6"}, {"en": "35.1", "hi": "35.1"}, {"en": "39.6", "hi": "39.6"}, {"en": "70.2", "hi": "70.2"}]}, {"id": "chemistry-hydrocarbons_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 351 mL of 1.59 M HCl with 490 mL of 1.52 M HCl yields final molarity:", "hi": "[JEE Main] 351 mL, 1.59 M HCl को 490 mL, 1.52 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.555 M", "hi": "1.555 M"}, {"en": "1.799 M", "hi": "1.799 M"}, {"en": "0.929 M", "hi": "0.929 M"}, {"en": "1.549 M", "hi": "1.549 M"}]}, {"id": "chemistry-hydrocarbons_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.44 and pK_a2 = 10.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.44 व pK_a2 = 10.02 है। विलयन का pH होगा:"}, "options": [{"en": "10.02", "hi": "10.02"}, {"en": "7.73", "hi": "7.73"}, {"en": "6.53", "hi": "6.53"}, {"en": "5.44", "hi": "5.44"}]}, {"id": "chemistry-hydrocarbons_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 258 K to 751 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 258 K से 751 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.636", "hi": "9.636"}, {"en": "20.773", "hi": "20.773"}, {"en": "9.657", "hi": "9.657"}, {"en": "19.273", "hi": "19.273"}]}, {"id": "chemistry-hydrocarbons_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.1", "hi": "38.1"}, {"en": "16.8", "hi": "16.8"}, {"en": "67.2", "hi": "67.2"}, {"en": "33.6", "hi": "33.6"}]}, {"id": "chemistry-hydrocarbons_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.49", "hi": "3.49"}, {"en": "3.09", "hi": "3.09"}, {"en": "1.83", "hi": "1.83"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 89 mL of 0.51 M HCl with 327 mL of 2.12 M HCl yields final molarity:", "hi": "[JEE Main] 89 mL, 0.51 M HCl को 327 mL, 2.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.776 M", "hi": "1.776 M"}, {"en": "1.066 M", "hi": "1.066 M"}, {"en": "1.315 M", "hi": "1.315 M"}, {"en": "2.026 M", "hi": "2.026 M"}]}, {"id": "chemistry-hydrocarbons_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.12 and pK_a2 = 8.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.12 व pK_a2 = 8.85 है। विलयन का pH होगा:"}, "options": [{"en": "6.28", "hi": "6.28"}, {"en": "8.85", "hi": "8.85"}, {"en": "6.12", "hi": "6.12"}, {"en": "7.48", "hi": "7.48"}]}, {"id": "chemistry-hydrocarbons_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 382 K to 647 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 382 K से 647 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.418", "hi": "7.418"}, {"en": "3.466", "hi": "3.466"}, {"en": "3.709", "hi": "3.709"}, {"en": "8.918", "hi": "8.918"}]}, {"id": "chemistry-hydrocarbons_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.7", "hi": "12.7"}, {"en": "29.9", "hi": "29.9"}, {"en": "50.8", "hi": "50.8"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-hydrocarbons_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 57% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 57% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.57", "hi": "1.57"}, {"en": "1.17", "hi": "1.17"}, {"en": "2.14", "hi": "2.14"}]}, {"id": "chemistry-hydrocarbons_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 426 mL of 1.16 M HCl with 365 mL of 0.4 M HCl yields final molarity:", "hi": "[JEE Main] 426 mL, 1.16 M HCl को 365 mL, 0.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.059 M", "hi": "1.059 M"}, {"en": "0.78 M", "hi": "0.78 M"}, {"en": "0.485 M", "hi": "0.485 M"}, {"en": "0.809 M", "hi": "0.809 M"}]}, {"id": "chemistry-hydrocarbons_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.27 and pK_a2 = 8.31. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.27 व pK_a2 = 8.31 है। विलयन का pH होगा:"}, "options": [{"en": "4.59", "hi": "4.59"}, {"en": "5.79", "hi": "5.79"}, {"en": "8.31", "hi": "8.31"}, {"en": "3.27", "hi": "3.27"}]}, {"id": "chemistry-hydrocarbons_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 444 K to 732 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 444 K से 732 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.658", "hi": "8.658"}, {"en": "4.159", "hi": "4.159"}, {"en": "4.329", "hi": "4.329"}, {"en": "10.158", "hi": "10.158"}]}, {"id": "chemistry-hydrocarbons_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.1", "hi": "61.1"}, {"en": "28.3", "hi": "28.3"}, {"en": "56.6", "hi": "56.6"}, {"en": "113.2", "hi": "113.2"}]}, {"id": "chemistry-hydrocarbons_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 219 mL of 0.74 M HCl with 303 mL of 1.49 M HCl yields final molarity:", "hi": "[JEE Main] 219 mL, 0.74 M HCl को 303 mL, 1.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.115 M", "hi": "1.115 M"}, {"en": "1.425 M", "hi": "1.425 M"}, {"en": "0.705 M", "hi": "0.705 M"}, {"en": "1.175 M", "hi": "1.175 M"}]}, {"id": "chemistry-hydrocarbons_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.03 and pK_a2 = 11.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.03 व pK_a2 = 11.22 है। विलयन का pH होगा:"}, "options": [{"en": "5.92", "hi": "5.92"}, {"en": "11.22", "hi": "11.22"}, {"en": "3.03", "hi": "3.03"}, {"en": "7.12", "hi": "7.12"}]}, {"id": "chemistry-hydrocarbons_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 395 K to 852 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 395 K से 852 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.946", "hi": "1.946"}, {"en": "3.099", "hi": "3.099"}, {"en": "4.599", "hi": "4.599"}, {"en": "1.55", "hi": "1.55"}]}, {"id": "chemistry-hydrocarbons_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.1", "hi": "25.1"}, {"en": "100.4", "hi": "100.4"}, {"en": "50.2", "hi": "50.2"}, {"en": "54.7", "hi": "54.7"}]}, {"id": "chemistry-hydrocarbons_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 42% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 42% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.44", "hi": "1.44"}, {"en": "1.42", "hi": "1.42"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.84", "hi": "1.84"}]}, {"id": "chemistry-hydrocarbons_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 459 mL of 1.88 M HCl with 473 mL of 2.41 M HCl yields final molarity:", "hi": "[JEE Main] 459 mL, 1.88 M HCl को 473 mL, 2.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.289 M", "hi": "1.289 M"}, {"en": "2.399 M", "hi": "2.399 M"}, {"en": "2.149 M", "hi": "2.149 M"}, {"en": "2.145 M", "hi": "2.145 M"}]}, {"id": "chemistry-hydrocarbons_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.03 and pK_a2 = 11.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.03 व pK_a2 = 11.89 है। विलयन का pH होगा:"}, "options": [{"en": "6.76", "hi": "6.76"}, {"en": "7.96", "hi": "7.96"}, {"en": "4.03", "hi": "4.03"}, {"en": "11.89", "hi": "11.89"}]}, {"id": "chemistry-hydrocarbons_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 261 K to 522 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 261 K से 522 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.298", "hi": "5.298"}, {"en": "10.597", "hi": "10.597"}, {"en": "12.097", "hi": "12.097"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-hydrocarbons_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.66", "hi": "2.66"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.83", "hi": "1.83"}, {"en": "2.26", "hi": "2.26"}]}, {"id": "chemistry-hydrocarbons_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 442 mL of 0.6 M HCl with 312 mL of 1.31 M HCl yields final molarity:", "hi": "[JEE Main] 442 mL, 0.6 M HCl को 312 mL, 1.31 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.894 M", "hi": "0.894 M"}, {"en": "0.536 M", "hi": "0.536 M"}, {"en": "1.144 M", "hi": "1.144 M"}, {"en": "0.955 M", "hi": "0.955 M"}]}, {"id": "chemistry-hydrocarbons_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.78 and pK_a2 = 11.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.78 व pK_a2 = 11.08 है। विलयन का pH होगा:"}, "options": [{"en": "11.08", "hi": "11.08"}, {"en": "7.43", "hi": "7.43"}, {"en": "6.23", "hi": "6.23"}, {"en": "3.78", "hi": "3.78"}]}, {"id": "chemistry-hydrocarbons_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 373 K to 896 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 373 K से 896 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "13.925", "hi": "13.925"}, {"en": "7.167", "hi": "7.167"}, {"en": "6.213", "hi": "6.213"}, {"en": "12.425", "hi": "12.425"}]}, {"id": "chemistry-hydrocarbons_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 85% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 85% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.85", "hi": "1.85"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.3", "hi": "2.3"}, {"en": "2.7", "hi": "2.7"}]}, {"id": "chemistry-hydrocarbons_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 431 mL of 2.22 M HCl with 102 mL of 0.68 M HCl yields final molarity:", "hi": "[JEE Main] 431 mL, 2.22 M HCl को 102 mL, 0.68 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.925 M", "hi": "1.925 M"}, {"en": "1.45 M", "hi": "1.45 M"}, {"en": "2.175 M", "hi": "2.175 M"}, {"en": "1.155 M", "hi": "1.155 M"}]}, {"id": "chemistry-hydrocarbons_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}]}, {"id": "chemistry-hydrocarbons_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.82 and pK_a2 = 8.78. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.82 व pK_a2 = 8.78 है। विलयन का pH होगा:"}, "options": [{"en": "3.82", "hi": "3.82"}, {"en": "5.1", "hi": "5.1"}, {"en": "8.78", "hi": "8.78"}, {"en": "6.3", "hi": "6.3"}]}, {"id": "chemistry-hydrocarbons_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 304 K to 516 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 304 K से 516 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "13.698", "hi": "13.698"}, {"en": "15.198", "hi": "15.198"}, {"en": "6.849", "hi": "6.849"}, {"en": "9.73", "hi": "9.73"}]}, {"id": "chemistry-hydrocarbons_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.4", "hi": "40.4"}, {"en": "10.1", "hi": "10.1"}, {"en": "24.7", "hi": "24.7"}, {"en": "20.2", "hi": "20.2"}]}, {"id": "chemistry-hydrocarbons_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "1.01", "hi": "1.01"}, {"en": "1.82", "hi": "1.82"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-hydrocarbons_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 440 mL of 0.59 M HCl with 158 mL of 0.68 M HCl yields final molarity:", "hi": "[JEE Main] 440 mL, 0.59 M HCl को 158 mL, 0.68 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.368 M", "hi": "0.368 M"}, {"en": "0.864 M", "hi": "0.864 M"}, {"en": "0.614 M", "hi": "0.614 M"}, {"en": "0.635 M", "hi": "0.635 M"}]}, {"id": "chemistry-hydrocarbons_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.85 and pK_a2 = 9.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.85 व pK_a2 = 9.96 है। विलयन का pH होगा:"}, "options": [{"en": "7.41", "hi": "7.41"}, {"en": "9.96", "hi": "9.96"}, {"en": "4.85", "hi": "4.85"}, {"en": "6.21", "hi": "6.21"}]}, {"id": "chemistry-hydrocarbons_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 365 K to 783 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 365 K से 783 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.852", "hi": "8.852"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.676", "hi": "3.676"}, {"en": "7.352", "hi": "7.352"}]}, {"id": "chemistry-hydrocarbons_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.9", "hi": "23.9"}, {"en": "95.6", "hi": "95.6"}, {"en": "47.8", "hi": "47.8"}, {"en": "52.3", "hi": "52.3"}]}, {"id": "chemistry-hydrocarbons_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 79% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 79% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "2.58", "hi": "2.58"}, {"en": "1.79", "hi": "1.79"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrocarbons_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 174 mL of 0.49 M HCl with 386 mL of 2.48 M HCl yields final molarity:", "hi": "[JEE Main] 174 mL, 0.49 M HCl को 386 mL, 2.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.862 M", "hi": "1.862 M"}, {"en": "1.485 M", "hi": "1.485 M"}, {"en": "2.112 M", "hi": "2.112 M"}, {"en": "1.117 M", "hi": "1.117 M"}]}, {"id": "chemistry-hydrocarbons_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.57 and pK_a2 = 11.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.57 व pK_a2 = 11.32 है। विलयन का pH होगा:"}, "options": [{"en": "11.32", "hi": "11.32"}, {"en": "6.57", "hi": "6.57"}, {"en": "7.75", "hi": "7.75"}, {"en": "8.95", "hi": "8.95"}]}, {"id": "chemistry-hydrocarbons_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 403 K to 542 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 403 K से 542 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "2.746", "hi": "2.746"}, {"en": "6.992", "hi": "6.992"}, {"en": "5.492", "hi": "5.492"}]}, {"id": "chemistry-hydrocarbons_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.5", "hi": "43.5"}, {"en": "19.5", "hi": "19.5"}, {"en": "39.0", "hi": "39.0"}, {"en": "78.0", "hi": "78.0"}]}, {"id": "chemistry-hydrocarbons_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.36", "hi": "1.36"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.08", "hi": "2.08"}]}, {"id": "chemistry-hydrocarbons_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 357 mL of 1.07 M HCl with 441 mL of 0.68 M HCl yields final molarity:", "hi": "[JEE Main] 357 mL, 1.07 M HCl को 441 mL, 0.68 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.854 M", "hi": "0.854 M"}, {"en": "1.104 M", "hi": "1.104 M"}, {"en": "0.875 M", "hi": "0.875 M"}, {"en": "0.512 M", "hi": "0.512 M"}]}, {"id": "chemistry-hydrocarbons_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}]}, {"id": "chemistry-hydrocarbons_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.29 and pK_a2 = 11.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.29 व pK_a2 = 11.16 है। विलयन का pH होगा:"}, "options": [{"en": "11.16", "hi": "11.16"}, {"en": "4.29", "hi": "4.29"}, {"en": "7.72", "hi": "7.72"}, {"en": "6.52", "hi": "6.52"}]}, {"id": "chemistry-hydrocarbons_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 423 K to 671 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 423 K से 671 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.27", "hi": "4.27"}, {"en": "1.386", "hi": "1.386"}, {"en": "2.77", "hi": "2.77"}, {"en": "1.385", "hi": "1.385"}]}, {"id": "chemistry-hydrocarbons_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.6", "hi": "37.6"}, {"en": "75.2", "hi": "75.2"}, {"en": "18.8", "hi": "18.8"}, {"en": "42.1", "hi": "42.1"}]}, {"id": "chemistry-hydrocarbons_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.65", "hi": "2.65"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.25", "hi": "2.25"}, {"en": "1.55", "hi": "1.55"}]}, {"id": "chemistry-hydrocarbons_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 182 mL of 0.61 M HCl with 406 mL of 2.1 M HCl yields final molarity:", "hi": "[JEE Main] 182 mL, 0.61 M HCl को 406 mL, 2.1 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.983 M", "hi": "0.983 M"}, {"en": "1.639 M", "hi": "1.639 M"}, {"en": "1.355 M", "hi": "1.355 M"}, {"en": "1.889 M", "hi": "1.889 M"}]}, {"id": "chemistry-hydrocarbons_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.87 and pK_a2 = 12.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.87 व pK_a2 = 12.24 है। विलयन का pH होगा:"}, "options": [{"en": "8.05", "hi": "8.05"}, {"en": "3.87", "hi": "3.87"}, {"en": "6.85", "hi": "6.85"}, {"en": "12.24", "hi": "12.24"}]}, {"id": "chemistry-hydrocarbons_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 446 K to 606 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 446 K से 606 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.809", "hi": "3.809"}, {"en": "9.118", "hi": "9.118"}, {"en": "7.618", "hi": "7.618"}, {"en": "6.238", "hi": "6.238"}]}, {"id": "chemistry-hydrocarbons_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.13 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.13 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.2", "hi": "19.2"}, {"en": "38.4", "hi": "38.4"}, {"en": "23.7", "hi": "23.7"}, {"en": "9.6", "hi": "9.6"}]}, {"id": "chemistry-hydrocarbons_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.36", "hi": "1.36"}, {"en": "1.18", "hi": "1.18"}, {"en": "0.78", "hi": "0.78"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-hydrocarbons_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 304 mL of 2.14 M HCl with 350 mL of 0.82 M HCl yields final molarity:", "hi": "[JEE Main] 304 mL, 2.14 M HCl को 350 mL, 0.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.86 M", "hi": "0.86 M"}, {"en": "1.48 M", "hi": "1.48 M"}, {"en": "1.434 M", "hi": "1.434 M"}, {"en": "1.684 M", "hi": "1.684 M"}]}, {"id": "chemistry-hydrocarbons_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.93 and pK_a2 = 8.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.93 व pK_a2 = 8.88 है। विलयन का pH होगा:"}, "options": [{"en": "8.88", "hi": "8.88"}, {"en": "7.41", "hi": "7.41"}, {"en": "5.93", "hi": "5.93"}, {"en": "6.21", "hi": "6.21"}]}, {"id": "chemistry-hydrocarbons_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 301 K to 895 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 301 K से 895 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.542", "hi": "7.542"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.021", "hi": "3.021"}, {"en": "6.042", "hi": "6.042"}]}, {"id": "chemistry-hydrocarbons_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.35 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.35 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.9", "hi": "22.9"}, {"en": "27.4", "hi": "27.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "45.8", "hi": "45.8"}]}, {"id": "chemistry-hydrocarbons_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.53", "hi": "2.53"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.13", "hi": "2.13"}, {"en": "1.51", "hi": "1.51"}]}, {"id": "chemistry-hydrocarbons_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 498 mL of 0.39 M HCl with 54 mL of 1.77 M HCl yields final molarity:", "hi": "[JEE Main] 498 mL, 0.39 M HCl को 54 mL, 1.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.775 M", "hi": "0.775 M"}, {"en": "1.08 M", "hi": "1.08 M"}, {"en": "0.525 M", "hi": "0.525 M"}, {"en": "0.315 M", "hi": "0.315 M"}]}, {"id": "chemistry-hydrocarbons_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrocarbons_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.69 and pK_a2 = 10.44. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.69 व pK_a2 = 10.44 है। विलयन का pH होगा:"}, "options": [{"en": "10.44", "hi": "10.44"}, {"en": "6.69", "hi": "6.69"}, {"en": "8.56", "hi": "8.56"}, {"en": "7.36", "hi": "7.36"}]}, {"id": "chemistry-hydrocarbons_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 278 K to 767 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 278 K से 767 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "15.725", "hi": "15.725"}, {"en": "17.225", "hi": "17.225"}, {"en": "7.862", "hi": "7.862"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-hydrocarbons_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.9", "hi": "52.9"}, {"en": "57.4", "hi": "57.4"}, {"en": "26.4", "hi": "26.4"}, {"en": "105.8", "hi": "105.8"}]}, {"id": "chemistry-hydrocarbons_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.61", "hi": "1.61"}, {"en": "2.43", "hi": "2.43"}, {"en": "2.83", "hi": "2.83"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 68 mL of 1.13 M HCl with 201 mL of 0.18 M HCl yields final molarity:", "hi": "[JEE Main] 68 mL, 1.13 M HCl को 201 mL, 0.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.42 M", "hi": "0.42 M"}, {"en": "0.67 M", "hi": "0.67 M"}, {"en": "0.655 M", "hi": "0.655 M"}, {"en": "0.252 M", "hi": "0.252 M"}]}, {"id": "chemistry-hydrocarbons_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.73 and pK_a2 = 9.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.73 व pK_a2 = 9.85 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "9.85", "hi": "9.85"}, {"en": "2.73", "hi": "2.73"}, {"en": "5.09", "hi": "5.09"}]}, {"id": "chemistry-hydrocarbons_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 362 K to 723 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 362 K से 723 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.197", "hi": "2.197"}, {"en": "2.136", "hi": "2.136"}, {"en": "4.273", "hi": "4.273"}, {"en": "5.773", "hi": "5.773"}]}, {"id": "chemistry-hydrocarbons_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.17", "hi": "2.17"}, {"en": "1.39", "hi": "1.39"}, {"en": "1.77", "hi": "1.77"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrocarbons_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 159 mL of 1.87 M HCl with 351 mL of 1.26 M HCl yields final molarity:", "hi": "[JEE Main] 159 mL, 1.87 M HCl को 351 mL, 1.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.45 M", "hi": "1.45 M"}, {"en": "1.7 M", "hi": "1.7 M"}, {"en": "0.87 M", "hi": "0.87 M"}, {"en": "1.565 M", "hi": "1.565 M"}]}, {"id": "chemistry-hydrocarbons_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-hydrocarbons_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.67 and pK_a2 = 11.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.67 व pK_a2 = 11.08 है। विलयन का pH होगा:"}, "options": [{"en": "5.68", "hi": "5.68"}, {"en": "6.88", "hi": "6.88"}, {"en": "2.67", "hi": "2.67"}, {"en": "11.08", "hi": "11.08"}]}, {"id": "chemistry-hydrocarbons_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 287 K to 798 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 287 K से 798 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.265", "hi": "5.265"}, {"en": "10.53", "hi": "10.53"}, {"en": "12.03", "hi": "12.03"}, {"en": "4.394", "hi": "4.394"}]}, {"id": "chemistry-hydrocarbons_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "148.4", "hi": "148.4"}, {"en": "78.7", "hi": "78.7"}, {"en": "37.1", "hi": "37.1"}, {"en": "74.2", "hi": "74.2"}]}, {"id": "chemistry-hydrocarbons_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 196 mL of 1.24 M HCl with 147 mL of 1.88 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 1.24 M HCl को 147 mL, 1.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.764 M", "hi": "1.764 M"}, {"en": "1.56 M", "hi": "1.56 M"}, {"en": "0.908 M", "hi": "0.908 M"}, {"en": "1.514 M", "hi": "1.514 M"}]}, {"id": "chemistry-hydrocarbons_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.75 and pK_a2 = 8.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.75 व pK_a2 = 8.38 है। विलयन का pH होगा:"}, "options": [{"en": "7.07", "hi": "7.07"}, {"en": "5.75", "hi": "5.75"}, {"en": "5.87", "hi": "5.87"}, {"en": "8.38", "hi": "8.38"}]}, {"id": "chemistry-hydrocarbons_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 363 K to 629 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 363 K से 629 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.771", "hi": "2.771"}, {"en": "1.385", "hi": "1.385"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.271", "hi": "4.271"}]}, {"id": "chemistry-hydrocarbons_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.0", "hi": "30.0"}, {"en": "64.5", "hi": "64.5"}, {"en": "60.0", "hi": "60.0"}, {"en": "120.0", "hi": "120.0"}]}, {"id": "chemistry-hydrocarbons_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 44% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 44% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.04", "hi": "1.04"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.88", "hi": "1.88"}, {"en": "1.44", "hi": "1.44"}]}, {"id": "chemistry-hydrocarbons_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 449 mL of 0.59 M HCl with 414 mL of 0.77 M HCl yields final molarity:", "hi": "[JEE Main] 449 mL, 0.59 M HCl को 414 mL, 0.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.68 M", "hi": "0.68 M"}, {"en": "0.676 M", "hi": "0.676 M"}, {"en": "0.926 M", "hi": "0.926 M"}, {"en": "0.406 M", "hi": "0.406 M"}]}, {"id": "chemistry-hydrocarbons_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}]}, {"id": "chemistry-hydrocarbons_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.18 and pK_a2 = 9.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.18 व pK_a2 = 9.22 है। विलयन का pH होगा:"}, "options": [{"en": "9.22", "hi": "9.22"}, {"en": "6.0", "hi": "6.0"}, {"en": "5.18", "hi": "5.18"}, {"en": "7.2", "hi": "7.2"}]}, {"id": "chemistry-hydrocarbons_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 421 K to 811 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 421 K से 811 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.063", "hi": "3.063"}, {"en": "7.626", "hi": "7.626"}, {"en": "4.159", "hi": "4.159"}, {"en": "6.126", "hi": "6.126"}]}, {"id": "chemistry-hydrocarbons_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.1", "hi": "38.1"}, {"en": "19.1", "hi": "19.1"}, {"en": "76.2", "hi": "76.2"}, {"en": "42.6", "hi": "42.6"}]}, {"id": "chemistry-hydrocarbons_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.47", "hi": "1.47"}, {"en": "1.54", "hi": "1.54"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.94", "hi": "1.94"}]}, {"id": "chemistry-hydrocarbons_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 222 mL of 1.77 M HCl with 90 mL of 2.38 M HCl yields final molarity:", "hi": "[JEE Main] 222 mL, 1.77 M HCl को 90 mL, 2.38 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.196 M", "hi": "2.196 M"}, {"en": "1.946 M", "hi": "1.946 M"}, {"en": "2.075 M", "hi": "2.075 M"}, {"en": "1.168 M", "hi": "1.168 M"}]}, {"id": "chemistry-hydrocarbons_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.17 and pK_a2 = 11.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.17 व pK_a2 = 11.64 है। विलयन का pH होगा:"}, "options": [{"en": "11.64", "hi": "11.64"}, {"en": "8.91", "hi": "8.91"}, {"en": "7.71", "hi": "7.71"}, {"en": "6.17", "hi": "6.17"}]}, {"id": "chemistry-hydrocarbons_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 431 K to 516 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 431 K से 516 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "4.699", "hi": "4.699"}, {"en": "2.349", "hi": "2.349"}, {"en": "6.199", "hi": "6.199"}]}, {"id": "chemistry-hydrocarbons_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "3.0", "hi": "3.0"}, {"en": "12.2", "hi": "12.2"}, {"en": "10.6", "hi": "10.6"}]}, {"id": "chemistry-hydrocarbons_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.42", "hi": "3.42"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.82", "hi": "3.82"}, {"en": "1.94", "hi": "1.94"}]}, {"id": "chemistry-hydrocarbons_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 420 mL of 1.77 M HCl with 313 mL of 0.88 M HCl yields final molarity:", "hi": "[JEE Main] 420 mL, 1.77 M HCl को 313 mL, 0.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.39 M", "hi": "1.39 M"}, {"en": "0.834 M", "hi": "0.834 M"}, {"en": "1.64 M", "hi": "1.64 M"}, {"en": "1.325 M", "hi": "1.325 M"}]}, {"id": "chemistry-hydrocarbons_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.81 and pK_a2 = 8.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.81 व pK_a2 = 8.47 है। विलयन का pH होगा:"}, "options": [{"en": "2.81", "hi": "2.81"}, {"en": "8.47", "hi": "8.47"}, {"en": "4.44", "hi": "4.44"}, {"en": "5.64", "hi": "5.64"}]}, {"id": "chemistry-hydrocarbons_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 285 K to 614 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 285 K से 614 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.079", "hi": "2.079"}, {"en": "7.033", "hi": "7.033"}, {"en": "2.767", "hi": "2.767"}, {"en": "5.533", "hi": "5.533"}]}, {"id": "chemistry-hydrocarbons_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "28.1", "hi": "28.1"}, {"en": "23.6", "hi": "23.6"}, {"en": "47.2", "hi": "47.2"}, {"en": "11.8", "hi": "11.8"}]}, {"id": "chemistry-hydrocarbons_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.31", "hi": "3.31"}, {"en": "2.91", "hi": "2.91"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.77", "hi": "1.77"}]}, {"id": "chemistry-hydrocarbons_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 149 mL of 0.5 M HCl with 316 mL of 2.37 M HCl yields final molarity:", "hi": "[JEE Main] 149 mL, 0.5 M HCl को 316 mL, 2.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.063 M", "hi": "1.063 M"}, {"en": "2.021 M", "hi": "2.021 M"}, {"en": "1.435 M", "hi": "1.435 M"}, {"en": "1.771 M", "hi": "1.771 M"}]}, {"id": "chemistry-hydrocarbons_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.37 and pK_a2 = 10.75. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.37 व pK_a2 = 10.75 है। विलयन का pH होगा:"}, "options": [{"en": "7.36", "hi": "7.36"}, {"en": "8.56", "hi": "8.56"}, {"en": "6.37", "hi": "6.37"}, {"en": "10.75", "hi": "10.75"}]}, {"id": "chemistry-hydrocarbons_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 411 K to 607 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 411 K से 607 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.668", "hi": "7.668"}, {"en": "3.834", "hi": "3.834"}, {"en": "4.159", "hi": "4.159"}, {"en": "9.168", "hi": "9.168"}]}, {"id": "chemistry-hydrocarbons_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.54 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.54 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "36.6", "hi": "36.6"}, {"en": "22.8", "hi": "22.8"}, {"en": "18.3", "hi": "18.3"}]}], "answerKeys": {"chemistry-hydrocarbons_Q001": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrocarbons_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.04.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.04।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.04."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.04।"]}}, "chemistry-hydrocarbons_Q003": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.664.", "hi": "ΔS/R = 9.664।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.664."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.664।"]}}, "chemistry-hydrocarbons_Q004": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.8.", "hi": "log₁₀K = 27.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.8।"]}}, "chemistry-hydrocarbons_Q005": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.16 = 1.32.", "hi": "i = 1 + (3−1)×0.16 = 1.32।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.32."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.32।"]}}, "chemistry-hydrocarbons_Q006": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.748 M.", "hi": "M_mix = 1.748 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.748 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.748 M।"]}}, "chemistry-hydrocarbons_Q007": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-hydrocarbons_Q008": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.24.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.24।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.24."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.24।"]}}, "chemistry-hydrocarbons_Q009": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.071.", "hi": "ΔS/R = 2.071।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.071."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.071।"]}}, "chemistry-hydrocarbons_Q010": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.8.", "hi": "log₁₀K = 46.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.8।"]}}, "chemistry-hydrocarbons_Q011": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.37 = 2.11.", "hi": "i = 1 + (4−1)×0.37 = 2.11।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.11."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.11।"]}}, "chemistry-hydrocarbons_Q012": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.778 M.", "hi": "M_mix = 1.778 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.778 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.778 M।"]}}, "chemistry-hydrocarbons_Q013": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-hydrocarbons_Q014": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.467.", "hi": "ΔS/R = 8.467।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.467."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.467।"]}}, "chemistry-hydrocarbons_Q015": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 58.0.", "hi": "log₁₀K = 58.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 58.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 58.0।"]}}, "chemistry-hydrocarbons_Q016": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.78 = 1.78.", "hi": "i = 1 + (2−1)×0.78 = 1.78।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.78."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-hydrocarbons_Q017": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.232 M.", "hi": "M_mix = 2.232 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.232 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.232 M।"]}}, "chemistry-hydrocarbons_Q018": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.0।"]}}, "chemistry-hydrocarbons_Q019": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.711.", "hi": "ΔS/R = 9.711।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.711."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.711।"]}}, "chemistry-hydrocarbons_Q020": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.0.", "hi": "log₁₀K = 62.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.0।"]}}, "chemistry-hydrocarbons_Q021": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.75 = 2.5.", "hi": "i = 1 + (3−1)×0.75 = 2.5।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.5."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.5।"]}}, "chemistry-hydrocarbons_Q022": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.505 M.", "hi": "M_mix = 1.505 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.505 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.505 M।"]}}, "chemistry-hydrocarbons_Q023": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q024": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.82.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.82।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.82."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.82।"]}}, "chemistry-hydrocarbons_Q025": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.486.", "hi": "ΔS/R = 13.486।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.486."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.486।"]}}, "chemistry-hydrocarbons_Q026": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.3.", "hi": "log₁₀K = 20.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.3।"]}}, "chemistry-hydrocarbons_Q027": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.61 = 2.22.", "hi": "i = 1 + (3−1)×0.61 = 2.22।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.22."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.22।"]}}, "chemistry-hydrocarbons_Q028": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.471 M.", "hi": "M_mix = 1.471 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.471 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.471 M।"]}}, "chemistry-hydrocarbons_Q029": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrocarbons_Q030": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.88।"]}}, "chemistry-hydrocarbons_Q031": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 21.804.", "hi": "ΔS/R = 21.804।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 21.804."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 21.804।"]}}, "chemistry-hydrocarbons_Q032": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.0.", "hi": "log₁₀K = 11.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.0।"]}}, "chemistry-hydrocarbons_Q033": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.51 = 2.02.", "hi": "i = 1 + (3−1)×0.51 = 2.02।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.02."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.02।"]}}, "chemistry-hydrocarbons_Q034": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.755 M.", "hi": "M_mix = 1.755 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.755 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.755 M।"]}}, "chemistry-hydrocarbons_Q035": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q036": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.75।"]}}, "chemistry-hydrocarbons_Q037": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 11.198.", "hi": "ΔS/R = 11.198।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.198."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.198।"]}}, "chemistry-hydrocarbons_Q038": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.5.", "hi": "log₁₀K = 27.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.5।"]}}, "chemistry-hydrocarbons_Q039": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.21 = 1.63.", "hi": "i = 1 + (4−1)×0.21 = 1.63।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.63."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-hydrocarbons_Q040": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.655 M.", "hi": "M_mix = 1.655 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.655 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.655 M।"]}}, "chemistry-hydrocarbons_Q041": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q042": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.9।"]}}, "chemistry-hydrocarbons_Q043": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.898.", "hi": "ΔS/R = 7.898।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.898."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.898।"]}}, "chemistry-hydrocarbons_Q044": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.5.", "hi": "log₁₀K = 61.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.5।"]}}, "chemistry-hydrocarbons_Q045": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.52 = 2.04.", "hi": "i = 1 + (3−1)×0.52 = 2.04।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.04."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.04।"]}}, "chemistry-hydrocarbons_Q046": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.774 M.", "hi": "M_mix = 0.774 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.774 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.774 M।"]}}, "chemistry-hydrocarbons_Q047": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrocarbons_Q048": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.46।"]}}, "chemistry-hydrocarbons_Q049": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.344.", "hi": "ΔS/R = 16.344।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.344."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.344।"]}}, "chemistry-hydrocarbons_Q050": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 32.0.", "hi": "log₁₀K = 32.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 32.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 32.0।"]}}, "chemistry-hydrocarbons_Q051": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.21 = 1.42.", "hi": "i = 1 + (3−1)×0.21 = 1.42।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.42."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.42।"]}}, "chemistry-hydrocarbons_Q052": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.743 M.", "hi": "M_mix = 0.743 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.743 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.743 M।"]}}, "chemistry-hydrocarbons_Q053": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrocarbons_Q054": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.96।"]}}, "chemistry-hydrocarbons_Q055": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.596.", "hi": "ΔS/R = 2.596।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.596."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.596।"]}}, "chemistry-hydrocarbons_Q056": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.7.", "hi": "log₁₀K = 29.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.7।"]}}, "chemistry-hydrocarbons_Q057": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.78 = 3.34.", "hi": "i = 1 + (4−1)×0.78 = 3.34।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.34."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.34।"]}}, "chemistry-hydrocarbons_Q058": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.302 M.", "hi": "M_mix = 0.302 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.302 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.302 M।"]}}, "chemistry-hydrocarbons_Q059": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q060": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.78।"]}}, "chemistry-hydrocarbons_Q061": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.367.", "hi": "ΔS/R = 6.367।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.367."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.367।"]}}, "chemistry-hydrocarbons_Q062": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.1.", "hi": "log₁₀K = 18.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.1।"]}}, "chemistry-hydrocarbons_Q063": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.2 = 1.6.", "hi": "i = 1 + (4−1)×0.2 = 1.6।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.6."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-hydrocarbons_Q064": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.667 M.", "hi": "M_mix = 1.667 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.667 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.667 M।"]}}, "chemistry-hydrocarbons_Q065": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q066": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.74।"]}}, "chemistry-hydrocarbons_Q067": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 7.11.", "hi": "ΔS/R = 7.11।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.11."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.11।"]}}, "chemistry-hydrocarbons_Q068": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.6.", "hi": "log₁₀K = 7.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.6।"]}}, "chemistry-hydrocarbons_Q069": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.76 = 3.28.", "hi": "i = 1 + (4−1)×0.76 = 3.28।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.28."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.28।"]}}, "chemistry-hydrocarbons_Q070": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.482 M.", "hi": "M_mix = 1.482 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.482 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.482 M।"]}}, "chemistry-hydrocarbons_Q071": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.43।"]}}, "chemistry-hydrocarbons_Q072": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 18.763.", "hi": "ΔS/R = 18.763।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.763."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.763।"]}}, "chemistry-hydrocarbons_Q073": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.3.", "hi": "log₁₀K = 19.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.3।"]}}, "chemistry-hydrocarbons_Q074": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.66 = 1.66.", "hi": "i = 1 + (2−1)×0.66 = 1.66।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.66."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-hydrocarbons_Q075": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.602 M.", "hi": "M_mix = 0.602 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.602 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.602 M।"]}}, "chemistry-hydrocarbons_Q076": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrocarbons_Q077": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.14।"]}}, "chemistry-hydrocarbons_Q078": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 11.405.", "hi": "ΔS/R = 11.405।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.405."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.405।"]}}, "chemistry-hydrocarbons_Q079": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 88.0.", "hi": "log₁₀K = 88.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 88.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 88.0।"]}}, "chemistry-hydrocarbons_Q080": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.24 = 1.24.", "hi": "i = 1 + (2−1)×0.24 = 1.24।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.24."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.24।"]}}, "chemistry-hydrocarbons_Q081": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.628 M.", "hi": "M_mix = 1.628 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.628 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.628 M।"]}}, "chemistry-hydrocarbons_Q082": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.46।"]}}, "chemistry-hydrocarbons_Q083": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 9.956.", "hi": "ΔS/R = 9.956।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.956."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.956।"]}}, "chemistry-hydrocarbons_Q084": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.1.", "hi": "log₁₀K = 3.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.1।"]}}, "chemistry-hydrocarbons_Q085": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.85 = 1.85.", "hi": "i = 1 + (2−1)×0.85 = 1.85।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.85."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.85।"]}}, "chemistry-hydrocarbons_Q086": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.723 M.", "hi": "M_mix = 0.723 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.723 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.723 M।"]}}, "chemistry-hydrocarbons_Q087": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrocarbons_Q088": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.05।"]}}, "chemistry-hydrocarbons_Q089": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 18.24.", "hi": "ΔS/R = 18.24।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.24."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.24।"]}}, "chemistry-hydrocarbons_Q090": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.5.", "hi": "log₁₀K = 18.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.5।"]}}, "chemistry-hydrocarbons_Q091": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.18 = 1.54.", "hi": "i = 1 + (4−1)×0.18 = 1.54।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.54."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-hydrocarbons_Q092": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.849 M.", "hi": "M_mix = 1.849 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.849 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.849 M।"]}}, "chemistry-hydrocarbons_Q093": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrocarbons_Q094": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.36।"]}}, "chemistry-hydrocarbons_Q095": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 17.343.", "hi": "ΔS/R = 17.343।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.343."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.343।"]}}, "chemistry-hydrocarbons_Q096": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.7.", "hi": "log₁₀K = 24.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.7।"]}}, "chemistry-hydrocarbons_Q097": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.91 = 2.82.", "hi": "i = 1 + (3−1)×0.91 = 2.82।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.82."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.82।"]}}, "chemistry-hydrocarbons_Q098": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.593 M.", "hi": "M_mix = 0.593 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.593 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.593 M।"]}}, "chemistry-hydrocarbons_Q099": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrocarbons_Q100": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.68.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.68।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.68."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.68।"]}}, "chemistry-hydrocarbons_Q101": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 11.264.", "hi": "ΔS/R = 11.264।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.264."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.264।"]}}, "chemistry-hydrocarbons_Q102": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 21.4.", "hi": "log₁₀K = 21.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 21.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 21.4।"]}}, "chemistry-hydrocarbons_Q103": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.74 = 1.74.", "hi": "i = 1 + (2−1)×0.74 = 1.74।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.74."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.74।"]}}, "chemistry-hydrocarbons_Q104": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.062 M.", "hi": "M_mix = 1.062 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.062 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.062 M।"]}}, "chemistry-hydrocarbons_Q105": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrocarbons_Q106": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-hydrocarbons_Q107": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.282.", "hi": "ΔS/R = 14.282।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.282."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.282।"]}}, "chemistry-hydrocarbons_Q108": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.3.", "hi": "log₁₀K = 59.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.3।"]}}, "chemistry-hydrocarbons_Q109": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-hydrocarbons_Q110": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.82 M.", "hi": "M_mix = 0.82 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.82 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.82 M।"]}}, "chemistry-hydrocarbons_Q111": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.01।"]}}, "chemistry-hydrocarbons_Q112": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 10.886.", "hi": "ΔS/R = 10.886।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.886."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.886।"]}}, "chemistry-hydrocarbons_Q113": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.3.", "hi": "log₁₀K = 47.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.3।"]}}, "chemistry-hydrocarbons_Q114": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.49 = 2.47.", "hi": "i = 1 + (4−1)×0.49 = 2.47।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.47."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.47।"]}}, "chemistry-hydrocarbons_Q115": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.077 M.", "hi": "M_mix = 2.077 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.077 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.077 M।"]}}, "chemistry-hydrocarbons_Q116": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.43।"]}}, "chemistry-hydrocarbons_Q117": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.702.", "hi": "ΔS/R = 5.702।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.702."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.702।"]}}, "chemistry-hydrocarbons_Q118": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.2.", "hi": "log₁₀K = 11.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.2।"]}}, "chemistry-hydrocarbons_Q119": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-hydrocarbons_Q120": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.999 M.", "hi": "M_mix = 0.999 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.999 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.999 M।"]}}, "chemistry-hydrocarbons_Q121": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.39।"]}}, "chemistry-hydrocarbons_Q122": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.148.", "hi": "ΔS/R = 2.148।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.148."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.148।"]}}, "chemistry-hydrocarbons_Q123": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.9.", "hi": "log₁₀K = 54.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.9।"]}}, "chemistry-hydrocarbons_Q124": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.32 = 1.64.", "hi": "i = 1 + (3−1)×0.32 = 1.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.64।"]}}, "chemistry-hydrocarbons_Q125": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.592 M.", "hi": "M_mix = 0.592 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.592 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.592 M।"]}}, "chemistry-hydrocarbons_Q126": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.58।"]}}, "chemistry-hydrocarbons_Q127": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.117.", "hi": "ΔS/R = 8.117।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.117."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.117।"]}}, "chemistry-hydrocarbons_Q128": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.5.", "hi": "log₁₀K = 49.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.5।"]}}, "chemistry-hydrocarbons_Q129": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.76 = 2.52.", "hi": "i = 1 + (3−1)×0.76 = 2.52।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.52."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.52।"]}}, "chemistry-hydrocarbons_Q130": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.046 M.", "hi": "M_mix = 2.046 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.046 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.046 M।"]}}, "chemistry-hydrocarbons_Q131": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.73।"]}}, "chemistry-hydrocarbons_Q132": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.848.", "hi": "ΔS/R = 10.848।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.848."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.848।"]}}, "chemistry-hydrocarbons_Q133": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.0.", "hi": "log₁₀K = 29.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.0।"]}}, "chemistry-hydrocarbons_Q134": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.3 = 1.9.", "hi": "i = 1 + (4−1)×0.3 = 1.9।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.9."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-hydrocarbons_Q135": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.495 M.", "hi": "M_mix = 1.495 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.495 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.495 M।"]}}, "chemistry-hydrocarbons_Q136": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.3।"]}}, "chemistry-hydrocarbons_Q137": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.159.", "hi": "ΔS/R = 10.159।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.159."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.159।"]}}, "chemistry-hydrocarbons_Q138": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.4.", "hi": "log₁₀K = 15.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.4।"]}}, "chemistry-hydrocarbons_Q139": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.19 = 1.19.", "hi": "i = 1 + (2−1)×0.19 = 1.19।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.19."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.19।"]}}, "chemistry-hydrocarbons_Q140": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.793 M.", "hi": "M_mix = 1.793 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.793 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.793 M।"]}}, "chemistry-hydrocarbons_Q141": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-hydrocarbons_Q142": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.52।"]}}, "chemistry-hydrocarbons_Q143": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.662.", "hi": "ΔS/R = 9.662।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.662."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.662।"]}}, "chemistry-hydrocarbons_Q144": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-hydrocarbons_Q145": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.43 = 1.86.", "hi": "i = 1 + (3−1)×0.43 = 1.86।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.86."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.86।"]}}, "chemistry-hydrocarbons_Q146": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.646 M.", "hi": "M_mix = 0.646 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.646 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.646 M।"]}}, "chemistry-hydrocarbons_Q147": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-hydrocarbons_Q148": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.33।"]}}, "chemistry-hydrocarbons_Q149": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 19.301.", "hi": "ΔS/R = 19.301।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.301."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.301।"]}}, "chemistry-hydrocarbons_Q150": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 8.8.", "hi": "log₁₀K = 8.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 8.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 8.8।"]}}, "chemistry-hydrocarbons_Q151": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.422 M.", "hi": "M_mix = 1.422 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.422 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.422 M।"]}}, "chemistry-hydrocarbons_Q152": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.88।"]}}, "chemistry-hydrocarbons_Q153": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 3.314.", "hi": "ΔS/R = 3.314।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.314."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.314।"]}}, "chemistry-hydrocarbons_Q154": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.8.", "hi": "log₁₀K = 20.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.8।"]}}, "chemistry-hydrocarbons_Q155": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-hydrocarbons_Q156": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.029 M.", "hi": "M_mix = 1.029 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.029 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.029 M।"]}}, "chemistry-hydrocarbons_Q157": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.49.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.49।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.49."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.49।"]}}, "chemistry-hydrocarbons_Q158": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.288.", "hi": "ΔS/R = 11.288।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.288."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.288।"]}}, "chemistry-hydrocarbons_Q159": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.3.", "hi": "log₁₀K = 27.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.3।"]}}, "chemistry-hydrocarbons_Q160": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.88 = 2.76.", "hi": "i = 1 + (3−1)×0.88 = 2.76।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.76."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.76।"]}}, "chemistry-hydrocarbons_Q161": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.868 M.", "hi": "M_mix = 1.868 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.868 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.868 M।"]}}, "chemistry-hydrocarbons_Q162": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrocarbons_Q163": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.61।"]}}, "chemistry-hydrocarbons_Q164": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 3.401.", "hi": "ΔS/R = 3.401।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.401."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.401।"]}}, "chemistry-hydrocarbons_Q165": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.9.", "hi": "log₁₀K = 55.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.9।"]}}, "chemistry-hydrocarbons_Q166": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.52 = 2.56.", "hi": "i = 1 + (4−1)×0.52 = 2.56।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.56."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.56।"]}}, "chemistry-hydrocarbons_Q167": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.24 M.", "hi": "M_mix = 0.24 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.24 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.24 M।"]}}, "chemistry-hydrocarbons_Q168": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-hydrocarbons_Q169": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.757.", "hi": "ΔS/R = 6.757।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.757."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.757।"]}}, "chemistry-hydrocarbons_Q170": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.5.", "hi": "log₁₀K = 60.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.5।"]}}, "chemistry-hydrocarbons_Q171": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.7 = 3.1.", "hi": "i = 1 + (4−1)×0.7 = 3.1।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.1."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.1।"]}}, "chemistry-hydrocarbons_Q172": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.459 M.", "hi": "M_mix = 1.459 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.459 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.459 M।"]}}, "chemistry-hydrocarbons_Q173": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrocarbons_Q174": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.44।"]}}, "chemistry-hydrocarbons_Q175": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 18.39.", "hi": "ΔS/R = 18.39।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.39."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.39।"]}}, "chemistry-hydrocarbons_Q176": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-hydrocarbons_Q177": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.52 = 1.52.", "hi": "i = 1 + (2−1)×0.52 = 1.52।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.52."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.52।"]}}, "chemistry-hydrocarbons_Q178": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.075 M.", "hi": "M_mix = 2.075 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.075 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.075 M।"]}}, "chemistry-hydrocarbons_Q179": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.48।"]}}, "chemistry-hydrocarbons_Q180": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.59.", "hi": "ΔS/R = 1.59।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.59."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.59।"]}}, "chemistry-hydrocarbons_Q181": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 44.4.", "hi": "log₁₀K = 44.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 44.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 44.4।"]}}, "chemistry-hydrocarbons_Q182": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.83 = 1.83.", "hi": "i = 1 + (2−1)×0.83 = 1.83।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.83."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.83।"]}}, "chemistry-hydrocarbons_Q183": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.514 M.", "hi": "M_mix = 1.514 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.514 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.514 M।"]}}, "chemistry-hydrocarbons_Q184": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.61।"]}}, "chemistry-hydrocarbons_Q185": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.949.", "hi": "ΔS/R = 9.949।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.949."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.949।"]}}, "chemistry-hydrocarbons_Q186": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 76.8.", "hi": "log₁₀K = 76.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 76.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 76.8।"]}}, "chemistry-hydrocarbons_Q187": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.95 = 3.85.", "hi": "i = 1 + (4−1)×0.95 = 3.85।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.85."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.85।"]}}, "chemistry-hydrocarbons_Q188": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.69 M.", "hi": "M_mix = 0.69 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.69 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.69 M।"]}}, "chemistry-hydrocarbons_Q189": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 4.", "hi": "त्रिज्यीय = 1, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrocarbons_Q190": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.21।"]}}, "chemistry-hydrocarbons_Q191": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 20.463.", "hi": "ΔS/R = 20.463।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.463."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.463।"]}}, "chemistry-hydrocarbons_Q192": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-hydrocarbons_Q193": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.48 = 1.96.", "hi": "i = 1 + (3−1)×0.48 = 1.96।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.96."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.96।"]}}, "chemistry-hydrocarbons_Q194": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.939 M.", "hi": "M_mix = 0.939 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.939 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.939 M।"]}}, "chemistry-hydrocarbons_Q195": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.42।"]}}, "chemistry-hydrocarbons_Q196": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.638.", "hi": "ΔS/R = 13.638।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.638."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.638।"]}}, "chemistry-hydrocarbons_Q197": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.56 = 2.68.", "hi": "i = 1 + (4−1)×0.56 = 2.68।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.68."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-hydrocarbons_Q198": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.249 M.", "hi": "M_mix = 1.249 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.249 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.249 M।"]}}, "chemistry-hydrocarbons_Q199": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.33।"]}}, "chemistry-hydrocarbons_Q200": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.999.", "hi": "ΔS/R = 10.999।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.999."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.999।"]}}, "chemistry-hydrocarbons_Q201": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.1.", "hi": "log₁₀K = 35.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.1।"]}}, "chemistry-hydrocarbons_Q202": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.549 M.", "hi": "M_mix = 1.549 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.549 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.549 M।"]}}, "chemistry-hydrocarbons_Q203": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.73।"]}}, "chemistry-hydrocarbons_Q204": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 19.273.", "hi": "ΔS/R = 19.273।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.273."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.273।"]}}, "chemistry-hydrocarbons_Q205": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.6.", "hi": "log₁₀K = 33.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.6।"]}}, "chemistry-hydrocarbons_Q206": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.83 = 3.49.", "hi": "i = 1 + (4−1)×0.83 = 3.49।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.49."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.49।"]}}, "chemistry-hydrocarbons_Q207": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.776 M.", "hi": "M_mix = 1.776 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.776 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.776 M।"]}}, "chemistry-hydrocarbons_Q208": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.48।"]}}, "chemistry-hydrocarbons_Q209": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.418.", "hi": "ΔS/R = 7.418।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.418."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.418।"]}}, "chemistry-hydrocarbons_Q210": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.4.", "hi": "log₁₀K = 25.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.4।"]}}, "chemistry-hydrocarbons_Q211": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.57 = 1.57.", "hi": "i = 1 + (2−1)×0.57 = 1.57।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.57."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.57।"]}}, "chemistry-hydrocarbons_Q212": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.809 M.", "hi": "M_mix = 0.809 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.809 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.809 M।"]}}, "chemistry-hydrocarbons_Q213": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.79।"]}}, "chemistry-hydrocarbons_Q214": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.658.", "hi": "ΔS/R = 8.658।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.658."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.658।"]}}, "chemistry-hydrocarbons_Q215": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.6.", "hi": "log₁₀K = 56.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.6।"]}}, "chemistry-hydrocarbons_Q216": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.175 M.", "hi": "M_mix = 1.175 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.175 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.175 M।"]}}, "chemistry-hydrocarbons_Q217": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.12।"]}}, "chemistry-hydrocarbons_Q218": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.099.", "hi": "ΔS/R = 3.099।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.099."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.099।"]}}, "chemistry-hydrocarbons_Q219": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.2.", "hi": "log₁₀K = 50.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.2।"]}}, "chemistry-hydrocarbons_Q220": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.42 = 1.84.", "hi": "i = 1 + (3−1)×0.42 = 1.84।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.84."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-hydrocarbons_Q221": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.149 M.", "hi": "M_mix = 2.149 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.149 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.149 M।"]}}, "chemistry-hydrocarbons_Q222": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-hydrocarbons_Q223": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 10.597.", "hi": "ΔS/R = 10.597।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.597."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.597।"]}}, "chemistry-hydrocarbons_Q224": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.83 = 2.66.", "hi": "i = 1 + (3−1)×0.83 = 2.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.66।"]}}, "chemistry-hydrocarbons_Q225": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.894 M.", "hi": "M_mix = 0.894 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.894 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.894 M।"]}}, "chemistry-hydrocarbons_Q226": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.43।"]}}, "chemistry-hydrocarbons_Q227": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.425.", "hi": "ΔS/R = 12.425।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.425."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.425।"]}}, "chemistry-hydrocarbons_Q228": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.85 = 2.7.", "hi": "i = 1 + (3−1)×0.85 = 2.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.7।"]}}, "chemistry-hydrocarbons_Q229": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.925 M.", "hi": "M_mix = 1.925 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.925 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.925 M।"]}}, "chemistry-hydrocarbons_Q230": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrocarbons_Q231": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.3।"]}}, "chemistry-hydrocarbons_Q232": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.698.", "hi": "ΔS/R = 13.698।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.698."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.698।"]}}, "chemistry-hydrocarbons_Q233": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.2.", "hi": "log₁₀K = 20.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.2।"]}}, "chemistry-hydrocarbons_Q234": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.41 = 1.41.", "hi": "i = 1 + (2−1)×0.41 = 1.41।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.41."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.41।"]}}, "chemistry-hydrocarbons_Q235": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.614 M.", "hi": "M_mix = 0.614 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.614 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.614 M।"]}}, "chemistry-hydrocarbons_Q236": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.41।"]}}, "chemistry-hydrocarbons_Q237": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.352.", "hi": "ΔS/R = 7.352।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.352."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.352।"]}}, "chemistry-hydrocarbons_Q238": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.8.", "hi": "log₁₀K = 47.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.8।"]}}, "chemistry-hydrocarbons_Q239": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.79 = 2.58.", "hi": "i = 1 + (3−1)×0.79 = 2.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.58।"]}}, "chemistry-hydrocarbons_Q240": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.862 M.", "hi": "M_mix = 1.862 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.862 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.862 M।"]}}, "chemistry-hydrocarbons_Q241": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.95।"]}}, "chemistry-hydrocarbons_Q242": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.492.", "hi": "ΔS/R = 5.492।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.492."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.492।"]}}, "chemistry-hydrocarbons_Q243": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 39.0.", "hi": "log₁₀K = 39.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 39.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 39.0।"]}}, "chemistry-hydrocarbons_Q244": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.36 = 2.08.", "hi": "i = 1 + (4−1)×0.36 = 2.08।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.08."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-hydrocarbons_Q245": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.854 M.", "hi": "M_mix = 0.854 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.854 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.854 M।"]}}, "chemistry-hydrocarbons_Q246": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-hydrocarbons_Q247": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.72.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.72।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.72."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.72।"]}}, "chemistry-hydrocarbons_Q248": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.77.", "hi": "ΔS/R = 2.77।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.77."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.77।"]}}, "chemistry-hydrocarbons_Q249": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 37.6.", "hi": "log₁₀K = 37.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 37.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 37.6।"]}}, "chemistry-hydrocarbons_Q250": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.55 = 2.65.", "hi": "i = 1 + (4−1)×0.55 = 2.65।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.65."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.65।"]}}, "chemistry-hydrocarbons_Q251": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.639 M.", "hi": "M_mix = 1.639 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.639 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.639 M।"]}}, "chemistry-hydrocarbons_Q252": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.05।"]}}, "chemistry-hydrocarbons_Q253": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 7.618.", "hi": "ΔS/R = 7.618।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.618."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.618।"]}}, "chemistry-hydrocarbons_Q254": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.2.", "hi": "log₁₀K = 19.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.2।"]}}, "chemistry-hydrocarbons_Q255": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.18 = 1.18.", "hi": "i = 1 + (2−1)×0.18 = 1.18।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.18."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.18।"]}}, "chemistry-hydrocarbons_Q256": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.434 M.", "hi": "M_mix = 1.434 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.434 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.434 M।"]}}, "chemistry-hydrocarbons_Q257": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.41।"]}}, "chemistry-hydrocarbons_Q258": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.042.", "hi": "ΔS/R = 6.042।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.042."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.042।"]}}, "chemistry-hydrocarbons_Q259": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.9.", "hi": "log₁₀K = 22.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.9।"]}}, "chemistry-hydrocarbons_Q260": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.51 = 2.53.", "hi": "i = 1 + (4−1)×0.51 = 2.53।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.53."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.53।"]}}, "chemistry-hydrocarbons_Q261": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.525 M.", "hi": "M_mix = 0.525 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.525 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.525 M।"]}}, "chemistry-hydrocarbons_Q262": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrocarbons_Q263": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.56.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.56।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.56."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.56।"]}}, "chemistry-hydrocarbons_Q264": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 15.725.", "hi": "ΔS/R = 15.725।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.725."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.725।"]}}, "chemistry-hydrocarbons_Q265": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.9.", "hi": "log₁₀K = 52.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.9।"]}}, "chemistry-hydrocarbons_Q266": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.61 = 2.83.", "hi": "i = 1 + (4−1)×0.61 = 2.83।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.83."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.83।"]}}, "chemistry-hydrocarbons_Q267": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.42 M.", "hi": "M_mix = 0.42 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.42 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.42 M।"]}}, "chemistry-hydrocarbons_Q268": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.29।"]}}, "chemistry-hydrocarbons_Q269": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 4.273.", "hi": "ΔS/R = 4.273।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.273."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.273।"]}}, "chemistry-hydrocarbons_Q270": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-hydrocarbons_Q271": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.45 M.", "hi": "M_mix = 1.45 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.45 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.45 M।"]}}, "chemistry-hydrocarbons_Q272": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrocarbons_Q273": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.88।"]}}, "chemistry-hydrocarbons_Q274": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.53.", "hi": "ΔS/R = 10.53।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.53."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.53।"]}}, "chemistry-hydrocarbons_Q275": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 74.2.", "hi": "log₁₀K = 74.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 74.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 74.2।"]}}, "chemistry-hydrocarbons_Q276": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.514 M.", "hi": "M_mix = 1.514 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.514 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.514 M।"]}}, "chemistry-hydrocarbons_Q277": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.07।"]}}, "chemistry-hydrocarbons_Q278": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.771.", "hi": "ΔS/R = 2.771।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.771."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.771।"]}}, "chemistry-hydrocarbons_Q279": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.0.", "hi": "log₁₀K = 60.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.0।"]}}, "chemistry-hydrocarbons_Q280": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.44 = 1.44.", "hi": "i = 1 + (2−1)×0.44 = 1.44।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.44."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.44।"]}}, "chemistry-hydrocarbons_Q281": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.676 M.", "hi": "M_mix = 0.676 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.676 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.676 M।"]}}, "chemistry-hydrocarbons_Q282": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-hydrocarbons_Q283": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.2।"]}}, "chemistry-hydrocarbons_Q284": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.126.", "hi": "ΔS/R = 6.126।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.126."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.126।"]}}, "chemistry-hydrocarbons_Q285": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.1.", "hi": "log₁₀K = 38.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.1।"]}}, "chemistry-hydrocarbons_Q286": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.47 = 1.94.", "hi": "i = 1 + (3−1)×0.47 = 1.94।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.94."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.94।"]}}, "chemistry-hydrocarbons_Q287": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.946 M.", "hi": "M_mix = 1.946 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.946 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.946 M।"]}}, "chemistry-hydrocarbons_Q288": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.91।"]}}, "chemistry-hydrocarbons_Q289": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 4.699.", "hi": "ΔS/R = 4.699।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.699."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.699।"]}}, "chemistry-hydrocarbons_Q290": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.1.", "hi": "log₁₀K = 6.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.1।"]}}, "chemistry-hydrocarbons_Q291": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.94 = 3.82.", "hi": "i = 1 + (4−1)×0.94 = 3.82।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.82."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.82।"]}}, "chemistry-hydrocarbons_Q292": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.39 M.", "hi": "M_mix = 1.39 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.39 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.39 M।"]}}, "chemistry-hydrocarbons_Q293": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.64.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.64।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.64."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.64।"]}}, "chemistry-hydrocarbons_Q294": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 5.533.", "hi": "ΔS/R = 5.533।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.533."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.533।"]}}, "chemistry-hydrocarbons_Q295": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.6.", "hi": "log₁₀K = 23.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.6।"]}}, "chemistry-hydrocarbons_Q296": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.77 = 3.31.", "hi": "i = 1 + (4−1)×0.77 = 3.31।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.31."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.31।"]}}, "chemistry-hydrocarbons_Q297": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.771 M.", "hi": "M_mix = 1.771 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.771 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.771 M।"]}}, "chemistry-hydrocarbons_Q298": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.56.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.56।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.56."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.56।"]}}, "chemistry-hydrocarbons_Q299": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.668.", "hi": "ΔS/R = 7.668।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.668."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.668।"]}}, "chemistry-hydrocarbons_Q300": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.3.", "hi": "log₁₀K = 18.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.3।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-hydrocarbons"] = {
+  "questions": [
+    {
+      "id": "chemistry-hydrocarbons_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Reductive ozonolysis (O₃ followed by Zn/H₂O) of 2-methylbut-2-ene yields which carbonyl products?",
+        "hi": "2-methylbut-2-ene के अपचायक ओज़ोनीअपघटन (O₃, फिर Zn/H₂O) से कौन-से कार्बोनिल उत्पाद प्राप्त होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Butan-2-one + Methanal",
+          "hi": "Butan-2-एक + Methanal"
+        },
+        {
+          "en": "Propanal + Ethanal",
+          "hi": "Propanal + Ethanal"
+        },
+        {
+          "en": "Propanone + Ethanal",
+          "hi": "Propanone + Ethanal"
+        },
+        {
+          "en": "2 × Ethanal",
+          "hi": "2 × Ethanal"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange HC≡CH, CH₂=CH₂, CH₃–CH₃ in decreasing order of C–H acidity.",
+        "hi": "HC≡CH, CH₂=CH₂, CH₃–CH₃ को C–H अम्लीयता के घटते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "CH₂=CH₂ > HC≡CH > CH₃–CH₃",
+          "hi": "CH₂=CH₂ > HC≡CH > CH₃–CH₃"
+        },
+        {
+          "en": "CH₃–CH₃ > CH₂=CH₂ > HC≡CH",
+          "hi": "CH₃–CH₃ > CH₂=CH₂ > HC≡CH"
+        },
+        {
+          "en": "HC≡CH > CH₃–CH₃ > CH₂=CH₂",
+          "hi": "HC≡CH > CH₃–CH₃ > CH₂=CH₂"
+        },
+        {
+          "en": "HC≡CH > CH₂=CH₂ > CH₃–CH₃",
+          "hi": "HC≡CH > CH₂=CH₂ > CH₃–CH₃"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q003",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Markovnikov Addition",
+      "question": {
+        "en": "When HBr adds to propene (CH₃–CH=CH₂) in the absence of peroxides, what is the major product?",
+        "hi": "परॉक्साइड की अनुपस्थिति में प्रोपीन (CH₃–CH=CH₂) पर HBr के योग से मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "1-Bromopropane",
+          "hi": "1-ब्रोमोप्रोपेन"
+        },
+        {
+          "en": "1,2-Dibromopropane",
+          "hi": "1,2-डाइब्रोमोप्रोपेन"
+        },
+        {
+          "en": "2-Bromopropane",
+          "hi": "2-ब्रोमोप्रोपेन"
+        },
+        {
+          "en": "Propane",
+          "hi": "प्रोपेन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange But-1-yne, But-2-yne, Ethyne in decreasing order of C–H acidity.",
+        "hi": "But-1-yne, But-2-yne, Ethyne को C–H अम्लीयता के घटते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Ethyne > But-1-yne > But-2-yne",
+          "hi": "Ethyne > But-1-yne > But-2-yne"
+        },
+        {
+          "en": "But-2-yne > But-1-yne > Ethyne",
+          "hi": "But-2-yne > But-1-yne > Ethyne"
+        },
+        {
+          "en": "But-1-yne > Ethyne > But-2-yne",
+          "hi": "But-1-yne > Ethyne > But-2-yne"
+        },
+        {
+          "en": "Ethyne > But-2-yne > But-1-yne",
+          "hi": "Ethyne > But-2-yne > But-1-yne"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q005",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Kharasch Peroxide Effect",
+      "question": {
+        "en": "Why does anti-Markovnikov addition in the presence of organic peroxides occur cleanly with HBr but NOT with HCl or HI?",
+        "hi": "कार्बनिक परॉक्साइड की उपस्थिति में प्रति-मार्कोनिकॉफ योग केवल HBr के साथ सुगमता से क्यों होता है, HCl या HI के साथ नहीं?"
+      },
+      "options": [
+        {
+          "en": "Only for HBr are both radical propagation steps exothermic",
+          "hi": "केवल HBr के लिए दोनों मुक्त-मूलक संचरण पद ऊष्माक्षेपी होते हैं"
+        },
+        {
+          "en": "HCl and HI are insoluble in alkenes",
+          "hi": "HCl और HI ऐल्कीन में अघुलनशील हैं"
+        },
+        {
+          "en": "Peroxides oxidize HBr to ionic Br⁺",
+          "hi": "परॉक्साइड HBr को आयनिक Br⁺ में बदलता है"
+        },
+        {
+          "en": "HI has a stronger bond than HCl",
+          "hi": "HI का बंध HCl से अधिक प्रबल है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q006",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Lindlar Catalyst Stereochemistry",
+      "question": {
+        "en": "Reduction of an internal alkyne (R–C≡C–R') with H₂ over Lindlar's catalyst (Pd/CaCO₃ poisoned with quinoline) yields which alkene?",
+        "hi": "लिंडलर उत्प्रेरक (क्विनोलिन से विषित Pd/CaCO₃) पर H₂ द्वारा आंतरिक ऐल्काइन (R–C≡C–R') के अपचयन से कौन सा ऐल्कीन प्राप्त होता है?"
+      },
+      "options": [
+        {
+          "en": "trans-Alkene (anti-addition)",
+          "hi": "ट्रांस-ऐल्कीन (ऐंटी-योग)"
+        },
+        {
+          "en": "cis-Alkene (syn-addition)",
+          "hi": "सिस-ऐल्कीन (सिन-योग)"
+        },
+        {
+          "en": "Fully saturated alkane",
+          "hi": "पूर्ण संतृप्त ऐल्केन"
+        },
+        {
+          "en": "Geminal dihalide",
+          "hi": "जेमिनल डाइहैलाइड"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q007",
+      "difficulty": "Medium",
+      "topic": "Aromatic Hydrocarbons",
+      "subtopic": "Friedel-Crafts Failure on Nitrobenzene",
+      "question": {
+        "en": "Why does nitrobenzene fail to undergo Friedel–Crafts alkylation or acylation?",
+        "hi": "नाइट्रोबेंजीन फ्रीडेल–क्राफ्ट्स ऐल्किलीकरण या ऐसीलीकरण अभिक्रिया क्यों नहीं देता?"
+      },
+      "options": [
+        {
+          "en": "Nitrobenzene is too volatile at room temperature",
+          "hi": "नाइट्रोबेंजीन कमरे के ताप पर अत्यधिक वाष्पशील है"
+        },
+        {
+          "en": "The –NO₂ group acts as an ortho-para activator",
+          "hi": "–NO₂ समूह ऑर्थो-पैरा सक्रियक है"
+        },
+        {
+          "en": "AlCl₃ reduces –NO₂ to –NH₂",
+          "hi": "AlCl₃, –NO₂ को –NH₂ में अपचयित कर देता है"
+        },
+        {
+          "en": "The strongly deactivating –NO₂ group coordinates with AlCl₃ and destabilizes the arenium ion",
+          "hi": "प्रबल निष्क्रियक –NO₂ समूह AlCl₃ से उपसहसंयोजन कर लेता है और ऐरीनियम आयन को अस्थायी बनाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q008",
+      "difficulty": "Hard",
+      "topic": "Alkynes",
+      "subtopic": "Terminal Alkyne Acidity",
+      "question": {
+        "en": "Why does 1-butyne react with ammoniacal AgNO₃ (Tollens' reagent) to form a white precipitate while 2-butyne does not?",
+        "hi": "1-ब्यूटाइन अमोनियामय AgNO₃ (टॉलेन अभिकर्मक) के साथ सफेद अवक्षेप देता है जबकि 2-ब्यूटाइन नहीं देता, क्यों?"
+      },
+      "options": [
+        {
+          "en": "2-Butyne is a stronger Brønsted acid than 1-butyne",
+          "hi": "2-ब्यूटाइन, 1-ब्यूटाइन से प्रबल ब्रॉन्स्टेड अम्ल है"
+        },
+        {
+          "en": "1-Butyne undergoes ozonolysis with AgNO₃",
+          "hi": "1-ब्यूटाइन AgNO₃ से ओज़ोनी-अपघटन करता है"
+        },
+        {
+          "en": "1-Butyne has an acidic sp-hybridized C–H proton that forms insoluble silver acetylide",
+          "hi": "1-ब्यूटाइन में अम्लीय sp-संकरित C–H प्रोटॉन होता है जो अविलेय सिल्वर ऐसीटिलाइड बनाता है"
+        },
+        {
+          "en": "2-Butyne has sp² carbons only",
+          "hi": "2-ब्यूटाइन में केवल sp² कार्बन होते हैं"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q009",
+      "difficulty": "Pro Max",
+      "topic": "Alkenes",
+      "subtopic": "Ozonolysis Structure Deduction",
+      "question": {
+        "en": "Reductive ozonolysis (O₃ followed by Zn/H₂O) of an alkene yields equimolar acetone ((CH₃)₂C=O) and ethanal (CH₃CHO). Identify the alkene.",
+        "hi": "एक ऐल्कीन के अपचयी ओज़ोनी-अपघटन (O₃ तत्पश्चात Zn/H₂O) से सममोलर ऐसीटोन और एथेनैल प्राप्त होते हैं। ऐल्कीन की पहचान कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2-Methylbut-1-ene",
+          "hi": "2-मेथिलब्यूट-1-ईन"
+        },
+        {
+          "en": "2-Methylbut-2-ene",
+          "hi": "2-मेथिलब्यूट-2-ईन"
+        },
+        {
+          "en": "Pent-2-ene",
+          "hi": "पेंट-2-ईन"
+        },
+        {
+          "en": "2,3-Dimethylbut-2-ene",
+          "hi": "2,3-डाइमेथिलब्यूट-2-ईन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q010",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_2H_6 in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 2 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q011",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) during a qualitative reagent assay yields a symmetrical alkane with how many carbons?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q012",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 3 carbon(s)) in an anhydrous reaction flask liberates how many moles of CO₂ at the anode?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q013",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds under controlled reflux conditions consumes how many moles of H₂?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 5 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q014",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K within an inert argon atmosphere at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q015",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 during a preparative chromatography run?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 203 kJ/mol in a standard volumetric titration, compute benzene's resonance energy.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 kJ/mol",
+          "hi": "162 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        },
+        {
+          "en": "88 kJ/mol",
+          "hi": "88 kJ/mol"
+        },
+        {
+          "en": "127 kJ/mol",
+          "hi": "127 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q017",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium at 298 K and 1 bar pressure evolves how many moles of H₂ gas?",
+        "hi": "298 K और 1 बार दाब पर 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q018",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_3H_8 in a polar aprotic solvent medium?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 2 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q019",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 1 carbon(s)) in an aqueous buffered solution liberates how many moles of CO₂ at the anode?",
+        "hi": "एक जलीय बफर विलयन में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q020",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds over a freshly activated catalyst consumes how many moles of H₂?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 3 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q021",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K in a sealed borosilicate ampoule at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q022",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 during a mechanism elucidation study?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q023",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 203 kJ/mol in a dilute alcoholic medium, compute benzene's resonance energy.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "154 kJ/mol",
+          "hi": "154 kJ/mol"
+        },
+        {
+          "en": "174 kJ/mol",
+          "hi": "174 kJ/mol"
+        },
+        {
+          "en": "84 kJ/mol",
+          "hi": "84 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q024",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium under low-temperature ice-bath cooling evolves how many moles of H₂ gas?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q025",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_4H_10 in a quantitative elemental analysis?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 2 मोल ऐल्केन C_4H_10 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q026",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 7 carbon(s) with Na in dry ether (Wurtz reaction) for an inorganic periodicity benchmark yields a symmetrical alkane with how many carbons?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 7 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q027",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 4 carbon(s)) during a functional group transformation liberates how many moles of CO₂ at the anode?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q028",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in a fractional distillation column consumes how many moles of H₂?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 6 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q029",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K within a dry ether suspension at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q030",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 in a stoichiometric oxidation test?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q031",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 203 kJ/mol during a stereochemical inversion check, compute benzene's resonance energy.",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "186 kJ/mol",
+          "hi": "186 kJ/mol"
+        },
+        {
+          "en": "80 kJ/mol",
+          "hi": "80 kJ/mol"
+        },
+        {
+          "en": "166 kJ/mol",
+          "hi": "166 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q032",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium for a JEE Advanced organic drill evolves how many moles of H₂ gas?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q033",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_5H_12 in a benchtop acid-base extraction?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 2 मोल ऐल्केन C_5H_12 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q034",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) under photochemical UV irradiation yields a symmetrical alkane with how many carbons?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q035",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 2 carbon(s)) in a standard NCERT reaction scheme liberates how many moles of CO₂ at the anode?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q036",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds during a kinetic rate-law verification consumes how many moles of H₂?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 4 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q037",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K inside a thermostated reaction bath at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q038",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in a crystalline solid purification?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q039",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 203 kJ/mol during a gas-phase ionization study, compute benzene's resonance energy.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 kJ/mol",
+          "hi": "162 kJ/mol"
+        },
+        {
+          "en": "88 kJ/mol",
+          "hi": "88 kJ/mol"
+        },
+        {
+          "en": "127 kJ/mol",
+          "hi": "127 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q040",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in an electrophilic substitution trial evolves how many moles of H₂ gas?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q041",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_6H_14 under mild Lewis-acid catalysis?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 2 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "38 mol",
+          "hi": "38 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q042",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 5 carbon(s)) in a calibrated polarimeter tube liberates how many moles of CO₂ at the anode?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q043",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds across a two-phase organic-aqueous mixture consumes how many moles of H₂?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 2 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q044",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K during an aldol condensation check at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q045",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 in a Grignard reagent preparation?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q046",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 203 kJ/mol under controlled catalytic hydrogenation, compute benzene's resonance energy.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "174 kJ/mol",
+          "hi": "174 kJ/mol"
+        },
+        {
+          "en": "154 kJ/mol",
+          "hi": "154 kJ/mol"
+        },
+        {
+          "en": "84 kJ/mol",
+          "hi": "84 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q047",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium for a competitive chemistry evaluation evolves how many moles of H₂ gas?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q048",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_7H_16 in an analytical purity determination?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 2 मोल ऐल्केन C_7H_16 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "44 mol",
+          "hi": "44 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q049",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 3 carbon(s)) within a moisture-free drying tube liberates how many moles of CO₂ at the anode?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q050",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds in a standard carbonyl derivatization consumes how many moles of H₂?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 5 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q051",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K during a phenolic acidity comparison at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q052",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 in a peroxide-free hydrocarbon sample?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q053",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 203 kJ/mol under mild alkaline hydrolysis, compute benzene's resonance energy.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "186 kJ/mol",
+          "hi": "186 kJ/mol"
+        },
+        {
+          "en": "80 kJ/mol",
+          "hi": "80 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        },
+        {
+          "en": "166 kJ/mol",
+          "hi": "166 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q054",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium in an organic synthesis lab evolves how many moles of H₂ gas?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q055",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_8H_18 during a qualitative reagent assay?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 3 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "77/2 mol",
+          "hi": "77/2 mol"
+        },
+        {
+          "en": "75 mol",
+          "hi": "75 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "75/2 mol",
+          "hi": "75/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q056",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 1 carbon(s)) under controlled reflux conditions liberates how many moles of CO₂ at the anode?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q057",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds within an inert argon atmosphere consumes how many moles of H₂?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 3 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q058",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K during a preparative chromatography run at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q059",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in a standard volumetric titration?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 206 kJ/mol at 298 K and 1 bar pressure, compute benzene's resonance energy.",
+        "hi": "298 K और 1 बार दाब पर यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        },
+        {
+          "en": "159 kJ/mol",
+          "hi": "159 kJ/mol"
+        },
+        {
+          "en": "91 kJ/mol",
+          "hi": "91 kJ/mol"
+        },
+        {
+          "en": "124 kJ/mol",
+          "hi": "124 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q061",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in a polar aprotic solvent medium evolves how many moles of H₂ gas?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q062",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_2H_6 during a spectroscopic structure check?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 3 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q063",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) in an aqueous buffered solution yields a symmetrical alkane with how many carbons?",
+        "hi": "एक जलीय बफर विलयन में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q064",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 4 carbon(s)) over a freshly activated catalyst liberates how many moles of CO₂ at the anode?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q065",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in a sealed borosilicate ampoule consumes how many moles of H₂?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 6 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "36 mol",
+          "hi": "36 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q066",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K during a mechanism elucidation study at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q067",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 206 kJ/mol under low-temperature ice-bath cooling, compute benzene's resonance energy.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "171 kJ/mol",
+          "hi": "171 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        },
+        {
+          "en": "87 kJ/mol",
+          "hi": "87 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q069",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in a quantitative elemental analysis evolves how many moles of H₂ gas?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q070",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_3H_8 for an inorganic periodicity benchmark?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 3 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q071",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 2 carbon(s)) in a fractional distillation column liberates how many moles of CO₂ at the anode?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q072",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds within a dry ether suspension consumes how many moles of H₂?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 4 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q073",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K in a stoichiometric oxidation test at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q074",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 during a stereochemical inversion check?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q075",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 206 kJ/mol for a JEE Advanced organic drill, compute benzene's resonance energy.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "183 kJ/mol",
+          "hi": "183 kJ/mol"
+        },
+        {
+          "en": "83 kJ/mol",
+          "hi": "83 kJ/mol"
+        },
+        {
+          "en": "148 kJ/mol",
+          "hi": "148 kJ/mol"
+        },
+        {
+          "en": "163 kJ/mol",
+          "hi": "163 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Propyne (CH₃–C≡CH) is treated with dilute H₂SO₄ in the presence of Hg²⁺ (HgSO₄) at 333 K. What is the major isolated product?",
+        "hi": "Propyne (CH₃–C≡CH) की Hg²⁺ (HgSO₄) की उपस्थिति में तनु H₂SO₄ से 333 K पर अभिक्रिया कराने पर मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "Ethanoic acid",
+          "hi": "एथेनोइक अम्ल"
+        },
+        {
+          "en": "Propanal (CH₃CH₂CHO)",
+          "hi": "Propanal (CH₃CH₂CHO)"
+        },
+        {
+          "en": "Prop-2-en-1-ol",
+          "hi": "Prop-2-en-1-ol"
+        },
+        {
+          "en": "Propanone (CH₃COCH₃)",
+          "hi": "Propanone (CH₃COCH₃)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Arrange the following aromatic compounds in decreasing order of reactivity toward electrophilic nitration: Anisole, Toluene, Benzene, Chlorobenzene, Nitrobenzene.",
+        "hi": "निम्नलिखित ऐरोमैटिक यौगिकों को इलेक्ट्रॉनरागी नाइट्रीकरण के प्रति क्रियाशीलता के घटते क्रम में व्यवस्थित कीजिए: Anisole, Toluene, Benzene, Chlorobenzene, Nitrobenzene।"
+      },
+      "options": [
+        {
+          "en": "Anisole > Toluene > Benzene > Chlorobenzene > Nitrobenzene",
+          "hi": "Anisole > Toluene > Benzene > Chlorobenzene > Nitrobenzene"
+        },
+        {
+          "en": "Nitrobenzene > Chlorobenzene > Benzene > Toluene > Anisole",
+          "hi": "Nitrobenzene > Chlorobenzene > Benzene > Toluene > Anisole"
+        },
+        {
+          "en": "Toluene > Anisole > Benzene > Chlorobenzene > Nitrobenzene",
+          "hi": "Toluene > Anisole > Benzene > Chlorobenzene > Nitrobenzene"
+        },
+        {
+          "en": "Anisole > Chlorobenzene > Toluene > Benzene > Nitrobenzene",
+          "hi": "Anisole > Chlorobenzene > Toluene > Benzene > Nitrobenzene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q078",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium in a benchtop acid-base extraction evolves how many moles of H₂ gas?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q079",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Arrange the following aromatic compounds in decreasing order of reactivity toward electrophilic nitration: Phenol, Anisole, Toluene, Benzene, Benzoic acid.",
+        "hi": "निम्नलिखित ऐरोमैटिक यौगिकों को इलेक्ट्रॉनरागी नाइट्रीकरण के प्रति क्रियाशीलता के घटते क्रम में व्यवस्थित कीजिए: Phenol, Anisole, Toluene, Benzene, Benzoic acid।"
+      },
+      "options": [
+        {
+          "en": "Phenol > Toluene > Anisole > Benzene > Benzoic acid",
+          "hi": "फ़ीनॉल > टॉलूईन > ऐनिसोल > बेंज़ी़न > बेंज़ोइक अम्ल"
+        },
+        {
+          "en": "Phenol > Anisole > Toluene > Benzene > Benzoic acid",
+          "hi": "फ़ीनॉल > ऐनिसोल > टॉलूईन > बेंज़ी़न > बेंज़ोइक अम्ल"
+        },
+        {
+          "en": "Benzoic acid > Benzene > Toluene > Anisole > Phenol",
+          "hi": "बेंज़ोइक अम्ल > बेंज़ी़न > टॉलूईन > ऐनिसोल > फ़ीनॉल"
+        },
+        {
+          "en": "Anisole > Phenol > Toluene > Benzene > Benzoic acid",
+          "hi": "ऐनिसोल > फ़ीनॉल > टॉलूईन > बेंज़ी़न > बेंज़ोइक अम्ल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q080",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_4H_10 under photochemical UV irradiation?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 3 मोल ऐल्केन C_4H_10 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "41/2 mol",
+          "hi": "41/2 mol"
+        },
+        {
+          "en": "39 mol",
+          "hi": "39 mol"
+        },
+        {
+          "en": "39/2 mol",
+          "hi": "39/2 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q081",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) in a standard NCERT reaction scheme yields a symmetrical alkane with how many carbons?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q082",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 5 carbon(s)) during a kinetic rate-law verification liberates how many moles of CO₂ at the anode?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q083",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds inside a thermostated reaction bath consumes how many moles of H₂?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 2 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q084",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K in a crystalline solid purification at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q085",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 206 kJ/mol in an electrophilic substitution trial, compute benzene's resonance energy.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "159 kJ/mol",
+          "hi": "159 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        },
+        {
+          "en": "91 kJ/mol",
+          "hi": "91 kJ/mol"
+        },
+        {
+          "en": "124 kJ/mol",
+          "hi": "124 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q086",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium under mild Lewis-acid catalysis evolves how many moles of H₂ gas?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q087",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_5H_12 during a nucleophilic displacement run?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 3 मोल ऐल्केन C_5H_12 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q088",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) in a calibrated polarimeter tube yields a symmetrical alkane with how many carbons?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q089",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 3 carbon(s)) across a two-phase organic-aqueous mixture liberates how many moles of CO₂ at the anode?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q090",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds during an aldol condensation check consumes how many moles of H₂?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 5 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q091",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K in a Grignard reagent preparation at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q092",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 under controlled catalytic hydrogenation?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q093",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 206 kJ/mol for a competitive chemistry evaluation, compute benzene's resonance energy.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "171 kJ/mol",
+          "hi": "171 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        },
+        {
+          "en": "87 kJ/mol",
+          "hi": "87 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q094",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in an analytical purity determination evolves how many moles of H₂ gas?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q095",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_6H_14 during a halogenation selectivity test?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 3 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "59/2 mol",
+          "hi": "59/2 mol"
+        },
+        {
+          "en": "57 mol",
+          "hi": "57 mol"
+        },
+        {
+          "en": "57/2 mol",
+          "hi": "57/2 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q096",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 1 carbon(s)) in a standard carbonyl derivatization liberates how many moles of CO₂ at the anode?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q097",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds during a phenolic acidity comparison consumes how many moles of H₂?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 3 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q098",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K in a peroxide-free hydrocarbon sample at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q099",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 under mild alkaline hydrolysis?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q100",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 209 kJ/mol in an organic synthesis lab, compute benzene's resonance energy.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 kJ/mol",
+          "hi": "180 kJ/mol"
+        },
+        {
+          "en": "160 kJ/mol",
+          "hi": "160 kJ/mol"
+        },
+        {
+          "en": "86 kJ/mol",
+          "hi": "86 kJ/mol"
+        },
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q101",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium during a qualitative reagent assay evolves how many moles of H₂ gas?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q102",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_7H_16 in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 1 मोल ऐल्केन C_7H_16 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q103",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 4 carbon(s)) within an inert argon atmosphere liberates how many moles of CO₂ at the anode?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q104",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds during a preparative chromatography run consumes how many moles of H₂?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 6 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q105",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K in a standard volumetric titration at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q106",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 209 kJ/mol in a polar aprotic solvent medium, compute benzene's resonance energy.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 kJ/mol",
+          "hi": "156 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        },
+        {
+          "en": "94 kJ/mol",
+          "hi": "94 kJ/mol"
+        },
+        {
+          "en": "121 kJ/mol",
+          "hi": "121 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q108",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium during a spectroscopic structure check evolves how many moles of H₂ gas?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q109",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_8H_18 in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में 1 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "25/2 mol",
+          "hi": "25/2 mol"
+        },
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q110",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) over a freshly activated catalyst yields a symmetrical alkane with how many carbons?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q111",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 2 carbon(s)) in a sealed borosilicate ampoule liberates how many moles of CO₂ at the anode?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q112",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds during a mechanism elucidation study consumes how many moles of H₂?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 4 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q113",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K in a dilute alcoholic medium at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q114",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q115",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 209 kJ/mol in a quantitative elemental analysis, compute benzene's resonance energy.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "148 kJ/mol",
+          "hi": "148 kJ/mol"
+        },
+        {
+          "en": "168 kJ/mol",
+          "hi": "168 kJ/mol"
+        },
+        {
+          "en": "90 kJ/mol",
+          "hi": "90 kJ/mol"
+        },
+        {
+          "en": "133 kJ/mol",
+          "hi": "133 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q116",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium for an inorganic periodicity benchmark evolves how many moles of H₂ gas?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q117",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_2H_6 during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 1 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q118",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 7 carbon(s) with Na in dry ether (Wurtz reaction) in a fractional distillation column yields a symmetrical alkane with how many carbons?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 7 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q119",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 5 carbon(s)) within a dry ether suspension liberates how many moles of CO₂ at the anode?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q120",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds in a stoichiometric oxidation test consumes how many moles of H₂?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 2 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q121",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 for a JEE Advanced organic drill?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q122",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 209 kJ/mol in a benchtop acid-base extraction, compute benzene's resonance energy.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 kJ/mol",
+          "hi": "180 kJ/mol"
+        },
+        {
+          "en": "86 kJ/mol",
+          "hi": "86 kJ/mol"
+        },
+        {
+          "en": "160 kJ/mol",
+          "hi": "160 kJ/mol"
+        },
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q123",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium under photochemical UV irradiation evolves how many moles of H₂ gas?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q124",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_3H_8 in a standard NCERT reaction scheme?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 1 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q125",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) during a kinetic rate-law verification yields a symmetrical alkane with how many carbons?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q126",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 3 carbon(s)) inside a thermostated reaction bath liberates how many moles of CO₂ at the anode?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q127",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds in a crystalline solid purification consumes how many moles of H₂?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 5 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q128",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in an electrophilic substitution trial?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 209 kJ/mol under mild Lewis-acid catalysis, compute benzene's resonance energy.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 kJ/mol",
+          "hi": "156 kJ/mol"
+        },
+        {
+          "en": "94 kJ/mol",
+          "hi": "94 kJ/mol"
+        },
+        {
+          "en": "121 kJ/mol",
+          "hi": "121 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q130",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium during a nucleophilic displacement run evolves how many moles of H₂ gas?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q131",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_4H_10 in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 1 मोल ऐल्केन C_4H_10 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "15/2 mol",
+          "hi": "15/2 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "13/2 mol",
+          "hi": "13/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q132",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) across a two-phase organic-aqueous mixture yields a symmetrical alkane with how many carbons?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q133",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 1 carbon(s)) during an aldol condensation check liberates how many moles of CO₂ at the anode?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q134",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds in a Grignard reagent preparation consumes how many moles of H₂?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 3 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q135",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K under controlled catalytic hydrogenation at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q136",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 for a competitive chemistry evaluation?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q137",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 209 kJ/mol in an analytical purity determination, compute benzene's resonance energy.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168 kJ/mol",
+          "hi": "168 kJ/mol"
+        },
+        {
+          "en": "148 kJ/mol",
+          "hi": "148 kJ/mol"
+        },
+        {
+          "en": "90 kJ/mol",
+          "hi": "90 kJ/mol"
+        },
+        {
+          "en": "133 kJ/mol",
+          "hi": "133 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q138",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium during a halogenation selectivity test evolves how many moles of H₂ gas?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q139",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_5H_12 within a moisture-free drying tube?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 1 मोल ऐल्केन C_5H_12 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q140",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 4 carbon(s)) during a phenolic acidity comparison liberates how many moles of CO₂ at the anode?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q141",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in a peroxide-free hydrocarbon sample consumes how many moles of H₂?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 6 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q142",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K under mild alkaline hydrolysis at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q143",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 212 kJ/mol during a qualitative reagent assay, compute benzene's resonance energy.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "177 kJ/mol",
+          "hi": "177 kJ/mol"
+        },
+        {
+          "en": "157 kJ/mol",
+          "hi": "157 kJ/mol"
+        },
+        {
+          "en": "89 kJ/mol",
+          "hi": "89 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q145",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium in an anhydrous reaction flask evolves how many moles of H₂ gas?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q146",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_6H_14 under controlled reflux conditions?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 2 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "38 mol",
+          "hi": "38 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q147",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) within an inert argon atmosphere yields a symmetrical alkane with how many carbons?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q148",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 2 carbon(s)) during a preparative chromatography run liberates how many moles of CO₂ at the anode?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q149",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K at 298 K and 1 bar pressure at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "298 K और 1 बार दाब पर 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q150",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 212 kJ/mol during a spectroscopic structure check, compute benzene's resonance energy.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "153 kJ/mol",
+          "hi": "153 kJ/mol"
+        },
+        {
+          "en": "97 kJ/mol",
+          "hi": "97 kJ/mol"
+        },
+        {
+          "en": "133 kJ/mol",
+          "hi": "133 kJ/mol"
+        },
+        {
+          "en": "118 kJ/mol",
+          "hi": "118 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Reaction of 3-methylbut-1-ene with HBr (in absence of peroxides) yields which major product?",
+        "hi": "परॉक्साइड की अनुपस्थिति में 3-मेथिलब्यूट-1-ईन की HBr से अभिक्रिया का मुख्य उत्पाद क्या है?"
+      },
+      "options": [
+        {
+          "en": "1-bromo-3-methylbutane",
+          "hi": "1-bromo-3-methylbutane"
+        },
+        {
+          "en": "2-bromo-3-methylbutane",
+          "hi": "2-bromo-3-methylbutane"
+        },
+        {
+          "en": "2-bromo-2-methylbutane",
+          "hi": "2-bromo-2-methylbutane"
+        },
+        {
+          "en": "1-bromo-2-methylbutane",
+          "hi": "1-bromo-2-methylbutane"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Reduction of but-2-yne with H₂ / Pd-BaSO₄ (Lindlar's catalyst) selectively produces:",
+        "hi": "H₂ / Pd-BaSO₄ (Lindlar's catalyst) द्वारा ब्यूट-2-आइन का अपचयन चयनात्मक रूप से क्या बनाता है?"
+      },
+      "options": [
+        {
+          "en": "but-1-ene",
+          "hi": "but-1-ene"
+        },
+        {
+          "en": "cis-but-2-ene",
+          "hi": "cis-but-2-ene"
+        },
+        {
+          "en": "butane",
+          "hi": "butane"
+        },
+        {
+          "en": "trans-but-2-ene",
+          "hi": "trans-but-2-ene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Addition of HCl to 3,3-dimethylbut-1-ene gives which major product?",
+        "hi": "3,3-डाइमेथिलब्यूट-1-ईन में HCl के योग से मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "2-chloro-2,3-dimethylbutane",
+          "hi": "2-chloro-2,3-dimethylbutane"
+        },
+        {
+          "en": "3-chloro-2,2-dimethylbutane",
+          "hi": "3-chloro-2,2-dimethylbutane"
+        },
+        {
+          "en": "1-chloro-3,3-dimethylbutane",
+          "hi": "1-chloro-3,3-dimethylbutane"
+        },
+        {
+          "en": "2-chloro-3,3-dimethylbutane",
+          "hi": "2-chloro-3,3-dimethylbutane"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q154",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Reduction of but-2-yne with Na / liquid NH₃ (Birch reduction) selectively produces:",
+        "hi": "Na / liquid NH₃ (Birch reduction) द्वारा ब्यूट-2-आइन का अपचयन चयनात्मक रूप से क्या बनाता है?"
+      },
+      "options": [
+        {
+          "en": "butane",
+          "hi": "butane"
+        },
+        {
+          "en": "cis-but-2-ene",
+          "hi": "cis-but-2-ene"
+        },
+        {
+          "en": "but-1-ene",
+          "hi": "but-1-ene"
+        },
+        {
+          "en": "trans-but-2-ene",
+          "hi": "trans-but-2-ene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q155",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in an aqueous buffered solution evolves how many moles of H₂ gas?",
+        "hi": "एक जलीय बफर विलयन में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q156",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_7H_16 over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 2 मोल ऐल्केन C_7H_16 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "44 mol",
+          "hi": "44 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q157",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) in a sealed borosilicate ampoule yields a symmetrical alkane with how many carbons?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q158",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 5 carbon(s)) during a mechanism elucidation study liberates how many moles of CO₂ at the anode?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q159",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 1 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds in a dilute alcoholic medium consumes how many moles of H₂?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 2 C=C द्वि-बंध वाले 1 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q160",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K under low-temperature ice-bath cooling at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q161",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 in a quantitative elemental analysis?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 212 kJ/mol for an inorganic periodicity benchmark, compute benzene's resonance energy.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 kJ/mol",
+          "hi": "165 kJ/mol"
+        },
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        },
+        {
+          "en": "93 kJ/mol",
+          "hi": "93 kJ/mol"
+        },
+        {
+          "en": "130 kJ/mol",
+          "hi": "130 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q163",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium during a functional group transformation evolves how many moles of H₂ gas?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q164",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_8H_18 in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 2 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "50 mol",
+          "hi": "50 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q165",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 3 carbon(s)) in a stoichiometric oxidation test liberates how many moles of CO₂ at the anode?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q166",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K for a JEE Advanced organic drill at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q167",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 in a benchtop acid-base extraction?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q168",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 212 kJ/mol under photochemical UV irradiation, compute benzene's resonance energy.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "177 kJ/mol",
+          "hi": "177 kJ/mol"
+        },
+        {
+          "en": "89 kJ/mol",
+          "hi": "89 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        },
+        {
+          "en": "157 kJ/mol",
+          "hi": "157 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q169",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium in a standard NCERT reaction scheme evolves how many moles of H₂ gas?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q170",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_2H_6 during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 2 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q171",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) inside a thermostated reaction bath yields a symmetrical alkane with how many carbons?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q172",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 1 carbon(s)) in a crystalline solid purification liberates how many moles of CO₂ at the anode?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q173",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K in an electrophilic substitution trial at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 212 kJ/mol during a nucleophilic displacement run, compute benzene's resonance energy.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "153 kJ/mol",
+          "hi": "153 kJ/mol"
+        },
+        {
+          "en": "133 kJ/mol",
+          "hi": "133 kJ/mol"
+        },
+        {
+          "en": "97 kJ/mol",
+          "hi": "97 kJ/mol"
+        },
+        {
+          "en": "118 kJ/mol",
+          "hi": "118 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q175",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in a calibrated polarimeter tube evolves how many moles of H₂ gas?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q176",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_3H_8 across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 2 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q177",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 4 carbon(s)) in a Grignard reagent preparation liberates how many moles of CO₂ at the anode?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q178",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K for a competitive chemistry evaluation at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q179",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 in an analytical purity determination?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 212 kJ/mol during a halogenation selectivity test, compute benzene's resonance energy.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 212 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        },
+        {
+          "en": "165 kJ/mol",
+          "hi": "165 kJ/mol"
+        },
+        {
+          "en": "93 kJ/mol",
+          "hi": "93 kJ/mol"
+        },
+        {
+          "en": "130 kJ/mol",
+          "hi": "130 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q181",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium within a moisture-free drying tube evolves how many moles of H₂ gas?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q182",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_4H_10 in a standard carbonyl derivatization?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 2 मोल ऐल्केन C_4H_10 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q183",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 2 carbon(s)) in a peroxide-free hydrocarbon sample liberates how many moles of CO₂ at the anode?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q184",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 1 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds under mild alkaline hydrolysis consumes how many moles of H₂?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 4 C=C द्वि-बंध वाले 1 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q185",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K in an organic synthesis lab at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q186",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 200 kJ/mol in an anhydrous reaction flask, compute benzene's resonance energy.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 200 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "189 kJ/mol",
+          "hi": "189 kJ/mol"
+        },
+        {
+          "en": "77 kJ/mol",
+          "hi": "77 kJ/mol"
+        },
+        {
+          "en": "169 kJ/mol",
+          "hi": "169 kJ/mol"
+        },
+        {
+          "en": "154 kJ/mol",
+          "hi": "154 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q187",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium under controlled reflux conditions evolves how many moles of H₂ gas?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q188",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_5H_12 within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 3 मोल ऐल्केन C_5H_12 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q189",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds at 298 K and 1 bar pressure consumes how many moles of H₂?",
+        "hi": "298 K और 1 बार दाब पर 2 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 200 kJ/mol in an aqueous buffered solution, compute benzene's resonance energy.",
+        "hi": "एक जलीय बफर विलयन में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 200 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 kJ/mol",
+          "hi": "165 kJ/mol"
+        },
+        {
+          "en": "85 kJ/mol",
+          "hi": "85 kJ/mol"
+        },
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        },
+        {
+          "en": "130 kJ/mol",
+          "hi": "130 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q191",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium over a freshly activated catalyst evolves how many moles of H₂ gas?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q192",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_6H_14 in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 3 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "59/2 mol",
+          "hi": "59/2 mol"
+        },
+        {
+          "en": "57/2 mol",
+          "hi": "57/2 mol"
+        },
+        {
+          "en": "57 mol",
+          "hi": "57 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q193",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 3 carbon(s)) in a dilute alcoholic medium liberates how many moles of CO₂ at the anode?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q194",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds under low-temperature ice-bath cooling consumes how many moles of H₂?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 5 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q195",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K in a quantitative elemental analysis at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q196",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 for an inorganic periodicity benchmark?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q197",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 200 kJ/mol during a functional group transformation, compute benzene's resonance energy.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 200 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "157 kJ/mol",
+          "hi": "157 kJ/mol"
+        },
+        {
+          "en": "177 kJ/mol",
+          "hi": "177 kJ/mol"
+        },
+        {
+          "en": "81 kJ/mol",
+          "hi": "81 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q198",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in a fractional distillation column evolves how many moles of H₂ gas?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q199",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_7H_16 within a dry ether suspension?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 3 मोल ऐल्केन C_7H_16 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "33 mol",
+          "hi": "33 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        },
+        {
+          "en": "66 mol",
+          "hi": "66 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q200",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 7 carbon(s) with Na in dry ether (Wurtz reaction) in a stoichiometric oxidation test yields a symmetrical alkane with how many carbons?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 7 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q201",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds for a JEE Advanced organic drill consumes how many moles of H₂?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 3 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q202",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 9 mol of propyne through a red-hot iron tube at 873 K in a benchtop acid-base extraction at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 873 K पर रक्त-तप्त लोहे की नली से 9 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q203",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium during a kinetic rate-law verification evolves how many moles of H₂ gas?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q204",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_8H_18 inside a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 3 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "77/2 mol",
+          "hi": "77/2 mol"
+        },
+        {
+          "en": "75/2 mol",
+          "hi": "75/2 mol"
+        },
+        {
+          "en": "75 mol",
+          "hi": "75 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q205",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) in a crystalline solid purification yields a symmetrical alkane with how many carbons?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q206",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in an electrophilic substitution trial consumes how many moles of H₂?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 6 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q207",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 200 kJ/mol in a calibrated polarimeter tube, compute benzene's resonance energy.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 200 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        },
+        {
+          "en": "165 kJ/mol",
+          "hi": "165 kJ/mol"
+        },
+        {
+          "en": "85 kJ/mol",
+          "hi": "85 kJ/mol"
+        },
+        {
+          "en": "130 kJ/mol",
+          "hi": "130 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q208",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium across a two-phase organic-aqueous mixture evolves how many moles of H₂ gas?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q209",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 2 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds for a competitive chemistry evaluation consumes how many moles of H₂?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 4 C=C द्वि-बंध वाले 2 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q210",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K in an analytical purity determination at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 200 kJ/mol within a moisture-free drying tube, compute benzene's resonance energy.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 200 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "177 kJ/mol",
+          "hi": "177 kJ/mol"
+        },
+        {
+          "en": "81 kJ/mol",
+          "hi": "81 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        },
+        {
+          "en": "157 kJ/mol",
+          "hi": "157 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q212",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in a standard carbonyl derivatization evolves how many moles of H₂ gas?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q213",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_3H_8 during a phenolic acidity comparison?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 3 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q214",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 7 carbon(s) with Na in dry ether (Wurtz reaction) in a peroxide-free hydrocarbon sample yields a symmetrical alkane with how many carbons?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 7 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q215",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 5 carbon(s)) under mild alkaline hydrolysis liberates how many moles of CO₂ at the anode?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q216",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds in an organic synthesis lab consumes how many moles of H₂?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 2 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q217",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q218",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium within an inert argon atmosphere evolves how many moles of H₂ gas?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q219",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 3 carbon(s)) at 298 K and 1 bar pressure liberates how many moles of CO₂ at the anode?",
+        "hi": "298 K और 1 बार दाब पर 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q220",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds in a polar aprotic solvent medium consumes how many moles of H₂?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 5 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q221",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q222",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 203 kJ/mol over a freshly activated catalyst, compute benzene's resonance energy.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 kJ/mol",
+          "hi": "162 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        },
+        {
+          "en": "88 kJ/mol",
+          "hi": "88 kJ/mol"
+        },
+        {
+          "en": "127 kJ/mol",
+          "hi": "127 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q223",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in a sealed borosilicate ampoule evolves how many moles of H₂ gas?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q224",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_5H_12 during a mechanism elucidation study?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 1 मोल ऐल्केन C_5H_12 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q225",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) in a dilute alcoholic medium yields a symmetrical alkane with how many carbons?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: In free-radical monochlorination of isobutane at 25°C, the relative reactivity ratio of 3°: 1° C–H bonds is 5.0: 1.0. Calculate the percentage of tert-butyl chloride in the monochlorinated product.",
+        "hi": "ओलंपियाड स्तर: 25°C पर आइसोब्यूटेन के मुक्त-मूलक मोनोक्लोरीनीकरण में 3°: 1° C–H की सापेक्ष क्रियाशीलता 5.0: 1.0 है। उत्पाद में तृतीयक-ब्यूटिल क्लोराइड का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35.7%",
+          "hi": "35.7%"
+        },
+        {
+          "en": "64.3%",
+          "hi": "64.3%"
+        },
+        {
+          "en": "50.0%",
+          "hi": "50.0%"
+        },
+        {
+          "en": "10.0%",
+          "hi": "10.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Friedel-Crafts alkylation of benzene with 1-chloropropane (n-propyl chloride) + AlCl₃ yields which major product?",
+        "hi": "ओलंपियाड स्तर: बेंज़ीन का 1-chloropropane (n-propyl chloride) + AlCl₃ के साथ फ्रीडेल-क्राफ्ट्स ऐल्किलन कराने पर मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "Isopropylbenzene (Cumene)",
+          "hi": "Isopropylbenzene (Cumene)"
+        },
+        {
+          "en": "Chlorobenzene",
+          "hi": "Chlorobenzene"
+        },
+        {
+          "en": "1,2-Dipropylbenzene",
+          "hi": "1,2-Dipropylbenzene"
+        },
+        {
+          "en": "n-Propylbenzene",
+          "hi": "n-Propylbenzene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q228",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: In free-radical monochlorination of isobutane (relative reactivity 3°: 1° = 5.0: 1.0), calculate the percentage of isobutyl chloride (1° product).",
+        "hi": "ओलंपियाड स्तर: आइसोब्यूटेन के मुक्त-मूलक मोनोक्लोरीनीकरण में (3°: 1° = 5.0: 1.0) आइसोब्यूटिल क्लोराइड (1° उत्पाद) का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50.0%",
+          "hi": "50.0%"
+        },
+        {
+          "en": "90.0%",
+          "hi": "90.0%"
+        },
+        {
+          "en": "64.3%",
+          "hi": "64.3%"
+        },
+        {
+          "en": "35.7%",
+          "hi": "35.7%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q229",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Friedel-Crafts alkylation of benzene with 1-chloro-2-methylpropane (isobutyl chloride) + AlCl₃ yields which major product?",
+        "hi": "ओलंपियाड स्तर: बेंज़ीन का 1-chloro-2-methylpropane (isobutyl chloride) + AlCl₃ के साथ फ्रीडेल-क्राफ्ट्स ऐल्किलन कराने पर मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "sec-Butylbenzene",
+          "hi": "sec-Butylbenzene"
+        },
+        {
+          "en": "Isobutylbenzene",
+          "hi": "Isobutylbenzene"
+        },
+        {
+          "en": "n-Butylbenzene",
+          "hi": "n-Butylbenzene"
+        },
+        {
+          "en": "tert-Butylbenzene",
+          "hi": "tert-Butylbenzene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q230",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 1 carbon(s)) under low-temperature ice-bath cooling liberates how many moles of CO₂ at the anode?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q231",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds in a quantitative elemental analysis consumes how many moles of H₂?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 3 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q232",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K for an inorganic periodicity benchmark at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q233",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q234",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 203 kJ/mol in a fractional distillation column, compute benzene's resonance energy.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "174 kJ/mol",
+          "hi": "174 kJ/mol"
+        },
+        {
+          "en": "84 kJ/mol",
+          "hi": "84 kJ/mol"
+        },
+        {
+          "en": "154 kJ/mol",
+          "hi": "154 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q235",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium within a dry ether suspension evolves how many moles of H₂ gas?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q236",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_6H_14 in a stoichiometric oxidation test?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 1 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q237",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 4 carbon(s)) for a JEE Advanced organic drill liberates how many moles of CO₂ at the anode?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q238",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in a benchtop acid-base extraction consumes how many moles of H₂?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 6 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "36 mol",
+          "hi": "36 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q239",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 203 kJ/mol during a kinetic rate-law verification, compute benzene's resonance energy.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "186 kJ/mol",
+          "hi": "186 kJ/mol"
+        },
+        {
+          "en": "80 kJ/mol",
+          "hi": "80 kJ/mol"
+        },
+        {
+          "en": "166 kJ/mol",
+          "hi": "166 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q240",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium inside a thermostated reaction bath evolves how many moles of H₂ gas?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q241",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_7H_16 in a crystalline solid purification?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 1 मोल ऐल्केन C_7H_16 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q242",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) during a gas-phase ionization study yields a symmetrical alkane with how many carbons?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q243",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 2 carbon(s)) in an electrophilic substitution trial liberates how many moles of CO₂ at the anode?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q244",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 203 kJ/mol across a two-phase organic-aqueous mixture, compute benzene's resonance energy.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 kJ/mol",
+          "hi": "162 kJ/mol"
+        },
+        {
+          "en": "88 kJ/mol",
+          "hi": "88 kJ/mol"
+        },
+        {
+          "en": "127 kJ/mol",
+          "hi": "127 kJ/mol"
+        },
+        {
+          "en": "142 kJ/mol",
+          "hi": "142 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q246",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_8H_18 in a Grignard reagent preparation?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 1 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "25/2 mol",
+          "hi": "25/2 mol"
+        },
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q247",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 2 mol of R–COONa (where R has 5 carbon(s)) for a competitive chemistry evaluation liberates how many moles of CO₂ at the anode?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 2 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q248",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 3 mol of a polyunsaturated hydrocarbon containing 2 C=C double bonds in an analytical purity determination consumes how many moles of H₂?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 2 C=C द्वि-बंध वाले 3 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q249",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 203 kJ/mol in a standard carbonyl derivatization, compute benzene's resonance energy.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 203 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "174 kJ/mol",
+          "hi": "174 kJ/mol"
+        },
+        {
+          "en": "154 kJ/mol",
+          "hi": "154 kJ/mol"
+        },
+        {
+          "en": "84 kJ/mol",
+          "hi": "84 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q250",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium during a phenolic acidity comparison evolves how many moles of H₂ gas?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q251",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 1 mol of alkane C_2H_6 in a peroxide-free hydrocarbon sample?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 1 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q252",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 3 carbon(s)) in an organic synthesis lab liberates how many moles of CO₂ at the anode?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q253",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds during a qualitative reagent assay consumes how many moles of H₂?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 5 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 206 kJ/mol within an inert argon atmosphere, compute benzene's resonance energy.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "183 kJ/mol",
+          "hi": "183 kJ/mol"
+        },
+        {
+          "en": "83 kJ/mol",
+          "hi": "83 kJ/mol"
+        },
+        {
+          "en": "163 kJ/mol",
+          "hi": "163 kJ/mol"
+        },
+        {
+          "en": "148 kJ/mol",
+          "hi": "148 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q255",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_3H_8 in a standard volumetric titration?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 2 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q256",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) at 298 K and 1 bar pressure yields a symmetrical alkane with how many carbons?",
+        "hi": "298 K और 1 बार दाब पर 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q257",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 1 carbon(s)) in a polar aprotic solvent medium liberates how many moles of CO₂ at the anode?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q258",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K in an aqueous buffered solution at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक जलीय बफर विलयन में 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q259",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 206 kJ/mol in a sealed borosilicate ampoule, compute benzene's resonance energy.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        },
+        {
+          "en": "159 kJ/mol",
+          "hi": "159 kJ/mol"
+        },
+        {
+          "en": "91 kJ/mol",
+          "hi": "91 kJ/mol"
+        },
+        {
+          "en": "124 kJ/mol",
+          "hi": "124 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q261",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium during a mechanism elucidation study evolves how many moles of H₂ gas?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q262",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_4H_10 in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 2 मोल ऐल्केन C_4H_10 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q263",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) under low-temperature ice-bath cooling yields a symmetrical alkane with how many carbons?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q264",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 4 carbon(s)) in a quantitative elemental analysis liberates how many moles of CO₂ at the anode?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q265",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds for an inorganic periodicity benchmark consumes how many moles of H₂?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 6 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q266",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K during a functional group transformation at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q267",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_4H_10 in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_4H_10 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q268",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 206 kJ/mol within a dry ether suspension, compute benzene's resonance energy.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "171 kJ/mol",
+          "hi": "171 kJ/mol"
+        },
+        {
+          "en": "87 kJ/mol",
+          "hi": "87 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q269",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in a stoichiometric oxidation test evolves how many moles of H₂ gas?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q270",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 7 carbon(s) with Na in dry ether (Wurtz reaction) for a JEE Advanced organic drill yields a symmetrical alkane with how many carbons?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 7 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q271",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 2 carbon(s)) in a benchtop acid-base extraction liberates how many moles of CO₂ at the anode?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q272",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds under photochemical UV irradiation consumes how many moles of H₂?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 4 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q273",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q274",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 206 kJ/mol inside a thermostated reaction bath, compute benzene's resonance energy.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "183 kJ/mol",
+          "hi": "183 kJ/mol"
+        },
+        {
+          "en": "83 kJ/mol",
+          "hi": "83 kJ/mol"
+        },
+        {
+          "en": "148 kJ/mol",
+          "hi": "148 kJ/mol"
+        },
+        {
+          "en": "163 kJ/mol",
+          "hi": "163 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q275",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 12 mol of a terminal alkyne with excess metallic sodium in a crystalline solid purification evolves how many moles of H₂ gas?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 12 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q276",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_6H_14 during a gas-phase ionization study?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 2 मोल ऐल्केन C_6H_14 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "38 mol",
+          "hi": "38 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q277",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 3 carbon(s) with Na in dry ether (Wurtz reaction) in an electrophilic substitution trial yields a symmetrical alkane with how many carbons?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 3 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q278",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q279",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 206 kJ/mol during an aldol condensation check, compute benzene's resonance energy.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "159 kJ/mol",
+          "hi": "159 kJ/mol"
+        },
+        {
+          "en": "91 kJ/mol",
+          "hi": "91 kJ/mol"
+        },
+        {
+          "en": "124 kJ/mol",
+          "hi": "124 kJ/mol"
+        },
+        {
+          "en": "139 kJ/mol",
+          "hi": "139 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q280",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in a Grignard reagent preparation evolves how many moles of H₂ gas?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q281",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 4 mol of R–COONa (where R has 3 carbon(s)) in an analytical purity determination liberates how many moles of CO₂ at the anode?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 4 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q282",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 4 mol of a polyunsaturated hydrocarbon containing 5 C=C double bonds during a halogenation selectivity test consumes how many moles of H₂?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 5 C=C द्वि-बंध वाले 4 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q283",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 3 mol of propyne through a red-hot iron tube at 873 K within a moisture-free drying tube at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 873 K पर रक्त-तप्त लोहे की नली से 3 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 119 kJ/mol and benzene actually releases 206 kJ/mol during a phenolic acidity comparison, compute benzene's resonance energy.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 119 kJ/mol और बेंजीन से वास्तव में 206 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "171 kJ/mol",
+          "hi": "171 kJ/mol"
+        },
+        {
+          "en": "87 kJ/mol",
+          "hi": "87 kJ/mol"
+        },
+        {
+          "en": "151 kJ/mol",
+          "hi": "151 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q285",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 8 mol of a terminal alkyne with excess metallic sodium in a peroxide-free hydrocarbon sample evolves how many moles of H₂ gas?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 8 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q286",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 2 mol of alkane C_8H_18 under mild alkaline hydrolysis?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 2 मोल ऐल्केन C_8H_18 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "50 mol",
+          "hi": "50 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q287",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 1 carbon(s)) during a qualitative reagent assay liberates how many moles of CO₂ at the anode?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q288",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 1 mol of a polyunsaturated hydrocarbon containing 3 C=C double bonds in an anhydrous reaction flask consumes how many moles of H₂?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 3 C=C द्वि-बंध वाले 1 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q289",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_6H_14 within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_6H_14 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 123 kJ/mol and benzene actually releases 209 kJ/mol during a preparative chromatography run, compute benzene's resonance energy.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 123 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 kJ/mol",
+          "hi": "180 kJ/mol"
+        },
+        {
+          "en": "86 kJ/mol",
+          "hi": "86 kJ/mol"
+        },
+        {
+          "en": "160 kJ/mol",
+          "hi": "160 kJ/mol"
+        },
+        {
+          "en": "145 kJ/mol",
+          "hi": "145 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q291",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_2H_6 at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर 3 मोल ऐल्केन C_2H_6 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q292",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 1 mol of a polyunsaturated hydrocarbon containing 6 C=C double bonds in an aqueous buffered solution consumes how many moles of H₂?",
+        "hi": "एक जलीय बफर विलयन में 6 C=C द्वि-बंध वाले 1 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q293",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Cyclic Trimerization",
+      "question": {
+        "en": "Passing 15 mol of propyne through a red-hot iron tube at 873 K over a freshly activated catalyst at 100% conversion yields how many moles of 1,3,5-trimethylbenzene?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 873 K पर रक्त-तप्त लोहे की नली से 15 मोल प्रोपाइन गुजारने पर (100% रूपांतरण) कितने मोल 1,3,5-ट्राइमेथिलबेंजीन बनेगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q294",
+      "difficulty": "Hard",
+      "topic": "Alkanes",
+      "subtopic": "Non-Equivalent Hydrogens",
+      "question": {
+        "en": "Counting structural isomers only, how many distinct monobromoalkanes form upon free-radical bromination of linear n-alkane C_8H_18 in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में केवल संरचनात्मक समावयवियों को गिनते हुए, रेखीय n-ऐल्केन C_8H_18 के मुक्त-मूलक ब्रोमीनीकरण से कितने भिन्न मोनोब्रोमोऐल्केन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Aromaticity",
+      "subtopic": "Resonance Energy",
+      "question": {
+        "en": "If hydrogenation of one C=C bond in a cyclohexene model releases 115 kJ/mol and benzene actually releases 209 kJ/mol during a mechanism elucidation study, compute benzene's resonance energy.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान यदि साइक्लोहेक्सीन में एक C=C के हाइड्रोजनीकरण से 115 kJ/mol और बेंजीन से वास्तव में 209 kJ/mol ऊष्मा निकलती है, तो बेंजीन की अनुनाद ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 kJ/mol",
+          "hi": "156 kJ/mol"
+        },
+        {
+          "en": "94 kJ/mol",
+          "hi": "94 kJ/mol"
+        },
+        {
+          "en": "136 kJ/mol",
+          "hi": "136 kJ/mol"
+        },
+        {
+          "en": "121 kJ/mol",
+          "hi": "121 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q296",
+      "difficulty": "Medium",
+      "topic": "Alkynes",
+      "subtopic": "Sodium Acetylide Reaction",
+      "question": {
+        "en": "Reacting 4 mol of a terminal alkyne with excess metallic sodium in a dilute alcoholic medium evolves how many moles of H₂ gas?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 4 मोल अंतस्थ ऐल्काइन की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q297",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are required for complete combustion of 3 mol of alkane C_3H_8 under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 3 मोल ऐल्केन C_3H_8 के पूर्ण दहन के लिए कितने मोल O₂ आवश्यक होंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q298",
+      "difficulty": "Easy",
+      "topic": "Alkanes",
+      "subtopic": "Wurtz Coupling",
+      "question": {
+        "en": "Treating a primary alkyl bromide containing 5 carbon(s) with Na in dry ether (Wurtz reaction) in a quantitative elemental analysis yields a symmetrical alkane with how many carbons?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 5 कार्बन वाले प्राथमिक ऐल्किल ब्रोमाइड की शुष्क ईथर में Na से वुर्ट्ज़ अभिक्रिया कराने पर प्राप्त सममित ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q299",
+      "difficulty": "Medium",
+      "topic": "Alkanes",
+      "subtopic": "Kolbe Electrolysis",
+      "question": {
+        "en": "Kolbe's electrolysis of 6 mol of R–COONa (where R has 2 carbon(s)) for an inorganic periodicity benchmark liberates how many moles of CO₂ at the anode?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 6 मोल R–COONa के कोल्बे विद्युत-अपघटन से ऐनोड पर कितने मोल CO₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrocarbons_Q300",
+      "difficulty": "Easy",
+      "topic": "Alkenes",
+      "subtopic": "Catalytic Hydrogenation",
+      "question": {
+        "en": "Complete catalytic hydrogenation of 1 mol of a polyunsaturated hydrocarbon containing 4 C=C double bonds during a functional group transformation consumes how many moles of H₂?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 4 C=C द्वि-बंध वाले 1 मोल बहु-असंतृप्त हाइड्रोकार्बन के पूर्ण उत्प्रेरकीय हाइड्रोजनीकरण में कितने मोल H₂ खर्च होंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-hydrocarbons_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cleaving the C=C bond of 2-methylbut-2-ene and attaching =O to each sp² carbon gives Propanone + Ethanal.",
+        "hi": "2-methylbut-2-ene के C=C आबंध को तोड़कर प्रत्येक कार्बन पर =O जोड़ने से Propanone + Ethanal प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Split C=C double bond into two C=O groups.",
+          "Products: Propanone + Ethanal."
+        ],
+        "hi": [
+          "C=C आबंध को दो C=O समूहों में तोड़ें।",
+          "उत्पाद: Propanone + Ethanal।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Higher s-character (sp 50% > sp² 33.3% > sp³ 25%) stabilizes the conjugate carbanion, increasing acidity; +I alkyl groups decrease it.",
+        "hi": "अधिक s-लक्षण (sp > sp² > sp³) संयुग्मी ऋणायन को अधिक स्थायी बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare hybridization (s-character) and +I effects.",
+          "Order: HC≡CH > CH₂=CH₂ > CH₃–CH₃."
+        ],
+        "hi": [
+          "संकरण का s-लक्षण और +I प्रभाव तुलना करें।",
+          "क्रम: HC≡CH > CH₂=CH₂ > CH₃–CH₃।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Protonation forms the more stable secondary carbocation CH₃–CH⁺–CH₃, giving 2-bromopropane via Markovnikov's rule.",
+        "hi": "प्रोटोनीकरण से अधिक स्थायी द्वितीयक कार्बोधनायन CH₃–CH⁺–CH₃ बनता है, जिससे 2-ब्रोमोप्रोपेन मुख्य उत्पाद होता है।"
+      },
+      "steps": {
+        "en": [
+          "Protonation forms the more stable secondary carbocation CH₃–CH⁺–CH₃, giving 2-bromopropane via Markovnikov's rule."
+        ],
+        "hi": [
+          "प्रोटोनीकरण से अधिक स्थायी द्वितीयक कार्बोधनायन CH₃–CH⁺–CH₃ बनता है, जिससे 2-ब्रोमोप्रोपेन मुख्य उत्पाद होता है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Higher s-character (sp 50% > sp² 33.3% > sp³ 25%) stabilizes the conjugate carbanion, increasing acidity; +I alkyl groups decrease it.",
+        "hi": "अधिक s-लक्षण (sp > sp² > sp³) संयुग्मी ऋणायन को अधिक स्थायी बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare hybridization (s-character) and +I effects.",
+          "Order: Ethyne > But-1-yne > But-2-yne."
+        ],
+        "hi": [
+          "संकरण का s-लक्षण और +I प्रभाव तुलना करें।",
+          "क्रम: Ethyne > But-1-yne > But-2-yne।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For HCl, H-abstraction is endothermic; for HI, radical addition to the double bond is endothermic. Only HBr has both steps exothermic.",
+        "hi": "HCl में H-निष्कर्षण और HI में द्वि-बंध पर मूलक योग ऊष्माशोषी होता है; केवल HBr के दोनों संचरण पद ऊष्माक्षेपी हैं।"
+      },
+      "steps": {
+        "en": [
+          "For HCl, H-abstraction is endothermic; for HI, radical addition to the double bond is endothermic. Only HBr has both steps exothermic."
+        ],
+        "hi": [
+          "HCl में H-निष्कर्षण और HI में द्वि-बंध पर मूलक योग ऊष्माशोषी होता है; केवल HBr के दोनों संचरण पद ऊष्माक्षेपी हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Surface-adsorbed H₂ adds syn across the triple bond, and poisoning stops reduction at the cis-alkene stage.",
+        "hi": "उत्प्रेरक सतह पर H₂ का सिन-योग होता है और विषित होने के कारण अपचयन सिस-ऐल्कीन पर रुक जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Surface-adsorbed H₂ adds syn across the triple bond, and poisoning stops reduction at the cis-alkene stage."
+        ],
+        "hi": [
+          "उत्प्रेरक सतह पर H₂ का सिन-योग होता है और विषित होने के कारण अपचयन सिस-ऐल्कीन पर रुक जाता है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Strongly electron-withdrawing –NO₂ reduces ring π-nucleophilicity below the threshold needed to attack R⁺/RCO⁺.",
+        "hi": "प्रबल इलेक्ट्रॉन-आकर्षी –NO₂ वलय के इलेक्ट्रॉन घनत्व को बहुत कम कर देता है।"
+      },
+      "steps": {
+        "en": [
+          "Strongly electron-withdrawing –NO₂ reduces ring π-nucleophilicity below the threshold needed to attack R⁺/RCO⁺."
+        ],
+        "hi": [
+          "प्रबल इलेक्ट्रॉन-आकर्षी –NO₂ वलय के इलेक्ट्रॉन घनत्व को बहुत कम कर देता है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "High 50% s-character of sp carbon makes terminal ≡C–H acidic enough to be deprotonated and precipitated by Ag⁺.",
+        "hi": "sp कार्बन के 50% s-लक्षण के कारण अंतस्थ ≡C–H प्रोटॉन अम्लीय होता है और Ag⁺ से सफेद अवक्षेप बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "High 50% s-character of sp carbon makes terminal ≡C–H acidic enough to be deprotonated and precipitated by Ag⁺."
+        ],
+        "hi": [
+          "sp कार्बन के 50% s-लक्षण के कारण अंतस्थ ≡C–H प्रोटॉन अम्लीय होता है और Ag⁺ से सफेद अवक्षेप बनाता है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Joining the carbonyl carbons of (CH₃)₂C=O and O=CHCH₃ gives (CH₃)₂C=CHCH₃, which is 2-methylbut-2-ene.",
+        "hi": "(CH₃)₂C=O और O=CHCH₃ के कार्बोनिल कार्बनों को द्वि-बंध से जोड़ने पर (CH₃)₂C=CHCH₃ (2-मेथिलब्यूट-2-ईन) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Joining the carbonyl carbons of (CH₃)₂C=O and O=CHCH₃ gives (CH₃)₂C=CHCH₃, which is 2-methylbut-2-ene."
+        ],
+        "hi": [
+          "(CH₃)₂C=O और O=CHCH₃ के कार्बोनिल कार्बनों को द्वि-बंध से जोड़ने पर (CH₃)₂C=CHCH₃ (2-मेथिलब्यूट-2-ईन) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(7)/2 = 7 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(7)/2 = 7 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(7)/2 = 7 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(7)/2 = 7 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 3 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 3 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 6 = 12 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 6 = 12 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(16)/2 = 16 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(16)/2 = 16 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(16)/2 = 16 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(16)/2 = 16 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 4 = 8 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 4 = 8 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 2 = 4 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 2 = 4 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(22)/2 = 22 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(22)/2 = 22 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(22)/2 = 22 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(22)/2 = 22 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(25)/2 = 75/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(25)/2 = 75/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(25)/2 = 75/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(25)/2 = 75/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(7)/2 = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(7)/2 = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(7)/2 = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(7)/2 = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 6 = 18 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 18 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 6 = 18 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 18 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 4 = 12 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 4 = 12 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Markovnikov addition of H₂O forms an enol that tautomerizes to the more stable carbonyl Propanone (CH₃COCH₃).",
+        "hi": "मारकोनीकॉफ जल-योजन से बना ईनॉल चलावयवता द्वारा स्थायी कार्बोनिल Propanone (CH₃COCH₃) में बदल जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Add H₂O across C≡C by Markovnikov rule.",
+          "Tautomerize enol to Propanone (CH₃COCH₃)."
+        ],
+        "hi": [
+          "मारकोनीकॉफ नियम से H₂O जोड़ें।",
+          "चलावयवता से उत्पाद = Propanone (CH₃COCH₃)।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Strongly activating +M groups (−OH, −OCH₃) activate fastest, followed by +H/+I (−CH₃), then weakly deactivating halogens (−Cl), and strongly deactivating −M groups (−NO₂, −COOH).",
+        "hi": "प्रबल सक्रियक +M समूह सर्वाधिक तीव्र, फिर +H (−CH₃), फिर −I (−Cl) और अंत में −M समूह (−NO₂, −COOH) होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Classify substituents as activating (+M, +H) vs deactivating (−I, −M).",
+          "Order: Anisole > Toluene > Benzene > Chlorobenzene > Nitrobenzene."
+        ],
+        "hi": [
+          "प्रतिस्थापियों को सक्रियक और निष्क्रियक में वर्गीकृत करें।",
+          "क्रम: Anisole > Toluene > Benzene > Chlorobenzene > Nitrobenzene।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Strongly activating +M groups (−OH, −OCH₃) activate fastest, followed by +H/+I (−CH₃), then weakly deactivating halogens (−Cl), and strongly deactivating −M groups (−NO₂, −COOH).",
+        "hi": "प्रबल सक्रियक +M समूह सर्वाधिक तीव्र, फिर +H (−CH₃), फिर −I (−Cl) और अंत में −M समूह (−NO₂, −COOH) होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Classify substituents as activating (+M, +H) vs deactivating (−I, −M).",
+          "Order: Phenol > Anisole > Toluene > Benzene > Benzoic acid."
+        ],
+        "hi": [
+          "प्रतिस्थापियों को सक्रियक और निष्क्रियक में वर्गीकृत करें।",
+          "क्रम: Phenol > Anisole > Toluene > Benzene > Benzoic acid।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(13)/2 = 39/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(13)/2 = 39/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(13)/2 = 39/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(13)/2 = 39/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(16)/2 = 24 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(16)/2 = 24 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(16)/2 = 24 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(16)/2 = 24 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 5 = 15 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 15 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 5 = 15 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 15 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(19)/2 = 57/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(19)/2 = 57/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(19)/2 = 57/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(19)/2 = 57/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(22)/2 = 11 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(22)/2 = 11 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(22)/2 = 11 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(22)/2 = 11 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(25)/2 = 25/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(25)/2 = 25/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(25)/2 = 25/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(25)/2 = 25/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 4 = 16 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 16 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 4 = 16 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 16 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 209 = 357 − 209 = 148 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 209 = 148 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 209 = 357 − 209 = 148 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 209 = 148 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(7)/2 = 7/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(7)/2 = 7/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(7)/2 = 7/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(7)/2 = 7/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 2 = 8 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 2 = 8 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(10)/2 = 5 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(10)/2 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(10)/2 = 5 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(10)/2 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(13)/2 = 13/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(13)/2 = 13/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(13)/2 = 13/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(13)/2 = 13/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 3 = 12 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 3 = 12 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 209 = 357 − 209 = 148 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 209 = 148 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 209 = 357 − 209 = 148 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 209 = 148 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(16)/2 = 8 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(16)/2 = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(16)/2 = 8 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(16)/2 = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 212 = 369 − 212 = 157 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 212 = 157 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 212 = 369 − 212 = 157 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 212 = 157 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 212 = 345 − 212 = 133 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 212 = 133 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 212 = 345 − 212 = 133 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 212 = 133 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Protonation gives a 2° carbocation that undergoes a 1,2-hydride shift to a more stable 3° carbocation, yielding 2-bromo-2-methylbutane.",
+        "hi": "प्रोटोनीकरण से 2° कार्बधनायन बनता है जो 1,2-हाइड्राइड विस्थापन द्वारा अधिक स्थायी 3° कार्बधनायन में बदलकर 2-bromo-2-methylbutane देता है।"
+      },
+      "steps": {
+        "en": [
+          "Form initial carbocation and check for 1,2-hydride/methyl shift.",
+          "Protonation gives a 2° carbocation that undergoes a 1,2-hydride shift to a more stable 3° carbocation, yielding 2-bromo-2-methylbutane."
+        ],
+        "hi": [
+          "कार्बोधनायन बनाकर 1,2-विस्थापन की जाँच करें।",
+          "Protonation gives a 2° carbocation that undergoes a 1,2-hydride shift to a more stable 3° carbocation, yielding 2-bromo-2-methylbutane."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lindlar's catalyst gives syn-addition of H₂ to internal alkynes, forming cis-but-2-ene.",
+        "hi": "लिंडलार उत्प्रेरक आंतरिक ऐल्काइनों पर H₂ का सिन-योग (syn-addition) कर cis-but-2-ene बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify syn vs anti stereoselectivity of the reagent.",
+          "Lindlar's catalyst gives syn-addition of H₂ to internal alkynes, forming cis-but-2-ene."
+        ],
+        "hi": [
+          "अभिकर्मक की syn बनाम anti त्रिविम-चयनात्मकता पहचानें।",
+          "Lindlar's catalyst gives syn-addition of H₂ to internal alkynes, forming cis-but-2-ene."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The initial 2° carbocation undergoes a 1,2-methyl shift to a 3° carbocation, giving 2-chloro-2,3-dimethylbutane.",
+        "hi": "प्रारंभिक 2° कार्बधनायन 1,2-मेथिल विस्थापन द्वारा 3° कार्बधनायन में बदलकर 2-chloro-2,3-dimethylbutane देता है।"
+      },
+      "steps": {
+        "en": [
+          "Form initial carbocation and check for 1,2-hydride/methyl shift.",
+          "The initial 2° carbocation undergoes a 1,2-methyl shift to a 3° carbocation, giving 2-chloro-2,3-dimethylbutane."
+        ],
+        "hi": [
+          "कार्बोधनायन बनाकर 1,2-विस्थापन की जाँच करें।",
+          "The initial 2° carbocation undergoes a 1,2-methyl shift to a 3° carbocation, giving 2-chloro-2,3-dimethylbutane."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dissolving metal reduction (Na/liq. NH₃) proceeds via a radical anion giving anti-addition, forming trans-but-2-ene.",
+        "hi": "द्रव NH₃ में सोडियम (Na/liq. NH₃) द्वारा अपचयन मूलक ऋणायन के माध्यम से प्रति-योग (anti-addition) देकर trans-but-2-ene बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify syn vs anti stereoselectivity of the reagent.",
+          "Dissolving metal reduction (Na/liq. NH₃) proceeds via a radical anion giving anti-addition, forming trans-but-2-ene."
+        ],
+        "hi": [
+          "अभिकर्मक की syn बनाम anti त्रिविम-चयनात्मकता पहचानें।",
+          "Dissolving metal reduction (Na/liq. NH₃) proceeds via a radical anion giving anti-addition, forming trans-but-2-ene."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(22)/2 = 22 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(22)/2 = 22 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(22)/2 = 22 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(22)/2 = 22 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 1 × 2 = 2 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 2 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 1 × 2 = 2 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 2 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 212 = 357 − 212 = 145 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 212 = 145 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 212 = 357 − 212 = 145 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 212 = 145 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(25)/2 = 25 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(25)/2 = 25 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(25)/2 = 25 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(25)/2 = 25 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 212 = 369 − 212 = 157 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 212 = 157 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 212 = 369 − 212 = 157 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 212 = 157 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(7)/2 = 7 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(7)/2 = 7 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(7)/2 = 7 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(7)/2 = 7 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 212 = 345 − 212 = 133 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 212 = 133 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 212 = 345 − 212 = 133 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 212 = 133 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 212 = 357 − 212 = 145 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 212 = 145 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 212 = 357 − 212 = 145 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 212 = 145 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 1 × 4 = 4 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 1 × 4 = 4 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 200 = 369 − 200 = 169 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 200 = 169 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 200 = 369 − 200 = 169 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 200 = 169 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(16)/2 = 24 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(16)/2 = 24 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(16)/2 = 24 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(16)/2 = 24 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 2 = 4 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 2 = 4 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 200 = 345 − 200 = 145 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 200 = 145 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 200 = 345 − 200 = 145 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 200 = 145 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(19)/2 = 57/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(19)/2 = 57/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(19)/2 = 57/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(19)/2 = 57/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 5 = 10 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 10 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 200 = 357 − 200 = 157 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 200 = 157 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 200 = 357 − 200 = 157 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 200 = 157 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(22)/2 = 33 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(22)/2 = 33 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(22)/2 = 33 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(22)/2 = 33 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 3 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 3 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 9/3 = 3 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 9/3 = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(25)/2 = 75/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(25)/2 = 75/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(25)/2 = 75/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(25)/2 = 75/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 6 = 12 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 6 = 12 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 12 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 200 = 345 − 200 = 145 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 200 = 145 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 200 = 345 − 200 = 145 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 200 = 145 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 2 × 4 = 8 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 2 × 4 = 8 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 8 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 200 = 357 − 200 = 157 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 200 = 157 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 200 = 357 − 200 = 157 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 200 = 157 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 5 = 15 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 15 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 5 = 15 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 15 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(16)/2 = 8 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(16)/2 = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(16)/2 = 8 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(16)/2 = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 3° = (5/14)×100 = 35.7%.",
+        "hi": "1° भार = 9×1.0 = 9.0; 3° भार = 1×5.0 = 5.0 ⇒ % 3° = (5/14)×100 = 35.7%।"
+      },
+      "steps": {
+        "en": [
+          "Multiply number of equivalent H atoms by relative reactivity.",
+          "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 3° = (5/14)×100 = 35.7%."
+        ],
+        "hi": [
+          "समतुल्य H की संख्या को सापेक्ष क्रियाशीलता से गुणा करें।",
+          "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 3° = (5/14)×100 = 35.7%."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The nascent 1° propyl carbocation rearranges via 1,2-hydride shift to the more stable 2° isopropyl carbocation before attacking benzene, giving cumene.",
+        "hi": "नवजात 1° प्रोपिल कार्बधनायन बेंजीन पर आक्रमण से पहले 1,2-हाइड्राइड विस्थापन द्वारा अधिक स्थायी 2° आइसोप्रोपिल कार्बधनायन में पुनर्व्यवस्थित होकर क्यूमीन (cumene) देता है।"
+      },
+      "steps": {
+        "en": [
+          "Check carbocation rearrangement prior to electrophilic attack.",
+          "The nascent 1° propyl carbocation rearranges via 1,2-hydride shift to the more stable 2° isopropyl carbocation before attacking benzene, giving cumene."
+        ],
+        "hi": [
+          "इलेक्ट्रॉनरागी आक्रमण से पहले कार्बोधनायन पुनर्विन्यास जाँचें।",
+          "The nascent 1° propyl carbocation rearranges via 1,2-hydride shift to the more stable 2° isopropyl carbocation before attacking benzene, giving cumene."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 1° = (9/14)×100 = 64.3%.",
+        "hi": "1° भार = 9×1.0 = 9.0; 3° भार = 1×5.0 = 5.0 ⇒ % 1° = (9/14)×100 = 64.3%।"
+      },
+      "steps": {
+        "en": [
+          "Multiply number of equivalent H atoms by relative reactivity.",
+          "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 1° = (9/14)×100 = 64.3%."
+        ],
+        "hi": [
+          "समतुल्य H की संख्या को सापेक्ष क्रियाशीलता से गुणा करें।",
+          "1° weight = 9×1.0 = 9.0; 3° weight = 1×5.0 = 5.0 ⇒ % 1° = (9/14)×100 = 64.3%."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The 1° isobutyl carbocation rearranges via 1,2-hydride shift to the 3° tert-butyl carbocation, yielding tert-butylbenzene.",
+        "hi": "1° आइसोब्यूटिल कार्बधनायन 1,2-हाइड्राइड विस्थापन द्वारा 3° tert-ब्यूटिल कार्बधनायन में पुनर्व्यवस्थित होकर tert-butylbenzene देता है।"
+      },
+      "steps": {
+        "en": [
+          "Check carbocation rearrangement prior to electrophilic attack.",
+          "The 1° isobutyl carbocation rearranges via 1,2-hydride shift to the 3° tert-butyl carbocation, yielding tert-butylbenzene."
+        ],
+        "hi": [
+          "इलेक्ट्रॉनरागी आक्रमण से पहले कार्बोधनायन पुनर्विन्यास जाँचें।",
+          "The 1° isobutyl carbocation rearranges via 1,2-hydride shift to the 3° tert-butyl carbocation, yielding tert-butylbenzene."
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 3 = 9 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 9 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(19)/2 = 19/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(19)/2 = 19/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(19)/2 = 19/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(19)/2 = 19/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 6 = 18 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 18 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 6 = 18 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 18 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 203 = 369 − 203 = 166 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 203 = 166 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(22)/2 = 11 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(22)/2 = 11 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(22)/2 = 11 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(22)/2 = 11 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 203 = 345 − 203 = 142 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 203 = 142 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(25)/2 = 25/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(25)/2 = 25/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(25)/2 = 25/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(25)/2 = 25/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (2 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 2 मोल से 2 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 3 × 2 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 203 = 357 − 203 = 154 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 203 = 154 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(7)/2 = 7/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1×(7)/2 = 7/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 1×(7)/2 = 7/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1×(7)/2 = 7/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(10)/2 = 10 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(10)/2 = 10 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(13)/2 = 13 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(13)/2 = 13 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 6 = 24 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 24 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions.",
+        "hi": "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 4 carbons has ⌈4/2⌉ = 2 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "4 कार्बन की सममित रेखीय श्रृंखला में ⌈4/2⌉ = 2 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 14."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 14 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 4 = 16 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 16 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 4 = 16 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 16 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 206 = 369 − 206 = 163 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 206 = 163 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 12 mol alkyne yields 6 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 6 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(19)/2 = 19 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(19)/2 = 19 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 6."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 6 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 206 = 345 − 206 = 139 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 206 = 139 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (4 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 4 मोल से 4 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 4 × 5 = 20 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 20 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 3/3 = 1 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 3/3 = 1 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 119) − 206 = 357 − 206 = 151 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 119) − 206 = 151 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 8 mol alkyne yields 4 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 4 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(25)/2 = 25 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2×(25)/2 = 25 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 2×(25)/2 = 25 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2×(25)/2 = 25 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 1 × 3 = 3 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 3 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 1 × 3 = 3 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 3 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions.",
+        "hi": "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 6 carbons has ⌈6/2⌉ = 3 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "6 कार्बन की सममित रेखीय श्रृंखला में ⌈6/2⌉ = 3 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 123) − 209 = 369 − 209 = 160 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 123) − 209 = 160 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(7)/2 = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(7)/2 = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(7)/2 = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(7)/2 = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 1 × 6 = 6 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 1 × 6 = 6 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 6 मोल H₂।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol.",
+        "hi": "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "3 mol of alkyne trimerize to 1 mol of benzene derivative, so 15/3 = 5 mol."
+        ],
+        "hi": [
+          "3 मोल ऐल्काइन से 1 मोल बेंजीन व्युत्पन्न बनता है, अतः 15/3 = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions.",
+        "hi": "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A symmetric linear chain of 8 carbons has ⌈8/2⌉ = 4 chemically non-equivalent carbon positions."
+        ],
+        "hi": [
+          "8 कार्बन की सममित रेखीय श्रृंखला में ⌈8/2⌉ = 4 असमतुल्य स्थान होते हैं।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol.",
+        "hi": "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Resonance energy = (3 × 115) − 209 = 345 − 209 = 136 kJ/mol."
+        ],
+        "hi": [
+          "अनुनाद ऊर्जा = (3 × 115) − 209 = 136 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂.",
+        "hi": "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂; 4 mol alkyne yields 2 mol H₂."
+        ],
+        "hi": [
+          "समीकरण 2 R–C≡CH + 2 Na → 2 R–C≡CNa + H₂ से 2 मोल H₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2) + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; here 3×(10)/2 = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3×(10)/2 = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10.",
+        "hi": "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Wurtz coupling joins two R– groups (2 R–Br + 2 Na → R–R + 2 NaBr), doubling carbon count to 10."
+        ],
+        "hi": [
+          "वुर्ट्ज़ युग्मन में दो ऐल्किल समूह जुड़ते हैं, अतः कार्बन संख्या दोगुनी होकर 10 हो जाती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total).",
+        "hi": "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 RCOO⁻ → R–R + 2 CO₂ + 2 e⁻; thus 1 mol of carboxylate produces 1 mol of CO₂ (6 mol total)."
+        ],
+        "hi": [
+          "कोल्बे अभिक्रिया में 2 RCOO⁻ → R–R + 2 CO₂, अतः 6 मोल से 6 मोल CO₂ मुक्त होती है।"
+        ]
+      }
+    },
+    "chemistry-hydrocarbons_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each C=C double bond consumes 1 mol H₂, so 1 × 4 = 4 mol H₂.",
+        "hi": "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+      },
+      "steps": {
+        "en": [
+          "Each C=C double bond consumes 1 mol H₂, so 1 × 4 = 4 mol H₂."
+        ],
+        "hi": [
+          "प्रत्येक C=C द्वि-बंध में 1 मोल H₂ लगता है, अतः कुल = 4 मोल H₂।"
+        ]
+      }
+    }
+  }
+};

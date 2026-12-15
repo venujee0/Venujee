@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-magnetism-and-matter"]={"questions": [{"id": "physics-magnetism-and-matter_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.87 m", "hi": "16.87 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "33.74 m", "hi": "33.74 m"}]}, {"id": "physics-magnetism-and-matter_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "114.21 N", "hi": "114.21 N"}, {"en": "126.21 N", "hi": "126.21 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-magnetism-and-matter_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "460.0 kg·m²", "hi": "460.0 kg·m²"}, {"en": "552.0 kg·m²", "hi": "552.0 kg·m²"}, {"en": "92.0 kg·m²", "hi": "92.0 kg·m²"}, {"en": "184.0 kg·m²", "hi": "184.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1143 K and 244 K. Its maximum efficiency is:", "hi": "[JEE Main] 1143 K व 244 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.15%", "hi": "91.15%"}, {"en": "58.99%", "hi": "58.99%"}, {"en": "78.65%", "hi": "78.65%"}, {"en": "21.35%", "hi": "21.35%"}]}, {"id": "physics-magnetism-and-matter_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "44.19", "hi": "44.19"}, {"en": "88.38", "hi": "88.38"}, {"en": "22.09", "hi": "22.09"}, {"en": "59.19", "hi": "59.19"}]}, {"id": "physics-magnetism-and-matter_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (451 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 451 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "501.72 Hz", "hi": "501.72 Hz"}, {"en": "483.72 Hz", "hi": "483.72 Hz"}, {"en": "451 Hz", "hi": "451 Hz"}, {"en": "422.42 Hz", "hi": "422.42 Hz"}]}, {"id": "physics-magnetism-and-matter_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.55 m/s²", "hi": "0.55 m/s²"}, {"en": "0.275 m/s²", "hi": "0.275 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^2 / C^1 with % errors 0.3%, 2.4%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.3%, 2.4%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.8%", "hi": "6.8%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "2.8%", "hi": "2.8%"}]}, {"id": "physics-magnetism-and-matter_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "54.67 m", "hi": "54.67 m"}, {"en": "109.34 m", "hi": "109.34 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "27.34 m", "hi": "27.34 m"}]}, {"id": "physics-magnetism-and-matter_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "49.33 N", "hi": "49.33 N"}, {"en": "37.33 N", "hi": "37.33 N"}]}, {"id": "physics-magnetism-and-matter_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}, {"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1184 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 1184 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.57%", "hi": "52.57%"}, {"en": "82.6%", "hi": "82.6%"}, {"en": "70.1%", "hi": "70.1%"}, {"en": "29.9%", "hi": "29.9%"}]}, {"id": "physics-magnetism-and-matter_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.58", "hi": "31.58"}, {"en": "15.79", "hi": "15.79"}, {"en": "7.89", "hi": "7.89"}, {"en": "30.79", "hi": "30.79"}]}, {"id": "physics-magnetism-and-matter_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (285 Hz) approaches a stationary listener at 72 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 285 Hz ध्वनि स्रोत 72 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "379.57 Hz", "hi": "379.57 Hz"}, {"en": "361.57 Hz", "hi": "361.57 Hz"}, {"en": "235.19 Hz", "hi": "235.19 Hz"}, {"en": "285 Hz", "hi": "285 Hz"}]}, {"id": "physics-magnetism-and-matter_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^5 / C^2 with % errors 3.2%, 2.2%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 2.2%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "15.0%", "hi": "15.0%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-magnetism-and-matter_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "253.15 m", "hi": "253.15 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "126.58 m", "hi": "126.58 m"}, {"en": "506.3 m", "hi": "506.3 m"}]}, {"id": "physics-magnetism-and-matter_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "228.67 N", "hi": "228.67 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "216.67 N", "hi": "216.67 N"}, {"en": "270 N", "hi": "270 N"}]}, {"id": "physics-magnetism-and-matter_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1470.0 kg·m²", "hi": "1470.0 kg·m²"}, {"en": "1225.0 kg·m²", "hi": "1225.0 kg·m²"}, {"en": "490.0 kg·m²", "hi": "490.0 kg·m²"}, {"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 598 K and 322 K. Its maximum efficiency is:", "hi": "[JEE Main] 598 K व 322 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.85%", "hi": "53.85%"}, {"en": "58.65%", "hi": "58.65%"}, {"en": "46.15%", "hi": "46.15%"}, {"en": "34.61%", "hi": "34.61%"}]}, {"id": "physics-magnetism-and-matter_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.68", "hi": "9.68"}, {"en": "4.84", "hi": "4.84"}, {"en": "2.42", "hi": "2.42"}, {"en": "19.84", "hi": "19.84"}]}, {"id": "physics-magnetism-and-matter_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (553 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 553 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "709.25 Hz", "hi": "709.25 Hz"}, {"en": "691.25 Hz", "hi": "691.25 Hz"}, {"en": "460.83 Hz", "hi": "460.83 Hz"}, {"en": "553 Hz", "hi": "553 Hz"}]}, {"id": "physics-magnetism-and-matter_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.396 m/s²", "hi": "3.396 m/s²"}, {"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "1.698 m/s²", "hi": "1.698 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^5 / C^4 with % errors 1.7%, 0.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 0.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "3.0%", "hi": "3.0%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "10.7%", "hi": "10.7%"}]}, {"id": "physics-magnetism-and-matter_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "21.02 m", "hi": "21.02 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "42.05 m", "hi": "42.05 m"}, {"en": "42.05 m (alt 1)", "hi": "42.05 m (alt 1)"}]}, {"id": "physics-magnetism-and-matter_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "79.69 N", "hi": "79.69 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "67.69 N", "hi": "67.69 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-magnetism-and-matter_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1760.0 kg·m²", "hi": "1760.0 kg·m²"}, {"en": "2112.0 kg·m²", "hi": "2112.0 kg·m²"}, {"en": "352.0 kg·m²", "hi": "352.0 kg·m²"}, {"en": "704.0 kg·m²", "hi": "704.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 727 K and 279 K. Its maximum efficiency is:", "hi": "[JEE Main] 727 K व 279 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.12%", "hi": "74.12%"}, {"en": "46.21%", "hi": "46.21%"}, {"en": "61.62%", "hi": "61.62%"}, {"en": "38.38%", "hi": "38.38%"}]}, {"id": "physics-magnetism-and-matter_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "53.34", "hi": "53.34"}, {"en": "41.67", "hi": "41.67"}, {"en": "26.67", "hi": "26.67"}, {"en": "13.34", "hi": "13.34"}]}, {"id": "physics-magnetism-and-matter_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (339 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 339 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "369.4 Hz", "hi": "369.4 Hz"}, {"en": "351.4 Hz", "hi": "351.4 Hz"}, {"en": "339 Hz", "hi": "339 Hz"}, {"en": "327.44 Hz", "hi": "327.44 Hz"}]}, {"id": "physics-magnetism-and-matter_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^3 / C^1 with % errors 1.1%, 1.6%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.1%, 1.6%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "14.3%", "hi": "14.3%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "12.9%", "hi": "12.9%"}]}, {"id": "physics-magnetism-and-matter_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "18.05 m", "hi": "18.05 m"}, {"en": "18.05 m (alt 1)", "hi": "18.05 m (alt 1)"}, {"en": "9.03 m", "hi": "9.03 m"}]}, {"id": "physics-magnetism-and-matter_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "191.02 N", "hi": "191.02 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "203.02 N", "hi": "203.02 N"}]}, {"id": "physics-magnetism-and-matter_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "234.0 kg·m²", "hi": "234.0 kg·m²"}, {"en": "585.0 kg·m²", "hi": "585.0 kg·m²"}, {"en": "702.0 kg·m²", "hi": "702.0 kg·m²"}, {"en": "117.0 kg·m²", "hi": "117.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1188 K and 291 K. Its maximum efficiency is:", "hi": "[JEE Main] 1188 K व 291 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.51%", "hi": "75.51%"}, {"en": "88.01%", "hi": "88.01%"}, {"en": "24.49%", "hi": "24.49%"}, {"en": "56.63%", "hi": "56.63%"}]}, {"id": "physics-magnetism-and-matter_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.6", "hi": "18.6"}, {"en": "24.3", "hi": "24.3"}, {"en": "9.3", "hi": "9.3"}, {"en": "4.65", "hi": "4.65"}]}, {"id": "physics-magnetism-and-matter_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (638 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 638 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "774.71 Hz", "hi": "774.71 Hz"}, {"en": "542.3 Hz", "hi": "542.3 Hz"}, {"en": "792.71 Hz", "hi": "792.71 Hz"}, {"en": "638 Hz", "hi": "638 Hz"}]}, {"id": "physics-magnetism-and-matter_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^5 / C^2 with % errors 2.2%, 2.2%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.2%, 2.2%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.4%", "hi": "23.4%"}, {"en": "0.0%", "hi": "0.0%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "22.0%", "hi": "22.0%"}]}, {"id": "physics-magnetism-and-matter_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "31.95 m", "hi": "31.95 m"}, {"en": "63.89 m", "hi": "63.89 m"}, {"en": "127.78 m", "hi": "127.78 m"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-magnetism-and-matter_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "210 N", "hi": "210 N"}, {"en": "217.71 N", "hi": "217.71 N"}, {"en": "205.71 N", "hi": "205.71 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-magnetism-and-matter_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "495.0 kg·m²", "hi": "495.0 kg·m²"}, {"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "594.0 kg·m²", "hi": "594.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 931 K and 344 K. Its maximum efficiency is:", "hi": "[JEE Main] 931 K व 344 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.05%", "hi": "63.05%"}, {"en": "75.55%", "hi": "75.55%"}, {"en": "36.95%", "hi": "36.95%"}, {"en": "47.29%", "hi": "47.29%"}]}, {"id": "physics-magnetism-and-matter_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.69", "hi": "16.69"}, {"en": "33.38", "hi": "33.38"}, {"en": "8.35", "hi": "8.35"}, {"en": "31.69", "hi": "31.69"}]}, {"id": "physics-magnetism-and-matter_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (886 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 886 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "732.94 Hz", "hi": "732.94 Hz"}, {"en": "1119.85 Hz", "hi": "1119.85 Hz"}, {"en": "886 Hz", "hi": "886 Hz"}, {"en": "1137.85 Hz", "hi": "1137.85 Hz"}]}, {"id": "physics-magnetism-and-matter_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.653 m/s²", "hi": "0.653 m/s²"}, {"en": "1.306 m/s²", "hi": "1.306 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^2 / C^1 with % errors 0.3%, 1.7%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.3%, 1.7%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.8%", "hi": "0.8%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "2.8%", "hi": "2.8%"}]}, {"id": "physics-magnetism-and-matter_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "180.0 m (alt 1)", "hi": "180.0 m (alt 1)"}, {"en": "180.0 m", "hi": "180.0 m"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-magnetism-and-matter_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "222.04 N", "hi": "222.04 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "234.04 N", "hi": "234.04 N"}]}, {"id": "physics-magnetism-and-matter_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "1.5 kg·m²", "hi": "1.5 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1128 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 1128 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.32%", "hi": "54.32%"}, {"en": "72.43%", "hi": "72.43%"}, {"en": "84.93%", "hi": "84.93%"}, {"en": "27.57%", "hi": "27.57%"}]}, {"id": "physics-magnetism-and-matter_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.15", "hi": "6.15"}, {"en": "24.6", "hi": "24.6"}, {"en": "27.3", "hi": "27.3"}, {"en": "12.3", "hi": "12.3"}]}, {"id": "physics-magnetism-and-matter_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (551 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 551 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "687.07 Hz", "hi": "687.07 Hz"}, {"en": "669.07 Hz", "hi": "669.07 Hz"}, {"en": "551 Hz", "hi": "551 Hz"}, {"en": "468.35 Hz", "hi": "468.35 Hz"}]}, {"id": "physics-magnetism-and-matter_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.42 m/s²", "hi": "1.42 m/s²"}, {"en": "2.84 m/s²", "hi": "2.84 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^5 / C^2 with % errors 2.4%, 2.0%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 2.0%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "28.8%", "hi": "28.8%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "30.2%", "hi": "30.2%"}]}, {"id": "physics-magnetism-and-matter_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "396.9 m", "hi": "396.9 m"}, {"en": "740.62 m", "hi": "740.62 m"}, {"en": "185.16 m", "hi": "185.16 m"}, {"en": "370.31 m", "hi": "370.31 m"}]}, {"id": "physics-magnetism-and-matter_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "67.61 N", "hi": "67.61 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "55.61 N", "hi": "55.61 N"}]}, {"id": "physics-magnetism-and-matter_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}, {"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 644 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 644 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.38%", "hi": "57.38%"}, {"en": "44.88%", "hi": "44.88%"}, {"en": "55.12%", "hi": "55.12%"}, {"en": "33.66%", "hi": "33.66%"}]}, {"id": "physics-magnetism-and-matter_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.43", "hi": "24.43"}, {"en": "18.86", "hi": "18.86"}, {"en": "4.71", "hi": "4.71"}, {"en": "9.43", "hi": "9.43"}]}, {"id": "physics-magnetism-and-matter_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (742 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 742 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "742 Hz", "hi": "742 Hz"}, {"en": "932.06 Hz", "hi": "932.06 Hz"}, {"en": "624.46 Hz", "hi": "624.46 Hz"}, {"en": "914.06 Hz", "hi": "914.06 Hz"}]}, {"id": "physics-magnetism-and-matter_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.666 m/s²", "hi": "1.666 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^5 / C^1 with % errors 1.8%, 2.8%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.8%, 2.8%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.8%", "hi": "7.8%"}, {"en": "21.6%", "hi": "21.6%"}, {"en": "20.2%", "hi": "20.2%"}, {"en": "7.2%", "hi": "7.2%"}]}, {"id": "physics-magnetism-and-matter_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.9 m", "hi": "4.9 m"}, {"en": "9.8 m", "hi": "9.8 m"}, {"en": "2.45 m", "hi": "2.45 m"}, {"en": "19.6 m", "hi": "19.6 m"}]}, {"id": "physics-magnetism-and-matter_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "94.76 N", "hi": "94.76 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "82.76 N", "hi": "82.76 N"}]}, {"id": "physics-magnetism-and-matter_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "412.5 kg·m²", "hi": "412.5 kg·m²"}, {"en": "343.75 kg·m²", "hi": "343.75 kg·m²"}, {"en": "68.75 kg·m²", "hi": "68.75 kg·m²"}, {"en": "137.5 kg·m²", "hi": "137.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 577 K and 370 K. Its maximum efficiency is:", "hi": "[JEE Main] 577 K व 370 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.38%", "hi": "48.38%"}, {"en": "64.12%", "hi": "64.12%"}, {"en": "26.91%", "hi": "26.91%"}, {"en": "35.88%", "hi": "35.88%"}]}, {"id": "physics-magnetism-and-matter_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "66.82", "hi": "66.82"}, {"en": "81.82", "hi": "81.82"}, {"en": "33.41", "hi": "33.41"}, {"en": "133.64", "hi": "133.64"}]}, {"id": "physics-magnetism-and-matter_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (376 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 376 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "456.57 Hz", "hi": "456.57 Hz"}, {"en": "319.6 Hz", "hi": "319.6 Hz"}, {"en": "474.57 Hz", "hi": "474.57 Hz"}, {"en": "376 Hz", "hi": "376 Hz"}]}, {"id": "physics-magnetism-and-matter_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^5 / C^4 with % errors 0.9%, 2.2%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 2.2%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "25.8%", "hi": "25.8%"}, {"en": "24.4%", "hi": "24.4%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-magnetism-and-matter_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.2 m", "hi": "14.2 m"}, {"en": "19.6 m", "hi": "19.6 m"}, {"en": "7.1 m", "hi": "7.1 m"}, {"en": "3.55 m", "hi": "3.55 m"}]}, {"id": "physics-magnetism-and-matter_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "118.21 N", "hi": "118.21 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "106.21 N", "hi": "106.21 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-magnetism-and-matter_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1192 K and 231 K. Its maximum efficiency is:", "hi": "[JEE Main] 1192 K व 231 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.47%", "hi": "60.47%"}, {"en": "93.12%", "hi": "93.12%"}, {"en": "19.38%", "hi": "19.38%"}, {"en": "80.62%", "hi": "80.62%"}]}, {"id": "physics-magnetism-and-matter_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "148.14", "hi": "148.14"}, {"en": "37.03", "hi": "37.03"}, {"en": "74.07", "hi": "74.07"}, {"en": "89.07", "hi": "89.07"}]}, {"id": "physics-magnetism-and-matter_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (572 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 572 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "670.62 Hz", "hi": "670.62 Hz"}, {"en": "572 Hz", "hi": "572 Hz"}, {"en": "498.67 Hz", "hi": "498.67 Hz"}, {"en": "688.62 Hz", "hi": "688.62 Hz"}]}, {"id": "physics-magnetism-and-matter_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.853 m/s²", "hi": "0.853 m/s²"}, {"en": "1.706 m/s²", "hi": "1.706 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^3 / C^2 with % errors 0.7%, 1.0%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.0%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.7%", "hi": "8.7%"}, {"en": "3.5%", "hi": "3.5%"}, {"en": "1.3%", "hi": "1.3%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-magnetism-and-matter_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "335.88 m", "hi": "335.88 m"}, {"en": "671.76 m", "hi": "671.76 m"}, {"en": "167.94 m", "hi": "167.94 m"}]}, {"id": "physics-magnetism-and-matter_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "144.38 N", "hi": "144.38 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "156.38 N", "hi": "156.38 N"}]}, {"id": "physics-magnetism-and-matter_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}, {"en": "484.0 kg·m²", "hi": "484.0 kg·m²"}, {"en": "242.0 kg·m²", "hi": "242.0 kg·m²"}, {"en": "1210.0 kg·m²", "hi": "1210.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 946 K and 239 K. Its maximum efficiency is:", "hi": "[JEE Main] 946 K व 239 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "87.24%", "hi": "87.24%"}, {"en": "56.05%", "hi": "56.05%"}, {"en": "74.74%", "hi": "74.74%"}, {"en": "25.26%", "hi": "25.26%"}]}, {"id": "physics-magnetism-and-matter_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.64", "hi": "25.64"}, {"en": "12.82", "hi": "12.82"}, {"en": "40.64", "hi": "40.64"}, {"en": "51.28", "hi": "51.28"}]}, {"id": "physics-magnetism-and-matter_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (251 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 251 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "202.23 Hz", "hi": "202.23 Hz"}, {"en": "330.78 Hz", "hi": "330.78 Hz"}, {"en": "251 Hz", "hi": "251 Hz"}, {"en": "348.78 Hz", "hi": "348.78 Hz"}]}, {"id": "physics-magnetism-and-matter_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.258 m/s²", "hi": "1.258 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "0.629 m/s²", "hi": "0.629 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^3 / C^2 with % errors 0.3%, 2.0%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 2.0%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.3%", "hi": "3.3%"}, {"en": "3.1%", "hi": "3.1%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "10.3%", "hi": "10.3%"}]}, {"id": "physics-magnetism-and-matter_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "37.81 m", "hi": "37.81 m"}, {"en": "302.5 m", "hi": "302.5 m"}, {"en": "75.63 m", "hi": "75.63 m"}, {"en": "151.26 m", "hi": "151.26 m"}]}, {"id": "physics-magnetism-and-matter_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "270 N", "hi": "270 N"}, {"en": "240.0 N", "hi": "240.0 N"}, {"en": "252.0 N", "hi": "252.0 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-magnetism-and-matter_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "544.0 kg·m²", "hi": "544.0 kg·m²"}, {"en": "1360.0 kg·m²", "hi": "1360.0 kg·m²"}, {"en": "272.0 kg·m²", "hi": "272.0 kg·m²"}, {"en": "1632.0 kg·m²", "hi": "1632.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 885 K and 366 K. Its maximum efficiency is:", "hi": "[JEE Main] 885 K व 366 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.98%", "hi": "43.98%"}, {"en": "58.64%", "hi": "58.64%"}, {"en": "71.14%", "hi": "71.14%"}, {"en": "41.36%", "hi": "41.36%"}]}, {"id": "physics-magnetism-and-matter_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "6.25", "hi": "6.25"}, {"en": "27.5", "hi": "27.5"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "physics-magnetism-and-matter_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (477 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 477 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "441.91 Hz", "hi": "441.91 Hz"}, {"en": "477 Hz", "hi": "477 Hz"}, {"en": "518.15 Hz", "hi": "518.15 Hz"}, {"en": "536.15 Hz", "hi": "536.15 Hz"}]}, {"id": "physics-magnetism-and-matter_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^2 / C^3 with % errors 1.5%, 2.5%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.5%, 2.5%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.9%", "hi": "13.9%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "2.5%", "hi": "2.5%"}]}, {"id": "physics-magnetism-and-matter_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.9 m", "hi": "16.9 m"}, {"en": "12.68 m", "hi": "12.68 m"}, {"en": "25.36 m", "hi": "25.36 m"}, {"en": "6.34 m", "hi": "6.34 m"}]}, {"id": "physics-magnetism-and-matter_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150.0 N", "hi": "150.0 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "162.0 N", "hi": "162.0 N"}, {"en": "270 N", "hi": "270 N"}]}, {"id": "physics-magnetism-and-matter_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2016.0 kg·m²", "hi": "2016.0 kg·m²"}, {"en": "336.0 kg·m²", "hi": "336.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}, {"en": "1680.0 kg·m²", "hi": "1680.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 850 K and 339 K. Its maximum efficiency is:", "hi": "[JEE Main] 850 K व 339 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.09%", "hi": "45.09%"}, {"en": "72.62%", "hi": "72.62%"}, {"en": "60.12%", "hi": "60.12%"}, {"en": "39.88%", "hi": "39.88%"}]}, {"id": "physics-magnetism-and-matter_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "89.54", "hi": "89.54"}, {"en": "37.27", "hi": "37.27"}, {"en": "149.08", "hi": "149.08"}, {"en": "74.54", "hi": "74.54"}]}, {"id": "physics-magnetism-and-matter_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (688 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 688 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "863.17 Hz", "hi": "863.17 Hz"}, {"en": "881.17 Hz", "hi": "881.17 Hz"}, {"en": "688 Hz", "hi": "688 Hz"}, {"en": "571.93 Hz", "hi": "571.93 Hz"}]}, {"id": "physics-magnetism-and-matter_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^5 / C^2 with % errors 0.7%, 1.1%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.1%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.2%", "hi": "5.2%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "3.4%", "hi": "3.4%"}]}, {"id": "physics-magnetism-and-matter_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "21.6 m", "hi": "21.6 m"}, {"en": "43.2 m", "hi": "43.2 m"}, {"en": "86.4 m", "hi": "86.4 m"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-magnetism-and-matter_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "227.76 N", "hi": "227.76 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "239.76 N", "hi": "239.76 N"}]}, {"id": "physics-magnetism-and-matter_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 854 K and 206 K. Its maximum efficiency is:", "hi": "[JEE Main] 854 K व 206 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "88.38%", "hi": "88.38%"}, {"en": "75.88%", "hi": "75.88%"}, {"en": "56.91%", "hi": "56.91%"}, {"en": "24.12%", "hi": "24.12%"}]}, {"id": "physics-magnetism-and-matter_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.49", "hi": "50.49"}, {"en": "35.49", "hi": "35.49"}, {"en": "17.75", "hi": "17.75"}, {"en": "70.98", "hi": "70.98"}]}, {"id": "physics-magnetism-and-matter_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (667 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 667 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "667 Hz", "hi": "667 Hz"}, {"en": "797.31 Hz", "hi": "797.31 Hz"}, {"en": "779.31 Hz", "hi": "779.31 Hz"}, {"en": "582.98 Hz", "hi": "582.98 Hz"}]}, {"id": "physics-magnetism-and-matter_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^4 / C^1 with % errors 0.7%, 2.6%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.7%, 2.6%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "15.8%", "hi": "15.8%"}]}, {"id": "physics-magnetism-and-matter_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "54.45 m", "hi": "54.45 m"}, {"en": "54.45 m (alt 1)", "hi": "54.45 m (alt 1)"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "27.23 m", "hi": "27.23 m"}]}, {"id": "physics-magnetism-and-matter_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "108.39 N", "hi": "108.39 N"}, {"en": "120.39 N", "hi": "120.39 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-magnetism-and-matter_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 864 K and 403 K. Its maximum efficiency is:", "hi": "[JEE Main] 864 K व 403 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.02%", "hi": "40.02%"}, {"en": "53.36%", "hi": "53.36%"}, {"en": "65.86%", "hi": "65.86%"}, {"en": "46.64%", "hi": "46.64%"}]}, {"id": "physics-magnetism-and-matter_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 50 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 50 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.5", "hi": "24.5"}, {"en": "97.98", "hi": "97.98"}, {"en": "48.99", "hi": "48.99"}, {"en": "63.99", "hi": "63.99"}]}, {"id": "physics-magnetism-and-matter_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (576 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 576 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "684.76 Hz", "hi": "684.76 Hz"}, {"en": "497.06 Hz", "hi": "497.06 Hz"}, {"en": "576 Hz", "hi": "576 Hz"}, {"en": "702.76 Hz", "hi": "702.76 Hz"}]}, {"id": "physics-magnetism-and-matter_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.21 m/s²", "hi": "1.21 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "2.42 m/s²", "hi": "2.42 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^4 / C^4 with % errors 1.5%, 1.2%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.5%, 1.2%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.5%", "hi": "23.5%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "22.1%", "hi": "22.1%"}, {"en": "12.5%", "hi": "12.5%"}]}, {"id": "physics-magnetism-and-matter_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.26 m", "hi": "101.26 m"}, {"en": "25.32 m", "hi": "25.32 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "50.63 m", "hi": "50.63 m"}]}, {"id": "physics-magnetism-and-matter_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "166.59 N", "hi": "166.59 N"}, {"en": "154.59 N", "hi": "154.59 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-magnetism-and-matter_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}, {"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1159 K and 296 K. Its maximum efficiency is:", "hi": "[JEE Main] 1159 K व 296 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.54%", "hi": "25.54%"}, {"en": "86.96%", "hi": "86.96%"}, {"en": "55.84%", "hi": "55.84%"}, {"en": "74.46%", "hi": "74.46%"}]}, {"id": "physics-magnetism-and-matter_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.1", "hi": "16.1"}, {"en": "8.05", "hi": "8.05"}, {"en": "23.05", "hi": "23.05"}, {"en": "4.03", "hi": "4.03"}]}, {"id": "physics-magnetism-and-matter_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (913 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 913 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "742.63 Hz", "hi": "742.63 Hz"}, {"en": "1202.81 Hz", "hi": "1202.81 Hz"}, {"en": "1184.81 Hz", "hi": "1184.81 Hz"}, {"en": "913 Hz", "hi": "913 Hz"}]}, {"id": "physics-magnetism-and-matter_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.244 m/s²", "hi": "1.244 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.488 m/s²", "hi": "2.488 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^1 / C^4 with % errors 1.8%, 3.4%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 3.4%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.2%", "hi": "7.2%"}, {"en": "11.8%", "hi": "11.8%"}, {"en": "20.0%", "hi": "20.0%"}, {"en": "18.6%", "hi": "18.6%"}]}, {"id": "physics-magnetism-and-matter_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.51 m", "hi": "1.51 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "3.02 m", "hi": "3.02 m"}, {"en": "0.76 m", "hi": "0.76 m"}]}, {"id": "physics-magnetism-and-matter_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "218.22 N", "hi": "218.22 N"}, {"en": "206.22 N", "hi": "206.22 N"}, {"en": "225 N", "hi": "225 N"}]}, {"id": "physics-magnetism-and-matter_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 606 K and 318 K. Its maximum efficiency is:", "hi": "[JEE Main] 606 K व 318 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.02%", "hi": "60.02%"}, {"en": "52.48%", "hi": "52.48%"}, {"en": "35.64%", "hi": "35.64%"}, {"en": "47.52%", "hi": "47.52%"}]}, {"id": "physics-magnetism-and-matter_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.33", "hi": "55.33"}, {"en": "110.66", "hi": "110.66"}, {"en": "27.66", "hi": "27.66"}, {"en": "70.33", "hi": "70.33"}]}, {"id": "physics-magnetism-and-matter_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (303 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 303 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "352.48 Hz", "hi": "352.48 Hz"}, {"en": "303 Hz", "hi": "303 Hz"}, {"en": "276.94 Hz", "hi": "276.94 Hz"}, {"en": "334.48 Hz", "hi": "334.48 Hz"}]}, {"id": "physics-magnetism-and-matter_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "1.972 m/s²", "hi": "1.972 m/s²"}, {"en": "3.944 m/s²", "hi": "3.944 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q136", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^3 / C^3 with % errors 1.4%, 3.0%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.4%, 3.0%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "21.9%", "hi": "21.9%"}, {"en": "20.5%", "hi": "20.5%"}, {"en": "2.5%", "hi": "2.5%"}]}, {"id": "physics-magnetism-and-matter_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "153.6 m", "hi": "153.6 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "38.4 m", "hi": "38.4 m"}, {"en": "76.8 m", "hi": "76.8 m"}]}, {"id": "physics-magnetism-and-matter_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "96.0 N", "hi": "96.0 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "108.0 N", "hi": "108.0 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-magnetism-and-matter_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "43.75 kg·m²", "hi": "43.75 kg·m²"}, {"en": "262.5 kg·m²", "hi": "262.5 kg·m²"}, {"en": "218.75 kg·m²", "hi": "218.75 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 821 K and 390 K. Its maximum efficiency is:", "hi": "[JEE Main] 821 K व 390 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.5%", "hi": "47.5%"}, {"en": "52.5%", "hi": "52.5%"}, {"en": "39.38%", "hi": "39.38%"}, {"en": "65.0%", "hi": "65.0%"}]}, {"id": "physics-magnetism-and-matter_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.34", "hi": "11.34"}, {"en": "45.36", "hi": "45.36"}, {"en": "37.68", "hi": "37.68"}, {"en": "22.68", "hi": "22.68"}]}, {"id": "physics-magnetism-and-matter_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (399 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 399 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "452.2 Hz", "hi": "452.2 Hz"}, {"en": "470.2 Hz", "hi": "470.2 Hz"}, {"en": "399 Hz", "hi": "399 Hz"}, {"en": "357.0 Hz", "hi": "357.0 Hz"}]}, {"id": "physics-magnetism-and-matter_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.334 m/s²", "hi": "1.334 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q144", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^1 / C^4 with % errors 2.8%, 3.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 3.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.6%", "hi": "19.6%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "18.2%", "hi": "18.2%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-magnetism-and-matter_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "27.44 m", "hi": "27.44 m"}, {"en": "13.72 m", "hi": "13.72 m"}, {"en": "54.88 m", "hi": "54.88 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-magnetism-and-matter_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "38.05 N", "hi": "38.05 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "50.05 N", "hi": "50.05 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-magnetism-and-matter_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1361.25 kg·m²", "hi": "1361.25 kg·m²"}, {"en": "1633.5 kg·m²", "hi": "1633.5 kg·m²"}, {"en": "272.25 kg·m²", "hi": "272.25 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1182 K and 302 K. Its maximum efficiency is:", "hi": "[JEE Main] 1182 K व 302 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.45%", "hi": "74.45%"}, {"en": "86.95%", "hi": "86.95%"}, {"en": "55.84%", "hi": "55.84%"}, {"en": "25.55%", "hi": "25.55%"}]}, {"id": "physics-magnetism-and-matter_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.57", "hi": "17.57"}, {"en": "8.79", "hi": "8.79"}, {"en": "32.57", "hi": "32.57"}, {"en": "35.14", "hi": "35.14"}]}, {"id": "physics-magnetism-and-matter_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (396 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 396 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "484.32 Hz", "hi": "484.32 Hz"}, {"en": "396 Hz", "hi": "396 Hz"}, {"en": "334.93 Hz", "hi": "334.93 Hz"}, {"en": "502.32 Hz", "hi": "502.32 Hz"}]}, {"id": "physics-magnetism-and-matter_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q152", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^3 / C^3 with % errors 3.4%, 3.5%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 3.5%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.0%", "hi": "1.0%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "21.4%", "hi": "21.4%"}, {"en": "20.0%", "hi": "20.0%"}]}, {"id": "physics-magnetism-and-matter_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "66.15 m", "hi": "66.15 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "264.6 m", "hi": "264.6 m"}, {"en": "132.3 m", "hi": "132.3 m"}]}, {"id": "physics-magnetism-and-matter_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "127.86 N", "hi": "127.86 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "115.86 N", "hi": "115.86 N"}]}, {"id": "physics-magnetism-and-matter_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 805 K and 283 K. Its maximum efficiency is:", "hi": "[JEE Main] 805 K व 283 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.34%", "hi": "77.34%"}, {"en": "64.84%", "hi": "64.84%"}, {"en": "35.16%", "hi": "35.16%"}, {"en": "48.63%", "hi": "48.63%"}]}, {"id": "physics-magnetism-and-matter_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.71", "hi": "50.71"}, {"en": "35.71", "hi": "35.71"}, {"en": "17.86", "hi": "17.86"}, {"en": "71.42", "hi": "71.42"}]}, {"id": "physics-magnetism-and-matter_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (473 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 473 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "444.25 Hz", "hi": "444.25 Hz"}, {"en": "523.72 Hz", "hi": "523.72 Hz"}, {"en": "473 Hz", "hi": "473 Hz"}, {"en": "505.72 Hz", "hi": "505.72 Hz"}]}, {"id": "physics-magnetism-and-matter_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "0.626 m/s²", "hi": "0.626 m/s²"}, {"en": "0.313 m/s²", "hi": "0.313 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q160", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^4 / C^3 with % errors 1.7%, 0.9%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 0.9%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.9%", "hi": "11.9%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "10.5%", "hi": "10.5%"}]}, {"id": "physics-magnetism-and-matter_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "153.02 m", "hi": "153.02 m"}, {"en": "306.04 m", "hi": "306.04 m"}, {"en": "76.51 m", "hi": "76.51 m"}, {"en": "422.5 m", "hi": "422.5 m"}]}, {"id": "physics-magnetism-and-matter_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "171.05 N", "hi": "171.05 N"}, {"en": "183.05 N", "hi": "183.05 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-magnetism-and-matter_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 520 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 520 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.04%", "hi": "44.04%"}, {"en": "41.97%", "hi": "41.97%"}, {"en": "55.96%", "hi": "55.96%"}, {"en": "68.46%", "hi": "68.46%"}]}, {"id": "physics-magnetism-and-matter_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.81", "hi": "11.81"}, {"en": "23.62", "hi": "23.62"}, {"en": "38.62", "hi": "38.62"}, {"en": "47.24", "hi": "47.24"}]}, {"id": "physics-magnetism-and-matter_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (889 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 889 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1109.19 Hz", "hi": "1109.19 Hz"}, {"en": "1091.19 Hz", "hi": "1091.19 Hz"}, {"en": "889 Hz", "hi": "889 Hz"}, {"en": "750.02 Hz", "hi": "750.02 Hz"}]}, {"id": "physics-magnetism-and-matter_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.272 m/s²", "hi": "8.272 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.136 m/s²", "hi": "4.136 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^1 / C^3 with % errors 0.6%, 0.6%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 0.6%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.4%", "hi": "2.4%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "1.6%", "hi": "1.6%"}]}, {"id": "physics-magnetism-and-matter_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "184.9 m", "hi": "184.9 m"}, {"en": "235.86 m", "hi": "235.86 m"}, {"en": "117.93 m", "hi": "117.93 m"}, {"en": "58.97 m", "hi": "58.97 m"}]}, {"id": "physics-magnetism-and-matter_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "141.18 N", "hi": "141.18 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "153.18 N", "hi": "153.18 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-magnetism-and-matter_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "16.5 kg·m²", "hi": "16.5 kg·m²"}, {"en": "2.75 kg·m²", "hi": "2.75 kg·m²"}, {"en": "5.5 kg·m²", "hi": "5.5 kg·m²"}, {"en": "13.75 kg·m²", "hi": "13.75 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 906 K and 210 K. Its maximum efficiency is:", "hi": "[JEE Main] 906 K व 210 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "23.18%", "hi": "23.18%"}, {"en": "89.32%", "hi": "89.32%"}, {"en": "76.82%", "hi": "76.82%"}, {"en": "57.61%", "hi": "57.61%"}]}, {"id": "physics-magnetism-and-matter_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "48.67", "hi": "48.67"}, {"en": "16.84", "hi": "16.84"}, {"en": "33.67", "hi": "33.67"}, {"en": "67.34", "hi": "67.34"}]}, {"id": "physics-magnetism-and-matter_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (591 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 591 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "591 Hz", "hi": "591 Hz"}, {"en": "720.59 Hz", "hi": "720.59 Hz"}, {"en": "510.0 Hz", "hi": "510.0 Hz"}, {"en": "702.59 Hz", "hi": "702.59 Hz"}]}, {"id": "physics-magnetism-and-matter_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.416 m/s²", "hi": "2.416 m/s²"}, {"en": "1.208 m/s²", "hi": "1.208 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^1 / C^2 with % errors 1.8%, 2.5%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 2.5%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "11.7%", "hi": "11.7%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "13.1%", "hi": "13.1%"}]}, {"id": "physics-magnetism-and-matter_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.4 m", "hi": "7.4 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "29.6 m", "hi": "29.6 m"}, {"en": "14.8 m", "hi": "14.8 m"}]}, {"id": "physics-magnetism-and-matter_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "38.26 N", "hi": "38.26 N"}, {"en": "50.26 N", "hi": "50.26 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-magnetism-and-matter_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "756.25 kg·m²", "hi": "756.25 kg·m²"}, {"en": "3781.25 kg·m²", "hi": "3781.25 kg·m²"}, {"en": "1512.5 kg·m²", "hi": "1512.5 kg·m²"}, {"en": "4537.5 kg·m²", "hi": "4537.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1024 K and 306 K. Its maximum efficiency is:", "hi": "[JEE Main] 1024 K व 306 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.59%", "hi": "52.59%"}, {"en": "70.12%", "hi": "70.12%"}, {"en": "29.88%", "hi": "29.88%"}, {"en": "82.62%", "hi": "82.62%"}]}, {"id": "physics-magnetism-and-matter_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.6", "hi": "14.6"}, {"en": "7.3", "hi": "7.3"}, {"en": "3.65", "hi": "3.65"}, {"en": "22.3", "hi": "22.3"}]}, {"id": "physics-magnetism-and-matter_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (892 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 892 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1101.14 Hz", "hi": "1101.14 Hz"}, {"en": "758.2 Hz", "hi": "758.2 Hz"}, {"en": "892 Hz", "hi": "892 Hz"}, {"en": "1083.14 Hz", "hi": "1083.14 Hz"}]}, {"id": "physics-magnetism-and-matter_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.328 m/s²", "hi": "3.328 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "1.664 m/s²", "hi": "1.664 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^5 / C^2 with % errors 3.2%, 2.4%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 2.4%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "33.0%", "hi": "33.0%"}, {"en": "31.6%", "hi": "31.6%"}, {"en": "9.0%", "hi": "9.0%"}]}, {"id": "physics-magnetism-and-matter_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "122.35 N", "hi": "122.35 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "134.35 N", "hi": "134.35 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-magnetism-and-matter_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1163.75 kg·m²", "hi": "1163.75 kg·m²"}, {"en": "465.5 kg·m²", "hi": "465.5 kg·m²"}, {"en": "1396.5 kg·m²", "hi": "1396.5 kg·m²"}, {"en": "232.75 kg·m²", "hi": "232.75 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 836 K and 301 K. Its maximum efficiency is:", "hi": "[JEE Main] 836 K व 301 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.5%", "hi": "76.5%"}, {"en": "36.0%", "hi": "36.0%"}, {"en": "48.0%", "hi": "48.0%"}, {"en": "64.0%", "hi": "64.0%"}]}, {"id": "physics-magnetism-and-matter_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "174.96", "hi": "174.96"}, {"en": "87.48", "hi": "87.48"}, {"en": "43.74", "hi": "43.74"}, {"en": "102.48", "hi": "102.48"}]}, {"id": "physics-magnetism-and-matter_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (544 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 544 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "737.69 Hz", "hi": "737.69 Hz"}, {"en": "719.69 Hz", "hi": "719.69 Hz"}, {"en": "544 Hz", "hi": "544 Hz"}, {"en": "437.26 Hz", "hi": "437.26 Hz"}]}, {"id": "physics-magnetism-and-matter_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^4 / C^1 with % errors 3.2%, 1.8%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 1.8%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "22.3%", "hi": "22.3%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "20.9%", "hi": "20.9%"}]}, {"id": "physics-magnetism-and-matter_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "306.28 m", "hi": "306.28 m"}, {"en": "153.14 m", "hi": "153.14 m"}, {"en": "76.57 m", "hi": "76.57 m"}, {"en": "240.1 m", "hi": "240.1 m"}]}, {"id": "physics-magnetism-and-matter_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "197.26 N", "hi": "197.26 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "185.26 N", "hi": "185.26 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-magnetism-and-matter_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 501 K and 334 K. Its maximum efficiency is:", "hi": "[JEE Main] 501 K व 334 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.67%", "hi": "66.67%"}, {"en": "45.83%", "hi": "45.83%"}, {"en": "25.0%", "hi": "25.0%"}, {"en": "33.33%", "hi": "33.33%"}]}, {"id": "physics-magnetism-and-matter_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.66", "hi": "17.66"}, {"en": "23.83", "hi": "23.83"}, {"en": "8.83", "hi": "8.83"}, {"en": "4.42", "hi": "4.42"}]}, {"id": "physics-magnetism-and-matter_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (772 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 772 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "861.99 Hz", "hi": "861.99 Hz"}, {"en": "711.33 Hz", "hi": "711.33 Hz"}, {"en": "843.99 Hz", "hi": "843.99 Hz"}, {"en": "772 Hz", "hi": "772 Hz"}]}, {"id": "physics-magnetism-and-matter_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.762 m/s²", "hi": "1.762 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "0.881 m/s²", "hi": "0.881 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q198", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^3 / C^4 with % errors 0.8%, 0.4%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.8%, 0.4%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.4%", "hi": "16.4%"}, {"en": "14.0%", "hi": "14.0%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "17.8%", "hi": "17.8%"}]}, {"id": "physics-magnetism-and-matter_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "62.5 m", "hi": "62.5 m"}, {"en": "2.1 m", "hi": "2.1 m"}, {"en": "8.38 m", "hi": "8.38 m"}, {"en": "4.19 m", "hi": "4.19 m"}]}, {"id": "physics-magnetism-and-matter_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "219.41 N", "hi": "219.41 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "207.41 N", "hi": "207.41 N"}]}, {"id": "physics-magnetism-and-matter_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1721.25 kg·m²", "hi": "1721.25 kg·m²"}, {"en": "2065.5 kg·m²", "hi": "2065.5 kg·m²"}, {"en": "344.25 kg·m²", "hi": "344.25 kg·m²"}, {"en": "688.5 kg·m²", "hi": "688.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 475 K and 293 K. Its maximum efficiency is:", "hi": "[JEE Main] 475 K व 293 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.68%", "hi": "61.68%"}, {"en": "38.32%", "hi": "38.32%"}, {"en": "28.74%", "hi": "28.74%"}, {"en": "50.82%", "hi": "50.82%"}]}, {"id": "physics-magnetism-and-matter_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.77", "hi": "2.77"}, {"en": "5.55", "hi": "5.55"}, {"en": "20.55", "hi": "20.55"}, {"en": "11.1", "hi": "11.1"}]}, {"id": "physics-magnetism-and-matter_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (731 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 731 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "731 Hz", "hi": "731 Hz"}, {"en": "627.63 Hz", "hi": "627.63 Hz"}, {"en": "875.14 Hz", "hi": "875.14 Hz"}, {"en": "893.14 Hz", "hi": "893.14 Hz"}]}, {"id": "physics-magnetism-and-matter_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q206", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^5 / C^1 with % errors 1.6%, 2.8%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 2.8%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.7%", "hi": "5.7%"}, {"en": "21.5%", "hi": "21.5%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "20.1%", "hi": "20.1%"}]}, {"id": "physics-magnetism-and-matter_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "156.84 m", "hi": "156.84 m"}, {"en": "78.42 m", "hi": "78.42 m"}, {"en": "313.68 m", "hi": "313.68 m"}, {"en": "168.1 m", "hi": "168.1 m"}]}, {"id": "physics-magnetism-and-matter_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "121.38 N", "hi": "121.38 N"}, {"en": "109.38 N", "hi": "109.38 N"}]}, {"id": "physics-magnetism-and-matter_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1187 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 1187 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.04%", "hi": "85.04%"}, {"en": "27.46%", "hi": "27.46%"}, {"en": "54.41%", "hi": "54.41%"}, {"en": "72.54%", "hi": "72.54%"}]}, {"id": "physics-magnetism-and-matter_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "103.48", "hi": "103.48"}, {"en": "51.74", "hi": "51.74"}, {"en": "25.87", "hi": "25.87"}, {"en": "66.74", "hi": "66.74"}]}, {"id": "physics-magnetism-and-matter_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (516 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 516 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "516 Hz", "hi": "516 Hz"}, {"en": "573.19 Hz", "hi": "573.19 Hz"}, {"en": "481.98 Hz", "hi": "481.98 Hz"}, {"en": "555.19 Hz", "hi": "555.19 Hz"}]}, {"id": "physics-magnetism-and-matter_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.995 m/s²", "hi": "4.995 m/s²"}, {"en": "9.99 m/s²", "hi": "9.99 m/s²"}, {"en": "6.25 m/s²", "hi": "6.25 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^3 / C^1 with % errors 1.7%, 0.5%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.7%, 0.5%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.1%", "hi": "13.1%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "11.7%", "hi": "11.7%"}, {"en": "8.7%", "hi": "8.7%"}]}, {"id": "physics-magnetism-and-matter_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 44 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 44 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.97 m", "hi": "12.97 m"}, {"en": "6.49 m", "hi": "6.49 m"}, {"en": "193.6 m", "hi": "193.6 m"}, {"en": "25.94 m", "hi": "25.94 m"}]}, {"id": "physics-magnetism-and-matter_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "49.71 N", "hi": "49.71 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "37.71 N", "hi": "37.71 N"}]}, {"id": "physics-magnetism-and-matter_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "635.25 kg·m²", "hi": "635.25 kg·m²"}, {"en": "3176.25 kg·m²", "hi": "3176.25 kg·m²"}, {"en": "3811.5 kg·m²", "hi": "3811.5 kg·m²"}, {"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 577 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 577 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.98%", "hi": "29.98%"}, {"en": "22.48%", "hi": "22.48%"}, {"en": "70.02%", "hi": "70.02%"}, {"en": "42.48%", "hi": "42.48%"}]}, {"id": "physics-magnetism-and-matter_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.64", "hi": "7.64"}, {"en": "15.28", "hi": "15.28"}, {"en": "3.82", "hi": "3.82"}, {"en": "22.64", "hi": "22.64"}]}, {"id": "physics-magnetism-and-matter_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (793 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 793 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "957.44 Hz", "hi": "957.44 Hz"}, {"en": "939.44 Hz", "hi": "939.44 Hz"}, {"en": "793 Hz", "hi": "793 Hz"}, {"en": "686.06 Hz", "hi": "686.06 Hz"}]}, {"id": "physics-magnetism-and-matter_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^5 B^2 / C^2 with % errors 2.5%, 0.7%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 0.7%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "15.3%", "hi": "15.3%"}, {"en": "19.5%", "hi": "19.5%"}, {"en": "18.1%", "hi": "18.1%"}]}, {"id": "physics-magnetism-and-matter_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "110.18 m", "hi": "110.18 m"}, {"en": "55.09 m", "hi": "55.09 m"}, {"en": "152.1 m", "hi": "152.1 m"}, {"en": "27.55 m", "hi": "27.55 m"}]}, {"id": "physics-magnetism-and-matter_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "159.5 N", "hi": "159.5 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "171.5 N", "hi": "171.5 N"}]}, {"id": "physics-magnetism-and-matter_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "256.5 kg·m²", "hi": "256.5 kg·m²"}, {"en": "42.75 kg·m²", "hi": "42.75 kg·m²"}, {"en": "85.5 kg·m²", "hi": "85.5 kg·m²"}, {"en": "213.75 kg·m²", "hi": "213.75 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 802 K and 275 K. Its maximum efficiency is:", "hi": "[JEE Main] 802 K व 275 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.29%", "hi": "34.29%"}, {"en": "49.28%", "hi": "49.28%"}, {"en": "65.71%", "hi": "65.71%"}, {"en": "78.21%", "hi": "78.21%"}]}, {"id": "physics-magnetism-and-matter_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "172.46", "hi": "172.46"}, {"en": "314.92", "hi": "314.92"}, {"en": "78.73", "hi": "78.73"}, {"en": "157.46", "hi": "157.46"}]}, {"id": "physics-magnetism-and-matter_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (407 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 407 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "407 Hz", "hi": "407 Hz"}, {"en": "340.0 Hz", "hi": "340.0 Hz"}, {"en": "506.89 Hz", "hi": "506.89 Hz"}, {"en": "524.89 Hz", "hi": "524.89 Hz"}]}, {"id": "physics-magnetism-and-matter_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^4 B^4 / C^1 with % errors 1.6%, 2.3%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 2.3%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.9%", "hi": "4.9%"}, {"en": "16.6%", "hi": "16.6%"}, {"en": "18.0%", "hi": "18.0%"}, {"en": "1.8%", "hi": "1.8%"}]}, {"id": "physics-magnetism-and-matter_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "145.8 m (alt 1)", "hi": "145.8 m (alt 1)"}, {"en": "291.6 m", "hi": "291.6 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "145.8 m", "hi": "145.8 m"}]}, {"id": "physics-magnetism-and-matter_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "157.95 N", "hi": "157.95 N"}, {"en": "169.95 N", "hi": "169.95 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-magnetism-and-matter_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 652 K and 243 K. Its maximum efficiency is:", "hi": "[JEE Main] 652 K व 243 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.05%", "hi": "47.05%"}, {"en": "37.27%", "hi": "37.27%"}, {"en": "75.23%", "hi": "75.23%"}, {"en": "62.73%", "hi": "62.73%"}]}, {"id": "physics-magnetism-and-matter_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.82", "hi": "12.82"}, {"en": "27.82", "hi": "27.82"}, {"en": "25.64", "hi": "25.64"}, {"en": "6.41", "hi": "6.41"}]}, {"id": "physics-magnetism-and-matter_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (378 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 378 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "378 Hz", "hi": "378 Hz"}, {"en": "457.37 Hz", "hi": "457.37 Hz"}, {"en": "475.37 Hz", "hi": "475.37 Hz"}, {"en": "322.11 Hz", "hi": "322.11 Hz"}]}, {"id": "physics-magnetism-and-matter_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.949 m/s²", "hi": "4.949 m/s²"}, {"en": "9.898 m/s²", "hi": "9.898 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^5 B^2 / C^2 with % errors 2.4%, 1.8%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 1.8%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.2%", "hi": "16.2%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "9.0%", "hi": "9.0%"}]}, {"id": "physics-magnetism-and-matter_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.96 m", "hi": "48.96 m"}, {"en": "24.48 m", "hi": "24.48 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "12.24 m", "hi": "12.24 m"}]}, {"id": "physics-magnetism-and-matter_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "204.26 N", "hi": "204.26 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "216.26 N", "hi": "216.26 N"}, {"en": "235 N", "hi": "235 N"}]}, {"id": "physics-magnetism-and-matter_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "312.0 kg·m²", "hi": "312.0 kg·m²"}, {"en": "104.0 kg·m²", "hi": "104.0 kg·m²"}, {"en": "260.0 kg·m²", "hi": "260.0 kg·m²"}, {"en": "52.0 kg·m²", "hi": "52.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 671 K and 349 K. Its maximum efficiency is:", "hi": "[JEE Main] 671 K व 349 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.99%", "hi": "47.99%"}, {"en": "35.99%", "hi": "35.99%"}, {"en": "60.49%", "hi": "60.49%"}, {"en": "52.01%", "hi": "52.01%"}]}, {"id": "physics-magnetism-and-matter_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.46", "hi": "15.46"}, {"en": "7.73", "hi": "7.73"}, {"en": "30.92", "hi": "30.92"}, {"en": "30.46", "hi": "30.46"}]}, {"id": "physics-magnetism-and-matter_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (615 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 615 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "553.17 Hz", "hi": "553.17 Hz"}, {"en": "615 Hz", "hi": "615 Hz"}, {"en": "692.38 Hz", "hi": "692.38 Hz"}, {"en": "710.38 Hz", "hi": "710.38 Hz"}]}, {"id": "physics-magnetism-and-matter_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^1 / C^1 with % errors 1.6%, 3.0%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 3.0%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.8%", "hi": "6.8%"}, {"en": "0.8%", "hi": "0.8%"}, {"en": "6.8% (alt 1)", "hi": "6.8% (alt 1)"}, {"en": "8.2%", "hi": "8.2%"}]}, {"id": "physics-magnetism-and-matter_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.6 m", "hi": "48.6 m"}, {"en": "24.3 m", "hi": "24.3 m"}, {"en": "12.15 m", "hi": "12.15 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-magnetism-and-matter_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "169.58 N", "hi": "169.58 N"}, {"en": "181.58 N", "hi": "181.58 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-magnetism-and-matter_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1920.0 kg·m²", "hi": "1920.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "1600.0 kg·m²", "hi": "1600.0 kg·m²"}, {"en": "640.0 kg·m²", "hi": "640.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 754 K and 282 K. Its maximum efficiency is:", "hi": "[JEE Main] 754 K व 282 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.6%", "hi": "62.6%"}, {"en": "37.4%", "hi": "37.4%"}, {"en": "75.1%", "hi": "75.1%"}, {"en": "46.95%", "hi": "46.95%"}]}, {"id": "physics-magnetism-and-matter_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.53", "hi": "15.53"}, {"en": "31.06", "hi": "31.06"}, {"en": "62.12", "hi": "62.12"}, {"en": "46.06", "hi": "46.06"}]}, {"id": "physics-magnetism-and-matter_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (542 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 542 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "665.27 Hz", "hi": "665.27 Hz"}, {"en": "457.27 Hz", "hi": "457.27 Hz"}, {"en": "542 Hz", "hi": "542 Hz"}, {"en": "683.27 Hz", "hi": "683.27 Hz"}]}, {"id": "physics-magnetism-and-matter_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.624 m/s²", "hi": "2.624 m/s²"}, {"en": "5.248 m/s²", "hi": "5.248 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^1 / C^4 with % errors 3.0%, 1.9%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 3.0%, 1.9%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.3%", "hi": "15.3%"}, {"en": "16.7%", "hi": "16.7%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "11.5%", "hi": "11.5%"}]}, {"id": "physics-magnetism-and-matter_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "72.9 m", "hi": "72.9 m"}, {"en": "68.02 m", "hi": "68.02 m"}, {"en": "136.04 m", "hi": "136.04 m"}, {"en": "34.01 m", "hi": "34.01 m"}]}, {"id": "physics-magnetism-and-matter_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "53.33 N", "hi": "53.33 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "65.33 N", "hi": "65.33 N"}]}, {"id": "physics-magnetism-and-matter_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "960.0 kg·m²", "hi": "960.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1115 K and 356 K. Its maximum efficiency is:", "hi": "[JEE Main] 1115 K व 356 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.05%", "hi": "51.05%"}, {"en": "68.07%", "hi": "68.07%"}, {"en": "31.93%", "hi": "31.93%"}, {"en": "80.57%", "hi": "80.57%"}]}, {"id": "physics-magnetism-and-matter_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.41", "hi": "30.41"}, {"en": "121.62", "hi": "121.62"}, {"en": "60.81", "hi": "60.81"}, {"en": "75.81", "hi": "75.81"}]}, {"id": "physics-magnetism-and-matter_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (691 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 691 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "691 Hz", "hi": "691 Hz"}, {"en": "819.84 Hz", "hi": "819.84 Hz"}, {"en": "801.84 Hz", "hi": "801.84 Hz"}, {"en": "607.08 Hz", "hi": "607.08 Hz"}]}, {"id": "physics-magnetism-and-matter_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^5 / C^2 with % errors 1.3%, 2.8%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.3%, 2.8%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.8%", "hi": "19.8%"}, {"en": "9.6%", "hi": "9.6%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "18.4%", "hi": "18.4%"}]}, {"id": "physics-magnetism-and-matter_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m", "hi": "12.8 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "3.2 m", "hi": "3.2 m"}, {"en": "6.4 m", "hi": "6.4 m"}]}, {"id": "physics-magnetism-and-matter_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "95.87 N", "hi": "95.87 N"}, {"en": "83.87 N", "hi": "83.87 N"}, {"en": "155 N", "hi": "155 N"}]}, {"id": "physics-magnetism-and-matter_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}, {"en": "506.25 kg·m²", "hi": "506.25 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1056 K and 414 K. Its maximum efficiency is:", "hi": "[JEE Main] 1056 K व 414 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.8%", "hi": "60.8%"}, {"en": "39.2%", "hi": "39.2%"}, {"en": "45.6%", "hi": "45.6%"}, {"en": "73.3%", "hi": "73.3%"}]}, {"id": "physics-magnetism-and-matter_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.45", "hi": "34.45"}, {"en": "19.45", "hi": "19.45"}, {"en": "9.72", "hi": "9.72"}, {"en": "38.9", "hi": "38.9"}]}, {"id": "physics-magnetism-and-matter_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (569 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 569 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "660.72 Hz", "hi": "660.72 Hz"}, {"en": "510.45 Hz", "hi": "510.45 Hz"}, {"en": "642.72 Hz", "hi": "642.72 Hz"}, {"en": "569 Hz", "hi": "569 Hz"}]}, {"id": "physics-magnetism-and-matter_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.704 m/s²", "hi": "0.704 m/s²"}, {"en": "0.352 m/s²", "hi": "0.352 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^6 B^2 / C^1 with % errors 0.5%, 1.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.5%, 1.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.4%", "hi": "9.4%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "3.0%", "hi": "3.0%"}]}, {"id": "physics-magnetism-and-matter_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "41.33 m", "hi": "41.33 m"}, {"en": "165.32 m", "hi": "165.32 m"}, {"en": "82.66 m", "hi": "82.66 m"}]}, {"id": "physics-magnetism-and-matter_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160.59 N", "hi": "160.59 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "172.59 N", "hi": "172.59 N"}]}, {"id": "physics-magnetism-and-matter_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 964 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 964 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.84%", "hi": "71.84%"}, {"en": "40.66%", "hi": "40.66%"}, {"en": "44.51%", "hi": "44.51%"}, {"en": "59.34%", "hi": "59.34%"}]}, {"id": "physics-magnetism-and-matter_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "47.14", "hi": "47.14"}, {"en": "23.57", "hi": "23.57"}, {"en": "11.79", "hi": "11.79"}, {"en": "38.57", "hi": "38.57"}]}, {"id": "physics-magnetism-and-matter_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (679 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 679 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "549.67 Hz", "hi": "549.67 Hz"}, {"en": "905.92 Hz", "hi": "905.92 Hz"}, {"en": "887.92 Hz", "hi": "887.92 Hz"}, {"en": "679 Hz", "hi": "679 Hz"}]}, {"id": "physics-magnetism-and-matter_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.25 m/s²", "hi": "6.25 m/s²"}, {"en": "3.208 m/s²", "hi": "3.208 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "6.416 m/s²", "hi": "6.416 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^1 B^4 / C^2 with % errors 2.3%, 2.8%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 2.8%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.5%", "hi": "16.5%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "17.9%", "hi": "17.9%"}, {"en": "5.9%", "hi": "5.9%"}]}, {"id": "physics-magnetism-and-matter_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "215 N", "hi": "215 N"}, {"en": "50.14 N", "hi": "50.14 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "38.14 N", "hi": "38.14 N"}]}, {"id": "physics-magnetism-and-matter_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1050 K and 290 K. Its maximum efficiency is:", "hi": "[JEE Main] 1050 K व 290 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "84.88%", "hi": "84.88%"}, {"en": "54.28%", "hi": "54.28%"}, {"en": "72.38%", "hi": "72.38%"}, {"en": "27.62%", "hi": "27.62%"}]}, {"id": "physics-magnetism-and-matter_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "54.39", "hi": "54.39"}, {"en": "69.39", "hi": "69.39"}, {"en": "108.78", "hi": "108.78"}, {"en": "27.2", "hi": "27.2"}]}, {"id": "physics-magnetism-and-matter_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (289 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 289 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "273.7 Hz", "hi": "273.7 Hz"}, {"en": "324.11 Hz", "hi": "324.11 Hz"}, {"en": "306.11 Hz", "hi": "306.11 Hz"}, {"en": "289 Hz", "hi": "289 Hz"}]}, {"id": "physics-magnetism-and-matter_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.618 m/s²", "hi": "1.618 m/s²"}, {"en": "3.236 m/s²", "hi": "3.236 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^2 / C^4 with % errors 1.0%, 1.8%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 1.8%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.8%", "hi": "17.8%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "10.6%", "hi": "10.6%"}]}, {"id": "physics-magnetism-and-matter_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.95 m", "hi": "2.95 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "1.48 m", "hi": "1.48 m"}, {"en": "5.9 m", "hi": "5.9 m"}]}, {"id": "physics-magnetism-and-matter_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "147.0 kg·m²", "hi": "147.0 kg·m²"}, {"en": "441.0 kg·m²", "hi": "441.0 kg·m²"}, {"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}, {"en": "73.5 kg·m²", "hi": "73.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1008 K and 346 K. Its maximum efficiency is:", "hi": "[JEE Main] 1008 K व 346 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.25%", "hi": "49.25%"}, {"en": "65.67%", "hi": "65.67%"}, {"en": "78.17%", "hi": "78.17%"}, {"en": "34.33%", "hi": "34.33%"}]}, {"id": "physics-magnetism-and-matter_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "84.86", "hi": "84.86"}, {"en": "42.43", "hi": "42.43"}, {"en": "57.43", "hi": "57.43"}, {"en": "21.21", "hi": "21.21"}]}, {"id": "physics-magnetism-and-matter_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (319 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 319 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "338.94 Hz", "hi": "338.94 Hz"}, {"en": "319 Hz", "hi": "319 Hz"}, {"en": "301.28 Hz", "hi": "301.28 Hz"}, {"en": "356.94 Hz", "hi": "356.94 Hz"}]}, {"id": "physics-magnetism-and-matter_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.774 m/s²", "hi": "5.774 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "11.548 m/s²", "hi": "11.548 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^3 B^3 / C^2 with % errors 2.3%, 3.0%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 3.0%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.0%", "hi": "8.0%"}, {"en": "22.7%", "hi": "22.7%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "21.3%", "hi": "21.3%"}]}, {"id": "physics-magnetism-and-matter_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "154.33 N", "hi": "154.33 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "142.33 N", "hi": "142.33 N"}]}, {"id": "physics-magnetism-and-matter_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "393.25 kg·m²", "hi": "393.25 kg·m²"}, {"en": "786.5 kg·m²", "hi": "786.5 kg·m²"}, {"en": "2359.5 kg·m²", "hi": "2359.5 kg·m²"}, {"en": "1966.25 kg·m²", "hi": "1966.25 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 552 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 552 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.59%", "hi": "61.59%"}, {"en": "50.91%", "hi": "50.91%"}, {"en": "49.09%", "hi": "49.09%"}, {"en": "36.82%", "hi": "36.82%"}]}, {"id": "physics-magnetism-and-matter_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "65.78", "hi": "65.78"}, {"en": "32.89", "hi": "32.89"}, {"en": "16.45", "hi": "16.45"}, {"en": "47.89", "hi": "47.89"}]}, {"id": "physics-magnetism-and-matter_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (832 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 832 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1028.65 Hz", "hi": "1028.65 Hz"}, {"en": "698.47 Hz", "hi": "698.47 Hz"}, {"en": "832 Hz", "hi": "832 Hz"}, {"en": "1046.65 Hz", "hi": "1046.65 Hz"}]}, {"id": "physics-magnetism-and-matter_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.767 m/s²", "hi": "1.767 m/s²"}, {"en": "3.534 m/s²", "hi": "3.534 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-magnetism-and-matter_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Magnetism and Matter: if Z = A^2 B^2 / C^4 with % errors 2.6%, 0.5%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] चुंबकत्व तथा पदार्थ: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.6%, 0.5%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.4%", "hi": "13.4%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "14.8%", "hi": "14.8%"}, {"en": "11.4%", "hi": "11.4%"}]}, {"id": "physics-magnetism-and-matter_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "78.75 kg·m²", "hi": "78.75 kg·m²"}, {"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}, {"en": "15.75 kg·m²", "hi": "15.75 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}]}, {"id": "physics-magnetism-and-matter_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 535 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 535 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.38%", "hi": "57.38%"}, {"en": "55.12%", "hi": "55.12%"}, {"en": "42.62%", "hi": "42.62%"}, {"en": "31.96%", "hi": "31.96%"}]}, {"id": "physics-magnetism-and-matter_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "67.34", "hi": "67.34"}, {"en": "134.69", "hi": "134.69"}, {"en": "149.69", "hi": "149.69"}, {"en": "269.38", "hi": "269.38"}]}, {"id": "physics-magnetism-and-matter_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (726 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 726 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "687.58 Hz", "hi": "687.58 Hz"}, {"en": "768.97 Hz", "hi": "768.97 Hz"}, {"en": "726 Hz", "hi": "726 Hz"}, {"en": "786.97 Hz", "hi": "786.97 Hz"}]}], "answerKeys": {"physics-magnetism-and-matter_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 23 cos37°, R = v_top²/g = 33.74 m.", "hi": "R = (u cos37°)²/g = 33.74 m।"}, "steps": {"en": ["At peak, v = 23 cos37°.", "R = v²/10 = 33.74 m."], "hi": ["शीर्ष पर v = 23 cos37°।", "R = 33.74 m।"]}}, "physics-magnetism-and-matter_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 114.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 114.21 N।"]}}, "physics-magnetism-and-matter_Q003": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 460.0 kg·m².", "hi": "I = 1.25 MR² = 460.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 460.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 460.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q004": {"correctOption": 2, "explanation": {"en": "η = (1 − 244/1143)×100% = 78.65%.", "hi": "η = (1 − 244/1143)×100% = 78.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.65%।"]}}, "physics-magnetism-and-matter_Q005": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 44.19.", "hi": "Q = (1/R)√(L/C) = 44.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.19।"]}}, "physics-magnetism-and-matter_Q006": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 483.72 Hz.", "hi": "f′ = 483.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 483.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 483.72 Hz।"]}}, "physics-magnetism-and-matter_Q007": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.275 m/s².", "hi": "a_w = 0.275 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.275 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.275 m/s²।"]}}, "physics-magnetism-and-matter_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(0.3%) + 2(2.4%) + 1(0.2%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.3)+2(2.4)+1(0.2).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-magnetism-and-matter_Q009": {"correctOption": 0, "explanation": {"en": "v_top = 27 cos30°, R = v_top²/g = 54.67 m.", "hi": "R = (u cos30°)²/g = 54.67 m।"}, "steps": {"en": ["At peak, v = 27 cos30°.", "R = v²/10 = 54.67 m."], "hi": ["शीर्ष पर v = 27 cos30°।", "R = 54.67 m।"]}}, "physics-magnetism-and-matter_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.33 N।"]}}, "physics-magnetism-and-matter_Q011": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q012": {"correctOption": 2, "explanation": {"en": "η = (1 − 354/1184)×100% = 70.1%.", "hi": "η = (1 − 354/1184)×100% = 70.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.1%।"]}}, "physics-magnetism-and-matter_Q013": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 15.79.", "hi": "Q = (1/R)√(L/C) = 15.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.79।"]}}, "physics-magnetism-and-matter_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 361.57 Hz.", "hi": "f′ = 361.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 361.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 361.57 Hz।"]}}, "physics-magnetism-and-matter_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-magnetism-and-matter_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 5(2.2%) + 2(0.4%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+5(2.2)+2(0.4).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-magnetism-and-matter_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 63 cos37°, R = v_top²/g = 253.15 m.", "hi": "R = (u cos37°)²/g = 253.15 m।"}, "steps": {"en": ["At peak, v = 63 cos37°.", "R = v²/10 = 253.15 m."], "hi": ["शीर्ष पर v = 63 cos37°।", "R = 253.15 m।"]}}, "physics-magnetism-and-matter_Q018": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 216.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 216.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 216.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 216.67 N।"]}}, "physics-magnetism-and-matter_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1225.0 kg·m².", "hi": "I = 1.25 MR² = 1225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1225.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q020": {"correctOption": 2, "explanation": {"en": "η = (1 − 322/598)×100% = 46.15%.", "hi": "η = (1 − 322/598)×100% = 46.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.15%।"]}}, "physics-magnetism-and-matter_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 4.84.", "hi": "Q = (1/R)√(L/C) = 4.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.84।"]}}, "physics-magnetism-and-matter_Q022": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 691.25 Hz.", "hi": "f′ = 691.25 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 691.25 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 691.25 Hz।"]}}, "physics-magnetism-and-matter_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.698 m/s².", "hi": "a_w = 1.698 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.698 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.698 m/s²।"]}}, "physics-magnetism-and-matter_Q024": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.7%) + 5(0.4%) + 4(0.9%) = 10.7%.", "hi": "ΔZ/Z = 10.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.7)+5(0.4)+4(0.9).", "Total = 10.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.7%।"]}}, "physics-magnetism-and-matter_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 29 cos45°, R = v_top²/g = 42.05 m.", "hi": "R = (u cos45°)²/g = 42.05 m।"}, "steps": {"en": ["At peak, v = 29 cos45°.", "R = v²/10 = 42.05 m."], "hi": ["शीर्ष पर v = 29 cos45°।", "R = 42.05 m।"]}}, "physics-magnetism-and-matter_Q026": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 67.69 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 67.69 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 67.69 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 67.69 N।"]}}, "physics-magnetism-and-matter_Q027": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1760.0 kg·m².", "hi": "I = 1.25 MR² = 1760.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1760.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1760.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q028": {"correctOption": 2, "explanation": {"en": "η = (1 − 279/727)×100% = 61.62%.", "hi": "η = (1 − 279/727)×100% = 61.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.62%।"]}}, "physics-magnetism-and-matter_Q029": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 26.67.", "hi": "Q = (1/R)√(L/C) = 26.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.67।"]}}, "physics-magnetism-and-matter_Q030": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 351.4 Hz.", "hi": "f′ = 351.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 351.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 351.4 Hz।"]}}, "physics-magnetism-and-matter_Q031": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-magnetism-and-matter_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 3(1.6%) + 1(1.5%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+3(1.6)+1(1.5).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-magnetism-and-matter_Q033": {"correctOption": 1, "explanation": {"en": "v_top = 19 cos45°, R = v_top²/g = 18.05 m.", "hi": "R = (u cos45°)²/g = 18.05 m।"}, "steps": {"en": ["At peak, v = 19 cos45°.", "R = v²/10 = 18.05 m."], "hi": ["शीर्ष पर v = 19 cos45°।", "R = 18.05 m।"]}}, "physics-magnetism-and-matter_Q034": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.02 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.02 N।"]}}, "physics-magnetism-and-matter_Q035": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 585.0 kg·m².", "hi": "I = 1.25 MR² = 585.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 585.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 585.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q036": {"correctOption": 0, "explanation": {"en": "η = (1 − 291/1188)×100% = 75.51%.", "hi": "η = (1 − 291/1188)×100% = 75.51%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.51%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.51%।"]}}, "physics-magnetism-and-matter_Q037": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 9.3.", "hi": "Q = (1/R)√(L/C) = 9.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.3।"]}}, "physics-magnetism-and-matter_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 774.71 Hz.", "hi": "f′ = 774.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 774.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 774.71 Hz।"]}}, "physics-magnetism-and-matter_Q039": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-magnetism-and-matter_Q040": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.2%) + 5(2.2%) + 2(3.3%) = 22.0%.", "hi": "ΔZ/Z = 22.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.2)+5(2.2)+2(3.3).", "Total = 22.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.0%।"]}}, "physics-magnetism-and-matter_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 42 cos53°, R = v_top²/g = 63.89 m.", "hi": "R = (u cos53°)²/g = 63.89 m।"}, "steps": {"en": ["At peak, v = 42 cos53°.", "R = v²/10 = 63.89 m."], "hi": ["शीर्ष पर v = 42 cos53°।", "R = 63.89 m।"]}}, "physics-magnetism-and-matter_Q042": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 205.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 205.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 205.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 205.71 N।"]}}, "physics-magnetism-and-matter_Q043": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 495.0 kg·m².", "hi": "I = 1.25 MR² = 495.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 495.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 495.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q044": {"correctOption": 0, "explanation": {"en": "η = (1 − 344/931)×100% = 63.05%.", "hi": "η = (1 − 344/931)×100% = 63.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.05%।"]}}, "physics-magnetism-and-matter_Q045": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.69.", "hi": "Q = (1/R)√(L/C) = 16.69।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.69."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.69।"]}}, "physics-magnetism-and-matter_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1119.85 Hz.", "hi": "f′ = 1119.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1119.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1119.85 Hz।"]}}, "physics-magnetism-and-matter_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.653 m/s².", "hi": "a_w = 0.653 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.653 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.653 m/s²।"]}}, "physics-magnetism-and-matter_Q048": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.3%) + 2(1.7%) + 1(0.8%) = 6.0%.", "hi": "ΔZ/Z = 6.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.3)+2(1.7)+1(0.8).", "Total = 6.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.0%।"]}}, "physics-magnetism-and-matter_Q049": {"correctOption": 1, "explanation": {"en": "v_top = 60 cos45°, R = v_top²/g = 180.0 m.", "hi": "R = (u cos45°)²/g = 180.0 m।"}, "steps": {"en": ["At peak, v = 60 cos45°.", "R = v²/10 = 180.0 m."], "hi": ["शीर्ष पर v = 60 cos45°।", "R = 180.0 m।"]}}, "physics-magnetism-and-matter_Q050": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 222.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 222.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 222.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 222.04 N।"]}}, "physics-magnetism-and-matter_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 7.5 kg·m².", "hi": "I = 1.25 MR² = 7.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 7.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 7.5 kg·m²।"]}}, "physics-magnetism-and-matter_Q052": {"correctOption": 1, "explanation": {"en": "η = (1 − 311/1128)×100% = 72.43%.", "hi": "η = (1 − 311/1128)×100% = 72.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.43%।"]}}, "physics-magnetism-and-matter_Q053": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 12.3.", "hi": "Q = (1/R)√(L/C) = 12.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.3।"]}}, "physics-magnetism-and-matter_Q054": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 669.07 Hz.", "hi": "f′ = 669.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 669.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 669.07 Hz।"]}}, "physics-magnetism-and-matter_Q055": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.42 m/s².", "hi": "a_w = 1.42 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.42 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.42 m/s²।"]}}, "physics-magnetism-and-matter_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.4%) + 5(2.0%) + 2(2.2%) = 28.8%.", "hi": "ΔZ/Z = 28.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.4)+5(2.0)+2(2.2).", "Total = 28.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 28.8%।"]}}, "physics-magnetism-and-matter_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 63 cos15°, R = v_top²/g = 370.31 m.", "hi": "R = (u cos15°)²/g = 370.31 m।"}, "steps": {"en": ["At peak, v = 63 cos15°.", "R = v²/10 = 370.31 m."], "hi": ["शीर्ष पर v = 63 cos15°।", "R = 370.31 m।"]}}, "physics-magnetism-and-matter_Q058": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.61 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.61 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.61 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.61 N।"]}}, "physics-magnetism-and-matter_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q060": {"correctOption": 1, "explanation": {"en": "η = (1 − 355/644)×100% = 44.88%.", "hi": "η = (1 − 355/644)×100% = 44.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.88%।"]}}, "physics-magnetism-and-matter_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.43.", "hi": "Q = (1/R)√(L/C) = 9.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.43।"]}}, "physics-magnetism-and-matter_Q062": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 914.06 Hz.", "hi": "f′ = 914.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 914.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 914.06 Hz।"]}}, "physics-magnetism-and-matter_Q063": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.833 m/s².", "hi": "a_w = 0.833 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.833 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.833 m/s²।"]}}, "physics-magnetism-and-matter_Q064": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(1.8%) + 5(2.8%) + 1(2.6%) = 20.2%.", "hi": "ΔZ/Z = 20.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.8)+5(2.8)+1(2.6).", "Total = 20.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.2%।"]}}, "physics-magnetism-and-matter_Q065": {"correctOption": 0, "explanation": {"en": "v_top = 14 cos60°, R = v_top²/g = 4.9 m.", "hi": "R = (u cos60°)²/g = 4.9 m।"}, "steps": {"en": ["At peak, v = 14 cos60°.", "R = v²/10 = 4.9 m."], "hi": ["शीर्ष पर v = 14 cos60°।", "R = 4.9 m।"]}}, "physics-magnetism-and-matter_Q066": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 82.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 82.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 82.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 82.76 N।"]}}, "physics-magnetism-and-matter_Q067": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 343.75 kg·m².", "hi": "I = 1.25 MR² = 343.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 343.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 343.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q068": {"correctOption": 3, "explanation": {"en": "η = (1 − 370/577)×100% = 35.88%.", "hi": "η = (1 − 370/577)×100% = 35.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.88%।"]}}, "physics-magnetism-and-matter_Q069": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 66.82.", "hi": "Q = (1/R)√(L/C) = 66.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 66.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 66.82।"]}}, "physics-magnetism-and-matter_Q070": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 456.57 Hz.", "hi": "f′ = 456.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 456.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 456.57 Hz।"]}}, "physics-magnetism-and-matter_Q071": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-magnetism-and-matter_Q072": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.9%) + 5(2.2%) + 4(2.0%) = 24.4%.", "hi": "ΔZ/Z = 24.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.9)+5(2.2)+4(2.0).", "Total = 24.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.4%।"]}}, "physics-magnetism-and-matter_Q073": {"correctOption": 2, "explanation": {"en": "v_top = 14 cos53°, R = v_top²/g = 7.1 m.", "hi": "R = (u cos53°)²/g = 7.1 m।"}, "steps": {"en": ["At peak, v = 14 cos53°.", "R = v²/10 = 7.1 m."], "hi": ["शीर्ष पर v = 14 cos53°।", "R = 7.1 m।"]}}, "physics-magnetism-and-matter_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 106.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 106.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 106.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 106.21 N।"]}}, "physics-magnetism-and-matter_Q075": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 231/1192)×100% = 80.62%.", "hi": "η = (1 − 231/1192)×100% = 80.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.62%।"]}}, "physics-magnetism-and-matter_Q077": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 74.07.", "hi": "Q = (1/R)√(L/C) = 74.07।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 74.07."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 74.07।"]}}, "physics-magnetism-and-matter_Q078": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 670.62 Hz.", "hi": "f′ = 670.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 670.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 670.62 Hz।"]}}, "physics-magnetism-and-matter_Q079": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.853 m/s².", "hi": "a_w = 0.853 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.853 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.853 m/s²।"]}}, "physics-magnetism-and-matter_Q080": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.7%) + 3(1.0%) + 2(1.8%) = 7.3%.", "hi": "ΔZ/Z = 7.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.7)+3(1.0)+2(1.8).", "Total = 7.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.3%।"]}}, "physics-magnetism-and-matter_Q081": {"correctOption": 1, "explanation": {"en": "v_top = 60 cos15°, R = v_top²/g = 335.88 m.", "hi": "R = (u cos15°)²/g = 335.88 m।"}, "steps": {"en": ["At peak, v = 60 cos15°.", "R = v²/10 = 335.88 m."], "hi": ["शीर्ष पर v = 60 cos15°।", "R = 335.88 m।"]}}, "physics-magnetism-and-matter_Q082": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 144.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 144.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 144.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 144.38 N।"]}}, "physics-magnetism-and-matter_Q083": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1210.0 kg·m².", "hi": "I = 1.25 MR² = 1210.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1210.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1210.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q084": {"correctOption": 2, "explanation": {"en": "η = (1 − 239/946)×100% = 74.74%.", "hi": "η = (1 − 239/946)×100% = 74.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.74%।"]}}, "physics-magnetism-and-matter_Q085": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 25.64.", "hi": "Q = (1/R)√(L/C) = 25.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.64।"]}}, "physics-magnetism-and-matter_Q086": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 330.78 Hz.", "hi": "f′ = 330.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 330.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 330.78 Hz।"]}}, "physics-magnetism-and-matter_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.629 m/s².", "hi": "a_w = 0.629 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.629 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.629 m/s²।"]}}, "physics-magnetism-and-matter_Q088": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.3%) + 3(2.0%) + 2(1.0%) = 8.9%.", "hi": "ΔZ/Z = 8.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.3)+3(2.0)+2(1.0).", "Total = 8.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.9%।"]}}, "physics-magnetism-and-matter_Q089": {"correctOption": 2, "explanation": {"en": "v_top = 55 cos60°, R = v_top²/g = 75.63 m.", "hi": "R = (u cos60°)²/g = 75.63 m।"}, "steps": {"en": ["At peak, v = 55 cos60°.", "R = v²/10 = 75.63 m."], "hi": ["शीर्ष पर v = 55 cos60°।", "R = 75.63 m।"]}}, "physics-magnetism-and-matter_Q090": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 240.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 240.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 240.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 240.0 N।"]}}, "physics-magnetism-and-matter_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1360.0 kg·m².", "hi": "I = 1.25 MR² = 1360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1360.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 366/885)×100% = 58.64%.", "hi": "η = (1 − 366/885)×100% = 58.64%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.64%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.64%।"]}}, "physics-magnetism-and-matter_Q093": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 12.5.", "hi": "Q = (1/R)√(L/C) = 12.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.5।"]}}, "physics-magnetism-and-matter_Q094": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 518.15 Hz.", "hi": "f′ = 518.15 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 518.15 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 518.15 Hz।"]}}, "physics-magnetism-and-matter_Q095": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-magnetism-and-matter_Q096": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.5%) + 2(2.5%) + 3(2.0%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.5)+2(2.5)+3(2.0).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-magnetism-and-matter_Q097": {"correctOption": 1, "explanation": {"en": "v_top = 13 cos30°, R = v_top²/g = 12.68 m.", "hi": "R = (u cos30°)²/g = 12.68 m।"}, "steps": {"en": ["At peak, v = 13 cos30°.", "R = v²/10 = 12.68 m."], "hi": ["शीर्ष पर v = 13 cos30°।", "R = 12.68 m।"]}}, "physics-magnetism-and-matter_Q098": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-magnetism-and-matter_Q099": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1680.0 kg·m².", "hi": "I = 1.25 MR² = 1680.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1680.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1680.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q100": {"correctOption": 2, "explanation": {"en": "η = (1 − 339/850)×100% = 60.12%.", "hi": "η = (1 − 339/850)×100% = 60.12%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.12%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.12%।"]}}, "physics-magnetism-and-matter_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 74.54.", "hi": "Q = (1/R)√(L/C) = 74.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 74.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 74.54।"]}}, "physics-magnetism-and-matter_Q102": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 863.17 Hz.", "hi": "f′ = 863.17 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 863.17 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 863.17 Hz।"]}}, "physics-magnetism-and-matter_Q103": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-magnetism-and-matter_Q104": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(0.7%) + 5(1.1%) + 2(3.4%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.7)+5(1.1)+2(3.4).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-magnetism-and-matter_Q105": {"correctOption": 1, "explanation": {"en": "v_top = 24 cos30°, R = v_top²/g = 43.2 m.", "hi": "R = (u cos30°)²/g = 43.2 m।"}, "steps": {"en": ["At peak, v = 24 cos30°.", "R = v²/10 = 43.2 m."], "hi": ["शीर्ष पर v = 24 cos30°।", "R = 43.2 m।"]}}, "physics-magnetism-and-matter_Q106": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 227.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 227.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 227.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 227.76 N।"]}}, "physics-magnetism-and-matter_Q107": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q108": {"correctOption": 1, "explanation": {"en": "η = (1 − 206/854)×100% = 75.88%.", "hi": "η = (1 − 206/854)×100% = 75.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.88%।"]}}, "physics-magnetism-and-matter_Q109": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 35.49.", "hi": "Q = (1/R)√(L/C) = 35.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.49।"]}}, "physics-magnetism-and-matter_Q110": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 779.31 Hz.", "hi": "f′ = 779.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 779.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 779.31 Hz।"]}}, "physics-magnetism-and-matter_Q111": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-magnetism-and-matter_Q112": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.7%) + 4(2.6%) + 1(3.3%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.7)+4(2.6)+1(3.3).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-magnetism-and-matter_Q113": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos45°, R = v_top²/g = 54.45 m.", "hi": "R = (u cos45°)²/g = 54.45 m।"}, "steps": {"en": ["At peak, v = 33 cos45°.", "R = v²/10 = 54.45 m."], "hi": ["शीर्ष पर v = 33 cos45°।", "R = 54.45 m।"]}}, "physics-magnetism-and-matter_Q114": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 108.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 108.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 108.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 108.39 N।"]}}, "physics-magnetism-and-matter_Q115": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 20.0 kg·m².", "hi": "I = 1.25 MR² = 20.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 20.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 20.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q116": {"correctOption": 1, "explanation": {"en": "η = (1 − 403/864)×100% = 53.36%.", "hi": "η = (1 − 403/864)×100% = 53.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.36%।"]}}, "physics-magnetism-and-matter_Q117": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 48.99.", "hi": "Q = (1/R)√(L/C) = 48.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 48.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 48.99।"]}}, "physics-magnetism-and-matter_Q118": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 684.76 Hz.", "hi": "f′ = 684.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 684.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 684.76 Hz।"]}}, "physics-magnetism-and-matter_Q119": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.21 m/s².", "hi": "a_w = 1.21 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.21 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.21 m/s²।"]}}, "physics-magnetism-and-matter_Q120": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 4(1.2%) + 4(3.2%) = 22.1%.", "hi": "ΔZ/Z = 22.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+4(1.2)+4(3.2).", "Total = 22.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.1%।"]}}, "physics-magnetism-and-matter_Q121": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos60°, R = v_top²/g = 50.63 m.", "hi": "R = (u cos60°)²/g = 50.63 m।"}, "steps": {"en": ["At peak, v = 45 cos60°.", "R = v²/10 = 50.63 m."], "hi": ["शीर्ष पर v = 45 cos60°।", "R = 50.63 m।"]}}, "physics-magnetism-and-matter_Q122": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 154.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 154.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 154.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 154.59 N।"]}}, "physics-magnetism-and-matter_Q123": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q124": {"correctOption": 3, "explanation": {"en": "η = (1 − 296/1159)×100% = 74.46%.", "hi": "η = (1 − 296/1159)×100% = 74.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.46%।"]}}, "physics-magnetism-and-matter_Q125": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.05.", "hi": "Q = (1/R)√(L/C) = 8.05।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.05."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.05।"]}}, "physics-magnetism-and-matter_Q126": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1184.81 Hz.", "hi": "f′ = 1184.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1184.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1184.81 Hz।"]}}, "physics-magnetism-and-matter_Q127": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.244 m/s².", "hi": "a_w = 1.244 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.244 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.244 m/s²।"]}}, "physics-magnetism-and-matter_Q128": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 1(3.4%) + 4(2.0%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+1(3.4)+4(2.0).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}, "physics-magnetism-and-matter_Q129": {"correctOption": 0, "explanation": {"en": "v_top = 15 cos75°, R = v_top²/g = 1.51 m.", "hi": "R = (u cos75°)²/g = 1.51 m।"}, "steps": {"en": ["At peak, v = 15 cos75°.", "R = v²/10 = 1.51 m."], "hi": ["शीर्ष पर v = 15 cos75°।", "R = 1.51 m।"]}}, "physics-magnetism-and-matter_Q130": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.22 N।"]}}, "physics-magnetism-and-matter_Q131": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 22.5 kg·m².", "hi": "I = 1.25 MR² = 22.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 22.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 22.5 kg·m²।"]}}, "physics-magnetism-and-matter_Q132": {"correctOption": 3, "explanation": {"en": "η = (1 − 318/606)×100% = 47.52%.", "hi": "η = (1 − 318/606)×100% = 47.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.52%।"]}}, "physics-magnetism-and-matter_Q133": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 55.33.", "hi": "Q = (1/R)√(L/C) = 55.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 55.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 55.33।"]}}, "physics-magnetism-and-matter_Q134": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 334.48 Hz.", "hi": "f′ = 334.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 334.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 334.48 Hz।"]}}, "physics-magnetism-and-matter_Q135": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.972 m/s².", "hi": "a_w = 1.972 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.972 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.972 m/s²।"]}}, "physics-magnetism-and-matter_Q136": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(1.4%) + 3(3.0%) + 3(2.9%) = 20.5%.", "hi": "ΔZ/Z = 20.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.4)+3(3.0)+3(2.9).", "Total = 20.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.5%।"]}}, "physics-magnetism-and-matter_Q137": {"correctOption": 3, "explanation": {"en": "v_top = 32 cos30°, R = v_top²/g = 76.8 m.", "hi": "R = (u cos30°)²/g = 76.8 m।"}, "steps": {"en": ["At peak, v = 32 cos30°.", "R = v²/10 = 76.8 m."], "hi": ["शीर्ष पर v = 32 cos30°।", "R = 76.8 m।"]}}, "physics-magnetism-and-matter_Q138": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 96.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 96.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 96.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 96.0 N।"]}}, "physics-magnetism-and-matter_Q139": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 218.75 kg·m².", "hi": "I = 1.25 MR² = 218.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 218.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 218.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q140": {"correctOption": 1, "explanation": {"en": "η = (1 − 390/821)×100% = 52.5%.", "hi": "η = (1 − 390/821)×100% = 52.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.5%।"]}}, "physics-magnetism-and-matter_Q141": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.68.", "hi": "Q = (1/R)√(L/C) = 22.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.68।"]}}, "physics-magnetism-and-matter_Q142": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 452.2 Hz.", "hi": "f′ = 452.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 452.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 452.2 Hz।"]}}, "physics-magnetism-and-matter_Q143": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.667 m/s².", "hi": "a_w = 0.667 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.667 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.667 m/s²।"]}}, "physics-magnetism-and-matter_Q144": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 1(3.4%) + 4(0.9%) = 18.2%.", "hi": "ΔZ/Z = 18.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+1(3.4)+4(0.9).", "Total = 18.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.2%।"]}}, "physics-magnetism-and-matter_Q145": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos75°, R = v_top²/g = 27.44 m.", "hi": "R = (u cos75°)²/g = 27.44 m।"}, "steps": {"en": ["At peak, v = 64 cos75°.", "R = v²/10 = 27.44 m."], "hi": ["शीर्ष पर v = 64 cos75°।", "R = 27.44 m।"]}}, "physics-magnetism-and-matter_Q146": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.05 N।"]}}, "physics-magnetism-and-matter_Q147": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1361.25 kg·m².", "hi": "I = 1.25 MR² = 1361.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1361.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1361.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q148": {"correctOption": 0, "explanation": {"en": "η = (1 − 302/1182)×100% = 74.45%.", "hi": "η = (1 − 302/1182)×100% = 74.45%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.45%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.45%।"]}}, "physics-magnetism-and-matter_Q149": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.57.", "hi": "Q = (1/R)√(L/C) = 17.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.57।"]}}, "physics-magnetism-and-matter_Q150": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 484.32 Hz.", "hi": "f′ = 484.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 484.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 484.32 Hz।"]}}, "physics-magnetism-and-matter_Q151": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-magnetism-and-matter_Q152": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.4%) + 3(3.5%) + 3(0.9%) = 20.0%.", "hi": "ΔZ/Z = 20.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.4)+3(3.5)+3(0.9).", "Total = 20.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.0%।"]}}, "physics-magnetism-and-matter_Q153": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos30°, R = v_top²/g = 132.3 m.", "hi": "R = (u cos30°)²/g = 132.3 m।"}, "steps": {"en": ["At peak, v = 42 cos30°.", "R = v²/10 = 132.3 m."], "hi": ["शीर्ष पर v = 42 cos30°।", "R = 132.3 m।"]}}, "physics-magnetism-and-matter_Q154": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 115.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 115.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 115.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 115.86 N।"]}}, "physics-magnetism-and-matter_Q155": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 135.0 kg·m².", "hi": "I = 1.25 MR² = 135.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 135.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 135.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q156": {"correctOption": 1, "explanation": {"en": "η = (1 − 283/805)×100% = 64.84%.", "hi": "η = (1 − 283/805)×100% = 64.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.84%।"]}}, "physics-magnetism-and-matter_Q157": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 35.71.", "hi": "Q = (1/R)√(L/C) = 35.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.71।"]}}, "physics-magnetism-and-matter_Q158": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 505.72 Hz.", "hi": "f′ = 505.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 505.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 505.72 Hz।"]}}, "physics-magnetism-and-matter_Q159": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.313 m/s².", "hi": "a_w = 0.313 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.313 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.313 m/s²।"]}}, "physics-magnetism-and-matter_Q160": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.7%) + 4(0.9%) + 3(0.6%) = 10.5%.", "hi": "ΔZ/Z = 10.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.7)+4(0.9)+3(0.6).", "Total = 10.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.5%।"]}}, "physics-magnetism-and-matter_Q161": {"correctOption": 0, "explanation": {"en": "v_top = 65 cos53°, R = v_top²/g = 153.02 m.", "hi": "R = (u cos53°)²/g = 153.02 m।"}, "steps": {"en": ["At peak, v = 65 cos53°.", "R = v²/10 = 153.02 m."], "hi": ["शीर्ष पर v = 65 cos53°।", "R = 153.02 m।"]}}, "physics-magnetism-and-matter_Q162": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.05 N।"]}}, "physics-magnetism-and-matter_Q163": {"correctOption": 2, "explanation": {"en": "η = (1 − 229/520)×100% = 55.96%.", "hi": "η = (1 − 229/520)×100% = 55.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.96%।"]}}, "physics-magnetism-and-matter_Q164": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.62.", "hi": "Q = (1/R)√(L/C) = 23.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.62।"]}}, "physics-magnetism-and-matter_Q165": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1091.19 Hz.", "hi": "f′ = 1091.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1091.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1091.19 Hz।"]}}, "physics-magnetism-and-matter_Q166": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.136 m/s².", "hi": "a_w = 4.136 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.136 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.136 m/s²।"]}}, "physics-magnetism-and-matter_Q167": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.6%) + 1(0.6%) + 3(0.4%) = 3.6%.", "hi": "ΔZ/Z = 3.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.6)+1(0.6)+3(0.4).", "Total = 3.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.6%।"]}}, "physics-magnetism-and-matter_Q168": {"correctOption": 2, "explanation": {"en": "v_top = 43 cos37°, R = v_top²/g = 117.93 m.", "hi": "R = (u cos37°)²/g = 117.93 m।"}, "steps": {"en": ["At peak, v = 43 cos37°.", "R = v²/10 = 117.93 m."], "hi": ["शीर्ष पर v = 43 cos37°।", "R = 117.93 m।"]}}, "physics-magnetism-and-matter_Q169": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 141.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 141.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 141.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 141.18 N।"]}}, "physics-magnetism-and-matter_Q170": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 13.75 kg·m².", "hi": "I = 1.25 MR² = 13.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 13.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 13.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q171": {"correctOption": 2, "explanation": {"en": "η = (1 − 210/906)×100% = 76.82%.", "hi": "η = (1 − 210/906)×100% = 76.82%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.82%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.82%।"]}}, "physics-magnetism-and-matter_Q172": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 33.67.", "hi": "Q = (1/R)√(L/C) = 33.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.67।"]}}, "physics-magnetism-and-matter_Q173": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 702.59 Hz.", "hi": "f′ = 702.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 702.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 702.59 Hz।"]}}, "physics-magnetism-and-matter_Q174": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.208 m/s².", "hi": "a_w = 1.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.208 m/s²।"]}}, "physics-magnetism-and-matter_Q175": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 1(2.5%) + 2(1.0%) = 11.7%.", "hi": "ΔZ/Z = 11.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+1(2.5)+2(1.0).", "Total = 11.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.7%।"]}}, "physics-magnetism-and-matter_Q176": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos75°, R = v_top²/g = 14.8 m.", "hi": "R = (u cos75°)²/g = 14.8 m।"}, "steps": {"en": ["At peak, v = 47 cos75°.", "R = v²/10 = 14.8 m."], "hi": ["शीर्ष पर v = 47 cos75°।", "R = 14.8 m।"]}}, "physics-magnetism-and-matter_Q177": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.26 N।"]}}, "physics-magnetism-and-matter_Q178": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3781.25 kg·m².", "hi": "I = 1.25 MR² = 3781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3781.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q179": {"correctOption": 1, "explanation": {"en": "η = (1 − 306/1024)×100% = 70.12%.", "hi": "η = (1 − 306/1024)×100% = 70.12%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.12%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.12%।"]}}, "physics-magnetism-and-matter_Q180": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.3.", "hi": "Q = (1/R)√(L/C) = 7.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.3।"]}}, "physics-magnetism-and-matter_Q181": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1083.14 Hz.", "hi": "f′ = 1083.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1083.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1083.14 Hz।"]}}, "physics-magnetism-and-matter_Q182": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.664 m/s².", "hi": "a_w = 1.664 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.664 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.664 m/s²।"]}}, "physics-magnetism-and-matter_Q183": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 5(2.4%) + 2(3.4%) = 31.6%.", "hi": "ΔZ/Z = 31.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+5(2.4)+2(3.4).", "Total = 31.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.6%।"]}}, "physics-magnetism-and-matter_Q184": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 122.35 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 122.35 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 122.35 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 122.35 N।"]}}, "physics-magnetism-and-matter_Q185": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1163.75 kg·m².", "hi": "I = 1.25 MR² = 1163.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1163.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1163.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q186": {"correctOption": 3, "explanation": {"en": "η = (1 − 301/836)×100% = 64.0%.", "hi": "η = (1 − 301/836)×100% = 64.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.0%।"]}}, "physics-magnetism-and-matter_Q187": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 87.48.", "hi": "Q = (1/R)√(L/C) = 87.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 87.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 87.48।"]}}, "physics-magnetism-and-matter_Q188": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 719.69 Hz.", "hi": "f′ = 719.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 719.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 719.69 Hz।"]}}, "physics-magnetism-and-matter_Q189": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-magnetism-and-matter_Q190": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 4(1.8%) + 1(0.9%) = 20.9%.", "hi": "ΔZ/Z = 20.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+4(1.8)+1(0.9).", "Total = 20.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.9%।"]}}, "physics-magnetism-and-matter_Q191": {"correctOption": 1, "explanation": {"en": "v_top = 49 cos37°, R = v_top²/g = 153.14 m.", "hi": "R = (u cos37°)²/g = 153.14 m।"}, "steps": {"en": ["At peak, v = 49 cos37°.", "R = v²/10 = 153.14 m."], "hi": ["शीर्ष पर v = 49 cos37°।", "R = 153.14 m।"]}}, "physics-magnetism-and-matter_Q192": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.26 N।"]}}, "physics-magnetism-and-matter_Q193": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q194": {"correctOption": 3, "explanation": {"en": "η = (1 − 334/501)×100% = 33.33%.", "hi": "η = (1 − 334/501)×100% = 33.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 33.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 33.33%।"]}}, "physics-magnetism-and-matter_Q195": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.83.", "hi": "Q = (1/R)√(L/C) = 8.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.83।"]}}, "physics-magnetism-and-matter_Q196": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 843.99 Hz.", "hi": "f′ = 843.99 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 843.99 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 843.99 Hz।"]}}, "physics-magnetism-and-matter_Q197": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.881 m/s².", "hi": "a_w = 0.881 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.881 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.881 m/s²।"]}}, "physics-magnetism-and-matter_Q198": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 3(0.4%) + 4(3.4%) = 16.4%.", "hi": "ΔZ/Z = 16.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+3(0.4)+4(3.4).", "Total = 16.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.4%।"]}}, "physics-magnetism-and-matter_Q199": {"correctOption": 3, "explanation": {"en": "v_top = 25 cos75°, R = v_top²/g = 4.19 m.", "hi": "R = (u cos75°)²/g = 4.19 m।"}, "steps": {"en": ["At peak, v = 25 cos75°.", "R = v²/10 = 4.19 m."], "hi": ["शीर्ष पर v = 25 cos75°।", "R = 4.19 m।"]}}, "physics-magnetism-and-matter_Q200": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 207.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 207.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 207.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 207.41 N।"]}}, "physics-magnetism-and-matter_Q201": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1721.25 kg·m².", "hi": "I = 1.25 MR² = 1721.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1721.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1721.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q202": {"correctOption": 1, "explanation": {"en": "η = (1 − 293/475)×100% = 38.32%.", "hi": "η = (1 − 293/475)×100% = 38.32%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.32%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.32%।"]}}, "physics-magnetism-and-matter_Q203": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 5.55.", "hi": "Q = (1/R)√(L/C) = 5.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.55।"]}}, "physics-magnetism-and-matter_Q204": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 875.14 Hz.", "hi": "f′ = 875.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 875.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 875.14 Hz।"]}}, "physics-magnetism-and-matter_Q205": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-magnetism-and-matter_Q206": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.6%) + 5(2.8%) + 1(1.3%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.6)+5(2.8)+1(1.3).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-magnetism-and-matter_Q207": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos15°, R = v_top²/g = 156.84 m.", "hi": "R = (u cos15°)²/g = 156.84 m।"}, "steps": {"en": ["At peak, v = 41 cos15°.", "R = v²/10 = 156.84 m."], "hi": ["शीर्ष पर v = 41 cos15°।", "R = 156.84 m।"]}}, "physics-magnetism-and-matter_Q208": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 109.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 109.38 N।"]}}, "physics-magnetism-and-matter_Q209": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 750.0 kg·m².", "hi": "I = 1.25 MR² = 750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 750.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q210": {"correctOption": 3, "explanation": {"en": "η = (1 − 326/1187)×100% = 72.54%.", "hi": "η = (1 − 326/1187)×100% = 72.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.54%।"]}}, "physics-magnetism-and-matter_Q211": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 51.74.", "hi": "Q = (1/R)√(L/C) = 51.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 51.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 51.74।"]}}, "physics-magnetism-and-matter_Q212": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 555.19 Hz.", "hi": "f′ = 555.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 555.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 555.19 Hz।"]}}, "physics-magnetism-and-matter_Q213": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.995 m/s².", "hi": "a_w = 4.995 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.995 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.995 m/s²।"]}}, "physics-magnetism-and-matter_Q214": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.7%) + 3(0.5%) + 1(3.4%) = 11.7%.", "hi": "ΔZ/Z = 11.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.7)+3(0.5)+1(3.4).", "Total = 11.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.7%।"]}}, "physics-magnetism-and-matter_Q215": {"correctOption": 0, "explanation": {"en": "v_top = 44 cos75°, R = v_top²/g = 12.97 m.", "hi": "R = (u cos75°)²/g = 12.97 m।"}, "steps": {"en": ["At peak, v = 44 cos75°.", "R = v²/10 = 12.97 m."], "hi": ["शीर्ष पर v = 44 cos75°।", "R = 12.97 m।"]}}, "physics-magnetism-and-matter_Q216": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.71 N।"]}}, "physics-magnetism-and-matter_Q217": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3176.25 kg·m².", "hi": "I = 1.25 MR² = 3176.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3176.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3176.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q218": {"correctOption": 0, "explanation": {"en": "η = (1 − 404/577)×100% = 29.98%.", "hi": "η = (1 − 404/577)×100% = 29.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 29.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 29.98%।"]}}, "physics-magnetism-and-matter_Q219": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.64.", "hi": "Q = (1/R)√(L/C) = 7.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.64।"]}}, "physics-magnetism-and-matter_Q220": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 939.44 Hz.", "hi": "f′ = 939.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 939.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 939.44 Hz।"]}}, "physics-magnetism-and-matter_Q221": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-magnetism-and-matter_Q222": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.5%) + 2(0.7%) + 2(2.1%) = 18.1%.", "hi": "ΔZ/Z = 18.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.5)+2(0.7)+2(2.1).", "Total = 18.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.1%।"]}}, "physics-magnetism-and-matter_Q223": {"correctOption": 1, "explanation": {"en": "v_top = 39 cos53°, R = v_top²/g = 55.09 m.", "hi": "R = (u cos53°)²/g = 55.09 m।"}, "steps": {"en": ["At peak, v = 39 cos53°.", "R = v²/10 = 55.09 m."], "hi": ["शीर्ष पर v = 39 cos53°।", "R = 55.09 m।"]}}, "physics-magnetism-and-matter_Q224": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 159.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 159.5 N।"]}}, "physics-magnetism-and-matter_Q225": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 213.75 kg·m².", "hi": "I = 1.25 MR² = 213.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 213.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 213.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q226": {"correctOption": 2, "explanation": {"en": "η = (1 − 275/802)×100% = 65.71%.", "hi": "η = (1 − 275/802)×100% = 65.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.71%।"]}}, "physics-magnetism-and-matter_Q227": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 157.46.", "hi": "Q = (1/R)√(L/C) = 157.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 157.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 157.46।"]}}, "physics-magnetism-and-matter_Q228": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 506.89 Hz.", "hi": "f′ = 506.89 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 506.89 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 506.89 Hz।"]}}, "physics-magnetism-and-matter_Q229": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.6%) + 4(2.3%) + 1(1.0%) = 16.6%.", "hi": "ΔZ/Z = 16.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.6)+4(2.3)+1(1.0).", "Total = 16.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.6%।"]}}, "physics-magnetism-and-matter_Q230": {"correctOption": 3, "explanation": {"en": "v_top = 54 cos45°, R = v_top²/g = 145.8 m.", "hi": "R = (u cos45°)²/g = 145.8 m।"}, "steps": {"en": ["At peak, v = 54 cos45°.", "R = v²/10 = 145.8 m."], "hi": ["शीर्ष पर v = 54 cos45°।", "R = 145.8 m।"]}}, "physics-magnetism-and-matter_Q231": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.95 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.95 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.95 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.95 N।"]}}, "physics-magnetism-and-matter_Q232": {"correctOption": 3, "explanation": {"en": "η = (1 − 243/652)×100% = 62.73%.", "hi": "η = (1 − 243/652)×100% = 62.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.73%।"]}}, "physics-magnetism-and-matter_Q233": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.82.", "hi": "Q = (1/R)√(L/C) = 12.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.82।"]}}, "physics-magnetism-and-matter_Q234": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 457.37 Hz.", "hi": "f′ = 457.37 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 457.37 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 457.37 Hz।"]}}, "physics-magnetism-and-matter_Q235": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.949 m/s².", "hi": "a_w = 4.949 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.949 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.949 m/s²।"]}}, "physics-magnetism-and-matter_Q236": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 2(1.8%) + 2(0.3%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+2(1.8)+2(0.3).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-magnetism-and-matter_Q237": {"correctOption": 1, "explanation": {"en": "v_top = 26 cos53°, R = v_top²/g = 24.48 m.", "hi": "R = (u cos53°)²/g = 24.48 m।"}, "steps": {"en": ["At peak, v = 26 cos53°.", "R = v²/10 = 24.48 m."], "hi": ["शीर्ष पर v = 26 cos53°।", "R = 24.48 m।"]}}, "physics-magnetism-and-matter_Q238": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 204.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 204.26 N।"]}}, "physics-magnetism-and-matter_Q239": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 260.0 kg·m².", "hi": "I = 1.25 MR² = 260.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 260.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 260.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q240": {"correctOption": 0, "explanation": {"en": "η = (1 − 349/671)×100% = 47.99%.", "hi": "η = (1 − 349/671)×100% = 47.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.99%।"]}}, "physics-magnetism-and-matter_Q241": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.46.", "hi": "Q = (1/R)√(L/C) = 15.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.46।"]}}, "physics-magnetism-and-matter_Q242": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 692.38 Hz.", "hi": "f′ = 692.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 692.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 692.38 Hz।"]}}, "physics-magnetism-and-matter_Q243": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.625 m/s².", "hi": "a_w = 0.625 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.625 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.625 m/s²।"]}}, "physics-magnetism-and-matter_Q244": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(1.6%) + 1(3.0%) + 1(2.2%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.6)+1(3.0)+1(2.2).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-magnetism-and-matter_Q245": {"correctOption": 1, "explanation": {"en": "v_top = 18 cos30°, R = v_top²/g = 24.3 m.", "hi": "R = (u cos30°)²/g = 24.3 m।"}, "steps": {"en": ["At peak, v = 18 cos30°.", "R = v²/10 = 24.3 m."], "hi": ["शीर्ष पर v = 18 cos30°।", "R = 24.3 m।"]}}, "physics-magnetism-and-matter_Q246": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.58 N।"]}}, "physics-magnetism-and-matter_Q247": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1600.0 kg·m².", "hi": "I = 1.25 MR² = 1600.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1600.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1600.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q248": {"correctOption": 0, "explanation": {"en": "η = (1 − 282/754)×100% = 62.6%.", "hi": "η = (1 − 282/754)×100% = 62.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.6%।"]}}, "physics-magnetism-and-matter_Q249": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 31.06.", "hi": "Q = (1/R)√(L/C) = 31.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.06।"]}}, "physics-magnetism-and-matter_Q250": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 665.27 Hz.", "hi": "f′ = 665.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 665.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 665.27 Hz।"]}}, "physics-magnetism-and-matter_Q251": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.624 m/s².", "hi": "a_w = 2.624 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.624 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.624 m/s²।"]}}, "physics-magnetism-and-matter_Q252": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.0%) + 1(1.9%) + 4(2.6%) = 15.3%.", "hi": "ΔZ/Z = 15.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.0)+1(1.9)+4(2.6).", "Total = 15.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.3%।"]}}, "physics-magnetism-and-matter_Q253": {"correctOption": 1, "explanation": {"en": "v_top = 27 cos15°, R = v_top²/g = 68.02 m.", "hi": "R = (u cos15°)²/g = 68.02 m।"}, "steps": {"en": ["At peak, v = 27 cos15°.", "R = v²/10 = 68.02 m."], "hi": ["शीर्ष पर v = 27 cos15°।", "R = 68.02 m।"]}}, "physics-magnetism-and-matter_Q254": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.33 N।"]}}, "physics-magnetism-and-matter_Q255": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 800.0 kg·m².", "hi": "I = 1.25 MR² = 800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 800.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q256": {"correctOption": 1, "explanation": {"en": "η = (1 − 356/1115)×100% = 68.07%.", "hi": "η = (1 − 356/1115)×100% = 68.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.07%।"]}}, "physics-magnetism-and-matter_Q257": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 60.81.", "hi": "Q = (1/R)√(L/C) = 60.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 60.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 60.81।"]}}, "physics-magnetism-and-matter_Q258": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 801.84 Hz.", "hi": "f′ = 801.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 801.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 801.84 Hz।"]}}, "physics-magnetism-and-matter_Q259": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-magnetism-and-matter_Q260": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.3%) + 5(2.8%) + 2(0.9%) = 18.4%.", "hi": "ΔZ/Z = 18.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.3)+5(2.8)+2(0.9).", "Total = 18.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.4%।"]}}, "physics-magnetism-and-matter_Q261": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos60°, R = v_top²/g = 6.4 m.", "hi": "R = (u cos60°)²/g = 6.4 m।"}, "steps": {"en": ["At peak, v = 16 cos60°.", "R = v²/10 = 6.4 m."], "hi": ["शीर्ष पर v = 16 cos60°।", "R = 6.4 m।"]}}, "physics-magnetism-and-matter_Q262": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 83.87 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 83.87 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 83.87 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 83.87 N।"]}}, "physics-magnetism-and-matter_Q263": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 506.25 kg·m².", "hi": "I = 1.25 MR² = 506.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 506.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 506.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q264": {"correctOption": 0, "explanation": {"en": "η = (1 − 414/1056)×100% = 60.8%.", "hi": "η = (1 − 414/1056)×100% = 60.8%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.8%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.8%।"]}}, "physics-magnetism-and-matter_Q265": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 19.45.", "hi": "Q = (1/R)√(L/C) = 19.45।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.45."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.45।"]}}, "physics-magnetism-and-matter_Q266": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 642.72 Hz.", "hi": "f′ = 642.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 642.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 642.72 Hz।"]}}, "physics-magnetism-and-matter_Q267": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.352 m/s².", "hi": "a_w = 0.352 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.352 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.352 m/s²।"]}}, "physics-magnetism-and-matter_Q268": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(0.5%) + 2(1.6%) + 1(3.2%) = 9.4%.", "hi": "ΔZ/Z = 9.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.5)+2(1.6)+1(3.2).", "Total = 9.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.4%।"]}}, "physics-magnetism-and-matter_Q269": {"correctOption": 3, "explanation": {"en": "v_top = 36 cos37°, R = v_top²/g = 82.66 m.", "hi": "R = (u cos37°)²/g = 82.66 m।"}, "steps": {"en": ["At peak, v = 36 cos37°.", "R = v²/10 = 82.66 m."], "hi": ["शीर्ष पर v = 36 cos37°।", "R = 82.66 m।"]}}, "physics-magnetism-and-matter_Q270": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.59 N।"]}}, "physics-magnetism-and-matter_Q271": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 375.0 kg·m².", "hi": "I = 1.25 MR² = 375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 375.0 kg·m²।"]}}, "physics-magnetism-and-matter_Q272": {"correctOption": 3, "explanation": {"en": "η = (1 − 392/964)×100% = 59.34%.", "hi": "η = (1 − 392/964)×100% = 59.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.34%।"]}}, "physics-magnetism-and-matter_Q273": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.57.", "hi": "Q = (1/R)√(L/C) = 23.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.57।"]}}, "physics-magnetism-and-matter_Q274": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 887.92 Hz.", "hi": "f′ = 887.92 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 887.92 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 887.92 Hz।"]}}, "physics-magnetism-and-matter_Q275": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.208 m/s².", "hi": "a_w = 3.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.208 m/s²।"]}}, "physics-magnetism-and-matter_Q276": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.3%) + 4(2.8%) + 2(1.5%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.3)+4(2.8)+2(1.5).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-magnetism-and-matter_Q277": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.14 N।"]}}, "physics-magnetism-and-matter_Q278": {"correctOption": 2, "explanation": {"en": "η = (1 − 290/1050)×100% = 72.38%.", "hi": "η = (1 − 290/1050)×100% = 72.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.38%।"]}}, "physics-magnetism-and-matter_Q279": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 54.39.", "hi": "Q = (1/R)√(L/C) = 54.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.39।"]}}, "physics-magnetism-and-matter_Q280": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 306.11 Hz.", "hi": "f′ = 306.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 306.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 306.11 Hz।"]}}, "physics-magnetism-and-matter_Q281": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.618 m/s².", "hi": "a_w = 1.618 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.618 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.618 m/s²।"]}}, "physics-magnetism-and-matter_Q282": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(1.0%) + 2(1.8%) + 4(2.8%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.0)+2(1.8)+4(2.8).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-magnetism-and-matter_Q283": {"correctOption": 0, "explanation": {"en": "v_top = 21 cos75°, R = v_top²/g = 2.95 m.", "hi": "R = (u cos75°)²/g = 2.95 m।"}, "steps": {"en": ["At peak, v = 21 cos75°.", "R = v²/10 = 2.95 m."], "hi": ["शीर्ष पर v = 21 cos75°।", "R = 2.95 m।"]}}, "physics-magnetism-and-matter_Q284": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 367.5 kg·m².", "hi": "I = 1.25 MR² = 367.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 367.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 367.5 kg·m²।"]}}, "physics-magnetism-and-matter_Q285": {"correctOption": 1, "explanation": {"en": "η = (1 − 346/1008)×100% = 65.67%.", "hi": "η = (1 − 346/1008)×100% = 65.67%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.67%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.67%।"]}}, "physics-magnetism-and-matter_Q286": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 42.43.", "hi": "Q = (1/R)√(L/C) = 42.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 42.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 42.43।"]}}, "physics-magnetism-and-matter_Q287": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 338.94 Hz.", "hi": "f′ = 338.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 338.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 338.94 Hz।"]}}, "physics-magnetism-and-matter_Q288": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.774 m/s².", "hi": "a_w = 5.774 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.774 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.774 m/s²।"]}}, "physics-magnetism-and-matter_Q289": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 3(3.0%) + 2(2.7%) = 21.3%.", "hi": "ΔZ/Z = 21.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+3(3.0)+2(2.7).", "Total = 21.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.3%।"]}}, "physics-magnetism-and-matter_Q290": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 142.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 142.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 142.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 142.33 N।"]}}, "physics-magnetism-and-matter_Q291": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1966.25 kg·m².", "hi": "I = 1.25 MR² = 1966.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1966.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1966.25 kg·m²।"]}}, "physics-magnetism-and-matter_Q292": {"correctOption": 2, "explanation": {"en": "η = (1 − 281/552)×100% = 49.09%.", "hi": "η = (1 − 281/552)×100% = 49.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 49.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 49.09%।"]}}, "physics-magnetism-and-matter_Q293": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 32.89.", "hi": "Q = (1/R)√(L/C) = 32.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.89।"]}}, "physics-magnetism-and-matter_Q294": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1028.65 Hz.", "hi": "f′ = 1028.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1028.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1028.65 Hz।"]}}, "physics-magnetism-and-matter_Q295": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.767 m/s².", "hi": "a_w = 1.767 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.767 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.767 m/s²।"]}}, "physics-magnetism-and-matter_Q296": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 2(0.5%) + 4(1.8%) = 13.4%.", "hi": "ΔZ/Z = 13.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+2(0.5)+4(1.8).", "Total = 13.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.4%।"]}}, "physics-magnetism-and-matter_Q297": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 78.75 kg·m².", "hi": "I = 1.25 MR² = 78.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 78.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 78.75 kg·m²।"]}}, "physics-magnetism-and-matter_Q298": {"correctOption": 2, "explanation": {"en": "η = (1 − 307/535)×100% = 42.62%.", "hi": "η = (1 − 307/535)×100% = 42.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.62%।"]}}, "physics-magnetism-and-matter_Q299": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 134.69.", "hi": "Q = (1/R)√(L/C) = 134.69।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 134.69."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 134.69।"]}}, "physics-magnetism-and-matter_Q300": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 768.97 Hz.", "hi": "f′ = 768.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 768.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 768.97 Hz।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-magnetism-and-matter"] = {
+  "questions": [
+    {
+      "id": "physics-magnetism-and-matter_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A paramagnetic material has magnetic susceptibility 1/500 at 300 K. Assuming Curie's law holds, find its susceptibility at 150 K.",
+        "hi": "300 K पर एक अनुचुंबकीय पदार्थ की चुंबकीय प्रवृत्ति 1/500 है। क्यूरी के नियम के अनुसार 150 K पर इसकी प्रवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/250",
+          "hi": "1/250"
+        },
+        {
+          "en": "1/1000",
+          "hi": "1/1000"
+        },
+        {
+          "en": "1/500",
+          "hi": "1/500"
+        },
+        {
+          "en": "1/125",
+          "hi": "1/125"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At a certain location on Earth, the ratio of the vertical component of Earth's magnetic field to the horizontal component (B_V / B_H) is √3. Find the angle of dip at that place.",
+        "hi": "पृथ्वी के किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के ऊर्ध्वाधर और क्षैतिज घटकों का अनुपात (B_V / B_H) √3 है। उस स्थान पर नति कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q003",
+      "difficulty": "Easy",
+      "topic": "Magnetic Field Lines",
+      "subtopic": "Gauss's Law for Magnetism",
+      "question": {
+        "en": "What does Gauss's law for magnetism (∮ B·dA = 0) physically imply about magnetic poles?",
+        "hi": "चुंबकत्व के लिए गाउस का नियम (∮ B·dA = 0) चुंबकीय ध्रुवों के बारे में भौतिक रूप से क्या दर्शाता है?"
+      },
+      "options": [
+        {
+          "en": "Magnetic field lines start at north poles",
+          "hi": "चुंबकीय बल रेखाएँ उत्तरी ध्रुव से प्रारंभ होती हैं"
+        },
+        {
+          "en": "Isolated magnetic monopoles do not exist",
+          "hi": "विलगित चुंबकीय एकध्रुव अस्तित्व में नहीं होते"
+        },
+        {
+          "en": "Magnetic flux is always positive",
+          "hi": "चुंबकीय फ्लक्स सदैव धनात्मक होता है"
+        },
+        {
+          "en": "Earth has no magnetic field",
+          "hi": "पृथ्वी का कोई चुंबकीय क्षेत्र नहीं है"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q004",
+      "difficulty": "Easy",
+      "topic": "Magnetic Materials",
+      "subtopic": "Diamagnetic Susceptibility",
+      "question": {
+        "en": "Which of the following is true for the magnetic susceptibility χ of a diamagnetic material?",
+        "hi": "प्रतिचुंबकीय पदार्थ की चुंबकीय प्रवृत्ति χ के लिए निम्नलिखित में से कौन सा कथन सत्य है?"
+      },
+      "options": [
+        {
+          "en": "Large, positive, and follows Curie law",
+          "hi": "बड़ी, धनात्मक और क्यूरी नियम का पालन करती है"
+        },
+        {
+          "en": "Small, negative, and temperature-independent",
+          "hi": "अल्प, ऋणात्मक तथा ताप से स्वतंत्र"
+        },
+        {
+          "en": "Small, positive, and inversely proportional to T",
+          "hi": "अल्प, धनात्मक और T के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Zero at all temperatures",
+          "hi": "सभी तापों पर शून्य"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q005",
+      "difficulty": "Medium",
+      "topic": "Curie-Weiss Law",
+      "subtopic": "Ferromagnetic Transition",
+      "question": {
+        "en": "Above the Curie temperature Tc, how does a ferromagnetic material behave?",
+        "hi": "क्यूरी ताप Tc से ऊपर लौहचुंबकीय पदार्थ किस प्रकार व्यवहार करता है?"
+      },
+      "options": [
+        {
+          "en": "As a paramagnetic material",
+          "hi": "अनुचुंबकीय पदार्थ के रूप में"
+        },
+        {
+          "en": "As a superconductor",
+          "hi": "अतिचालक के रूप में"
+        },
+        {
+          "en": "As a diamagnetic material",
+          "hi": "प्रतिचुंबकीय पदार्थ के रूप में"
+        },
+        {
+          "en": "As a permanent magnet",
+          "hi": "स्थायी चुंबक के रूप में"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q006",
+      "difficulty": "Medium",
+      "topic": "Hysteresis Loop",
+      "subtopic": "Transformer Core Selection",
+      "question": {
+        "en": "Why is soft iron preferred over steel for making the core of an AC transformer?",
+        "hi": "AC ट्रांसफार्मर का क्रोड बनाने के लिए इस्पात की तुलना में नर्म लोहा क्यों पसंद किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "High permeability and low hysteresis loss",
+          "hi": "उच्च पारगम्यता और कम शैथिल्य हानि"
+        },
+        {
+          "en": "High retentivity and high coercivity",
+          "hi": "उच्च धारणशीलता और उच्च निग्राहिता"
+        },
+        {
+          "en": "Zero electrical conductivity",
+          "hi": "शून्य विद्युत चालकता"
+        },
+        {
+          "en": "Negative magnetic susceptibility",
+          "hi": "ऋणात्मक चुंबकीय प्रवृत्ति"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q007",
+      "difficulty": "Hard",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Dip Angle at Poles",
+      "question": {
+        "en": "What is the angle of dip (inclination) at the Earth's magnetic poles and magnetic equator respectively?",
+        "hi": "पृथ्वी के चुंबकीय ध्रुवों और चुंबकीय विषुवत वृत्त पर नमन कोण क्रमशः कितने होते हैं?"
+      },
+      "options": [
+        {
+          "en": "0° and 90°",
+          "hi": "0° और 90°"
+        },
+        {
+          "en": "45° and 45°",
+          "hi": "45° और 45°"
+        },
+        {
+          "en": "180° and 0°",
+          "hi": "180° और 0°"
+        },
+        {
+          "en": "90° and 0°",
+          "hi": "90° और 0°"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q008",
+      "difficulty": "Hard",
+      "topic": "Bar Magnet",
+      "subtopic": "Cutting Along vs Across Axis",
+      "question": {
+        "en": "A bar magnet of magnetic moment M is cut into two equal halves along its length. What is the magnetic moment of each half?",
+        "hi": "चुंबकीय आघूर्ण M वाले एक छड़ चुंबक को उसकी लंबाई के अनुदिश दो बराबर भागों में काटा जाता है। प्रत्येक भाग का चुंबकीय आघूर्ण क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "M",
+          "hi": "M"
+        },
+        {
+          "en": "M / 2",
+          "hi": "M / 2"
+        },
+        {
+          "en": "M / 4",
+          "hi": "M / 4"
+        },
+        {
+          "en": "2M",
+          "hi": "2M"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q009",
+      "difficulty": "Pro Max",
+      "topic": "Superconductors",
+      "subtopic": "Meissner Effect",
+      "question": {
+        "en": "For an ideal Type-I superconductor below its critical temperature, what are the values of relative permeability μr and susceptibility χ?",
+        "hi": "क्रांतिक ताप से नीचे एक आदर्श टाइप-I अतिचालक के लिए सापेक्ष पारगम्यता μr और प्रवृत्ति χ के मान क्या होते हैं?"
+      },
+      "options": [
+        {
+          "en": "μr = 1 and χ = 0",
+          "hi": "μr = 1 और χ = 0"
+        },
+        {
+          "en": "μr = ∞ and χ = ∞",
+          "hi": "μr = ∞ और χ = ∞"
+        },
+        {
+          "en": "μr = 0 and χ = −1",
+          "hi": "μr = 0 और χ = −1"
+        },
+        {
+          "en": "μr = −1 and χ = 0",
+          "hi": "μr = −1 और χ = 0"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q010",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a precision laboratory experiment has pole strength 4 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक छड़ चुंबक का ध्रुव प्राबल्य 4 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5 A·m²",
+          "hi": "4/5 A·m²"
+        },
+        {
+          "en": "7/5 A·m²",
+          "hi": "7/5 A·m²"
+        },
+        {
+          "en": "2/5 A·m²",
+          "hi": "2/5 A·m²"
+        },
+        {
+          "en": "4 A·m²",
+          "hi": "4 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q011",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 3 T field in a precision laboratory experiment, a dipole of moment 2 A·m² experiences what torque?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 3 T के समरूप क्षेत्र से 30° पर रखे 2 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        },
+        {
+          "en": "3 N·m",
+          "hi": "3 N·m"
+        },
+        {
+          "en": "4 N·m",
+          "hi": "4 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q012",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a precision laboratory experiment to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 2 T field?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "5 J",
+          "hi": "5 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q013",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a precision laboratory experiment exhibits magnetic susceptibility χ = 40. Calculate its relative permeability μr.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 40 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q014",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m in a precision laboratory experiment, a core with χ = 5 develops what magnetization M?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में H = 200 A/m चुंबकन क्षेत्र में χ = 5 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "1000 A/m",
+          "hi": "1000 A/m"
+        },
+        {
+          "en": "1200 A/m",
+          "hi": "1200 A/m"
+        },
+        {
+          "en": "2000 A/m",
+          "hi": "2000 A/m"
+        },
+        {
+          "en": "40 A/m",
+          "hi": "40 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q015",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a precision laboratory experiment, Earth's horizontal and vertical field components are 30 μT and 40 μT. Find the net field.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 30 μT और 40 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 μT",
+          "hi": "50 μT"
+        },
+        {
+          "en": "70 μT",
+          "hi": "70 μT"
+        },
+        {
+          "en": "10 μT",
+          "hi": "10 μT"
+        },
+        {
+          "en": "100 μT",
+          "hi": "100 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q016",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a precision laboratory experiment has susceptibility 60 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 60 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q017",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a precision laboratory experiment produces 5 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 5 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mT",
+          "hi": "5 mT"
+        },
+        {
+          "en": "20 mT",
+          "hi": "20 mT"
+        },
+        {
+          "en": "10 mT",
+          "hi": "10 mT"
+        },
+        {
+          "en": "40 mT",
+          "hi": "40 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q018",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 4 s in field B in a precision laboratory experiment. If field strength is raised to 4B, find the new period.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक चुंबकीय सुई B क्षेत्र में 4 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q019",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 100 cm³ in a precision laboratory experiment has hysteresis loop area 200 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 100 cm³ आयतन और 200 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.000 W",
+          "hi": "1.000 W"
+        },
+        {
+          "en": "2.000 W",
+          "hi": "2.000 W"
+        },
+        {
+          "en": "10.000 W",
+          "hi": "10.000 W"
+        },
+        {
+          "en": "0.500 W",
+          "hi": "0.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q020",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 2 mT in a precision laboratory experiment. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक वायु-क्रोड परिनालिका 2 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "202 mT",
+          "hi": "202 mT"
+        },
+        {
+          "en": "400 mT",
+          "hi": "400 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q021",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in a precision laboratory experiment where tan(δ) = 1/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में किसी स्थान पर जहाँ tan(δ) = 1/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q022",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for an ideal mechanical assembly has pole strength 5 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 5 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 A·m²",
+          "hi": "1 A·m²"
+        },
+        {
+          "en": "3/2 A·m²",
+          "hi": "3/2 A·m²"
+        },
+        {
+          "en": "5 A·m²",
+          "hi": "5 A·m²"
+        },
+        {
+          "en": "1/2 A·m²",
+          "hi": "1/2 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q023",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 3 T field for an ideal mechanical assembly, a dipole of moment 3 A·m² experiences what torque?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 3 T के समरूप क्षेत्र से 30° पर रखे 3 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "9/2 N·m",
+          "hi": "9/2 N·m"
+        },
+        {
+          "en": "11/2 N·m",
+          "hi": "11/2 N·m"
+        },
+        {
+          "en": "27/2 N·m",
+          "hi": "27/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q024",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for an ideal mechanical assembly to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 2 T field?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 2 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q025",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for an ideal mechanical assembly exhibits magnetic susceptibility χ = 55. Calculate its relative permeability μr.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 55 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q026",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m for an ideal mechanical assembly, a core with χ = 7 develops what magnetization M?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए H = 200 A/m चुंबकन क्षेत्र में χ = 7 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "1600 A/m",
+          "hi": "1600 A/m"
+        },
+        {
+          "en": "2800 A/m",
+          "hi": "2800 A/m"
+        },
+        {
+          "en": "1400 A/m",
+          "hi": "1400 A/m"
+        },
+        {
+          "en": "28 A/m",
+          "hi": "28 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q027",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for an ideal mechanical assembly, Earth's horizontal and vertical field components are 50 μT and 120 μT. Find the net field.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 50 μT और 120 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "170 μT",
+          "hi": "170 μT"
+        },
+        {
+          "en": "70 μT",
+          "hi": "70 μT"
+        },
+        {
+          "en": "150 μT",
+          "hi": "150 μT"
+        },
+        {
+          "en": "130 μT",
+          "hi": "130 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q028",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for an ideal mechanical assembly has susceptibility 60 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 60 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q029",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for an ideal mechanical assembly produces 7 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 7 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 mT",
+          "hi": "14 mT"
+        },
+        {
+          "en": "7 mT",
+          "hi": "7 mT"
+        },
+        {
+          "en": "28 mT",
+          "hi": "28 mT"
+        },
+        {
+          "en": "56 mT",
+          "hi": "56 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q030",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 6 s in field B for an ideal mechanical assembly. If field strength is raised to 9B, find the new period.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक चुंबकीय सुई B क्षेत्र में 6 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q031",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 200 cm³ for an ideal mechanical assembly has hysteresis loop area 200 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 200 cm³ आयतन और 200 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.000 W",
+          "hi": "4.000 W"
+        },
+        {
+          "en": "20.000 W",
+          "hi": "20.000 W"
+        },
+        {
+          "en": "1.000 W",
+          "hi": "1.000 W"
+        },
+        {
+          "en": "2.000 W",
+          "hi": "2.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q032",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 3 mT for an ideal mechanical assembly. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक वायु-क्रोड परिनालिका 3 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "303 mT",
+          "hi": "303 mT"
+        },
+        {
+          "en": "600 mT",
+          "hi": "600 mT"
+        },
+        {
+          "en": "300 mT",
+          "hi": "300 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q033",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location for an ideal mechanical assembly where tan(δ) = 1, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए किसी स्थान पर जहाँ tan(δ) = 1 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q034",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet during a controlled physics trial has pole strength 6 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक छड़ चुंबक का ध्रुव प्राबल्य 6 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 A·m²",
+          "hi": "6/5 A·m²"
+        },
+        {
+          "en": "8/5 A·m²",
+          "hi": "8/5 A·m²"
+        },
+        {
+          "en": "6 A·m²",
+          "hi": "6 A·m²"
+        },
+        {
+          "en": "3/5 A·m²",
+          "hi": "3/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q035",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 3 T field during a controlled physics trial, a dipole of moment 4 A·m² experiences what torque?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 3 T के समरूप क्षेत्र से 30° पर रखे 4 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q036",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required during a controlled physics trial to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 2 T field?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 2 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "7 J",
+          "hi": "7 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q037",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen during a controlled physics trial exhibits magnetic susceptibility χ = 70. Calculate its relative permeability μr.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 70 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q038",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m during a controlled physics trial, a core with χ = 9 develops what magnetization M?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान H = 200 A/m चुंबकन क्षेत्र में χ = 9 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2000 A/m",
+          "hi": "2000 A/m"
+        },
+        {
+          "en": "3600 A/m",
+          "hi": "3600 A/m"
+        },
+        {
+          "en": "22 A/m",
+          "hi": "22 A/m"
+        },
+        {
+          "en": "1800 A/m",
+          "hi": "1800 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q039",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site during a controlled physics trial, Earth's horizontal and vertical field components are 80 μT and 150 μT. Find the net field.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 80 μT और 150 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "170 μT",
+          "hi": "170 μT"
+        },
+        {
+          "en": "230 μT",
+          "hi": "230 μT"
+        },
+        {
+          "en": "70 μT",
+          "hi": "70 μT"
+        },
+        {
+          "en": "190 μT",
+          "hi": "190 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q040",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt during a controlled physics trial has susceptibility 60 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 60 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q041",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet during a controlled physics trial produces 9 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 9 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 mT",
+          "hi": "9 mT"
+        },
+        {
+          "en": "36 mT",
+          "hi": "36 mT"
+        },
+        {
+          "en": "18 mT",
+          "hi": "18 mT"
+        },
+        {
+          "en": "72 mT",
+          "hi": "72 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q042",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 8 s in field B during a controlled physics trial. If field strength is raised to 16B, find the new period.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक चुंबकीय सुई B क्षेत्र में 8 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 s",
+          "hi": "32 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q043",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 300 cm³ during a controlled physics trial has hysteresis loop area 200 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 300 cm³ आयतन और 200 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.000 W",
+          "hi": "6.000 W"
+        },
+        {
+          "en": "30.000 W",
+          "hi": "30.000 W"
+        },
+        {
+          "en": "3.000 W",
+          "hi": "3.000 W"
+        },
+        {
+          "en": "1.500 W",
+          "hi": "1.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q044",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 4 mT during a controlled physics trial. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक वायु-क्रोड परिनालिका 4 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "400 mT",
+          "hi": "400 mT"
+        },
+        {
+          "en": "404 mT",
+          "hi": "404 mT"
+        },
+        {
+          "en": "800 mT",
+          "hi": "800 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q045",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location during a controlled physics trial where tan(δ) = 3/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान किसी स्थान पर जहाँ tan(δ) = 3/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q046",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a calibrated measurement setup has pole strength 7 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक छड़ चुंबक का ध्रुव प्राबल्य 7 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5 A·m²",
+          "hi": "7/5 A·m²"
+        },
+        {
+          "en": "17/10 A·m²",
+          "hi": "17/10 A·m²"
+        },
+        {
+          "en": "7 A·m²",
+          "hi": "7 A·m²"
+        },
+        {
+          "en": "7/10 A·m²",
+          "hi": "7/10 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q047",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 3 T field in a calibrated measurement setup, a dipole of moment 5 A·m² experiences what torque?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 3 T के समरूप क्षेत्र से 30° पर रखे 5 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "15/2 N·m",
+          "hi": "15/2 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "17/2 N·m",
+          "hi": "17/2 N·m"
+        },
+        {
+          "en": "45/2 N·m",
+          "hi": "45/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q048",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a calibrated measurement setup to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 2 T field?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 2 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q049",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a calibrated measurement setup exhibits magnetic susceptibility χ = 85. Calculate its relative permeability μr.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 85 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q050",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m in a calibrated measurement setup, a core with χ = 11 develops what magnetization M?",
+        "hi": "एक अंशांकित मापन व्यवस्था में H = 200 A/m चुंबकन क्षेत्र में χ = 11 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2400 A/m",
+          "hi": "2400 A/m"
+        },
+        {
+          "en": "4400 A/m",
+          "hi": "4400 A/m"
+        },
+        {
+          "en": "2200 A/m",
+          "hi": "2200 A/m"
+        },
+        {
+          "en": "18 A/m",
+          "hi": "18 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q051",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a calibrated measurement setup, Earth's horizontal and vertical field components are 60 μT and 80 μT. Find the net field.",
+        "hi": "एक अंशांकित मापन व्यवस्था में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 60 μT और 80 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 μT",
+          "hi": "100 μT"
+        },
+        {
+          "en": "140 μT",
+          "hi": "140 μT"
+        },
+        {
+          "en": "20 μT",
+          "hi": "20 μT"
+        },
+        {
+          "en": "120 μT",
+          "hi": "120 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q052",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a calibrated measurement setup has susceptibility 60 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 60 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q053",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a calibrated measurement setup produces 11 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 11 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 mT",
+          "hi": "11 mT"
+        },
+        {
+          "en": "22 mT",
+          "hi": "22 mT"
+        },
+        {
+          "en": "44 mT",
+          "hi": "44 mT"
+        },
+        {
+          "en": "88 mT",
+          "hi": "88 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q054",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 10 s in field B in a calibrated measurement setup. If field strength is raised to 25B, find the new period.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक चुंबकीय सुई B क्षेत्र में 10 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q055",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 400 cm³ in a calibrated measurement setup has hysteresis loop area 200 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 400 cm³ आयतन और 200 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.000 W",
+          "hi": "4.000 W"
+        },
+        {
+          "en": "8.000 W",
+          "hi": "8.000 W"
+        },
+        {
+          "en": "40.000 W",
+          "hi": "40.000 W"
+        },
+        {
+          "en": "2.000 W",
+          "hi": "2.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q056",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 5 mT in a calibrated measurement setup. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक वायु-क्रोड परिनालिका 5 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "505 mT",
+          "hi": "505 mT"
+        },
+        {
+          "en": "1000 mT",
+          "hi": "1000 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        },
+        {
+          "en": "500 mT",
+          "hi": "500 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q057",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in a calibrated measurement setup where tan(δ) = 2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक अंशांकित मापन व्यवस्था में किसी स्थान पर जहाँ tan(δ) = 2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q058",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet within an isolated physical system has pole strength 8 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक छड़ चुंबक का ध्रुव प्राबल्य 8 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/5 A·m²",
+          "hi": "8/5 A·m²"
+        },
+        {
+          "en": "4/5 A·m²",
+          "hi": "4/5 A·m²"
+        },
+        {
+          "en": "9/5 A·m²",
+          "hi": "9/5 A·m²"
+        },
+        {
+          "en": "8 A·m²",
+          "hi": "8 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q059",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 3 T field within an isolated physical system, a dipole of moment 6 A·m² experiences what torque?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 3 T के समरूप क्षेत्र से 30° पर रखे 6 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q060",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required within an isolated physical system to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 3 T field?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 3 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q061",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen within an isolated physical system exhibits magnetic susceptibility χ = 100. Calculate its relative permeability μr.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 100 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q062",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m within an isolated physical system, a core with χ = 13 develops what magnetization M?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर H = 200 A/m चुंबकन क्षेत्र में χ = 13 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2800 A/m",
+          "hi": "2800 A/m"
+        },
+        {
+          "en": "5200 A/m",
+          "hi": "5200 A/m"
+        },
+        {
+          "en": "15 A/m",
+          "hi": "15 A/m"
+        },
+        {
+          "en": "2600 A/m",
+          "hi": "2600 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q063",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site within an isolated physical system, Earth's horizontal and vertical field components are 60 μT and 80 μT. Find the net field.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 60 μT और 80 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 μT",
+          "hi": "140 μT"
+        },
+        {
+          "en": "20 μT",
+          "hi": "20 μT"
+        },
+        {
+          "en": "100 μT",
+          "hi": "100 μT"
+        },
+        {
+          "en": "120 μT",
+          "hi": "120 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q064",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt within an isolated physical system has susceptibility 80 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 80 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q065",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet within an isolated physical system produces 13 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 13 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 mT",
+          "hi": "13 mT"
+        },
+        {
+          "en": "52 mT",
+          "hi": "52 mT"
+        },
+        {
+          "en": "104 mT",
+          "hi": "104 mT"
+        },
+        {
+          "en": "26 mT",
+          "hi": "26 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q066",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 6 s in field B within an isolated physical system. If field strength is raised to 4B, find the new period.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक चुंबकीय सुई B क्षेत्र में 6 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q067",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 500 cm³ within an isolated physical system has hysteresis loop area 200 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 500 cm³ आयतन और 200 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.000 W",
+          "hi": "10.000 W"
+        },
+        {
+          "en": "5.000 W",
+          "hi": "5.000 W"
+        },
+        {
+          "en": "50.000 W",
+          "hi": "50.000 W"
+        },
+        {
+          "en": "2.500 W",
+          "hi": "2.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q068",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 6 mT within an isolated physical system. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक वायु-क्रोड परिनालिका 6 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "606 mT",
+          "hi": "606 mT"
+        },
+        {
+          "en": "1200 mT",
+          "hi": "1200 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        },
+        {
+          "en": "600 mT",
+          "hi": "600 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q069",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location within an isolated physical system where tan(δ) = 5/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर किसी स्थान पर जहाँ tan(δ) = 5/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q070",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet during a benchtop test observation has pole strength 9 A·m and magnetic length 10 cm. Find its magnetic dipole moment.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक छड़ चुंबक का ध्रुव प्राबल्य 9 A·m और चुंबकीय लंबाई 10 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/10 A·m²",
+          "hi": "9/10 A·m²"
+        },
+        {
+          "en": "9/5 A·m²",
+          "hi": "9/5 A·m²"
+        },
+        {
+          "en": "19/10 A·m²",
+          "hi": "19/10 A·m²"
+        },
+        {
+          "en": "9 A·m²",
+          "hi": "9 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q071",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 4 T field during a benchtop test observation, a dipole of moment 2 A·m² experiences what torque?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 4 T के समरूप क्षेत्र से 30° पर रखे 2 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        },
+        {
+          "en": "5 N·m",
+          "hi": "5 N·m"
+        },
+        {
+          "en": "4 N·m",
+          "hi": "4 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q072",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required during a benchtop test observation to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 3 T field?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 3 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "7 J",
+          "hi": "7 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q073",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen during a benchtop test observation exhibits magnetic susceptibility χ = 115. Calculate its relative permeability μr.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 115 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q074",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 200 A/m during a benchtop test observation, a core with χ = 15 develops what magnetization M?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान H = 200 A/m चुंबकन क्षेत्र में χ = 15 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "3200 A/m",
+          "hi": "3200 A/m"
+        },
+        {
+          "en": "6000 A/m",
+          "hi": "6000 A/m"
+        },
+        {
+          "en": "13 A/m",
+          "hi": "13 A/m"
+        },
+        {
+          "en": "3000 A/m",
+          "hi": "3000 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q075",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site during a benchtop test observation, Earth's horizontal and vertical field components are 100 μT and 240 μT. Find the net field.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 100 μT और 240 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "340 μT",
+          "hi": "340 μT"
+        },
+        {
+          "en": "260 μT",
+          "hi": "260 μT"
+        },
+        {
+          "en": "140 μT",
+          "hi": "140 μT"
+        },
+        {
+          "en": "280 μT",
+          "hi": "280 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A uniform bar magnet oscillates horizontally in Earth's field with time period 4 s. It is cut into two identical halves perpendicular to its length. Find the oscillation time period of one half in the same field.",
+        "hi": "एकसमान छड़ चुंबक पृथ्वी के क्षेत्र में 4 s आवर्तकाल से क्षैतिज दोलन करता है। इसे लंबाई के लंबवत दो बराबर भागों में काटा जाता है। उसी क्षेत्र में एक भाग का आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "The true angle of dip at a place is 45°. What is the value of tan(δ'), where δ' is the apparent angle of dip in a vertical plane inclined at 60° to the magnetic meridian?",
+        "hi": "किसी स्थान पर वास्तविक नति कोण 45° है। चुंबकीय याम्योत्तर से 60° कोण पर झुके ऊर्ध्वाधर तल में आभासी नति कोण δ' के लिए tan(δ') का मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "√3",
+          "hi": "√3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q078",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt during a benchtop test observation has susceptibility 80 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 80 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q079",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet during a benchtop test observation produces 15 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 15 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 mT",
+          "hi": "30 mT"
+        },
+        {
+          "en": "15 mT",
+          "hi": "15 mT"
+        },
+        {
+          "en": "60 mT",
+          "hi": "60 mT"
+        },
+        {
+          "en": "120 mT",
+          "hi": "120 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q080",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 9 s in field B during a benchtop test observation. If field strength is raised to 9B, find the new period.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक चुंबकीय सुई B क्षेत्र में 9 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "27 s",
+          "hi": "27 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q081",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 100 cm³ during a benchtop test observation has hysteresis loop area 250 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 100 cm³ आयतन और 250 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.500 W",
+          "hi": "2.500 W"
+        },
+        {
+          "en": "1.250 W",
+          "hi": "1.250 W"
+        },
+        {
+          "en": "12.500 W",
+          "hi": "12.500 W"
+        },
+        {
+          "en": "0.625 W",
+          "hi": "0.625 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q082",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 7 mT during a benchtop test observation. Inserting a ferromagnetic core with μr = 100 increases the field to:",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक वायु-क्रोड परिनालिका 7 mT क्षेत्र बनाती है। μr = 100 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "707 mT",
+          "hi": "707 mT"
+        },
+        {
+          "en": "1400 mT",
+          "hi": "1400 mT"
+        },
+        {
+          "en": "700 mT",
+          "hi": "700 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q083",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location during a benchtop test observation where tan(δ) = 3, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान किसी स्थान पर जहाँ tan(δ) = 3 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q084",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for a standard reference apparatus has pole strength 4 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 4 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 A·m²",
+          "hi": "6/5 A·m²"
+        },
+        {
+          "en": "8/5 A·m²",
+          "hi": "8/5 A·m²"
+        },
+        {
+          "en": "4/15 A·m²",
+          "hi": "4/15 A·m²"
+        },
+        {
+          "en": "3/5 A·m²",
+          "hi": "3/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q085",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 4 T field for a standard reference apparatus, a dipole of moment 3 A·m² experiences what torque?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 4 T के समरूप क्षेत्र से 30° पर रखे 3 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q086",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for a standard reference apparatus to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 3 T field?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 3 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q087",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for a standard reference apparatus exhibits magnetic susceptibility χ = 130. Calculate its relative permeability μr.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 130 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130",
+          "hi": "130"
+        },
+        {
+          "en": "131",
+          "hi": "131"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q088",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m for a standard reference apparatus, a core with χ = 5 develops what magnetization M?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए H = 300 A/m चुंबकन क्षेत्र में χ = 5 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "1800 A/m",
+          "hi": "1800 A/m"
+        },
+        {
+          "en": "3000 A/m",
+          "hi": "3000 A/m"
+        },
+        {
+          "en": "1500 A/m",
+          "hi": "1500 A/m"
+        },
+        {
+          "en": "60 A/m",
+          "hi": "60 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q089",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for a standard reference apparatus, Earth's horizontal and vertical field components are 160 μT and 300 μT. Find the net field.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 160 μT और 300 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "460 μT",
+          "hi": "460 μT"
+        },
+        {
+          "en": "340 μT",
+          "hi": "340 μT"
+        },
+        {
+          "en": "140 μT",
+          "hi": "140 μT"
+        },
+        {
+          "en": "360 μT",
+          "hi": "360 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q090",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for a standard reference apparatus has susceptibility 80 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 80 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q091",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for a standard reference apparatus produces 17 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 17 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 mT",
+          "hi": "17 mT"
+        },
+        {
+          "en": "34 mT",
+          "hi": "34 mT"
+        },
+        {
+          "en": "68 mT",
+          "hi": "68 mT"
+        },
+        {
+          "en": "136 mT",
+          "hi": "136 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q092",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 12 s in field B for a standard reference apparatus. If field strength is raised to 16B, find the new period.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक चुंबकीय सुई B क्षेत्र में 12 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "48 s",
+          "hi": "48 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q093",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 200 cm³ for a standard reference apparatus has hysteresis loop area 250 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 200 cm³ आयतन और 250 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.000 W",
+          "hi": "5.000 W"
+        },
+        {
+          "en": "25.000 W",
+          "hi": "25.000 W"
+        },
+        {
+          "en": "2.500 W",
+          "hi": "2.500 W"
+        },
+        {
+          "en": "1.250 W",
+          "hi": "1.250 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q094",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 2 mT for a standard reference apparatus. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक वायु-क्रोड परिनालिका 2 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "300 mT",
+          "hi": "300 mT"
+        },
+        {
+          "en": "302 mT",
+          "hi": "302 mT"
+        },
+        {
+          "en": "600 mT",
+          "hi": "600 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q095",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location for a standard reference apparatus where tan(δ) = 1/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए किसी स्थान पर जहाँ tan(δ) = 1/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q096",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in an idealized theoretical model has pole strength 5 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक छड़ चुंबक का ध्रुव प्राबल्य 5 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 A·m²",
+          "hi": "3/2 A·m²"
+        },
+        {
+          "en": "7/4 A·m²",
+          "hi": "7/4 A·m²"
+        },
+        {
+          "en": "3/4 A·m²",
+          "hi": "3/4 A·m²"
+        },
+        {
+          "en": "1/3 A·m²",
+          "hi": "1/3 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q097",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 4 T field in an idealized theoretical model, a dipole of moment 4 A·m² experiences what torque?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 4 T के समरूप क्षेत्र से 30° पर रखे 4 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        },
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q098",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in an idealized theoretical model to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 3 T field?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 3 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q099",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in an idealized theoretical model exhibits magnetic susceptibility χ = 145. Calculate its relative permeability μr.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 145 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "145",
+          "hi": "145"
+        },
+        {
+          "en": "146",
+          "hi": "146"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q100",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m in an idealized theoretical model, a core with χ = 7 develops what magnetization M?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में H = 300 A/m चुंबकन क्षेत्र में χ = 7 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2400 A/m",
+          "hi": "2400 A/m"
+        },
+        {
+          "en": "2100 A/m",
+          "hi": "2100 A/m"
+        },
+        {
+          "en": "4200 A/m",
+          "hi": "4200 A/m"
+        },
+        {
+          "en": "42 A/m",
+          "hi": "42 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q101",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in an idealized theoretical model, Earth's horizontal and vertical field components are 120 μT and 160 μT. Find the net field.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 120 μT और 160 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280 μT",
+          "hi": "280 μT"
+        },
+        {
+          "en": "200 μT",
+          "hi": "200 μT"
+        },
+        {
+          "en": "40 μT",
+          "hi": "40 μT"
+        },
+        {
+          "en": "220 μT",
+          "hi": "220 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q102",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in an idealized theoretical model has susceptibility 80 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 80 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q103",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in an idealized theoretical model produces 19 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 19 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 mT",
+          "hi": "38 mT"
+        },
+        {
+          "en": "19 mT",
+          "hi": "19 mT"
+        },
+        {
+          "en": "76 mT",
+          "hi": "76 mT"
+        },
+        {
+          "en": "152 mT",
+          "hi": "152 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q104",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 15 s in field B in an idealized theoretical model. If field strength is raised to 25B, find the new period.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक चुंबकीय सुई B क्षेत्र में 15 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q105",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 300 cm³ in an idealized theoretical model has hysteresis loop area 250 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 300 cm³ आयतन और 250 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.500 W",
+          "hi": "7.500 W"
+        },
+        {
+          "en": "37.500 W",
+          "hi": "37.500 W"
+        },
+        {
+          "en": "3.750 W",
+          "hi": "3.750 W"
+        },
+        {
+          "en": "1.875 W",
+          "hi": "1.875 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q106",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 3 mT in an idealized theoretical model. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक वायु-क्रोड परिनालिका 3 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "453 mT",
+          "hi": "453 mT"
+        },
+        {
+          "en": "900 mT",
+          "hi": "900 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        },
+        {
+          "en": "450 mT",
+          "hi": "450 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in an idealized theoretical model where tan(δ) = 1, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में किसी स्थान पर जहाँ tan(δ) = 1 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q108",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet during an analytical evaluation has pole strength 6 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक छड़ चुंबक का ध्रुव प्राबल्य 6 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/5 A·m²",
+          "hi": "9/5 A·m²"
+        },
+        {
+          "en": "19/10 A·m²",
+          "hi": "19/10 A·m²"
+        },
+        {
+          "en": "9/10 A·m²",
+          "hi": "9/10 A·m²"
+        },
+        {
+          "en": "2/5 A·m²",
+          "hi": "2/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q109",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 4 T field during an analytical evaluation, a dipole of moment 5 A·m² experiences what torque?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 4 T के समरूप क्षेत्र से 30° पर रखे 5 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        },
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q110",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required during an analytical evaluation to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 4 T field?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 4 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "7 J",
+          "hi": "7 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q111",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen during an analytical evaluation exhibits magnetic susceptibility χ = 160. Calculate its relative permeability μr.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 160 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "161",
+          "hi": "161"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "159",
+          "hi": "159"
+        },
+        {
+          "en": "171",
+          "hi": "171"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q112",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m during an analytical evaluation, a core with χ = 9 develops what magnetization M?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान H = 300 A/m चुंबकन क्षेत्र में χ = 9 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "3000 A/m",
+          "hi": "3000 A/m"
+        },
+        {
+          "en": "2700 A/m",
+          "hi": "2700 A/m"
+        },
+        {
+          "en": "5400 A/m",
+          "hi": "5400 A/m"
+        },
+        {
+          "en": "33 A/m",
+          "hi": "33 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q113",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site during an analytical evaluation, Earth's horizontal and vertical field components are 90 μT and 120 μT. Find the net field.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 90 μT और 120 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 μT",
+          "hi": "150 μT"
+        },
+        {
+          "en": "210 μT",
+          "hi": "210 μT"
+        },
+        {
+          "en": "30 μT",
+          "hi": "30 μT"
+        },
+        {
+          "en": "170 μT",
+          "hi": "170 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q114",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt during an analytical evaluation has susceptibility 100 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 100 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q115",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet during an analytical evaluation produces 21 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 21 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 mT",
+          "hi": "21 mT"
+        },
+        {
+          "en": "84 mT",
+          "hi": "84 mT"
+        },
+        {
+          "en": "42 mT",
+          "hi": "42 mT"
+        },
+        {
+          "en": "168 mT",
+          "hi": "168 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q116",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 8 s in field B during an analytical evaluation. If field strength is raised to 4B, find the new period.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक चुंबकीय सुई B क्षेत्र में 8 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q117",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 400 cm³ during an analytical evaluation has hysteresis loop area 250 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 400 cm³ आयतन और 250 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.000 W",
+          "hi": "5.000 W"
+        },
+        {
+          "en": "10.000 W",
+          "hi": "10.000 W"
+        },
+        {
+          "en": "50.000 W",
+          "hi": "50.000 W"
+        },
+        {
+          "en": "2.500 W",
+          "hi": "2.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q118",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 4 mT during an analytical evaluation. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक वायु-क्रोड परिनालिका 4 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "604 mT",
+          "hi": "604 mT"
+        },
+        {
+          "en": "1200 mT",
+          "hi": "1200 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        },
+        {
+          "en": "600 mT",
+          "hi": "600 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location during an analytical evaluation where tan(δ) = 3/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान किसी स्थान पर जहाँ tan(δ) = 3/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q120",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet under frictionless standard conditions has pole strength 7 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक छड़ चुंबक का ध्रुव प्राबल्य 7 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21/10 A·m²",
+          "hi": "21/10 A·m²"
+        },
+        {
+          "en": "41/20 A·m²",
+          "hi": "41/20 A·m²"
+        },
+        {
+          "en": "7/15 A·m²",
+          "hi": "7/15 A·m²"
+        },
+        {
+          "en": "21/20 A·m²",
+          "hi": "21/20 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q121",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 4 T field under frictionless standard conditions, a dipole of moment 6 A·m² experiences what torque?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 4 T के समरूप क्षेत्र से 30° पर रखे 6 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q122",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required under frictionless standard conditions to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 4 T field?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 4 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q123",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen under frictionless standard conditions exhibits magnetic susceptibility χ = 175. Calculate its relative permeability μr.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 175 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "176",
+          "hi": "176"
+        },
+        {
+          "en": "174",
+          "hi": "174"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q124",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m under frictionless standard conditions, a core with χ = 11 develops what magnetization M?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में H = 300 A/m चुंबकन क्षेत्र में χ = 11 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "3300 A/m",
+          "hi": "3300 A/m"
+        },
+        {
+          "en": "3600 A/m",
+          "hi": "3600 A/m"
+        },
+        {
+          "en": "6600 A/m",
+          "hi": "6600 A/m"
+        },
+        {
+          "en": "27 A/m",
+          "hi": "27 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q125",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site under frictionless standard conditions, Earth's horizontal and vertical field components are 150 μT and 360 μT. Find the net field.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 150 μT और 360 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "510 μT",
+          "hi": "510 μT"
+        },
+        {
+          "en": "210 μT",
+          "hi": "210 μT"
+        },
+        {
+          "en": "410 μT",
+          "hi": "410 μT"
+        },
+        {
+          "en": "390 μT",
+          "hi": "390 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q126",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt under frictionless standard conditions has susceptibility 100 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 100 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q127",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet under frictionless standard conditions produces 23 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 23 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 mT",
+          "hi": "46 mT"
+        },
+        {
+          "en": "23 mT",
+          "hi": "23 mT"
+        },
+        {
+          "en": "92 mT",
+          "hi": "92 mT"
+        },
+        {
+          "en": "184 mT",
+          "hi": "184 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q128",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 12 s in field B under frictionless standard conditions. If field strength is raised to 9B, find the new period.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक चुंबकीय सुई B क्षेत्र में 12 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "36 s",
+          "hi": "36 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q129",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 500 cm³ under frictionless standard conditions has hysteresis loop area 250 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 500 cm³ आयतन और 250 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.500 W",
+          "hi": "12.500 W"
+        },
+        {
+          "en": "62.500 W",
+          "hi": "62.500 W"
+        },
+        {
+          "en": "3.125 W",
+          "hi": "3.125 W"
+        },
+        {
+          "en": "6.250 W",
+          "hi": "6.250 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q130",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 5 mT under frictionless standard conditions. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक वायु-क्रोड परिनालिका 5 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "755 mT",
+          "hi": "755 mT"
+        },
+        {
+          "en": "750 mT",
+          "hi": "750 mT"
+        },
+        {
+          "en": "1500 mT",
+          "hi": "1500 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q131",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location under frictionless standard conditions where tan(δ) = 2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में किसी स्थान पर जहाँ tan(δ) = 2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q132",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for a steady-state physical configuration has pole strength 8 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 8 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12/5 A·m²",
+          "hi": "12/5 A·m²"
+        },
+        {
+          "en": "6/5 A·m²",
+          "hi": "6/5 A·m²"
+        },
+        {
+          "en": "11/5 A·m²",
+          "hi": "11/5 A·m²"
+        },
+        {
+          "en": "8/15 A·m²",
+          "hi": "8/15 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q133",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 5 T field for a steady-state physical configuration, a dipole of moment 2 A·m² experiences what torque?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 5 T के समरूप क्षेत्र से 30° पर रखे 2 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "5 N·m",
+          "hi": "5 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q134",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for a steady-state physical configuration to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 4 T field?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 4 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q135",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for a steady-state physical configuration exhibits magnetic susceptibility χ = 190. Calculate its relative permeability μr.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 190 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "190",
+          "hi": "190"
+        },
+        {
+          "en": "191",
+          "hi": "191"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "201",
+          "hi": "201"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q136",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m for a steady-state physical configuration, a core with χ = 13 develops what magnetization M?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए H = 300 A/m चुंबकन क्षेत्र में χ = 13 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "4200 A/m",
+          "hi": "4200 A/m"
+        },
+        {
+          "en": "3900 A/m",
+          "hi": "3900 A/m"
+        },
+        {
+          "en": "7800 A/m",
+          "hi": "7800 A/m"
+        },
+        {
+          "en": "23 A/m",
+          "hi": "23 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q137",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for a steady-state physical configuration, Earth's horizontal and vertical field components are 240 μT and 450 μT. Find the net field.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 240 μT और 450 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "510 μT",
+          "hi": "510 μT"
+        },
+        {
+          "en": "690 μT",
+          "hi": "690 μT"
+        },
+        {
+          "en": "210 μT",
+          "hi": "210 μT"
+        },
+        {
+          "en": "530 μT",
+          "hi": "530 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q138",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for a steady-state physical configuration has susceptibility 100 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 100 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q139",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for a steady-state physical configuration produces 25 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 25 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 mT",
+          "hi": "50 mT"
+        },
+        {
+          "en": "25 mT",
+          "hi": "25 mT"
+        },
+        {
+          "en": "100 mT",
+          "hi": "100 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q140",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 16 s in field B for a steady-state physical configuration. If field strength is raised to 16B, find the new period.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक चुंबकीय सुई B क्षेत्र में 16 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64 s",
+          "hi": "64 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q141",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 100 cm³ for a steady-state physical configuration has hysteresis loop area 300 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 100 cm³ आयतन और 300 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.000 W",
+          "hi": "3.000 W"
+        },
+        {
+          "en": "1.500 W",
+          "hi": "1.500 W"
+        },
+        {
+          "en": "15.000 W",
+          "hi": "15.000 W"
+        },
+        {
+          "en": "0.750 W",
+          "hi": "0.750 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q142",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 6 mT for a steady-state physical configuration. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक वायु-क्रोड परिनालिका 6 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "906 mT",
+          "hi": "906 mT"
+        },
+        {
+          "en": "900 mT",
+          "hi": "900 mT"
+        },
+        {
+          "en": "1800 mT",
+          "hi": "1800 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q143",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location for a steady-state physical configuration where tan(δ) = 5/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए किसी स्थान पर जहाँ tan(δ) = 5/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q144",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a classroom demonstration rig has pole strength 9 A·m and magnetic length 15 cm. Find its magnetic dipole moment.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक छड़ चुंबक का ध्रुव प्राबल्य 9 A·m और चुंबकीय लंबाई 15 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/20 A·m²",
+          "hi": "27/20 A·m²"
+        },
+        {
+          "en": "27/10 A·m²",
+          "hi": "27/10 A·m²"
+        },
+        {
+          "en": "47/20 A·m²",
+          "hi": "47/20 A·m²"
+        },
+        {
+          "en": "3/5 A·m²",
+          "hi": "3/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q145",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 5 T field in a classroom demonstration rig, a dipole of moment 3 A·m² experiences what torque?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 5 T के समरूप क्षेत्र से 30° पर रखे 3 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "17/2 N·m",
+          "hi": "17/2 N·m"
+        },
+        {
+          "en": "15/2 N·m",
+          "hi": "15/2 N·m"
+        },
+        {
+          "en": "45/2 N·m",
+          "hi": "45/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q146",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a classroom demonstration rig to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 4 T field?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 4 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q147",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a classroom demonstration rig exhibits magnetic susceptibility χ = 205. Calculate its relative permeability μr.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 205 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "206",
+          "hi": "206"
+        },
+        {
+          "en": "205",
+          "hi": "205"
+        },
+        {
+          "en": "204",
+          "hi": "204"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q148",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 300 A/m in a classroom demonstration rig, a core with χ = 15 develops what magnetization M?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में H = 300 A/m चुंबकन क्षेत्र में χ = 15 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "4800 A/m",
+          "hi": "4800 A/m"
+        },
+        {
+          "en": "9000 A/m",
+          "hi": "9000 A/m"
+        },
+        {
+          "en": "4500 A/m",
+          "hi": "4500 A/m"
+        },
+        {
+          "en": "20 A/m",
+          "hi": "20 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q149",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a classroom demonstration rig, Earth's horizontal and vertical field components are 180 μT and 240 μT. Find the net field.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 180 μT और 240 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 μT",
+          "hi": "300 μT"
+        },
+        {
+          "en": "420 μT",
+          "hi": "420 μT"
+        },
+        {
+          "en": "60 μT",
+          "hi": "60 μT"
+        },
+        {
+          "en": "320 μT",
+          "hi": "320 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q150",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a classroom demonstration rig has susceptibility 100 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 100 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A magnetic core material has magnetic susceptibility χ = 199. When placed inside a solenoid producing magnetic intensity H = 500 A/m, find the magnetization M of the core.",
+        "hi": "एक चुंबकीय क्रोड पदार्थ की चुंबकीय प्रवृत्ति χ = 199 है। जब इसे H = 500 A/m चुंबकीय तीव्रता उत्पन्न करने वाली परिनालिका के भीतर रखा जाता है, तो क्रोड का चुंबकन M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100000",
+          "hi": "100000"
+        },
+        {
+          "en": "49750",
+          "hi": "49750"
+        },
+        {
+          "en": "99500 A/m",
+          "hi": "99500 A/m"
+        },
+        {
+          "en": "99000",
+          "hi": "99000"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A short bar magnet is placed horizontally with its North pole pointing geographic North. Neutral points are found on its equatorial line at distance 10 cm from the center (B_H = 4 × 10⁻⁵ T). Find the magnetic dipole moment of the magnet.",
+        "hi": "एक छोटा छड़ चुंबक क्षैतिज रूप से इस प्रकार रखा है कि इसका उत्तरी ध्रुव भौगोलिक उत्तर की ओर है। इसके केंद्र से 10 cm दूरी पर निरक्षीय रेखा पर उदासीन बिंदु मिलते हैं (B_H = 4 × 10⁻⁵ T)। चुंबक का चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.2",
+          "hi": "0.2"
+        },
+        {
+          "en": "1.6",
+          "hi": "1.6"
+        },
+        {
+          "en": "0.8",
+          "hi": "0.8"
+        },
+        {
+          "en": "0.4 A·m²",
+          "hi": "0.4 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q153",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a classroom demonstration rig produces 27 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 27 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 mT",
+          "hi": "54 mT"
+        },
+        {
+          "en": "27 mT",
+          "hi": "27 mT"
+        },
+        {
+          "en": "108 mT",
+          "hi": "108 mT"
+        },
+        {
+          "en": "216 mT",
+          "hi": "216 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q154",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 20 s in field B in a classroom demonstration rig. If field strength is raised to 25B, find the new period.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक चुंबकीय सुई B क्षेत्र में 20 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q155",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 200 cm³ in a classroom demonstration rig has hysteresis loop area 300 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 200 cm³ आयतन और 300 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.000 W",
+          "hi": "6.000 W"
+        },
+        {
+          "en": "30.000 W",
+          "hi": "30.000 W"
+        },
+        {
+          "en": "1.500 W",
+          "hi": "1.500 W"
+        },
+        {
+          "en": "3.000 W",
+          "hi": "3.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q156",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 7 mT in a classroom demonstration rig. Inserting a ferromagnetic core with μr = 150 increases the field to:",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक वायु-क्रोड परिनालिका 7 mT क्षेत्र बनाती है। μr = 150 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1057 mT",
+          "hi": "1057 mT"
+        },
+        {
+          "en": "2100 mT",
+          "hi": "2100 mT"
+        },
+        {
+          "en": "1050 mT",
+          "hi": "1050 mT"
+        },
+        {
+          "en": "150 mT",
+          "hi": "150 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q157",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in a classroom demonstration rig where tan(δ) = 3, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में किसी स्थान पर जहाँ tan(δ) = 3 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q158",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet across a uniform test specimen has pole strength 4 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक छड़ चुंबक का ध्रुव प्राबल्य 4 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/5 A·m²",
+          "hi": "8/5 A·m²"
+        },
+        {
+          "en": "4/5 A·m²",
+          "hi": "4/5 A·m²"
+        },
+        {
+          "en": "9/5 A·m²",
+          "hi": "9/5 A·m²"
+        },
+        {
+          "en": "1/5 A·m²",
+          "hi": "1/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q159",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 5 T field across a uniform test specimen, a dipole of moment 4 A·m² experiences what torque?",
+        "hi": "एक समरूप परीक्षण नमूने पर 5 T के समरूप क्षेत्र से 30° पर रखे 4 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        },
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        },
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q160",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required across a uniform test specimen to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 5 T field?",
+        "hi": "एक समरूप परीक्षण नमूने पर 5 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q161",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen across a uniform test specimen exhibits magnetic susceptibility χ = 220. Calculate its relative permeability μr.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 220 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220",
+          "hi": "220"
+        },
+        {
+          "en": "219",
+          "hi": "219"
+        },
+        {
+          "en": "231",
+          "hi": "231"
+        },
+        {
+          "en": "221",
+          "hi": "221"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q162",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m across a uniform test specimen, a core with χ = 5 develops what magnetization M?",
+        "hi": "एक समरूप परीक्षण नमूने पर H = 400 A/m चुंबकन क्षेत्र में χ = 5 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2400 A/m",
+          "hi": "2400 A/m"
+        },
+        {
+          "en": "4000 A/m",
+          "hi": "4000 A/m"
+        },
+        {
+          "en": "80 A/m",
+          "hi": "80 A/m"
+        },
+        {
+          "en": "2000 A/m",
+          "hi": "2000 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q163",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site across a uniform test specimen, Earth's horizontal and vertical field components are 120 μT and 160 μT. Find the net field.",
+        "hi": "एक समरूप परीक्षण नमूने पर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 120 μT और 160 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280 μT",
+          "hi": "280 μT"
+        },
+        {
+          "en": "40 μT",
+          "hi": "40 μT"
+        },
+        {
+          "en": "200 μT",
+          "hi": "200 μT"
+        },
+        {
+          "en": "220 μT",
+          "hi": "220 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q164",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt across a uniform test specimen has susceptibility 120 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक समरूप परीक्षण नमूने पर एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 120 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q165",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet across a uniform test specimen produces 29 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 29 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58 mT",
+          "hi": "58 mT"
+        },
+        {
+          "en": "29 mT",
+          "hi": "29 mT"
+        },
+        {
+          "en": "116 mT",
+          "hi": "116 mT"
+        },
+        {
+          "en": "232 mT",
+          "hi": "232 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q166",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 10 s in field B across a uniform test specimen. If field strength is raised to 4B, find the new period.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक चुंबकीय सुई B क्षेत्र में 10 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q167",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 300 cm³ across a uniform test specimen has hysteresis loop area 300 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक समरूप परीक्षण नमूने पर 300 cm³ आयतन और 300 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.000 W",
+          "hi": "9.000 W"
+        },
+        {
+          "en": "45.000 W",
+          "hi": "45.000 W"
+        },
+        {
+          "en": "4.500 W",
+          "hi": "4.500 W"
+        },
+        {
+          "en": "2.250 W",
+          "hi": "2.250 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q168",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 2 mT across a uniform test specimen. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक समरूप परीक्षण नमूने पर एक वायु-क्रोड परिनालिका 2 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "400 mT",
+          "hi": "400 mT"
+        },
+        {
+          "en": "402 mT",
+          "hi": "402 mT"
+        },
+        {
+          "en": "800 mT",
+          "hi": "800 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q169",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location across a uniform test specimen where tan(δ) = 1/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक समरूप परीक्षण नमूने पर किसी स्थान पर जहाँ tan(δ) = 1/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q170",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet within a closed diagnostic chamber has pole strength 5 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक छड़ चुंबक का ध्रुव प्राबल्य 5 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 A·m²",
+          "hi": "1 A·m²"
+        },
+        {
+          "en": "2 A·m²",
+          "hi": "2 A·m²"
+        },
+        {
+          "en": "1/4 A·m²",
+          "hi": "1/4 A·m²"
+        },
+        {
+          "en": "10 A·m²",
+          "hi": "10 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q171",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 5 T field within a closed diagnostic chamber, a dipole of moment 5 A·m² experiences what torque?",
+        "hi": "एक बंद निदान कक्ष के भीतर 5 T के समरूप क्षेत्र से 30° पर रखे 5 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "25 N·m",
+          "hi": "25 N·m"
+        },
+        {
+          "en": "27/2 N·m",
+          "hi": "27/2 N·m"
+        },
+        {
+          "en": "75/2 N·m",
+          "hi": "75/2 N·m"
+        },
+        {
+          "en": "25/2 N·m",
+          "hi": "25/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q172",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required within a closed diagnostic chamber to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 5 T field?",
+        "hi": "एक बंद निदान कक्ष के भीतर 5 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q173",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen within a closed diagnostic chamber exhibits magnetic susceptibility χ = 235. Calculate its relative permeability μr.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 235 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "235",
+          "hi": "235"
+        },
+        {
+          "en": "234",
+          "hi": "234"
+        },
+        {
+          "en": "236",
+          "hi": "236"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q174",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m within a closed diagnostic chamber, a core with χ = 7 develops what magnetization M?",
+        "hi": "एक बंद निदान कक्ष के भीतर H = 400 A/m चुंबकन क्षेत्र में χ = 7 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "3200 A/m",
+          "hi": "3200 A/m"
+        },
+        {
+          "en": "5600 A/m",
+          "hi": "5600 A/m"
+        },
+        {
+          "en": "2800 A/m",
+          "hi": "2800 A/m"
+        },
+        {
+          "en": "57 A/m",
+          "hi": "57 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q175",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site within a closed diagnostic chamber, Earth's horizontal and vertical field components are 200 μT and 480 μT. Find the net field.",
+        "hi": "एक बंद निदान कक्ष के भीतर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 200 μT और 480 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "520 μT",
+          "hi": "520 μT"
+        },
+        {
+          "en": "680 μT",
+          "hi": "680 μT"
+        },
+        {
+          "en": "280 μT",
+          "hi": "280 μT"
+        },
+        {
+          "en": "540 μT",
+          "hi": "540 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q176",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt within a closed diagnostic chamber has susceptibility 120 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "एक बंद निदान कक्ष के भीतर एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 120 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q177",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet within a closed diagnostic chamber produces 31 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 31 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31 mT",
+          "hi": "31 mT"
+        },
+        {
+          "en": "124 mT",
+          "hi": "124 mT"
+        },
+        {
+          "en": "248 mT",
+          "hi": "248 mT"
+        },
+        {
+          "en": "62 mT",
+          "hi": "62 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q178",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 15 s in field B within a closed diagnostic chamber. If field strength is raised to 9B, find the new period.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक चुंबकीय सुई B क्षेत्र में 15 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "45 s",
+          "hi": "45 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q179",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 400 cm³ within a closed diagnostic chamber has hysteresis loop area 300 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक बंद निदान कक्ष के भीतर 400 cm³ आयतन और 300 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.000 W",
+          "hi": "6.000 W"
+        },
+        {
+          "en": "12.000 W",
+          "hi": "12.000 W"
+        },
+        {
+          "en": "60.000 W",
+          "hi": "60.000 W"
+        },
+        {
+          "en": "3.000 W",
+          "hi": "3.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q180",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 3 mT within a closed diagnostic chamber. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक बंद निदान कक्ष के भीतर एक वायु-क्रोड परिनालिका 3 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "603 mT",
+          "hi": "603 mT"
+        },
+        {
+          "en": "1200 mT",
+          "hi": "1200 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        },
+        {
+          "en": "600 mT",
+          "hi": "600 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q181",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location within a closed diagnostic chamber where tan(δ) = 1, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक बंद निदान कक्ष के भीतर किसी स्थान पर जहाँ tan(δ) = 1 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q182",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for an equilibrium verification run has pole strength 6 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 6 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12/5 A·m²",
+          "hi": "12/5 A·m²"
+        },
+        {
+          "en": "6/5 A·m²",
+          "hi": "6/5 A·m²"
+        },
+        {
+          "en": "11/5 A·m²",
+          "hi": "11/5 A·m²"
+        },
+        {
+          "en": "3/10 A·m²",
+          "hi": "3/10 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q183",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 5 T field for an equilibrium verification run, a dipole of moment 6 A·m² experiences what torque?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 5 T के समरूप क्षेत्र से 30° पर रखे 6 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q184",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for an equilibrium verification run to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 5 T field?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 5 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q185",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for an equilibrium verification run exhibits magnetic susceptibility χ = 250. Calculate its relative permeability μr.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 250 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "249",
+          "hi": "249"
+        },
+        {
+          "en": "261",
+          "hi": "261"
+        },
+        {
+          "en": "251",
+          "hi": "251"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q186",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m for an equilibrium verification run, a core with χ = 9 develops what magnetization M?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए H = 400 A/m चुंबकन क्षेत्र में χ = 9 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "3600 A/m",
+          "hi": "3600 A/m"
+        },
+        {
+          "en": "4000 A/m",
+          "hi": "4000 A/m"
+        },
+        {
+          "en": "7200 A/m",
+          "hi": "7200 A/m"
+        },
+        {
+          "en": "44 A/m",
+          "hi": "44 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q187",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for an equilibrium verification run, Earth's horizontal and vertical field components are 320 μT and 600 μT. Find the net field.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 320 μT और 600 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "920 μT",
+          "hi": "920 μT"
+        },
+        {
+          "en": "280 μT",
+          "hi": "280 μT"
+        },
+        {
+          "en": "700 μT",
+          "hi": "700 μT"
+        },
+        {
+          "en": "680 μT",
+          "hi": "680 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q188",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for an equilibrium verification run has susceptibility 120 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 120 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q189",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for an equilibrium verification run produces 33 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 33 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 mT",
+          "hi": "66 mT"
+        },
+        {
+          "en": "33 mT",
+          "hi": "33 mT"
+        },
+        {
+          "en": "132 mT",
+          "hi": "132 mT"
+        },
+        {
+          "en": "264 mT",
+          "hi": "264 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q190",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 20 s in field B for an equilibrium verification run. If field strength is raised to 16B, find the new period.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक चुंबकीय सुई B क्षेत्र में 20 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q191",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 500 cm³ for an equilibrium verification run has hysteresis loop area 300 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 500 cm³ आयतन और 300 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.000 W",
+          "hi": "15.000 W"
+        },
+        {
+          "en": "75.000 W",
+          "hi": "75.000 W"
+        },
+        {
+          "en": "3.750 W",
+          "hi": "3.750 W"
+        },
+        {
+          "en": "7.500 W",
+          "hi": "7.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q192",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 4 mT for an equilibrium verification run. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक वायु-क्रोड परिनालिका 4 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "800 mT",
+          "hi": "800 mT"
+        },
+        {
+          "en": "804 mT",
+          "hi": "804 mT"
+        },
+        {
+          "en": "1600 mT",
+          "hi": "1600 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q193",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location for an equilibrium verification run where tan(δ) = 3/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए किसी स्थान पर जहाँ tan(δ) = 3/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q194",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a high-accuracy sensor test has pole strength 7 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक छड़ चुंबक का ध्रुव प्राबल्य 7 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5 A·m²",
+          "hi": "7/5 A·m²"
+        },
+        {
+          "en": "14/5 A·m²",
+          "hi": "14/5 A·m²"
+        },
+        {
+          "en": "12/5 A·m²",
+          "hi": "12/5 A·m²"
+        },
+        {
+          "en": "7/20 A·m²",
+          "hi": "7/20 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q195",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 6 T field in a high-accuracy sensor test, a dipole of moment 2 A·m² experiences what torque?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 6 T के समरूप क्षेत्र से 30° पर रखे 2 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q196",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a high-accuracy sensor test to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 5 T field?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 5 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "120 J",
+          "hi": "120 J"
+        },
+        {
+          "en": "11 J",
+          "hi": "11 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q197",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a high-accuracy sensor test exhibits magnetic susceptibility χ = 265. Calculate its relative permeability μr.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 265 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "265",
+          "hi": "265"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        },
+        {
+          "en": "276",
+          "hi": "276"
+        },
+        {
+          "en": "266",
+          "hi": "266"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q198",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m in a high-accuracy sensor test, a core with χ = 11 develops what magnetization M?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में H = 400 A/m चुंबकन क्षेत्र में χ = 11 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "4800 A/m",
+          "hi": "4800 A/m"
+        },
+        {
+          "en": "8800 A/m",
+          "hi": "8800 A/m"
+        },
+        {
+          "en": "4400 A/m",
+          "hi": "4400 A/m"
+        },
+        {
+          "en": "36 A/m",
+          "hi": "36 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q199",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a high-accuracy sensor test, Earth's horizontal and vertical field components are 240 μT and 320 μT. Find the net field.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 240 μT और 320 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "560 μT",
+          "hi": "560 μT"
+        },
+        {
+          "en": "80 μT",
+          "hi": "80 μT"
+        },
+        {
+          "en": "400 μT",
+          "hi": "400 μT"
+        },
+        {
+          "en": "420 μT",
+          "hi": "420 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q200",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a high-accuracy sensor test has susceptibility 120 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 120 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q201",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a high-accuracy sensor test produces 35 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 35 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 mT",
+          "hi": "35 mT"
+        },
+        {
+          "en": "140 mT",
+          "hi": "140 mT"
+        },
+        {
+          "en": "70 mT",
+          "hi": "70 mT"
+        },
+        {
+          "en": "280 mT",
+          "hi": "280 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q202",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 25 s in field B in a high-accuracy sensor test. If field strength is raised to 25B, find the new period.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक चुंबकीय सुई B क्षेत्र में 25 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "125 s",
+          "hi": "125 s"
+        },
+        {
+          "en": "25 s",
+          "hi": "25 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q203",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 100 cm³ in a high-accuracy sensor test has hysteresis loop area 350 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 100 cm³ आयतन और 350 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.500 W",
+          "hi": "3.500 W"
+        },
+        {
+          "en": "17.500 W",
+          "hi": "17.500 W"
+        },
+        {
+          "en": "1.750 W",
+          "hi": "1.750 W"
+        },
+        {
+          "en": "0.875 W",
+          "hi": "0.875 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q204",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 5 mT in a high-accuracy sensor test. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक वायु-क्रोड परिनालिका 5 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1000 mT",
+          "hi": "1000 mT"
+        },
+        {
+          "en": "1005 mT",
+          "hi": "1005 mT"
+        },
+        {
+          "en": "2000 mT",
+          "hi": "2000 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in a high-accuracy sensor test where tan(δ) = 2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में किसी स्थान पर जहाँ tan(δ) = 2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q206",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet during a dynamic response study has pole strength 8 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक छड़ चुंबक का ध्रुव प्राबल्य 8 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/5 A·m²",
+          "hi": "16/5 A·m²"
+        },
+        {
+          "en": "8/5 A·m²",
+          "hi": "8/5 A·m²"
+        },
+        {
+          "en": "13/5 A·m²",
+          "hi": "13/5 A·m²"
+        },
+        {
+          "en": "2/5 A·m²",
+          "hi": "2/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q207",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 6 T field during a dynamic response study, a dipole of moment 3 A·m² experiences what torque?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 6 T के समरूप क्षेत्र से 30° पर रखे 3 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        },
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q208",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required during a dynamic response study to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 6 T field?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 6 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q209",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen during a dynamic response study exhibits magnetic susceptibility χ = 280. Calculate its relative permeability μr.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 280 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "281",
+          "hi": "281"
+        },
+        {
+          "en": "279",
+          "hi": "279"
+        },
+        {
+          "en": "291",
+          "hi": "291"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q210",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m during a dynamic response study, a core with χ = 13 develops what magnetization M?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान H = 400 A/m चुंबकन क्षेत्र में χ = 13 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "5600 A/m",
+          "hi": "5600 A/m"
+        },
+        {
+          "en": "10400 A/m",
+          "hi": "10400 A/m"
+        },
+        {
+          "en": "30 A/m",
+          "hi": "30 A/m"
+        },
+        {
+          "en": "5200 A/m",
+          "hi": "5200 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q211",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site during a dynamic response study, Earth's horizontal and vertical field components are 150 μT and 200 μT. Find the net field.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 150 μT और 200 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "350 μT",
+          "hi": "350 μT"
+        },
+        {
+          "en": "50 μT",
+          "hi": "50 μT"
+        },
+        {
+          "en": "250 μT",
+          "hi": "250 μT"
+        },
+        {
+          "en": "270 μT",
+          "hi": "270 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q212",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt during a dynamic response study has susceptibility 140 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 140 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q213",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet during a dynamic response study produces 37 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 37 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 mT",
+          "hi": "37 mT"
+        },
+        {
+          "en": "74 mT",
+          "hi": "74 mT"
+        },
+        {
+          "en": "148 mT",
+          "hi": "148 mT"
+        },
+        {
+          "en": "296 mT",
+          "hi": "296 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q214",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 12 s in field B during a dynamic response study. If field strength is raised to 4B, find the new period.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक चुंबकीय सुई B क्षेत्र में 12 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q215",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 200 cm³ during a dynamic response study has hysteresis loop area 350 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 200 cm³ आयतन और 350 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.000 W",
+          "hi": "7.000 W"
+        },
+        {
+          "en": "35.000 W",
+          "hi": "35.000 W"
+        },
+        {
+          "en": "1.750 W",
+          "hi": "1.750 W"
+        },
+        {
+          "en": "3.500 W",
+          "hi": "3.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q216",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 6 mT during a dynamic response study. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक वायु-क्रोड परिनालिका 6 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1206 mT",
+          "hi": "1206 mT"
+        },
+        {
+          "en": "2400 mT",
+          "hi": "2400 mT"
+        },
+        {
+          "en": "1200 mT",
+          "hi": "1200 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q217",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location during a dynamic response study where tan(δ) = 5/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान किसी स्थान पर जहाँ tan(δ) = 5/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q218",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet on an optical-grade test bench has pole strength 9 A·m and magnetic length 20 cm. Find its magnetic dipole moment.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक छड़ चुंबक का ध्रुव प्राबल्य 9 A·m और चुंबकीय लंबाई 20 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/5 A·m²",
+          "hi": "18/5 A·m²"
+        },
+        {
+          "en": "14/5 A·m²",
+          "hi": "14/5 A·m²"
+        },
+        {
+          "en": "9/20 A·m²",
+          "hi": "9/20 A·m²"
+        },
+        {
+          "en": "9/5 A·m²",
+          "hi": "9/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q219",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 6 T field on an optical-grade test bench, a dipole of moment 4 A·m² experiences what torque?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 6 T के समरूप क्षेत्र से 30° पर रखे 4 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q220",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required on an optical-grade test bench to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 6 T field?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 6 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q221",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen on an optical-grade test bench exhibits magnetic susceptibility χ = 295. Calculate its relative permeability μr.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 295 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "296",
+          "hi": "296"
+        },
+        {
+          "en": "295",
+          "hi": "295"
+        },
+        {
+          "en": "294",
+          "hi": "294"
+        },
+        {
+          "en": "306",
+          "hi": "306"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q222",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 400 A/m on an optical-grade test bench, a core with χ = 15 develops what magnetization M?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर H = 400 A/m चुंबकन क्षेत्र में χ = 15 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "6400 A/m",
+          "hi": "6400 A/m"
+        },
+        {
+          "en": "12000 A/m",
+          "hi": "12000 A/m"
+        },
+        {
+          "en": "6000 A/m",
+          "hi": "6000 A/m"
+        },
+        {
+          "en": "26 A/m",
+          "hi": "26 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q223",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site on an optical-grade test bench, Earth's horizontal and vertical field components are 250 μT and 600 μT. Find the net field.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 250 μT और 600 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "850 μT",
+          "hi": "850 μT"
+        },
+        {
+          "en": "650 μT",
+          "hi": "650 μT"
+        },
+        {
+          "en": "350 μT",
+          "hi": "350 μT"
+        },
+        {
+          "en": "670 μT",
+          "hi": "670 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q224",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt on an optical-grade test bench has susceptibility 140 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 140 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q225",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet on an optical-grade test bench produces 39 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 39 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39 mT",
+          "hi": "39 mT"
+        },
+        {
+          "en": "156 mT",
+          "hi": "156 mT"
+        },
+        {
+          "en": "312 mT",
+          "hi": "312 mT"
+        },
+        {
+          "en": "78 mT",
+          "hi": "78 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: The B-H hysteresis loop of a transformer core of volume 500 cm³ has an energy-loss area of 200 J/m³ per cycle. If the core is operated on 50 Hz AC, find the hysteresis power loss.",
+        "hi": "ओलंपियाड स्तर: 500 cm³ आयतन वाले ट्रांसफॉर्मर क्रोड के B-H शैथिल्य पाश का क्षेत्रफल प्रति चक्र 200 J/m³ है। यदि क्रोड 50 Hz AC पर कार्य करे, तो शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 W",
+          "hi": "5 W"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Two coaxial short bar magnets separated by distance r attract each other with force F. If their separation is reduced to r/2 (still remaining in the dipole regime), by what factor does the magnetic force increase?",
+        "hi": "ओलंपियाड स्तर: r दूरी पर स्थित दो समाक्षीय छोटे छड़ चुंबक F बल से आकर्षित करते हैं। यदि उनके बीच की दूरी घटाकर r/2 कर दी जाए, तो चुंबकीय बल कितने गुना बढ़ जाएगा?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q228",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 18 s in field B on an optical-grade test bench. If field strength is raised to 9B, find the new period.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक चुंबकीय सुई B क्षेत्र में 18 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "54 s",
+          "hi": "54 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q229",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 300 cm³ on an optical-grade test bench has hysteresis loop area 350 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 300 cm³ आयतन और 350 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.500 W",
+          "hi": "10.500 W"
+        },
+        {
+          "en": "52.500 W",
+          "hi": "52.500 W"
+        },
+        {
+          "en": "5.250 W",
+          "hi": "5.250 W"
+        },
+        {
+          "en": "2.625 W",
+          "hi": "2.625 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q230",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 7 mT on an optical-grade test bench. Inserting a ferromagnetic core with μr = 200 increases the field to:",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक वायु-क्रोड परिनालिका 7 mT क्षेत्र बनाती है। μr = 200 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1407 mT",
+          "hi": "1407 mT"
+        },
+        {
+          "en": "2800 mT",
+          "hi": "2800 mT"
+        },
+        {
+          "en": "200 mT",
+          "hi": "200 mT"
+        },
+        {
+          "en": "1400 mT",
+          "hi": "1400 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q231",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location on an optical-grade test bench where tan(δ) = 3, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर किसी स्थान पर जहाँ tan(δ) = 3 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q232",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a cryogenic calibration unit has pole strength 4 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक छड़ चुंबक का ध्रुव प्राबल्य 4 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 A·m²",
+          "hi": "1 A·m²"
+        },
+        {
+          "en": "2 A·m²",
+          "hi": "2 A·m²"
+        },
+        {
+          "en": "4/25 A·m²",
+          "hi": "4/25 A·m²"
+        },
+        {
+          "en": "10 A·m²",
+          "hi": "10 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q233",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 6 T field in a cryogenic calibration unit, a dipole of moment 5 A·m² experiences what torque?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 6 T के समरूप क्षेत्र से 30° पर रखे 5 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q234",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a cryogenic calibration unit to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 6 T field?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 6 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "120 J",
+          "hi": "120 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "11 J",
+          "hi": "11 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q235",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a cryogenic calibration unit exhibits magnetic susceptibility χ = 310. Calculate its relative permeability μr.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 310 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "310",
+          "hi": "310"
+        },
+        {
+          "en": "309",
+          "hi": "309"
+        },
+        {
+          "en": "311",
+          "hi": "311"
+        },
+        {
+          "en": "321",
+          "hi": "321"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q236",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m in a cryogenic calibration unit, a core with χ = 5 develops what magnetization M?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में H = 500 A/m चुंबकन क्षेत्र में χ = 5 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "2500 A/m",
+          "hi": "2500 A/m"
+        },
+        {
+          "en": "3000 A/m",
+          "hi": "3000 A/m"
+        },
+        {
+          "en": "5000 A/m",
+          "hi": "5000 A/m"
+        },
+        {
+          "en": "100 A/m",
+          "hi": "100 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q237",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a cryogenic calibration unit, Earth's horizontal and vertical field components are 400 μT and 750 μT. Find the net field.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 400 μT और 750 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1150 μT",
+          "hi": "1150 μT"
+        },
+        {
+          "en": "350 μT",
+          "hi": "350 μT"
+        },
+        {
+          "en": "870 μT",
+          "hi": "870 μT"
+        },
+        {
+          "en": "850 μT",
+          "hi": "850 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q238",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a cryogenic calibration unit has susceptibility 140 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 140 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q239",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a cryogenic calibration unit produces 41 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 41 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41 mT",
+          "hi": "41 mT"
+        },
+        {
+          "en": "82 mT",
+          "hi": "82 mT"
+        },
+        {
+          "en": "164 mT",
+          "hi": "164 mT"
+        },
+        {
+          "en": "328 mT",
+          "hi": "328 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q240",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 24 s in field B in a cryogenic calibration unit. If field strength is raised to 16B, find the new period.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक चुंबकीय सुई B क्षेत्र में 24 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "96 s",
+          "hi": "96 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q241",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 400 cm³ in a cryogenic calibration unit has hysteresis loop area 350 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 400 cm³ आयतन और 350 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.000 W",
+          "hi": "14.000 W"
+        },
+        {
+          "en": "70.000 W",
+          "hi": "70.000 W"
+        },
+        {
+          "en": "7.000 W",
+          "hi": "7.000 W"
+        },
+        {
+          "en": "3.500 W",
+          "hi": "3.500 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q242",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 2 mT in a cryogenic calibration unit. Inserting a ferromagnetic core with μr = 250 increases the field to:",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक वायु-क्रोड परिनालिका 2 mT क्षेत्र बनाती है। μr = 250 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "500 mT",
+          "hi": "500 mT"
+        },
+        {
+          "en": "502 mT",
+          "hi": "502 mT"
+        },
+        {
+          "en": "1000 mT",
+          "hi": "1000 mT"
+        },
+        {
+          "en": "250 mT",
+          "hi": "250 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q243",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location in a cryogenic calibration unit where tan(δ) = 1/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में किसी स्थान पर जहाँ tan(δ) = 1/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q244",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for a multi-stage engineering prototype has pole strength 5 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 5 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4 A·m²",
+          "hi": "5/4 A·m²"
+        },
+        {
+          "en": "5/2 A·m²",
+          "hi": "5/2 A·m²"
+        },
+        {
+          "en": "9/4 A·m²",
+          "hi": "9/4 A·m²"
+        },
+        {
+          "en": "1/5 A·m²",
+          "hi": "1/5 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q245",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 6 T field for a multi-stage engineering prototype, a dipole of moment 6 A·m² experiences what torque?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 6 T के समरूप क्षेत्र से 30° पर रखे 6 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        },
+        {
+          "en": "54 N·m",
+          "hi": "54 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q246",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for a multi-stage engineering prototype to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 6 T field?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 6 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "144 J",
+          "hi": "144 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q247",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for a multi-stage engineering prototype exhibits magnetic susceptibility χ = 325. Calculate its relative permeability μr.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 325 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "325",
+          "hi": "325"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "326",
+          "hi": "326"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q248",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m for a multi-stage engineering prototype, a core with χ = 7 develops what magnetization M?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए H = 500 A/m चुंबकन क्षेत्र में χ = 7 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "4000 A/m",
+          "hi": "4000 A/m"
+        },
+        {
+          "en": "7000 A/m",
+          "hi": "7000 A/m"
+        },
+        {
+          "en": "71 A/m",
+          "hi": "71 A/m"
+        },
+        {
+          "en": "3500 A/m",
+          "hi": "3500 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q249",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for a multi-stage engineering prototype, Earth's horizontal and vertical field components are 300 μT and 400 μT. Find the net field.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 300 μT और 400 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 μT",
+          "hi": "700 μT"
+        },
+        {
+          "en": "100 μT",
+          "hi": "100 μT"
+        },
+        {
+          "en": "520 μT",
+          "hi": "520 μT"
+        },
+        {
+          "en": "500 μT",
+          "hi": "500 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q250",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for a multi-stage engineering prototype has susceptibility 140 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 140 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q251",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for a multi-stage engineering prototype produces 43 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 43 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43 mT",
+          "hi": "43 mT"
+        },
+        {
+          "en": "172 mT",
+          "hi": "172 mT"
+        },
+        {
+          "en": "86 mT",
+          "hi": "86 mT"
+        },
+        {
+          "en": "344 mT",
+          "hi": "344 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q252",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 30 s in field B for a multi-stage engineering prototype. If field strength is raised to 25B, find the new period.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक चुंबकीय सुई B क्षेत्र में 30 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "150 s",
+          "hi": "150 s"
+        },
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q253",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 500 cm³ for a multi-stage engineering prototype has hysteresis loop area 350 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 500 cm³ आयतन और 350 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.750 W",
+          "hi": "8.750 W"
+        },
+        {
+          "en": "17.500 W",
+          "hi": "17.500 W"
+        },
+        {
+          "en": "87.500 W",
+          "hi": "87.500 W"
+        },
+        {
+          "en": "4.375 W",
+          "hi": "4.375 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q254",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 3 mT for a multi-stage engineering prototype. Inserting a ferromagnetic core with μr = 250 increases the field to:",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक वायु-क्रोड परिनालिका 3 mT क्षेत्र बनाती है। μr = 250 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "753 mT",
+          "hi": "753 mT"
+        },
+        {
+          "en": "750 mT",
+          "hi": "750 mT"
+        },
+        {
+          "en": "1500 mT",
+          "hi": "1500 mT"
+        },
+        {
+          "en": "250 mT",
+          "hi": "250 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q255",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location for a multi-stage engineering prototype where tan(δ) = 1, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए किसी स्थान पर जहाँ tan(δ) = 1 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q256",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet within a shielded vacuum enclosure has pole strength 6 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक छड़ चुंबक का ध्रुव प्राबल्य 6 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 A·m²",
+          "hi": "3 A·m²"
+        },
+        {
+          "en": "3/2 A·m²",
+          "hi": "3/2 A·m²"
+        },
+        {
+          "en": "5/2 A·m²",
+          "hi": "5/2 A·m²"
+        },
+        {
+          "en": "6/25 A·m²",
+          "hi": "6/25 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q257",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 7 T field within a shielded vacuum enclosure, a dipole of moment 2 A·m² experiences what torque?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 7 T के समरूप क्षेत्र से 30° पर रखे 2 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "14 N·m",
+          "hi": "14 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        },
+        {
+          "en": "21 N·m",
+          "hi": "21 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q258",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required within a shielded vacuum enclosure to rotate a 3 A·m² magnet from stable to unstable equilibrium in a 7 T field?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 7 T क्षेत्र में 3 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "21 J",
+          "hi": "21 J"
+        },
+        {
+          "en": "84 J",
+          "hi": "84 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q259",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen within a shielded vacuum enclosure exhibits magnetic susceptibility χ = 340. Calculate its relative permeability μr.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 340 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "340",
+          "hi": "340"
+        },
+        {
+          "en": "341",
+          "hi": "341"
+        },
+        {
+          "en": "339",
+          "hi": "339"
+        },
+        {
+          "en": "351",
+          "hi": "351"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q260",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m within a shielded vacuum enclosure, a core with χ = 9 develops what magnetization M?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर H = 500 A/m चुंबकन क्षेत्र में χ = 9 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "5000 A/m",
+          "hi": "5000 A/m"
+        },
+        {
+          "en": "4500 A/m",
+          "hi": "4500 A/m"
+        },
+        {
+          "en": "9000 A/m",
+          "hi": "9000 A/m"
+        },
+        {
+          "en": "55 A/m",
+          "hi": "55 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q261",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site within a shielded vacuum enclosure, Earth's horizontal and vertical field components are 180 μT and 240 μT. Find the net field.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 180 μT और 240 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "420 μT",
+          "hi": "420 μT"
+        },
+        {
+          "en": "60 μT",
+          "hi": "60 μT"
+        },
+        {
+          "en": "320 μT",
+          "hi": "320 μT"
+        },
+        {
+          "en": "300 μT",
+          "hi": "300 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q262",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt within a shielded vacuum enclosure has susceptibility 160 at 200 K. What is its susceptibility at 400 K?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक अनुचुंबकीय लवण की प्रवृत्ति 200 K पर 160 है। 400 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q263",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet within a shielded vacuum enclosure produces 45 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 45 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 mT",
+          "hi": "45 mT"
+        },
+        {
+          "en": "90 mT",
+          "hi": "90 mT"
+        },
+        {
+          "en": "180 mT",
+          "hi": "180 mT"
+        },
+        {
+          "en": "360 mT",
+          "hi": "360 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q264",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 14 s in field B within a shielded vacuum enclosure. If field strength is raised to 4B, find the new period.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक चुंबकीय सुई B क्षेत्र में 14 s आवर्तकाल से दोलन करती है। क्षेत्र को 4B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "28 s",
+          "hi": "28 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q265",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 100 cm³ within a shielded vacuum enclosure has hysteresis loop area 400 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 100 cm³ आयतन और 400 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.000 W",
+          "hi": "4.000 W"
+        },
+        {
+          "en": "20.000 W",
+          "hi": "20.000 W"
+        },
+        {
+          "en": "2.000 W",
+          "hi": "2.000 W"
+        },
+        {
+          "en": "1.000 W",
+          "hi": "1.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q266",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 4 mT within a shielded vacuum enclosure. Inserting a ferromagnetic core with μr = 250 increases the field to:",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक वायु-क्रोड परिनालिका 4 mT क्षेत्र बनाती है। μr = 250 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1004 mT",
+          "hi": "1004 mT"
+        },
+        {
+          "en": "2000 mT",
+          "hi": "2000 mT"
+        },
+        {
+          "en": "1000 mT",
+          "hi": "1000 mT"
+        },
+        {
+          "en": "250 mT",
+          "hi": "250 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q267",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location within a shielded vacuum enclosure where tan(δ) = 3/2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर किसी स्थान पर जहाँ tan(δ) = 3/2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q268",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet during a harmonic stability check has pole strength 7 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक छड़ चुंबक का ध्रुव प्राबल्य 7 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 A·m²",
+          "hi": "7/2 A·m²"
+        },
+        {
+          "en": "11/4 A·m²",
+          "hi": "11/4 A·m²"
+        },
+        {
+          "en": "7/25 A·m²",
+          "hi": "7/25 A·m²"
+        },
+        {
+          "en": "7/4 A·m²",
+          "hi": "7/4 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q269",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 7 T field during a harmonic stability check, a dipole of moment 3 A·m² experiences what torque?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 7 T के समरूप क्षेत्र से 30° पर रखे 3 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "21 N·m",
+          "hi": "21 N·m"
+        },
+        {
+          "en": "23/2 N·m",
+          "hi": "23/2 N·m"
+        },
+        {
+          "en": "63/2 N·m",
+          "hi": "63/2 N·m"
+        },
+        {
+          "en": "21/2 N·m",
+          "hi": "21/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q270",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required during a harmonic stability check to rotate a 4 A·m² magnet from stable to unstable equilibrium in a 7 T field?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 7 T क्षेत्र में 4 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "28 J",
+          "hi": "28 J"
+        },
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "11 J",
+          "hi": "11 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q271",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen during a harmonic stability check exhibits magnetic susceptibility χ = 355. Calculate its relative permeability μr.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 355 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "355",
+          "hi": "355"
+        },
+        {
+          "en": "356",
+          "hi": "356"
+        },
+        {
+          "en": "354",
+          "hi": "354"
+        },
+        {
+          "en": "366",
+          "hi": "366"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q272",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m during a harmonic stability check, a core with χ = 11 develops what magnetization M?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान H = 500 A/m चुंबकन क्षेत्र में χ = 11 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "6000 A/m",
+          "hi": "6000 A/m"
+        },
+        {
+          "en": "5500 A/m",
+          "hi": "5500 A/m"
+        },
+        {
+          "en": "11000 A/m",
+          "hi": "11000 A/m"
+        },
+        {
+          "en": "45 A/m",
+          "hi": "45 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q273",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site during a harmonic stability check, Earth's horizontal and vertical field components are 300 μT and 720 μT. Find the net field.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 300 μT और 720 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1020 μT",
+          "hi": "1020 μT"
+        },
+        {
+          "en": "420 μT",
+          "hi": "420 μT"
+        },
+        {
+          "en": "800 μT",
+          "hi": "800 μT"
+        },
+        {
+          "en": "780 μT",
+          "hi": "780 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q274",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt during a harmonic stability check has susceptibility 160 at 250 K. What is its susceptibility at 500 K?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक अनुचुंबकीय लवण की प्रवृत्ति 250 K पर 160 है। 500 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q275",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet during a harmonic stability check produces 47 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 47 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 mT",
+          "hi": "47 mT"
+        },
+        {
+          "en": "188 mT",
+          "hi": "188 mT"
+        },
+        {
+          "en": "94 mT",
+          "hi": "94 mT"
+        },
+        {
+          "en": "376 mT",
+          "hi": "376 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q276",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 21 s in field B during a harmonic stability check. If field strength is raised to 9B, find the new period.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक चुंबकीय सुई B क्षेत्र में 21 s आवर्तकाल से दोलन करती है। क्षेत्र को 9B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "63 s",
+          "hi": "63 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "21 s",
+          "hi": "21 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q277",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 200 cm³ during a harmonic stability check has hysteresis loop area 400 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 200 cm³ आयतन और 400 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.000 W",
+          "hi": "8.000 W"
+        },
+        {
+          "en": "4.000 W",
+          "hi": "4.000 W"
+        },
+        {
+          "en": "40.000 W",
+          "hi": "40.000 W"
+        },
+        {
+          "en": "2.000 W",
+          "hi": "2.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q278",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 5 mT during a harmonic stability check. Inserting a ferromagnetic core with μr = 250 increases the field to:",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक वायु-क्रोड परिनालिका 5 mT क्षेत्र बनाती है। μr = 250 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1250 mT",
+          "hi": "1250 mT"
+        },
+        {
+          "en": "1255 mT",
+          "hi": "1255 mT"
+        },
+        {
+          "en": "2500 mT",
+          "hi": "2500 mT"
+        },
+        {
+          "en": "250 mT",
+          "hi": "250 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q279",
+      "difficulty": "Pro Max",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Apparent Dip Angle",
+      "question": {
+        "en": "At a location during a harmonic stability check where tan(δ) = 2, a dip circle is rotated 60° from the magnetic meridian. Find tan(δ') for the apparent dip.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान किसी स्थान पर जहाँ tan(δ) = 2 है, नतिमापी को चुंबकीय याम्योत्तर से 60° घुमाया जाता है। आभासी नमन कोण के लिए tan(δ') ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q280",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet in a quantitative verification exercise has pole strength 8 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक छड़ चुंबक का ध्रुव प्राबल्य 8 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 A·m²",
+          "hi": "2 A·m²"
+        },
+        {
+          "en": "4 A·m²",
+          "hi": "4 A·m²"
+        },
+        {
+          "en": "3 A·m²",
+          "hi": "3 A·m²"
+        },
+        {
+          "en": "8/25 A·m²",
+          "hi": "8/25 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q281",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 7 T field in a quantitative verification exercise, a dipole of moment 4 A·m² experiences what torque?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 7 T के समरूप क्षेत्र से 30° पर रखे 4 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        },
+        {
+          "en": "14 N·m",
+          "hi": "14 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q282",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required in a quantitative verification exercise to rotate a 5 A·m² magnet from stable to unstable equilibrium in a 7 T field?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 7 T क्षेत्र में 5 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "35 J",
+          "hi": "35 J"
+        },
+        {
+          "en": "140 J",
+          "hi": "140 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q283",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen in a quantitative verification exercise exhibits magnetic susceptibility χ = 370. Calculate its relative permeability μr.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 370 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "370",
+          "hi": "370"
+        },
+        {
+          "en": "369",
+          "hi": "369"
+        },
+        {
+          "en": "371",
+          "hi": "371"
+        },
+        {
+          "en": "381",
+          "hi": "381"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q284",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m in a quantitative verification exercise, a core with χ = 13 develops what magnetization M?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में H = 500 A/m चुंबकन क्षेत्र में χ = 13 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "6500 A/m",
+          "hi": "6500 A/m"
+        },
+        {
+          "en": "7000 A/m",
+          "hi": "7000 A/m"
+        },
+        {
+          "en": "13000 A/m",
+          "hi": "13000 A/m"
+        },
+        {
+          "en": "38 A/m",
+          "hi": "38 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q285",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site in a quantitative verification exercise, Earth's horizontal and vertical field components are 480 μT and 900 μT. Find the net field.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 480 μT और 900 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1380 μT",
+          "hi": "1380 μT"
+        },
+        {
+          "en": "420 μT",
+          "hi": "420 μT"
+        },
+        {
+          "en": "1040 μT",
+          "hi": "1040 μT"
+        },
+        {
+          "en": "1020 μT",
+          "hi": "1020 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q286",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt in a quantitative verification exercise has susceptibility 160 at 300 K. What is its susceptibility at 600 K?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक अनुचुंबकीय लवण की प्रवृत्ति 300 K पर 160 है। 600 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q287",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet in a quantitative verification exercise produces 49 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 49 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49 mT",
+          "hi": "49 mT"
+        },
+        {
+          "en": "196 mT",
+          "hi": "196 mT"
+        },
+        {
+          "en": "392 mT",
+          "hi": "392 mT"
+        },
+        {
+          "en": "98 mT",
+          "hi": "98 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q288",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 28 s in field B in a quantitative verification exercise. If field strength is raised to 16B, find the new period.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक चुंबकीय सुई B क्षेत्र में 28 s आवर्तकाल से दोलन करती है। क्षेत्र को 16B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "112 s",
+          "hi": "112 s"
+        },
+        {
+          "en": "28 s",
+          "hi": "28 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q289",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 300 cm³ in a quantitative verification exercise has hysteresis loop area 400 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 300 cm³ आयतन और 400 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.000 W",
+          "hi": "12.000 W"
+        },
+        {
+          "en": "60.000 W",
+          "hi": "60.000 W"
+        },
+        {
+          "en": "6.000 W",
+          "hi": "6.000 W"
+        },
+        {
+          "en": "3.000 W",
+          "hi": "3.000 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q290",
+      "difficulty": "Medium",
+      "topic": "Magnetization in Solenoid",
+      "subtopic": "Core Field Amplification",
+      "question": {
+        "en": "An air-core solenoid produces 6 mT in a quantitative verification exercise. Inserting a ferromagnetic core with μr = 250 increases the field to:",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक वायु-क्रोड परिनालिका 6 mT क्षेत्र बनाती है। μr = 250 का लौहचुंबकीय क्रोड डालने पर क्षेत्र बढ़कर कितना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "1506 mT",
+          "hi": "1506 mT"
+        },
+        {
+          "en": "3000 mT",
+          "hi": "3000 mT"
+        },
+        {
+          "en": "1500 mT",
+          "hi": "1500 mT"
+        },
+        {
+          "en": "250 mT",
+          "hi": "250 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q291",
+      "difficulty": "Easy",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Magnetic Moment",
+      "question": {
+        "en": "A bar magnet for a symmetric boundary arrangement has pole strength 9 A·m and magnetic length 25 cm. Find its magnetic dipole moment.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक छड़ चुंबक का ध्रुव प्राबल्य 9 A·m और चुंबकीय लंबाई 25 cm है। इसका चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2 A·m²",
+          "hi": "9/2 A·m²"
+        },
+        {
+          "en": "13/4 A·m²",
+          "hi": "13/4 A·m²"
+        },
+        {
+          "en": "9/4 A·m²",
+          "hi": "9/4 A·m²"
+        },
+        {
+          "en": "9/25 A·m²",
+          "hi": "9/25 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q292",
+      "difficulty": "Easy",
+      "topic": "Dipole in Field",
+      "subtopic": "Magnetic Torque",
+      "question": {
+        "en": "Placed at 30° to a uniform 7 T field for a symmetric boundary arrangement, a dipole of moment 5 A·m² experiences what torque?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 7 T के समरूप क्षेत्र से 30° पर रखे 5 A·m² आघूर्ण वाले द्विध्रुव पर कितना बल-आघूर्ण लगेगा?"
+      },
+      "options": [
+        {
+          "en": "35 N·m",
+          "hi": "35 N·m"
+        },
+        {
+          "en": "35/2 N·m",
+          "hi": "35/2 N·m"
+        },
+        {
+          "en": "37/2 N·m",
+          "hi": "37/2 N·m"
+        },
+        {
+          "en": "105/2 N·m",
+          "hi": "105/2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q293",
+      "difficulty": "Medium",
+      "topic": "Dipole Potential Energy",
+      "subtopic": "Work in Flipping Dipole",
+      "question": {
+        "en": "How much work is required for a symmetric boundary arrangement to rotate a 6 A·m² magnet from stable to unstable equilibrium in a 7 T field?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 7 T क्षेत्र में 6 A·m² के चुंबक को स्थायी साम्यावस्था से अस्थायी साम्यावस्था तक घुमाने में कितना कार्य करना होगा?"
+      },
+      "options": [
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        },
+        {
+          "en": "84 J",
+          "hi": "84 J"
+        },
+        {
+          "en": "168 J",
+          "hi": "168 J"
+        },
+        {
+          "en": "13 J",
+          "hi": "13 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q294",
+      "difficulty": "Easy",
+      "topic": "Magnetization",
+      "subtopic": "Permeability & Susceptibility",
+      "question": {
+        "en": "A paramagnetic specimen for a symmetric boundary arrangement exhibits magnetic susceptibility χ = 385. Calculate its relative permeability μr.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक अनुचुंबकीय नमूने की चुंबकीय प्रवृत्ति χ = 385 है। इसकी सापेक्ष पारगम्यता μr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "386",
+          "hi": "386"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        },
+        {
+          "en": "396",
+          "hi": "396"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q295",
+      "difficulty": "Medium",
+      "topic": "Magnetization",
+      "subtopic": "Intensity of Magnetization",
+      "question": {
+        "en": "Subjected to magnetizing field H = 500 A/m for a symmetric boundary arrangement, a core with χ = 15 develops what magnetization M?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए H = 500 A/m चुंबकन क्षेत्र में χ = 15 वाले क्रोड का चुंबकन M कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "8000 A/m",
+          "hi": "8000 A/m"
+        },
+        {
+          "en": "15000 A/m",
+          "hi": "15000 A/m"
+        },
+        {
+          "en": "7500 A/m",
+          "hi": "7500 A/m"
+        },
+        {
+          "en": "33 A/m",
+          "hi": "33 A/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q296",
+      "difficulty": "Medium",
+      "topic": "Earth's Magnetism",
+      "subtopic": "Total Geomagnetic Field",
+      "question": {
+        "en": "At a survey site for a symmetric boundary arrangement, Earth's horizontal and vertical field components are 360 μT and 480 μT. Find the net field.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज और ऊर्ध्वाधर घटक 360 μT और 480 μT हैं। कुल क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "840 μT",
+          "hi": "840 μT"
+        },
+        {
+          "en": "120 μT",
+          "hi": "120 μT"
+        },
+        {
+          "en": "620 μT",
+          "hi": "620 μT"
+        },
+        {
+          "en": "600 μT",
+          "hi": "600 μT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q297",
+      "difficulty": "Medium",
+      "topic": "Curie's Law",
+      "subtopic": "Temperature Scaling",
+      "question": {
+        "en": "A paramagnetic salt for a symmetric boundary arrangement has susceptibility 160 at 350 K. What is its susceptibility at 700 K?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक अनुचुंबकीय लवण की प्रवृत्ति 350 K पर 160 है। 700 K पर इसकी प्रवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q298",
+      "difficulty": "Easy",
+      "topic": "Bar Magnet Field",
+      "subtopic": "Axial vs Equatorial Ratio",
+      "question": {
+        "en": "A short bar magnet for a symmetric boundary arrangement produces 51 mT at an equatorial point at distance d. Find the axial field at distance d.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक छोटा छड़ चुंबक d दूरी पर निरक्षीय बिंदु पर 51 mT क्षेत्र उत्पन्न करता है। इसी दूरी पर अक्षीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51 mT",
+          "hi": "51 mT"
+        },
+        {
+          "en": "204 mT",
+          "hi": "204 mT"
+        },
+        {
+          "en": "408 mT",
+          "hi": "408 mT"
+        },
+        {
+          "en": "102 mT",
+          "hi": "102 mT"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q299",
+      "difficulty": "Hard",
+      "topic": "Vibration Magnetometer",
+      "subtopic": "Period vs Magnetic Field",
+      "question": {
+        "en": "A magnetic needle oscillates with period 35 s in field B for a symmetric boundary arrangement. If field strength is raised to 25B, find the new period.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक चुंबकीय सुई B क्षेत्र में 35 s आवर्तकाल से दोलन करती है। क्षेत्र को 25B करने पर नया आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "175 s",
+          "hi": "175 s"
+        },
+        {
+          "en": "35 s",
+          "hi": "35 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-magnetism-and-matter_Q300",
+      "difficulty": "Hard",
+      "topic": "Hysteresis",
+      "subtopic": "Core Power Loss",
+      "question": {
+        "en": "An iron core of volume 400 cm³ for a symmetric boundary arrangement has hysteresis loop area 400 J/m³ at 50 Hz. Compute the hysteresis power loss.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 400 cm³ आयतन और 400 J/m³ शैथिल्य पाश क्षेत्रफल वाले लोहे के क्रोड में 50 Hz पर शैथिल्य शक्ति हानि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.000 W",
+          "hi": "16.000 W"
+        },
+        {
+          "en": "8.000 W",
+          "hi": "8.000 W"
+        },
+        {
+          "en": "80.000 W",
+          "hi": "80.000 W"
+        },
+        {
+          "en": "4.000 W",
+          "hi": "4.000 W"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-magnetism-and-matter_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Curie's law, χ ∝ 1/T ⇒ χ₂ = χ₁(T₁/T₂) = 1/500×(300/150) = 1/250.",
+        "hi": "क्यूरी नियम से χ ∝ 1/T ⇒ χ₂ = 1/250।"
+      },
+      "steps": {
+        "en": [
+          "Apply χ₁T₁ = χ₂T₂.",
+          "χ₂ = 1/250."
+        ],
+        "hi": [
+          "χ₁T₁ = χ₂T₂ लागू करें।",
+          "χ₂ = 1/250।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan δ = B_V / B_H = √3 ⇒ δ = 60°.",
+        "hi": "tan δ = B_V / B_H = √3 ⇒ नति कोण δ = 60°।"
+      },
+      "steps": {
+        "en": [
+          "Use tan δ = B_V / B_H.",
+          "δ = 60°."
+        ],
+        "hi": [
+          "tan δ = B_V / B_H लागू करें।",
+          "δ = 60°।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Net magnetic flux through any closed surface is zero because magnetic field lines form closed loops and monopoles do not exist.",
+        "hi": "किसी भी बंद पृष्ठ से कुल चुंबकीय फ्लक्स शून्य होता है क्योंकि चुंबकीय बल रेखाएँ बंद लूप बनाती हैं और एकध्रुव नहीं होते।"
+      },
+      "steps": {
+        "en": [
+          "Net magnetic flux through any closed surface is zero because magnetic field lines form closed loops and monopoles do not exist."
+        ],
+        "hi": [
+          "किसी भी बंद पृष्ठ से कुल चुंबकीय फ्लक्स शून्य होता है क्योंकि चुंबकीय बल रेखाएँ बंद लूप बनाती हैं और एकध्रुव नहीं होते।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Diamagnets weakly oppose the applied magnetic field, giving a small negative susceptibility independent of temperature.",
+        "hi": "प्रतिचुंबकीय पदार्थ बाह्य चुंबकीय क्षेत्र का दुर्बल विरोध करते हैं, अतः इनकी प्रवृत्ति अल्प, ऋणात्मक और ताप-स्वतंत्र होती है।"
+      },
+      "steps": {
+        "en": [
+          "Diamagnets weakly oppose the applied magnetic field, giving a small negative susceptibility independent of temperature."
+        ],
+        "hi": [
+          "प्रतिचुंबकीय पदार्थ बाह्य चुंबकीय क्षेत्र का दुर्बल विरोध करते हैं, अतः इनकी प्रवृत्ति अल्प, ऋणात्मक और ताप-स्वतंत्र होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Thermal agitation above Tc destroys ferromagnetic domain alignment, turning the substance paramagnetic following χ = C/(T − Tc).",
+        "hi": "Tc से ऊपर ऊष्मीय विक्षोभ डोमेन संरेखण को नष्ट कर देता है और पदार्थ अनुचुंबकीय बन जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Thermal agitation above Tc destroys ferromagnetic domain alignment, turning the substance paramagnetic following χ = C/(T − Tc)."
+        ],
+        "hi": [
+          "Tc से ऊपर ऊष्मीय विक्षोभ डोमेन संरेखण को नष्ट कर देता है और पदार्थ अनुचुंबकीय बन जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Soft iron has a narrow hysteresis loop (low coercivity/area) and high permeability, minimizing energy loss per AC cycle.",
+        "hi": "नर्म लोहे का शैथिल्य पाश संकरा (कम हानि) और पारगम्यता उच्च होती है, जिससे प्रति चक्र ऊर्जा क्षय न्यूनतम रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Soft iron has a narrow hysteresis loop (low coercivity/area) and high permeability, minimizing energy loss per AC cycle."
+        ],
+        "hi": [
+          "नर्म लोहे का शैथिल्य पाश संकरा (कम हानि) और पारगम्यता उच्च होती है, जिससे प्रति चक्र ऊर्जा क्षय न्यूनतम रहता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At the magnetic poles the field is vertical (δ = 90°), whereas at the magnetic equator it is horizontal (δ = 0°).",
+        "hi": "चुंबकीय ध्रुवों पर क्षेत्र ऊर्ध्वाधर (δ = 90°) तथा विषुवत वृत्त पर क्षैतिज (δ = 0°) होता है।"
+      },
+      "steps": {
+        "en": [
+          "At the magnetic poles the field is vertical (δ = 90°), whereas at the magnetic equator it is horizontal (δ = 0°)."
+        ],
+        "hi": [
+          "चुंबकीय ध्रुवों पर क्षेत्र ऊर्ध्वाधर (δ = 90°) तथा विषुवत वृत्त पर क्षैतिज (δ = 0°) होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Cutting along the length halves the pole strength (m → m/2) while keeping length L unchanged, so M' = (m/2)L = M/2.",
+        "hi": "लंबाई के अनुदिश काटने पर ध्रुव प्राबल्य आधा हो जाता है जबकि लंबाई समान रहती है, अतः M' = M/2।"
+      },
+      "steps": {
+        "en": [
+          "Cutting along the length halves the pole strength (m → m/2) while keeping length L unchanged, so M' = (m/2)L = M/2."
+        ],
+        "hi": [
+          "लंबाई के अनुदिश काटने पर ध्रुव प्राबल्य आधा हो जाता है जबकि लंबाई समान रहती है, अतः M' = M/2।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the Meissner effect, B = 0 inside a superconductor, so μr = 0 and χ = μr − 1 = −1 (perfect diamagnetism).",
+        "hi": "माइसनर प्रभाव से अतिचालक के भीतर B = 0 होता है, अतः μr = 0 और χ = −1 (पूर्ण प्रतिचुंबकत्व)।"
+      },
+      "steps": {
+        "en": [
+          "By the Meissner effect, B = 0 inside a superconductor, so μr = 0 and χ = μr − 1 = −1 (perfect diamagnetism)."
+        ],
+        "hi": [
+          "माइसनर प्रभाव से अतिचालक के भीतर B = 0 होता है, अतः μr = 0 और χ = −1 (पूर्ण प्रतिचुंबकत्व)।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 4 × 0.10 = 2/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.10 = 2/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 4 × 0.10 = 2/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.10 = 2/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 2 × 3 × 0.5 = 3 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 2 × 3 × 0.5 = 3 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 2 × 3 × 0.5 = 3 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 2 × 3 × 0.5 = 3 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 2 = 12 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 2 = 12 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 2 = 12 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 2 = 12 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 40 = 41.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 40 = 41 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 40 = 41."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 40 = 41 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetization M = χH = 5 × 200 = 1000 A/m.",
+        "hi": "चुंबकन M = χH = 5 × 200 = 1000 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 5 × 200 = 1000 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 5 × 200 = 1000 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(30² + 40²) = 50 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(30² + 40²) = 50 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(30² + 40²) = 50 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(30² + 40²) = 50 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 30.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 30."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 5 = 10 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 10 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 5 = 10 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 10 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 4/2 = 2 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 4/2 = 2 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (100×10⁻⁶) × 200 × 50 = 1.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 200 × 50 = 1.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (100×10⁻⁶) × 200 × 50 = 1.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 200 × 50 = 1.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 2 = 200 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 200 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 2 = 200 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 200 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 5 × 0.10 = 1/2 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.10 = 1/2 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 5 × 0.10 = 1/2 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.10 = 1/2 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 3 × 3 × 0.5 = 9/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 3 × 3 × 0.5 = 9/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 3 × 3 × 0.5 = 9/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 3 × 3 × 0.5 = 9/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 2 = 16 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 2 = 16 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 2 = 16 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 2 = 16 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 55 = 56.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 55 = 56 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 55 = 56."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 55 = 56 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 7 × 200 = 1400 A/m.",
+        "hi": "चुंबकन M = χH = 7 × 200 = 1400 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 7 × 200 = 1400 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 7 × 200 = 1400 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(50² + 120²) = 130 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(50² + 120²) = 130 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(50² + 120²) = 130 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(50² + 120²) = 130 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 30.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 30."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 7 = 14 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 14 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 7 = 14 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 14 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 6/3 = 2 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 6/3 = 2 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (200×10⁻⁶) × 200 × 50 = 2.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 200 × 50 = 2.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (200×10⁻⁶) × 200 × 50 = 2.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 200 × 50 = 2.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 3 = 300 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 300 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 3 = 300 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 300 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 6 × 0.10 = 3/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.10 = 3/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 6 × 0.10 = 3/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.10 = 3/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 4 × 3 × 0.5 = 6 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 4 × 3 × 0.5 = 6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 4 × 3 × 0.5 = 6 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 4 × 3 × 0.5 = 6 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 2 = 20 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 2 = 20 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 2 = 20 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 2 = 20 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 70 = 71.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 70 = 71 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 70 = 71."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 70 = 71 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 9 × 200 = 1800 A/m.",
+        "hi": "चुंबकन M = χH = 9 × 200 = 1800 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 9 × 200 = 1800 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 9 × 200 = 1800 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(80² + 150²) = 170 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(80² + 150²) = 170 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(80² + 150²) = 170 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(80² + 150²) = 170 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 30.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 30."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 9 = 18 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 18 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 9 = 18 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 18 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 8/4 = 2 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 8/4 = 2 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (300×10⁻⁶) × 200 × 50 = 3.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 200 × 50 = 3.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (300×10⁻⁶) × 200 × 50 = 3.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 200 × 50 = 3.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 4 = 400 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 400 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 4 = 400 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 400 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 7 × 0.10 = 7/10 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.10 = 7/10 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 7 × 0.10 = 7/10 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.10 = 7/10 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 5 × 3 × 0.5 = 15/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 5 × 3 × 0.5 = 15/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 5 × 3 × 0.5 = 15/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 5 × 3 × 0.5 = 15/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 2 = 24 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 2 = 24 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 2 = 24 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 2 = 24 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 85 = 86.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 85 = 86 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 85 = 86."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 85 = 86 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 11 × 200 = 2200 A/m.",
+        "hi": "चुंबकन M = χH = 11 × 200 = 2200 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 11 × 200 = 2200 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 11 × 200 = 2200 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 30.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 30."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 30 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 11 = 22 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 22 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 11 = 22 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 22 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 10/5 = 2 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 10/5 = 2 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 2 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (400×10⁻⁶) × 200 × 50 = 4.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 200 × 50 = 4.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (400×10⁻⁶) × 200 × 50 = 4.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 200 × 50 = 4.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 5 = 500 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 500 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 5 = 500 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 500 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 8 × 0.10 = 4/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.10 = 4/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 8 × 0.10 = 4/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.10 = 4/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 6 × 3 × 0.5 = 9 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 6 × 3 × 0.5 = 9 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 6 × 3 × 0.5 = 9 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 6 × 3 × 0.5 = 9 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 3 = 18 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 3 = 18 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 3 = 18 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 3 = 18 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 100 = 101.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 100 = 101 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 100 = 101."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 100 = 101 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 13 × 200 = 2600 A/m.",
+        "hi": "चुंबकन M = χH = 13 × 200 = 2600 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 13 × 200 = 2600 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 13 × 200 = 2600 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(60² + 80²) = 100 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 40.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 40."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 13 = 26 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 26 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 13 = 26 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 26 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 6/2 = 3 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 6/2 = 3 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (500×10⁻⁶) × 200 × 50 = 5.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 200 × 50 = 5.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (500×10⁻⁶) × 200 × 50 = 5.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 200 × 50 = 5.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 6 = 600 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 6 = 600 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 9 × 0.10 = 9/10 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.10 = 9/10 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 9 × 0.10 = 9/10 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.10 = 9/10 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 2 × 4 × 0.5 = 4 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 2 × 4 × 0.5 = 4 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 2 × 4 × 0.5 = 4 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 2 × 4 × 0.5 = 4 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 3 = 24 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 3 = 24 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 3 = 24 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 3 = 24 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 115 = 116.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 115 = 116 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 115 = 116."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 115 = 116 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 15 × 200 = 3000 A/m.",
+        "hi": "चुंबकन M = χH = 15 × 200 = 3000 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 15 × 200 = 3000 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 15 × 200 = 3000 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q075": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(100² + 240²) = 260 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(100² + 240²) = 260 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(100² + 240²) = 260 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(100² + 240²) = 260 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Cutting perpendicular to length halves M (M'=M/2) and scales I = mL²/12 by (1/2)³ = 1/8 ⇒ I'/M' = (I/M)/4 ⇒ T' = T/2 = 2 s.",
+        "hi": "लंबाई के लंबवत काटने पर M आधा (M'=M/2) तथा I = mL²/12, (1/2)³ = 1/8 गुना होता है ⇒ I'/M' = (I/M)/4 ⇒ T' = T/2 = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "Use T = 2π√(I / MB_H).",
+          "Cutting perpendicular to length halves M (M'=M/2) and scales I = mL²/12 by (1/2)³ = 1/8 ⇒ I'/M' = (I/M)/4 ⇒ T' = T/2 = 2 s."
+        ],
+        "hi": [
+          "T = 2π√(I / MB_H) का उपयोग करें।",
+          "Cutting perpendicular to length halves M (M'=M/2) and scales I = mL²/12 by (1/2)³ = 1/8 ⇒ I'/M' = (I/M)/4 ⇒ T' = T/2 = 2 s."
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan δ' = tan δ / cos α = tan(45°)/cos(60°) = 2.",
+        "hi": "tan δ' = tan δ / cos α = 2।"
+      },
+      "steps": {
+        "en": [
+          "Effective horizontal component in the plane is B_H cos α.",
+          "tan δ' = tan(45°)/cos(60°) = 2."
+        ],
+        "hi": [
+          "तल में प्रभावी क्षैतिज घटक B_H cos α है।",
+          "tan δ' = 2।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q078": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 40.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 40."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 15 = 30 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 30 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 15 = 30 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 30 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 9/3 = 3 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 9/3 = 3 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (100×10⁻⁶) × 250 × 50 = 1.250 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 250 × 50 = 1.250 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (100×10⁻⁶) × 250 × 50 = 1.250 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 250 × 50 = 1.250 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 100 × 7 = 700 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 700 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 100 × 7 = 700 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 700 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 4 × 0.15 = 3/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.15 = 3/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 4 × 0.15 = 3/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.15 = 3/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 3 × 4 × 0.5 = 6 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 3 × 4 × 0.5 = 6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 3 × 4 × 0.5 = 6 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 3 × 4 × 0.5 = 6 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 3 = 30 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 3 = 30 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 3 = 30 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 3 = 30 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 130 = 131.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 130 = 131 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 130 = 131."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 130 = 131 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 5 × 300 = 1500 A/m.",
+        "hi": "चुंबकन M = χH = 5 × 300 = 1500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 5 × 300 = 1500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 5 × 300 = 1500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(160² + 300²) = 340 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(160² + 300²) = 340 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(160² + 300²) = 340 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(160² + 300²) = 340 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 40.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 40."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 17 = 34 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 34 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 17 = 34 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 34 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 12/4 = 3 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 12/4 = 3 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (200×10⁻⁶) × 250 × 50 = 2.500 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 250 × 50 = 2.500 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (200×10⁻⁶) × 250 × 50 = 2.500 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 250 × 50 = 2.500 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 2 = 300 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 300 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 2 = 300 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 300 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 5 × 0.15 = 3/4 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.15 = 3/4 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 5 × 0.15 = 3/4 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.15 = 3/4 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 4 × 4 × 0.5 = 8 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 4 × 4 × 0.5 = 8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 4 × 4 × 0.5 = 8 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 4 × 4 × 0.5 = 8 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 3 = 36 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 3 = 36 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 3 = 36 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 3 = 36 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 145 = 146.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 145 = 146 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 145 = 146."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 145 = 146 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetization M = χH = 7 × 300 = 2100 A/m.",
+        "hi": "चुंबकन M = χH = 7 × 300 = 2100 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 7 × 300 = 2100 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 7 × 300 = 2100 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 40.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 40."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 40 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 19 = 38 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 38 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 19 = 38 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 38 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 15/5 = 3 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 15/5 = 3 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 3 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (300×10⁻⁶) × 250 × 50 = 3.750 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 250 × 50 = 3.750 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (300×10⁻⁶) × 250 × 50 = 3.750 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 250 × 50 = 3.750 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 3 = 450 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 450 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 3 = 450 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 450 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 6 × 0.15 = 9/10 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.15 = 9/10 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 6 × 0.15 = 9/10 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.15 = 9/10 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 5 × 4 × 0.5 = 10 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 5 × 4 × 0.5 = 10 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 5 × 4 × 0.5 = 10 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 5 × 4 × 0.5 = 10 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 4 = 24 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 4 = 24 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 4 = 24 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 4 = 24 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 160 = 161.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 160 = 161 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 160 = 161."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 160 = 161 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetization M = χH = 9 × 300 = 2700 A/m.",
+        "hi": "चुंबकन M = χH = 9 × 300 = 2700 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 9 × 300 = 2700 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 9 × 300 = 2700 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(90² + 120²) = 150 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(90² + 120²) = 150 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(90² + 120²) = 150 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(90² + 120²) = 150 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 50.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 50."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 21 = 42 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 42 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 21 = 42 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 42 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 8/2 = 4 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 8/2 = 4 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (400×10⁻⁶) × 250 × 50 = 5.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 250 × 50 = 5.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (400×10⁻⁶) × 250 × 50 = 5.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 250 × 50 = 5.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 4 = 600 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 4 = 600 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 7 × 0.15 = 21/20 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.15 = 21/20 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 7 × 0.15 = 21/20 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.15 = 21/20 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 6 × 4 × 0.5 = 12 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 6 × 4 × 0.5 = 12 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 6 × 4 × 0.5 = 12 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 6 × 4 × 0.5 = 12 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 4 = 32 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 4 = 32 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 4 = 32 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 4 = 32 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 175 = 176.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 175 = 176 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 175 = 176."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 175 = 176 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetization M = χH = 11 × 300 = 3300 A/m.",
+        "hi": "चुंबकन M = χH = 11 × 300 = 3300 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 11 × 300 = 3300 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 11 × 300 = 3300 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(150² + 360²) = 390 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(150² + 360²) = 390 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(150² + 360²) = 390 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(150² + 360²) = 390 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 50.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 50."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 23 = 46 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 46 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 23 = 46 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 46 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 12/3 = 4 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 12/3 = 4 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (500×10⁻⁶) × 250 × 50 = 6.250 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 250 × 50 = 6.250 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (500×10⁻⁶) × 250 × 50 = 6.250 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 250 × 50 = 6.250 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 5 = 750 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 750 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 5 = 750 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 750 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 8 × 0.15 = 6/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.15 = 6/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 8 × 0.15 = 6/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.15 = 6/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 2 × 5 × 0.5 = 5 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 2 × 5 × 0.5 = 5 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 2 × 5 × 0.5 = 5 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 2 × 5 × 0.5 = 5 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 4 = 40 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 4 = 40 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 4 = 40 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 4 = 40 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 190 = 191.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 190 = 191 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 190 = 191."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 190 = 191 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetization M = χH = 13 × 300 = 3900 A/m.",
+        "hi": "चुंबकन M = χH = 13 × 300 = 3900 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 13 × 300 = 3900 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 13 × 300 = 3900 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(240² + 450²) = 510 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(240² + 450²) = 510 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(240² + 450²) = 510 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(240² + 450²) = 510 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 50.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 50."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 25 = 50 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 50 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 25 = 50 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 50 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 16/4 = 4 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 16/4 = 4 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (100×10⁻⁶) × 300 × 50 = 1.500 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 300 × 50 = 1.500 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (100×10⁻⁶) × 300 × 50 = 1.500 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 300 × 50 = 1.500 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 6 = 900 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 900 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 6 = 900 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 900 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 9 × 0.15 = 27/20 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.15 = 27/20 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 9 × 0.15 = 27/20 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.15 = 27/20 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 3 × 5 × 0.5 = 15/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 3 × 5 × 0.5 = 15/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 3 × 5 × 0.5 = 15/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 3 × 5 × 0.5 = 15/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 4 = 48 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 4 = 48 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 4 = 48 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 4 = 48 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 205 = 206.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 205 = 206 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 205 = 206."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 205 = 206 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 15 × 300 = 4500 A/m.",
+        "hi": "चुंबकन M = χH = 15 × 300 = 4500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 15 × 300 = 4500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 15 × 300 = 4500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 50.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 50."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 50 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = χ H = 199 × 500 = 99500 A/m.",
+        "hi": "चुंबकन M = χ H = 199 × 500 = 99500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Use M = χH.",
+          "M = 99500 A/m."
+        ],
+        "hi": [
+          "M = χH का उपयोग करें।",
+          "M = 99500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At neutral point, (μ₀/4π)(M/d³) = B_H ⇒ M = 400 × (0.1)³ = 0.4 A·m².",
+        "hi": "उदासीन बिंदु पर (μ₀/4π)(M/d³) = B_H ⇒ M = 0.4 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Equate equatorial dipole field to B_H.",
+          "Solve M = 0.4 A·m²."
+        ],
+        "hi": [
+          "निरक्षीय क्षेत्र को B_H के बराबर करें।",
+          "M = 0.4 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 27 = 54 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 54 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 27 = 54 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 54 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 20/5 = 4 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 20/5 = 4 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 4 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (200×10⁻⁶) × 300 × 50 = 3.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 300 × 50 = 3.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (200×10⁻⁶) × 300 × 50 = 3.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 300 × 50 = 3.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 150 × 7 = 1050 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1050 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 150 × 7 = 1050 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1050 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 4 × 0.20 = 4/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.20 = 4/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 4 × 0.20 = 4/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.20 = 4/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 4 × 5 × 0.5 = 10 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 4 × 5 × 0.5 = 10 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 4 × 5 × 0.5 = 10 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 4 × 5 × 0.5 = 10 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 5 = 30 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 5 = 30 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 5 = 30 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 5 = 30 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 220 = 221.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 220 = 221 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 220 = 221."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 220 = 221 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 5 × 400 = 2000 A/m.",
+        "hi": "चुंबकन M = χH = 5 × 400 = 2000 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 5 × 400 = 2000 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 5 × 400 = 2000 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(120² + 160²) = 200 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 60.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 60."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 29 = 58 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 58 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 29 = 58 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 58 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 10/2 = 5 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 10/2 = 5 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q167": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (300×10⁻⁶) × 300 × 50 = 4.500 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 300 × 50 = 4.500 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (300×10⁻⁶) × 300 × 50 = 4.500 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 300 × 50 = 4.500 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 2 = 400 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 400 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 2 = 400 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 400 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q170": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 5 × 0.20 = 1 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.20 = 1 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 5 × 0.20 = 1 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.20 = 1 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 5 × 5 × 0.5 = 25/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 5 × 5 × 0.5 = 25/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 5 × 5 × 0.5 = 25/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 5 × 5 × 0.5 = 25/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 5 = 40 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 5 = 40 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 5 = 40 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 5 = 40 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 235 = 236.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 235 = 236 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 235 = 236."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 235 = 236 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 7 × 400 = 2800 A/m.",
+        "hi": "चुंबकन M = χH = 7 × 400 = 2800 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 7 × 400 = 2800 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 7 × 400 = 2800 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(200² + 480²) = 520 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(200² + 480²) = 520 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(200² + 480²) = 520 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(200² + 480²) = 520 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 60.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 60."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 31 = 62 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 62 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 31 = 62 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 62 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 15/3 = 5 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 15/3 = 5 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (400×10⁻⁶) × 300 × 50 = 6.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 300 × 50 = 6.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (400×10⁻⁶) × 300 × 50 = 6.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 300 × 50 = 6.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 3 = 600 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 3 = 600 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 600 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 6 × 0.20 = 6/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.20 = 6/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 6 × 0.20 = 6/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.20 = 6/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 6 × 5 × 0.5 = 15 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 6 × 5 × 0.5 = 15 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 6 × 5 × 0.5 = 15 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 6 × 5 × 0.5 = 15 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 5 = 50 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 5 = 50 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 5 = 50 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 5 = 50 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 250 = 251.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 250 = 251 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 250 = 251."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 250 = 251 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetization M = χH = 9 × 400 = 3600 A/m.",
+        "hi": "चुंबकन M = χH = 9 × 400 = 3600 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 9 × 400 = 3600 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 9 × 400 = 3600 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(320² + 600²) = 680 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(320² + 600²) = 680 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(320² + 600²) = 680 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(320² + 600²) = 680 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 60.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 60."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 33 = 66 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 66 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 33 = 66 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 66 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 20/4 = 5 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 20/4 = 5 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (500×10⁻⁶) × 300 × 50 = 7.500 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 300 × 50 = 7.500 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (500×10⁻⁶) × 300 × 50 = 7.500 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 300 × 50 = 7.500 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 4 = 800 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 800 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 4 = 800 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 800 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 7 × 0.20 = 7/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.20 = 7/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 7 × 0.20 = 7/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.20 = 7/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 2 × 6 × 0.5 = 6 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 2 × 6 × 0.5 = 6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 2 × 6 × 0.5 = 6 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 2 × 6 × 0.5 = 6 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 5 = 60 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 5 = 60 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 5 = 60 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 5 = 60 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 265 = 266.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 265 = 266 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 265 = 266."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 265 = 266 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 11 × 400 = 4400 A/m.",
+        "hi": "चुंबकन M = χH = 11 × 400 = 4400 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 11 × 400 = 4400 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 11 × 400 = 4400 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(240² + 320²) = 400 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(240² + 320²) = 400 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(240² + 320²) = 400 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(240² + 320²) = 400 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q200": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 60.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 60."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 60 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 35 = 70 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 70 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 35 = 70 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 70 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 25/5 = 5 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 25/5 = 5 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 5 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (100×10⁻⁶) × 350 × 50 = 1.750 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 350 × 50 = 1.750 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (100×10⁻⁶) × 350 × 50 = 1.750 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 350 × 50 = 1.750 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 5 = 1000 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1000 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 5 = 1000 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1000 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 8 × 0.20 = 8/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.20 = 8/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 8 × 0.20 = 8/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.20 = 8/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 3 × 6 × 0.5 = 9 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 3 × 6 × 0.5 = 9 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 3 × 6 × 0.5 = 9 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 3 × 6 × 0.5 = 9 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 6 = 36 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 6 = 36 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 6 = 36 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 6 = 36 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 280 = 281.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 280 = 281 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 280 = 281."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 280 = 281 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 13 × 400 = 5200 A/m.",
+        "hi": "चुंबकन M = χH = 13 × 400 = 5200 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 13 × 400 = 5200 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 13 × 400 = 5200 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(150² + 200²) = 250 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(150² + 200²) = 250 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(150² + 200²) = 250 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(150² + 200²) = 250 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 70.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 70."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 37 = 74 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 74 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 37 = 74 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 74 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 12/2 = 6 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 12/2 = 6 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (200×10⁻⁶) × 350 × 50 = 3.500 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 350 × 50 = 3.500 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (200×10⁻⁶) × 350 × 50 = 3.500 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 350 × 50 = 3.500 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 6 = 1200 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1200 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 6 = 1200 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1200 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (5/2) / cos(60°) = 5."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 5 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 9 × 0.20 = 9/5 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.20 = 9/5 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 9 × 0.20 = 9/5 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.20 = 9/5 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 4 × 6 × 0.5 = 12 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 4 × 6 × 0.5 = 12 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 4 × 6 × 0.5 = 12 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 4 × 6 × 0.5 = 12 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 6 = 48 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 6 = 48 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 6 = 48 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 6 = 48 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 295 = 296.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 295 = 296 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 295 = 296."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 295 = 296 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 15 × 400 = 6000 A/m.",
+        "hi": "चुंबकन M = χH = 15 × 400 = 6000 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 15 × 400 = 6000 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 15 × 400 = 6000 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(250² + 600²) = 650 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(250² + 600²) = 650 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(250² + 600²) = 650 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(250² + 600²) = 650 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 70.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 70."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 39 = 78 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 78 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 39 = 78 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 78 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = (energy loss per unit volume per cycle) × V × f = 200 × (5×10⁻⁴) × 50 = 5 W.",
+        "hi": "शक्ति हानि P = (पाश क्षेत्रफल) × V × f = 5 W।"
+      },
+      "steps": {
+        "en": [
+          "Convert volume to m³: 5×10⁻⁴ m³.",
+          "P = 200 × 5×10⁻⁴ × 50 = 5 W."
+        ],
+        "hi": [
+          "आयतन को m³ में बदलें।",
+          "P = 5 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Coaxial dipole-dipole force scales as F ∝ 1/r⁴. Decreasing r by factor 2 increases force by 2⁴ = 16.",
+        "hi": "दो द्विध्रुवों के बीच बल F ∝ 1/r⁴ होता है। दूरी r/2 करने पर बल 2⁴ = 16 गुना बढ़ जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Use F = (3μ₀/2π)(M₁M₂/r⁴) ∝ r⁻⁴.",
+          "Factor = 2⁴ = 16."
+        ],
+        "hi": [
+          "F ∝ r⁻⁴ का उपयोग करें।",
+          "गुणक = 16।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 18/3 = 6 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 18/3 = 6 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (300×10⁻⁶) × 350 × 50 = 5.250 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 350 × 50 = 5.250 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (300×10⁻⁶) × 350 × 50 = 5.250 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 350 × 50 = 5.250 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 200 × 7 = 1400 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1400 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 200 × 7 = 1400 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1400 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3) / cos(60°) = 6."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 6 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 4 × 0.25 = 1 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.25 = 1 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 4 × 0.25 = 1 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 4 × 0.25 = 1 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 5 × 6 × 0.5 = 15 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 5 × 6 × 0.5 = 15 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 5 × 6 × 0.5 = 15 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 5 × 6 × 0.5 = 15 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 6 = 60 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 6 = 60 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 6 = 60 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 6 = 60 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 310 = 311.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 310 = 311 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 310 = 311."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 310 = 311 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetization M = χH = 5 × 500 = 2500 A/m.",
+        "hi": "चुंबकन M = χH = 5 × 500 = 2500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 5 × 500 = 2500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 5 × 500 = 2500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(400² + 750²) = 850 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(400² + 750²) = 850 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(400² + 750²) = 850 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(400² + 750²) = 850 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 70.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 70."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 41 = 82 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 82 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 41 = 82 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 82 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 24/4 = 6 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 24/4 = 6 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (400×10⁻⁶) × 350 × 50 = 7.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 350 × 50 = 7.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (400×10⁻⁶) × 350 × 50 = 7.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 350 × 50 = 7.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 250 × 2 = 500 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 500 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 250 × 2 = 500 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 500 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1/2) / cos(60°) = 1."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 1 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 5 × 0.25 = 5/4 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.25 = 5/4 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 5 × 0.25 = 5/4 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 5 × 0.25 = 5/4 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 6 × 6 × 0.5 = 18 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 6 × 6 × 0.5 = 18 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 6 × 6 × 0.5 = 18 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 6 × 6 × 0.5 = 18 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 6 = 72 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 6 = 72 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 6 = 72 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 6 = 72 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 325 = 326.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 325 = 326 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 325 = 326."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 325 = 326 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetization M = χH = 7 × 500 = 3500 A/m.",
+        "hi": "चुंबकन M = χH = 7 × 500 = 3500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 7 × 500 = 3500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 7 × 500 = 3500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(300² + 400²) = 500 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(300² + 400²) = 500 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(300² + 400²) = 500 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(300² + 400²) = 500 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 70.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 70."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 70 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 43 = 86 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 86 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 43 = 86 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 86 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 30/5 = 6 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 30/5 = 6 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (500×10⁻⁶) × 350 × 50 = 8.750 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 350 × 50 = 8.750 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (500×10⁻⁶) × 350 × 50 = 8.750 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (500×10⁻⁶) × 350 × 50 = 8.750 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 250 × 3 = 750 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 750 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 250 × 3 = 750 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 750 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (1) / cos(60°) = 2."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 2 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 6 × 0.25 = 3/2 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.25 = 3/2 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 6 × 0.25 = 3/2 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 6 × 0.25 = 3/2 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 2 × 7 × 0.5 = 7 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 2 × 7 × 0.5 = 7 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 2 × 7 × 0.5 = 7 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 2 × 7 × 0.5 = 7 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 7 = 42 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 7 = 42 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 3 × 7 = 42 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 3 × 7 = 42 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 340 = 341.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 340 = 341 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 340 = 341."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 340 = 341 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetization M = χH = 9 × 500 = 4500 A/m.",
+        "hi": "चुंबकन M = χH = 9 × 500 = 4500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 9 × 500 = 4500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 9 × 500 = 4500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(180² + 240²) = 300 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 80.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 200 K to 400 K halves χ to 80."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 45 = 90 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 90 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 45 = 90 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 90 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 14/2 = 7 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 4× reduces period by 2× to 14/2 = 7 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 4 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (100×10⁻⁶) × 400 × 50 = 2.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 400 × 50 = 2.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (100×10⁻⁶) × 400 × 50 = 2.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (100×10⁻⁶) × 400 × 50 = 2.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 250 × 4 = 1000 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1000 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 250 × 4 = 1000 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1000 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (3/2) / cos(60°) = 3."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 3 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 7 × 0.25 = 7/4 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.25 = 7/4 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 7 × 0.25 = 7/4 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 7 × 0.25 = 7/4 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 3 × 7 × 0.5 = 21/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 3 × 7 × 0.5 = 21/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 3 × 7 × 0.5 = 21/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 3 × 7 × 0.5 = 21/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 7 = 56 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 7 = 56 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 4 × 7 = 56 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 4 × 7 = 56 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 355 = 356.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 355 = 356 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 355 = 356."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 355 = 356 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetization M = χH = 11 × 500 = 5500 A/m.",
+        "hi": "चुंबकन M = χH = 11 × 500 = 5500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 11 × 500 = 5500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 11 × 500 = 5500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(300² + 720²) = 780 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(300² + 720²) = 780 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(300² + 720²) = 780 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(300² + 720²) = 780 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 80.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 250 K to 500 K halves χ to 80."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 47 = 94 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 94 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 47 = 94 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 94 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 21/3 = 7 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 9× reduces period by 3× to 21/3 = 7 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 9 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (200×10⁻⁶) × 400 × 50 = 4.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 400 × 50 = 4.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (200×10⁻⁶) × 400 × 50 = 4.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (200×10⁻⁶) × 400 × 50 = 4.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 250 × 5 = 1250 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1250 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 250 × 5 = 1250 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1250 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4.",
+        "hi": "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apparent dip satisfies tan(δ') = tan(δ)/cos(α) = (2) / cos(60°) = 4."
+        ],
+        "hi": [
+          "आभासी नमन कोण tan(δ') = tan(δ)/cos(60°) = 4 होता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 8 × 0.25 = 2 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.25 = 2 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 8 × 0.25 = 2 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 8 × 0.25 = 2 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 4 × 7 × 0.5 = 14 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 4 × 7 × 0.5 = 14 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 4 × 7 × 0.5 = 14 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 4 × 7 × 0.5 = 14 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 7 = 70 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 7 = 70 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 5 × 7 = 70 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 5 × 7 = 70 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 370 = 371.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 370 = 371 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 370 = 371."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 370 = 371 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetization M = χH = 13 × 500 = 6500 A/m.",
+        "hi": "चुंबकन M = χH = 13 × 500 = 6500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 13 × 500 = 6500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 13 × 500 = 6500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(480² + 900²) = 1020 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(480² + 900²) = 1020 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(480² + 900²) = 1020 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(480² + 900²) = 1020 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 80.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 300 K to 600 K halves χ to 80."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 49 = 98 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 98 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 49 = 98 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 98 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 28/4 = 7 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 16× reduces period by 4× to 28/4 = 7 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 16 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (300×10⁻⁶) × 400 × 50 = 6.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 400 × 50 = 6.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (300×10⁻⁶) × 400 × 50 = 6.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (300×10⁻⁶) × 400 × 50 = 6.000 W।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With a core of relative permeability μr, B = μr B₀ = 250 × 6 = 1500 mT.",
+        "hi": "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1500 mT।"
+      },
+      "steps": {
+        "en": [
+          "With a core of relative permeability μr, B = μr B₀ = 250 × 6 = 1500 mT."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr का क्रोड डालने पर B = μr B₀ = 1500 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic moment M = q_m × L = 9 × 0.25 = 9/4 A·m².",
+        "hi": "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.25 = 9/4 A·m²।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic moment M = q_m × L = 9 × 0.25 = 9/4 A·m²."
+        ],
+        "hi": [
+          "चुंबकीय आघूर्ण M = q_m × L = 9 × 0.25 = 9/4 A·m²।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Torque τ = MB sin 30° = 5 × 7 × 0.5 = 35/2 N·m.",
+        "hi": "बल-आघूर्ण τ = MB sin 30° = 5 × 7 × 0.5 = 35/2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "Torque τ = MB sin 30° = 5 × 7 × 0.5 = 35/2 N·m."
+        ],
+        "hi": [
+          "बल-आघूर्ण τ = MB sin 30° = 5 × 7 × 0.5 = 35/2 N·m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 7 = 84 J.",
+        "hi": "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 7 = 84 J।"
+      },
+      "steps": {
+        "en": [
+          "Rotating from θ = 0° to 180° requires W = MB(1 − cos 180°) = 2MB = 2 × 6 × 7 = 84 J."
+        ],
+        "hi": [
+          "θ = 0° से 180° घुमाने में कार्य W = 2MB = 2 × 6 × 7 = 84 J।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Relative permeability satisfies μr = 1 + χ = 1 + 385 = 386.",
+        "hi": "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 385 = 386 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Relative permeability satisfies μr = 1 + χ = 1 + 385 = 386."
+        ],
+        "hi": [
+          "सापेक्ष पारगम्यता μr = 1 + χ = 1 + 385 = 386 होती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetization M = χH = 15 × 500 = 7500 A/m.",
+        "hi": "चुंबकन M = χH = 15 × 500 = 7500 A/m।"
+      },
+      "steps": {
+        "en": [
+          "Magnetization M = χH = 15 × 500 = 7500 A/m."
+        ],
+        "hi": [
+          "चुंबकन M = χH = 15 × 500 = 7500 A/m।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Net field B = √(B_H² + B_V²) = √(360² + 480²) = 600 μT.",
+        "hi": "कुल क्षेत्र B = √(B_H² + B_V²) = √(360² + 480²) = 600 μT।"
+      },
+      "steps": {
+        "en": [
+          "Net field B = √(B_H² + B_V²) = √(360² + 480²) = 600 μT."
+        ],
+        "hi": [
+          "कुल क्षेत्र B = √(B_H² + B_V²) = √(360² + 480²) = 600 μT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 80.",
+        "hi": "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Curie's law χ ∝ 1/T, doubling temperature from 350 K to 700 K halves χ to 80."
+        ],
+        "hi": [
+          "क्यूरी नियम χ ∝ 1/T से ताप दोगुना करने पर प्रवृत्ति आधी होकर 80 रह जाती है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 51 = 102 mT.",
+        "hi": "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 102 mT।"
+      },
+      "steps": {
+        "en": [
+          "For a short dipole, B_axial = 2 B_equatorial at equal distance d, giving 2 × 51 = 102 mT."
+        ],
+        "hi": [
+          "छोटे द्विध्रुव के लिए समान दूरी पर B_axial = 2 B_equatorial = 102 mT।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 35/5 = 7 s.",
+        "hi": "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ 1/√B, increasing B by 25× reduces period by 5× to 35/5 = 7 s."
+        ],
+        "hi": [
+          "T ∝ 1/√B होने से क्षेत्र 25 गुना करने पर आवर्तकाल 7 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-magnetism-and-matter_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Power loss P = V·A_loop·f = (400×10⁻⁶) × 400 × 50 = 8.000 W.",
+        "hi": "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 400 × 50 = 8.000 W।"
+      },
+      "steps": {
+        "en": [
+          "Power loss P = V·A_loop·f = (400×10⁻⁶) × 400 × 50 = 8.000 W."
+        ],
+        "hi": [
+          "शक्ति हानि P = V·A_loop·f = (400×10⁻⁶) × 400 × 50 = 8.000 W।"
+        ]
+      }
+    }
+  }
+};
+})(window);

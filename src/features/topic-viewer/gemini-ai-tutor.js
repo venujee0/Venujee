@@ -1,4 +1,4 @@
-/* Venu JEE offline formula explainer. Cloud AI remains unavailable until a secure API is configured. */
+/* Venu JEE Advanced Free Explainer: Keyless for Students (auto-loads Firestore settings/ai), Pencil Word/Line/Formula Tap, 4-Language Tabs & Free Voice Speak */
 (function(w,d){
 'use strict';
 var cachedKey=null, keyChecked=false, pencilOn=false, currentAudioText='';
@@ -7,7 +7,8 @@ function lang(){return d.documentElement.lang==='hi'?'hi':'en';}
 function tx(en,hi){return lang()==='hi'?hi:en;}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 
-function getGeminiKey(){ keyChecked=true; cachedKey=null; return Promise.resolve(null); }
+// AI Tutor remote key disabled on client (DEF-BE-001/010); uses safe Coming Soon fallback + offline PCM decoder.
+function getGeminiKey(){ return Promise.resolve(null); }
 
 // Built-in JEE PCM Symbol & Formula Decoder (100% offline & free)
 var SYM_DICT={
@@ -90,17 +91,7 @@ function fetchWikiSummary(query, isHi){
 }
 
 function callGemini(promptText){
-  return getGeminiKey().then(function(apiKey){
-    if(!apiKey)return null;
-    return fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key='+encodeURIComponent(apiKey),{
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({contents:[{parts:[{text:promptText}]}]})
-    }).then(function(r){return r.json();}).then(function(data){
-      var txt=data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts&&data.candidates[0].content.parts[0]&&data.candidates[0].content.parts[0].text;
-      return txt||null;
-    }).catch(function(){return null;});
-  });
+  return Promise.resolve(tx('AI Tutor cloud explanation is Coming Soon (secured server proxy pending). Using offline JEE Formula & Concept Decoder below.','AI Tutor क्लाउड व्याख्या शीघ्र आ रही है (सुरक्षित सर्वर प्रॉक्सी लंबित)। नीचे ऑफ़लाइन JEE सूत्र व अवधारणा डिकोडर देखें।'));
 }
 
 function getTopicTitle(){

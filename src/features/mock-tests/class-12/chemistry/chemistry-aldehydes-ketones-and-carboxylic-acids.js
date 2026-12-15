@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-aldehydes-ketones-and-carboxylic-acids"]={"questions": [{"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.2 and pK_a2 = 8.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.2 व pK_a2 = 8.92 है। विलयन का pH होगा:"}, "options": [{"en": "8.92", "hi": "8.92"}, {"en": "5.86", "hi": "5.86"}, {"en": "7.06", "hi": "7.06"}, {"en": "5.2", "hi": "5.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 440 K to 537 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 440 K से 537 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.545", "hi": "5.545"}, {"en": "3.37", "hi": "3.37"}, {"en": "6.741", "hi": "6.741"}, {"en": "8.241", "hi": "8.241"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "21.6", "hi": "21.6"}, {"en": "10.8", "hi": "10.8"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.24", "hi": "1.24"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.08", "hi": "1.08"}, {"en": "1.48", "hi": "1.48"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 373 mL of 2.38 M HCl with 492 mL of 2.08 M HCl yields final molarity:", "hi": "[JEE Main] 373 mL, 2.38 M HCl को 492 mL, 2.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.209 M", "hi": "2.209 M"}, {"en": "2.23 M", "hi": "2.23 M"}, {"en": "1.325 M", "hi": "1.325 M"}, {"en": "2.459 M", "hi": "2.459 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.06 and pK_a2 = 10.12. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.06 व pK_a2 = 10.12 है। विलयन का pH होगा:"}, "options": [{"en": "4.06", "hi": "4.06"}, {"en": "7.09", "hi": "7.09"}, {"en": "5.89", "hi": "5.89"}, {"en": "10.12", "hi": "10.12"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 281 K to 721 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 281 K से 721 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.792", "hi": "1.792"}, {"en": "4.705", "hi": "4.705"}, {"en": "1.603", "hi": "1.603"}, {"en": "3.205", "hi": "3.205"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.71 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.71 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "36.1", "hi": "36.1"}, {"en": "40.6", "hi": "40.6"}, {"en": "72.2", "hi": "72.2"}, {"en": "18.1", "hi": "18.1"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 56% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 56% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.16", "hi": "1.16"}, {"en": "1.56", "hi": "1.56"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.12", "hi": "2.12"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 179 mL of 2.09 M HCl with 148 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 179 mL, 2.09 M HCl को 148 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.385 M", "hi": "2.385 M"}, {"en": "1.281 M", "hi": "1.281 M"}, {"en": "2.135 M", "hi": "2.135 M"}, {"en": "2.14 M", "hi": "2.14 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.2 and pK_a2 = 9.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.2 व pK_a2 = 9.61 है। विलयन का pH होगा:"}, "options": [{"en": "6.7", "hi": "6.7"}, {"en": "7.9", "hi": "7.9"}, {"en": "9.61", "hi": "9.61"}, {"en": "6.2", "hi": "6.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 280 K to 720 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 280 K से 720 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "10.088", "hi": "10.088"}, {"en": "5.044", "hi": "5.044"}, {"en": "5.838", "hi": "5.838"}, {"en": "11.588", "hi": "11.588"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.2", "hi": "13.2"}, {"en": "6.6", "hi": "6.6"}, {"en": "11.1", "hi": "11.1"}, {"en": "3.3", "hi": "3.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "2.86", "hi": "2.86"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.46", "hi": "2.46"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 112 mL of 1.1 M HCl with 291 mL of 2.15 M HCl yields final molarity:", "hi": "[JEE Main] 112 mL, 1.1 M HCl को 291 mL, 2.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.108 M", "hi": "2.108 M"}, {"en": "1.625 M", "hi": "1.625 M"}, {"en": "1.115 M", "hi": "1.115 M"}, {"en": "1.858 M", "hi": "1.858 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.72 and pK_a2 = 8.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.72 व pK_a2 = 8.47 है। विलयन का pH होगा:"}, "options": [{"en": "8.47", "hi": "8.47"}, {"en": "6.4", "hi": "6.4"}, {"en": "7.6", "hi": "7.6"}, {"en": "6.72", "hi": "6.72"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 372 K to 730 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 372 K से 730 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.772", "hi": "10.772"}, {"en": "6.238", "hi": "6.238"}, {"en": "4.636", "hi": "4.636"}, {"en": "9.272", "hi": "9.272"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.1 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.1 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.6", "hi": "18.6"}, {"en": "74.6", "hi": "74.6"}, {"en": "37.3", "hi": "37.3"}, {"en": "41.8", "hi": "41.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.18", "hi": "1.18"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 77 mL of 1.46 M HCl with 330 mL of 1.5 M HCl yields final molarity:", "hi": "[JEE Main] 77 mL, 1.46 M HCl को 330 mL, 1.5 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.742 M", "hi": "1.742 M"}, {"en": "1.492 M", "hi": "1.492 M"}, {"en": "1.48 M", "hi": "1.48 M"}, {"en": "0.895 M", "hi": "0.895 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.79 and pK_a2 = 10.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.79 व pK_a2 = 10.71 है। विलयन का pH होगा:"}, "options": [{"en": "10.71", "hi": "10.71"}, {"en": "8.75", "hi": "8.75"}, {"en": "6.79", "hi": "6.79"}, {"en": "7.55", "hi": "7.55"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 371 K to 769 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 371 K से 769 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.439", "hi": "7.439"}, {"en": "14.878", "hi": "14.878"}, {"en": "16.378", "hi": "16.378"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "6.8", "hi": "6.8"}, {"en": "18.1", "hi": "18.1"}, {"en": "27.2", "hi": "27.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.78", "hi": "1.78"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 84 mL of 2.0 M HCl with 117 mL of 0.31 M HCl yields final molarity:", "hi": "[JEE Main] 84 mL, 2.0 M HCl को 117 mL, 0.31 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.266 M", "hi": "1.266 M"}, {"en": "0.61 M", "hi": "0.61 M"}, {"en": "1.155 M", "hi": "1.155 M"}, {"en": "1.016 M", "hi": "1.016 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.99 and pK_a2 = 12.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.99 व pK_a2 = 12.47 है। विलयन का pH होगा:"}, "options": [{"en": "12.47", "hi": "12.47"}, {"en": "9.23", "hi": "9.23"}, {"en": "5.99", "hi": "5.99"}, {"en": "8.03", "hi": "8.03"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 449 K to 524 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 449 K से 524 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.155", "hi": "1.155"}, {"en": "2.311", "hi": "2.311"}, {"en": "3.811", "hi": "3.811"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.1", "hi": "38.1"}, {"en": "16.8", "hi": "16.8"}, {"en": "33.6", "hi": "33.6"}, {"en": "67.2", "hi": "67.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.52", "hi": "1.52"}, {"en": "2.84", "hi": "2.84"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.92", "hi": "1.92"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 117 mL of 1.3 M HCl with 117 mL of 1.2 M HCl yields final molarity:", "hi": "[JEE Main] 117 mL, 1.3 M HCl को 117 mL, 1.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.25 M", "hi": "1.25 M"}, {"en": "1.5 M", "hi": "1.5 M"}, {"en": "1.25 M (alt 1)", "hi": "1.25 M (alt 1)"}, {"en": "0.75 M", "hi": "0.75 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.16 and pK_a2 = 12.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.16 व pK_a2 = 12.27 है। विलयन का pH होगा:"}, "options": [{"en": "12.27", "hi": "12.27"}, {"en": "4.16", "hi": "4.16"}, {"en": "8.21", "hi": "8.21"}, {"en": "7.01", "hi": "7.01"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 393 K to 685 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 393 K से 685 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.592", "hi": "6.592"}, {"en": "5.796", "hi": "5.796"}, {"en": "13.092", "hi": "13.092"}, {"en": "11.592", "hi": "11.592"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.3", "hi": "33.3"}, {"en": "66.6", "hi": "66.6"}, {"en": "133.2", "hi": "133.2"}, {"en": "71.1", "hi": "71.1"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "1.34", "hi": "1.34"}, {"en": "0.94", "hi": "0.94"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 368 mL of 0.25 M HCl with 118 mL of 1.1 M HCl yields final molarity:", "hi": "[JEE Main] 368 mL, 0.25 M HCl को 118 mL, 1.1 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.274 M", "hi": "0.274 M"}, {"en": "0.675 M", "hi": "0.675 M"}, {"en": "0.456 M", "hi": "0.456 M"}, {"en": "0.706 M", "hi": "0.706 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.04 and pK_a2 = 9.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.04 व pK_a2 = 9.65 है। विलयन का pH होगा:"}, "options": [{"en": "9.65", "hi": "9.65"}, {"en": "5.15", "hi": "5.15"}, {"en": "3.04", "hi": "3.04"}, {"en": "6.35", "hi": "6.35"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 388 K to 619 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 388 K से 619 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "11.47", "hi": "11.47"}, {"en": "4.985", "hi": "4.985"}, {"en": "7.167", "hi": "7.167"}, {"en": "9.97", "hi": "9.97"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.3", "hi": "12.3"}, {"en": "3.9", "hi": "3.9"}, {"en": "15.6", "hi": "15.6"}, {"en": "7.8", "hi": "7.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.9", "hi": "1.9"}, {"en": "2.3", "hi": "2.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 416 mL of 1.82 M HCl with 440 mL of 0.42 M HCl yields final molarity:", "hi": "[JEE Main] 416 mL, 1.82 M HCl को 440 mL, 0.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.35 M", "hi": "1.35 M"}, {"en": "1.1 M", "hi": "1.1 M"}, {"en": "1.12 M", "hi": "1.12 M"}, {"en": "0.66 M", "hi": "0.66 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.82 and pK_a2 = 8.87. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.82 व pK_a2 = 8.87 है। विलयन का pH होगा:"}, "options": [{"en": "5.14", "hi": "5.14"}, {"en": "8.87", "hi": "8.87"}, {"en": "3.82", "hi": "3.82"}, {"en": "6.34", "hi": "6.34"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 398 K to 840 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 398 K से 840 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.438", "hi": "4.438"}, {"en": "8.876", "hi": "8.876"}, {"en": "4.394", "hi": "4.394"}, {"en": "10.376", "hi": "10.376"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.8", "hi": "29.8"}, {"en": "25.3", "hi": "25.3"}, {"en": "12.7", "hi": "12.7"}, {"en": "50.6", "hi": "50.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.69", "hi": "1.69"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.23", "hi": "1.23"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 210 mL of 1.36 M HCl with 122 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 210 mL, 1.36 M HCl को 122 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.935 M", "hi": "0.935 M"}, {"en": "1.298 M", "hi": "1.298 M"}, {"en": "0.629 M", "hi": "0.629 M"}, {"en": "1.048 M", "hi": "1.048 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 11.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 11.99 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "7.94", "hi": "7.94"}, {"en": "9.14", "hi": "9.14"}, {"en": "11.99", "hi": "11.99"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 318 K to 553 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 318 K से 553 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.649", "hi": "6.649"}, {"en": "4.159", "hi": "4.159"}, {"en": "3.325", "hi": "3.325"}, {"en": "8.149", "hi": "8.149"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.95 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.95 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "96.6", "hi": "96.6"}, {"en": "24.1", "hi": "24.1"}, {"en": "52.8", "hi": "52.8"}, {"en": "48.3", "hi": "48.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.25", "hi": "1.25"}, {"en": "1.1", "hi": "1.1"}, {"en": "1.5", "hi": "1.5"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 83 mL of 1.25 M HCl with 220 mL of 1.27 M HCl yields final molarity:", "hi": "[JEE Main] 83 mL, 1.25 M HCl को 220 mL, 1.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.515 M", "hi": "1.515 M"}, {"en": "0.759 M", "hi": "0.759 M"}, {"en": "1.265 M", "hi": "1.265 M"}, {"en": "1.26 M", "hi": "1.26 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.55 and pK_a2 = 10.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.55 व pK_a2 = 10.23 है। विलयन का pH होगा:"}, "options": [{"en": "10.23", "hi": "10.23"}, {"en": "5.19", "hi": "5.19"}, {"en": "6.39", "hi": "6.39"}, {"en": "2.55", "hi": "2.55"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 330 K to 538 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 330 K से 538 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.119", "hi": "2.119"}, {"en": "5.739", "hi": "5.739"}, {"en": "2.773", "hi": "2.773"}, {"en": "4.239", "hi": "4.239"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.6", "hi": "55.6"}, {"en": "27.8", "hi": "27.8"}, {"en": "32.3", "hi": "32.3"}, {"en": "13.9", "hi": "13.9"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "1.36", "hi": "1.36"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.72", "hi": "1.72"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 419 mL of 1.95 M HCl with 145 mL of 1.1 M HCl yields final molarity:", "hi": "[JEE Main] 419 mL, 1.95 M HCl को 145 mL, 1.1 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.981 M", "hi": "1.981 M"}, {"en": "1.525 M", "hi": "1.525 M"}, {"en": "1.039 M", "hi": "1.039 M"}, {"en": "1.731 M", "hi": "1.731 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.13 and pK_a2 = 10.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.13 व pK_a2 = 10.14 है। विलयन का pH होगा:"}, "options": [{"en": "10.14", "hi": "10.14"}, {"en": "5.13", "hi": "5.13"}, {"en": "7.63", "hi": "7.63"}, {"en": "6.43", "hi": "6.43"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 436 K to 741 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 436 K से 741 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.545", "hi": "6.545"}, {"en": "3.272", "hi": "3.272"}, {"en": "4.159", "hi": "4.159"}, {"en": "8.045", "hi": "8.045"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "1.16", "hi": "1.16"}, {"en": "3.0", "hi": "3.0"}, {"en": "0.92", "hi": "0.92"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 274 mL of 1.97 M HCl with 119 mL of 0.66 M HCl yields final molarity:", "hi": "[JEE Main] 274 mL, 1.97 M HCl को 119 mL, 0.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.944 M", "hi": "0.944 M"}, {"en": "1.573 M", "hi": "1.573 M"}, {"en": "1.315 M", "hi": "1.315 M"}, {"en": "1.823 M", "hi": "1.823 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.43 and pK_a2 = 9.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.43 व pK_a2 = 9.02 है। विलयन का pH होगा:"}, "options": [{"en": "9.02", "hi": "9.02"}, {"en": "5.43", "hi": "5.43"}, {"en": "7.22", "hi": "7.22"}, {"en": "6.02", "hi": "6.02"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 366 K to 797 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 366 K से 797 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.773", "hi": "2.773"}, {"en": "3.721", "hi": "3.721"}, {"en": "8.942", "hi": "8.942"}, {"en": "7.442", "hi": "7.442"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.7", "hi": "27.7"}, {"en": "46.4", "hi": "46.4"}, {"en": "23.2", "hi": "23.2"}, {"en": "11.6", "hi": "11.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.64", "hi": "2.64"}, {"en": "3.04", "hi": "3.04"}, {"en": "1.68", "hi": "1.68"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 498 mL of 1.15 M HCl with 281 mL of 2.24 M HCl yields final molarity:", "hi": "[JEE Main] 498 mL, 1.15 M HCl को 281 mL, 2.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.543 M", "hi": "1.543 M"}, {"en": "1.793 M", "hi": "1.793 M"}, {"en": "1.695 M", "hi": "1.695 M"}, {"en": "0.926 M", "hi": "0.926 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.57 and pK_a2 = 9.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.57 व pK_a2 = 9.88 है। विलयन का pH होगा:"}, "options": [{"en": "9.88", "hi": "9.88"}, {"en": "6.03", "hi": "6.03"}, {"en": "4.57", "hi": "4.57"}, {"en": "7.23", "hi": "7.23"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 292 K to 677 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 292 K से 677 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.295", "hi": "5.295"}, {"en": "10.591", "hi": "10.591"}, {"en": "5.545", "hi": "5.545"}, {"en": "12.091", "hi": "12.091"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.8", "hi": "8.8"}, {"en": "17.6", "hi": "17.6"}, {"en": "22.1", "hi": "22.1"}, {"en": "35.2", "hi": "35.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 26% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 26% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.26", "hi": "1.26"}, {"en": "1.78", "hi": "1.78"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 243 mL of 1.05 M HCl with 266 mL of 1.88 M HCl yields final molarity:", "hi": "[JEE Main] 243 mL, 1.05 M HCl को 266 mL, 1.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.465 M", "hi": "1.465 M"}, {"en": "1.484 M", "hi": "1.484 M"}, {"en": "0.89 M", "hi": "0.89 M"}, {"en": "1.734 M", "hi": "1.734 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.5 and pK_a2 = 9.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.5 व pK_a2 = 9.51 है। विलयन का pH होगा:"}, "options": [{"en": "9.51", "hi": "9.51"}, {"en": "3.5", "hi": "3.5"}, {"en": "6.5", "hi": "6.5"}, {"en": "5.3", "hi": "5.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 269 K to 595 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 269 K से 595 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.773", "hi": "2.773"}, {"en": "7.536", "hi": "7.536"}, {"en": "9.036", "hi": "9.036"}, {"en": "3.768", "hi": "3.768"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.2", "hi": "12.2"}, {"en": "6.1", "hi": "6.1"}, {"en": "24.4", "hi": "24.4"}, {"en": "16.7", "hi": "16.7"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 73% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 73% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.46", "hi": "2.46"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.73", "hi": "1.73"}, {"en": "1.33", "hi": "1.33"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 336 mL of 0.8 M HCl with 192 mL of 0.96 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 0.8 M HCl को 192 mL, 0.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.88 M", "hi": "0.88 M"}, {"en": "1.108 M", "hi": "1.108 M"}, {"en": "0.515 M", "hi": "0.515 M"}, {"en": "0.858 M", "hi": "0.858 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.34 and pK_a2 = 10.04. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.34 व pK_a2 = 10.04 है। विलयन का pH होगा:"}, "options": [{"en": "5.34", "hi": "5.34"}, {"en": "7.69", "hi": "7.69"}, {"en": "6.49", "hi": "6.49"}, {"en": "10.04", "hi": "10.04"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 388 K to 520 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 388 K से 520 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.651", "hi": "3.651"}, {"en": "5.151", "hi": "5.151"}, {"en": "1.825", "hi": "1.825"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.4", "hi": "19.4"}, {"en": "4.8", "hi": "4.8"}, {"en": "14.2", "hi": "14.2"}, {"en": "9.7", "hi": "9.7"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.18", "hi": "2.18"}, {"en": "1.19", "hi": "1.19"}, {"en": "1.59", "hi": "1.59"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 381 mL of 1.95 M HCl with 387 mL of 0.7 M HCl yields final molarity:", "hi": "[JEE Main] 381 mL, 1.95 M HCl को 387 mL, 0.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.32 M", "hi": "1.32 M"}, {"en": "0.792 M", "hi": "0.792 M"}, {"en": "1.325 M", "hi": "1.325 M"}, {"en": "1.57 M", "hi": "1.57 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.24 and pK_a2 = 10.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.24 व pK_a2 = 10.49 है। विलयन का pH होगा:"}, "options": [{"en": "7.37", "hi": "7.37"}, {"en": "6.17", "hi": "6.17"}, {"en": "4.24", "hi": "4.24"}, {"en": "10.49", "hi": "10.49"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 340 K to 898 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 340 K से 898 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "7.072", "hi": "7.072"}, {"en": "15.645", "hi": "15.645"}, {"en": "14.145", "hi": "14.145"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.1", "hi": "25.1"}, {"en": "12.6", "hi": "12.6"}, {"en": "29.6", "hi": "29.6"}, {"en": "50.2", "hi": "50.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.88", "hi": "2.88"}, {"en": "1.94", "hi": "1.94"}, {"en": "2.48", "hi": "2.48"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 82 mL of 0.43 M HCl with 111 mL of 1.99 M HCl yields final molarity:", "hi": "[JEE Main] 82 mL, 0.43 M HCl को 111 mL, 1.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.577 M", "hi": "1.577 M"}, {"en": "1.21 M", "hi": "1.21 M"}, {"en": "1.327 M", "hi": "1.327 M"}, {"en": "0.796 M", "hi": "0.796 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.41 and pK_a2 = 10.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.41 व pK_a2 = 10.89 है। विलयन का pH होगा:"}, "options": [{"en": "4.41", "hi": "4.41"}, {"en": "6.45", "hi": "6.45"}, {"en": "10.89", "hi": "10.89"}, {"en": "7.65", "hi": "7.65"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 411 K to 566 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 411 K से 566 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.733", "hi": "3.733"}, {"en": "1.867", "hi": "1.867"}, {"en": "5.233", "hi": "5.233"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "108.8", "hi": "108.8"}, {"en": "58.9", "hi": "58.9"}, {"en": "27.2", "hi": "27.2"}, {"en": "54.4", "hi": "54.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.03", "hi": "3.03"}, {"en": "1.81", "hi": "1.81"}, {"en": "3.43", "hi": "3.43"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 264 mL of 0.25 M HCl with 368 mL of 1.91 M HCl yields final molarity:", "hi": "[JEE Main] 264 mL, 0.25 M HCl को 368 mL, 1.91 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.217 M", "hi": "1.217 M"}, {"en": "1.467 M", "hi": "1.467 M"}, {"en": "1.08 M", "hi": "1.08 M"}, {"en": "0.73 M", "hi": "0.73 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.81 and pK_a2 = 9.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.81 व pK_a2 = 9.79 है। विलयन का pH होगा:"}, "options": [{"en": "5.81", "hi": "5.81"}, {"en": "7.8", "hi": "7.8"}, {"en": "9.79", "hi": "9.79"}, {"en": "6.6", "hi": "6.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 267 K to 612 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 267 K से 612 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "9.971", "hi": "9.971"}, {"en": "4.986", "hi": "4.986"}, {"en": "6.238", "hi": "6.238"}, {"en": "11.471", "hi": "11.471"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.0", "hi": "42.0"}, {"en": "84.0", "hi": "84.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "46.5", "hi": "46.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 31% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 31% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "1.31", "hi": "1.31"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.22", "hi": "1.22"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 216 mL of 0.52 M HCl with 99 mL of 2.25 M HCl yields final molarity:", "hi": "[JEE Main] 216 mL, 0.52 M HCl को 99 mL, 2.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.064 M", "hi": "1.064 M"}, {"en": "1.314 M", "hi": "1.314 M"}, {"en": "1.385 M", "hi": "1.385 M"}, {"en": "0.638 M", "hi": "0.638 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.67 and pK_a2 = 12.04. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.67 व pK_a2 = 12.04 है। विलयन का pH होगा:"}, "options": [{"en": "4.67", "hi": "4.67"}, {"en": "8.36", "hi": "8.36"}, {"en": "12.04", "hi": "12.04"}, {"en": "7.16", "hi": "7.16"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 437 K to 570 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 437 K से 570 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.012", "hi": "3.012"}, {"en": "4.828", "hi": "4.828"}, {"en": "6.024", "hi": "6.024"}, {"en": "7.524", "hi": "7.524"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.27 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.27 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.0", "hi": "26.0"}, {"en": "43.0", "hi": "43.0"}, {"en": "10.8", "hi": "10.8"}, {"en": "21.5", "hi": "21.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.8", "hi": "1.8"}, {"en": "1.6", "hi": "1.6"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.2", "hi": "2.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 336 mL of 1.96 M HCl with 346 mL of 1.11 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 1.96 M HCl को 346 mL, 1.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.529 M", "hi": "1.529 M"}, {"en": "1.535 M", "hi": "1.535 M"}, {"en": "0.917 M", "hi": "0.917 M"}, {"en": "1.779 M", "hi": "1.779 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.03 and pK_a2 = 8.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.03 व pK_a2 = 8.3 है। विलयन का pH होगा:"}, "options": [{"en": "5.67", "hi": "5.67"}, {"en": "4.47", "hi": "4.47"}, {"en": "3.03", "hi": "3.03"}, {"en": "8.3", "hi": "8.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 427 K to 503 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 427 K से 503 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "5.479", "hi": "5.479"}, {"en": "10.958", "hi": "10.958"}, {"en": "12.458", "hi": "12.458"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.1", "hi": "13.1"}, {"en": "30.6", "hi": "30.6"}, {"en": "26.1", "hi": "26.1"}, {"en": "52.2", "hi": "52.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.39", "hi": "1.39"}, {"en": "1.78", "hi": "1.78"}, {"en": "1.38", "hi": "1.38"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 370 mL of 1.63 M HCl with 488 mL of 1.99 M HCl yields final molarity:", "hi": "[JEE Main] 370 mL, 1.63 M HCl को 488 mL, 1.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.835 M", "hi": "1.835 M"}, {"en": "2.085 M", "hi": "2.085 M"}, {"en": "1.101 M", "hi": "1.101 M"}, {"en": "1.81 M", "hi": "1.81 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.28 and pK_a2 = 9.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.28 व pK_a2 = 9.74 है। विलयन का pH होगा:"}, "options": [{"en": "9.74", "hi": "9.74"}, {"en": "5.81", "hi": "5.81"}, {"en": "4.28", "hi": "4.28"}, {"en": "7.01", "hi": "7.01"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 277 K to 761 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 277 K से 761 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.193", "hi": "5.193"}, {"en": "11.886", "hi": "11.886"}, {"en": "10.386", "hi": "10.386"}, {"en": "5.838", "hi": "5.838"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 22% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 22% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.82", "hi": "0.82"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.22", "hi": "1.22"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 131 mL of 1.97 M HCl with 137 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 131 mL, 1.97 M HCl को 137 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.12 M", "hi": "1.12 M"}, {"en": "1.101 M", "hi": "1.101 M"}, {"en": "1.351 M", "hi": "1.351 M"}, {"en": "0.661 M", "hi": "0.661 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.64 and pK_a2 = 10.21. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.64 व pK_a2 = 10.21 है। विलयन का pH होगा:"}, "options": [{"en": "8.43", "hi": "8.43"}, {"en": "6.64", "hi": "6.64"}, {"en": "7.23", "hi": "7.23"}, {"en": "10.21", "hi": "10.21"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 375 K to 773 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 375 K से 773 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.914", "hi": "8.914"}, {"en": "7.414", "hi": "7.414"}, {"en": "3.707", "hi": "3.707"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.5", "hi": "9.5"}, {"en": "14.0", "hi": "14.0"}, {"en": "4.8", "hi": "4.8"}, {"en": "19.0", "hi": "19.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 95% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 95% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.85", "hi": "3.85"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.45", "hi": "3.45"}, {"en": "1.95", "hi": "1.95"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 282 mL of 1.14 M HCl with 110 mL of 1.49 M HCl yields final molarity:", "hi": "[JEE Main] 282 mL, 1.14 M HCl को 110 mL, 1.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.488 M", "hi": "1.488 M"}, {"en": "0.743 M", "hi": "0.743 M"}, {"en": "1.238 M", "hi": "1.238 M"}, {"en": "1.315 M", "hi": "1.315 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.3 and pK_a2 = 9.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.3 व pK_a2 = 9.63 है। विलयन का pH होगा:"}, "options": [{"en": "9.63", "hi": "9.63"}, {"en": "3.3", "hi": "3.3"}, {"en": "5.26", "hi": "5.26"}, {"en": "6.46", "hi": "6.46"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 323 K to 583 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 323 K से 583 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.163", "hi": "7.163"}, {"en": "5.663", "hi": "5.663"}, {"en": "2.832", "hi": "2.832"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "46.8", "hi": "46.8"}, {"en": "23.4", "hi": "23.4"}, {"en": "27.9", "hi": "27.9"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.2", "hi": "1.2"}, {"en": "0.8", "hi": "0.8"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 495 mL of 1.48 M HCl with 149 mL of 0.57 M HCl yields final molarity:", "hi": "[JEE Main] 495 mL, 1.48 M HCl को 149 mL, 0.57 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.269 M", "hi": "1.269 M"}, {"en": "1.519 M", "hi": "1.519 M"}, {"en": "0.761 M", "hi": "0.761 M"}, {"en": "1.025 M", "hi": "1.025 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.92 and pK_a2 = 10.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.92 व pK_a2 = 10.72 है। विलयन का pH होगा:"}, "options": [{"en": "10.72", "hi": "10.72"}, {"en": "6.82", "hi": "6.82"}, {"en": "2.92", "hi": "2.92"}, {"en": "5.62", "hi": "5.62"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 386 K to 879 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 386 K से 879 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "14.604", "hi": "14.604"}, {"en": "13.104", "hi": "13.104"}, {"en": "6.552", "hi": "6.552"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.97 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.97 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "65.8", "hi": "65.8"}, {"en": "32.9", "hi": "32.9"}, {"en": "37.4", "hi": "37.4"}, {"en": "16.4", "hi": "16.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 93% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 93% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.79", "hi": "3.79"}, {"en": "3.39", "hi": "3.39"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.93", "hi": "1.93"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 191 mL of 0.71 M HCl with 265 mL of 0.52 M HCl yields final molarity:", "hi": "[JEE Main] 191 mL, 0.71 M HCl को 265 mL, 0.52 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.85 M", "hi": "0.85 M"}, {"en": "0.615 M", "hi": "0.615 M"}, {"en": "0.6 M", "hi": "0.6 M"}, {"en": "0.36 M", "hi": "0.36 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.41 and pK_a2 = 11.21. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.41 व pK_a2 = 11.21 है। विलयन का pH होगा:"}, "options": [{"en": "4.41", "hi": "4.41"}, {"en": "7.81", "hi": "7.81"}, {"en": "11.21", "hi": "11.21"}, {"en": "6.61", "hi": "6.61"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 432 K to 526 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 432 K से 526 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.809", "hi": "3.809"}, {"en": "7.619", "hi": "7.619"}, {"en": "6.438", "hi": "6.438"}, {"en": "9.119", "hi": "9.119"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.96 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.96 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.2", "hi": "8.2"}, {"en": "20.8", "hi": "20.8"}, {"en": "16.3", "hi": "16.3"}, {"en": "32.6", "hi": "32.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 86% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 86% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.46", "hi": "1.46"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.72", "hi": "2.72"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 298 mL of 1.3 M HCl with 337 mL of 2.49 M HCl yields final molarity:", "hi": "[JEE Main] 298 mL, 1.3 M HCl को 337 mL, 2.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.932 M", "hi": "1.932 M"}, {"en": "1.895 M", "hi": "1.895 M"}, {"en": "1.159 M", "hi": "1.159 M"}, {"en": "2.182 M", "hi": "2.182 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.84 and pK_a2 = 8.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.84 व pK_a2 = 8.55 है। विलयन का pH होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "5.0", "hi": "5.0"}, {"en": "8.55", "hi": "8.55"}, {"en": "3.84", "hi": "3.84"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 302 K to 803 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 302 K से 803 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "14.46", "hi": "14.46"}, {"en": "6.48", "hi": "6.48"}, {"en": "4.159", "hi": "4.159"}, {"en": "12.96", "hi": "12.96"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.05 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.05 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "35.6", "hi": "35.6"}, {"en": "17.8", "hi": "17.8"}, {"en": "22.3", "hi": "22.3"}, {"en": "8.9", "hi": "8.9"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.76", "hi": "0.76"}, {"en": "1.16", "hi": "1.16"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.32", "hi": "1.32"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 338 mL of 2.34 M HCl with 242 mL of 0.5 M HCl yields final molarity:", "hi": "[JEE Main] 338 mL, 2.34 M HCl को 242 mL, 0.5 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.822 M", "hi": "1.822 M"}, {"en": "1.42 M", "hi": "1.42 M"}, {"en": "1.572 M", "hi": "1.572 M"}, {"en": "0.943 M", "hi": "0.943 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.07 and pK_a2 = 10.81. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.07 व pK_a2 = 10.81 है। विलयन का pH होगा:"}, "options": [{"en": "10.81", "hi": "10.81"}, {"en": "5.07", "hi": "5.07"}, {"en": "6.74", "hi": "6.74"}, {"en": "7.94", "hi": "7.94"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 427 K to 674 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 427 K से 674 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "2.477", "hi": "2.477"}, {"en": "3.584", "hi": "3.584"}, {"en": "6.453", "hi": "6.453"}, {"en": "4.953", "hi": "4.953"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "101.0", "hi": "101.0"}, {"en": "25.2", "hi": "25.2"}, {"en": "55.0", "hi": "55.0"}, {"en": "50.5", "hi": "50.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 73% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 73% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.06", "hi": "2.06"}, {"en": "2.46", "hi": "2.46"}, {"en": "1.73", "hi": "1.73"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 153 mL of 1.56 M HCl with 135 mL of 0.37 M HCl yields final molarity:", "hi": "[JEE Main] 153 mL, 1.56 M HCl को 135 mL, 0.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.601 M", "hi": "0.601 M"}, {"en": "1.252 M", "hi": "1.252 M"}, {"en": "1.002 M", "hi": "1.002 M"}, {"en": "0.965 M", "hi": "0.965 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.47 and pK_a2 = 10.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.47 व pK_a2 = 10.58 है। विलयन का pH होगा:"}, "options": [{"en": "10.58", "hi": "10.58"}, {"en": "7.33", "hi": "7.33"}, {"en": "6.47", "hi": "6.47"}, {"en": "8.53", "hi": "8.53"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 391 K to 840 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 391 K से 840 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.266", "hi": "1.266"}, {"en": "4.033", "hi": "4.033"}, {"en": "1.386", "hi": "1.386"}, {"en": "2.533", "hi": "2.533"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "59.8", "hi": "59.8"}, {"en": "110.6", "hi": "110.6"}, {"en": "27.6", "hi": "27.6"}, {"en": "55.3", "hi": "55.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.59", "hi": "1.59"}, {"en": "1.33", "hi": "1.33"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.99", "hi": "1.99"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 494 mL of 1.75 M HCl with 142 mL of 0.95 M HCl yields final molarity:", "hi": "[JEE Main] 494 mL, 1.75 M HCl को 142 mL, 0.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.35 M", "hi": "1.35 M"}, {"en": "1.571 M", "hi": "1.571 M"}, {"en": "0.943 M", "hi": "0.943 M"}, {"en": "1.821 M", "hi": "1.821 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.49 and pK_a2 = 8.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.49 व pK_a2 = 8.28 है। विलयन का pH होगा:"}, "options": [{"en": "8.28", "hi": "8.28"}, {"en": "6.38", "hi": "6.38"}, {"en": "4.49", "hi": "4.49"}, {"en": "5.18", "hi": "5.18"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 400 K to 719 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 400 K से 719 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.978", "hi": "1.978"}, {"en": "5.456", "hi": "5.456"}, {"en": "2.197", "hi": "2.197"}, {"en": "3.956", "hi": "3.956"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.8", "hi": "52.8"}, {"en": "26.4", "hi": "26.4"}, {"en": "30.9", "hi": "30.9"}, {"en": "13.2", "hi": "13.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.49", "hi": "1.49"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.78", "hi": "2.78"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 482 mL of 1.38 M HCl with 394 mL of 0.93 M HCl yields final molarity:", "hi": "[JEE Main] 482 mL, 1.38 M HCl को 394 mL, 0.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.707 M", "hi": "0.707 M"}, {"en": "1.428 M", "hi": "1.428 M"}, {"en": "1.178 M", "hi": "1.178 M"}, {"en": "1.155 M", "hi": "1.155 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.96 and pK_a2 = 9.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.96 व pK_a2 = 9.72 है। विलयन का pH होगा:"}, "options": [{"en": "7.84", "hi": "7.84"}, {"en": "5.96", "hi": "5.96"}, {"en": "6.64", "hi": "6.64"}, {"en": "9.72", "hi": "9.72"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 379 K to 695 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 379 K से 695 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.508", "hi": "3.508"}, {"en": "1.004", "hi": "1.004"}, {"en": "1.099", "hi": "1.099"}, {"en": "2.008", "hi": "2.008"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.9", "hi": "6.9"}, {"en": "3.5", "hi": "3.5"}, {"en": "11.4", "hi": "11.4"}, {"en": "13.8", "hi": "13.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q169", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "2.58", "hi": "2.58"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.98", "hi": "2.98"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 315 mL of 0.6 M HCl with 128 mL of 1.71 M HCl yields final molarity:", "hi": "[JEE Main] 315 mL, 0.6 M HCl को 128 mL, 1.71 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.171 M", "hi": "1.171 M"}, {"en": "0.921 M", "hi": "0.921 M"}, {"en": "1.155 M", "hi": "1.155 M"}, {"en": "0.553 M", "hi": "0.553 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.81 and pK_a2 = 10.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.81 व pK_a2 = 10.06 है। विलयन का pH होगा:"}, "options": [{"en": "5.74", "hi": "5.74"}, {"en": "6.94", "hi": "6.94"}, {"en": "10.06", "hi": "10.06"}, {"en": "3.81", "hi": "3.81"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 391 K to 509 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 391 K से 509 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "8.02", "hi": "8.02"}, {"en": "9.52", "hi": "9.52"}, {"en": "4.01", "hi": "4.01"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "34.2", "hi": "34.2"}, {"en": "14.8", "hi": "14.8"}, {"en": "29.7", "hi": "29.7"}, {"en": "59.4", "hi": "59.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.67", "hi": "3.67"}, {"en": "1.89", "hi": "1.89"}, {"en": "3.27", "hi": "3.27"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 66 mL of 1.46 M HCl with 289 mL of 0.13 M HCl yields final molarity:", "hi": "[JEE Main] 66 mL, 1.46 M HCl को 289 mL, 0.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.377 M", "hi": "0.377 M"}, {"en": "0.226 M", "hi": "0.226 M"}, {"en": "0.795 M", "hi": "0.795 M"}, {"en": "0.627 M", "hi": "0.627 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.21 and pK_a2 = 11.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.21 व pK_a2 = 11.98 है। विलयन का pH होगा:"}, "options": [{"en": "8.6", "hi": "8.6"}, {"en": "11.98", "hi": "11.98"}, {"en": "7.4", "hi": "7.4"}, {"en": "5.21", "hi": "5.21"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 389 K to 846 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 389 K से 846 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.792", "hi": "6.792"}, {"en": "6.592", "hi": "6.592"}, {"en": "13.584", "hi": "13.584"}, {"en": "15.084", "hi": "15.084"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "65.0", "hi": "65.0"}, {"en": "30.2", "hi": "30.2"}, {"en": "121.0", "hi": "121.0"}, {"en": "60.5", "hi": "60.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 22% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 22% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.26", "hi": "1.26"}, {"en": "1.22", "hi": "1.22"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 172 mL of 1.44 M HCl with 257 mL of 0.84 M HCl yields final molarity:", "hi": "[JEE Main] 172 mL, 1.44 M HCl को 257 mL, 0.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.331 M", "hi": "1.331 M"}, {"en": "1.081 M", "hi": "1.081 M"}, {"en": "1.14 M", "hi": "1.14 M"}, {"en": "0.649 M", "hi": "0.649 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.88 and pK_a2 = 8.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.88 व pK_a2 = 8.3 है। विलयन का pH होगा:"}, "options": [{"en": "3.88", "hi": "3.88"}, {"en": "4.89", "hi": "4.89"}, {"en": "8.3", "hi": "8.3"}, {"en": "6.09", "hi": "6.09"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 400 K to 822 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 400 K से 822 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.774", "hi": "1.774"}, {"en": "3.274", "hi": "3.274"}, {"en": "0.693", "hi": "0.693"}, {"en": "0.887", "hi": "0.887"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "9.0", "hi": "9.0"}, {"en": "18.0", "hi": "18.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.09", "hi": "1.09"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.98", "hi": "1.98"}, {"en": "1.49", "hi": "1.49"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 98 mL of 0.55 M HCl with 109 mL of 2.32 M HCl yields final molarity:", "hi": "[JEE Main] 98 mL, 0.55 M HCl को 109 mL, 2.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.889 M", "hi": "0.889 M"}, {"en": "1.482 M", "hi": "1.482 M"}, {"en": "1.732 M", "hi": "1.732 M"}, {"en": "1.435 M", "hi": "1.435 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.31 and pK_a2 = 9.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.31 व pK_a2 = 9.37 है। विलयन का pH होगा:"}, "options": [{"en": "5.14", "hi": "5.14"}, {"en": "3.31", "hi": "3.31"}, {"en": "6.34", "hi": "6.34"}, {"en": "9.37", "hi": "9.37"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 302 K to 562 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 302 K से 562 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "8.121", "hi": "8.121"}, {"en": "4.061", "hi": "4.061"}, {"en": "9.621", "hi": "9.621"}, {"en": "4.394", "hi": "4.394"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.4", "hi": "23.4"}, {"en": "11.7", "hi": "11.7"}, {"en": "27.9", "hi": "27.9"}, {"en": "46.8", "hi": "46.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 82% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 82% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.06", "hi": "3.06"}, {"en": "1.82", "hi": "1.82"}, {"en": "3.46", "hi": "3.46"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 317 mL of 0.55 M HCl with 298 mL of 0.44 M HCl yields final molarity:", "hi": "[JEE Main] 317 mL, 0.55 M HCl को 298 mL, 0.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.298 M", "hi": "0.298 M"}, {"en": "0.747 M", "hi": "0.747 M"}, {"en": "0.495 M", "hi": "0.495 M"}, {"en": "0.497 M", "hi": "0.497 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.83 and pK_a2 = 12.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.83 व pK_a2 = 12.16 है। विलयन का pH होगा:"}, "options": [{"en": "12.16", "hi": "12.16"}, {"en": "6.3", "hi": "6.3"}, {"en": "2.83", "hi": "2.83"}, {"en": "7.5", "hi": "7.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 388 K to 774 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 388 K से 774 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.187", "hi": "5.187"}, {"en": "2.079", "hi": "2.079"}, {"en": "2.594", "hi": "2.594"}, {"en": "6.687", "hi": "6.687"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.5", "hi": "22.5"}, {"en": "36.0", "hi": "36.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "18.0", "hi": "18.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 442 mL of 2.41 M HCl with 248 mL of 1.54 M HCl yields final molarity:", "hi": "[JEE Main] 442 mL, 2.41 M HCl को 248 mL, 1.54 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.258 M", "hi": "1.258 M"}, {"en": "2.097 M", "hi": "2.097 M"}, {"en": "2.347 M", "hi": "2.347 M"}, {"en": "1.975 M", "hi": "1.975 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.46 and pK_a2 = 11.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.46 व pK_a2 = 11.13 है। विलयन का pH होगा:"}, "options": [{"en": "7.59", "hi": "7.59"}, {"en": "8.79", "hi": "8.79"}, {"en": "11.13", "hi": "11.13"}, {"en": "6.46", "hi": "6.46"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 285 K to 767 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 285 K से 767 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "5.346", "hi": "5.346"}, {"en": "10.693", "hi": "10.693"}, {"en": "12.193", "hi": "12.193"}, {"en": "6.238", "hi": "6.238"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "64.2", "hi": "64.2"}, {"en": "59.7", "hi": "59.7"}, {"en": "119.4", "hi": "119.4"}, {"en": "29.9", "hi": "29.9"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.74", "hi": "1.74"}, {"en": "1.38", "hi": "1.38"}, {"en": "2.14", "hi": "2.14"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 435 mL of 1.76 M HCl with 405 mL of 1.82 M HCl yields final molarity:", "hi": "[JEE Main] 435 mL, 1.76 M HCl को 405 mL, 1.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.789 M", "hi": "1.789 M"}, {"en": "1.073 M", "hi": "1.073 M"}, {"en": "2.039 M", "hi": "2.039 M"}, {"en": "1.79 M", "hi": "1.79 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.91 and pK_a2 = 10.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.91 व pK_a2 = 10.71 है। विलयन का pH होगा:"}, "options": [{"en": "10.71", "hi": "10.71"}, {"en": "7.81", "hi": "7.81"}, {"en": "4.91", "hi": "4.91"}, {"en": "6.61", "hi": "6.61"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 272 K to 653 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 272 K से 653 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "21.859", "hi": "21.859"}, {"en": "10.18", "hi": "10.18"}, {"en": "20.359", "hi": "20.359"}, {"en": "12.477", "hi": "12.477"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.8", "hi": "29.8"}, {"en": "59.5", "hi": "59.5"}, {"en": "64.0", "hi": "64.0"}, {"en": "119.0", "hi": "119.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.9", "hi": "1.9"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.3", "hi": "3.3"}, {"en": "3.7", "hi": "3.7"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 188 mL of 2.4 M HCl with 214 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 2.4 M HCl को 214 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.465 M", "hi": "1.465 M"}, {"en": "1.405 M", "hi": "1.405 M"}, {"en": "0.843 M", "hi": "0.843 M"}, {"en": "1.655 M", "hi": "1.655 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.22 and pK_a2 = 8.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.22 व pK_a2 = 8.61 है। विलयन का pH होगा:"}, "options": [{"en": "8.61", "hi": "8.61"}, {"en": "4.22", "hi": "4.22"}, {"en": "5.21", "hi": "5.21"}, {"en": "6.41", "hi": "6.41"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 277 K to 610 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 277 K से 610 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "9.211", "hi": "9.211"}, {"en": "3.856", "hi": "3.856"}, {"en": "7.711", "hi": "7.711"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.35 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.35 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.9", "hi": "5.9"}, {"en": "3.0", "hi": "3.0"}, {"en": "10.4", "hi": "10.4"}, {"en": "11.8", "hi": "11.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.34", "hi": "1.34"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.77", "hi": "0.77"}, {"en": "1.17", "hi": "1.17"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 246 mL of 1.62 M HCl with 77 mL of 0.1 M HCl yields final molarity:", "hi": "[JEE Main] 246 mL, 1.62 M HCl को 77 mL, 0.1 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.86 M", "hi": "0.86 M"}, {"en": "1.508 M", "hi": "1.508 M"}, {"en": "1.258 M", "hi": "1.258 M"}, {"en": "0.755 M", "hi": "0.755 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.81 and pK_a2 = 9.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.81 व pK_a2 = 9.93 है। विलयन का pH होगा:"}, "options": [{"en": "5.67", "hi": "5.67"}, {"en": "3.81", "hi": "3.81"}, {"en": "6.87", "hi": "6.87"}, {"en": "9.93", "hi": "9.93"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 362 K to 834 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 362 K से 834 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "9.131", "hi": "9.131"}, {"en": "4.566", "hi": "4.566"}, {"en": "5.375", "hi": "5.375"}, {"en": "10.631", "hi": "10.631"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.34 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.34 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.8", "hi": "5.8"}, {"en": "11.5", "hi": "11.5"}, {"en": "16.0", "hi": "16.0"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.61", "hi": "1.61"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.22", "hi": "2.22"}, {"en": "1.21", "hi": "1.21"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 179 mL of 1.5 M HCl with 486 mL of 1.62 M HCl yields final molarity:", "hi": "[JEE Main] 179 mL, 1.5 M HCl को 486 mL, 1.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.953 M", "hi": "0.953 M"}, {"en": "1.588 M", "hi": "1.588 M"}, {"en": "1.838 M", "hi": "1.838 M"}, {"en": "1.56 M", "hi": "1.56 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.9 and pK_a2 = 11.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.9 व pK_a2 = 11.42 है। विलयन का pH होगा:"}, "options": [{"en": "5.96", "hi": "5.96"}, {"en": "11.42", "hi": "11.42"}, {"en": "2.9", "hi": "2.9"}, {"en": "7.16", "hi": "7.16"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 332 K to 669 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 332 K से 669 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "15.962", "hi": "15.962"}, {"en": "9.657", "hi": "9.657"}, {"en": "17.462", "hi": "17.462"}, {"en": "7.981", "hi": "7.981"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 74% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 74% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.22", "hi": "3.22"}, {"en": "1.74", "hi": "1.74"}, {"en": "2.82", "hi": "2.82"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 140 mL of 0.97 M HCl with 150 mL of 0.4 M HCl yields final molarity:", "hi": "[JEE Main] 140 mL, 0.97 M HCl को 150 mL, 0.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.925 M", "hi": "0.925 M"}, {"en": "0.675 M", "hi": "0.675 M"}, {"en": "0.685 M", "hi": "0.685 M"}, {"en": "0.405 M", "hi": "0.405 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.8 and pK_a2 = 8.46. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.8 व pK_a2 = 8.46 है। विलयन का pH होगा:"}, "options": [{"en": "8.46", "hi": "8.46"}, {"en": "5.63", "hi": "5.63"}, {"en": "2.8", "hi": "2.8"}, {"en": "4.43", "hi": "4.43"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 332 K to 838 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 332 K से 838 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "13.339", "hi": "13.339"}, {"en": "14.839", "hi": "14.839"}, {"en": "7.784", "hi": "7.784"}, {"en": "6.67", "hi": "6.67"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.8", "hi": "9.8"}, {"en": "19.5", "hi": "19.5"}, {"en": "39.0", "hi": "39.0"}, {"en": "24.0", "hi": "24.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.17", "hi": "2.17"}, {"en": "1.77", "hi": "1.77"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 455 mL of 1.41 M HCl with 339 mL of 2.36 M HCl yields final molarity:", "hi": "[JEE Main] 455 mL, 1.41 M HCl को 339 mL, 2.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.885 M", "hi": "1.885 M"}, {"en": "1.816 M", "hi": "1.816 M"}, {"en": "1.09 M", "hi": "1.09 M"}, {"en": "2.066 M", "hi": "2.066 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.11 and pK_a2 = 10.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.11 व pK_a2 = 10.05 है। विलयन का pH होगा:"}, "options": [{"en": "10.05", "hi": "10.05"}, {"en": "5.88", "hi": "5.88"}, {"en": "7.08", "hi": "7.08"}, {"en": "4.11", "hi": "4.11"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 378 K to 710 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 378 K से 710 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "12.449", "hi": "12.449"}, {"en": "5.474", "hi": "5.474"}, {"en": "10.949", "hi": "10.949"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "113.2", "hi": "113.2"}, {"en": "61.1", "hi": "61.1"}, {"en": "56.6", "hi": "56.6"}, {"en": "28.3", "hi": "28.3"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 37% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 37% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.74", "hi": "1.74"}, {"en": "1.37", "hi": "1.37"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.34", "hi": "1.34"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 450 mL of 1.66 M HCl with 186 mL of 0.77 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 1.66 M HCl को 186 mL, 0.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.4 M", "hi": "1.4 M"}, {"en": "1.215 M", "hi": "1.215 M"}, {"en": "0.84 M", "hi": "0.84 M"}, {"en": "1.65 M", "hi": "1.65 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.62 and pK_a2 = 11.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.62 व pK_a2 = 11.72 है। विलयन का pH होगा:"}, "options": [{"en": "11.72", "hi": "11.72"}, {"en": "6.62", "hi": "6.62"}, {"en": "7.97", "hi": "7.97"}, {"en": "9.17", "hi": "9.17"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 425 K to 755 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 425 K से 755 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.72", "hi": "7.72"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.11", "hi": "3.11"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "4.8", "hi": "4.8"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.2", "hi": "1.2"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "2.2", "hi": "2.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 360 mL of 2.17 M HCl with 216 mL of 0.87 M HCl yields final molarity:", "hi": "[JEE Main] 360 mL, 2.17 M HCl को 216 mL, 0.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.009 M", "hi": "1.009 M"}, {"en": "1.682 M", "hi": "1.682 M"}, {"en": "1.932 M", "hi": "1.932 M"}, {"en": "1.52 M", "hi": "1.52 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.35 and pK_a2 = 12.34. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.35 व pK_a2 = 12.34 है। विलयन का pH होगा:"}, "options": [{"en": "12.34", "hi": "12.34"}, {"en": "5.35", "hi": "5.35"}, {"en": "8.84", "hi": "8.84"}, {"en": "7.64", "hi": "7.64"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 423 K to 767 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 423 K से 767 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.675", "hi": "11.675"}, {"en": "17.031", "hi": "17.031"}, {"en": "8.515", "hi": "8.515"}, {"en": "18.531", "hi": "18.531"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.08 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.08 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "54.9", "hi": "54.9"}, {"en": "27.4", "hi": "27.4"}, {"en": "59.4", "hi": "59.4"}, {"en": "109.8", "hi": "109.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 255 mL of 2.29 M HCl with 478 mL of 1.29 M HCl yields final molarity:", "hi": "[JEE Main] 255 mL, 2.29 M HCl को 478 mL, 1.29 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.79 M", "hi": "1.79 M"}, {"en": "0.983 M", "hi": "0.983 M"}, {"en": "1.638 M", "hi": "1.638 M"}, {"en": "1.888 M", "hi": "1.888 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.61 and pK_a2 = 12.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.61 व pK_a2 = 12.29 है। विलयन का pH होगा:"}, "options": [{"en": "6.25", "hi": "6.25"}, {"en": "2.61", "hi": "2.61"}, {"en": "7.45", "hi": "7.45"}, {"en": "12.29", "hi": "12.29"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 288 K to 683 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 288 K से 683 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.219", "hi": "3.219"}, {"en": "7.309", "hi": "7.309"}, {"en": "5.809", "hi": "5.809"}, {"en": "2.905", "hi": "2.905"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "51.9", "hi": "51.9"}, {"en": "103.8", "hi": "103.8"}, {"en": "25.9", "hi": "25.9"}, {"en": "56.4", "hi": "56.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.3", "hi": "1.3"}, {"en": "1.7", "hi": "1.7"}, {"en": "1.35", "hi": "1.35"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 477 mL of 2.19 M HCl with 459 mL of 2.42 M HCl yields final molarity:", "hi": "[JEE Main] 477 mL, 2.19 M HCl को 459 mL, 2.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.553 M", "hi": "2.553 M"}, {"en": "2.303 M", "hi": "2.303 M"}, {"en": "1.382 M", "hi": "1.382 M"}, {"en": "2.305 M", "hi": "2.305 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.79 and pK_a2 = 9.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.79 व pK_a2 = 9.98 है। विलयन का pH होगा:"}, "options": [{"en": "6.79", "hi": "6.79"}, {"en": "9.98", "hi": "9.98"}, {"en": "7.18", "hi": "7.18"}, {"en": "8.38", "hi": "8.38"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 375 K to 788 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 375 K से 788 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "12.773", "hi": "12.773"}, {"en": "6.386", "hi": "6.386"}, {"en": "14.273", "hi": "14.273"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "139.4", "hi": "139.4"}, {"en": "69.7", "hi": "69.7"}, {"en": "74.2", "hi": "74.2"}, {"en": "34.9", "hi": "34.9"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.42", "hi": "1.42"}, {"en": "1.02", "hi": "1.02"}, {"en": "1.21", "hi": "1.21"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 196 mL of 1.81 M HCl with 465 mL of 0.67 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 1.81 M HCl को 465 mL, 0.67 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.258 M", "hi": "1.258 M"}, {"en": "1.008 M", "hi": "1.008 M"}, {"en": "0.605 M", "hi": "0.605 M"}, {"en": "1.24 M", "hi": "1.24 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.42 and pK_a2 = 9.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.42 व pK_a2 = 9.15 है। विलयन का pH होगा:"}, "options": [{"en": "6.59", "hi": "6.59"}, {"en": "7.79", "hi": "7.79"}, {"en": "6.42", "hi": "6.42"}, {"en": "9.15", "hi": "9.15"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 280 K to 699 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 280 K से 699 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.726", "hi": "1.726"}, {"en": "2.079", "hi": "2.079"}, {"en": "3.452", "hi": "3.452"}, {"en": "4.952", "hi": "4.952"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.03 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.03 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "104.8", "hi": "104.8"}, {"en": "56.9", "hi": "56.9"}, {"en": "52.4", "hi": "52.4"}, {"en": "26.2", "hi": "26.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.1", "hi": "2.1"}, {"en": "1.7", "hi": "1.7"}, {"en": "1.55", "hi": "1.55"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 346 mL of 1.4 M HCl with 318 mL of 1.94 M HCl yields final molarity:", "hi": "[JEE Main] 346 mL, 1.4 M HCl को 318 mL, 1.94 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.659 M", "hi": "1.659 M"}, {"en": "0.995 M", "hi": "0.995 M"}, {"en": "1.909 M", "hi": "1.909 M"}, {"en": "1.67 M", "hi": "1.67 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.45 and pK_a2 = 11.5. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.45 व pK_a2 = 11.5 है। विलयन का pH होगा:"}, "options": [{"en": "7.97", "hi": "7.97"}, {"en": "11.5", "hi": "11.5"}, {"en": "4.45", "hi": "4.45"}, {"en": "6.77", "hi": "6.77"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 350 K to 537 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 350 K से 537 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.852", "hi": "11.852"}, {"en": "5.176", "hi": "5.176"}, {"en": "7.784", "hi": "7.784"}, {"en": "10.352", "hi": "10.352"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "51.2", "hi": "51.2"}, {"en": "55.7", "hi": "55.7"}, {"en": "102.4", "hi": "102.4"}, {"en": "25.6", "hi": "25.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.48", "hi": "1.48"}, {"en": "2.04", "hi": "2.04"}, {"en": "2.44", "hi": "2.44"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 374 mL of 0.89 M HCl with 260 mL of 0.57 M HCl yields final molarity:", "hi": "[JEE Main] 374 mL, 0.89 M HCl को 260 mL, 0.57 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.759 M", "hi": "0.759 M"}, {"en": "1.009 M", "hi": "1.009 M"}, {"en": "0.73 M", "hi": "0.73 M"}, {"en": "0.455 M", "hi": "0.455 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.53 and pK_a2 = 11.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.53 व pK_a2 = 11.24 है। विलयन का pH होगा:"}, "options": [{"en": "2.53", "hi": "2.53"}, {"en": "5.68", "hi": "5.68"}, {"en": "11.24", "hi": "11.24"}, {"en": "6.88", "hi": "6.88"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 431 K to 802 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 431 K से 802 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.438", "hi": "1.438"}, {"en": "2.877", "hi": "2.877"}, {"en": "4.377", "hi": "4.377"}, {"en": "1.946", "hi": "1.946"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "111.8", "hi": "111.8"}, {"en": "55.9", "hi": "55.9"}, {"en": "27.9", "hi": "27.9"}, {"en": "60.4", "hi": "60.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.11", "hi": "1.11"}, {"en": "1.51", "hi": "1.51"}, {"en": "1.17", "hi": "1.17"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 353 mL of 1.34 M HCl with 149 mL of 0.44 M HCl yields final molarity:", "hi": "[JEE Main] 353 mL, 1.34 M HCl को 149 mL, 0.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.073 M", "hi": "1.073 M"}, {"en": "0.89 M", "hi": "0.89 M"}, {"en": "0.644 M", "hi": "0.644 M"}, {"en": "1.323 M", "hi": "1.323 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.5 and pK_a2 = 11.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.5 व pK_a2 = 11.02 है। विलयन का pH होगा:"}, "options": [{"en": "11.02", "hi": "11.02"}, {"en": "2.5", "hi": "2.5"}, {"en": "5.56", "hi": "5.56"}, {"en": "6.76", "hi": "6.76"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 290 K to 611 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 290 K से 611 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.395", "hi": "6.395"}, {"en": "7.895", "hi": "7.895"}, {"en": "4.159", "hi": "4.159"}, {"en": "3.197", "hi": "3.197"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.6", "hi": "8.6"}, {"en": "4.3", "hi": "4.3"}, {"en": "17.2", "hi": "17.2"}, {"en": "13.1", "hi": "13.1"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 40% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 40% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.4", "hi": "1.4"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.2", "hi": "2.2"}, {"en": "1.8", "hi": "1.8"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 121 mL of 1.91 M HCl with 189 mL of 0.95 M HCl yields final molarity:", "hi": "[JEE Main] 121 mL, 1.91 M HCl को 189 mL, 0.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.43 M", "hi": "1.43 M"}, {"en": "1.325 M", "hi": "1.325 M"}, {"en": "0.795 M", "hi": "0.795 M"}, {"en": "1.575 M", "hi": "1.575 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.26 and pK_a2 = 11.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.26 व pK_a2 = 11.6 है। विलयन का pH होगा:"}, "options": [{"en": "6.26", "hi": "6.26"}, {"en": "11.6", "hi": "11.6"}, {"en": "8.93", "hi": "8.93"}, {"en": "7.73", "hi": "7.73"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 389 K to 733 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 389 K से 733 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.371", "hi": "1.371"}, {"en": "4.242", "hi": "4.242"}, {"en": "2.742", "hi": "2.742"}, {"en": "1.792", "hi": "1.792"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.84 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.84 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.8", "hi": "46.8"}, {"en": "98.1", "hi": "98.1"}, {"en": "187.2", "hi": "187.2"}, {"en": "93.6", "hi": "93.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.08", "hi": "1.08"}, {"en": "1.48", "hi": "1.48"}, {"en": "1.96", "hi": "1.96"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 363 mL of 0.56 M HCl with 125 mL of 1.95 M HCl yields final molarity:", "hi": "[JEE Main] 363 mL, 0.56 M HCl को 125 mL, 1.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.55 M", "hi": "0.55 M"}, {"en": "1.255 M", "hi": "1.255 M"}, {"en": "1.166 M", "hi": "1.166 M"}, {"en": "0.916 M", "hi": "0.916 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}, {"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.94 and pK_a2 = 11.84. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.94 व pK_a2 = 11.84 है। विलयन का pH होगा:"}, "options": [{"en": "7.89", "hi": "7.89"}, {"en": "6.69", "hi": "6.69"}, {"en": "3.94", "hi": "3.94"}, {"en": "11.84", "hi": "11.84"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 438 K to 546 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 438 K से 546 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.292", "hi": "4.292"}, {"en": "6.931", "hi": "6.931"}, {"en": "8.584", "hi": "8.584"}, {"en": "10.084", "hi": "10.084"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.58 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.58 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.1", "hi": "58.1"}, {"en": "53.6", "hi": "53.6"}, {"en": "26.8", "hi": "26.8"}, {"en": "107.2", "hi": "107.2"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.47", "hi": "1.47"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.74", "hi": "2.74"}, {"en": "1.87", "hi": "1.87"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 248 mL of 1.28 M HCl with 52 mL of 2.2 M HCl yields final molarity:", "hi": "[JEE Main] 248 mL, 1.28 M HCl को 52 mL, 2.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.689 M", "hi": "1.689 M"}, {"en": "1.439 M", "hi": "1.439 M"}, {"en": "0.863 M", "hi": "0.863 M"}, {"en": "1.74 M", "hi": "1.74 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.88 and pK_a2 = 10.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.88 व pK_a2 = 10.4 है। विलयन का pH होगा:"}, "options": [{"en": "3.88", "hi": "3.88"}, {"en": "7.14", "hi": "7.14"}, {"en": "5.94", "hi": "5.94"}, {"en": "10.4", "hi": "10.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 393 K to 693 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 393 K से 693 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.657", "hi": "9.657"}, {"en": "16.262", "hi": "16.262"}, {"en": "14.762", "hi": "14.762"}, {"en": "7.381", "hi": "7.381"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "82.9", "hi": "82.9"}, {"en": "87.4", "hi": "87.4"}, {"en": "165.8", "hi": "165.8"}, {"en": "41.5", "hi": "41.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.38", "hi": "1.38"}, {"en": "0.98", "hi": "0.98"}, {"en": "1.19", "hi": "1.19"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 315 mL of 1.55 M HCl with 173 mL of 1.58 M HCl yields final molarity:", "hi": "[JEE Main] 315 mL, 1.55 M HCl को 173 mL, 1.58 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.565 M", "hi": "1.565 M"}, {"en": "1.811 M", "hi": "1.811 M"}, {"en": "0.937 M", "hi": "0.937 M"}, {"en": "1.561 M", "hi": "1.561 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 4 angular", "hi": "6 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.6 and pK_a2 = 10.17. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.6 व pK_a2 = 10.17 है। विलयन का pH होगा:"}, "options": [{"en": "7.18", "hi": "7.18"}, {"en": "6.6", "hi": "6.6"}, {"en": "10.17", "hi": "10.17"}, {"en": "8.38", "hi": "8.38"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 295 K to 753 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 295 K से 753 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.676", "hi": "1.676"}, {"en": "1.946", "hi": "1.946"}, {"en": "3.352", "hi": "3.352"}, {"en": "4.852", "hi": "4.852"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.3", "hi": "23.3"}, {"en": "37.6", "hi": "37.6"}, {"en": "18.8", "hi": "18.8"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "0.94", "hi": "0.94"}, {"en": "1.34", "hi": "1.34"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 303 mL of 2.03 M HCl with 75 mL of 1.49 M HCl yields final molarity:", "hi": "[JEE Main] 303 mL, 2.03 M HCl को 75 mL, 1.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.173 M", "hi": "2.173 M"}, {"en": "1.76 M", "hi": "1.76 M"}, {"en": "1.154 M", "hi": "1.154 M"}, {"en": "1.923 M", "hi": "1.923 M"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.08 and pK_a2 = 12.31. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.08 व pK_a2 = 12.31 है। विलयन का pH होगा:"}, "options": [{"en": "12.31", "hi": "12.31"}, {"en": "7.7", "hi": "7.7"}, {"en": "3.08", "hi": "3.08"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 328 K to 623 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 328 K से 623 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "0.693", "hi": "0.693"}, {"en": "0.828", "hi": "0.828"}, {"en": "1.655", "hi": "1.655"}, {"en": "3.155", "hi": "3.155"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "92.2", "hi": "92.2"}, {"en": "23.1", "hi": "23.1"}, {"en": "46.1", "hi": "46.1"}, {"en": "50.6", "hi": "50.6"}]}, {"id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q300", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "1.6 (alt 1)", "hi": "1.6 (alt 1)"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.2", "hi": "1.2"}]}], "answerKeys": {"chemistry-aldehydes-ketones-and-carboxylic-acids_Q001": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q002": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.06।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q003": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.741.", "hi": "ΔS/R = 6.741।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.741."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.741।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q004": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.8.", "hi": "log₁₀K = 10.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q005": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.24 = 1.48.", "hi": "i = 1 + (3−1)×0.24 = 1.48।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.48."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q006": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.209 M.", "hi": "M_mix = 2.209 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.209 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.209 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q007": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q008": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.09।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q009": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.205.", "hi": "ΔS/R = 3.205।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.205."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.205।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q010": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.1.", "hi": "log₁₀K = 36.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q011": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.56 = 1.56.", "hi": "i = 1 + (2−1)×0.56 = 1.56।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.56."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.56।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q012": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.135 M.", "hi": "M_mix = 2.135 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.135 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.135 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q013": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q014": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q015": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.088.", "hi": "ΔS/R = 10.088।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.088."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.088।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q016": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.6.", "hi": "log₁₀K = 6.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q017": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.62 = 2.86.", "hi": "i = 1 + (4−1)×0.62 = 2.86।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.86."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.86।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q018": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.858 M.", "hi": "M_mix = 1.858 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.858 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.858 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q019": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q020": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.6.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.6।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.6."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q021": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 9.272.", "hi": "ΔS/R = 9.272।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.272."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.272।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q022": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 37.3.", "hi": "log₁₀K = 37.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 37.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 37.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q023": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.29 = 1.58.", "hi": "i = 1 + (3−1)×0.29 = 1.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q024": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.492 M.", "hi": "M_mix = 1.492 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.492 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.492 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q025": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q026": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.75।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q027": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.878.", "hi": "ΔS/R = 14.878।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.878."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.878।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q028": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.6.", "hi": "log₁₀K = 13.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q029": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q030": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.016 M.", "hi": "M_mix = 1.016 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.016 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.016 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q031": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q032": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.23।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q033": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.311.", "hi": "ΔS/R = 2.311।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.311."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.311।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q034": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.6.", "hi": "log₁₀K = 33.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q035": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.92 = 1.92.", "hi": "i = 1 + (2−1)×0.92 = 1.92।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.92."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q036": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.25 M.", "hi": "M_mix = 1.25 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.25 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.25 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q037": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q038": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.21।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q039": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.592.", "hi": "ΔS/R = 11.592।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.592."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.592।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q040": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 66.6.", "hi": "log₁₀K = 66.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 66.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 66.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q041": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.17 = 1.34.", "hi": "i = 1 + (3−1)×0.17 = 1.34।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.34."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q042": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.456 M.", "hi": "M_mix = 0.456 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.456 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.456 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q043": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q044": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.35.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.35।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.35."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.35।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q045": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.97.", "hi": "ΔS/R = 9.97।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.97."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.97।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q046": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q047": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.65 = 2.3.", "hi": "i = 1 + (3−1)×0.65 = 2.3।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.3."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q048": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.1 M.", "hi": "M_mix = 1.1 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.1 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.1 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q049": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.34।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q050": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 8.876.", "hi": "ΔS/R = 8.876।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.876."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.876।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q051": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.3.", "hi": "log₁₀K = 25.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q052": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.23 = 1.69.", "hi": "i = 1 + (4−1)×0.23 = 1.69।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.69."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.69।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q053": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.048 M.", "hi": "M_mix = 1.048 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.048 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.048 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q054": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q055": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.14।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q056": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.649.", "hi": "ΔS/R = 6.649।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.649."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.649।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q057": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 48.3.", "hi": "log₁₀K = 48.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 48.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 48.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q058": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.25 = 1.5.", "hi": "i = 1 + (3−1)×0.25 = 1.5।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.5."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q059": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.265 M.", "hi": "M_mix = 1.265 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.265 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.265 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q060": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.39।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q061": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.239.", "hi": "ΔS/R = 4.239।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.239."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.239।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q062": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.8.", "hi": "log₁₀K = 27.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q063": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.36 = 1.72.", "hi": "i = 1 + (3−1)×0.36 = 1.72।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.72."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q064": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.731 M.", "hi": "M_mix = 1.731 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.731 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.731 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q065": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q066": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.63.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.63।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.63."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.63।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q067": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.545.", "hi": "ΔS/R = 6.545।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.545."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.545।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q068": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.16 = 1.32.", "hi": "i = 1 + (3−1)×0.16 = 1.32।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.32."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.32।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q069": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.573 M.", "hi": "M_mix = 1.573 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.573 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.573 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q070": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q071": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.22।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q072": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.442.", "hi": "ΔS/R = 7.442।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.442."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.442।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q073": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.2.", "hi": "log₁₀K = 23.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q074": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.68 = 3.04.", "hi": "i = 1 + (4−1)×0.68 = 3.04।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.04."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.04।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q075": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.543 M.", "hi": "M_mix = 1.543 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.543 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.543 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q076": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.23।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q077": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.591.", "hi": "ΔS/R = 10.591।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.591."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.591।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q078": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.6.", "hi": "log₁₀K = 17.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q079": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.26 = 1.78.", "hi": "i = 1 + (4−1)×0.26 = 1.78।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.78."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q080": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.484 M.", "hi": "M_mix = 1.484 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.484 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.484 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q081": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q082": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.5.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.5।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.5."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q083": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.536.", "hi": "ΔS/R = 7.536।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.536."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.536।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q084": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q085": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.73 = 1.73.", "hi": "i = 1 + (2−1)×0.73 = 1.73।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.73."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.73।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q086": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.858 M.", "hi": "M_mix = 0.858 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.858 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.858 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q087": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.69.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.69।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.69."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.69।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q088": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.651.", "hi": "ΔS/R = 3.651।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.651."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.651।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q089": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.7.", "hi": "log₁₀K = 9.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q090": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.59 = 1.59.", "hi": "i = 1 + (2−1)×0.59 = 1.59।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.59."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.59।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q091": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.32 M.", "hi": "M_mix = 1.32 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.32 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.32 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q092": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q093": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.145.", "hi": "ΔS/R = 14.145।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.145."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.145।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q094": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.1.", "hi": "log₁₀K = 25.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q095": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.94 = 2.88.", "hi": "i = 1 + (3−1)×0.94 = 2.88।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.88."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.88।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q096": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.327 M.", "hi": "M_mix = 1.327 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.327 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.327 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q097": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.65।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q098": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.733.", "hi": "ΔS/R = 3.733।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.733."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.733।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q099": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.4.", "hi": "log₁₀K = 54.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q100": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.81 = 3.43.", "hi": "i = 1 + (4−1)×0.81 = 3.43।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.43."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.43।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q101": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.217 M.", "hi": "M_mix = 1.217 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.217 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.217 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q102": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q103": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q104": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 9.971.", "hi": "ΔS/R = 9.971।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.971."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.971।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q105": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 42.0.", "hi": "log₁₀K = 42.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 42.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 42.0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q106": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.31 = 1.62.", "hi": "i = 1 + (3−1)×0.31 = 1.62।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.62."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q107": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.064 M.", "hi": "M_mix = 1.064 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.064 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.064 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q108": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q109": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.36।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q110": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.024.", "hi": "ΔS/R = 6.024।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.024."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.024।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q111": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 21.5.", "hi": "log₁₀K = 21.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 21.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 21.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q112": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.6 = 2.2.", "hi": "i = 1 + (3−1)×0.6 = 2.2।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.2."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q113": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.529 M.", "hi": "M_mix = 1.529 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.529 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.529 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q114": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.67.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.67।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.67."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.67।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q115": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.958.", "hi": "ΔS/R = 10.958।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.958."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.958।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q116": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.1.", "hi": "log₁₀K = 26.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q117": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.39 = 1.78.", "hi": "i = 1 + (3−1)×0.39 = 1.78।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.78."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q118": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.835 M.", "hi": "M_mix = 1.835 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.835 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.835 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q119": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.01।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q120": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.386.", "hi": "ΔS/R = 10.386।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.386."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.386।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q121": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.22 = 1.22.", "hi": "i = 1 + (2−1)×0.22 = 1.22।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.22."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.22।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q122": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.101 M.", "hi": "M_mix = 1.101 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.101 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.101 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q123": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.43।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q124": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.414.", "hi": "ΔS/R = 7.414।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.414."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.414।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q125": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.5.", "hi": "log₁₀K = 9.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q126": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.95 = 3.85.", "hi": "i = 1 + (4−1)×0.95 = 3.85।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.85."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.85।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q127": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.238 M.", "hi": "M_mix = 1.238 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.238 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.238 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q128": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.46।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q129": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 5.663.", "hi": "ΔS/R = 5.663।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.663."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.663।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q130": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.4.", "hi": "log₁₀K = 23.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q131": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.2 = 1.2.", "hi": "i = 1 + (2−1)×0.2 = 1.2।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.2."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q132": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.269 M.", "hi": "M_mix = 1.269 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.269 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.269 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q133": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.82.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.82।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.82."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.82।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q134": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.104.", "hi": "ΔS/R = 13.104।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.104."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.104।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q135": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 32.9.", "hi": "log₁₀K = 32.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 32.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 32.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q136": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.93 = 3.79.", "hi": "i = 1 + (4−1)×0.93 = 3.79।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.79."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.79।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q137": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.6 M.", "hi": "M_mix = 0.6 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.6 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.6 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q138": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q139": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q140": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 7.619.", "hi": "ΔS/R = 7.619।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.619."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.619।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q141": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.3.", "hi": "log₁₀K = 16.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q142": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.86 = 1.86.", "hi": "i = 1 + (2−1)×0.86 = 1.86।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.86."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.86।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q143": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.932 M.", "hi": "M_mix = 1.932 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.932 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.932 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q144": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q145": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 12.96.", "hi": "ΔS/R = 12.96।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.96."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.96।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q146": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.8.", "hi": "log₁₀K = 17.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q147": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.16 = 1.16.", "hi": "i = 1 + (2−1)×0.16 = 1.16।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.16."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.16।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q148": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.572 M.", "hi": "M_mix = 1.572 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.572 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.572 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q149": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.94.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.94।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.94."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.94।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q150": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 4.953.", "hi": "ΔS/R = 4.953।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.953."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.953।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q151": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.5.", "hi": "log₁₀K = 50.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q152": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.73 = 2.46.", "hi": "i = 1 + (3−1)×0.73 = 2.46।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.46."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.46।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q153": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.002 M.", "hi": "M_mix = 1.002 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.002 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.002 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q154": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q155": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.53।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q156": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.533.", "hi": "ΔS/R = 2.533।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.533."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.533।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q157": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.3.", "hi": "log₁₀K = 55.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q158": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.33 = 1.99.", "hi": "i = 1 + (4−1)×0.33 = 1.99।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.99."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.99।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q159": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.571 M.", "hi": "M_mix = 1.571 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.571 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.571 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q160": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.38।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q161": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 3.956.", "hi": "ΔS/R = 3.956।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.956."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.956।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q162": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.4.", "hi": "log₁₀K = 26.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q163": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.89 = 1.89.", "hi": "i = 1 + (2−1)×0.89 = 1.89।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.89."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.89।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q164": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.178 M.", "hi": "M_mix = 1.178 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.178 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.178 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q165": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q166": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.84।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q167": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.008.", "hi": "ΔS/R = 2.008।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.008."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.008।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q168": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.9.", "hi": "log₁₀K = 6.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q169": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.66 = 2.98.", "hi": "i = 1 + (4−1)×0.66 = 2.98।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.98."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.98।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q170": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.921 M.", "hi": "M_mix = 0.921 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.921 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.921 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q171": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.94.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.94।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.94."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.94।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q172": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.02.", "hi": "ΔS/R = 8.02।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.02."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.02।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q173": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.7.", "hi": "log₁₀K = 29.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q174": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.89 = 3.67.", "hi": "i = 1 + (4−1)×0.89 = 3.67।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.67."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.67।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q175": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.377 M.", "hi": "M_mix = 0.377 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.377 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.377 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q176": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.6.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.6।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.6."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q177": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 13.584.", "hi": "ΔS/R = 13.584।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.584."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.584।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q178": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.5.", "hi": "log₁₀K = 60.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q179": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.22 = 1.66.", "hi": "i = 1 + (4−1)×0.22 = 1.66।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.66."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q180": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.081 M.", "hi": "M_mix = 1.081 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.081 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.081 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q181": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q182": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.09।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q183": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 1.774.", "hi": "ΔS/R = 1.774।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.774."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.774।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q184": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.0.", "hi": "log₁₀K = 9.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q185": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q186": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.482 M.", "hi": "M_mix = 1.482 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.482 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.482 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q187": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q188": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.34।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q189": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 8.121.", "hi": "ΔS/R = 8.121।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.121."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.121।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q190": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.4.", "hi": "log₁₀K = 23.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q191": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.82 = 3.46.", "hi": "i = 1 + (4−1)×0.82 = 3.46।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.46."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.46।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q192": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.497 M.", "hi": "M_mix = 0.497 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.497 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.497 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q193": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.5.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.5।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.5."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q194": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 5.187.", "hi": "ΔS/R = 5.187।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.187."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.187।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q195": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.0.", "hi": "log₁₀K = 18.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q196": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.097 M.", "hi": "M_mix = 2.097 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.097 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.097 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q197": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q198": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.79।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q199": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 10.693.", "hi": "ΔS/R = 10.693।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.693."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.693।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q200": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.7.", "hi": "log₁₀K = 59.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q201": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.38 = 2.14.", "hi": "i = 1 + (4−1)×0.38 = 2.14।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.14."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.14।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q202": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.789 M.", "hi": "M_mix = 1.789 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.789 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.789 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q203": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q204": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 20.359.", "hi": "ΔS/R = 20.359।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.359."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.359।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q205": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.5.", "hi": "log₁₀K = 59.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q206": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.9 = 3.7.", "hi": "i = 1 + (4−1)×0.9 = 3.7।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.7."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q207": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.405 M.", "hi": "M_mix = 1.405 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.405 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.405 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q208": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.41।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q209": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.711.", "hi": "ΔS/R = 7.711।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.711."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.711।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q210": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.9.", "hi": "log₁₀K = 5.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q211": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.17 = 1.17.", "hi": "i = 1 + (2−1)×0.17 = 1.17।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.17."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.17।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q212": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.258 M.", "hi": "M_mix = 1.258 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.258 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.258 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q213": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.87।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q214": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.131.", "hi": "ΔS/R = 9.131।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.131."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.131।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q215": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.5.", "hi": "log₁₀K = 11.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q216": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.61 = 1.61.", "hi": "i = 1 + (2−1)×0.61 = 1.61।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.61."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.61।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q217": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.588 M.", "hi": "M_mix = 1.588 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.588 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.588 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q218": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.16।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q219": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.962.", "hi": "ΔS/R = 15.962।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.962."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.962।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q220": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.74 = 3.22.", "hi": "i = 1 + (4−1)×0.74 = 3.22।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.22."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.22।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q221": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.675 M.", "hi": "M_mix = 0.675 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.675 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.675 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q222": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.63.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.63।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.63."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.63।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q223": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.339.", "hi": "ΔS/R = 13.339।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.339."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.339।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q224": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.5.", "hi": "log₁₀K = 19.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q225": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q226": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.816 M.", "hi": "M_mix = 1.816 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.816 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.816 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q227": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q228": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.08.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.08।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.08."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.08।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q229": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.949.", "hi": "ΔS/R = 10.949।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.949."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.949।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q230": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.6.", "hi": "log₁₀K = 56.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q231": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.37 = 1.74.", "hi": "i = 1 + (3−1)×0.37 = 1.74।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.74."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.74।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q232": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.4 M.", "hi": "M_mix = 1.4 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.4 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.4 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q233": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.17.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.17।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.17."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.17।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q234": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.22.", "hi": "ΔS/R = 6.22।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.22."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.22।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q235": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.5.", "hi": "log₁₀K = 9.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.5।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q236": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.6 = 1.6.", "hi": "i = 1 + (2−1)×0.6 = 1.6।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.6."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q237": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.682 M.", "hi": "M_mix = 1.682 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.682 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.682 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q238": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.84।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q239": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.031.", "hi": "ΔS/R = 17.031।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.031."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.031।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q240": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.9.", "hi": "log₁₀K = 54.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q241": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.638 M.", "hi": "M_mix = 1.638 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.638 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.638 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q242": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.45.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.45।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.45."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.45।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q243": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.809.", "hi": "ΔS/R = 5.809।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.809."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.809।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q244": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.9.", "hi": "log₁₀K = 51.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q245": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.35 = 1.7.", "hi": "i = 1 + (3−1)×0.35 = 1.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q246": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.303 M.", "hi": "M_mix = 2.303 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.303 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.303 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q247": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.38।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q248": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 12.773.", "hi": "ΔS/R = 12.773।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.773."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.773।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q249": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 69.7.", "hi": "log₁₀K = 69.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 69.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 69.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q250": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.21 = 1.42.", "hi": "i = 1 + (3−1)×0.21 = 1.42।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.42."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.42।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q251": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.008 M.", "hi": "M_mix = 1.008 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.008 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.008 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q252": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q253": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 3.452.", "hi": "ΔS/R = 3.452।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.452."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.452।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q254": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.4.", "hi": "log₁₀K = 52.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q255": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.55 = 2.1.", "hi": "i = 1 + (3−1)×0.55 = 2.1।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.1."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q256": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.659 M.", "hi": "M_mix = 1.659 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.659 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.659 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q257": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.97।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q258": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.352.", "hi": "ΔS/R = 10.352।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.352."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.352।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q259": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.2.", "hi": "log₁₀K = 51.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q260": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.48 = 2.44.", "hi": "i = 1 + (4−1)×0.48 = 2.44।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.44."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q261": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.759 M.", "hi": "M_mix = 0.759 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.759 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.759 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q262": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q263": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.88.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.88।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.88."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.88।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q264": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.877.", "hi": "ΔS/R = 2.877।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.877."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.877।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q265": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.9.", "hi": "log₁₀K = 55.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q266": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.17 = 1.51.", "hi": "i = 1 + (4−1)×0.17 = 1.51।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.51."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.51।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q267": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.073 M.", "hi": "M_mix = 1.073 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.073 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.073 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q268": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q269": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.76.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.76।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.76."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.76।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q270": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.395.", "hi": "ΔS/R = 6.395।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.395."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.395।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q271": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 8.6.", "hi": "log₁₀K = 8.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 8.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 8.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q272": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.4 = 2.2.", "hi": "i = 1 + (4−1)×0.4 = 2.2।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.2."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q273": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.325 M.", "hi": "M_mix = 1.325 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.325 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.325 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q274": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.93।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q275": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.742.", "hi": "ΔS/R = 2.742।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.742."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.742।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q276": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 93.6.", "hi": "log₁₀K = 93.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 93.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 93.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q277": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.48 = 1.48.", "hi": "i = 1 + (2−1)×0.48 = 1.48।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.48."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q278": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.916 M.", "hi": "M_mix = 0.916 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.916 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.916 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q279": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q280": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.89।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q281": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.584.", "hi": "ΔS/R = 8.584।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.584."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.584।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q282": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.6.", "hi": "log₁₀K = 53.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.6।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q283": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.87 = 1.87.", "hi": "i = 1 + (2−1)×0.87 = 1.87।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.87."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.87।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q284": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.439 M.", "hi": "M_mix = 1.439 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.439 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.439 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q285": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q286": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.762.", "hi": "ΔS/R = 14.762।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.762."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.762।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q287": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 82.9.", "hi": "log₁₀K = 82.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 82.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 82.9।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q288": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.19 = 1.38.", "hi": "i = 1 + (3−1)×0.19 = 1.38।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.38."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q289": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.561 M.", "hi": "M_mix = 1.561 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.561 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.561 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q290": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 4.", "hi": "त्रिज्यीय = 1, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q291": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.38।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q292": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.352.", "hi": "ΔS/R = 3.352।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.352."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.352।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q293": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.8.", "hi": "log₁₀K = 18.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.8।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q294": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.34 = 1.34.", "hi": "i = 1 + (2−1)×0.34 = 1.34।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.34."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q295": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.923 M.", "hi": "M_mix = 1.923 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.923 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.923 M।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q296": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q297": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.7.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.7।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.7."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.7।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q298": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 1.655.", "hi": "ΔS/R = 1.655।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.655."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.655।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q299": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.1.", "hi": "log₁₀K = 46.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.1।"]}}, "chemistry-aldehydes-ketones-and-carboxylic-acids_Q300": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.2 = 1.6.", "hi": "i = 1 + (4−1)×0.2 = 1.6।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.6."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.6।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-aldehydes-ketones-and-carboxylic-acids"] = {
+  "questions": [
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the following carbonyl compounds in DECREASING order of reactivity toward nucleophilic addition (e.g., HCN): HCHO, CH₃CHO, CH₃COCH₃, (CH₃)₃CCOCH₃.",
+        "hi": "निम्नलिखित कार्बोनिल यौगिकों को नाभिकरागी योग (जैसे HCN) के प्रति अभिक्रियाशीलता के घटते क्रम में व्यवस्थित कीजिए: HCHO, CH₃CHO, CH₃COCH₃, (CH₃)₃CCOCH₃।"
+      },
+      "options": [
+        {
+          "en": "HCHO > CH₃CHO > CH₃COCH₃ > (CH₃)₃CCOCH₃",
+          "hi": "HCHO > CH₃CHO > CH₃COCH₃ > (CH₃)₃CCOCH₃"
+        },
+        {
+          "en": "HCHO > CH₃COCH₃ > CH₃CHO > (CH₃)₃CCOCH₃",
+          "hi": "HCHO > CH₃COCH₃ > CH₃CHO > (CH₃)₃CCOCH₃"
+        },
+        {
+          "en": "CH₃CHO > HCHO > CH₃COCH₃ > (CH₃)₃CCOCH₃",
+          "hi": "CH₃CHO > HCHO > CH₃COCH₃ > (CH₃)₃CCOCH₃"
+        },
+        {
+          "en": "(CH₃)₃CCOCH₃ > CH₃COCH₃ > CH₃CHO > HCHO",
+          "hi": "(CH₃)₃CCOCH₃ > CH₃COCH₃ > CH₃CHO > HCHO"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which chemical test behavior is characteristic of Benzaldehyde (C₆H₅CHO)?",
+        "hi": "Benzaldehyde (C₆H₅CHO) के लिए कौन-सा रासायनिक परीक्षण व्यवहार विशिष्ट है?"
+      },
+      "options": [
+        {
+          "en": "Positive Tollens' test, negative Fehling's test",
+          "hi": "धनात्मक टॉलेन परीक्षण, ऋणात्मक फेहलिंग परीक्षण"
+        },
+        {
+          "en": "Positive Iodoform test only",
+          "hi": "केवल धनात्मक आयोडोफ़ॉर्म परीक्षण"
+        },
+        {
+          "en": "Negative in both Tollens' and Fehling's",
+          "hi": "टॉलेन और फेहलिंग दोनों में ऋणात्मक"
+        },
+        {
+          "en": "Positive in both Tollens' and Fehling's",
+          "hi": "टॉलेन और फेहलिंग दोनों में धनात्मक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q003",
+      "difficulty": "Easy",
+      "topic": "Nucleophilic Addition",
+      "subtopic": "Aldehyde vs Ketone Reactivity",
+      "question": {
+        "en": "Why are aldehydes generally more reactive than ketones toward nucleophilic addition reactions?",
+        "hi": "नाभिकस्नेही योगज अभिक्रियाओं के प्रति ऐल्डिहाइड सामान्यतः कीटोनों की तुलना में अधिक क्रियाशील क्यों होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Lower steric hindrance and greater electrophilic positive character on the carbonyl carbon",
+          "hi": "कार्बोनिल कार्बन पर कम त्रिविम बाधा और अधिक इलेक्ट्रॉनस्नेही धनावेश"
+        },
+        {
+          "en": "Aldehydes have two +I alkyl groups stabilizing the carbonyl",
+          "hi": "ऐल्डिहाइड में दो +I ऐल्किल समूह कार्बोनिल को स्थायी करते हैं"
+        },
+        {
+          "en": "Ketones lack a polarized C=O double bond",
+          "hi": "कीटोन में ध्रुवित C=O द्वि-बंध नहीं होता"
+        },
+        {
+          "en": "Aldehydes form stronger hydrogen bonds with nucleophiles",
+          "hi": "ऐल्डिहाइड नाभिकस्नेही से प्रबल हाइड्रोजन बंध बनाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which chemical test behavior is characteristic of Pentan-2-one (CH₃COCH₂CH₂CH₃)?",
+        "hi": "Pentan-2-one (CH₃COCH₂CH₂CH₃) के लिए कौन-सा रासायनिक परीक्षण व्यवहार विशिष्ट है?"
+      },
+      "options": [
+        {
+          "en": "Positive in both Tollens' and Iodoform",
+          "hi": "टॉलेन और आयोडोफ़ॉर्म दोनों में धनात्मक"
+        },
+        {
+          "en": "Positive Fehling's test",
+          "hi": "धनात्मक फेहलिंग परीक्षण"
+        },
+        {
+          "en": "Positive Iodoform test, negative Tollens' test",
+          "hi": "धनात्मक आयोडोफॉर्म परीक्षण, ऋणात्मक टॉलेन परीक्षण"
+        },
+        {
+          "en": "Positive Tollens' test, negative Iodoform test",
+          "hi": "धनात्मक टॉलेन परीक्षण, ऋणात्मक आयोडोफॉर्म परीक्षण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q005",
+      "difficulty": "Easy",
+      "topic": "Distinction Tests",
+      "subtopic": "Tollens vs Fehling on Benzaldehyde",
+      "question": {
+        "en": "Which statement accurately describes the response of benzaldehyde (C₆H₅CHO) toward Tollens' reagent and Fehling's solution?",
+        "hi": "टॉलेन अभिकर्मक और फेहलिंग विलयन के प्रति बेंजैल्डिहाइड (C₆H₅CHO) के व्यवहार का सही वर्णन कौन सा है?"
+      },
+      "options": [
+        {
+          "en": "Reduces both Tollens' and Fehling's reagents readily",
+          "hi": "टॉलेन और फेहलिंग दोनों को अपचयित करता है"
+        },
+        {
+          "en": "Fails both Tollens' and Fehling's tests",
+          "hi": "टॉलेन और फेहलिंग दोनों में असफल रहता है"
+        },
+        {
+          "en": "Gives a silver mirror with Tollens' reagent, but does NOT reduce Fehling's solution",
+          "hi": "टॉलेन अभिकर्मक के साथ रजत दर्पण देता है, परंतु फेहलिंग विलयन को अपचयित नहीं करता"
+        },
+        {
+          "en": "Reduces Fehling's solution only",
+          "hi": "केवल फेहलिंग विलयन को अपचयित करता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which chemical test behavior is characteristic of Formic acid (HCOOH)?",
+        "hi": "Formic acid (HCOOH) के लिए कौन-सा रासायनिक परीक्षण व्यवहार विशिष्ट है?"
+      },
+      "options": [
+        {
+          "en": "Positive Tollens' test (reduces ammoniacal AgNO₃)",
+          "hi": "धनात्मक टॉलेन परीक्षण (अमोनियामय AgNO₃ को अपचयित करता है)"
+        },
+        {
+          "en": "Negative Tollens' test",
+          "hi": "ऋणात्मक टॉलेन परीक्षण"
+        },
+        {
+          "en": "Positive 2,4-DNP test",
+          "hi": "धनात्मक 2,4-DNP परीक्षण"
+        },
+        {
+          "en": "Positive Iodoform test",
+          "hi": "धनात्मक आयोडोफॉर्म परीक्षण"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q007",
+      "difficulty": "Medium",
+      "topic": "Condensation",
+      "subtopic": "Cannizzaro Reaction Criterion",
+      "question": {
+        "en": "Which structural feature is mandatory for an aldehyde to undergo the Cannizzaro disproportionation in concentrated alkali?",
+        "hi": "सांद्र क्षार में कैनिज़ारो असमानुपातन अभिक्रिया देने के लिए ऐल्डिहाइड में कौन सी संरचनात्मक शर्त अनिवार्य है?"
+      },
+      "options": [
+        {
+          "en": "Presence of at least two α-hydrogen atoms",
+          "hi": "कम से कम दो α-हाइड्रोजन परमाणुओं की उपस्थिति"
+        },
+        {
+          "en": "A conjugated C=C double bond",
+          "hi": "एक संयुग्मित C=C द्वि-बंध"
+        },
+        {
+          "en": "Absence of any α-hydrogen atom",
+          "hi": "किसी भी α-हाइड्रोजन परमाणु की अनुपस्थिति"
+        },
+        {
+          "en": "An aromatic ring attached directly to –COOH",
+          "hi": "–COOH से सीधे जुड़ा ऐरोमैटिक वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q008",
+      "difficulty": "Medium",
+      "topic": "Haloform Reaction",
+      "subtopic": "Iodoform Positive Functional Group",
+      "question": {
+        "en": "Which structural motif gives a yellow precipitate of CHI₃ upon warming with I₂ and aqueous NaOH?",
+        "hi": "I₂ और जलीय NaOH के साथ गर्म करने पर कौन सी संरचनात्मक इकाई CHI₃ का पीला अवक्षेप देती है?"
+      },
+      "options": [
+        {
+          "en": "CH₃–C(=O)– or CH₃–CH(OH)– group",
+          "hi": "CH₃–C(=O)– या CH₃–CH(OH)– समूह"
+        },
+        {
+          "en": "CH₃–CH₂–C(=O)– without methyl ketone",
+          "hi": "मेथिल कीटोन के बिना CH₃–CH₂–C(=O)–"
+        },
+        {
+          "en": "Any primary alcohol regardless of chain",
+          "hi": "कोई भी प्राथमिक ऐल्कोहॉल"
+        },
+        {
+          "en": "Carboxylic acids R–COOH",
+          "hi": "कार्बोक्सिलिक अम्ल R–COOH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q009",
+      "difficulty": "Hard",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Ortho-Effect in Benzoic Acid",
+      "question": {
+        "en": "Why is o-toluic acid (o-methylbenzoic acid, pK_a ≈ 3.91) stronger than benzoic acid (pK_a ≈ 4.20) despite –CH₃ being electron-donating?",
+        "hi": "–CH₃ के इलेक्ट्रॉन-दाता होने के बावजूद o-टॉलूइक अम्ल (pK_a ≈ 3.91) बेंजोइक अम्ल (pK_a ≈ 4.20) से प्रबल अम्ल क्यों होता है?"
+      },
+      "options": [
+        {
+          "en": "o-Methyl group exerts a strong −M resonance effect",
+          "hi": "o-मेथिल समूह प्रबल −M अनुनाद प्रभाव डालता है"
+        },
+        {
+          "en": "Intramolecular hydrogen bonding in o-toluic acid",
+          "hi": "o-टॉलूइक अम्ल में अंतराअणुक हाइड्रोजन बंध होता है"
+        },
+        {
+          "en": "Steric inhibition of resonance twists –COOH out of the ring plane, destabilizing the unionized acid",
+          "hi": "अनुनाद का त्रिविम अवरोध –COOH को वलय तल से घुमा देता है, जिससे अनायनित अम्ल अस्थायी हो जाता है"
+        },
+        {
+          "en": "The meta-position becomes positively charged",
+          "hi": "मेटा स्थिति धनावेशित हो जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q010",
+      "difficulty": "Pro Max",
+      "topic": "Reductions",
+      "subtopic": "Clemmensen vs Wolff-Kishner",
+      "question": {
+        "en": "For reducing a carbonyl group (>C=O → >CH₂) in a molecule containing an acid-sensitive –OH or acetal group, which reduction is preferred?",
+        "hi": "अम्ल-संवेदनशील –OH या ऐसीटैल समूह वाले अणु में कार्बोनिल (>C=O → >CH₂) के अपचयन के लिए कौन सी विधि उपयुक्त है?"
+      },
+      "options": [
+        {
+          "en": "Clemmensen reduction (Zn–Hg / conc. HCl)",
+          "hi": "क्लीमेन्सन अपचयन (Zn–Hg / सांद्र HCl)"
+        },
+        {
+          "en": "Catalytic hydrogenation with Pd/C at 100 atm",
+          "hi": "100 atm पर Pd/C उत्प्रेरकीय हाइड्रोजनीकरण"
+        },
+        {
+          "en": "Wolff–Kishner reduction (NH₂NH₂ / KOH, ethylene glycol)",
+          "hi": "वोल्फ–किश्नर अपचयन (NH₂NH₂ / KOH, एथिलीन ग्लाइकॉल)"
+        },
+        {
+          "en": "Acidified K₂Cr₂O₇",
+          "hi": "अम्लीय K₂Cr₂O₇"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q011",
+      "difficulty": "Easy",
+      "topic": "Aldehyde Synthesis",
+      "subtopic": "Rosenmund Reduction",
+      "question": {
+        "en": "In Rosenmund reduction, benzoyl chloride (C₆H₅COCl) is converted to benzaldehyde using H₂ over which catalyst?",
+        "hi": "रोज़ेनमुंड अपचयन में बेंज़ॉयल क्लोराइड (C₆H₅COCl) को H₂ द्वारा बेंजैल्डिहाइड में बदलने हेतु किस उत्प्रेरक का उपयोग होता है?"
+      },
+      "options": [
+        {
+          "en": "LiAlH₄ in dry ether",
+          "hi": "शुष्क ईथर में LiAlH₄"
+        },
+        {
+          "en": "Zn–Hg / conc. HCl",
+          "hi": "Zn–Hg / सांद्र HCl"
+        },
+        {
+          "en": "Pd / BaSO₄ partially poisoned with sulfur or quinoline",
+          "hi": "सल्फर या क्विनोलिन से आंशिक विषित Pd / BaSO₄"
+        },
+        {
+          "en": "Raney Ni at 500 K",
+          "hi": "500 K पर रेनी Ni"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q012",
+      "difficulty": "Medium",
+      "topic": "Aldehyde Synthesis",
+      "subtopic": "Stephen Reduction",
+      "question": {
+        "en": "Nitriles (R–C≡N) are selectively reduced to aldehydes via imine hydrochloride hydrolysis using which reagent?",
+        "hi": "नाइट्राइल (R–C≡N) को इमीन हाइड्रोक्लोराइड के जल-अपघटन द्वारा ऐल्डिहाइड में अपचयित करने हेतु किस अभिकर्मक का उपयोग किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "NaBH₄ in methanol",
+          "hi": "मेथेनॉल में NaBH₄"
+        },
+        {
+          "en": "KMnO₄ / KOH",
+          "hi": "KMnO₄ / KOH"
+        },
+        {
+          "en": "PCl₅ in pyridine",
+          "hi": "पिरीडीन में PCl₅"
+        },
+        {
+          "en": "SnCl₂ / HCl followed by H₃O⁺",
+          "hi": "SnCl₂ / HCl तत्पश्चात H₃O⁺"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q013",
+      "difficulty": "Medium",
+      "topic": "Aromatic Aldehydes",
+      "subtopic": "Etard Reaction",
+      "question": {
+        "en": "Toluene is oxidized selectively to benzaldehyde without over-oxidation to benzoic acid using chromyl chloride (CrO₂Cl₂) in CS₂. What is this reaction called?",
+        "hi": "CS₂ में क्रोमिल क्लोराइड (CrO₂Cl₂) द्वारा टॉलूईन का बेंजैल्डिहाइड में चयनात्मक ऑक्सीकरण क्या कहलाता है?"
+      },
+      "options": [
+        {
+          "en": "Gattermann–Koch reaction",
+          "hi": "गाटरमान–कॉख अभिक्रिया"
+        },
+        {
+          "en": "Perkin condensation",
+          "hi": "पर्किन संघनन"
+        },
+        {
+          "en": "Etard reaction",
+          "hi": "ईटार्ड अभिक्रिया"
+        },
+        {
+          "en": "HVZ reaction",
+          "hi": "HVZ अभिक्रिया"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q014",
+      "difficulty": "Medium",
+      "topic": "Aromatic Aldehydes",
+      "subtopic": "Gattermann-Koch Synthesis",
+      "question": {
+        "en": "Benzene is converted directly into benzaldehyde using CO + HCl in the presence of anhydrous AlCl₃/CuCl. Name this synthesis.",
+        "hi": "निर्जल AlCl₃/CuCl की उपस्थिति में CO + HCl द्वारा बेंजीन को सीधे बेंजैल्डिहाइड में बदलने की अभिक्रिया का नाम क्या है?"
+      },
+      "options": [
+        {
+          "en": "Kolbe–Schmitt reaction",
+          "hi": "कोल्बे–श्मिट अभिक्रिया"
+        },
+        {
+          "en": "Reimer–Tiemann reaction",
+          "hi": "राइमर–टीमान अभिक्रिया"
+        },
+        {
+          "en": "Gattermann–Koch reaction",
+          "hi": "गाटरमान–कॉख अभिक्रिया"
+        },
+        {
+          "en": "Cannizzaro reaction",
+          "hi": "कैनिज़ारो अभिक्रिया"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q015",
+      "difficulty": "Hard",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Inductive Acidity Ranking",
+      "question": {
+        "en": "Arrange FCH₂COOH, ClCH₂COOH, BrCH₂COOH, and CH₃COOH in decreasing order of acid strength in water.",
+        "hi": "जल में अम्ल प्रबलता के घटते क्रम में FCH₂COOH, ClCH₂COOH, BrCH₂COOH और CH₃COOH को व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "CH₃COOH > BrCH₂COOH > ClCH₂COOH > FCH₂COOH",
+          "hi": "CH₃COOH > BrCH₂COOH > ClCH₂COOH > FCH₂COOH"
+        },
+        {
+          "en": "ClCH₂COOH > FCH₂COOH > BrCH₂COOH > CH₃COOH",
+          "hi": "ClCH₂COOH > FCH₂COOH > BrCH₂COOH > CH₃COOH"
+        },
+        {
+          "en": "BrCH₂COOH > ClCH₂COOH > FCH₂COOH > CH₃COOH",
+          "hi": "BrCH₂COOH > ClCH₂COOH > FCH₂COOH > CH₃COOH"
+        },
+        {
+          "en": "FCH₂COOH > ClCH₂COOH > BrCH₂COOH > CH₃COOH",
+          "hi": "FCH₂COOH > ClCH₂COOH > BrCH₂COOH > CH₃COOH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q016",
+      "difficulty": "Hard",
+      "topic": "Carbonyl Hydrates",
+      "subtopic": "Chloral Hydrate Stability",
+      "question": {
+        "en": "Why does chloral (CCl₃CHO) form an unusually stable crystalline hydrate CCl₃CH(OH)₂ unlike acetaldehyde?",
+        "hi": "ऐसीटैल्डिहाइड के विपरीत क्लोरल (CCl₃CHO) एक असामान्य रूप से स्थायी क्रिस्टलीय हाइड्रेट CCl₃CH(OH)₂ क्यों बनाता है?"
+      },
+      "options": [
+        {
+          "en": "CCl₃ groups donate electrons by +M resonance",
+          "hi": "CCl₃ समूह +M अनुनाद से इलेक्ट्रॉन देते हैं"
+        },
+        {
+          "en": "Chloral is an aromatic aldehyde",
+          "hi": "क्लोरल एक ऐरोमैटिक ऐल्डिहाइड है"
+        },
+        {
+          "en": "Gem-diols are always more stable than aldehydes",
+          "hi": "जेम-डाइऑल सदैव ऐल्डिहाइड से अधिक स्थायी होते हैं"
+        },
+        {
+          "en": "Strong −I effect of CCl₃ destabilizes the carbonyl and intramolecular H-bonding stabilizes the gem-diol",
+          "hi": "CCl₃ का प्रबल −I प्रभाव कार्बोनिल को अस्थायी करता है तथा अंतराअणुक H-आबंध जेम-डाइऑल को स्थायी बनाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q017",
+      "difficulty": "Pro Max",
+      "topic": "Beta-Keto Acids",
+      "subtopic": "Thermal Decarboxylation",
+      "question": {
+        "en": "Why do β-keto acids (R–CO–CH₂–COOH) lose CO₂ readily upon gentle warming whereas simple alkanoic acids resist decarboxylation?",
+        "hi": "सामान्य ऐल्केनोइक अम्लों के विपरीत β-कीटो अम्ल हल्का गर्म करने पर सुगमता से CO₂ क्यों मुक्त करते हैं?"
+      },
+      "options": [
+        {
+          "en": "They form an unstable acylium carbocation",
+          "hi": "वे अस्थायी ऐसिलियम कार्बोधनायन बनाते हैं"
+        },
+        {
+          "en": "β-Keto acids are stronger bases than amines",
+          "hi": "β-कीटो अम्ल ऐमीनों से प्रबल क्षार होते हैं"
+        },
+        {
+          "en": "They undergo radical homolysis of C–C bonds",
+          "hi": "उनमें C–C बंध का समअपघटन होता है"
+        },
+        {
+          "en": "They pass through a cyclic 6-membered transition state yielding an enol that tautomerizes to a ketone",
+          "hi": "वे 6-सदस्यीय चक्रीय संक्रमण अवस्था से गुजरते हैं जिससे बना इनॉल कीटोन में चलावयवित हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q018",
+      "difficulty": "Medium",
+      "topic": "Carbonyl Derivatives",
+      "subtopic": "2,4-DNP Test",
+      "question": {
+        "en": "Which reagent is known as Brady's reagent and produces orange-red crystalline precipitates with both aldehydes and ketones?",
+        "hi": "ब्रेडी अभिकर्मक (Brady's reagent) किसे कहते हैं जो ऐल्डिहाइड और कीटोन दोनों के साथ नारंगी-लाल क्रिस्टलीय अवक्षेप देता है?"
+      },
+      "options": [
+        {
+          "en": "2,4-Dinitrophenylhydrazine (2,4-DNP)",
+          "hi": "2,4-डाइनाइट्रोफेनिलहाइड्राज़ीन (2,4-DNP)"
+        },
+        {
+          "en": "Schiff's base reagent",
+          "hi": "शिफ अभिकर्मक"
+        },
+        {
+          "en": "Sodium bisulfite",
+          "hi": "सोडियम बाइसल्फाइट"
+        },
+        {
+          "en": "Ammoniacal cuprous chloride",
+          "hi": "अमोनियामय क्यूप्रस क्लोराइड"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q019",
+      "difficulty": "Easy",
+      "topic": "Formic Acid",
+      "subtopic": "Reducing Nature of HCOOH",
+      "question": {
+        "en": "Unlike acetic acid, why does formic acid (HCOOH) reduce Tollens' reagent and decolorize warm acidified KMnO₄?",
+        "hi": "ऐसीटिक अम्ल के विपरीत फॉर्मिक अम्ल (HCOOH) टॉलेन अभिकर्मक को अपचयित और अम्लीय KMnO₄ को रंगहीन क्यों करता है?"
+      },
+      "options": [
+        {
+          "en": "Formic acid contains an aldehyde-like –CHO structural fragment attached to –OH",
+          "hi": "फॉर्मिक अम्ल में –OH से जुड़ा ऐल्डिहाइड जैसा –CHO संरचनात्मक भाग उपस्थित होता है"
+        },
+        {
+          "en": "Formic acid has a higher molecular weight",
+          "hi": "फॉर्मिक अम्ल का अणुभार अधिक होता है"
+        },
+        {
+          "en": "Formic acid has three α-hydrogens",
+          "hi": "फॉर्मिक अम्ल में तीन α-हाइड्रोजन होते हैं"
+        },
+        {
+          "en": "Acetic acid is a stronger reducing agent",
+          "hi": "ऐसीटिक अम्ल अधिक प्रबल अपचायक है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q020",
+      "difficulty": "Hard",
+      "topic": "Ketones",
+      "subtopic": "Baeyer-Villiger Migratory Aptitude",
+      "question": {
+        "en": "In the Baeyer–Villiger oxidation of an unsymmetrical ketone using a peracid, which alkyl group migrates most readily?",
+        "hi": "पर-अम्ल द्वारा असममित कीटोन के बेयर–विलिगर ऑक्सीकरण में कौन सा ऐल्किल समूह सर्वाधिक सुगमता से अभिगमन (migrate) करता है?"
+      },
+      "options": [
+        {
+          "en": "Methyl > 1° > 2° > 3°",
+          "hi": "मेथिल > 1° > 2° > 3°"
+        },
+        {
+          "en": "1° > 2° > 3° > Methyl",
+          "hi": "1° > 2° > 3° > मेथिल"
+        },
+        {
+          "en": "Tertiary (3°) > Secondary (2°) > Primary (1°) > Methyl",
+          "hi": "तृतीयक (3°) > द्वितीयक (2°) > प्राथमिक (1°) > मेथिल"
+        },
+        {
+          "en": "Only methyl groups migrate",
+          "hi": "केवल मेथिल समूह अभिगमन करते हैं"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q021",
+      "difficulty": "Medium",
+      "topic": "Acidity Comparison",
+      "subtopic": "Phenol vs Carboxylic Acid",
+      "question": {
+        "en": "Which chemical test cleanly distinguishes benzoic acid from phenol in the laboratory?",
+        "hi": "प्रयोगशाला में बेंजोइक अम्ल को फीनॉल से अलग पहचानने के लिए कौन सा रासायनिक परीक्षण उपयुक्त है?"
+      },
+      "options": [
+        {
+          "en": "Aqueous NaHCO₃ test (benzoic acid evolves CO₂ briskly; phenol does not)",
+          "hi": "जलीय NaHCO₃ परीक्षण (बेंजोइक अम्ल तीव्र CO₂ बुदबुदाहट देता है; फीनॉल नहीं)"
+        },
+        {
+          "en": "Litmus paper test only",
+          "hi": "केवल लिटमस पत्र परीक्षण"
+        },
+        {
+          "en": "Reaction with metallic sodium",
+          "hi": "सोडियम धातु से अभिक्रिया"
+        },
+        {
+          "en": "Reaction with concentrated NaOH",
+          "hi": "सांद्र NaOH से अभिक्रिया"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q022",
+      "difficulty": "Pro Max",
+      "topic": "Aldol Stereochemistry",
+      "subtopic": "Crossed Aldol Product Count",
+      "question": {
+        "en": "Why is a crossed aldol reaction between two different aldehydes that BOTH contain α-hydrogens synthetically inefficient without a preformed enolate?",
+        "hi": "दो भिन्न ऐल्डिहाइडों (दोनों में α-हाइड्रोजन होने पर) के बीच क्रॉस-ऐल्डोल अभिक्रिया बिना पूर्व-निर्मित इनोलेट के संश्लेषणात्मक रूप से अनुपयोगी क्यों मानी जाती है?"
+      },
+      "options": [
+        {
+          "en": "Neither aldehyde can form an enolate",
+          "hi": "दोनों में से कोई भी इनोलेट नहीं बना सकता"
+        },
+        {
+          "en": "It produces a statistical mixture of four different aldol products (two self + two crossed)",
+          "hi": "यह चार भिन्न ऐल्डोल उत्पादों (दो स्व + दो क्रॉस) का मिश्रण बनाती है"
+        },
+        {
+          "en": "Only Cannizzaro products form",
+          "hi": "केवल कैनिज़ारो उत्पाद बनते हैं"
+        },
+        {
+          "en": "The reaction stops at 0% conversion",
+          "hi": "अभिक्रिया 0% रूपांतरण पर रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q023",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 4 mol of ethanal in an organic synthesis lab at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 4 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q024",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a qualitative reagent assay yields how many moles of methanol?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 4 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q025",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction in an anhydrous reaction flask, converting 5 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 5 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q026",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) under controlled reflux conditions yields an alkane with how many carbons?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q027",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 150 g/mol within an inert argon atmosphere has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 150 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 g/eq",
+          "hi": "150 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q028",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a preparative chromatography run, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q029",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in a standard volumetric titration deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer at 298 K and 1 bar pressure has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "298 K और 1 बार दाब पर एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q031",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 8 mol of ethanal in a polar aprotic solvent medium at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 8 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q032",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a spectroscopic structure check yields how many moles of methanol?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q033",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) over a freshly activated catalyst yields an alkane with how many carbons?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q034",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 100 g/mol in a sealed borosilicate ampoule has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 100 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "35 g/eq",
+          "hi": "35 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q035",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a mechanism elucidation study, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q036",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in a dilute alcoholic medium deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q037",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer under low-temperature ice-bath cooling has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q038",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 12 mol of ethanal in a quantitative elemental analysis at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 12 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q039",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) for an inorganic periodicity benchmark yields how many moles of methanol?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q040",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a functional group transformation, converting 3 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 3 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q041",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 4 total carbons with soda-lime (NaOH + CaO) in a fractional distillation column yields an alkane with how many carbons?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में कुल 4 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q042",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 200 g/mol within a dry ether suspension has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 200 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "200 g/eq",
+          "hi": "200 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q043",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a stoichiometric oxidation test, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q044",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent during a stereochemical inversion check deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q045",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer for a JEE Advanced organic drill has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q046",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 4 mol of ethanal in a benchtop acid-base extraction at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 4 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q047",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 10 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) under photochemical UV irradiation yields how many moles of methanol?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 10 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q048",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) during a kinetic rate-law verification yields an alkane with how many carbons?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q049",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 150 g/mol inside a thermostated reaction bath has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 150 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 g/eq",
+          "hi": "150 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q050",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a crystalline solid purification, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q051",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent during a gas-phase ionization study deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q052",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in an electrophilic substitution trial has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q053",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 8 mol of ethanal under mild Lewis-acid catalysis at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 8 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q054",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a nucleophilic displacement run yields how many moles of methanol?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q055",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) across a two-phase organic-aqueous mixture yields an alkane with how many carbons?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q056",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 100 g/mol during an aldol condensation check has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 100 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "35 g/eq",
+          "hi": "35 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q057",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a Grignard reagent preparation, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q058",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent under controlled catalytic hydrogenation deposits how many moles of metallic silver (Ag)?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q059",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer for a competitive chemistry evaluation has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q060",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 12 mol of ethanal in an analytical purity determination at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 12 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q061",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 14 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a halogenation selectivity test yields how many moles of methanol?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 14 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q062",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction within a moisture-free drying tube, converting 3 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 3 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q063",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 200 g/mol during a phenolic acidity comparison has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 200 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 g/eq",
+          "hi": "200 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q064",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a peroxide-free hydrocarbon sample, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q065",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent under mild alkaline hydrolysis deposits how many moles of metallic silver (Ag)?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q066",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in an organic synthesis lab has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q067",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal during a qualitative reagent assay at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q068",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in an anhydrous reaction flask yields how many moles of methanol?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 2 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q069",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction under controlled reflux conditions, converting 6 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 6 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q070",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) within an inert argon atmosphere yields an alkane with how many carbons?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q071",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 165 g/mol during a preparative chromatography run has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 165 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 g/eq",
+          "hi": "165 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q072",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a standard volumetric titration, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q073",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent at 298 K and 1 bar pressure deposits how many moles of metallic silver (Ag)?",
+        "hi": "298 K और 1 बार दाब पर 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q074",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a polar aprotic solvent medium has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q075",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal during a spectroscopic structure check at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Predict the major product when 2 equivalents of HCHO + conc. NaOH are reacted:",
+        "hi": "जब 2 equivalents of HCHO + conc. NaOH की अभिक्रिया कराई जाती है, तो मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "CH₂=CH–CHO (Aldol)",
+          "hi": "CH₂=CH–CHO (Aldol)"
+        },
+        {
+          "en": "CH₃OH + HCOONa (Cannizzaro disproportionation)",
+          "hi": "CH₃OH + HCOONa (Cannizzaro disproportionation)"
+        },
+        {
+          "en": "CH₃COONa",
+          "hi": "CH₃COONa"
+        },
+        {
+          "en": "HOCH₂CHO",
+          "hi": "HOCH₂CHO"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the major product formed from CH₃CH₂COOH + Br₂ / red P, followed by H₂O?",
+        "hi": "CH₃CH₂COOH + Br₂ / red P, followed by H₂O से प्राप्त मुख्य उत्पाद क्या है?"
+      },
+      "options": [
+        {
+          "en": "3-bromopropanoic acid",
+          "hi": "3-ब्रोमोप्रोपेनोइक अम्ल"
+        },
+        {
+          "en": "2-bromopropanoic acid (HVZ reaction)",
+          "hi": "2-ब्रोमोप्रोपेनोइक अम्ल (HVZ अभिक्रिया)"
+        },
+        {
+          "en": "Bromoethane",
+          "hi": "ब्रोमोएथेन"
+        },
+        {
+          "en": "Prop-2-enoic acid",
+          "hi": "प्रॉप-2-ईनोइक अम्ल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q078",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Predict the major product when 2 equivalents of CH₃CHO + dil. NaOH (warm) are reacted:",
+        "hi": "जब 2 equivalents of CH₃CHO + dil. NaOH (warm) की अभिक्रिया कराई जाती है, तो मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "CH₃COCH₃",
+          "hi": "CH₃COCH₃"
+        },
+        {
+          "en": "CH₃CH₂CH₂OH",
+          "hi": "CH₃CH₂CH₂OH"
+        },
+        {
+          "en": "CH₃–CH=CH–CHO (crotonaldehyde)",
+          "hi": "CH₃–CH=CH–CHO (crotonaldehyde)"
+        },
+        {
+          "en": "CH₃CH₂OH + CH₃COONa",
+          "hi": "CH₃CH₂OH + CH₃COONa"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q079",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the major product formed from CH₃COCH₂COOH on gentle heating?",
+        "hi": "CH₃COCH₂COOH on gentle heating से प्राप्त मुख्य उत्पाद क्या है?"
+      },
+      "options": [
+        {
+          "en": "Acetone + CO₂ (β-keto acid decarboxylation)",
+          "hi": "ऐसीटोन + CO₂ (β-कीटो अम्ल विकार्बोक्सिलीकरण)"
+        },
+        {
+          "en": "Acetic acid + CH₄",
+          "hi": "ऐसीटिक अम्ल + CH₄"
+        },
+        {
+          "en": "Acetaldehyde + CO₂",
+          "hi": "Acetaldehyde + CO₂"
+        },
+        {
+          "en": "Butan-2-one + CO₂",
+          "hi": "Butan-2-एक + CO₂"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q080",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction over a freshly activated catalyst, converting 8 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 8 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q081",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 110 g/mol during a mechanism elucidation study has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 110 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "40 g/eq",
+          "hi": "40 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q082",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a dilute alcoholic medium, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q083",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent under low-temperature ice-bath cooling deposits how many moles of metallic silver (Ag)?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a quantitative elemental analysis has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q085",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 14 mol of ethanal for an inorganic periodicity benchmark at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 14 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q086",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a functional group transformation yields how many moles of methanol?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q087",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 220 g/mol in a stoichiometric oxidation test has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 220 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220 g/eq",
+          "hi": "220 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q088",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a stereochemical inversion check, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q089",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent for a JEE Advanced organic drill deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q090",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a benchtop acid-base extraction has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q091",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal under photochemical UV irradiation at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q092",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a standard NCERT reaction scheme yields how many moles of methanol?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q093",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a kinetic rate-law verification, converting 6 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 6 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q094",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) inside a thermostated reaction bath yields an alkane with how many carbons?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q095",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 165 g/mol in a crystalline solid purification has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 165 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "165 g/eq",
+          "hi": "165 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q096",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in an electrophilic substitution trial deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q097",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer under mild Lewis-acid catalysis has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q098",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal during a nucleophilic displacement run at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q099",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 10 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a calibrated polarimeter tube yields how many moles of methanol?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 10 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q100",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction across a two-phase organic-aqueous mixture, converting 8 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 8 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q101",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) during an aldol condensation check yields an alkane with how many carbons?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q102",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 110 g/mol in a Grignard reagent preparation has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 110 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "40 g/eq",
+          "hi": "40 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q103",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction under controlled catalytic hydrogenation, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q104",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent for a competitive chemistry evaluation deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in an analytical purity determination has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q106",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 14 mol of ethanal during a halogenation selectivity test at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 14 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q107",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) within a moisture-free drying tube yields how many moles of methanol?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q108",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 220 g/mol in a peroxide-free hydrocarbon sample has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 220 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220 g/eq",
+          "hi": "220 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q109",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction under mild alkaline hydrolysis, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q110",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent in an organic synthesis lab deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q111",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a qualitative reagent assay has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q112",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 2 mol of ethanal in an anhydrous reaction flask at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 2 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q113",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction within an inert argon atmosphere, converting 4 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 4 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q114",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 180 g/mol in a standard volumetric titration has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 180 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 g/eq",
+          "hi": "180 g/eq"
+        },
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q115",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction at 298 K and 1 bar pressure, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "298 K और 1 बार दाब पर हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q116",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in a polar aprotic solvent medium deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a spectroscopic structure check has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q118",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal in an aqueous buffered solution at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक जलीय बफर विलयन में 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q119",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) over a freshly activated catalyst yields how many moles of methanol?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 2 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q120",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 120 g/mol in a dilute alcoholic medium has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 120 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q121",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction under low-temperature ice-bath cooling, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q122",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in a quantitative elemental analysis deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q123",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer for an inorganic periodicity benchmark has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q124",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal during a functional group transformation at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q125",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a fractional distillation column yields how many moles of methanol?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 4 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q126",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction within a dry ether suspension, converting 2 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 2 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q127",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 240 g/mol during a stereochemical inversion check has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान 240 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 g/eq",
+          "hi": "240 g/eq"
+        },
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q128",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction for a JEE Advanced organic drill, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q129",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent in a benchtop acid-base extraction deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q130",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer under photochemical UV irradiation has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q131",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a kinetic rate-law verification yields how many moles of methanol?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q132",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 180 g/mol during a gas-phase ionization study has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 180 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "180 g/eq",
+          "hi": "180 g/eq"
+        },
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q133",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in an electrophilic substitution trial, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a nucleophilic displacement run has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q135",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal in a calibrated polarimeter tube at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q136",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) across a two-phase organic-aqueous mixture yields how many moles of methanol?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q137",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during an aldol condensation check, converting 6 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 6 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q138",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 120 g/mol under controlled catalytic hydrogenation has basicity 2. Calculate its equivalent weight.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में 120 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q139",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction for a competitive chemistry evaluation, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q140",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in an analytical purity determination deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a halogenation selectivity test has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q142",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal within a moisture-free drying tube at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q143",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a phenolic acidity comparison, converting 2 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 2 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q144",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 4 total carbons with soda-lime (NaOH + CaO) in a peroxide-free hydrocarbon sample yields an alkane with how many carbons?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में कुल 4 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q145",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 240 g/mol under mild alkaline hydrolysis has basicity 4. Calculate its equivalent weight.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 240 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "240 g/eq",
+          "hi": "240 g/eq"
+        },
+        {
+          "en": "120 g/eq",
+          "hi": "120 g/eq"
+        },
+        {
+          "en": "75 g/eq",
+          "hi": "75 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q146",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in an organic synthesis lab, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q147",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent during a qualitative reagent assay deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q148",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in an anhydrous reaction flask has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q149",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) within an inert argon atmosphere yields how many moles of methanol?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q150",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a preparative chromatography run, converting 5 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 5 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "To reduce the ketone group of 4-hydroxycyclohexanone to a –CH₂– group WITHOUT affecting the acid-sensitive –OH group (avoiding dehydration/substitution), which reagent is preferred?",
+        "hi": "4-हाइड्रॉक्सीसाइक्लोहेक्सानोन के कीटोन समूह को –OH समूह को प्रभावित किए बिना –CH₂– में अपचयित करने के लिए कौन-सा अभिकर्मक उपयुक्त है?"
+      },
+      "options": [
+        {
+          "en": "LiAlH₄ / ether",
+          "hi": "LiAlH₄ / ether"
+        },
+        {
+          "en": "Clemmensen reduction (Zn-Hg / conc. HCl)",
+          "hi": "क्लेमेंसन अपचयन (Zn-Hg / सांद्र HCl)"
+        },
+        {
+          "en": "Wolff-Kishner reduction (NH₂NH₂, KOH / ethylene glycol, Δ)",
+          "hi": "वोल्फ-किश्नर अपचयन (NH₂NH₂, KOH / एथिलीन ग्लाइकॉल, Δ)"
+        },
+        {
+          "en": "NaBH₄ / MeOH",
+          "hi": "NaBH₄ / MeOH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a crossed Cannizzaro reaction between benzaldehyde (PhCHO) and formaldehyde (HCHO) with conc. NaOH, what are the major products?",
+        "hi": "सांद्र NaOH के साथ बेंजैल्डिहाइड (PhCHO) और फॉर्मेल्डिहाइड (HCHO) की क्रॉस कैनिज़ारो अभिक्रिया में मुख्य उत्पाद क्या होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Cinnamaldehyde",
+          "hi": "सिनामैल्डिहाइड"
+        },
+        {
+          "en": "Sodium benzoate (PhCOONa) and methanol (CH₃OH)",
+          "hi": "सोडियम बेंज़ोएट (PhCOONa) और मेथेनॉल (CH₃OH)"
+        },
+        {
+          "en": "50:50 mixture of both alcohols and both salts",
+          "hi": "दोनों ऐल्कोहॉल और दोनों लवणों का 50:50 मिश्रण"
+        },
+        {
+          "en": "Benzyl alcohol (PhCH₂OH) and sodium formate (HCOONa)",
+          "hi": "बेंज़िल ऐल्कोहॉल (PhCH₂OH) और सोडियम फ़ॉर्मेट (HCOONa)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q153",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 195 g/mol at 298 K and 1 bar pressure has basicity 3. Calculate its equivalent weight.",
+        "hi": "298 K और 1 बार दाब पर 195 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "195 g/eq",
+          "hi": "195 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "130 g/eq",
+          "hi": "130 g/eq"
+        },
+        {
+          "en": "80 g/eq",
+          "hi": "80 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q154",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in an aqueous buffered solution has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक जलीय बफर विलयन में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q155",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 8 mol of ethanal over a freshly activated catalyst at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 8 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q156",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 14 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a sealed borosilicate ampoule yields how many moles of methanol?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 14 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q157",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a mechanism elucidation study, converting 7 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 7 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q158",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 130 g/mol under low-temperature ice-bath cooling has basicity 2. Calculate its equivalent weight.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 130 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/eq",
+          "hi": "130 g/eq"
+        },
+        {
+          "en": "80 g/eq",
+          "hi": "80 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q159",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a quantitative elemental analysis, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q160",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent for an inorganic periodicity benchmark deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q161",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a functional group transformation has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q162",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 12 mol of ethanal in a fractional distillation column at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 12 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q163",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) within a dry ether suspension yields how many moles of methanol?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 2 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q164",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 260 g/mol for a JEE Advanced organic drill has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 260 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "260 g/eq",
+          "hi": "260 g/eq"
+        },
+        {
+          "en": "130 g/eq",
+          "hi": "130 g/eq"
+        },
+        {
+          "en": "80 g/eq",
+          "hi": "80 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q165",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a benchtop acid-base extraction, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q166",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent under photochemical UV irradiation deposits how many moles of metallic silver (Ag)?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a standard NCERT reaction scheme has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q168",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 4 mol of ethanal during a kinetic rate-law verification at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 4 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q169",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) inside a thermostated reaction bath yields how many moles of methanol?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 4 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q170",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) during a gas-phase ionization study yields an alkane with how many carbons?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q171",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 195 g/mol in an electrophilic substitution trial has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 195 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "195 g/eq",
+          "hi": "195 g/eq"
+        },
+        {
+          "en": "130 g/eq",
+          "hi": "130 g/eq"
+        },
+        {
+          "en": "80 g/eq",
+          "hi": "80 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q172",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent during a nucleophilic displacement run deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q173",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a calibrated polarimeter tube has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q174",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 8 mol of ethanal across a two-phase organic-aqueous mixture at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 8 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q175",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 130 g/mol for a competitive chemistry evaluation has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 130 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/eq",
+          "hi": "130 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "80 g/eq",
+          "hi": "80 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q176",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in an analytical purity determination, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q177",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent during a halogenation selectivity test deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer within a moisture-free drying tube has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q179",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 12 mol of ethanal in a standard carbonyl derivatization at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 12 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q180",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a phenolic acidity comparison yields how many moles of methanol?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q181",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction in a peroxide-free hydrocarbon sample, converting 3 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 3 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q182",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 280 g/mol in an organic synthesis lab has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 280 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280 g/eq",
+          "hi": "280 g/eq"
+        },
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q183",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent in an anhydrous reaction flask deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q184",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer under controlled reflux conditions has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q185",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal within an inert argon atmosphere at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q186",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) at 298 K and 1 bar pressure yields an alkane with how many carbons?",
+        "hi": "298 K और 1 बार दाब पर कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q187",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 210 g/mol in a polar aprotic solvent medium has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 210 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "210 g/eq",
+          "hi": "210 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q188",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in an aqueous buffered solution deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक जलीय बफर विलयन में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer over a freshly activated catalyst has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q190",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal in a sealed borosilicate ampoule at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q191",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) during a mechanism elucidation study yields how many moles of methanol?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q192",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) under low-temperature ice-bath cooling yields an alkane with how many carbons?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q193",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 140 g/mol in a quantitative elemental analysis has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 140 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q194",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction for an inorganic periodicity benchmark, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q195",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent during a functional group transformation deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a fractional distillation column has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q197",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 14 mol of ethanal within a dry ether suspension at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 14 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q198",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 4 total carbons with soda-lime (NaOH + CaO) for a JEE Advanced organic drill yields an alkane with how many carbons?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए कुल 4 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q199",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 280 g/mol in a benchtop acid-base extraction has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 280 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "280 g/eq",
+          "hi": "280 g/eq"
+        },
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q200",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent in a standard NCERT reaction scheme deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q201",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a kinetic rate-law verification has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q202",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a crystalline solid purification yields how many moles of methanol?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 2 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q203",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 210 g/mol under mild Lewis-acid catalysis has basicity 3. Calculate its equivalent weight.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 210 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "210 g/eq",
+          "hi": "210 g/eq"
+        },
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q204",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in a calibrated polarimeter tube deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer across a two-phase organic-aqueous mixture has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q206",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) for a competitive chemistry evaluation yields an alkane with how many carbons?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q207",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 140 g/mol in an analytical purity determination has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 140 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 g/eq",
+          "hi": "140 g/eq"
+        },
+        {
+          "en": "85 g/eq",
+          "hi": "85 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q208",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent within a moisture-free drying tube deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q209",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a standard carbonyl derivatization has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q210",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 14 mol of ethanal during a phenolic acidity comparison at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 14 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q211",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a peroxide-free hydrocarbon sample yields how many moles of methanol?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q212",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction under mild alkaline hydrolysis, converting 4 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 4 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q213",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 180 g/mol during a qualitative reagent assay has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 180 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 g/eq",
+          "hi": "180 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q214",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in an anhydrous reaction flask, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q215",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer within an inert argon atmosphere has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q216",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction at 298 K and 1 bar pressure, converting 4 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "298 K और 1 बार दाब पर हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 4 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q217",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 6 total carbons with soda-lime (NaOH + CaO) in a polar aprotic solvent medium yields an alkane with how many carbons?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में कुल 6 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q218",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 135 g/mol during a spectroscopic structure check has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 135 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "135 g/eq",
+          "hi": "135 g/eq"
+        },
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q219",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in an aqueous buffered solution, converting 1 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक जलीय बफर विलयन में हैलोफॉर्म अभिक्रिया में 1 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q220",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent over a freshly activated catalyst deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q221",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a sealed borosilicate ampoule has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q222",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal during a mechanism elucidation study at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q223",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 10 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a dilute alcoholic medium yields how many moles of methanol?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 10 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q224",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction under low-temperature ice-bath cooling, converting 6 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 6 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q225",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 90 g/mol for an inorganic periodicity benchmark has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 90 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "30 g/eq",
+          "hi": "30 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Intramolecular Aldol): Heating heptane-2,6-dione with dilute aqueous NaOH gives predominantly which cyclic α,β-unsaturated ketone?",
+        "hi": "ओलंपियाड स्तर (अंतरा-अणुक ऐल्डॉल): हेप्टेन-2,6-डाइऑन को तनु जलीय NaOH के साथ गर्म करने पर मुख्यतः कौन-सा चक्रीय α,β-असंतृप्त कीटोन बनता है?"
+      },
+      "options": [
+        {
+          "en": "1-(2-methylcyclobut-1-en-1-yl)ethan-1-one (4-membered ring)",
+          "hi": "1-(2-मेथिलसाइक्लोब्यूट-1-ईन-1-इल)एथेन-1-ओन (4-सदस्यीय वलय)"
+        },
+        {
+          "en": "2-acetylcyclopentanone",
+          "hi": "2-acetylcyclopentanone"
+        },
+        {
+          "en": "Cyclohept-2-en-1-one (7-membered ring)",
+          "hi": "साइक्लोहेप्ट-2-ईन-1-ओन (7-सदस्यीय वलय)"
+        },
+        {
+          "en": "3-methylcyclohex-2-en-1-one (6-membered ring)",
+          "hi": "3-मेथिलसाइक्लोहेक्स-2-ईन-1-ओन (6-सदस्यीय वलय)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Baeyer-Villiger oxidation): Treating 2-methylcyclohexanone with m-CPBA gives which major ester/lactone?",
+        "hi": "ओलंपियाड स्तर (बेयर-विलिगर ऑक्सीकरण): 2-methylcyclohexanone with m-CPBA की अभिक्रिया से कौन-सा मुख्य एस्टर/लैक्टोन बनता है?"
+      },
+      "options": [
+        {
+          "en": "3-methyloxepan-2-one (oxygen inserts next to CH₂)",
+          "hi": "3-methyloxepan-2-एक (ऑक्सीजन प्रवेश करता है बगल में से CH₂)"
+        },
+        {
+          "en": "7-methyloxepan-2-one (oxygen inserts next to the 2°/more substituted carbon)",
+          "hi": "7-मेथिलऑक्सेपेन-2-ओन (ऑक्सीजन 2°/अधिक प्रतिस्थापित कार्बन के पास जुड़ती है)"
+        },
+        {
+          "en": "Cyclohexanol",
+          "hi": "साइक्लोहेक्सैनॉल"
+        },
+        {
+          "en": "2-methylcyclopentanecarboxylic acid",
+          "hi": "2-मेथिलसाइक्लोपेंटेनकार्बोक्सिलिक अम्ल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q228",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a functional group transformation, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q229",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in a fractional distillation column deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer within a dry ether suspension has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q231",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction for a JEE Advanced organic drill, converting 2 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 2 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q232",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 180 g/mol under photochemical UV irradiation has basicity 4. Calculate its equivalent weight.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 180 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 g/eq",
+          "hi": "180 g/eq"
+        },
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q233",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent during a kinetic rate-law verification deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q234",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer inside a thermostated reaction bath has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q235",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 2 mol of ethanal in a crystalline solid purification at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 2 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q236",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 135 g/mol during a nucleophilic displacement run has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 135 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 g/eq",
+          "hi": "135 g/eq"
+        },
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q237",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a calibrated polarimeter tube, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q238",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent across a two-phase organic-aqueous mixture deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q239",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction for a competitive chemistry evaluation, converting 6 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 6 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q240",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 90 g/mol during a halogenation selectivity test has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 90 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 g/eq",
+          "hi": "45 g/eq"
+        },
+        {
+          "en": "90 g/eq",
+          "hi": "90 g/eq"
+        },
+        {
+          "en": "60 g/eq",
+          "hi": "60 g/eq"
+        },
+        {
+          "en": "30 g/eq",
+          "hi": "30 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q241",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction within a moisture-free drying tube, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q242",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a phenolic acidity comparison has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Calculate the buffer pH.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q243",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal in a peroxide-free hydrocarbon sample at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q244",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 200 g/mol in an anhydrous reaction flask has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 200 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 g/eq",
+          "hi": "200 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q245",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent within an inert argon atmosphere deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q246",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) at 298 K and 1 bar pressure yields how many moles of methanol?",
+        "hi": "298 K और 1 बार दाब पर 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q247",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction in a polar aprotic solvent medium, converting 5 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 5 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q248",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 150 g/mol in an aqueous buffered solution has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक जलीय बफर विलयन में 150 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 g/eq",
+          "hi": "150 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q249",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction over a freshly activated catalyst, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q250",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in a sealed borosilicate ampoule deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q251",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a mechanism elucidation study has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q252",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) under low-temperature ice-bath cooling yields how many moles of methanol?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q253",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 100 g/mol during a functional group transformation has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 100 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "35 g/eq",
+          "hi": "35 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q254",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a fractional distillation column, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q255",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent within a dry ether suspension deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q256",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a stoichiometric oxidation test has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q257",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 10 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) for a JEE Advanced organic drill yields how many moles of methanol?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 10 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q258",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 200 g/mol in a standard NCERT reaction scheme has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 200 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 g/eq",
+          "hi": "200 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q259",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a kinetic rate-law verification, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q260",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent inside a thermostated reaction bath deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q261",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a crystalline solid purification has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q262",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in an electrophilic substitution trial yields how many moles of methanol?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q263",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 150 g/mol in a calibrated polarimeter tube has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 150 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 g/eq",
+          "hi": "150 g/eq"
+        },
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q264",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction across a two-phase organic-aqueous mixture, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a Grignard reagent preparation has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q266",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 14 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) for a competitive chemistry evaluation yields how many moles of methanol?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 14 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q267",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 100 g/mol within a moisture-free drying tube has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 100 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 g/eq",
+          "hi": "100 g/eq"
+        },
+        {
+          "en": "50 g/eq",
+          "hi": "50 g/eq"
+        },
+        {
+          "en": "65 g/eq",
+          "hi": "65 g/eq"
+        },
+        {
+          "en": "35 g/eq",
+          "hi": "35 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q268",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent during a phenolic acidity comparison deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q269",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a peroxide-free hydrocarbon sample has pK_a = 4.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 1. Calculate the buffer pH.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में एक ऐसीटेट बफर का pK_a = 4.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q270",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in an organic synthesis lab yields how many moles of methanol?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 2 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q271",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a qualitative reagent assay, converting 4 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 4 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q272",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 220 g/mol under controlled reflux conditions has basicity 4. Calculate its equivalent weight.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 220 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220 g/eq",
+          "hi": "220 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q273",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction within an inert argon atmosphere, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q274",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal at 298 K and 1 bar pressure at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "298 K और 1 बार दाब पर 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q275",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 165 g/mol over a freshly activated catalyst has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 165 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 g/eq",
+          "hi": "165 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q276",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction in a sealed borosilicate ampoule, converting 2 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में हैलोफॉर्म अभिक्रिया में 2 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer in a dilute alcoholic medium has pK_a = 5.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में एक ऐसीटेट बफर का pK_a = 5.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q278",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal under low-temperature ice-bath cooling at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q279",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a quantitative elemental analysis yields how many moles of methanol?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 6 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q280",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction for an inorganic periodicity benchmark, converting 8 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 8 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q281",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 110 g/mol in a fractional distillation column has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 110 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "40 g/eq",
+          "hi": "40 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q282",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction within a dry ether suspension, converting 5 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर हैलोफॉर्म अभिक्रिया में 5 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q283",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in a stoichiometric oxidation test deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q284",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 14 mol of ethanal for a JEE Advanced organic drill at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 14 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q285",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 8 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in a benchtop acid-base extraction yields how many moles of methanol?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 8 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q286",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 220 g/mol during a kinetic rate-law verification has basicity 4. Calculate its equivalent weight.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 220 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 4 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220 g/eq",
+          "hi": "220 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q287",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction inside a thermostated reaction bath, converting 3 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में हैलोफॉर्म अभिक्रिया में 3 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q288",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 5 mol of propanal with excess Tollens' reagent in a crystalline solid purification deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 5 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Buffer pH Calculation",
+      "question": {
+        "en": "An acetate buffer during a gas-phase ionization study has pK_a = 6.0 and conjugate-base-to-acid ratio [CH₃COO⁻]/[CH₃COOH] = 10. Calculate the buffer pH.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान एक ऐसीटेट बफर का pK_a = 6.0 तथा अनुपात [CH₃COO⁻]/[CH₃COOH] = 10 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q290",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 6 mol of ethanal in an electrophilic substitution trial at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 6 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q291",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 10 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) under mild Lewis-acid catalysis yields how many moles of methanol?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 10 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q292",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 165 g/mol across a two-phase organic-aqueous mixture has basicity 3. Calculate its equivalent weight.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 165 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 3 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 g/eq",
+          "hi": "165 g/eq"
+        },
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q293",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 1 mol of propanal with excess Tollens' reagent in a Grignard reagent preparation deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 1 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q294",
+      "difficulty": "Easy",
+      "topic": "Aldol Condensation",
+      "subtopic": "2:1 Condensation Stoichiometry",
+      "question": {
+        "en": "Self-aldol condensation followed by dehydration of 10 mol of ethanal for a competitive chemistry evaluation at 100% conversion produces how many moles of but-2-enal?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 10 मोल एथेनैल के स्व-ऐल्डोल संघनन और निर्जलीकरण से (100% रूपांतरण) कितने मोल ब्यूट-2-ईनैल प्राप्त होगा?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q295",
+      "difficulty": "Easy",
+      "topic": "Cannizzaro Reaction",
+      "subtopic": "Disproportionation Stoichiometry",
+      "question": {
+        "en": "Treating 12 mol of formaldehyde with concentrated aqueous NaOH (Cannizzaro reaction) in an analytical purity determination yields how many moles of methanol?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 12 मोल फॉर्मेल्डिहाइड की सांद्र जलीय NaOH से कैनिज़ारो अभिक्रिया कराने पर कितने मोल मेथेनॉल बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q296",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "HVZ Alpha-Bromination",
+      "question": {
+        "en": "In the Hell–Volhard–Zelinsky (HVZ) reaction during a halogenation selectivity test, converting 8 mol of propanoic acid to 2-bromopropanoic acid consumes how many moles of Br₂?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान हेल–वोल्हार्ड–ज़ेलिंस्की (HVZ) अभिक्रिया में 8 मोल प्रोपेनोइक अम्ल को 2-ब्रोमोप्रोपेनोइक अम्ल में बदलने हेतु कितने मोल Br₂ लगेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q297",
+      "difficulty": "Easy",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Soda-Lime Decarboxylation",
+      "question": {
+        "en": "Heating the sodium salt of a saturated monocarboxylic acid containing 8 total carbons with soda-lime (NaOH + CaO) within a moisture-free drying tube yields an alkane with how many carbons?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर कुल 8 कार्बन वाले संतृप्त एकलकार्बोक्सिलिक अम्ल के सोडियम लवण को सोडा-लाइम के साथ गर्म करने पर प्राप्त ऐल्केन में कितने कार्बन होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q298",
+      "difficulty": "Medium",
+      "topic": "Carboxylic Acids",
+      "subtopic": "Equivalent Weight",
+      "question": {
+        "en": "An organic polycarboxylic acid of molar mass 110 g/mol in a standard carbonyl derivatization has basicity 2. Calculate its equivalent weight.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 110 g/mol मोलर द्रव्यमान वाले एक कार्बनिक बहु-कार्बोक्सिलिक अम्ल की क्षारकता 2 है। इसका तुल्यांकी भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 g/eq",
+          "hi": "110 g/eq"
+        },
+        {
+          "en": "55 g/eq",
+          "hi": "55 g/eq"
+        },
+        {
+          "en": "70 g/eq",
+          "hi": "70 g/eq"
+        },
+        {
+          "en": "40 g/eq",
+          "hi": "40 g/eq"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q299",
+      "difficulty": "Hard",
+      "topic": "Haloform Reaction",
+      "subtopic": "I2 Stoichiometry",
+      "question": {
+        "en": "In the haloform reaction during a phenolic acidity comparison, converting 4 mol of acetone completely into iodoform (CHI₃) consumes how many moles of I₂?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान हैलोफॉर्म अभिक्रिया में 4 मोल ऐसीटोन को पूर्णतः आयोडोफॉर्म (CHI₃) में बदलने हेतु कितने मोल I₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-aldehydes-ketones-and-carboxylic-acids_Q300",
+      "difficulty": "Medium",
+      "topic": "Aldehydes",
+      "subtopic": "Tollens Silver Stoichiometry",
+      "question": {
+        "en": "Warming 3 mol of propanal with excess Tollens' reagent in a peroxide-free hydrocarbon sample deposits how many moles of metallic silver (Ag)?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 3 मोल प्रोपेनैल को आधिक्य टॉलेन अभिकर्मक के साथ गर्म करने पर कितने मोल धात्विक चाँदी (Ag) निक्षेपित होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Bulky +I alkyl groups both decrease electrophilicity of the carbonyl carbon and increase steric hindrance in the tetrahedral intermediate.",
+        "hi": "बड़े +I एल्किल समूह कार्बोनिल कार्बन की इलेक्ट्रॉनरागीता घटाते हैं और त्रिविम बाधा बढ़ाते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Aldehydes are more reactive than ketones.",
+          "More +I / bulkier groups reduce reactivity."
+        ],
+        "hi": [
+          "ऐल्डिहाइड कीटोन से अधिक अभिक्रियाशील हैं।",
+          "सही क्रम: HCHO > CH₃CHO > CH₃COCH₃ > (CH₃)₃CCOCH₃।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Benzaldehyde (C₆H₅CHO) shows Positive Tollens' test, negative Fehling's test.",
+        "hi": "Benzaldehyde (C₆H₅CHO) का विशिष्ट व्यवहार: Positive Tollens' test, negative Fehling's test।"
+      },
+      "steps": {
+        "en": [
+          "Recall Tollens', Fehling's, and iodoform structural requirements.",
+          "Behavior: Positive Tollens' test, negative Fehling's test."
+        ],
+        "hi": [
+          "टॉलेन, फेहलिंग और आयोडोफॉर्म परीक्षण की शर्तें याद करें।",
+          "उत्तर: Positive Tollens' test, negative Fehling's test।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ketones have two electron-donating (+I) alkyl groups and bulkier surroundings, reducing carbonyl electrophilicity and approach.",
+        "hi": "कीटोन में दो +I ऐल्किल समूह कार्बोनिल कार्बन का धनावेश घटाते हैं और त्रिविम बाधा बढ़ाते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Ketones have two electron-donating (+I) alkyl groups and bulkier surroundings, reducing carbonyl electrophilicity and approach."
+        ],
+        "hi": [
+          "कीटोन में दो +I ऐल्किल समूह कार्बोनिल कार्बन का धनावेश घटाते हैं और त्रिविम बाधा बढ़ाते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Pentan-2-one (CH₃COCH₂CH₂CH₃) shows Positive Iodoform test, negative Tollens' test.",
+        "hi": "Pentan-2-one (CH₃COCH₂CH₂CH₃) का विशिष्ट व्यवहार: Positive Iodoform test, negative Tollens' test।"
+      },
+      "steps": {
+        "en": [
+          "Recall Tollens', Fehling's, and iodoform structural requirements.",
+          "Behavior: Positive Iodoform test, negative Tollens' test."
+        ],
+        "hi": [
+          "टॉलेन, फेहलिंग और आयोडोफॉर्म परीक्षण की शर्तें याद करें।",
+          "उत्तर: Positive Iodoform test, negative Tollens' test।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Aromatic aldehydes like benzaldehyde lack sufficient reducing power for milder Fehling's Cu²⁺ complex, though they reduce Ag(NH₃)₂⁺.",
+        "hi": "ऐरोमैटिक ऐल्डिहाइड टॉलेन अभिकर्मक को अपचयित करते हैं, पर दुर्बल फेहलिंग विलयन के साथ अभिक्रिया नहीं देते।"
+      },
+      "steps": {
+        "en": [
+          "Aromatic aldehydes like benzaldehyde lack sufficient reducing power for milder Fehling's Cu²⁺ complex, though they reduce Ag(NH₃)₂⁺."
+        ],
+        "hi": [
+          "ऐरोमैटिक ऐल्डिहाइड टॉलेन अभिकर्मक को अपचयित करते हैं, पर दुर्बल फेहलिंग विलयन के साथ अभिक्रिया नहीं देते।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Formic acid (HCOOH) shows Positive Tollens' test (reduces ammoniacal AgNO₃).",
+        "hi": "Formic acid (HCOOH) का विशिष्ट व्यवहार: Positive Tollens' test (reduces ammoniacal AgNO₃)।"
+      },
+      "steps": {
+        "en": [
+          "Recall Tollens', Fehling's, and iodoform structural requirements.",
+          "Behavior: Positive Tollens' test (reduces ammoniacal AgNO₃)."
+        ],
+        "hi": [
+          "टॉलेन, फेहलिंग और आयोडोफॉर्म परीक्षण की शर्तें याद करें।",
+          "उत्तर: Positive Tollens' test (reduces ammoniacal AgNO₃)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Aldehydes without α-H (like HCHO, C₆H₅CHO, (CH₃)₃CCHO) cannot form enolates for aldol and instead disproportionate via hydride transfer.",
+        "hi": "α-हाइड्रोजन रहित ऐल्डिहाइड (जैसे HCHO, C₆H₅CHO) ऐल्डोल नहीं दे सकते और हाइड्राइड स्थानांतरण से कैनिज़ारो अभिक्रिया करते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Aldehydes without α-H (like HCHO, C₆H₅CHO, (CH₃)₃CCHO) cannot form enolates for aldol and instead disproportionate via hydride transfer."
+        ],
+        "hi": [
+          "α-हाइड्रोजन रहित ऐल्डिहाइड (जैसे HCHO, C₆H₅CHO) ऐल्डोल नहीं दे सकते और हाइड्राइड स्थानांतरण से कैनिज़ारो अभिक्रिया करते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Iodoform test is specific to methyl ketones (and ethanol/2-alkanols oxidizable to methyl ketones).",
+        "hi": "आयोडोफॉर्म परीक्षण मेथिल कीटोन (CH₃CO–) तथा उन ऐल्कोहॉलों (CH₃CH(OH)–) के लिए विशिष्ट है जो इसमें ऑक्सीकृत होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Iodoform test is specific to methyl ketones (and ethanol/2-alkanols oxidizable to methyl ketones)."
+        ],
+        "hi": [
+          "आयोडोफॉर्म परीक्षण मेथिल कीटोन (CH₃CO–) तथा उन ऐल्कोहॉलों (CH₃CH(OH)–) के लिए विशिष्ट है जो इसमें ऑक्सीकृत होते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Steric repulsion twists –COOH out of coplanarity with the benzene ring, suppressing cross-conjugation in the acid and strengthening acidity (ortho effect).",
+        "hi": "ऑर्थो प्रभाव के कारण –COOH समूह वलय के तल से बाहर घूम जाता है, जिससे अम्ल का अनुनाद घटता है और अम्लता बढ़ जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Steric repulsion twists –COOH out of coplanarity with the benzene ring, suppressing cross-conjugation in the acid and strengthening acidity (ortho effect)."
+        ],
+        "hi": [
+          "ऑर्थो प्रभाव के कारण –COOH समूह वलय के तल से बाहर घूम जाता है, जिससे अम्ल का अनुनाद घटता है और अम्लता बढ़ जाती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Clemmensen uses strongly acidic conc. HCl (which destroys acid-sensitive groups), whereas Wolff–Kishner operates under basic conditions.",
+        "hi": "क्लीमेन्सन में सांद्र HCl अम्ल-संवेदनशील समूहों को नष्ट कर सकता है, जबकि वोल्फ–किश्नर क्षारीय माध्यम में सुरक्षित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Clemmensen uses strongly acidic conc. HCl (which destroys acid-sensitive groups), whereas Wolff–Kishner operates under basic conditions."
+        ],
+        "hi": [
+          "क्लीमेन्सन में सांद्र HCl अम्ल-संवेदनशील समूहों को नष्ट कर सकता है, जबकि वोल्फ–किश्नर क्षारीय माध्यम में सुरक्षित रहता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Poisoning Pd/BaSO₄ prevents further reduction of the newly formed aldehyde to a primary alcohol.",
+        "hi": "Pd/BaSO₄ को विषित करने से बना हुआ ऐल्डिहाइड आगे प्राथमिक ऐल्कोहॉल में अपचयित नहीं होता।"
+      },
+      "steps": {
+        "en": [
+          "Poisoning Pd/BaSO₄ prevents further reduction of the newly formed aldehyde to a primary alcohol."
+        ],
+        "hi": [
+          "Pd/BaSO₄ को विषित करने से बना हुआ ऐल्डिहाइड आगे प्राथमिक ऐल्कोहॉल में अपचयित नहीं होता।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stephen reaction uses stannous chloride and HCl to reduce R–CN to R–CH=NH₂⁺Cl⁻, which hydrolyzes to R–CHO.",
+        "hi": "स्टीफन अभिक्रिया में SnCl₂/HCl द्वारा नाइट्राइल का इमीन में अपचयन और फिर जल-अपघटन से ऐल्डिहाइड बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Stephen reaction uses stannous chloride and HCl to reduce R–CN to R–CH=NH₂⁺Cl⁻, which hydrolyzes to R–CHO."
+        ],
+        "hi": [
+          "स्टीफन अभिक्रिया में SnCl₂/HCl द्वारा नाइट्राइल का इमीन में अपचयन और फिर जल-अपघटन से ऐल्डिहाइड बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CrO₂Cl₂ forms an insoluble brown chromium complex with toluene that hydrolyzes cleanly to benzaldehyde.",
+        "hi": "CrO₂Cl₂ टॉलूईन के साथ एक भूरा क्रोमियम संकुल बनाता है जो जल-अपघटन पर बेंजैल्डिहाइड देता है।"
+      },
+      "steps": {
+        "en": [
+          "CrO₂Cl₂ forms an insoluble brown chromium complex with toluene that hydrolyzes cleanly to benzaldehyde."
+        ],
+        "hi": [
+          "CrO₂Cl₂ टॉलूईन के साथ एक भूरा क्रोमियम संकुल बनाता है जो जल-अपघटन पर बेंजैल्डिहाइड देता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q014": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CO and HCl generate formyl cation [HCO]⁺ in situ with AlCl₃/CuCl, performing electrophilic formylation on benzene.",
+        "hi": "CO और HCl से प्राप्त फॉर्मिल धनायन बेंजीन पर इलेक्ट्रॉनस्नेही प्रतिस्थापन द्वारा बेंजैल्डिहाइड बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "CO and HCl generate formyl cation [HCO]⁺ in situ with AlCl₃/CuCl, performing electrophilic formylation on benzene."
+        ],
+        "hi": [
+          "CO और HCl से प्राप्त फॉर्मिल धनायन बेंजीन पर इलेक्ट्रॉनस्नेही प्रतिस्थापन द्वारा बेंजैल्डिहाइड बनाता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stronger −I withdrawal stabilizes the carboxylate anion; electronegativity F > Cl > Br makes fluoroacetic acid strongest.",
+        "hi": "प्रबल −I प्रभाव कार्बोक्सिलेट आयन को स्थायी बनाता है; विद्युत-ऋणात्मकता F > Cl > Br के अनुसार FCH₂COOH प्रबलतम है।"
+      },
+      "steps": {
+        "en": [
+          "Stronger −I withdrawal stabilizes the carboxylate anion; electronegativity F > Cl > Br makes fluoroacetic acid strongest."
+        ],
+        "hi": [
+          "प्रबल −I प्रभाव कार्बोक्सिलेट आयन को स्थायी बनाता है; विद्युत-ऋणात्मकता F > Cl > Br के अनुसार FCH₂COOH प्रबलतम है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Three electron-withdrawing chlorines create dipolar repulsion on C=O and form stabilizing Cl···H–O hydrogen bonds in the hydrate.",
+        "hi": "तीन Cl परमाणुओं के −I प्रभाव और अंतराअणुक हाइड्रोजन आबंधन के कारण क्लोरल हाइड्रेट अत्यंत स्थायी होता है।"
+      },
+      "steps": {
+        "en": [
+          "Three electron-withdrawing chlorines create dipolar repulsion on C=O and form stabilizing Cl···H–O hydrogen bonds in the hydrate."
+        ],
+        "hi": [
+          "तीन Cl परमाणुओं के −I प्रभाव और अंतराअणुक हाइड्रोजन आबंधन के कारण क्लोरल हाइड्रेट अत्यंत स्थायी होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Intramolecular H-bonding aligns a 6-membered ring for concerted decarboxylation to an enol intermediate.",
+        "hi": "अंतराअणुक हाइड्रोजन बंध के कारण 6-सदस्यीय चक्रीय संक्रमण अवस्था बनकर CO₂ आसानी से निकल जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Intramolecular H-bonding aligns a 6-membered ring for concerted decarboxylation to an enol intermediate."
+        ],
+        "hi": [
+          "अंतराअणुक हाइड्रोजन बंध के कारण 6-सदस्यीय चक्रीय संक्रमण अवस्था बनकर CO₂ आसानी से निकल जाती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2,4-DNP condenses with C=O groups to form brightly colored 2,4-dinitrophenylhydrazones with sharp melting points.",
+        "hi": "2,4-DNP कार्बोनिल समूह से संघनित होकर चमकीला नारंगी-लाल हाइड्राज़ोन अवक्षेप बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "2,4-DNP condenses with C=O groups to form brightly colored 2,4-dinitrophenylhydrazones with sharp melting points."
+        ],
+        "hi": [
+          "2,4-DNP कार्बोनिल समूह से संघनित होकर चमकीला नारंगी-लाल हाइड्राज़ोन अवक्षेप बनाता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "H–C(=O)–OH retains an oxidizable C–H bond at the carbonyl carbon, allowing oxidation to H₂CO₃ (CO₂ + H₂O).",
+        "hi": "H–C(=O)–OH में कार्बोनिल कार्बन से जुड़ा C–H बंध ऑक्सीकृत होकर CO₂ और H₂O बना सकता है।"
+      },
+      "steps": {
+        "en": [
+          "H–C(=O)–OH retains an oxidizable C–H bond at the carbonyl carbon, allowing oxidation to H₂CO₃ (CO₂ + H₂O)."
+        ],
+        "hi": [
+          "H–C(=O)–OH में कार्बोनिल कार्बन से जुड़ा C–H बंध ऑक्सीकृत होकर CO₂ और H₂O बना सकता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The group best able to stabilize partial positive charge in the Criegee intermediate transition state migrates fastest (3° > 2° > 1° > CH₃).",
+        "hi": "संक्रमण अवस्था में आंशिक धनावेश को सर्वाधिक स्थायी करने वाला समूह (3° > 2° > 1° > CH₃) सबसे तेज़ी से अभिगमन करता है।"
+      },
+      "steps": {
+        "en": [
+          "The group best able to stabilize partial positive charge in the Criegee intermediate transition state migrates fastest (3° > 2° > 1° > CH₃)."
+        ],
+        "hi": [
+          "संक्रमण अवस्था में आंशिक धनावेश को सर्वाधिक स्थायी करने वाला समूह (3° > 2° > 1° > CH₃) सबसे तेज़ी से अभिगमन करता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Benzoic acid (pK_a ≈ 4.2) is stronger than H₂CO₃ (pK_a1 ≈ 6.3) and decomposes NaHCO₃, whereas phenol (pK_a ≈ 10) cannot.",
+        "hi": "बेंजोइक अम्ल कार्बोनिक अम्ल से प्रबल होने के कारण NaHCO₃ से CO₂ मुक्त करता है, जबकि दुर्बल अम्ल फीनॉल नहीं करता।"
+      },
+      "steps": {
+        "en": [
+          "Benzoic acid (pK_a ≈ 4.2) is stronger than H₂CO₃ (pK_a1 ≈ 6.3) and decomposes NaHCO₃, whereas phenol (pK_a ≈ 10) cannot."
+        ],
+        "hi": [
+          "बेंजोइक अम्ल कार्बोनिक अम्ल से प्रबल होने के कारण NaHCO₃ से CO₂ मुक्त करता है, जबकि दुर्बल अम्ल फीनॉल नहीं करता।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Both aldehydes act as nucleophile (enolate) and electrophile, yielding four constitutional isomers plus stereoisomers.",
+        "hi": "दोनों ऐल्डिहाइड नाभिकस्नेही और इलेक्ट्रॉनस्नेही दोनों की तरह कार्य कर 4 मुख्य उत्पादों का जटिल मिश्रण देते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Both aldehydes act as nucleophile (enolate) and electrophile, yielding four constitutional isomers plus stereoisomers."
+        ],
+        "hi": [
+          "दोनों ऐल्डिहाइड नाभिकस्नेही और इलेक्ट्रॉनस्नेही दोनों की तरह कार्य कर 4 मुख्य उत्पादों का जटिल मिश्रण देते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Presence or absence of α-H distinguishes Aldol condensation from Cannizzaro reaction: CH₃OH + HCOONa (Cannizzaro disproportionation).",
+        "hi": "α-H की उपस्थिति से ऐल्डॉल और अनुपस्थिति से कैनिज़ारो अभिक्रिया होती है: CH₃OH + HCOONa (Cannizzaro disproportionation)।"
+      },
+      "steps": {
+        "en": [
+          "Check for α-hydrogens.",
+          "Major product: CH₃OH + HCOONa (Cannizzaro disproportionation)."
+        ],
+        "hi": [
+          "α-हाइड्रोजन की जाँच करें।",
+          "मुख्य उत्पाद: CH₃OH + HCOONa (Cannizzaro disproportionation)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "HVZ halogenates specifically at the α-carbon; β-keto acids decarboxylate smoothly via a 6-membered cyclic transition state: 2-bromopropanoic acid (HVZ reaction).",
+        "hi": "HVZ अभिक्रिया α-कार्बन पर हैलोजनीकरण करती है; β-कीटो अम्ल 6-सदस्यीय चक्रीय अवस्था से CO₂ मुक्त करते हैं: 2-bromopropanoic acid (HVZ reaction)।"
+      },
+      "steps": {
+        "en": [
+          "Identify reaction type (HVZ α-bromination vs β-keto decarboxylation).",
+          "Product: 2-bromopropanoic acid (HVZ reaction)."
+        ],
+        "hi": [
+          "अभिक्रिया प्रकार पहचानें।",
+          "उत्पाद: 2-bromopropanoic acid (HVZ reaction)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q078": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Presence or absence of α-H distinguishes Aldol condensation from Cannizzaro reaction: CH₃–CH=CH–CHO (crotonaldehyde).",
+        "hi": "α-H की उपस्थिति से ऐल्डॉल और अनुपस्थिति से कैनिज़ारो अभिक्रिया होती है: CH₃–CH=CH–CHO (crotonaldehyde)।"
+      },
+      "steps": {
+        "en": [
+          "Check for α-hydrogens.",
+          "Major product: CH₃–CH=CH–CHO (crotonaldehyde)."
+        ],
+        "hi": [
+          "α-हाइड्रोजन की जाँच करें।",
+          "मुख्य उत्पाद: CH₃–CH=CH–CHO (crotonaldehyde)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "HVZ halogenates specifically at the α-carbon; β-keto acids decarboxylate smoothly via a 6-membered cyclic transition state: Acetone + CO₂ (β-keto acid decarboxylation).",
+        "hi": "HVZ अभिक्रिया α-कार्बन पर हैलोजनीकरण करती है; β-कीटो अम्ल 6-सदस्यीय चक्रीय अवस्था से CO₂ मुक्त करते हैं: Acetone + CO₂ (β-keto acid decarboxylation)।"
+      },
+      "steps": {
+        "en": [
+          "Identify reaction type (HVZ α-bromination vs β-keto decarboxylation).",
+          "Product: Acetone + CO₂ (β-keto acid decarboxylation)."
+        ],
+        "hi": [
+          "अभिक्रिया प्रकार पहचानें।",
+          "उत्पाद: Acetone + CO₂ (β-keto acid decarboxylation)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 2 mol ethanal gives 1 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 1 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 2 mol ethanal gives 1 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 1 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 180 / 3 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 3 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 180 / 3 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 3 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 120 / 2 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 120 / 2 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 120 / 2 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 120 / 2 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 240 / 4 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 240 / 4 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 240 / 4 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 240 / 4 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 180 / 3 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 3 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 180 / 3 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 3 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 120 / 2 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 120 / 2 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 120 / 2 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 120 / 2 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 240 / 4 = 60 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 240 / 4 = 60 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 240 / 4 = 60 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 240 / 4 = 60 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Clemmensen uses conc. HCl which protonates and dehydrates/substitutes the –OH group; Wolff-Kishner is basic and leaves –OH intact.",
+        "hi": "क्लेमेंसन में सांद्र HCl –OH का निर्जलीकरण/प्रतिस्थापन कर देता है, जबकि वोल्फ-किशनर क्षारीय माध्यम में –OH को सुरक्षित रखता है।"
+      },
+      "steps": {
+        "en": [
+          "Avoid strong acid (HCl) due to –OH group.",
+          "Use basic Wolff-Kishner conditions."
+        ],
+        "hi": [
+          "–OH की सुरक्षा हेतु अम्लीय माध्यम से बचें।",
+          "वोल्फ-किशनर अपचयन चुनें।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "HCHO lacks steric hindrance and is much more reactive toward OH⁻ addition, so HCHO forms the hydride donor and is oxidized to HCOONa while PhCHO is reduced to PhCH₂OH.",
+        "hi": "HCHO पर OH⁻ का आक्रमण तीव्र होने से HCHO का ऑक्सीकरण (HCOONa) और PhCHO का अपचयन (PhCH₂OH) होता है।"
+      },
+      "steps": {
+        "en": [
+          "OH⁻ attacks the more electrophilic/less hindered HCHO.",
+          "HCHO → HCOONa; PhCHO → PhCH₂OH."
+        ],
+        "hi": [
+          "OH⁻ कम बाधा वाले HCHO पर आक्रमण करता है।",
+          "उत्पाद: PhCH₂OH और HCOONa।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 195 / 3 = 65 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 195 / 3 = 65 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 195 / 3 = 65 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 195 / 3 = 65 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 7 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 7 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 7 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 7 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 130 / 2 = 65 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 130 / 2 = 65 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 130 / 2 = 65 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 130 / 2 = 65 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 260 / 4 = 65 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 260 / 4 = 65 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 260 / 4 = 65 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 260 / 4 = 65 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 4 mol ethanal gives 2 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 2 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 2 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 2 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 195 / 3 = 65 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 195 / 3 = 65 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 195 / 3 = 65 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 195 / 3 = 65 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 8 mol ethanal gives 4 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 4 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 130 / 2 = 65 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 130 / 2 = 65 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 130 / 2 = 65 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 130 / 2 = 65 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 12 mol ethanal gives 6 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 6 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 3 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 280 / 4 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 280 / 4 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 280 / 4 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 280 / 4 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 210 / 3 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 210 / 3 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 210 / 3 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 210 / 3 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 140 / 2 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 140 / 2 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 140 / 2 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 140 / 2 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 3."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 3 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 280 / 4 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 280 / 4 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 280 / 4 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 280 / 4 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 210 / 3 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 210 / 3 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 210 / 3 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 210 / 3 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 140 / 2 = 70 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 140 / 2 = 70 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 140 / 2 = 70 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 140 / 2 = 70 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 4 + (1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(10) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 180 / 4 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 4 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 180 / 4 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 4 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 5."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 5 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 135 / 3 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 135 / 3 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 135 / 3 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 135 / 3 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×1 = 3 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 5 + (-1) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(0.1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 90 / 2 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 90 / 2 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 90 / 2 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 90 / 2 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Enolization at the terminal C-1 methyl (kinetic/thermodynamic path) followed by intramolecular attack on C-6 forms a strain-free 6-membered ring (3-methylcyclohex-2-en-1-one), strongly favored over a strained 4-membered ring.",
+        "hi": "C-1 मेथिल पर इनोलीकरण और C-6 पर आक्रमण से तनाव-मुक्त 6-सदस्यीय वलय (3-मेथिलसाइक्लोहेक्स-2-ईन-1-ऑन) बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare ring sizes from C-1 enolate (6-ring) vs C-3 enolate (4-ring).",
+          "6-membered ring is thermodynamically favored ⇒ 3-methylcyclohex-2-en-1-one."
+        ],
+        "hi": [
+          "C-1 इनोलेट से 6-सदस्यीय वलय बनता है।",
+          "उत्तर: 3-मेथिलसाइक्लोहेक्स-2-ईन-1-ऑन।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Migratory aptitude in Baeyer-Villiger follows H > 3° > 2° ≈ Ph > 1° > CH₃, so the more electron-rich group migrates to oxygen: 7-methyloxepan-2-one (oxygen inserts next to the 2°/more substituted carbon).",
+        "hi": "बेयर-विलिगर प्रवासन क्षमता H > 3° > 2° ≈ Ph > 1° > CH₃ के अनुसार अधिक इलेक्ट्रॉन-धनी समूह का प्रवासन होता है: 7-methyloxepan-2-one (oxygen inserts next to the 2°/more substituted carbon)।"
+      },
+      "steps": {
+        "en": [
+          "Apply migratory aptitude order (3° > 2° ≈ Ph > 1° > Me).",
+          "Product: 7-methyloxepan-2-one (oxygen inserts next to the 2°/more substituted carbon)."
+        ],
+        "hi": [
+          "प्रवासन क्षमता क्रम लागू करें।",
+          "उत्पाद: 7-methyloxepan-2-one (oxygen inserts next to the 2°/more substituted carbon)।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 2 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 2 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 180 / 4 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 4 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 180 / 4 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 180 / 4 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 6 + (-1) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(0.1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 2 mol ethanal gives 1 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 1 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 2 mol ethanal gives 1 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 1 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 135 / 3 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 135 / 3 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 135 / 3 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 135 / 3 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 6 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 90 / 2 = 45 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 90 / 2 = 45 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 90 / 2 = 45 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 90 / 2 = 45 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4 + (-1) = 3.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(0.1) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 5 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 5 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 200 / 4 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 200 / 4 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 6 + (0) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(1) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 150 / 3 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 150 / 3 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 5 + (0) = 5.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(1) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 7 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 7 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 100 / 2 = 50 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 100 / 2 = 50 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(1) = 4 + (0) = 4.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 4 + log₁₀(1) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 1 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 1 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 4 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 4 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×2 = 6 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 5 + (1) = 6.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 5 + log₁₀(10) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 3 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 3 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×5 = 15 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 14 mol ethanal gives 7 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 7 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 4 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 4 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 220 / 4 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 220 / 4 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×3 = 9 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 5 mol deposits 10 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 10 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0.",
+        "hi": "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "By Henderson–Hasselbalch equation, pH = pK_a + log₁₀(10) = 6 + (1) = 7.0."
+        ],
+        "hi": [
+          "हेंडरसन–हैसलबैच समीकरण से pH = 6 + log₁₀(10) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 6 mol ethanal gives 3 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 3 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 5 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 5 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 165 / 3 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 165 / 3 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 1 mol deposits 2 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 2 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal.",
+        "hi": "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O; 10 mol ethanal gives 5 mol but-2-enal."
+        ],
+        "hi": [
+          "2 CH₃CHO → CH₃CH=CHCHO + H₂O के अनुसार 5 मोल उत्पाद प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH.",
+        "hi": "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+      },
+      "steps": {
+        "en": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH; half of the formaldehyde reduces to 6 mol CH₃OH."
+        ],
+        "hi": [
+          "2 HCHO + NaOH → HCOONa + CH₃OH के अनुसार 6 मोल मेथेनॉल बनता है।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂.",
+        "hi": "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃CH₂COOH + Br₂ → CH₃CH(Br)COOH + HBr (1:1 stoichiometry), consuming 8 mol Br₂."
+        ],
+        "hi": [
+          "HVZ अभिक्रिया में प्रति मोल अम्ल 1 मोल Br₂ लगता है, अतः कुल = 8 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7.",
+        "hi": "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Decarboxylation removes the –COONa carbon as Na₂CO₃, stepping down the carbon chain by 1 to 7."
+        ],
+        "hi": [
+          "विकार्बोक्सिलीकरण से –COONa का 1 कार्बन Na₂CO₃ के रूप में निकल जाता है, अतः 7 कार्बन बचते हैं।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq.",
+        "hi": "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+      },
+      "steps": {
+        "en": [
+          "Equivalent weight = Molar mass / Basicity = 110 / 2 = 55 g/eq."
+        ],
+        "hi": [
+          "तुल्यांकी भार = मोलर द्रव्यमान / क्षारकता = 110 / 2 = 55 g/eq।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂.",
+        "hi": "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "CH₃COCH₃ + 3 I₂ + 4 NaOH → CHI₃ + CH₃COONa + 3 NaI + 3 H₂O; thus 3×4 = 12 mol I₂."
+        ],
+        "hi": [
+          "आयोडोफॉर्म अभिक्रिया में प्रति मोल ऐसीटोन 3 मोल I₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-aldehydes-ketones-and-carboxylic-acids_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag.",
+        "hi": "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+      },
+      "steps": {
+        "en": [
+          "Each –CHO reduces 2 Ag⁺ to 2 Ag(s), so 3 mol deposits 6 mol Ag."
+        ],
+        "hi": [
+          "प्रत्येक –CHO समूह 2 Ag⁺ को 2 Ag में अपचयित करता है, अतः 6 मोल Ag निक्षेपित होती है।"
+        ]
+      }
+    }
+  }
+};

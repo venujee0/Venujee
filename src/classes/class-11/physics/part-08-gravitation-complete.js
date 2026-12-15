@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys7_gvar_i2d'] = window.VENU_I2D_SVG('grav_g_var');
-  DG['phys7_pot_i2d'] = window.VENU_I2D_SVG('grav_pot');
-  DG['phys7_orbit_i2d'] = window.VENU_I2D_SVG('orbit_2d');
-  DG['phys7_kepler_i2d'] = window.VENU_I2D_SVG('kepler_2d');
+  DG['phys7_gvar_i2d'] = '<div class="i2d" data-i2d="grav_g_var"></div>';
+  DG['phys7_pot_i2d'] = '<div class="i2d" data-i2d="grav_pot"></div>';
+  DG['phys7_orbit_i2d'] = '<div class="i2d" data-i2d="orbit_2d"></div>';
+  DG['phys7_kepler_i2d'] = '<div class="i2d" data-i2d="kepler_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -47,7 +47,7 @@
       fx: [['Variation of g', 'g में परिवर्तन सूत्र', 'g = GM/R² = (4/3)πGρR ; g(h) = g R²/(R+h)² ; g(d) = g(1 − d/R) ; g\' = g − ω²R cos²λ']],
       derivEn: 'At depth d, only inner sphere of radius (R − d) and mass M\' = M(R−d)³/R³ pulls: g(d) = GM\'/(R−d)² = (GM/R³)(R − d) = g(1 − d/R).',
       derivHi: 'गहराई d पर केवल (R−d) त्रिज्या का आंतरिक गोला ही बल लगाता है: g(d) = G[M(R−d)³/R³]/(R−d)² = g(1 − d/R)।',
-      rulesEn: 'Use binomial approximation g(1 − 2h/R) ONLY when h ≪ R (typically h < 5% of R); for larger h (e.g., h = R/2 or h = R), ALWAYS use exact g R²/(R+h)²!',
+      rulesEn: 'Use binomial approximation g(1 − 2h/R) ONLY when h ≪ R (typically h &lt; 5% of R); for larger h (e.g., h = R/2 or h = R), ALWAYS use exact g R²/(R+h)²!',
       rulesHi: 'g(1 − 2h/R) केवल h ≪ R पर लगाएँ; बड़ी ऊँचाई (जैसे h = R या R/2) पर हमेशा सटीक सूत्र g R²/(R+h)² का उपयोग करें!',
       trickEn: 'For small h and d, g(h) = g(d) when d = 2h! Also, for Earth to make objects weightless at equator, ω_new = √(g/R) ≈ 17 × ω_present (day ≈ 1.4 hr)!',
       trickHi: 'छोटी ऊँचाई व गहराई के लिए d = 2h पर g समान रहता है! भूमध्य रेखा पर भारहीनता के लिए पृथ्वी की चाल वर्तमान से 17 गुना होनी चाहिए!',
@@ -65,8 +65,8 @@
       defHi: '<b>गुरुत्वीय क्षेत्र (E):</b> एकांक द्रव्यमान पर बल E = −dV/dr। <b>विभव (V):</b> अनंत से एकांक द्रव्यमान लाने में कार्य V = −GM/r (अदिश)। <b>स्व-ऊर्जा:</b> ठोस गोला −3GM²/(5R); गोलीय खोल −GM²/(2R)।',
       physEn: 'Inside a uniform spherical shell, E = 0 everywhere, yet Potential V = −GM/R is NON-ZERO and CONSTANT! Inside a solid sphere, V_center = −1.5 GM/R (1.5× surface potential).',
       physHi: 'एकसमान गोलीय खोल के भीतर क्षेत्र E = 0 होता है, पर विभव शून्य नहीं बल्कि नियत (−GM/R) रहता है! ठोस गोले के केंद्र पर विभव सतह का 1.5 गुना (−1.5 GM/R) होता है!',
-      fx: [['Field, Potential & Self-Energy', 'क्षेत्र, विभव व स्व-ऊर्जा', 'Shell(r<R): E=0, V=−GM/R ; Solid(r<R): E=GMr/R³, V=−GM(3R²−r²)/(2R³) ; Ring(axis): E=GMx/(R²+x²)^{3/2} ; U_self=−3GM²/(5R)']],
-      derivEn: 'For solid sphere (r < R): V(r) = V(R) − ∫_R^r (−GMr/R³)dr = −GM/R + (GM/2R³)(r² − R²) = −GM(3R² − r²)/(2R³).',
+      fx: [['Field, Potential & Self-Energy', 'क्षेत्र, विभव व स्व-ऊर्जा', 'Shell(r&lt;R): E=0, V=−GM/R ; Solid(r&lt;R): E=GMr/R³, V=−GM(3R²−r²)/(2R³) ; Ring(axis): E=GMx/(R²+x²)^{3/2} ; U_self=−3GM²/(5R)']],
+      derivEn: 'For solid sphere (r &lt; R): V(r) = V(R) − ∫_R^r (−GMr/R³)dr = −GM/R + (GM/2R³)(r² − R²) = −GM(3R² − r²)/(2R³).',
       derivHi: 'ठोस गोले के भीतर V(r) = V(R) − ∫_R^r E dr = −GM(3R² − r²)/(2R³) प्राप्त होता है।',
       rulesEn: 'To find field inside a spherical cavity carved out of a uniform solid sphere (density ρ): by superposition E_cavity = (4/3)πGρ (r_center_to_center) = CONSTANT vector everywhere inside the cavity!',
       rulesHi: 'समान घनत्व वाले ठोस गोले के भीतर गोलाकार कैविटी (केंद्र-अंतर d⃗) में गुरुत्वीय क्षेत्र सर्वत्र एकसमान व नियत होता है: E⃗ = (4/3)πGρ d⃗!',
@@ -175,7 +175,7 @@
       out += '<h3>2. ' + L('Basic Concept — From Scratch', 'Basic Concept – बिल्कुल शुरुआत से') + '</h3>' + orig;
       out += '<div class="def-box"><b>📘 3. ' + L('Definition & Key Terms', 'Definition और महत्वपूर्ण Terms') + ':</b> ' + L(info.defEn, info.defHi) + '</div>';
       out += '<h3>4. ' + L('Physical Meaning — What Really Happens', 'Physical Meaning – असल में क्या हो रहा है') + '</h3><p>' + L(info.physEn, info.physHi) + '</p>';
-      out += '<h3>5. ' + L('Types / Classification', 'सभी प्रकार (Types / Classification)') + '</h3><ul><li>' + L('Point Mass vs Spherical Shell vs Solid Sphere, and Bound (E < 0) vs Escape (E ≥ 0) trajectories in ' + title + '.', title + ' में बिंदु द्रव्यमान, गोलीय खोल व ठोस गोले, तथा बद्ध (E < 0) बनाम पलायन (E ≥ 0) कक्षाएँ।') + '</li></ul>';
+      out += '<h3>5. ' + L('Types / Classification', 'सभी प्रकार (Types / Classification)') + '</h3><ul><li>' + L('Point Mass vs Spherical Shell vs Solid Sphere, and Bound (E &lt; 0) vs Escape (E ≥ 0) trajectories in ' + title + '.', title + ' में बिंदु द्रव्यमान, गोलीय खोल व ठोस गोले, तथा बद्ध (E &lt; 0) बनाम पलायन (E ≥ 0) कक्षाएँ।') + '</li></ul>';
       out += '<h3>6. ' + L('All Necessary Formulas', 'सभी जरूरी Formulas') + '</h3><div class="fbox">' +
         info.fx.map(function (f) { return '<div class="frow"><div class="fl">' + L(f[0], f[1]) + '</div><div class="fx">' + f[2] + '</div></div>'; }).join('') + '</div>';
       out += '<h3>7. ' + L('Formula Derivation — Step by Step', 'Formula की Derivation – Step by Step') + '</h3><ol><li>' + L(info.derivEn, info.derivHi) + '</li></ol>';
@@ -189,15 +189,33 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', L('Apply the core formula of ' + tEn + ' directly to compute g, V, v_o, or v_e.', tHi + ' के मुख्य सूत्र से g, V, v_o या v_e की गणना करें।'), L('Substitute values into: ' + info.fx[0][2], 'मुख्य सूत्र में मान रखें: ' + info.fx[0][2]), L(info.sEn, info.sHi)],
-        ['Level 2 · Intermediate', L('Solve a ratio or altitude/depth variation problem on ' + tEn + '.', tHi + ' पर ऊँचाई/गहराई या अनुपात आधारित प्रश्न हल करें।'), L('Check whether h ≪ R holds before using linear approximation.', 'रेखीय सन्निकटन लगाने से पहले जाँचें कि h ≪ R है या नहीं।'), L(info.sEn, info.sHi)],
-        ['Level 3 · JEE Main', L('PYQ-style numerical on ' + tEn + ': ' + info.qEn.replace(/^\[[^\]]+\]\s*/, ''), tHi + ' पर JEE Main पैटर्न प्रश्न: ' + info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L('Use exact potential U = −GMm/r and keep negative signs carefully.', 'सटीक स्थितिज ऊर्जा U = −GMm/r का उपयोग करें और ऋण चिह्न का ध्यान रखें।'), L(info.sEn, info.sHi)],
-        ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L('Apply Shell Theorem, superposition, or simultaneous E and L conservation.', 'खोल प्रमेय, अध्यारोपण या ऊर्जा–कोणीय संवेग संरक्षण साथ लगाएँ।'), L(info.sEn, info.sHi)],
-        ['Level 5 · Mastery', L('[Olympiad] Analyze the cavity/tunnel/elliptical-orbit invariant in ' + tEn + '.', '[Olympiad] ' + tHi + ' में कैविटी, सुरंग या दीर्घवृत्तीय कक्षा का निश्चर (invariant) सिद्ध करें।'), L('Use negative-mass superposition or Vis-Viva equation v² = GM(2/r − 1/a).', 'ऋणात्मक द्रव्यमान अध्यारोपण या विस-वाइवा समीकरण का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Board Level', L('State, explain, and derive the core law/formula of ' + tEn + '.', tHi + ' का मुख्य नियम लिखें व सूत्र की व्युत्पत्ति करें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ];
-      lvls.forEach(function (lv, qi) {
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Find the height above Earth’s surface where g becomes g/9.'; l1Hi = 'पृथ्वी की सतह से किस ऊँचाई पर g का मान g/9 हो जाएगा?'; l1sEn = 'g(h) = g R²/(R+h)² = g/9 ⇒ R + h = 3R ⇒ h = 2R.'; l1sHi = 'g(h) = g R²/(R+h)² = g/9 ⇒ R + h = 3R ⇒ h = 2R.';
+      l2En = 'A satellite orbits at height h = R above Earth’s surface. Find the ratio of its orbital speed to surface orbital speed.'; l2Hi = 'पृथ्वी से h = R ऊँचाई पर उपग्रह की कक्षीय चाल और सतही कक्षीय चाल का अनुपात ज्ञात करें।'; l2sEn = 'v ∝ 1/√r ⇒ v_h / v₀ = √(R / 2R) = 1/√2.'; l2sHi = 'v ∝ 1/√r ⇒ v_h / v₀ = √(R / 2R) = 1/√2.';
+      l3En = '[JEE Main] A body is projected vertically upward from Earth’s surface with speed v = v_e / √2 (where v_e = √(2GM/R)). Find the maximum height reached above Earth’s surface.'; l3Hi = '[JEE Main] पृथ्वी की सतह से एक पिंड v = v_e/√2 चाल से ठीक ऊपर फेंका जाता है। सतह से अधिकतम ऊँचाई ज्ञात करें।'; l3sEn = '½m(GM/R) − GMm/R = −GMm/(R + h) ⇒ −GMm/(2R) = −GMm/(R + h) ⇒ R + h = 2R ⇒ h = R!'; l3sHi = '½m(GM/R) − GMm/R = −GMm/(R + h) ⇒ −GMm/(2R) = −GMm/(R + h) ⇒ R + h = 2R ⇒ h = R!';
+      l5En = '[Olympiad / Irodov] A planet of mass m moves in an elliptical orbit around the Sun (mass M) with semi-major axis a and eccentricity e. Find the angular momentum L of the planet and the time taken to travel from perihelion to the end of the minor axis (θ = π/2? No, minor-axis end!).'; l5Hi = '[Olympiad / Irodov] सूर्य (M) के चारों ओर a अर्ध-दीर्घ अक्ष व e उत्केंद्रता के दीर्घवृत्त में घूमते ग्रह (m) का कोणीय संवेग L और उपसौर से लघु-अक्ष के सिरे तक जाने का समय ज्ञात करें।'; l5sEn = 'L = m √[GM a (1 − e²)]. By Kepler’s 2nd Law, time is proportional to area swept from focus S: Area = ¼(π a b) − ½(a e) b = ab(π/4 − e/2). Since total period T sweeps πab, t = T (1/4 − e/(2π))!'; l5sHi = 'L = m √[GM a (1 − e²)]. By Kepler’s 2nd Law, time is proportional to area swept from focus S: Area = ¼(π a b) − ½(a e) b = ab(π/4 − e/2). Since total period T sweeps πab, t = T (1/4 − e/(2π))!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
         out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
           '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
           '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
@@ -210,10 +228,10 @@
     return {
       h: sec.h,
       dg: info.dgOverride || sec.dg || null,
-      d3: (use3D ? (info.d3Key || 'orbit3d') : null) || sec.d3 || null,
+      d3: use3D ? (info.d3Key || 'orbit3d') : null,
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-differential-equations"]={"questions": [{"id": "maths-differential-equations_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + 12i)| ≤ 6, maximum value of |z − (-12 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 12i)| ≤ 6 हो, तो |z − (-12 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "14.06", "hi": "14.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "2.06", "hi": "2.06"}]}, {"id": "maths-differential-equations_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^1004 is divided by prime 19:", "hi": "[ओलंपियाड] 10^1004 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "17", "hi": "17"}, {"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}]}, {"id": "maths-differential-equations_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "2604.17", "hi": "2604.17"}, {"en": "12.5", "hi": "12.5"}, {"en": "15625", "hi": "15625"}, {"en": "7812.5", "hi": "7812.5"}]}, {"id": "maths-differential-equations_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-differential-equations_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "29", "hi": "29"}, {"en": "36", "hi": "36"}, {"en": "45", "hi": "45"}, {"en": "181440", "hi": "181440"}]}, {"id": "maths-differential-equations_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-12 + -4i)| ≤ 6, maximum value of |z − (-6 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -4i)| ≤ 6 हो, तो |z − (-6 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "6.32", "hi": "6.32"}, {"en": "12.32", "hi": "12.32"}, {"en": "15.32", "hi": "15.32"}, {"en": "0.32", "hi": "0.32"}]}, {"id": "maths-differential-equations_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^313 is divided by prime 11:", "hi": "[ओलंपियाड] 5^313 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "1000", "hi": "1000"}, {"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}]}, {"id": "maths-differential-equations_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-differential-equations_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "697", "hi": "697"}, {"en": "680", "hi": "680"}, {"en": "677", "hi": "677"}, {"en": "4080", "hi": "4080"}]}, {"id": "maths-differential-equations_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + 0i)| ≤ 5, maximum value of |z − (4 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 0i)| ≤ 5 हो, तो |z − (4 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "10.2", "hi": "10.2"}, {"en": "5.2", "hi": "5.2"}, {"en": "15.2", "hi": "15.2"}, {"en": "18.2", "hi": "18.2"}]}, {"id": "maths-differential-equations_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^751 is divided by prime 19:", "hi": "[ओलंपियाड] 16^751 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-differential-equations_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}, {"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}]}, {"id": "maths-differential-equations_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "220", "hi": "220"}, {"en": "5040", "hi": "5040"}, {"en": "210", "hi": "210"}, {"en": "206", "hi": "206"}]}, {"id": "maths-differential-equations_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 8i)| ≤ 1, maximum value of |z − (8 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 8i)| ≤ 1 हो, तो |z − (8 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "24.59", "hi": "24.59"}, {"en": "21.59", "hi": "21.59"}, {"en": "19.59", "hi": "19.59"}, {"en": "20.59", "hi": "20.59"}]}, {"id": "maths-differential-equations_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^185 is divided by prime 5:", "hi": "[ओलंपियाड] 4^185 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q021", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}]}, {"id": "maths-differential-equations_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-differential-equations_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "456", "hi": "456"}, {"en": "332640", "hi": "332640"}, {"en": "462", "hi": "462"}, {"en": "473", "hi": "473"}]}, {"id": "maths-differential-equations_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (7 + 2i)| ≤ 2, maximum value of |z − (5 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 2i)| ≤ 2 हो, तो |z − (5 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "4.24", "hi": "4.24"}, {"en": "7.24", "hi": "7.24"}, {"en": "0.24", "hi": "0.24"}, {"en": "2.24", "hi": "2.24"}]}, {"id": "maths-differential-equations_Q025", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^85 is divided by prime 5:", "hi": "[ओलंपियाड] 2^85 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-differential-equations_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}]}, {"id": "maths-differential-equations_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8568", "hi": "8568"}, {"en": "8563", "hi": "8563"}, {"en": "8586", "hi": "8586"}, {"en": "1028160", "hi": "1028160"}]}, {"id": "maths-differential-equations_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + -8i)| ≤ 3, maximum value of |z − (1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -8i)| ≤ 3 हो, तो |z − (1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "9.4", "hi": "9.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "3.4", "hi": "3.4"}, {"en": "12.4", "hi": "12.4"}]}, {"id": "maths-differential-equations_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^45 is divided by prime 7:", "hi": "[ओलंपियाड] 3^45 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "682.67", "hi": "682.67"}, {"en": "4096", "hi": "4096"}, {"en": "2048.0", "hi": "2048.0"}]}, {"id": "maths-differential-equations_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}]}, {"id": "maths-differential-equations_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "42", "hi": "42"}, {"en": "210", "hi": "210"}, {"en": "32", "hi": "32"}]}, {"id": "maths-differential-equations_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 2i)| ≤ 3, maximum value of |z − (-2 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 2i)| ≤ 3 हो, तो |z − (-2 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "10.12", "hi": "10.12"}, {"en": "1.12", "hi": "1.12"}, {"en": "4.12", "hi": "4.12"}, {"en": "7.12", "hi": "7.12"}]}, {"id": "maths-differential-equations_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^1207 is divided by prime 19:", "hi": "[ओलंपियाड] 9^1207 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}]}, {"id": "maths-differential-equations_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "8", "hi": "8"}, {"en": "1.0", "hi": "1.0"}, {"en": "1.33", "hi": "1.33"}]}, {"id": "maths-differential-equations_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}]}, {"id": "maths-differential-equations_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1709", "hi": "1709"}, {"en": "8648640", "hi": "8648640"}, {"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}]}, {"id": "maths-differential-equations_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 0i)| ≤ 2, maximum value of |z − (-6 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 0i)| ≤ 2 हो, तो |z − (-6 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "22.46", "hi": "22.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "19.46", "hi": "19.46"}, {"en": "15.46", "hi": "15.46"}]}, {"id": "maths-differential-equations_Q042", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^182 is divided by prime 5:", "hi": "[ओलंपियाड] 2^182 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}]}, {"id": "maths-differential-equations_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "14", "hi": "14"}, {"en": "5040", "hi": "5040"}, {"en": "1", "hi": "1"}, {"en": "7", "hi": "7"}]}, {"id": "maths-differential-equations_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + -3i)| ≤ 2, maximum value of |z − (-7 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -3i)| ≤ 2 हो, तो |z − (-7 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "2.47", "hi": "2.47"}, {"en": "9.47", "hi": "9.47"}, {"en": "6.47", "hi": "6.47"}, {"en": "4.47", "hi": "4.47"}]}, {"id": "maths-differential-equations_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^274 is divided by prime 13:", "hi": "[ओलंपियाड] 9^274 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}]}, {"id": "maths-differential-equations_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "10648", "hi": "10648"}, {"en": "1774.67", "hi": "1774.67"}]}, {"id": "maths-differential-equations_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}]}, {"id": "maths-differential-equations_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-differential-equations_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "60480", "hi": "60480"}, {"en": "93", "hi": "93"}, {"en": "78", "hi": "78"}, {"en": "84", "hi": "84"}]}, {"id": "maths-differential-equations_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (9 + -12i)| ≤ 3, maximum value of |z − (2 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -12i)| ≤ 3 हो, तो |z − (2 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.46", "hi": "14.46"}, {"en": "20.46", "hi": "20.46"}, {"en": "23.46", "hi": "23.46"}, {"en": "17.46", "hi": "17.46"}]}, {"id": "maths-differential-equations_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^1130 is divided by prime 17:", "hi": "[ओलंपियाड] 6^1130 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "4.5", "hi": "4.5"}, {"en": "121.5", "hi": "121.5"}, {"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}]}, {"id": "maths-differential-equations_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}]}, {"id": "maths-differential-equations_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4999", "hi": "4999"}, {"en": "5005", "hi": "5005"}, {"en": "5020", "hi": "5020"}, {"en": "3603600", "hi": "3603600"}]}, {"id": "maths-differential-equations_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + 12i)| ≤ 5, maximum value of |z − (2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 12i)| ≤ 5 हो, तो |z − (2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "13.03", "hi": "13.03"}, {"en": "26.03", "hi": "26.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "23.03", "hi": "23.03"}]}, {"id": "maths-differential-equations_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^1032 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1032 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "2916.0", "hi": "2916.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "5832", "hi": "5832"}]}, {"id": "maths-differential-equations_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}]}, {"id": "maths-differential-equations_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "72", "hi": "72"}, {"en": "34", "hi": "34"}, {"en": "36", "hi": "36"}, {"en": "45", "hi": "45"}]}, {"id": "maths-differential-equations_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -2i)| ≤ 6, maximum value of |z − (0 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -2i)| ≤ 6 हो, तो |z − (0 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "18.0", "hi": "18.0"}]}, {"id": "maths-differential-equations_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^261 is divided by prime 5:", "hi": "[ओलंपियाड] 4^261 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}]}, {"id": "maths-differential-equations_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 5i)| ≤ 3, maximum value of |z − (-8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 5i)| ≤ 3 हो, तो |z − (-8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "23.81", "hi": "23.81"}, {"en": "17.81", "hi": "17.81"}, {"en": "20.81", "hi": "20.81"}, {"en": "26.81", "hi": "26.81"}]}, {"id": "maths-differential-equations_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^430 is divided by prime 7:", "hi": "[ओलंपियाड] 5^430 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "57.17", "hi": "57.17"}, {"en": "171.5", "hi": "171.5"}, {"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "maths-differential-equations_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -9i)| ≤ 1, maximum value of |z − (8 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -9i)| ≤ 1 हो, तो |z − (8 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-differential-equations_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^140 is divided by prime 19:", "hi": "[ओलंपियाड] 12^140 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-differential-equations_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "10.5", "hi": "10.5"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "9261", "hi": "9261"}, {"en": "4630.5", "hi": "4630.5"}]}, {"id": "maths-differential-equations_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11433", "hi": "11433"}, {"en": "57657600", "hi": "57657600"}, {"en": "11440", "hi": "11440"}, {"en": "11456", "hi": "11456"}]}, {"id": "maths-differential-equations_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 2, maximum value of |z − (-3 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 2 हो, तो |z − (-3 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "17.8", "hi": "17.8"}, {"en": "24.8", "hi": "24.8"}, {"en": "21.8", "hi": "21.8"}, {"en": "19.8", "hi": "19.8"}]}, {"id": "maths-differential-equations_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^204 is divided by prime 17:", "hi": "[ओलंपियाड] 13^204 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "665.5", "hi": "665.5"}, {"en": "5.5", "hi": "5.5"}, {"en": "1331", "hi": "1331"}, {"en": "221.83", "hi": "221.83"}]}, {"id": "maths-differential-equations_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-differential-equations_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "936", "hi": "936"}, {"en": "665280", "hi": "665280"}, {"en": "924", "hi": "924"}, {"en": "918", "hi": "918"}]}, {"id": "maths-differential-equations_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 12i)| ≤ 5, maximum value of |z − (-2 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 12i)| ≤ 5 हो, तो |z − (-2 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "16.28", "hi": "16.28"}, {"en": "11.28", "hi": "11.28"}, {"en": "21.28", "hi": "21.28"}, {"en": "24.28", "hi": "24.28"}]}, {"id": "maths-differential-equations_Q083", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^343 is divided by prime 7:", "hi": "[ओलंपियाड] 2^343 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-differential-equations_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1680", "hi": "1680"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "70", "hi": "70"}]}, {"id": "maths-differential-equations_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -4i)| ≤ 6, maximum value of |z − (-7 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -4i)| ≤ 6 हो, तो |z − (-7 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "19.15", "hi": "19.15"}, {"en": "7.15", "hi": "7.15"}, {"en": "22.15", "hi": "22.15"}, {"en": "13.15", "hi": "13.15"}]}, {"id": "maths-differential-equations_Q088", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^123 is divided by prime 13:", "hi": "[ओलंपियाड] 12^123 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}]}, {"id": "maths-differential-equations_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 7i)| ≤ 1, maximum value of |z − (11 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 7i)| ≤ 1 हो, तो |z − (11 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "13.22", "hi": "13.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "10.22", "hi": "10.22"}, {"en": "8.22", "hi": "8.22"}]}, {"id": "maths-differential-equations_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^277 is divided by prime 5:", "hi": "[ओलंपियाड] 4^277 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}]}, {"id": "maths-differential-equations_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "11", "hi": "11"}, {"en": "21", "hi": "21"}, {"en": "360", "hi": "360"}]}, {"id": "maths-differential-equations_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 2i)| ≤ 6, maximum value of |z − (-4 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 2i)| ≤ 6 हो, तो |z − (-4 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "12.73", "hi": "12.73"}, {"en": "21.73", "hi": "21.73"}, {"en": "18.73", "hi": "18.73"}, {"en": "6.73", "hi": "6.73"}]}, {"id": "maths-differential-equations_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^141 is divided by prime 13:", "hi": "[ओलंपियाड] 2^141 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "10.67", "hi": "10.67"}, {"en": "32.0", "hi": "32.0"}, {"en": "64", "hi": "64"}]}, {"id": "maths-differential-equations_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "25, (100, 0)", "hi": "25, (100, 0)"}]}, {"id": "maths-differential-equations_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "364", "hi": "364"}, {"en": "378", "hi": "378"}, {"en": "2184", "hi": "2184"}, {"en": "361", "hi": "361"}]}, {"id": "maths-differential-equations_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 1, maximum value of |z − (8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 1 हो, तो |z − (8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-differential-equations_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^665 is divided by prime 11:", "hi": "[ओलंपियाड] 2^665 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "6859", "hi": "6859"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "1143.17", "hi": "1143.17"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "maths-differential-equations_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}]}, {"id": "maths-differential-equations_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "66", "hi": "66"}, {"en": "110", "hi": "110"}, {"en": "53", "hi": "53"}]}, {"id": "maths-differential-equations_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -4i)| ≤ 6, maximum value of |z − (-7 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -4i)| ≤ 6 हो, तो |z − (-7 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "24.03", "hi": "24.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "12.03", "hi": "12.03"}, {"en": "27.03", "hi": "27.03"}]}, {"id": "maths-differential-equations_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^1317 is divided by prime 19:", "hi": "[ओलंपियाड] 14^1317 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-differential-equations_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "216", "hi": "216"}]}, {"id": "maths-differential-equations_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-differential-equations_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1282", "hi": "1282"}, {"en": "1300", "hi": "1300"}, {"en": "1287", "hi": "1287"}, {"en": "154440", "hi": "154440"}]}, {"id": "maths-differential-equations_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -11i)| ≤ 2, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -11i)| ≤ 2 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-differential-equations_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^367 is divided by prime 7:", "hi": "[ओलंपियाड] 2^367 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "1728", "hi": "1728"}, {"en": "288.0", "hi": "288.0"}]}, {"id": "maths-differential-equations_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 11i)| ≤ 4, maximum value of |z − (3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 11i)| ≤ 4 हो, तो |z − (3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "5.06", "hi": "5.06"}, {"en": "13.06", "hi": "13.06"}, {"en": "16.06", "hi": "16.06"}, {"en": "9.06", "hi": "9.06"}]}, {"id": "maths-differential-equations_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^1014 is divided by prime 19:", "hi": "[ओलंपियाड] 7^1014 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}]}, {"id": "maths-differential-equations_Q120", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 6i)| ≤ 6, maximum value of |z − (0 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 6i)| ≤ 6 हो, तो |z − (0 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "5.7", "hi": "5.7"}, {"en": "20.7", "hi": "20.7"}, {"en": "17.7", "hi": "17.7"}]}, {"id": "maths-differential-equations_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^971 is divided by prime 19:", "hi": "[ओलंपियाड] 10^971 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "98017920", "hi": "98017920"}, {"en": "19448", "hi": "19448"}, {"en": "19465", "hi": "19465"}, {"en": "19441", "hi": "19441"}]}, {"id": "maths-differential-equations_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -8i)| ≤ 1, maximum value of |z − (-3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -8i)| ≤ 1 हो, तो |z − (-3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "24.59", "hi": "24.59"}, {"en": "21.59", "hi": "21.59"}, {"en": "20.59", "hi": "20.59"}, {"en": "19.59", "hi": "19.59"}]}, {"id": "maths-differential-equations_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^66 is divided by prime 5:", "hi": "[ओलंपियाड] 3^66 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "22", "hi": "22"}, {"en": "28", "hi": "28"}, {"en": "36", "hi": "36"}, {"en": "20160", "hi": "20160"}]}, {"id": "maths-differential-equations_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -6i)| ≤ 2, maximum value of |z − (5 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -6i)| ≤ 2 हो, तो |z − (5 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "10.82", "hi": "10.82"}, {"en": "8.82", "hi": "8.82"}, {"en": "15.82", "hi": "15.82"}, {"en": "12.82", "hi": "12.82"}]}, {"id": "maths-differential-equations_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^901 is divided by prime 19:", "hi": "[ओलंपियाड] 9^901 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-differential-equations_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "11.5", "hi": "11.5"}, {"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-differential-equations_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -4i)| ≤ 2, maximum value of |z − (7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -4i)| ≤ 2 हो, तो |z − (7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "13.23", "hi": "13.23"}, {"en": "20.23", "hi": "20.23"}, {"en": "17.23", "hi": "17.23"}, {"en": "15.23", "hi": "15.23"}]}, {"id": "maths-differential-equations_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^249 is divided by prime 19:", "hi": "[ओलंपियाड] 16^249 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-differential-equations_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}]}, {"id": "maths-differential-equations_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "66", "hi": "66"}, {"en": "132", "hi": "132"}, {"en": "64", "hi": "64"}]}, {"id": "maths-differential-equations_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 10i)| ≤ 3, maximum value of |z − (12 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 10i)| ≤ 3 हो, तो |z − (12 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "9.65", "hi": "9.65"}, {"en": "12.65", "hi": "12.65"}, {"en": "18.65", "hi": "18.65"}, {"en": "15.65", "hi": "15.65"}]}, {"id": "maths-differential-equations_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^467 is divided by prime 7:", "hi": "[ओलंपियाड] 4^467 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "512", "hi": "512"}, {"en": "85.33", "hi": "85.33"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-differential-equations_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}]}, {"id": "maths-differential-equations_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}, {"en": "336", "hi": "336"}, {"en": "64", "hi": "64"}]}, {"id": "maths-differential-equations_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -2i)| ≤ 4, maximum value of |z − (1 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -2i)| ≤ 4 हो, तो |z − (1 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "14.3", "hi": "14.3"}, {"en": "6.3", "hi": "6.3"}, {"en": "10.3", "hi": "10.3"}, {"en": "17.3", "hi": "17.3"}]}, {"id": "maths-differential-equations_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^428 is divided by prime 13:", "hi": "[ओलंपियाड] 4^428 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2520", "hi": "2520"}, {"en": "21", "hi": "21"}, {"en": "28", "hi": "28"}, {"en": "16", "hi": "16"}]}, {"id": "maths-differential-equations_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -6i)| ≤ 1, maximum value of |z − (-3 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -6i)| ≤ 1 हो, तो |z − (-3 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "13.37", "hi": "13.37"}, {"en": "16.37", "hi": "16.37"}, {"en": "11.37", "hi": "11.37"}, {"en": "12.37", "hi": "12.37"}]}, {"id": "maths-differential-equations_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^201 is divided by prime 5:", "hi": "[ओलंपियाड] 3^201 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}]}, {"id": "maths-differential-equations_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "240240", "hi": "240240"}, {"en": "2016", "hi": "2016"}, {"en": "2002", "hi": "2002"}, {"en": "1997", "hi": "1997"}]}, {"id": "maths-differential-equations_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 2i)| ≤ 2, maximum value of |z − (7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 2i)| ≤ 2 हो, तो |z − (7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "6.94", "hi": "6.94"}, {"en": "13.94", "hi": "13.94"}, {"en": "10.94", "hi": "10.94"}, {"en": "8.94", "hi": "8.94"}]}, {"id": "maths-differential-equations_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^1186 is divided by prime 19:", "hi": "[ओलंपियाड] 2^1186 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "3375", "hi": "3375"}, {"en": "7.5", "hi": "7.5"}, {"en": "562.5", "hi": "562.5"}, {"en": "1687.5", "hi": "1687.5"}]}, {"id": "maths-differential-equations_Q154", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "120", "hi": "120"}, {"en": "103", "hi": "103"}, {"en": "210", "hi": "210"}]}, {"id": "maths-differential-equations_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -8i)| ≤ 6, maximum value of |z − (-1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -8i)| ≤ 6 हो, तो |z − (-1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "13.65", "hi": "13.65"}, {"en": "28.65", "hi": "28.65"}, {"en": "19.65", "hi": "19.65"}, {"en": "25.65", "hi": "25.65"}]}, {"id": "maths-differential-equations_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^174 is divided by prime 11:", "hi": "[ओलंपियाड] 6^174 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}]}, {"id": "maths-differential-equations_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}]}, {"id": "maths-differential-equations_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -3i)| ≤ 4, maximum value of |z − (-2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -3i)| ≤ 4 हो, तो |z − (-2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "19.73", "hi": "19.73"}, {"en": "12.73", "hi": "12.73"}, {"en": "16.73", "hi": "16.73"}, {"en": "8.73", "hi": "8.73"}]}, {"id": "maths-differential-equations_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^253 is divided by prime 5:", "hi": "[ओलंपियाड] 4^253 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -1i)| ≤ 1, maximum value of |z − (3 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -1i)| ≤ 1 हो, तो |z − (3 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "9.77", "hi": "9.77"}, {"en": "14.77", "hi": "14.77"}, {"en": "10.77", "hi": "10.77"}, {"en": "11.77", "hi": "11.77"}]}, {"id": "maths-differential-equations_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^56 is divided by prime 7:", "hi": "[ओलंपियाड] 5^56 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "2197", "hi": "2197"}, {"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "maths-differential-equations_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "462", "hi": "462"}, {"en": "457", "hi": "457"}, {"en": "55440", "hi": "55440"}, {"en": "473", "hi": "473"}]}, {"id": "maths-differential-equations_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 11i)| ≤ 4, maximum value of |z − (9 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 11i)| ≤ 4 हो, तो |z − (9 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-differential-equations_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^94 is divided by prime 7:", "hi": "[ओलंपियाड] 4^94 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}]}, {"id": "maths-differential-equations_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -5i)| ≤ 3, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -5i)| ≤ 3 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.08", "hi": "9.08"}, {"en": "3.08", "hi": "3.08"}, {"en": "12.08", "hi": "12.08"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "maths-differential-equations_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^92 is divided by prime 7:", "hi": "[ओलंपियाड] 3^92 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "171", "hi": "171"}, {"en": "306", "hi": "306"}, {"en": "153", "hi": "153"}, {"en": "151", "hi": "151"}]}, {"id": "maths-differential-equations_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -4i)| ≤ 5, maximum value of |z − (8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -4i)| ≤ 5 हो, तो |z − (8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "32.84", "hi": "32.84"}, {"en": "24.84", "hi": "24.84"}, {"en": "19.84", "hi": "19.84"}, {"en": "29.84", "hi": "29.84"}]}, {"id": "maths-differential-equations_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^282 is divided by prime 13:", "hi": "[ओलंपियाड] 10^282 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 10i)| ≤ 2, maximum value of |z − (5 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 10i)| ≤ 2 हो, तो |z − (5 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "20.4", "hi": "20.4"}, {"en": "25.4", "hi": "25.4"}, {"en": "22.4", "hi": "22.4"}, {"en": "18.4", "hi": "18.4"}]}, {"id": "maths-differential-equations_Q176", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^889 is divided by prime 17:", "hi": "[ओलंपियाड] 2^889 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1380", "hi": "1380"}, {"en": "1365", "hi": "1365"}, {"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}]}, {"id": "maths-differential-equations_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 0i)| ≤ 1, maximum value of |z − (-3 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 0i)| ≤ 1 हो, तो |z − (-3 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "12.4", "hi": "12.4"}, {"en": "15.4", "hi": "15.4"}]}, {"id": "maths-differential-equations_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^966 is divided by prime 17:", "hi": "[ओलंपियाड] 5^966 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "136", "hi": "136"}, {"en": "118", "hi": "118"}, {"en": "240", "hi": "240"}, {"en": "120", "hi": "120"}]}, {"id": "maths-differential-equations_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 2i)| ≤ 1, maximum value of |z − (9 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 2i)| ≤ 1 हो, तो |z − (9 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "20.1", "hi": "20.1"}, {"en": "21.1", "hi": "21.1"}, {"en": "22.1", "hi": "22.1"}, {"en": "25.1", "hi": "25.1"}]}, {"id": "maths-differential-equations_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^124 is divided by prime 11:", "hi": "[ओलंपियाड] 8^124 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}]}, {"id": "maths-differential-equations_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 0i)| ≤ 2, maximum value of |z − (5 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 0i)| ≤ 2 हो, तो |z − (5 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "10.82", "hi": "10.82"}, {"en": "15.82", "hi": "15.82"}, {"en": "8.82", "hi": "8.82"}, {"en": "12.82", "hi": "12.82"}]}, {"id": "maths-differential-equations_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^171 is divided by prime 5:", "hi": "[ओलंपियाड] 3^171 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -2i)| ≤ 4, maximum value of |z − (-4 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -2i)| ≤ 4 हो, तो |z − (-4 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "6.05", "hi": "6.05"}, {"en": "10.05", "hi": "10.05"}, {"en": "17.05", "hi": "17.05"}, {"en": "14.05", "hi": "14.05"}]}, {"id": "maths-differential-equations_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^714 is divided by prime 11:", "hi": "[ओलंपियाड] 10^714 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}]}, {"id": "maths-differential-equations_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "42", "hi": "42"}, {"en": "21", "hi": "21"}, {"en": "19", "hi": "19"}]}, {"id": "maths-differential-equations_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 0i)| ≤ 4, maximum value of |z − (7 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 0i)| ≤ 4 हो, तो |z − (7 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "11.47", "hi": "11.47"}, {"en": "8.47", "hi": "8.47"}, {"en": "4.47", "hi": "4.47"}, {"en": "0.47", "hi": "0.47"}]}, {"id": "maths-differential-equations_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^504 is divided by prime 11:", "hi": "[ओलंपियाड] 9^504 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}]}, {"id": "maths-differential-equations_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 11i)| ≤ 4, maximum value of |z − (2 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 11i)| ≤ 4 हो, तो |z − (2 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "7.81", "hi": "7.81"}, {"en": "3.81", "hi": "3.81"}, {"en": "11.81", "hi": "11.81"}, {"en": "14.81", "hi": "14.81"}]}, {"id": "maths-differential-equations_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^289 is divided by prime 5:", "hi": "[ओलंपियाड] 3^289 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-differential-equations_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}]}, {"id": "maths-differential-equations_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 10i)| ≤ 6, maximum value of |z − (11 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 10i)| ≤ 6 हो, तो |z − (11 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "26.63", "hi": "26.63"}, {"en": "35.63", "hi": "35.63"}, {"en": "20.63", "hi": "20.63"}, {"en": "32.63", "hi": "32.63"}]}, {"id": "maths-differential-equations_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^469 is divided by prime 11:", "hi": "[ओलंपियाड] 6^469 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "4.5", "hi": "4.5"}, {"en": "27", "hi": "27"}, {"en": "1.5", "hi": "1.5"}, {"en": "13.5", "hi": "13.5"}]}, {"id": "maths-differential-equations_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}]}, {"id": "maths-differential-equations_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -2i)| ≤ 4, maximum value of |z − (-10 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -2i)| ≤ 4 हो, तो |z − (-10 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "16.22", "hi": "16.22"}, {"en": "5.22", "hi": "5.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "13.22", "hi": "13.22"}]}, {"id": "maths-differential-equations_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^381 is divided by prime 7:", "hi": "[ओलंपियाड] 3^381 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "715", "hi": "715"}, {"en": "711", "hi": "711"}, {"en": "728", "hi": "728"}, {"en": "17160", "hi": "17160"}]}, {"id": "maths-differential-equations_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 6i)| ≤ 4, maximum value of |z − (4 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 6i)| ≤ 4 हो, तो |z − (4 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "16.65", "hi": "16.65"}, {"en": "8.65", "hi": "8.65"}, {"en": "12.65", "hi": "12.65"}, {"en": "19.65", "hi": "19.65"}]}, {"id": "maths-differential-equations_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^718 is divided by prime 13:", "hi": "[ओलंपियाड] 9^718 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-differential-equations_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}]}, {"id": "maths-differential-equations_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -4i)| ≤ 5, maximum value of |z − (10 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -4i)| ≤ 5 हो, तो |z − (10 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "23.0", "hi": "23.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-differential-equations_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^415 is divided by prime 13:", "hi": "[ओलंपियाड] 12^415 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "81", "hi": "81"}, {"en": "84", "hi": "84"}, {"en": "504", "hi": "504"}, {"en": "93", "hi": "93"}]}, {"id": "maths-differential-equations_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + -7i)| ≤ 1, maximum value of |z − (1 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -7i)| ≤ 1 हो, तो |z − (1 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "3.47", "hi": "3.47"}, {"en": "8.47", "hi": "8.47"}, {"en": "4.47", "hi": "4.47"}, {"en": "5.47", "hi": "5.47"}]}, {"id": "maths-differential-equations_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^1437 is divided by prime 19:", "hi": "[ओलंपियाड] 8^1437 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}]}, {"id": "maths-differential-equations_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "204", "hi": "204"}, {"en": "210", "hi": "210"}, {"en": "151200", "hi": "151200"}, {"en": "220", "hi": "220"}]}, {"id": "maths-differential-equations_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -1i)| ≤ 5, maximum value of |z − (-11 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -1i)| ≤ 5 हो, तो |z − (-11 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "25.62", "hi": "25.62"}, {"en": "28.62", "hi": "28.62"}, {"en": "15.62", "hi": "15.62"}, {"en": "20.62", "hi": "20.62"}]}, {"id": "maths-differential-equations_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^421 is divided by prime 7:", "hi": "[ओलंपियाड] 4^421 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "247", "hi": "247"}, {"en": "262", "hi": "262"}, {"en": "30240", "hi": "30240"}, {"en": "252", "hi": "252"}]}, {"id": "maths-differential-equations_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + -1i)| ≤ 3, maximum value of |z − (10 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -1i)| ≤ 3 हो, तो |z − (10 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "12.37", "hi": "12.37"}, {"en": "18.37", "hi": "18.37"}, {"en": "15.37", "hi": "15.37"}, {"en": "9.37", "hi": "9.37"}]}, {"id": "maths-differential-equations_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^80 is divided by prime 7:", "hi": "[ओलंपियाड] 6^80 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-differential-equations_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3056", "hi": "3056"}, {"en": "73440", "hi": "73440"}, {"en": "3078", "hi": "3078"}, {"en": "3060", "hi": "3060"}]}, {"id": "maths-differential-equations_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -1i)| ≤ 3, maximum value of |z − (8 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -1i)| ≤ 3 हो, तो |z − (8 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-differential-equations_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^281 is divided by prime 5:", "hi": "[ओलंपियाड] 4^281 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -3i)| ≤ 2, maximum value of |z − (0 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -3i)| ≤ 2 हो, तो |z − (0 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "11.32", "hi": "11.32"}, {"en": "4.32", "hi": "4.32"}, {"en": "8.32", "hi": "8.32"}, {"en": "6.32", "hi": "6.32"}]}, {"id": "maths-differential-equations_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^1391 is divided by prime 19:", "hi": "[ओलंपियाड] 10^1391 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "125", "hi": "125"}, {"en": "20.83", "hi": "20.83"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "maths-differential-equations_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}]}, {"id": "maths-differential-equations_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -2i)| ≤ 4, maximum value of |z − (-7 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -2i)| ≤ 4 हो, तो |z − (-7 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "18.87", "hi": "18.87"}, {"en": "10.87", "hi": "10.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "21.87", "hi": "21.87"}]}, {"id": "maths-differential-equations_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^167 is divided by prime 11:", "hi": "[ओलंपियाड] 2^167 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}]}, {"id": "maths-differential-equations_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}]}, {"id": "maths-differential-equations_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "120", "hi": "120"}, {"en": "26", "hi": "26"}]}, {"id": "maths-differential-equations_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 1i)| ≤ 4, maximum value of |z − (5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 1i)| ≤ 4 हो, तो |z − (5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "7.61", "hi": "7.61"}, {"en": "0.39", "hi": "0.39"}, {"en": "3.61", "hi": "3.61"}, {"en": "10.61", "hi": "10.61"}]}, {"id": "maths-differential-equations_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^100 is divided by prime 13:", "hi": "[ओलंपियाड] 2^100 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "2456.5", "hi": "2456.5"}, {"en": "4913", "hi": "4913"}, {"en": "818.83", "hi": "818.83"}, {"en": "8.5", "hi": "8.5"}]}, {"id": "maths-differential-equations_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "452", "hi": "452"}, {"en": "470", "hi": "470"}, {"en": "2730", "hi": "2730"}, {"en": "455", "hi": "455"}]}, {"id": "maths-differential-equations_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 8i)| ≤ 5, maximum value of |z − (-9 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 8i)| ≤ 5 हो, तो |z − (-9 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "10.05", "hi": "10.05"}, {"en": "5.05", "hi": "5.05"}, {"en": "15.05", "hi": "15.05"}, {"en": "18.05", "hi": "18.05"}]}, {"id": "maths-differential-equations_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^143 is divided by prime 5:", "hi": "[ओलंपियाड] 4^143 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}]}, {"id": "maths-differential-equations_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -11i)| ≤ 4, maximum value of |z − (-1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -11i)| ≤ 4 हो, तो |z − (-1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "2.71", "hi": "2.71"}, {"en": "10.71", "hi": "10.71"}, {"en": "13.71", "hi": "13.71"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "maths-differential-equations_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^839 is divided by prime 17:", "hi": "[ओलंपियाड] 9^839 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}]}, {"id": "maths-differential-equations_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -4i)| ≤ 3, maximum value of |z − (7 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -4i)| ≤ 3 हो, तो |z − (7 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "17.25", "hi": "17.25"}, {"en": "26.25", "hi": "26.25"}, {"en": "23.25", "hi": "23.25"}, {"en": "20.25", "hi": "20.25"}]}, {"id": "maths-differential-equations_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^205 is divided by prime 7:", "hi": "[ओलंपियाड] 4^205 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-differential-equations_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "90", "hi": "90"}, {"en": "55", "hi": "55"}, {"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}]}, {"id": "maths-differential-equations_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + -10i)| ≤ 2, maximum value of |z − (-6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -10i)| ≤ 2 हो, तो |z − (-6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "23.68", "hi": "23.68"}, {"en": "18.68", "hi": "18.68"}, {"en": "20.68", "hi": "20.68"}, {"en": "16.68", "hi": "16.68"}]}, {"id": "maths-differential-equations_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^227 is divided by prime 19:", "hi": "[ओलंपियाड] 10^227 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}]}, {"id": "maths-differential-equations_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + 5i)| ≤ 6, maximum value of |z − (-2 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 5i)| ≤ 6 हो, तो |z − (-2 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "22.15", "hi": "22.15"}, {"en": "13.15", "hi": "13.15"}, {"en": "7.15", "hi": "7.15"}, {"en": "19.15", "hi": "19.15"}]}, {"id": "maths-differential-equations_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^1066 is divided by prime 19:", "hi": "[ओलंपियाड] 16^1066 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 1i)| ≤ 1, maximum value of |z − (-11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 1i)| ≤ 1 हो, तो |z − (-11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "12.7", "hi": "12.7"}, {"en": "10.7", "hi": "10.7"}, {"en": "15.7", "hi": "15.7"}, {"en": "11.7", "hi": "11.7"}]}, {"id": "maths-differential-equations_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^533 is divided by prime 11:", "hi": "[ओलंपियाड] 2^533 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-differential-equations_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-differential-equations_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 7i)| ≤ 5, maximum value of |z − (7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 7i)| ≤ 5 हो, तो |z − (7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "9.24", "hi": "9.24"}, {"en": "4.24", "hi": "4.24"}, {"en": "0.76", "hi": "0.76"}, {"en": "12.24", "hi": "12.24"}]}, {"id": "maths-differential-equations_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^41 is divided by prime 5:", "hi": "[ओलंपियाड] 4^41 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}, {"en": "2380", "hi": "2380"}, {"en": "57120", "hi": "57120"}]}, {"id": "maths-differential-equations_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 0i)| ≤ 3, maximum value of |z − (8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 0i)| ≤ 3 हो, तो |z − (8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "13.0", "hi": "13.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "19.0", "hi": "19.0"}]}, {"id": "maths-differential-equations_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^734 is divided by prime 13:", "hi": "[ओलंपियाड] 10^734 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-differential-equations_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 6i)| ≤ 1, maximum value of |z − (12 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 6i)| ≤ 1 हो, तो |z − (12 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "7.4", "hi": "7.4"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "maths-differential-equations_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^234 is divided by prime 5:", "hi": "[ओलंपियाड] 3^234 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3432", "hi": "3432"}, {"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}, {"en": "17297280", "hi": "17297280"}]}, {"id": "maths-differential-equations_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -6i)| ≤ 5, maximum value of |z − (10 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -6i)| ≤ 5 हो, तो |z − (10 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "17.46", "hi": "17.46"}, {"en": "12.46", "hi": "12.46"}, {"en": "25.46", "hi": "25.46"}, {"en": "22.46", "hi": "22.46"}]}, {"id": "maths-differential-equations_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^258 is divided by prime 19:", "hi": "[ओलंपियाड] 16^258 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-differential-equations_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "91", "hi": "91"}, {"en": "156", "hi": "156"}, {"en": "76", "hi": "76"}, {"en": "78", "hi": "78"}]}, {"id": "maths-differential-equations_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -3i)| ≤ 1, maximum value of |z − (-11 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -3i)| ≤ 1 हो, तो |z − (-11 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "18.79", "hi": "18.79"}, {"en": "22.79", "hi": "22.79"}, {"en": "17.79", "hi": "17.79"}, {"en": "19.79", "hi": "19.79"}]}, {"id": "maths-differential-equations_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^908 is divided by prime 13:", "hi": "[ओलंपियाड] 4^908 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-differential-equations_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "1372.0", "hi": "1372.0"}]}, {"id": "maths-differential-equations_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-differential-equations_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + -12i)| ≤ 5, maximum value of |z − (8 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -12i)| ≤ 5 हो, तो |z − (8 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "18.2", "hi": "18.2"}, {"en": "10.2", "hi": "10.2"}, {"en": "5.2", "hi": "5.2"}, {"en": "15.2", "hi": "15.2"}]}, {"id": "maths-differential-equations_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^686 is divided by prime 17:", "hi": "[ओलंपियाड] 9^686 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q278", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "834", "hi": "834"}, {"en": "813", "hi": "813"}, {"en": "4896", "hi": "4896"}, {"en": "816", "hi": "816"}]}, {"id": "maths-differential-equations_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 7i)| ≤ 4, maximum value of |z − (-10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 7i)| ≤ 4 हो, तो |z − (-10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "18.4", "hi": "18.4"}, {"en": "7.4", "hi": "7.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "15.4", "hi": "15.4"}]}, {"id": "maths-differential-equations_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^163 is divided by prime 19:", "hi": "[ओलंपियाड] 9^163 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}]}, {"id": "maths-differential-equations_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + -5i)| ≤ 6, maximum value of |z − (-2 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -5i)| ≤ 6 हो, तो |z − (-2 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "6.17", "hi": "6.17"}, {"en": "18.17", "hi": "18.17"}, {"en": "21.17", "hi": "21.17"}, {"en": "12.17", "hi": "12.17"}]}, {"id": "maths-differential-equations_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^1033 is divided by prime 17:", "hi": "[ओलंपियाड] 5^1033 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}]}, {"id": "maths-differential-equations_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "13", "hi": "13"}, {"en": "30", "hi": "30"}, {"en": "15", "hi": "15"}, {"en": "21", "hi": "21"}]}, {"id": "maths-differential-equations_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -10i)| ≤ 3, maximum value of |z − (-12 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -10i)| ≤ 3 हो, तो |z − (-12 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-differential-equations_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^281 is divided by prime 19:", "hi": "[ओलंपियाड] 14^281 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}]}, {"id": "maths-differential-equations_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11880", "hi": "11880"}, {"en": "495", "hi": "495"}, {"en": "491", "hi": "491"}, {"en": "507", "hi": "507"}]}, {"id": "maths-differential-equations_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 1i)| ≤ 3, maximum value of |z − (-8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 1i)| ≤ 3 हो, तो |z − (-8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "21.1", "hi": "21.1"}, {"en": "18.1", "hi": "18.1"}, {"en": "24.1", "hi": "24.1"}, {"en": "27.1", "hi": "27.1"}]}, {"id": "maths-differential-equations_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^723 is divided by prime 19:", "hi": "[ओलंपियाड] 16^723 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}]}, {"id": "maths-differential-equations_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}]}, {"id": "maths-differential-equations_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "16", "hi": "16"}, {"en": "8", "hi": "8"}, {"en": "1", "hi": "1"}, {"en": "40320", "hi": "40320"}]}, {"id": "maths-differential-equations_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -8i)| ≤ 1, maximum value of |z − (3 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -8i)| ≤ 1 हो, तो |z − (3 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "18.42", "hi": "18.42"}, {"en": "13.42", "hi": "13.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "15.42", "hi": "15.42"}]}, {"id": "maths-differential-equations_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^1079 is divided by prime 19:", "hi": "[ओलंपियाड] 2^1079 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "10", "hi": "10"}]}, {"id": "maths-differential-equations_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 6i)| ≤ 5, maximum value of |z − (2 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 6i)| ≤ 5 हो, तो |z − (2 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "22.14", "hi": "22.14"}, {"en": "19.14", "hi": "19.14"}, {"en": "14.14", "hi": "14.14"}, {"en": "9.14", "hi": "9.14"}]}, {"id": "maths-differential-equations_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^561 is divided by prime 11:", "hi": "[ओलंपियाड] 10^561 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-differential-equations_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-differential-equations_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "557", "hi": "557"}, {"en": "560", "hi": "560"}, {"en": "576", "hi": "576"}, {"en": "3360", "hi": "3360"}]}, {"id": "maths-differential-equations_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 4i)| ≤ 6, maximum value of |z − (1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 4i)| ≤ 6 हो, तो |z − (1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "20.7", "hi": "20.7"}, {"en": "5.7", "hi": "5.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "17.7", "hi": "17.7"}]}], "answerKeys": {"maths-differential-equations_Q001": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-differential-equations_Q002": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^1004 ≡ 10^14 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 10^1004 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-differential-equations_Q003": {"correctOption": 3, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-differential-equations_Q004": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-differential-equations_Q005": {"correctOption": 1, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q006": {"correctOption": 1, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-differential-equations_Q007": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.32 + 6 = 12.32.", "hi": "अधिकतम = 6.32 + 6 = 12.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.32।"]}}, "maths-differential-equations_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^313 ≡ 5^3 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 5^313 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q009": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-differential-equations_Q010": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-differential-equations_Q011": {"correctOption": 1, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q012": {"correctOption": 1, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-differential-equations_Q013": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.2 + 5 = 15.2.", "hi": "अधिकतम = 10.2 + 5 = 15.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.2।"]}}, "maths-differential-equations_Q014": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^751 ≡ 16^13 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 16^751 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-differential-equations_Q015": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-differential-equations_Q016": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-differential-equations_Q017": {"correctOption": 3, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q018": {"correctOption": 2, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-differential-equations_Q019": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.59 + 1 = 21.59.", "hi": "अधिकतम = 20.59 + 1 = 21.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.59।"]}}, "maths-differential-equations_Q020": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^185 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^185 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q021": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-differential-equations_Q022": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q023": {"correctOption": 2, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-differential-equations_Q024": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 2 = 4.24.", "hi": "अधिकतम = 2.24 + 2 = 4.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.24।"]}}, "maths-differential-equations_Q025": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^85 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^85 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q026": {"correctOption": 1, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-differential-equations_Q027": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-differential-equations_Q028": {"correctOption": 3, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q029": {"correctOption": 0, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-differential-equations_Q030": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.4 + 3 = 9.4.", "hi": "अधिकतम = 6.4 + 3 = 9.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.4।"]}}, "maths-differential-equations_Q031": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^45 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^45 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-differential-equations_Q032": {"correctOption": 3, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-differential-equations_Q033": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-differential-equations_Q034": {"correctOption": 1, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q035": {"correctOption": 0, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-differential-equations_Q036": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.12 + 3 = 7.12.", "hi": "अधिकतम = 4.12 + 3 = 7.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.12।"]}}, "maths-differential-equations_Q037": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^1207 ≡ 9^1 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 9^1207 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q038": {"correctOption": 0, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-differential-equations_Q039": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-differential-equations_Q040": {"correctOption": 2, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-differential-equations_Q041": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 2 = 19.46.", "hi": "अधिकतम = 17.46 + 2 = 19.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.46।"]}}, "maths-differential-equations_Q042": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^182 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^182 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q043": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-differential-equations_Q044": {"correctOption": 1, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q045": {"correctOption": 3, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-differential-equations_Q046": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.47 + 2 = 6.47.", "hi": "अधिकतम = 4.47 + 2 = 6.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.47।"]}}, "maths-differential-equations_Q047": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^274 ≡ 9^10 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^274 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q048": {"correctOption": 1, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-differential-equations_Q049": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-differential-equations_Q050": {"correctOption": 0, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q051": {"correctOption": 3, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-differential-equations_Q052": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.46 + 3 = 20.46.", "hi": "अधिकतम = 17.46 + 3 = 20.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.46।"]}}, "maths-differential-equations_Q053": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^1130 ≡ 6^10 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 6^1130 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-differential-equations_Q054": {"correctOption": 3, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-differential-equations_Q055": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-differential-equations_Q056": {"correctOption": 0, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q057": {"correctOption": 1, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-differential-equations_Q058": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.03 + 5 = 23.03.", "hi": "अधिकतम = 18.03 + 5 = 23.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.03।"]}}, "maths-differential-equations_Q059": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1032 ≡ 4^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 4^1032 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q060": {"correctOption": 0, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-differential-equations_Q061": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-differential-equations_Q062": {"correctOption": 1, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q063": {"correctOption": 2, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-differential-equations_Q064": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.0 + 6 = 18.0.", "hi": "अधिकतम = 12.0 + 6 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-differential-equations_Q065": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^261 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^261 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q066": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-differential-equations_Q067": {"correctOption": 2, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q068": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.81 + 3 = 23.81.", "hi": "अधिकतम = 20.81 + 3 = 23.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.81।"]}}, "maths-differential-equations_Q069": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^430 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^430 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q070": {"correctOption": 1, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-differential-equations_Q071": {"correctOption": 1, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q072": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.0 + 1 = 6.0.", "hi": "अधिकतम = 5.0 + 1 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-differential-equations_Q073": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 12^18 ≡ 1 (mod 19) ⇒ 12^140 ≡ 12^14 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 12^140 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 12^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-differential-equations_Q074": {"correctOption": 3, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-differential-equations_Q075": {"correctOption": 2, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q076": {"correctOption": 2, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-differential-equations_Q077": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.8 + 2 = 21.8.", "hi": "अधिकतम = 19.8 + 2 = 21.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.8।"]}}, "maths-differential-equations_Q078": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^204 ≡ 13^12 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 13^204 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q079": {"correctOption": 0, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-differential-equations_Q080": {"correctOption": 0, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q081": {"correctOption": 2, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-differential-equations_Q082": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.28 + 5 = 21.28.", "hi": "अधिकतम = 16.28 + 5 = 21.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.28।"]}}, "maths-differential-equations_Q083": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^343 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^343 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q084": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-differential-equations_Q085": {"correctOption": 2, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q086": {"correctOption": 3, "explanation": {"en": "C(8, 4) = 70.", "hi": "C(8, 4) = 70।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,4) = 70."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 70।"]}}, "maths-differential-equations_Q087": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.15 + 6 = 19.15.", "hi": "अधिकतम = 13.15 + 6 = 19.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.15।"]}}, "maths-differential-equations_Q088": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^123 ≡ 12^3 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^123 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-differential-equations_Q089": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-differential-equations_Q090": {"correctOption": 1, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q091": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.22 + 1 = 10.22.", "hi": "अधिकतम = 9.22 + 1 = 10.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.22।"]}}, "maths-differential-equations_Q092": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^277 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^277 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q093": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-differential-equations_Q094": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-differential-equations_Q095": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.73 + 6 = 18.73.", "hi": "अधिकतम = 12.73 + 6 = 18.73।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.73."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.73।"]}}, "maths-differential-equations_Q096": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^141 ≡ 2^9 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 2^141 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-differential-equations_Q097": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-differential-equations_Q098": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-differential-equations_Q099": {"correctOption": 3, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q100": {"correctOption": 0, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-differential-equations_Q101": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.0 + 1 = 6.0.", "hi": "अधिकतम = 5.0 + 1 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-differential-equations_Q102": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^665 ≡ 2^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 2^665 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-differential-equations_Q103": {"correctOption": 1, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-differential-equations_Q104": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-differential-equations_Q105": {"correctOption": 3, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q106": {"correctOption": 0, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-differential-equations_Q107": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.03 + 6 = 24.03.", "hi": "अधिकतम = 18.03 + 6 = 24.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.03।"]}}, "maths-differential-equations_Q108": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^1317 ≡ 14^3 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 14^1317 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-differential-equations_Q109": {"correctOption": 1, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-differential-equations_Q110": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-differential-equations_Q111": {"correctOption": 2, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q112": {"correctOption": 2, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-differential-equations_Q113": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.0 + 2 = 11.0.", "hi": "अधिकतम = 9.0 + 2 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-differential-equations_Q114": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^367 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^367 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q115": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-differential-equations_Q116": {"correctOption": 0, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q117": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.06 + 4 = 13.06.", "hi": "अधिकतम = 9.06 + 4 = 13.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.06।"]}}, "maths-differential-equations_Q118": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^1014 ≡ 7^6 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 7^1014 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q119": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-differential-equations_Q120": {"correctOption": 1, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q121": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.7 + 6 = 17.7.", "hi": "अधिकतम = 11.7 + 6 = 17.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.7।"]}}, "maths-differential-equations_Q122": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^971 ≡ 10^17 ≡ 2 (mod 19).", "hi": "फर्मा प्रमेय से 10^971 ≡ 2 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q123": {"correctOption": 1, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q124": {"correctOption": 1, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-differential-equations_Q125": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.59 + 1 = 21.59.", "hi": "अधिकतम = 20.59 + 1 = 21.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.59।"]}}, "maths-differential-equations_Q126": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^66 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^66 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q127": {"correctOption": 3, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q128": {"correctOption": 1, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-differential-equations_Q129": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.82 + 2 = 12.82.", "hi": "अधिकतम = 10.82 + 2 = 12.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.82।"]}}, "maths-differential-equations_Q130": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^901 ≡ 9^1 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 9^901 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q131": {"correctOption": 1, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-differential-equations_Q132": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q133": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.23 + 2 = 17.23.", "hi": "अधिकतम = 15.23 + 2 = 17.23।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.23."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.23।"]}}, "maths-differential-equations_Q134": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^249 ≡ 16^15 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 16^249 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-differential-equations_Q135": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-differential-equations_Q136": {"correctOption": 1, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-differential-equations_Q137": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.65 + 3 = 15.65.", "hi": "अधिकतम = 12.65 + 3 = 15.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.65।"]}}, "maths-differential-equations_Q138": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^467 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^467 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q139": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-differential-equations_Q140": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-differential-equations_Q141": {"correctOption": 0, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q142": {"correctOption": 1, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-differential-equations_Q143": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.3 + 4 = 14.3.", "hi": "अधिकतम = 10.3 + 4 = 14.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.3।"]}}, "maths-differential-equations_Q144": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^428 ≡ 4^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 4^428 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q145": {"correctOption": 1, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-differential-equations_Q146": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 1 = 13.37.", "hi": "अधिकतम = 12.37 + 1 = 13.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.37।"]}}, "maths-differential-equations_Q147": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^201 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^201 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q148": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-differential-equations_Q149": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q150": {"correctOption": 2, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-differential-equations_Q151": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.94 + 2 = 10.94.", "hi": "अधिकतम = 8.94 + 2 = 10.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.94।"]}}, "maths-differential-equations_Q152": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^1186 ≡ 2^16 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 2^1186 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-differential-equations_Q153": {"correctOption": 3, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-differential-equations_Q154": {"correctOption": 2, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q155": {"correctOption": 0, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-differential-equations_Q156": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.65 + 6 = 25.65.", "hi": "अधिकतम = 19.65 + 6 = 25.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.65।"]}}, "maths-differential-equations_Q157": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^174 ≡ 6^4 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 6^174 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q158": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-differential-equations_Q159": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.73 + 4 = 16.73.", "hi": "अधिकतम = 12.73 + 4 = 16.73।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.73."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.73।"]}}, "maths-differential-equations_Q160": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^253 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^253 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q161": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.77 + 1 = 11.77.", "hi": "अधिकतम = 10.77 + 1 = 11.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.77।"]}}, "maths-differential-equations_Q162": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^56 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^56 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q163": {"correctOption": 2, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-differential-equations_Q164": {"correctOption": 0, "explanation": {"en": "C(11, 5) = 462.", "hi": "C(11, 5) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,5) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-differential-equations_Q165": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.0 + 4 = 7.0.", "hi": "अधिकतम = 3.0 + 4 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-differential-equations_Q166": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^94 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^94 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q167": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-differential-equations_Q168": {"correctOption": 1, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q169": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.08 + 3 = 9.08.", "hi": "अधिकतम = 6.08 + 3 = 9.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.08।"]}}, "maths-differential-equations_Q170": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^92 ≡ 3^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 3^92 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q171": {"correctOption": 2, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-differential-equations_Q172": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 24.84 + 5 = 29.84.", "hi": "अधिकतम = 24.84 + 5 = 29.84।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.84."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.84।"]}}, "maths-differential-equations_Q173": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^282 ≡ 10^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 10^282 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q174": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q175": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.4 + 2 = 22.4.", "hi": "अधिकतम = 20.4 + 2 = 22.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.4।"]}}, "maths-differential-equations_Q176": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^889 ≡ 2^9 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 2^889 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q177": {"correctOption": 0, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q178": {"correctOption": 1, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-differential-equations_Q179": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 1 = 12.4.", "hi": "अधिकतम = 11.4 + 1 = 12.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.4।"]}}, "maths-differential-equations_Q180": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^966 ≡ 5^6 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 5^966 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q181": {"correctOption": 2, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q182": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-differential-equations_Q183": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.1 + 1 = 22.1.", "hi": "अधिकतम = 21.1 + 1 = 22.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.1।"]}}, "maths-differential-equations_Q184": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^124 ≡ 8^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 8^124 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q185": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-differential-equations_Q186": {"correctOption": 3, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q187": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.82 + 2 = 12.82.", "hi": "अधिकतम = 10.82 + 2 = 12.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.82।"]}}, "maths-differential-equations_Q188": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^171 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^171 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q189": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.05 + 4 = 14.05.", "hi": "अधिकतम = 10.05 + 4 = 14.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.05।"]}}, "maths-differential-equations_Q190": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^714 ≡ 10^4 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^714 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q191": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-differential-equations_Q192": {"correctOption": 2, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-differential-equations_Q193": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.47 + 4 = 8.47.", "hi": "अधिकतम = 4.47 + 4 = 8.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.47।"]}}, "maths-differential-equations_Q194": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^504 ≡ 9^4 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 9^504 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-differential-equations_Q195": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-differential-equations_Q196": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.81 + 4 = 11.81.", "hi": "अधिकतम = 7.81 + 4 = 11.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.81।"]}}, "maths-differential-equations_Q197": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^289 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^289 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q198": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-differential-equations_Q199": {"correctOption": 2, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q200": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 26.63 + 6 = 32.63.", "hi": "अधिकतम = 26.63 + 6 = 32.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 32.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 32.63।"]}}, "maths-differential-equations_Q201": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^469 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^469 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q202": {"correctOption": 3, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-differential-equations_Q203": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-differential-equations_Q204": {"correctOption": 0, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q205": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.22 + 4 = 13.22.", "hi": "अधिकतम = 9.22 + 4 = 13.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.22।"]}}, "maths-differential-equations_Q206": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^381 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^381 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-differential-equations_Q207": {"correctOption": 0, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-differential-equations_Q208": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.65 + 4 = 16.65.", "hi": "अधिकतम = 12.65 + 4 = 16.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.65।"]}}, "maths-differential-equations_Q209": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^718 ≡ 9^10 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^718 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q210": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-differential-equations_Q211": {"correctOption": 1, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q212": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.0 + 5 = 20.0.", "hi": "अधिकतम = 15.0 + 5 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-differential-equations_Q213": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^415 ≡ 12^7 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^415 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-differential-equations_Q214": {"correctOption": 1, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-differential-equations_Q215": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.47 + 1 = 5.47.", "hi": "अधिकतम = 4.47 + 1 = 5.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.47।"]}}, "maths-differential-equations_Q216": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^1437 ≡ 8^15 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 8^1437 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-differential-equations_Q217": {"correctOption": 3, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q218": {"correctOption": 1, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-differential-equations_Q219": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.62 + 5 = 25.62.", "hi": "अधिकतम = 20.62 + 5 = 25.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.62।"]}}, "maths-differential-equations_Q220": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^421 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^421 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q221": {"correctOption": 3, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-differential-equations_Q222": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.37 + 3 = 15.37.", "hi": "अधिकतम = 12.37 + 3 = 15.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.37।"]}}, "maths-differential-equations_Q223": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^80 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^80 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-differential-equations_Q224": {"correctOption": 1, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q225": {"correctOption": 3, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-differential-equations_Q226": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.0 + 3 = 14.0.", "hi": "अधिकतम = 11.0 + 3 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-differential-equations_Q227": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^281 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^281 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q228": {"correctOption": 1, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q229": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.32 + 2 = 8.32.", "hi": "अधिकतम = 6.32 + 2 = 8.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.32।"]}}, "maths-differential-equations_Q230": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^1391 ≡ 10^5 ≡ 3 (mod 19).", "hi": "फर्मा प्रमेय से 10^1391 ≡ 3 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q231": {"correctOption": 3, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-differential-equations_Q232": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-differential-equations_Q233": {"correctOption": 3, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q234": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.87 + 4 = 18.87.", "hi": "अधिकतम = 14.87 + 4 = 18.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.87।"]}}, "maths-differential-equations_Q235": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^167 ≡ 2^7 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 2^167 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-differential-equations_Q236": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-differential-equations_Q237": {"correctOption": 0, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-differential-equations_Q238": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.61 + 4 = 7.61.", "hi": "अधिकतम = 3.61 + 4 = 7.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.61।"]}}, "maths-differential-equations_Q239": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^100 ≡ 2^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 2^100 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q240": {"correctOption": 0, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-differential-equations_Q241": {"correctOption": 3, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-differential-equations_Q242": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.05 + 5 = 15.05.", "hi": "अधिकतम = 10.05 + 5 = 15.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.05।"]}}, "maths-differential-equations_Q243": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^143 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^143 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q244": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-differential-equations_Q245": {"correctOption": 3, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q246": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.71 + 4 = 10.71.", "hi": "अधिकतम = 6.71 + 4 = 10.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.71।"]}}, "maths-differential-equations_Q247": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^839 ≡ 9^7 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 9^839 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-differential-equations_Q248": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-differential-equations_Q249": {"correctOption": 1, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q250": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.25 + 3 = 23.25.", "hi": "अधिकतम = 20.25 + 3 = 23.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.25।"]}}, "maths-differential-equations_Q251": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^205 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^205 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q252": {"correctOption": 2, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-differential-equations_Q253": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.68 + 2 = 20.68.", "hi": "अधिकतम = 18.68 + 2 = 20.68।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.68."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.68।"]}}, "maths-differential-equations_Q254": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^227 ≡ 10^11 ≡ 14 (mod 19).", "hi": "फर्मा प्रमेय से 10^227 ≡ 14 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-differential-equations_Q255": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.15 + 6 = 19.15.", "hi": "अधिकतम = 13.15 + 6 = 19.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.15।"]}}, "maths-differential-equations_Q256": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^1066 ≡ 16^4 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 16^1066 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-differential-equations_Q257": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.7 + 1 = 12.7.", "hi": "अधिकतम = 11.7 + 1 = 12.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.7।"]}}, "maths-differential-equations_Q258": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^533 ≡ 2^3 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 2^533 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-differential-equations_Q259": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q260": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.24 + 5 = 9.24.", "hi": "अधिकतम = 4.24 + 5 = 9.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.24।"]}}, "maths-differential-equations_Q261": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^41 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^41 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q262": {"correctOption": 2, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-differential-equations_Q263": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.0 + 3 = 16.0.", "hi": "अधिकतम = 13.0 + 3 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-differential-equations_Q264": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^734 ≡ 10^2 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 10^734 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q265": {"correctOption": 1, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q266": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.4 + 1 = 7.4.", "hi": "अधिकतम = 6.4 + 1 = 7.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.4।"]}}, "maths-differential-equations_Q267": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^234 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^234 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q268": {"correctOption": 0, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-differential-equations_Q269": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.46 + 5 = 22.46.", "hi": "अधिकतम = 17.46 + 5 = 22.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.46।"]}}, "maths-differential-equations_Q270": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^258 ≡ 16^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 16^258 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-differential-equations_Q271": {"correctOption": 3, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-differential-equations_Q272": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.79 + 1 = 19.79.", "hi": "अधिकतम = 18.79 + 1 = 19.79।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.79."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.79।"]}}, "maths-differential-equations_Q273": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^908 ≡ 4^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 4^908 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-differential-equations_Q274": {"correctOption": 3, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-differential-equations_Q275": {"correctOption": 0, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q276": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.2 + 5 = 15.2.", "hi": "अधिकतम = 10.2 + 5 = 15.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.2।"]}}, "maths-differential-equations_Q277": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^686 ≡ 9^14 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 9^686 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-differential-equations_Q278": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-differential-equations_Q279": {"correctOption": 3, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-differential-equations_Q280": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.4 + 4 = 15.4.", "hi": "अधिकतम = 11.4 + 4 = 15.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.4।"]}}, "maths-differential-equations_Q281": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^163 ≡ 9^1 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 9^163 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-differential-equations_Q282": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.17 + 6 = 18.17.", "hi": "अधिकतम = 12.17 + 6 = 18.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.17।"]}}, "maths-differential-equations_Q283": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^1033 ≡ 5^9 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 5^1033 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-differential-equations_Q284": {"correctOption": 1, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-differential-equations_Q285": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-differential-equations_Q286": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 6.0 + 3 = 9.0.", "hi": "अधिकतम = 6.0 + 3 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-differential-equations_Q287": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^281 ≡ 14^11 ≡ 13 (mod 19).", "hi": "फर्मा प्रमेय से 14^281 ≡ 13 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-differential-equations_Q288": {"correctOption": 1, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-differential-equations_Q289": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.1 + 3 = 24.1.", "hi": "अधिकतम = 21.1 + 3 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-differential-equations_Q290": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^723 ≡ 16^3 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 16^723 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-differential-equations_Q291": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-differential-equations_Q292": {"correctOption": 1, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-differential-equations_Q293": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.42 + 1 = 15.42.", "hi": "अधिकतम = 14.42 + 1 = 15.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.42।"]}}, "maths-differential-equations_Q294": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^1079 ≡ 2^17 ≡ 10 (mod 19).", "hi": "फर्मा प्रमेय से 2^1079 ≡ 10 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-differential-equations_Q295": {"correctOption": 2, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-differential-equations_Q296": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.14 + 5 = 19.14.", "hi": "अधिकतम = 14.14 + 5 = 19.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.14।"]}}, "maths-differential-equations_Q297": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^561 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^561 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-differential-equations_Q298": {"correctOption": 1, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-differential-equations_Q299": {"correctOption": 1, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-differential-equations_Q300": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.7 + 6 = 17.7.", "hi": "अधिकतम = 11.7 + 6 = 17.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.7।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-differential-equations"] = {
+  "questions": [
+    {
+      "id": "maths-differential-equations_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the order and degree of the differential equation: d²y/dx² + 3(dy/dx)⁴ + y = 0.",
+        "hi": "अवकल समीकरण d²y/dx² + 3(dy/dx)⁴ + y = 0 की कोटि (Order) और घात (Degree) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order 2, Degree 4",
+          "hi": "कोटि 2, घात 4"
+        },
+        {
+          "en": "Order 1, Degree 4",
+          "hi": "कोटि 1, घात 4"
+        },
+        {
+          "en": "Order 4, Degree 2",
+          "hi": "कोटि 4, घात 2"
+        },
+        {
+          "en": "Order 2, Degree 1",
+          "hi": "कोटि 2, घात 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the integrating factor (IF) of the first-order linear differential equation: dy/dx + (2/x)y = x².",
+        "hi": "प्रथम कोटि के रैखिक अवकल समीकरण dy/dx + (2/x)y = x² का समाकलन गुणांक (IF) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x²",
+          "hi": "x²"
+        },
+        {
+          "en": "2 ln x",
+          "hi": "2 ln x"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "1/x²",
+          "hi": "1/x²"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q003",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Degree Definition",
+      "question": {
+        "en": "When is the degree of an ordinary differential equation NOT defined?",
+        "hi": "किसी साधारण अवकल समीकरण की घात (degree) कब परिभाषित नहीं होती है?"
+      },
+      "options": [
+        {
+          "en": "Whenever the order exceeds 2",
+          "hi": "जब कोटि 2 से अधिक हो"
+        },
+        {
+          "en": "When the equation cannot be expressed as a polynomial in its derivatives",
+          "hi": "जब समीकरण को उसके अवकलजों में बहुपद के रूप में व्यक्त न किया जा सके"
+        },
+        {
+          "en": "Whenever the equation is non-homogeneous",
+          "hi": "जब समीकरण असमांगी हो"
+        },
+        {
+          "en": "Whenever the constant term is zero",
+          "hi": "जब अचर पद शून्य हो"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q004",
+      "difficulty": "Easy",
+      "topic": "General vs Particular Solution",
+      "subtopic": "Arbitrary Constants",
+      "question": {
+        "en": "How many independent arbitrary constants appear in the general solution of an nth-order ODE?",
+        "hi": "n-वीं कोटि के साधारण अवकल समीकरण के व्यापक हल में कितने स्वतंत्र स्वेच्छ अचर होते हैं?"
+      },
+      "options": [
+        {
+          "en": "n",
+          "hi": "n"
+        },
+        {
+          "en": "n − 1",
+          "hi": "n − 1"
+        },
+        {
+          "en": "n + 1",
+          "hi": "n + 1"
+        },
+        {
+          "en": "2n",
+          "hi": "2n"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q005",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Integrating Factor",
+      "question": {
+        "en": "For the linear first-order differential equation dy/dx + P(x)y = Q(x), what is the integrating factor?",
+        "hi": "रैखिक प्रथम-कोटि अवकल समीकरण dy/dx + P(x)y = Q(x) का समाकलन गुणक (IF) क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "∫ P(x) dx",
+          "hi": "∫ P(x) dx"
+        },
+        {
+          "en": "e^(−∫ Q(x) dx)",
+          "hi": "e^(−∫ Q(x) dx)"
+        },
+        {
+          "en": "e^(∫ P(x) dx)",
+          "hi": "e^(∫ P(x) dx)"
+        },
+        {
+          "en": "1 / P(x)",
+          "hi": "1 / P(x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q006",
+      "difficulty": "Medium",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Substitution Method",
+      "question": {
+        "en": "Which substitution reduces a homogeneous first-order ODE dy/dx = f(y/x) to a separable equation?",
+        "hi": "कौन सा प्रतिस्थापन समघातीय प्रथम-कोटि अवकल समीकरण dy/dx = f(y/x) को पृथक्करणीय रूप में बदलता है?"
+      },
+      "options": [
+        {
+          "en": "y = x + v",
+          "hi": "y = x + v"
+        },
+        {
+          "en": "y = vx",
+          "hi": "y = vx"
+        },
+        {
+          "en": "y = v / x",
+          "hi": "y = v / x"
+        },
+        {
+          "en": "x = e^y",
+          "hi": "x = e^y"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q007",
+      "difficulty": "Hard",
+      "topic": "Bernoulli Equation",
+      "subtopic": "Linearization Transform",
+      "question": {
+        "en": "To linearize Bernoulli's differential equation dy/dx + P(x)y = Q(x)y^n (n ≠ 0, 1), which substitution is used?",
+        "hi": "बर्नौली अवकल समीकरण dy/dx + P(x)y = Q(x)y^n (n ≠ 0, 1) को रैखिक बनाने हेतु कौन सा प्रतिस्थापन प्रयुक्त होता है?"
+      },
+      "options": [
+        {
+          "en": "v = y^n",
+          "hi": "v = y^n"
+        },
+        {
+          "en": "v = y^(n + 1)",
+          "hi": "v = y^(n + 1)"
+        },
+        {
+          "en": "v = y^(1 − n)",
+          "hi": "v = y^(1 − n)"
+        },
+        {
+          "en": "v = ln y",
+          "hi": "v = ln y"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Exact Differential Equations",
+      "subtopic": "Exactness Criterion",
+      "question": {
+        "en": "When is the first-order differential equation M(x, y)dx + N(x, y)dy = 0 exact on a simply connected domain?",
+        "hi": "प्रथम-कोटि अवकल समीकरण M(x, y)dx + N(x, y)dy = 0 एक सरलतः संबद्ध प्रांत में यथार्थ (exact) कब होता है?"
+      },
+      "options": [
+        {
+          "en": "∂M/∂y = ∂N/∂x",
+          "hi": "∂M/∂y = ∂N/∂x"
+        },
+        {
+          "en": "∂M/∂x = ∂N/∂y",
+          "hi": "∂M/∂x = ∂N/∂y"
+        },
+        {
+          "en": "M + N = 0",
+          "hi": "M + N = 0"
+        },
+        {
+          "en": "∂M/∂y + ∂N/∂x = 0",
+          "hi": "∂M/∂y + ∂N/∂x = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q009",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^1 + 3(dy/dx)^3 + y = 0 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण (d^2y/dx^2)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 2",
+          "hi": "कोटि = 1, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 2",
+          "hi": "कोटि = 2, घात = 2"
+        },
+        {
+          "en": "Order = 3, Degree = 1",
+          "hi": "कोटि = 3, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q010",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 2(dy/dx) + sin(dy/dx) = 5 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण 2(dy/dx) + sin(dy/dx) = 5 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 2",
+          "hi": "कोटि = 1, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q011",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 4x^1 with y(0) = 3 in an algebraic exercise, find y(1).",
+        "hi": "एक बीजगणितीय अभ्यास में यदि dy/dx = 4x^1 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q012",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (2/x)y = x^1 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में (x > 0 के लिए) अवकल समीकरण dy/dx + (2/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^2)",
+          "hi": "e^(x^2)"
+        },
+        {
+          "en": "2x",
+          "hi": "2x"
+        },
+        {
+          "en": "x^2",
+          "hi": "x^2"
+        },
+        {
+          "en": "x^(−2)",
+          "hi": "x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q013",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 2y = e^(1x) in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण dy/dx + 2y = e^(1x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "e^(−2x)",
+          "hi": "e^(−2x)"
+        },
+        {
+          "en": "e^(1x)",
+          "hi": "e^(1x)"
+        },
+        {
+          "en": "2e^x",
+          "hi": "2e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q014",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in an algebraic exercise with y(0) = 10 and y(2) = 20. Find y(4).",
+        "hi": "एक बीजगणितीय अभ्यास में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 10 और y(2) = 20 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q015",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 4y)dx + (kx + 3y²)dy = 0 an exact differential equation in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में k के किस मान के लिए (2x + 4y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q016",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q017",
+      "difficulty": "Hard",
+      "topic": "Linear ODE in x",
+      "subtopic": "Inverse-Tangent Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor of (1 + y²)dx/dy + 2x = e^(tan⁻¹y) in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण (1 + y²)dx/dy + 2x = e^(tan⁻¹y) का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(−2 tan⁻¹y)",
+          "hi": "e^(−2 tan⁻¹y)"
+        },
+        {
+          "en": "e^(2 tan⁻¹y)",
+          "hi": "e^(2 tan⁻¹y)"
+        },
+        {
+          "en": "(1 + y²)^2",
+          "hi": "(1 + y²)^2"
+        },
+        {
+          "en": "2 tan⁻¹y",
+          "hi": "2 tan⁻¹y"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q018",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^2 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में वक्र कुल y = c·x^2 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 2y² = C",
+          "hi": "x² + 2y² = C"
+        },
+        {
+          "en": "2x² + y² = C",
+          "hi": "2x² + y² = C"
+        },
+        {
+          "en": "x² − 2y² = C",
+          "hi": "x² − 2y² = C"
+        },
+        {
+          "en": "y = C x^(−2)",
+          "hi": "y = C x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q019",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 1 in an algebraic exercise, and find y(e).",
+        "hi": "एक बीजगणितीय अभ्यास में y(1) = 1 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1e",
+          "hi": "1e"
+        },
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 3x² with y(1) = 3 in an algebraic exercise, compute y(2).",
+        "hi": "एक बीजगणितीय अभ्यास में यदि x(dy/dx) + y = 3x² और y(1) = 3 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q021",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^1 + 3(dy/dx)^3 + y = 0 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में अवकल समीकरण (d^3y/dx^3)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 1",
+          "hi": "कोटि = 3, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 3",
+          "hi": "कोटि = 1, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 4, Degree = 1",
+          "hi": "कोटि = 4, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q022",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 3(dy/dx) + cos(d²y/dx²) = 6 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में अवकल समीकरण 3(dy/dx) + cos(d²y/dx²) = 6 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q023",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 6x^1 with y(0) = 4 for a coordinate geometry problem, find y(1).",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि dy/dx = 6x^1 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q024",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (3/x)y = x^1 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में (x > 0 के लिए) अवकल समीकरण dy/dx + (3/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^3)",
+          "hi": "e^(x^3)"
+        },
+        {
+          "en": "x^3",
+          "hi": "x^3"
+        },
+        {
+          "en": "3x",
+          "hi": "3x"
+        },
+        {
+          "en": "x^(−3)",
+          "hi": "x^(−3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q025",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a coordinate geometry problem with y(0) = 20 and y(2) = 60. Find y(4).",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 20 और y(2) = 60 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "540",
+          "hi": "540"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q026",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 6y)dx + (kx + 3y²)dy = 0 an exact differential equation for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में k के किस मान के लिए (2x + 6y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q027",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q028",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^3 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में वक्र कुल y = c·x^3 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3x² + y² = C",
+          "hi": "3x² + y² = C"
+        },
+        {
+          "en": "x² − 3y² = C",
+          "hi": "x² − 3y² = C"
+        },
+        {
+          "en": "y = C x^(−3)",
+          "hi": "y = C x^(−3)"
+        },
+        {
+          "en": "x² + 3y² = C",
+          "hi": "x² + 3y² = C"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q029",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 2 for a coordinate geometry problem, and find y(e).",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में y(1) = 2 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 6x² with y(1) = 4 for a coordinate geometry problem, compute y(2).",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि x(dy/dx) + y = 6x² और y(1) = 4 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q031",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^1 + 3(dy/dx)^3 + y = 0 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अवकल समीकरण (d^4y/dx^4)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 4",
+          "hi": "कोटि = 1, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        },
+        {
+          "en": "Order = 5, Degree = 1",
+          "hi": "कोटि = 5, घात = 1"
+        },
+        {
+          "en": "Order = 4, Degree = 1",
+          "hi": "कोटि = 4, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q032",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 8x^1 with y(0) = 5 during an analytical derivation, find y(1).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि dy/dx = 8x^1 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q033",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (4/x)y = x^1 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान (x > 0 के लिए) अवकल समीकरण dy/dx + (4/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^4",
+          "hi": "x^4"
+        },
+        {
+          "en": "e^(x^4)",
+          "hi": "e^(x^4)"
+        },
+        {
+          "en": "4x",
+          "hi": "4x"
+        },
+        {
+          "en": "x^(−4)",
+          "hi": "x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q034",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 4y = e^(1x) during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अवकल समीकरण dy/dx + 4y = e^(1x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−4x)",
+          "hi": "e^(−4x)"
+        },
+        {
+          "en": "e^(1x)",
+          "hi": "e^(1x)"
+        },
+        {
+          "en": "e^(4x)",
+          "hi": "e^(4x)"
+        },
+        {
+          "en": "4e^x",
+          "hi": "4e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q035",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky during an analytical derivation with y(0) = 30 and y(2) = 120. Find y(4).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 30 और y(2) = 120 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "1920",
+          "hi": "1920"
+        },
+        {
+          "en": "480",
+          "hi": "480"
+        },
+        {
+          "en": "510",
+          "hi": "510"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q036",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 8y)dx + (kx + 3y²)dy = 0 an exact differential equation during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान k के किस मान के लिए (2x + 8y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q037",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q038",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^4 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान वक्र कुल y = c·x^4 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4x² + y² = C",
+          "hi": "4x² + y² = C"
+        },
+        {
+          "en": "x² + 4y² = C",
+          "hi": "x² + 4y² = C"
+        },
+        {
+          "en": "x² − 4y² = C",
+          "hi": "x² − 4y² = C"
+        },
+        {
+          "en": "y = C x^(−4)",
+          "hi": "y = C x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q039",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 3 during an analytical derivation, and find y(e).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान y(1) = 3 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q040",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 9x² with y(1) = 5 during an analytical derivation, compute y(2).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि x(dy/dx) + y = 9x² और y(1) = 5 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q041",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^2 + 3(dy/dx)^4 + y = 0 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अवकल समीकरण (d^2y/dx^2)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 2, Degree = 2",
+          "hi": "कोटि = 2, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q042",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 10x^1 with y(0) = 6 in a standard JEE practice problem, find y(1).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि dy/dx = 10x^1 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q043",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (5/x)y = x^1 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में (x > 0 के लिए) अवकल समीकरण dy/dx + (5/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^5)",
+          "hi": "e^(x^5)"
+        },
+        {
+          "en": "5x",
+          "hi": "5x"
+        },
+        {
+          "en": "x^5",
+          "hi": "x^5"
+        },
+        {
+          "en": "x^(−5)",
+          "hi": "x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q044",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 5y = e^(1x) in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अवकल समीकरण dy/dx + 5y = e^(1x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−5x)",
+          "hi": "e^(−5x)"
+        },
+        {
+          "en": "e^(1x)",
+          "hi": "e^(1x)"
+        },
+        {
+          "en": "e^(5x)",
+          "hi": "e^(5x)"
+        },
+        {
+          "en": "5e^x",
+          "hi": "5e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q045",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in a standard JEE practice problem with y(0) = 40 and y(2) = 200. Find y(4).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 40 और y(2) = 200 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000",
+          "hi": "1000"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "5000",
+          "hi": "5000"
+        },
+        {
+          "en": "1040",
+          "hi": "1040"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q046",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 10y)dx + (kx + 3y²)dy = 0 an exact differential equation in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में k के किस मान के लिए (2x + 10y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-10",
+          "hi": "-10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q047",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q048",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^5 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में वक्र कुल y = c·x^5 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5x² + y² = C",
+          "hi": "5x² + y² = C"
+        },
+        {
+          "en": "x² + 5y² = C",
+          "hi": "x² + 5y² = C"
+        },
+        {
+          "en": "x² − 5y² = C",
+          "hi": "x² − 5y² = C"
+        },
+        {
+          "en": "y = C x^(−5)",
+          "hi": "y = C x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q049",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 4 in a standard JEE practice problem, and find y(e).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में y(1) = 4 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q050",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 12x² with y(1) = 6 in a standard JEE practice problem, compute y(2).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि x(dy/dx) + y = 12x² और y(1) = 6 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q051",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^2 + 3(dy/dx)^4 + y = 0 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण (d^3y/dx^3)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q052",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 6(dy/dx) + sin(dy/dx) = 9 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण 6(dy/dx) + sin(dy/dx) = 9 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 6",
+          "hi": "कोटि = 1, घात = 6"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q053",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 12x^1 with y(0) = 3 within a discrete mathematical model, find y(1).",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि dy/dx = 12x^1 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q054",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (6/x)y = x^1 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में (x > 0 के लिए) अवकल समीकरण dy/dx + (6/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^6)",
+          "hi": "e^(x^6)"
+        },
+        {
+          "en": "6x",
+          "hi": "6x"
+        },
+        {
+          "en": "x^6",
+          "hi": "x^6"
+        },
+        {
+          "en": "x^(−6)",
+          "hi": "x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q055",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 6y = e^(1x) within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण dy/dx + 6y = e^(1x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−6x)",
+          "hi": "e^(−6x)"
+        },
+        {
+          "en": "e^(1x)",
+          "hi": "e^(1x)"
+        },
+        {
+          "en": "e^(6x)",
+          "hi": "e^(6x)"
+        },
+        {
+          "en": "6e^x",
+          "hi": "6e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q056",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky within a discrete mathematical model with y(0) = 50 and y(2) = 100. Find y(4).",
+        "hi": "एक विविक्त गणितीय मॉडल में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 50 और y(2) = 100 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q057",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 12y)dx + (kx + 3y²)dy = 0 an exact differential equation within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में k के किस मान के लिए (2x + 12y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-12",
+          "hi": "-12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q058",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q059",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^6 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में वक्र कुल y = c·x^6 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6x² + y² = C",
+          "hi": "6x² + y² = C"
+        },
+        {
+          "en": "x² + 6y² = C",
+          "hi": "x² + 6y² = C"
+        },
+        {
+          "en": "x² − 6y² = C",
+          "hi": "x² − 6y² = C"
+        },
+        {
+          "en": "y = C x^(−6)",
+          "hi": "y = C x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q060",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 5 within a discrete mathematical model, and find y(e).",
+        "hi": "एक विविक्त गणितीय मॉडल में y(1) = 5 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q061",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 15x² with y(1) = 7 within a discrete mathematical model, compute y(2).",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि x(dy/dx) + y = 15x² और y(1) = 7 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q062",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^2 + 3(dy/dx)^4 + y = 0 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अवकल समीकरण (d^4y/dx^4)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 5, Degree = 2",
+          "hi": "कोटि = 5, घात = 2"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q063",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 2(dy/dx) + cos(d²y/dx²) = 10 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अवकल समीकरण 2(dy/dx) + cos(d²y/dx²) = 10 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = 2",
+          "hi": "कोटि = 2, घात = 2"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q064",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 6x^2 with y(0) = 4 for a competitive exam test item, find y(1).",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि dy/dx = 6x^2 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q065",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (7/x)y = x^1 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में (x > 0 के लिए) अवकल समीकरण dy/dx + (7/x)y = x^1 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^7",
+          "hi": "x^7"
+        },
+        {
+          "en": "e^(x^7)",
+          "hi": "e^(x^7)"
+        },
+        {
+          "en": "7x",
+          "hi": "7x"
+        },
+        {
+          "en": "x^(−7)",
+          "hi": "x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q066",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a competitive exam test item with y(0) = 60 and y(2) = 180. Find y(4).",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 60 और y(2) = 180 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        },
+        {
+          "en": "540",
+          "hi": "540"
+        },
+        {
+          "en": "600",
+          "hi": "600"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q067",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 14y)dx + (kx + 3y²)dy = 0 an exact differential equation for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में k के किस मान के लिए (2x + 14y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "-14",
+          "hi": "-14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q068",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q069",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^7 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में वक्र कुल y = c·x^7 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 7y² = C",
+          "hi": "x² + 7y² = C"
+        },
+        {
+          "en": "7x² + y² = C",
+          "hi": "7x² + y² = C"
+        },
+        {
+          "en": "x² − 7y² = C",
+          "hi": "x² − 7y² = C"
+        },
+        {
+          "en": "y = C x^(−7)",
+          "hi": "y = C x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q070",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 3x² with y(1) = 3 for a competitive exam test item, compute y(2).",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि x(dy/dx) + y = 3x² और y(1) = 3 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q071",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^3 + 3(dy/dx)^5 + y = 0 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अवकल समीकरण (d^2y/dx^2)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q072",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 9x^2 with y(0) = 5 in a geometric vector configuration, find y(1).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि dy/dx = 9x^2 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q073",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (2/x)y = x^2 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में (x > 0 के लिए) अवकल समीकरण dy/dx + (2/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^2",
+          "hi": "x^2"
+        },
+        {
+          "en": "e^(x^2)",
+          "hi": "e^(x^2)"
+        },
+        {
+          "en": "2x",
+          "hi": "2x"
+        },
+        {
+          "en": "x^(−2)",
+          "hi": "x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q074",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 8y = e^(1x) in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अवकल समीकरण dy/dx + 8y = e^(1x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−8x)",
+          "hi": "e^(−8x)"
+        },
+        {
+          "en": "e^(8x)",
+          "hi": "e^(8x)"
+        },
+        {
+          "en": "e^(1x)",
+          "hi": "e^(1x)"
+        },
+        {
+          "en": "8e^x",
+          "hi": "8e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q075",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in a geometric vector configuration with y(0) = 10 and y(2) = 40. Find y(4).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 10 और y(2) = 40 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "640",
+          "hi": "640"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Solve the initial value problem dy/dx = 2xy with y(0) = 2, and find y(1).",
+        "hi": "प्रारंभिक मान समस्या dy/dx = 2xy, y(0) = 2 को हल कीजिए और y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "e^2",
+          "hi": "e^2"
+        },
+        {
+          "en": "2e²",
+          "hi": "2e²"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the orthogonal trajectories of the family of rectangular hyperbolas xy = c.",
+        "hi": "rectangular hyperbolas xy = c के कुल का लांबिक संछेदी (Orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² − y² = k",
+          "hi": "x² − y² = k"
+        },
+        {
+          "en": "y = kx",
+          "hi": "y = kx"
+        },
+        {
+          "en": "y² = kx",
+          "hi": "y² = kx"
+        },
+        {
+          "en": "x² + y² = k",
+          "hi": "x² + y² = k"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q078",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 16y)dx + (kx + 3y²)dy = 0 an exact differential equation in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में k के किस मान के लिए (2x + 16y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-16",
+          "hi": "-16"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q079",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the orthogonal trajectories of the family of circles x² + y² = c².",
+        "hi": "circles x² + y² = c² के कुल का लांबिक संछेदी (Orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² − y² = k",
+          "hi": "x² − y² = k"
+        },
+        {
+          "en": "y = kx (lines through origin)",
+          "hi": "y = kx (मूल बिंदु से जाने वाली रेखाएँ)"
+        },
+        {
+          "en": "y = x + k",
+          "hi": "y = x + k"
+        },
+        {
+          "en": "xy = k",
+          "hi": "xy = k"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q080",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q081",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the orthogonal trajectories of the family of parabolas y² = 4ax.",
+        "hi": "parabolas y² = 4ax के कुल का लांबिक संछेदी (Orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2x² + y² = k (ellipses)",
+          "hi": "2x² + y² = k (दीर्घवृत्त)"
+        },
+        {
+          "en": "xy = k",
+          "hi": "xy = k"
+        },
+        {
+          "en": "x² − 2y² = k",
+          "hi": "x² − 2y² = k"
+        },
+        {
+          "en": "x² + y² = k",
+          "hi": "x² + y² = k"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q082",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^2 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में वक्र कुल y = c·x^2 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 2y² = C",
+          "hi": "x² + 2y² = C"
+        },
+        {
+          "en": "2x² + y² = C",
+          "hi": "2x² + y² = C"
+        },
+        {
+          "en": "x² − 2y² = C",
+          "hi": "x² − 2y² = C"
+        },
+        {
+          "en": "y = C x^(−2)",
+          "hi": "y = C x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q083",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 7 in a geometric vector configuration, and find y(e).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में y(1) = 7 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "9e",
+          "hi": "9e"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 6x² with y(1) = 4 in a geometric vector configuration, compute y(2).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि x(dy/dx) + y = 6x² और y(1) = 4 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q085",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^3 + 3(dy/dx)^5 + y = 0 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अवकल समीकरण (d^3y/dx^3)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 5",
+          "hi": "कोटि = 3, घात = 5"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q086",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 12x^2 with y(0) = 6 during a calculus boundary analysis, find y(1).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि dy/dx = 12x^2 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q087",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (3/x)y = x^2 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान (x > 0 के लिए) अवकल समीकरण dy/dx + (3/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^3)",
+          "hi": "e^(x^3)"
+        },
+        {
+          "en": "3x",
+          "hi": "3x"
+        },
+        {
+          "en": "x^(−3)",
+          "hi": "x^(−3)"
+        },
+        {
+          "en": "x^3",
+          "hi": "x^3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q088",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 2y = e^(2x) during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अवकल समीकरण dy/dx + 2y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−2x)",
+          "hi": "e^(−2x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "2e^x",
+          "hi": "2e^x"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q089",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky during a calculus boundary analysis with y(0) = 20 and y(2) = 100. Find y(4).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 20 और y(2) = 100 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "2500",
+          "hi": "2500"
+        },
+        {
+          "en": "520",
+          "hi": "520"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q090",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 18y)dx + (kx + 3y²)dy = 0 an exact differential equation during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान k के किस मान के लिए (2x + 18y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "-18",
+          "hi": "-18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q091",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q092",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^3 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान वक्र कुल y = c·x^3 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3x² + y² = C",
+          "hi": "3x² + y² = C"
+        },
+        {
+          "en": "x² − 3y² = C",
+          "hi": "x² − 3y² = C"
+        },
+        {
+          "en": "y = C x^(−3)",
+          "hi": "y = C x^(−3)"
+        },
+        {
+          "en": "x² + 3y² = C",
+          "hi": "x² + 3y² = C"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q093",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 8 during a calculus boundary analysis, and find y(e).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान y(1) = 8 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "9e",
+          "hi": "9e"
+        },
+        {
+          "en": "10e",
+          "hi": "10e"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 9x² with y(1) = 5 during a calculus boundary analysis, compute y(2).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि x(dy/dx) + y = 9x² और y(1) = 5 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q095",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^3 + 3(dy/dx)^5 + y = 0 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अवकल समीकरण (d^4y/dx^4)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 5, Degree = 3",
+          "hi": "कोटि = 5, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q096",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 5(dy/dx) + sin(dy/dx) = 13 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अवकल समीकरण 5(dy/dx) + sin(dy/dx) = 13 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 5",
+          "hi": "कोटि = 1, घात = 5"
+        },
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q097",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 15x^2 with y(0) = 3 in a combinatorics counting task, find y(1).",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि dy/dx = 15x^2 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q098",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (4/x)y = x^2 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में (x > 0 के लिए) अवकल समीकरण dy/dx + (4/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^4)",
+          "hi": "e^(x^4)"
+        },
+        {
+          "en": "x^4",
+          "hi": "x^4"
+        },
+        {
+          "en": "4x",
+          "hi": "4x"
+        },
+        {
+          "en": "x^(−4)",
+          "hi": "x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q099",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 3y = e^(2x) in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अवकल समीकरण dy/dx + 3y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−3x)",
+          "hi": "e^(−3x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "3e^x",
+          "hi": "3e^x"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q100",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in a combinatorics counting task with y(0) = 30 and y(2) = 60. Find y(4).",
+        "hi": "एक क्रमचय-संचय गणना कार्य में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 30 और y(2) = 60 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q101",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 20y)dx + (kx + 3y²)dy = 0 an exact differential equation in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में k के किस मान के लिए (2x + 20y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-20",
+          "hi": "-20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q102",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q103",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^4 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में वक्र कुल y = c·x^4 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4x² + y² = C",
+          "hi": "4x² + y² = C"
+        },
+        {
+          "en": "x² − 4y² = C",
+          "hi": "x² − 4y² = C"
+        },
+        {
+          "en": "x² + 4y² = C",
+          "hi": "x² + 4y² = C"
+        },
+        {
+          "en": "y = C x^(−4)",
+          "hi": "y = C x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q104",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 1 in a combinatorics counting task, and find y(e).",
+        "hi": "एक क्रमचय-संचय गणना कार्य में y(1) = 1 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1e",
+          "hi": "1e"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 12x² with y(1) = 6 in a combinatorics counting task, compute y(2).",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि x(dy/dx) + y = 12x² और y(1) = 6 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q106",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^4 + 3(dy/dx)^6 + y = 0 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण (d^2y/dx^2)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 5",
+          "hi": "कोटि = 2, घात = 5"
+        },
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q107",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 6(dy/dx) + cos(d²y/dx²) = 14 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण 6(dy/dx) + cos(d²y/dx²) = 14 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 6",
+          "hi": "कोटि = 2, घात = 6"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q108",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 18x^2 with y(0) = 4 for a probability experiment, find y(1).",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि dy/dx = 18x^2 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q109",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (5/x)y = x^2 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए (x > 0 के लिए) अवकल समीकरण dy/dx + (5/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^5",
+          "hi": "x^5"
+        },
+        {
+          "en": "e^(x^5)",
+          "hi": "e^(x^5)"
+        },
+        {
+          "en": "5x",
+          "hi": "5x"
+        },
+        {
+          "en": "x^(−5)",
+          "hi": "x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q110",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 4y = e^(2x) for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण dy/dx + 4y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(4x)",
+          "hi": "e^(4x)"
+        },
+        {
+          "en": "e^(−4x)",
+          "hi": "e^(−4x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "4e^x",
+          "hi": "4e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q111",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a probability experiment with y(0) = 40 and y(2) = 120. Find y(4).",
+        "hi": "एक प्रायिकता प्रयोग के लिए कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 40 और y(2) = 120 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "1080",
+          "hi": "1080"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q112",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 22y)dx + (kx + 3y²)dy = 0 an exact differential equation for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए k के किस मान के लिए (2x + 22y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-22",
+          "hi": "-22"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q113",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q114",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^5 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए वक्र कुल y = c·x^5 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5x² + y² = C",
+          "hi": "5x² + y² = C"
+        },
+        {
+          "en": "x² + 5y² = C",
+          "hi": "x² + 5y² = C"
+        },
+        {
+          "en": "x² − 5y² = C",
+          "hi": "x² − 5y² = C"
+        },
+        {
+          "en": "y = C x^(−5)",
+          "hi": "y = C x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q115",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 2 for a probability experiment, and find y(e).",
+        "hi": "एक प्रायिकता प्रयोग के लिए y(1) = 2 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q116",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 15x² with y(1) = 7 for a probability experiment, compute y(2).",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि x(dy/dx) + y = 15x² और y(1) = 7 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q117",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^4 + 3(dy/dx)^6 + y = 0 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अवकल समीकरण (d^3y/dx^3)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 5",
+          "hi": "कोटि = 3, घात = 5"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q118",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 8x^3 with y(0) = 5 in an Olympiad warm-up question, find y(1).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि dy/dx = 8x^3 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q119",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (6/x)y = x^2 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में (x > 0 के लिए) अवकल समीकरण dy/dx + (6/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^6)",
+          "hi": "e^(x^6)"
+        },
+        {
+          "en": "x^6",
+          "hi": "x^6"
+        },
+        {
+          "en": "6x",
+          "hi": "6x"
+        },
+        {
+          "en": "x^(−6)",
+          "hi": "x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q120",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 5y = e^(2x) in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अवकल समीकरण dy/dx + 5y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−5x)",
+          "hi": "e^(−5x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "e^(5x)",
+          "hi": "e^(5x)"
+        },
+        {
+          "en": "5e^x",
+          "hi": "5e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q121",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in an Olympiad warm-up question with y(0) = 50 and y(2) = 200. Find y(4).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 50 और y(2) = 200 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "3200",
+          "hi": "3200"
+        },
+        {
+          "en": "800",
+          "hi": "800"
+        },
+        {
+          "en": "850",
+          "hi": "850"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q122",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 24y)dx + (kx + 3y²)dy = 0 an exact differential equation in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में k के किस मान के लिए (2x + 24y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-24",
+          "hi": "-24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q123",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q124",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^6 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में वक्र कुल y = c·x^6 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 6y² = C",
+          "hi": "x² + 6y² = C"
+        },
+        {
+          "en": "6x² + y² = C",
+          "hi": "6x² + y² = C"
+        },
+        {
+          "en": "x² − 6y² = C",
+          "hi": "x² − 6y² = C"
+        },
+        {
+          "en": "y = C x^(−6)",
+          "hi": "y = C x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q125",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 3 in an Olympiad warm-up question, and find y(e).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में y(1) = 3 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q126",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 3x² with y(1) = 3 in an Olympiad warm-up question, compute y(2).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि x(dy/dx) + y = 3x² और y(1) = 3 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q127",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^4 + 3(dy/dx)^6 + y = 0 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में अवकल समीकरण (d^4y/dx^4)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 4, Degree = 6",
+          "hi": "कोटि = 4, घात = 6"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 5",
+          "hi": "कोटि = 4, घात = 5"
+        },
+        {
+          "en": "Order = 5, Degree = 4",
+          "hi": "कोटि = 5, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q128",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 12x^3 with y(0) = 6 within a linear transformation study, find y(1).",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि dy/dx = 12x^3 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q129",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (7/x)y = x^2 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में (x > 0 के लिए) अवकल समीकरण dy/dx + (7/x)y = x^2 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^7",
+          "hi": "x^7"
+        },
+        {
+          "en": "e^(x^7)",
+          "hi": "e^(x^7)"
+        },
+        {
+          "en": "7x",
+          "hi": "7x"
+        },
+        {
+          "en": "x^(−7)",
+          "hi": "x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q130",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 6y = e^(2x) within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में अवकल समीकरण dy/dx + 6y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−6x)",
+          "hi": "e^(−6x)"
+        },
+        {
+          "en": "e^(6x)",
+          "hi": "e^(6x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "6e^x",
+          "hi": "6e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q131",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky within a linear transformation study with y(0) = 60 and y(2) = 300. Find y(4).",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 60 और y(2) = 300 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600",
+          "hi": "600"
+        },
+        {
+          "en": "1500",
+          "hi": "1500"
+        },
+        {
+          "en": "7500",
+          "hi": "7500"
+        },
+        {
+          "en": "1560",
+          "hi": "1560"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q132",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 26y)dx + (kx + 3y²)dy = 0 an exact differential equation within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में k के किस मान के लिए (2x + 26y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "-26",
+          "hi": "-26"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q133",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q134",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^7 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में वक्र कुल y = c·x^7 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7x² + y² = C",
+          "hi": "7x² + y² = C"
+        },
+        {
+          "en": "x² + 7y² = C",
+          "hi": "x² + 7y² = C"
+        },
+        {
+          "en": "x² − 7y² = C",
+          "hi": "x² − 7y² = C"
+        },
+        {
+          "en": "y = C x^(−7)",
+          "hi": "y = C x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q135",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 4 within a linear transformation study, and find y(e).",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में y(1) = 4 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q136",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 6x² with y(1) = 4 within a linear transformation study, compute y(2).",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि x(dy/dx) + y = 6x² और y(1) = 4 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q137",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^1 + 3(dy/dx)^3 + y = 0 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अवकल समीकरण (d^2y/dx^2)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 2",
+          "hi": "कोटि = 1, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 2",
+          "hi": "कोटि = 2, घात = 2"
+        },
+        {
+          "en": "Order = 3, Degree = 1",
+          "hi": "कोटि = 3, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q138",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 4(dy/dx) + sin(dy/dx) = 17 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अवकल समीकरण 4(dy/dx) + sin(dy/dx) = 17 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 4",
+          "hi": "कोटि = 1, घात = 4"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q139",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 16x^3 with y(0) = 3 for a real-valued function domain, find y(1).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि dy/dx = 16x^3 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q140",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (2/x)y = x^3 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए (x > 0 के लिए) अवकल समीकरण dy/dx + (2/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^2)",
+          "hi": "e^(x^2)"
+        },
+        {
+          "en": "x^2",
+          "hi": "x^2"
+        },
+        {
+          "en": "2x",
+          "hi": "2x"
+        },
+        {
+          "en": "x^(−2)",
+          "hi": "x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q141",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a real-valued function domain with y(0) = 10 and y(2) = 20. Find y(4).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 10 और y(2) = 20 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q142",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 28y)dx + (kx + 3y²)dy = 0 an exact differential equation for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए k के किस मान के लिए (2x + 28y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "-28",
+          "hi": "-28"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q143",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q144",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^2 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए वक्र कुल y = c·x^2 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2x² + y² = C",
+          "hi": "2x² + y² = C"
+        },
+        {
+          "en": "x² − 2y² = C",
+          "hi": "x² − 2y² = C"
+        },
+        {
+          "en": "y = C x^(−2)",
+          "hi": "y = C x^(−2)"
+        },
+        {
+          "en": "x² + 2y² = C",
+          "hi": "x² + 2y² = C"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q145",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 5 for a real-valued function domain, and find y(e).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए y(1) = 5 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q146",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 9x² with y(1) = 5 for a real-valued function domain, compute y(2).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि x(dy/dx) + y = 9x² और y(1) = 5 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q147",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^1 + 3(dy/dx)^3 + y = 0 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अवकल समीकरण (d^3y/dx^3)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 3",
+          "hi": "कोटि = 1, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 1",
+          "hi": "कोटि = 3, घात = 1"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 4, Degree = 1",
+          "hi": "कोटि = 4, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q148",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 5(dy/dx) + cos(d²y/dx²) = 18 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अवकल समीकरण 5(dy/dx) + cos(d²y/dx²) = 18 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 5",
+          "hi": "कोटि = 2, घात = 5"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q149",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 20x^3 with y(0) = 4 during a sequence convergence check, find y(1).",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि dy/dx = 20x^3 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q150",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (3/x)y = x^3 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान (x > 0 के लिए) अवकल समीकरण dy/dx + (3/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^3)",
+          "hi": "e^(x^3)"
+        },
+        {
+          "en": "x^3",
+          "hi": "x^3"
+        },
+        {
+          "en": "3x",
+          "hi": "3x"
+        },
+        {
+          "en": "x^(−3)",
+          "hi": "x^(−3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "If y(x) satisfies the differential equation x(dy/dx) − y = x² with y(1) = 1, find y(2).",
+        "hi": "यदि y(x) अवकल समीकरण x(dy/dx) − y = x², y(1) = 1 को संतुष्ट करता है, तो y(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Solve the second-order ODE y'' − 5y' + 6y = 0 with initial conditions y(0) = 1 and y'(0) = 2.",
+        "hi": "द्वितीय कोटि अवकल समीकरण y'' − 5y' + 6y = 0 को y(0) = 1, y'(0) = 2 के लिए हल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "y = e^{2x} + e^{3x}",
+          "hi": "y = e^{2x} + e^{3x}"
+        },
+        {
+          "en": "y = 2e^{2x} − e^{3x}",
+          "hi": "y = 2e^{2x} − e^{3x}"
+        },
+        {
+          "en": "y = e^{3x}",
+          "hi": "y = e^{3x}"
+        },
+        {
+          "en": "y = e^{2x}",
+          "hi": "y = e^{2x}"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q153",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 8y = e^(2x) during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अवकल समीकरण dy/dx + 8y = e^(2x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−8x)",
+          "hi": "e^(−8x)"
+        },
+        {
+          "en": "e^(8x)",
+          "hi": "e^(8x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "8e^x",
+          "hi": "8e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q154",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky during a sequence convergence check with y(0) = 20 and y(2) = 60. Find y(4).",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 20 और y(2) = 60 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "540",
+          "hi": "540"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q155",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 30y)dx + (kx + 3y²)dy = 0 an exact differential equation during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान k के किस मान के लिए (2x + 30y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-30",
+          "hi": "-30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q156",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q157",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^3 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान वक्र कुल y = c·x^3 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 3y² = C",
+          "hi": "x² + 3y² = C"
+        },
+        {
+          "en": "3x² + y² = C",
+          "hi": "3x² + y² = C"
+        },
+        {
+          "en": "x² − 3y² = C",
+          "hi": "x² − 3y² = C"
+        },
+        {
+          "en": "y = C x^(−3)",
+          "hi": "y = C x^(−3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q158",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 6 during a sequence convergence check, and find y(e).",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान y(1) = 6 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q159",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 12x² with y(1) = 6 during a sequence convergence check, compute y(2).",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि x(dy/dx) + y = 12x² और y(1) = 6 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q160",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^1 + 3(dy/dx)^3 + y = 0 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में अवकल समीकरण (d^4y/dx^4)^1 + 3(dy/dx)^3 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 4",
+          "hi": "कोटि = 1, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 1",
+          "hi": "कोटि = 4, घात = 1"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        },
+        {
+          "en": "Order = 5, Degree = 1",
+          "hi": "कोटि = 5, घात = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q161",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 24x^3 with y(0) = 5 in a planar locus investigation, find y(1).",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि dy/dx = 24x^3 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q162",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (4/x)y = x^3 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में (x > 0 के लिए) अवकल समीकरण dy/dx + (4/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^4)",
+          "hi": "e^(x^4)"
+        },
+        {
+          "en": "4x",
+          "hi": "4x"
+        },
+        {
+          "en": "x^(−4)",
+          "hi": "x^(−4)"
+        },
+        {
+          "en": "x^4",
+          "hi": "x^4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q163",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 2y = e^(3x) in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में अवकल समीकरण dy/dx + 2y = e^(3x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "e^(−2x)",
+          "hi": "e^(−2x)"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "2e^x",
+          "hi": "2e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q164",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in a planar locus investigation with y(0) = 30 and y(2) = 120. Find y(4).",
+        "hi": "एक समतलीय बिंदुपथ जाँच में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 30 और y(2) = 120 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "480",
+          "hi": "480"
+        },
+        {
+          "en": "1920",
+          "hi": "1920"
+        },
+        {
+          "en": "510",
+          "hi": "510"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q165",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 32y)dx + (kx + 3y²)dy = 0 an exact differential equation in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में k के किस मान के लिए (2x + 32y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "-32",
+          "hi": "-32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q166",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q167",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^4 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में वक्र कुल y = c·x^4 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4x² + y² = C",
+          "hi": "4x² + y² = C"
+        },
+        {
+          "en": "x² + 4y² = C",
+          "hi": "x² + 4y² = C"
+        },
+        {
+          "en": "x² − 4y² = C",
+          "hi": "x² − 4y² = C"
+        },
+        {
+          "en": "y = C x^(−4)",
+          "hi": "y = C x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q168",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 7 in a planar locus investigation, and find y(e).",
+        "hi": "एक समतलीय बिंदुपथ जाँच में y(1) = 7 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "9e",
+          "hi": "9e"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q169",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 15x² with y(1) = 7 in a planar locus investigation, compute y(2).",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि x(dy/dx) + y = 15x² और y(1) = 7 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q170",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^2 + 3(dy/dx)^4 + y = 0 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए अवकल समीकरण (d^2y/dx^2)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 2, Degree = 2",
+          "hi": "कोटि = 2, घात = 2"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q171",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 4x^1 with y(0) = 6 for an initial-value differential system, find y(1).",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि dy/dx = 4x^1 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q172",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (5/x)y = x^3 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए (x > 0 के लिए) अवकल समीकरण dy/dx + (5/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^5",
+          "hi": "x^5"
+        },
+        {
+          "en": "e^(x^5)",
+          "hi": "e^(x^5)"
+        },
+        {
+          "en": "5x",
+          "hi": "5x"
+        },
+        {
+          "en": "x^(−5)",
+          "hi": "x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q173",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for an initial-value differential system with y(0) = 40 and y(2) = 200. Find y(4).",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 40 और y(2) = 200 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "1000",
+          "hi": "1000"
+        },
+        {
+          "en": "5000",
+          "hi": "5000"
+        },
+        {
+          "en": "1040",
+          "hi": "1040"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q174",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 34y)dx + (kx + 3y²)dy = 0 an exact differential equation for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए k के किस मान के लिए (2x + 34y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-34",
+          "hi": "-34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q175",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q176",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^5 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए वक्र कुल y = c·x^5 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5x² + y² = C",
+          "hi": "5x² + y² = C"
+        },
+        {
+          "en": "x² − 5y² = C",
+          "hi": "x² − 5y² = C"
+        },
+        {
+          "en": "x² + 5y² = C",
+          "hi": "x² + 5y² = C"
+        },
+        {
+          "en": "y = C x^(−5)",
+          "hi": "y = C x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 3x² with y(1) = 3 for an initial-value differential system, compute y(2).",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि x(dy/dx) + y = 3x² और y(1) = 3 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q178",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^2 + 3(dy/dx)^4 + y = 0 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में अवकल समीकरण (d^3y/dx^3)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q179",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 3(dy/dx) + sin(dy/dx) = 21 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में अवकल समीकरण 3(dy/dx) + sin(dy/dx) = 21 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 1, Degree = 3",
+          "hi": "कोटि = 1, घात = 3"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q180",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 6x^1 with y(0) = 3 within a symmetric algebraic identity, find y(1).",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि dy/dx = 6x^1 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q181",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (6/x)y = x^3 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में (x > 0 के लिए) अवकल समीकरण dy/dx + (6/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^6",
+          "hi": "x^6"
+        },
+        {
+          "en": "e^(x^6)",
+          "hi": "e^(x^6)"
+        },
+        {
+          "en": "6x",
+          "hi": "6x"
+        },
+        {
+          "en": "x^(−6)",
+          "hi": "x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q182",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 4y = e^(3x) within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में अवकल समीकरण dy/dx + 4y = e^(3x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(4x)",
+          "hi": "e^(4x)"
+        },
+        {
+          "en": "e^(−4x)",
+          "hi": "e^(−4x)"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "4e^x",
+          "hi": "4e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q183",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky within a symmetric algebraic identity with y(0) = 50 and y(2) = 100. Find y(4).",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 50 और y(2) = 100 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q184",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 36y)dx + (kx + 3y²)dy = 0 an exact differential equation within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में k के किस मान के लिए (2x + 36y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "-36",
+          "hi": "-36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q185",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q186",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^6 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में वक्र कुल y = c·x^6 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6x² + y² = C",
+          "hi": "6x² + y² = C"
+        },
+        {
+          "en": "x² + 6y² = C",
+          "hi": "x² + 6y² = C"
+        },
+        {
+          "en": "x² − 6y² = C",
+          "hi": "x² − 6y² = C"
+        },
+        {
+          "en": "y = C x^(−6)",
+          "hi": "y = C x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q187",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 1 within a symmetric algebraic identity, and find y(e).",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में y(1) = 1 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1e",
+          "hi": "1e"
+        },
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 6x² with y(1) = 4 within a symmetric algebraic identity, compute y(2).",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि x(dy/dx) + y = 6x² और y(1) = 4 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q189",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^2 + 3(dy/dx)^4 + y = 0 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान अवकल समीकरण (d^4y/dx^4)^2 + 3(dy/dx)^4 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 5, Degree = 2",
+          "hi": "कोटि = 5, घात = 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q190",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 4(dy/dx) + cos(d²y/dx²) = 22 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान अवकल समीकरण 4(dy/dx) + cos(d²y/dx²) = 22 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q191",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 8x^1 with y(0) = 4 during a quantitative reasoning drill, find y(1).",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि dy/dx = 8x^1 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q192",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (7/x)y = x^3 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान (x > 0 के लिए) अवकल समीकरण dy/dx + (7/x)y = x^3 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^7)",
+          "hi": "e^(x^7)"
+        },
+        {
+          "en": "x^7",
+          "hi": "x^7"
+        },
+        {
+          "en": "7x",
+          "hi": "7x"
+        },
+        {
+          "en": "x^(−7)",
+          "hi": "x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q193",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 5y = e^(3x) during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान अवकल समीकरण dy/dx + 5y = e^(3x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−5x)",
+          "hi": "e^(−5x)"
+        },
+        {
+          "en": "e^(5x)",
+          "hi": "e^(5x)"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "5e^x",
+          "hi": "5e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q194",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky during a quantitative reasoning drill with y(0) = 60 and y(2) = 180. Find y(4).",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 60 और y(2) = 180 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        },
+        {
+          "en": "540",
+          "hi": "540"
+        },
+        {
+          "en": "600",
+          "hi": "600"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q195",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 38y)dx + (kx + 3y²)dy = 0 an exact differential equation during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान k के किस मान के लिए (2x + 38y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-38",
+          "hi": "-38"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q196",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q197",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^7 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान वक्र कुल y = c·x^7 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 7y² = C",
+          "hi": "x² + 7y² = C"
+        },
+        {
+          "en": "7x² + y² = C",
+          "hi": "7x² + y² = C"
+        },
+        {
+          "en": "x² − 7y² = C",
+          "hi": "x² − 7y² = C"
+        },
+        {
+          "en": "y = C x^(−7)",
+          "hi": "y = C x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q198",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 2 during a quantitative reasoning drill, and find y(e).",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान y(1) = 2 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3e",
+          "hi": "3e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q199",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 9x² with y(1) = 5 during a quantitative reasoning drill, compute y(2).",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि x(dy/dx) + y = 9x² और y(1) = 5 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q200",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^3 + 3(dy/dx)^5 + y = 0 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में अवकल समीकरण (d^2y/dx^2)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 2",
+          "hi": "कोटि = 3, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q201",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 10x^1 with y(0) = 5 in an Euclidean plane construction, find y(1).",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि dy/dx = 10x^1 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q202",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (2/x)y = x^4 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में (x > 0 के लिए) अवकल समीकरण dy/dx + (2/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^2)",
+          "hi": "e^(x^2)"
+        },
+        {
+          "en": "2x",
+          "hi": "2x"
+        },
+        {
+          "en": "x^(−2)",
+          "hi": "x^(−2)"
+        },
+        {
+          "en": "x^2",
+          "hi": "x^2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q203",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 6y = e^(3x) in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में अवकल समीकरण dy/dx + 6y = e^(3x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−6x)",
+          "hi": "e^(−6x)"
+        },
+        {
+          "en": "e^(6x)",
+          "hi": "e^(6x)"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "6e^x",
+          "hi": "6e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q204",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in an Euclidean plane construction with y(0) = 10 and y(2) = 40. Find y(4).",
+        "hi": "एक यूक्लिडीय समतल रचना में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 10 और y(2) = 40 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "640",
+          "hi": "640"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q205",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 40y)dx + (kx + 3y²)dy = 0 an exact differential equation in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में k के किस मान के लिए (2x + 40y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "-40",
+          "hi": "-40"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q206",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q207",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^2 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में वक्र कुल y = c·x^2 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 2y² = C",
+          "hi": "x² + 2y² = C"
+        },
+        {
+          "en": "2x² + y² = C",
+          "hi": "2x² + y² = C"
+        },
+        {
+          "en": "x² − 2y² = C",
+          "hi": "x² − 2y² = C"
+        },
+        {
+          "en": "y = C x^(−2)",
+          "hi": "y = C x^(−2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q208",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 3 in an Euclidean plane construction, and find y(e).",
+        "hi": "एक यूक्लिडीय समतल रचना में y(1) = 3 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3e",
+          "hi": "3e"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4e",
+          "hi": "4e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q209",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 12x² with y(1) = 6 in an Euclidean plane construction, compute y(2).",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि x(dy/dx) + y = 12x² और y(1) = 6 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q210",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^3 + 3(dy/dx)^5 + y = 0 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में अवकल समीकरण (d^3y/dx^3)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 5",
+          "hi": "कोटि = 3, घात = 5"
+        },
+        {
+          "en": "Order = 3, Degree = 3",
+          "hi": "कोटि = 3, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q211",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 12x^1 with y(0) = 6 for a stochastic trial evaluation, find y(1).",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि dy/dx = 12x^1 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q212",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (3/x)y = x^4 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में (x > 0 के लिए) अवकल समीकरण dy/dx + (3/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^3)",
+          "hi": "e^(x^3)"
+        },
+        {
+          "en": "3x",
+          "hi": "3x"
+        },
+        {
+          "en": "x^(−3)",
+          "hi": "x^(−3)"
+        },
+        {
+          "en": "x^3",
+          "hi": "x^3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q213",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a stochastic trial evaluation with y(0) = 20 and y(2) = 100. Find y(4).",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 20 और y(2) = 100 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "2500",
+          "hi": "2500"
+        },
+        {
+          "en": "520",
+          "hi": "520"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q214",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 42y)dx + (kx + 3y²)dy = 0 an exact differential equation for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में k के किस मान के लिए (2x + 42y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "-42",
+          "hi": "-42"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q215",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q216",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^3 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में वक्र कुल y = c·x^3 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3x² + y² = C",
+          "hi": "3x² + y² = C"
+        },
+        {
+          "en": "x² − 3y² = C",
+          "hi": "x² − 3y² = C"
+        },
+        {
+          "en": "y = C x^(−3)",
+          "hi": "y = C x^(−3)"
+        },
+        {
+          "en": "x² + 3y² = C",
+          "hi": "x² + 3y² = C"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q217",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 4 for a stochastic trial evaluation, and find y(e).",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में y(1) = 4 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4e",
+          "hi": "4e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5e",
+          "hi": "5e"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q218",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 15x² with y(1) = 7 for a stochastic trial evaluation, compute y(2).",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि x(dy/dx) + y = 15x² और y(1) = 7 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q219",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^3 + 3(dy/dx)^5 + y = 0 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में अवकल समीकरण (d^4y/dx^4)^3 + 3(dy/dx)^5 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        },
+        {
+          "en": "Order = 5, Degree = 3",
+          "hi": "कोटि = 5, घात = 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q220",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 2(dy/dx) + sin(dy/dx) = 25 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में अवकल समीकरण 2(dy/dx) + sin(dy/dx) = 25 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 1, Degree = 1",
+          "hi": "कोटि = 1, घात = 1"
+        },
+        {
+          "en": "Order = 1, Degree = 2",
+          "hi": "कोटि = 1, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 1, Degree = Not defined",
+          "hi": "कोटि = 1, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q221",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 6x^2 with y(0) = 3 within a finite series summation, find y(1).",
+        "hi": "एक परिमित श्रेणी योगफल में यदि dy/dx = 6x^2 तथा y(0) = 3 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q222",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (4/x)y = x^4 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में (x > 0 के लिए) अवकल समीकरण dy/dx + (4/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^4)",
+          "hi": "e^(x^4)"
+        },
+        {
+          "en": "4x",
+          "hi": "4x"
+        },
+        {
+          "en": "x^(−4)",
+          "hi": "x^(−4)"
+        },
+        {
+          "en": "x^4",
+          "hi": "x^4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q223",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 8y = e^(3x) within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में अवकल समीकरण dy/dx + 8y = e^(3x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−8x)",
+          "hi": "e^(−8x)"
+        },
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "e^(8x)",
+          "hi": "e^(8x)"
+        },
+        {
+          "en": "8e^x",
+          "hi": "8e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q224",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky within a finite series summation with y(0) = 30 and y(2) = 60. Find y(4).",
+        "hi": "एक परिमित श्रेणी योगफल में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 30 और y(2) = 60 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q225",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 44y)dx + (kx + 3y²)dy = 0 an exact differential equation within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में k के किस मान के लिए (2x + 44y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-44",
+          "hi": "-44"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Clairaut's Equation & Envelopes): Find the singular solution (envelope) of the Clairaut differential equation y = x(dy/dx) + 2/(dy/dx).",
+        "hi": "ओलंपियाड स्तर (क्लेरो समीकरण): अवकल समीकरण y = x(dy/dx) + 2/(dy/dx) का विचित्र हल (अन्वालोप) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "xy = 2",
+          "hi": "xy = 2"
+        },
+        {
+          "en": "y² = 2x",
+          "hi": "y² = 2x"
+        },
+        {
+          "en": "y² = 8x",
+          "hi": "y² = 8x"
+        },
+        {
+          "en": "x² = 8y",
+          "hi": "x² = 8y"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Non-local delay/reflection ODE): Suppose y(x) is twice differentiable and satisfies y'(x) = y(1 − x) for all x ∈ ℝ with y(0) = 1. Which differential equation does y(x) satisfy?",
+        "hi": "ओलंपियाड स्तर: यदि y(x) सभी x ∈ ℝ के लिए y'(x) = y(1 − x) और y(0) = 1 को संतुष्ट करता है, तो y(x) किस अवकल समीकरण को संतुष्ट करेगा?"
+      },
+      "options": [
+        {
+          "en": "y''(x) + 2y(x) = 0",
+          "hi": "y''(x) + 2y(x) = 0"
+        },
+        {
+          "en": "y''(x) + y(x) = 0",
+          "hi": "y''(x) + y(x) = 0"
+        },
+        {
+          "en": "y''(x) − y(x) = 0",
+          "hi": "y''(x) − y(x) = 0"
+        },
+        {
+          "en": "y''(x) + y'(x) = 0",
+          "hi": "y''(x) + y'(x) = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q228",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 2 independent arbitrary constants from y = ∑_{j=1}^{2} C_j e^(jx) within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में y = ∑_{j=1}^{2} C_j e^(jx) से 2 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q229",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^4 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में वक्र कुल y = c·x^4 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4x² + y² = C",
+          "hi": "4x² + y² = C"
+        },
+        {
+          "en": "x² − 4y² = C",
+          "hi": "x² − 4y² = C"
+        },
+        {
+          "en": "x² + 4y² = C",
+          "hi": "x² + 4y² = C"
+        },
+        {
+          "en": "y = C x^(−4)",
+          "hi": "y = C x^(−4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q230",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 5 within a finite series summation, and find y(e).",
+        "hi": "एक परिमित श्रेणी योगफल में y(1) = 5 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5e",
+          "hi": "5e"
+        },
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q231",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 3x² with y(1) = 3 within a finite series summation, compute y(2).",
+        "hi": "एक परिमित श्रेणी योगफल में यदि x(dy/dx) + y = 3x² और y(1) = 3 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q232",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^2y/dx^2)^4 + 3(dy/dx)^6 + y = 0 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान अवकल समीकरण (d^2y/dx^2)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 4, Degree = 2",
+          "hi": "कोटि = 4, घात = 2"
+        },
+        {
+          "en": "Order = 2, Degree = 5",
+          "hi": "कोटि = 2, घात = 5"
+        },
+        {
+          "en": "Order = 2, Degree = 4",
+          "hi": "कोटि = 2, घात = 4"
+        },
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q233",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Non-Polynomial ODE",
+      "question": {
+        "en": "Determine the order and degree of 3(dy/dx) + cos(d²y/dx²) = 26 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान अवकल समीकरण 3(dy/dx) + cos(d²y/dx²) = 26 की कोटि और घात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Order = 2, Degree = Not defined",
+          "hi": "कोटि = 2, घात = अपरिभाषित"
+        },
+        {
+          "en": "Order = 2, Degree = 1",
+          "hi": "कोटि = 2, घात = 1"
+        },
+        {
+          "en": "Order = 2, Degree = 3",
+          "hi": "कोटि = 2, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = Not defined",
+          "hi": "कोटि = 3, घात = अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q234",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 9x^2 with y(0) = 4 during an optimization problem, find y(1).",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि dy/dx = 9x^2 तथा y(0) = 4 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q235",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (5/x)y = x^4 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान (x > 0 के लिए) अवकल समीकरण dy/dx + (5/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x^5",
+          "hi": "x^5"
+        },
+        {
+          "en": "e^(x^5)",
+          "hi": "e^(x^5)"
+        },
+        {
+          "en": "5x",
+          "hi": "5x"
+        },
+        {
+          "en": "x^(−5)",
+          "hi": "x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q236",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 2y = e^(4x) during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान अवकल समीकरण dy/dx + 2y = e^(4x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(−2x)",
+          "hi": "e^(−2x)"
+        },
+        {
+          "en": "e^(4x)",
+          "hi": "e^(4x)"
+        },
+        {
+          "en": "e^(2x)",
+          "hi": "e^(2x)"
+        },
+        {
+          "en": "2e^x",
+          "hi": "2e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q237",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky during an optimization problem with y(0) = 40 and y(2) = 120. Find y(4).",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 40 और y(2) = 120 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "1080",
+          "hi": "1080"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q238",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 46y)dx + (kx + 3y²)dy = 0 an exact differential equation during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान k के किस मान के लिए (2x + 46y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "-46",
+          "hi": "-46"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q239",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 3 independent arbitrary constants from y = ∑_{j=1}^{3} C_j e^(jx) during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान y = ∑_{j=1}^{3} C_j e^(jx) से 3 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q240",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^5 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान वक्र कुल y = c·x^5 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5x² + y² = C",
+          "hi": "5x² + y² = C"
+        },
+        {
+          "en": "x² − 5y² = C",
+          "hi": "x² − 5y² = C"
+        },
+        {
+          "en": "x² + 5y² = C",
+          "hi": "x² + 5y² = C"
+        },
+        {
+          "en": "y = C x^(−5)",
+          "hi": "y = C x^(−5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q241",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 6 during an optimization problem, and find y(e).",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान y(1) = 6 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6e",
+          "hi": "6e"
+        },
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q242",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 6x² with y(1) = 4 during an optimization problem, compute y(2).",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि x(dy/dx) + y = 6x² और y(1) = 4 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q243",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^3y/dx^3)^4 + 3(dy/dx)^6 + y = 0 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में अवकल समीकरण (d^3y/dx^3)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 4, Degree = 3",
+          "hi": "कोटि = 4, घात = 3"
+        },
+        {
+          "en": "Order = 3, Degree = 5",
+          "hi": "कोटि = 3, घात = 5"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        },
+        {
+          "en": "Order = 3, Degree = 4",
+          "hi": "कोटि = 3, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q244",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 12x^2 with y(0) = 5 in a vector space projection, find y(1).",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि dy/dx = 12x^2 तथा y(0) = 5 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q245",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (6/x)y = x^4 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में (x > 0 के लिए) अवकल समीकरण dy/dx + (6/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^6)",
+          "hi": "e^(x^6)"
+        },
+        {
+          "en": "6x",
+          "hi": "6x"
+        },
+        {
+          "en": "x^(−6)",
+          "hi": "x^(−6)"
+        },
+        {
+          "en": "x^6",
+          "hi": "x^6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q246",
+      "difficulty": "Easy",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Constant-Coefficient IF",
+      "question": {
+        "en": "What is the integrating factor of dy/dx + 3y = e^(4x) in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में अवकल समीकरण dy/dx + 3y = e^(4x) का समाकलन गुणक क्या है?"
+      },
+      "options": [
+        {
+          "en": "e^(3x)",
+          "hi": "e^(3x)"
+        },
+        {
+          "en": "e^(−3x)",
+          "hi": "e^(−3x)"
+        },
+        {
+          "en": "e^(4x)",
+          "hi": "e^(4x)"
+        },
+        {
+          "en": "3e^x",
+          "hi": "3e^x"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q247",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky in a vector space projection with y(0) = 50 and y(2) = 200. Find y(4).",
+        "hi": "एक सदिश समष्टि प्रक्षेप में कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 50 और y(2) = 200 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "800",
+          "hi": "800"
+        },
+        {
+          "en": "3200",
+          "hi": "3200"
+        },
+        {
+          "en": "850",
+          "hi": "850"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q248",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 48y)dx + (kx + 3y²)dy = 0 an exact differential equation in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में k के किस मान के लिए (2x + 48y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "-48",
+          "hi": "-48"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q249",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 4 independent arbitrary constants from y = ∑_{j=1}^{4} C_j e^(jx) in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में y = ∑_{j=1}^{4} C_j e^(jx) से 4 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q250",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^6 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में वक्र कुल y = c·x^6 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x² + 6y² = C",
+          "hi": "x² + 6y² = C"
+        },
+        {
+          "en": "6x² + y² = C",
+          "hi": "6x² + y² = C"
+        },
+        {
+          "en": "x² − 6y² = C",
+          "hi": "x² − 6y² = C"
+        },
+        {
+          "en": "y = C x^(−6)",
+          "hi": "y = C x^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q251",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 7 in a vector space projection, and find y(e).",
+        "hi": "एक सदिश समष्टि प्रक्षेप में y(1) = 7 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7e",
+          "hi": "7e"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "9e",
+          "hi": "9e"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q252",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 9x² with y(1) = 5 in a vector space projection, compute y(2).",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि x(dy/dx) + y = 9x² और y(1) = 5 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q253",
+      "difficulty": "Easy",
+      "topic": "Order and Degree",
+      "subtopic": "Polynomial ODE Classification",
+      "question": {
+        "en": "State the order and degree of (d^4y/dx^4)^4 + 3(dy/dx)^6 + y = 0 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए अवकल समीकरण (d^4y/dx^4)^4 + 3(dy/dx)^6 + y = 0 की कोटि और घात बताइए।"
+      },
+      "options": [
+        {
+          "en": "Order = 4, Degree = 6",
+          "hi": "कोटि = 4, घात = 6"
+        },
+        {
+          "en": "Order = 4, Degree = 4",
+          "hi": "कोटि = 4, घात = 4"
+        },
+        {
+          "en": "Order = 4, Degree = 5",
+          "hi": "कोटि = 4, घात = 5"
+        },
+        {
+          "en": "Order = 5, Degree = 4",
+          "hi": "कोटि = 5, घात = 4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q254",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Initial Value Evaluation",
+      "question": {
+        "en": "If dy/dx = 15x^2 with y(0) = 6 for a differential family curve, find y(1).",
+        "hi": "एक अवकल वक्र कुल के लिए यदि dy/dx = 15x^2 तथा y(0) = 6 है, तो y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q255",
+      "difficulty": "Medium",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Power-Law Integrating Factor",
+      "question": {
+        "en": "Find the integrating factor (for x > 0) of dy/dx + (7/x)y = x^4 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए (x > 0 के लिए) अवकल समीकरण dy/dx + (7/x)y = x^4 का समाकलन गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^(x^7)",
+          "hi": "e^(x^7)"
+        },
+        {
+          "en": "7x",
+          "hi": "7x"
+        },
+        {
+          "en": "x^7",
+          "hi": "x^7"
+        },
+        {
+          "en": "x^(−7)",
+          "hi": "x^(−7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q256",
+      "difficulty": "Medium",
+      "topic": "Growth & Decay",
+      "subtopic": "First-Order Exponential Law",
+      "question": {
+        "en": "A quantity satisfies dy/dt = ky for a differential family curve with y(0) = 60 and y(2) = 300. Find y(4).",
+        "hi": "एक अवकल वक्र कुल के लिए कोई राशि dy/dt = ky का पालन करती है जहाँ y(0) = 60 और y(2) = 300 है। y(4) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600",
+          "hi": "600"
+        },
+        {
+          "en": "7500",
+          "hi": "7500"
+        },
+        {
+          "en": "1560",
+          "hi": "1560"
+        },
+        {
+          "en": "1500",
+          "hi": "1500"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q257",
+      "difficulty": "Medium",
+      "topic": "Exact ODEs",
+      "subtopic": "Exactness Parameter",
+      "question": {
+        "en": "For what value of k is (2x + 50y)dx + (kx + 3y²)dy = 0 an exact differential equation for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए k के किस मान के लिए (2x + 50y)dx + (kx + 3y²)dy = 0 एक यथार्थ अवकल समीकरण होगा?"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "-50",
+          "hi": "-50"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q258",
+      "difficulty": "Easy",
+      "topic": "Formation of ODEs",
+      "subtopic": "Order from Curve Family",
+      "question": {
+        "en": "What is the order of the ODE formed by eliminating 5 independent arbitrary constants from y = ∑_{j=1}^{5} C_j e^(jx) for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए y = ∑_{j=1}^{5} C_j e^(jx) से 5 स्वतंत्र स्वेच्छ अचरों को विलोपित करने पर बने अवकल समीकरण की कोटि क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q259",
+      "difficulty": "Hard",
+      "topic": "Orthogonal Trajectories",
+      "subtopic": "Power-Law Family",
+      "question": {
+        "en": "Determine the orthogonal trajectories of the family of curves y = c·x^7 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए वक्र कुल y = c·x^7 के लंबकोणीय संछेदी (orthogonal trajectories) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7x² + y² = C",
+          "hi": "7x² + y² = C"
+        },
+        {
+          "en": "x² − 7y² = C",
+          "hi": "x² − 7y² = C"
+        },
+        {
+          "en": "y = C x^(−7)",
+          "hi": "y = C x^(−7)"
+        },
+        {
+          "en": "x² + 7y² = C",
+          "hi": "x² + 7y² = C"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q260",
+      "difficulty": "Hard",
+      "topic": "Homogeneous ODE",
+      "subtopic": "Logarithmic Solution Evaluation",
+      "question": {
+        "en": "Solve dy/dx = (x + y)/x with y(1) = 8 for a differential family curve, and find y(e).",
+        "hi": "एक अवकल वक्र कुल के लिए y(1) = 8 के साथ dy/dx = (x + y)/x को हल करके y(e) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9e",
+          "hi": "9e"
+        },
+        {
+          "en": "8e",
+          "hi": "8e"
+        },
+        {
+          "en": "10e",
+          "hi": "10e"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q261",
+      "difficulty": "Pro Max",
+      "topic": "Linear First-Order ODE",
+      "subtopic": "Exact Product-Rule IVP",
+      "question": {
+        "en": "Given x(dy/dx) + y = 12x² with y(1) = 6 for a differential family curve, compute y(2).",
+        "hi": "एक अवकल वक्र कुल के लिए यदि x(dy/dx) + y = 12x² और y(1) = 6 है, तो y(2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q262",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (3, 4) in an algebraic exercise. Find its positive y-intercept y(0).",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (3, 4) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q263",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (2, 3) in an algebraic exercise. Find y(1).",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (2, 3) से गुजरता है। y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q264",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 4y = 0 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में अवकल समीकरण d²y/dx² − 4y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(2x) + C₂sin(2x)",
+          "hi": "y = C₁cos(2x) + C₂sin(2x)"
+        },
+        {
+          "en": "y = C₁e^(2x) + C₂e^(−2x)",
+          "hi": "y = C₁e^(2x) + C₂e^(−2x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(2x)",
+          "hi": "y = (C₁ + C₂x)e^(2x)"
+        },
+        {
+          "en": "y = C₁e^(4x) + C₂",
+          "hi": "y = C₁e^(4x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q265",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (5, 12) for a coordinate geometry problem. Find its positive y-intercept y(0).",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (5, 12) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q266",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 9y = 0 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में अवकल समीकरण d²y/dx² − 9y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁e^(3x) + C₂e^(−3x)",
+          "hi": "y = C₁e^(3x) + C₂e^(−3x)"
+        },
+        {
+          "en": "y = C₁cos(3x) + C₂sin(3x)",
+          "hi": "y = C₁cos(3x) + C₂sin(3x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(3x)",
+          "hi": "y = (C₁ + C₂x)e^(3x)"
+        },
+        {
+          "en": "y = C₁e^(9x) + C₂",
+          "hi": "y = C₁e^(9x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q267",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (8, 15) during an analytical derivation. Find its positive y-intercept y(0).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (8, 15) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q268",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (4, 3) during an analytical derivation. Find y(3).",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (4, 3) से गुजरता है। y(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q269",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 16y = 0 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अवकल समीकरण d²y/dx² − 16y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(4x) + C₂sin(4x)",
+          "hi": "y = C₁cos(4x) + C₂sin(4x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(4x)",
+          "hi": "y = (C₁ + C₂x)e^(4x)"
+        },
+        {
+          "en": "y = C₁e^(16x) + C₂",
+          "hi": "y = C₁e^(16x) + C₂"
+        },
+        {
+          "en": "y = C₁e^(4x) + C₂e^(−4x)",
+          "hi": "y = C₁e^(4x) + C₂e^(−4x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q270",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (6, 8) in a standard JEE practice problem. Find its positive y-intercept y(0).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (6, 8) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q271",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (5, 3) in a standard JEE practice problem. Find y(1).",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (5, 3) से गुजरता है। y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q272",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 25y = 0 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अवकल समीकरण d²y/dx² − 25y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(5x) + C₂sin(5x)",
+          "hi": "y = C₁cos(5x) + C₂sin(5x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(5x)",
+          "hi": "y = (C₁ + C₂x)e^(5x)"
+        },
+        {
+          "en": "y = C₁e^(25x) + C₂",
+          "hi": "y = C₁e^(25x) + C₂"
+        },
+        {
+          "en": "y = C₁e^(5x) + C₂e^(−5x)",
+          "hi": "y = C₁e^(5x) + C₂e^(−5x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q273",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (6, 8) within a discrete mathematical model. Find its positive y-intercept y(0).",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (6, 8) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q274",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (6, 3) within a discrete mathematical model. Find y(2).",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (6, 3) से गुजरता है। y(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q275",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 36y = 0 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में अवकल समीकरण d²y/dx² − 36y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(6x) + C₂sin(6x)",
+          "hi": "y = C₁cos(6x) + C₂sin(6x)"
+        },
+        {
+          "en": "y = C₁e^(6x) + C₂e^(−6x)",
+          "hi": "y = C₁e^(6x) + C₂e^(−6x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(6x)",
+          "hi": "y = (C₁ + C₂x)e^(6x)"
+        },
+        {
+          "en": "y = C₁e^(36x) + C₂",
+          "hi": "y = C₁e^(36x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q276",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (10, 24) for a competitive exam test item. Find its positive y-intercept y(0).",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (10, 24) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q277",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (7, 3) for a competitive exam test item. Find y(3).",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (7, 3) से गुजरता है। y(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q278",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 49y = 0 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अवकल समीकरण d²y/dx² − 49y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁e^(7x) + C₂e^(−7x)",
+          "hi": "y = C₁e^(7x) + C₂e^(−7x)"
+        },
+        {
+          "en": "y = C₁cos(7x) + C₂sin(7x)",
+          "hi": "y = C₁cos(7x) + C₂sin(7x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(7x)",
+          "hi": "y = (C₁ + C₂x)e^(7x)"
+        },
+        {
+          "en": "y = C₁e^(49x) + C₂",
+          "hi": "y = C₁e^(49x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q279",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (16, 30) in a geometric vector configuration. Find its positive y-intercept y(0).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (16, 30) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q280",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (2, 4) in a geometric vector configuration. Find y(1).",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (2, 4) से गुजरता है। y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q281",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 64y = 0 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अवकल समीकरण d²y/dx² − 64y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(8x) + C₂sin(8x)",
+          "hi": "y = C₁cos(8x) + C₂sin(8x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(8x)",
+          "hi": "y = (C₁ + C₂x)e^(8x)"
+        },
+        {
+          "en": "y = C₁e^(8x) + C₂e^(−8x)",
+          "hi": "y = C₁e^(8x) + C₂e^(−8x)"
+        },
+        {
+          "en": "y = C₁e^(64x) + C₂",
+          "hi": "y = C₁e^(64x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q282",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (12, 16) during a calculus boundary analysis. Find its positive y-intercept y(0).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (12, 16) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q283",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (3, 4) during a calculus boundary analysis. Find y(2).",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (3, 4) से गुजरता है। y(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q284",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 81y = 0 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अवकल समीकरण d²y/dx² − 81y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁e^(9x) + C₂e^(−9x)",
+          "hi": "y = C₁e^(9x) + C₂e^(−9x)"
+        },
+        {
+          "en": "y = C₁cos(9x) + C₂sin(9x)",
+          "hi": "y = C₁cos(9x) + C₂sin(9x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(9x)",
+          "hi": "y = (C₁ + C₂x)e^(9x)"
+        },
+        {
+          "en": "y = C₁e^(81x) + C₂",
+          "hi": "y = C₁e^(81x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q285",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (9, 12) in a combinatorics counting task. Find its positive y-intercept y(0).",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (9, 12) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q286",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 4y = 0 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अवकल समीकरण d²y/dx² − 4y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(2x) + C₂sin(2x)",
+          "hi": "y = C₁cos(2x) + C₂sin(2x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(2x)",
+          "hi": "y = (C₁ + C₂x)e^(2x)"
+        },
+        {
+          "en": "y = C₁e^(4x) + C₂",
+          "hi": "y = C₁e^(4x) + C₂"
+        },
+        {
+          "en": "y = C₁e^(2x) + C₂e^(−2x)",
+          "hi": "y = C₁e^(2x) + C₂e^(−2x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q287",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (15, 36) for a probability experiment. Find its positive y-intercept y(0).",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (15, 36) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q288",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (5, 4) for a probability experiment. Find y(1).",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (5, 4) से गुजरता है। y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q289",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 9y = 0 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए अवकल समीकरण d²y/dx² − 9y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(3x) + C₂sin(3x)",
+          "hi": "y = C₁cos(3x) + C₂sin(3x)"
+        },
+        {
+          "en": "y = C₁e^(3x) + C₂e^(−3x)",
+          "hi": "y = C₁e^(3x) + C₂e^(−3x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(3x)",
+          "hi": "y = (C₁ + C₂x)e^(3x)"
+        },
+        {
+          "en": "y = C₁e^(9x) + C₂",
+          "hi": "y = C₁e^(9x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q290",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (24, 45) in an Olympiad warm-up question. Find its positive y-intercept y(0).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (24, 45) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q291",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (6, 4) in an Olympiad warm-up question. Find y(2).",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (6, 4) से गुजरता है। y(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q292",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 16y = 0 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अवकल समीकरण d²y/dx² − 16y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁e^(4x) + C₂e^(−4x)",
+          "hi": "y = C₁e^(4x) + C₂e^(−4x)"
+        },
+        {
+          "en": "y = C₁cos(4x) + C₂sin(4x)",
+          "hi": "y = C₁cos(4x) + C₂sin(4x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(4x)",
+          "hi": "y = (C₁ + C₂x)e^(4x)"
+        },
+        {
+          "en": "y = C₁e^(16x) + C₂",
+          "hi": "y = C₁e^(16x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q293",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (18, 24) within a linear transformation study. Find its positive y-intercept y(0).",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (18, 24) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q294",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 25y = 0 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में अवकल समीकरण d²y/dx² − 25y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(5x) + C₂sin(5x)",
+          "hi": "y = C₁cos(5x) + C₂sin(5x)"
+        },
+        {
+          "en": "y = C₁e^(5x) + C₂e^(−5x)",
+          "hi": "y = C₁e^(5x) + C₂e^(−5x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(5x)",
+          "hi": "y = (C₁ + C₂x)e^(5x)"
+        },
+        {
+          "en": "y = C₁e^(25x) + C₂",
+          "hi": "y = C₁e^(25x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q295",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (12, 16) for a real-valued function domain. Find its positive y-intercept y(0).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (12, 16) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q296",
+      "difficulty": "Easy",
+      "topic": "Separable ODE",
+      "subtopic": "Hyperbolic Integral Curve",
+      "question": {
+        "en": "A solution curve of x(dy/dx) + y = 0 passes through (2, 5) for a real-valued function domain. Find y(1).",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अवकल समीकरण x(dy/dx) + y = 0 का हल वक्र (2, 5) से गुजरता है। y(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q297",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 36y = 0 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अवकल समीकरण d²y/dx² − 36y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁e^(6x) + C₂e^(−6x)",
+          "hi": "y = C₁e^(6x) + C₂e^(−6x)"
+        },
+        {
+          "en": "y = C₁cos(6x) + C₂sin(6x)",
+          "hi": "y = C₁cos(6x) + C₂sin(6x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(6x)",
+          "hi": "y = (C₁ + C₂x)e^(6x)"
+        },
+        {
+          "en": "y = C₁e^(36x) + C₂",
+          "hi": "y = C₁e^(36x) + C₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q298",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (20, 48) during a sequence convergence check. Find its positive y-intercept y(0).",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (20, 48) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q299",
+      "difficulty": "Medium",
+      "topic": "Second-Order Linear ODE",
+      "subtopic": "Characteristic Equation",
+      "question": {
+        "en": "Write the general real solution of d²y/dx² − 49y = 0 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अवकल समीकरण d²y/dx² − 49y = 0 का व्यापक वास्तविक हल लिखिए।"
+      },
+      "options": [
+        {
+          "en": "y = C₁cos(7x) + C₂sin(7x)",
+          "hi": "y = C₁cos(7x) + C₂sin(7x)"
+        },
+        {
+          "en": "y = (C₁ + C₂x)e^(7x)",
+          "hi": "y = (C₁ + C₂x)e^(7x)"
+        },
+        {
+          "en": "y = C₁e^(49x) + C₂",
+          "hi": "y = C₁e^(49x) + C₂"
+        },
+        {
+          "en": "y = C₁e^(7x) + C₂e^(−7x)",
+          "hi": "y = C₁e^(7x) + C₂e^(−7x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-differential-equations_Q300",
+      "difficulty": "Medium",
+      "topic": "Separable ODE",
+      "subtopic": "Circular Integral Curve",
+      "question": {
+        "en": "A curve satisfying dy/dx = −x/y passes through (32, 60) in a planar locus investigation. Find its positive y-intercept y(0).",
+        "hi": "एक समतलीय बिंदुपथ जाँच में अवकल समीकरण dy/dx = −x/y को संतुष्ट करने वाला वक्र (32, 60) से गुजरता है। इसका धनात्मक y-अंतःखंड y(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-differential-equations_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Clearing any radicals in derivatives, the highest derivative order and its exponent give Order 2, Degree 1.",
+        "hi": "अवकलजों को करणी-मुक्त करने पर कोटि और घात Order 2, Degree 1 प्राप्त होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Clear fractional powers of derivatives.",
+          "Identify highest order and its power ⇒ Order 2, Degree 1."
+        ],
+        "hi": [
+          "करणी हटाकर उच्चतम कोटि व घात पहचानें।",
+          "उत्तर: Order 2, Degree 1।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫ P(x) dx), which evaluates to x².",
+        "hi": "समाकलन गुणांक IF = exp(∫ P(x) dx) = x²।"
+      },
+      "steps": {
+        "en": [
+          "Identify P(x) in dy/dx + P(x)y = Q(x).",
+          "Compute exp(∫ P(x) dx) = x²."
+        ],
+        "hi": [
+          "P(x) पहचानें और exp(∫ P(x) dx) निकालें।",
+          "IF = x²।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Degree is the highest power of the highest-order derivative after clearing radicals/fractions, provided the ODE is polynomial in derivatives (e.g., not sin(y')).",
+        "hi": "अवकल समीकरण की घात तभी परिभाषित होती है जब वह अवकलजों में बहुपद हो (जैसे sin(y') में अपरिभाषित)।"
+      },
+      "steps": {
+        "en": [
+          "Degree is the highest power of the highest-order derivative after clearing radicals/fractions, provided the ODE is polynomial in derivatives (e.g., not sin(y'))."
+        ],
+        "hi": [
+          "अवकल समीकरण की घात तभी परिभाषित होती है जब वह अवकलजों में बहुपद हो (जैसे sin(y') में अपरिभाषित)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating an nth-order differential equation n times introduces n independent arbitrary constants.",
+        "hi": "n-वीं कोटि के अवकल समीकरण का n बार समाकलन करने पर n स्वतंत्र स्वेच्छ अचर प्राप्त होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Integrating an nth-order differential equation n times introduces n independent arbitrary constants."
+        ],
+        "hi": [
+          "n-वीं कोटि के अवकल समीकरण का n बार समाकलन करने पर n स्वतंत्र स्वेच्छ अचर प्राप्त होते हैं।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiplying by μ(x) = e^(∫ P(x) dx) turns the left-hand side into the exact derivative d(μy)/dx.",
+        "hi": "μ(x) = e^(∫ P(x) dx) से गुणा करने पर बायाँ पक्ष d(μy)/dx बन जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying by μ(x) = e^(∫ P(x) dx) turns the left-hand side into the exact derivative d(μy)/dx."
+        ],
+        "hi": [
+          "μ(x) = e^(∫ P(x) dx) से गुणा करने पर बायाँ पक्ष d(μy)/dx बन जाता है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives dy/dx = v + x(dv/dx) = f(v), separating variables as dv/(f(v) − v) = dx/x.",
+        "hi": "y = vx रखने पर v + x(dv/dx) = f(v) मिलता है, जिससे चर पृथक हो जाते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives dy/dx = v + x(dv/dx) = f(v), separating variables as dv/(f(v) − v) = dx/x."
+        ],
+        "hi": [
+          "y = vx रखने पर v + x(dv/dx) = f(v) मिलता है, जिससे चर पृथक हो जाते हैं।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing by y^n and substituting v = y^(1−n) yields dv/dx + (1−n)P(x)v = (1−n)Q(x), which is linear.",
+        "hi": "y^n से भाग देकर v = y^(1−n) रखने पर समीकरण v में रैखिक बन जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing by y^n and substituting v = y^(1−n) yields dv/dx + (1−n)P(x)v = (1−n)Q(x), which is linear."
+        ],
+        "hi": [
+          "y^n से भाग देकर v = y^(1−n) रखने पर समीकरण v में रैखिक बन जाता है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equality of mixed partial derivatives of a potential F(x, y) requires ∂M/∂y = ∂²F/∂y∂x = ∂N/∂x.",
+        "hi": "मिश्रित आंशिक अवकलजों की समानता हेतु ∂M/∂y = ∂N/∂x होना आवश्यक और पर्याप्त है।"
+      },
+      "steps": {
+        "en": [
+          "Equality of mixed partial derivatives of a potential F(x, y) requires ∂M/∂y = ∂²F/∂y∂x = ∂N/∂x."
+        ],
+        "hi": [
+          "मिश्रित आंशिक अवकलजों की समानता हेतु ∂M/∂y = ∂N/∂x होना आवश्यक और पर्याप्त है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q009": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 2x^2 + 3; thus y(1) = 2 + 3 = 5.",
+        "hi": "समाकलन करने पर y(x) = 2x^2 + 3, अतः y(1) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 2x^2 + 3; thus y(1) = 2 + 3 = 5."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 2x^2 + 3, अतः y(1) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2.",
+        "hi": "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫2 dx) = e^(2x).",
+        "hi": "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫2 dx) = e^(2x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 20 × 2 = 40.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 40।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 20 × 2 = 40."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 40।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 4 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 4।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 4 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing by (1+y²) gives dx/dy + [2/(1+y²)]x = ..., so IF = exp(∫2/(1+y²) dy) = e^(2 tan⁻¹y).",
+        "hi": "(1+y²) से भाग देने पर IF = exp(∫2/(1+y²) dy) = e^(2 tan⁻¹y) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing by (1+y²) gives dx/dy + [2/(1+y²)]x = ..., so IF = exp(∫2/(1+y²) dy) = e^(2 tan⁻¹y)."
+        ],
+        "hi": [
+          "(1+y²) से भाग देने पर IF = exp(∫2/(1+y²) dy) = e^(2 tan⁻¹y) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C.",
+        "hi": "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e.",
+        "hi": "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5.",
+        "hi": "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5."
+        ],
+        "hi": [
+          "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 3x^2 + 4; thus y(1) = 3 + 4 = 7.",
+        "hi": "समाकलन करने पर y(x) = 3x^2 + 4, अतः y(1) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 3x^2 + 4; thus y(1) = 3 + 4 = 7."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 3x^2 + 4, अतः y(1) = 7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3.",
+        "hi": "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q025": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 60 × 3 = 180.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 60 × 3 = 180."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 180।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 6 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 6।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 6 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C.",
+        "hi": "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e.",
+        "hi": "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9.",
+        "hi": "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 4x^2 + 5; thus y(1) = 4 + 5 = 9.",
+        "hi": "समाकलन करने पर y(x) = 4x^2 + 5, अतः y(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 4x^2 + 5; thus y(1) = 4 + 5 = 9."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 4x^2 + 5, अतः y(1) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4.",
+        "hi": "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫4 dx) = e^(4x).",
+        "hi": "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫4 dx) = e^(4x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 120 × 4 = 480.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 480।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 120 × 4 = 480."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 480।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 8 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 8।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 8 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C.",
+        "hi": "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e.",
+        "hi": "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13.",
+        "hi": "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13."
+        ],
+        "hi": [
+          "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 5x^2 + 6; thus y(1) = 5 + 6 = 11.",
+        "hi": "समाकलन करने पर y(x) = 5x^2 + 6, अतः y(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 5x^2 + 6; thus y(1) = 5 + 6 = 11."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 5x^2 + 6, अतः y(1) = 11।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5.",
+        "hi": "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫5 dx) = e^(5x).",
+        "hi": "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫5 dx) = e^(5x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 200 × 5 = 1000.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1000।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 200 × 5 = 1000."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1000।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 10 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 10।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 10 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C.",
+        "hi": "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e.",
+        "hi": "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17.",
+        "hi": "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17."
+        ],
+        "hi": [
+          "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating gives y(x) = 6x^2 + 3; thus y(1) = 6 + 3 = 9.",
+        "hi": "समाकलन करने पर y(x) = 6x^2 + 3, अतः y(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 6x^2 + 3; thus y(1) = 6 + 3 = 9."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 6x^2 + 3, अतः y(1) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6.",
+        "hi": "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫6 dx) = e^(6x).",
+        "hi": "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫6 dx) = e^(6x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 100 × 2 = 200.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 200।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 100 × 2 = 200."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 200।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 12 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 12।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 12 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 12।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C.",
+        "hi": "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e.",
+        "hi": "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21.",
+        "hi": "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21."
+        ],
+        "hi": [
+          "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 2x^3 + 4; thus y(1) = 2 + 4 = 6.",
+        "hi": "समाकलन करने पर y(x) = 2x^3 + 4, अतः y(1) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 2x^3 + 4; thus y(1) = 2 + 4 = 6."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 2x^3 + 4, अतः y(1) = 6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7.",
+        "hi": "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 180 × 3 = 540.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 540।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 180 × 3 = 540."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 540।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 14 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 14।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 14 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 14।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C.",
+        "hi": "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5.",
+        "hi": "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5."
+        ],
+        "hi": [
+          "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating gives y(x) = 3x^3 + 5; thus y(1) = 3 + 5 = 8.",
+        "hi": "समाकलन करने पर y(x) = 3x^3 + 5, अतः y(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 3x^3 + 5; thus y(1) = 3 + 5 = 8."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 3x^3 + 5, अतः y(1) = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2.",
+        "hi": "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫8 dx) = e^(8x).",
+        "hi": "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫8 dx) = e^(8x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 40 × 4 = 160.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 40 × 4 = 160."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 160।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Separating variables: dy/y = 2x dx ⇒ ln|y| = x² + C ⇒ y = 2e^{x²}. At x = 1, y(1) = 2e.",
+        "hi": "चर पृथक्करण से y = 2e^{x²}। x = 1 पर y(1) = 2e।"
+      },
+      "steps": {
+        "en": [
+          "Separate variables: dy/y = 2x dx.",
+          "Use y(0) = 2 ⇒ y(1) = 2e."
+        ],
+        "hi": [
+          "चर पृथक कर समाकलन करें।",
+          "y(1) = 2e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating the parameter to find dy/dx and replacing dy/dx with −dx/dy yields x² − y² = k.",
+        "hi": "प्राचल विलोपित कर dy/dx के स्थान पर −dx/dy रखने पर x² − y² = k प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Obtain ODE of family, then replace y' with −1/y'.",
+          "Integrate ⇒ x² − y² = k."
+        ],
+        "hi": [
+          "dy/dx को −dx/dy से बदलकर समाकलन करें।",
+          "उत्तर: x² − y² = k।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 16 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 16।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 16 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 16।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating the parameter to find dy/dx and replacing dy/dx with −dx/dy yields y = kx (lines through origin).",
+        "hi": "प्राचल विलोपित कर dy/dx के स्थान पर −dx/dy रखने पर y = kx (lines through origin) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Obtain ODE of family, then replace y' with −1/y'.",
+          "Integrate ⇒ y = kx (lines through origin)."
+        ],
+        "hi": [
+          "dy/dx को −dx/dy से बदलकर समाकलन करें।",
+          "उत्तर: y = kx (lines through origin)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating the parameter to find dy/dx and replacing dy/dx with −dx/dy yields 2x² + y² = k (ellipses).",
+        "hi": "प्राचल विलोपित कर dy/dx के स्थान पर −dx/dy रखने पर 2x² + y² = k (ellipses) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Obtain ODE of family, then replace y' with −1/y'.",
+          "Integrate ⇒ 2x² + y² = k (ellipses)."
+        ],
+        "hi": [
+          "dy/dx को −dx/dy से बदलकर समाकलन करें।",
+          "उत्तर: 2x² + y² = k (ellipses)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C.",
+        "hi": "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e.",
+        "hi": "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9.",
+        "hi": "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 4x^3 + 6; thus y(1) = 4 + 6 = 10.",
+        "hi": "समाकलन करने पर y(x) = 4x^3 + 6, अतः y(1) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 4x^3 + 6; thus y(1) = 4 + 6 = 10."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 4x^3 + 6, अतः y(1) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3.",
+        "hi": "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫2 dx) = e^(2x).",
+        "hi": "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫2 dx) = e^(2x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 100 × 5 = 500.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 500।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 100 × 5 = 500."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 500।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 18 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 18।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 18 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 18।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C.",
+        "hi": "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 8 ⇒ C = 8, so y(e) = e(1 + 8) = 9e.",
+        "hi": "y = vx रखने पर y = x(ln x + 8) मिलता है, अतः y(e) = 9e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 8 ⇒ C = 8, so y(e) = e(1 + 8) = 9e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 8) मिलता है, अतः y(e) = 9e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13.",
+        "hi": "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13."
+        ],
+        "hi": [
+          "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 5x^3 + 3; thus y(1) = 5 + 3 = 8.",
+        "hi": "समाकलन करने पर y(x) = 5x^3 + 3, अतः y(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 5x^3 + 3; thus y(1) = 5 + 3 = 8."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 5x^3 + 3, अतः y(1) = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4.",
+        "hi": "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫3 dx) = e^(3x).",
+        "hi": "समाकलन गुणक IF = e^(∫3 dx) = e^(3x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫3 dx) = e^(3x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫3 dx) = e^(3x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 60 × 2 = 120.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 60 × 2 = 120."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 120।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 20 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 20।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 20 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 20।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C.",
+        "hi": "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e.",
+        "hi": "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17.",
+        "hi": "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17."
+        ],
+        "hi": [
+          "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating gives y(x) = 6x^3 + 4; thus y(1) = 6 + 4 = 10.",
+        "hi": "समाकलन करने पर y(x) = 6x^3 + 4, अतः y(1) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 6x^3 + 4; thus y(1) = 6 + 4 = 10."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 6x^3 + 4, अतः y(1) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5.",
+        "hi": "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫4 dx) = e^(4x).",
+        "hi": "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫4 dx) = e^(4x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 120 × 3 = 360.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 360।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 120 × 3 = 360."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 360।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 22 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 22।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 22 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 22।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C.",
+        "hi": "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e.",
+        "hi": "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21.",
+        "hi": "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21."
+        ],
+        "hi": [
+          "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 2x^4 + 5; thus y(1) = 2 + 5 = 7.",
+        "hi": "समाकलन करने पर y(x) = 2x^4 + 5, अतः y(1) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 2x^4 + 5; thus y(1) = 2 + 5 = 7."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 2x^4 + 5, अतः y(1) = 7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6.",
+        "hi": "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫5 dx) = e^(5x).",
+        "hi": "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫5 dx) = e^(5x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 200 × 4 = 800.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 800।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 200 × 4 = 800."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 800।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 24 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 24।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 24 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 24।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C.",
+        "hi": "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e.",
+        "hi": "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5.",
+        "hi": "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5."
+        ],
+        "hi": [
+          "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 3x^4 + 6; thus y(1) = 3 + 6 = 9.",
+        "hi": "समाकलन करने पर y(x) = 3x^4 + 6, अतः y(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 3x^4 + 6; thus y(1) = 3 + 6 = 9."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 3x^4 + 6, अतः y(1) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7.",
+        "hi": "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫6 dx) = e^(6x).",
+        "hi": "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫6 dx) = e^(6x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 300 × 5 = 1500.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1500।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 300 × 5 = 1500."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1500।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 26 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 26।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 26 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 26।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C.",
+        "hi": "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e.",
+        "hi": "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9.",
+        "hi": "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 4x^4 + 3; thus y(1) = 4 + 3 = 7.",
+        "hi": "समाकलन करने पर y(x) = 4x^4 + 3, अतः y(1) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 4x^4 + 3; thus y(1) = 4 + 3 = 7."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 4x^4 + 3, अतः y(1) = 7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2.",
+        "hi": "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 20 × 2 = 40.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 40।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 20 × 2 = 40."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 40।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 28 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 28।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 28 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 28।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C.",
+        "hi": "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e.",
+        "hi": "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13.",
+        "hi": "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13."
+        ],
+        "hi": [
+          "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 5x^4 + 4; thus y(1) = 5 + 4 = 9.",
+        "hi": "समाकलन करने पर y(x) = 5x^4 + 4, अतः y(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 5x^4 + 4; thus y(1) = 5 + 4 = 9."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 5x^4 + 4, अतः y(1) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3.",
+        "hi": "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Divide by x²: d(y/x)/dx = 1 ⇒ y/x = x + C. Using y(1) = 1 gives C = 0, so y(x) = x² + 0x ⇒ y(2) = 4 + 2(0) = 4.",
+        "hi": "x² से भाग देने पर d(y/x)/dx = 1 ⇒ y = x² + 0x ⇒ y(2) = 4।"
+      },
+      "steps": {
+        "en": [
+          "Recognize exact differential (x dy − y dx)/x² = d(y/x).",
+          "Integrate and apply y(1) = 1 ⇒ y(2) = 4."
+        ],
+        "hi": [
+          "यथार्थ अवकल d(y/x) पहचानें।",
+          "y(2) = 4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Characteristic roots are r = 2, 3 ⇒ y = C₁e^{2x} + C₂e^{3x}. From y(0) = C₁+C₂ = 1 and y'(0) = 2C₁+3C₂ = 2, we get C₁ = 1, C₂ = 0.",
+        "hi": "अभिलाक्षणिक मूल r = 2, 3 हैं ⇒ y = C₁e^{2x} + C₂e^{3x}। प्रारंभिक शर्तों से C₁ = 1, C₂ = 0 ⇒ y = e^{2x}।"
+      },
+      "steps": {
+        "en": [
+          "Solve r² − 5r + 6 = 0 ⇒ r = 2, 3.",
+          "Match y(0) = 1, y'(0) = 2 ⇒ y = e^{2x}."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण हल करें।",
+          "हल: y = e^{2x}।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫8 dx) = e^(8x).",
+        "hi": "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫8 dx) = e^(8x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 60 × 3 = 180.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 60 × 3 = 180."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 180।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 30 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 30।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 30 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 30।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C.",
+        "hi": "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 6 ⇒ C = 6, so y(e) = e(1 + 6) = 7e.",
+        "hi": "y = vx रखने पर y = x(ln x + 6) मिलता है, अतः y(e) = 7e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 6 ⇒ C = 6, so y(e) = e(1 + 6) = 7e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 6) मिलता है, अतः y(e) = 7e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17.",
+        "hi": "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17."
+        ],
+        "hi": [
+          "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 1.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 1 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 1."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 1 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 6x^4 + 5; thus y(1) = 6 + 5 = 11.",
+        "hi": "समाकलन करने पर y(x) = 6x^4 + 5, अतः y(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 6x^4 + 5; thus y(1) = 6 + 5 = 11."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 6x^4 + 5, अतः y(1) = 11।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4.",
+        "hi": "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫2 dx) = e^(2x).",
+        "hi": "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫2 dx) = e^(2x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 120 × 4 = 480.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 480।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 120 × 4 = 480."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 480।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 32 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 32।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 32 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 32।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C.",
+        "hi": "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e.",
+        "hi": "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21.",
+        "hi": "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21."
+        ],
+        "hi": [
+          "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 2x^2 + 6; thus y(1) = 2 + 6 = 8.",
+        "hi": "समाकलन करने पर y(x) = 2x^2 + 6, अतः y(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 2x^2 + 6; thus y(1) = 2 + 6 = 8."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 2x^2 + 6, अतः y(1) = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5.",
+        "hi": "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 200 × 5 = 1000.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1000।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 200 × 5 = 1000."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1000।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 34 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 34।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 34 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 34।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C.",
+        "hi": "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5.",
+        "hi": "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5."
+        ],
+        "hi": [
+          "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating gives y(x) = 3x^2 + 3; thus y(1) = 3 + 3 = 6.",
+        "hi": "समाकलन करने पर y(x) = 3x^2 + 3, अतः y(1) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 3x^2 + 3; thus y(1) = 3 + 3 = 6."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 3x^2 + 3, अतः y(1) = 6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6.",
+        "hi": "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫4 dx) = e^(4x).",
+        "hi": "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫4 dx) = e^(4x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫4 dx) = e^(4x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 100 × 2 = 200.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 200।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 100 × 2 = 200."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 200।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 36 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 36।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 36 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 36।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C.",
+        "hi": "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e.",
+        "hi": "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 1 ⇒ C = 1, so y(e) = e(1 + 1) = 2e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 1) मिलता है, अतः y(e) = 2e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9.",
+        "hi": "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 2.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 2."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 2 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating gives y(x) = 4x^2 + 4; thus y(1) = 4 + 4 = 8.",
+        "hi": "समाकलन करने पर y(x) = 4x^2 + 4, अतः y(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 4x^2 + 4; thus y(1) = 4 + 4 = 8."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 4x^2 + 4, अतः y(1) = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7.",
+        "hi": "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫5 dx) = e^(5x).",
+        "hi": "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫5 dx) = e^(5x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫5 dx) = e^(5x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 180 × 3 = 540.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 540।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 180 × 3 = 540."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 540।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 38 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 38।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 38 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 38।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C.",
+        "hi": "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e.",
+        "hi": "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 2 ⇒ C = 2, so y(e) = e(1 + 2) = 3e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 2) मिलता है, अतः y(e) = 3e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13.",
+        "hi": "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13."
+        ],
+        "hi": [
+          "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating gives y(x) = 5x^2 + 5; thus y(1) = 5 + 5 = 10.",
+        "hi": "समाकलन करने पर y(x) = 5x^2 + 5, अतः y(1) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 5x^2 + 5; thus y(1) = 5 + 5 = 10."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 5x^2 + 5, अतः y(1) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2.",
+        "hi": "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(2/x)dx) = exp(2 ln x) = x^2."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(2/x)dx) = e^(2 ln x) = x^2।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫6 dx) = e^(6x).",
+        "hi": "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫6 dx) = e^(6x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫6 dx) = e^(6x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 40 × 4 = 160.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 40 × 4 = 160."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 160।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 40 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 40।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 40 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 40।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C.",
+        "hi": "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 2y/x; replacing by −dx/dy gives dy/dx = −x/(2y) ⇒ x² + 2y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 2y/x है; −dx/dy रखने पर x dx + 2y dy = 0 ⇒ x² + 2y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e.",
+        "hi": "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 3 ⇒ C = 3, so y(e) = e(1 + 3) = 4e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 3) मिलता है, अतः y(e) = 4e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17.",
+        "hi": "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17."
+        ],
+        "hi": [
+          "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 6x^2 + 6; thus y(1) = 6 + 6 = 12.",
+        "hi": "समाकलन करने पर y(x) = 6x^2 + 6, अतः y(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 6x^2 + 6; thus y(1) = 6 + 6 = 12."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 6x^2 + 6, अतः y(1) = 12।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3.",
+        "hi": "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(3/x)dx) = exp(3 ln x) = x^3."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(3/x)dx) = e^(3 ln x) = x^3।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 100 × 5 = 500.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 500।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 100 × 5 = 500."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 500।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 42 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 42।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 42 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 42।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C.",
+        "hi": "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 3y/x; replacing by −dx/dy gives dy/dx = −x/(3y) ⇒ x² + 3y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 3y/x है; −dx/dy रखने पर x dx + 3y dy = 0 ⇒ x² + 3y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e.",
+        "hi": "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 4 ⇒ C = 4, so y(e) = e(1 + 4) = 5e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 4) मिलता है, अतः y(e) = 5e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21.",
+        "hi": "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 15x² gives xy = 5x³ + C; y(1) = 7 ⇒ C = 2, hence 2y(2) = 40 + 2 ⇒ y(2) = 21."
+        ],
+        "hi": [
+          "d(xy)/dx = 15x² से xy = 5x³ + 2 मिलता है, अतः y(2) = 21।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 3.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 3."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 3 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 1, and sin(dy/dx) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 1 है, तथा sin(dy/dx) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 2x^3 + 3; thus y(1) = 2 + 3 = 5.",
+        "hi": "समाकलन करने पर y(x) = 2x^3 + 3, अतः y(1) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 2x^3 + 3; thus y(1) = 2 + 3 = 5."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 2x^3 + 3, अतः y(1) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4.",
+        "hi": "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(4/x)dx) = exp(4 ln x) = x^4."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(4/x)dx) = e^(4 ln x) = x^4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫8 dx) = e^(8x).",
+        "hi": "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫8 dx) = e^(8x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫8 dx) = e^(8x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 60 × 2 = 120.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 2: y(4) = 60 × 2 = 120."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 2 गुना होता है: y(4) = 120।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 44 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 44।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 44 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 44।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating y = xp + 2/p w.r.t. x gives (x − 2/p²)(dp/dx) = 0. Setting x = 2/p² eliminates p to give y = 2√(2x), i.e., y² = 8x.",
+        "hi": "x के सापेक्ष अवकलन करने पर (x − 2/p²)(dp/dx) = 0। p को विलोपित करने पर विचित्र हल y² = 8x प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Set p = y' and differentiate w.r.t. x.",
+          "Eliminate p from x − 2/p² = 0 ⇒ y² = 8x."
+        ],
+        "hi": [
+          "p = y' रखकर x के सापेक्ष अवकलन करें।",
+          "विचित्र हल: y² = 8x।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating y'(x) = y(1 − x) gives y''(x) = −y'(1 − x). Replacing x by 1 − x in the original equation gives y'(1 − x) = y(x), hence y''(x) + y(x) = 0.",
+        "hi": "y'(x) = y(1 − x) का अवकलन करने पर y''(x) = −y'(1 − x) = −y(x), अतः y''(x) + y(x) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Differentiate y'(x) = y(1 − x) using chain rule.",
+          "Substitute y'(1 − x) = y(x) ⇒ y'' + y = 0."
+        ],
+        "hi": [
+          "श्रृंखला नियम से अवकलन करें।",
+          "समीकरण: y''(x) + y(x) = 0।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2.",
+        "hi": "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 2 independent arbitrary constants requires 2 differentiations, yielding order 2."
+        ],
+        "hi": [
+          "2 स्वतंत्र अचरों को हटाने हेतु 2 बार अवकलन आवश्यक है, अतः कोटि 2 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C.",
+        "hi": "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 4y/x; replacing by −dx/dy gives dy/dx = −x/(4y) ⇒ x² + 4y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 4y/x है; −dx/dy रखने पर x dx + 4y dy = 0 ⇒ x² + 4y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e.",
+        "hi": "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 5 ⇒ C = 5, so y(e) = e(1 + 5) = 6e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 5) मिलता है, अतः y(e) = 6e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5.",
+        "hi": "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 3x² gives xy = 1x³ + C; y(1) = 3 ⇒ C = 2, hence 2y(2) = 8 + 2 ⇒ y(2) = 5."
+        ],
+        "hi": [
+          "d(xy)/dx = 3x² से xy = 1x³ + 2 मिलता है, अतः y(2) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The highest derivative is order 2, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 2 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 2, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 2 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined.",
+        "hi": "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+      },
+      "steps": {
+        "en": [
+          "Highest derivative order is 2, and cos(d²y/dx²) makes the ODE non-polynomial in derivatives, so degree is not defined."
+        ],
+        "hi": [
+          "उच्चतम कोटि 2 है, तथा cos(d²y/dx²) के कारण समीकरण अवकलजों में बहुपद नहीं है अतः घात अपरिभाषित है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 3x^3 + 4; thus y(1) = 3 + 4 = 7.",
+        "hi": "समाकलन करने पर y(x) = 3x^3 + 4, अतः y(1) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 3x^3 + 4; thus y(1) = 3 + 4 = 7."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 3x^3 + 4, अतः y(1) = 7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5.",
+        "hi": "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(5/x)dx) = exp(5 ln x) = x^5."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(5/x)dx) = e^(5 ln x) = x^5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫2 dx) = e^(2x).",
+        "hi": "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫2 dx) = e^(2x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫2 dx) = e^(2x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 120 × 3 = 360.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 360।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 3: y(4) = 120 × 3 = 360."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 3 गुना होता है: y(4) = 360।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 46 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 46।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 46 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 46।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3.",
+        "hi": "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 3 independent arbitrary constants requires 3 differentiations, yielding order 3."
+        ],
+        "hi": [
+          "3 स्वतंत्र अचरों को हटाने हेतु 3 बार अवकलन आवश्यक है, अतः कोटि 3 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C.",
+        "hi": "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 5y/x; replacing by −dx/dy gives dy/dx = −x/(5y) ⇒ x² + 5y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 5y/x है; −dx/dy रखने पर x dx + 5y dy = 0 ⇒ x² + 5y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 6 ⇒ C = 6, so y(e) = e(1 + 6) = 7e.",
+        "hi": "y = vx रखने पर y = x(ln x + 6) मिलता है, अतः y(e) = 7e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 6 ⇒ C = 6, so y(e) = e(1 + 6) = 7e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 6) मिलता है, अतः y(e) = 7e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9.",
+        "hi": "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 6x² gives xy = 2x³ + C; y(1) = 4 ⇒ C = 2, hence 2y(2) = 16 + 2 ⇒ y(2) = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 6x² से xy = 2x³ + 2 मिलता है, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The highest derivative is order 3, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 3 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 3, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 3 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating gives y(x) = 4x^3 + 5; thus y(1) = 4 + 5 = 9.",
+        "hi": "समाकलन करने पर y(x) = 4x^3 + 5, अतः y(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 4x^3 + 5; thus y(1) = 4 + 5 = 9."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 4x^3 + 5, अतः y(1) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6.",
+        "hi": "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(6/x)dx) = exp(6 ln x) = x^6."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(6/x)dx) = e^(6 ln x) = x^6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating factor IF = exp(∫3 dx) = e^(3x).",
+        "hi": "समाकलन गुणक IF = e^(∫3 dx) = e^(3x)।"
+      },
+      "steps": {
+        "en": [
+          "Integrating factor IF = exp(∫3 dx) = e^(3x)."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫3 dx) = e^(3x)।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 200 × 4 = 800.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 800।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 4: y(4) = 200 × 4 = 800."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 4 गुना होता है: y(4) = 800।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 48 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 48।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 48 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 48।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4.",
+        "hi": "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 4 independent arbitrary constants requires 4 differentiations, yielding order 4."
+        ],
+        "hi": [
+          "4 स्वतंत्र अचरों को हटाने हेतु 4 बार अवकलन आवश्यक है, अतः कोटि 4 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C.",
+        "hi": "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 6y/x; replacing by −dx/dy gives dy/dx = −x/(6y) ⇒ x² + 6y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 6y/x है; −dx/dy रखने पर x dx + 6y dy = 0 ⇒ x² + 6y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e.",
+        "hi": "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 7 ⇒ C = 7, so y(e) = e(1 + 7) = 8e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 7) मिलता है, अतः y(e) = 8e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13.",
+        "hi": "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 9x² gives xy = 3x³ + C; y(1) = 5 ⇒ C = 2, hence 2y(2) = 24 + 2 ⇒ y(2) = 13."
+        ],
+        "hi": [
+          "d(xy)/dx = 9x² से xy = 3x³ + 2 मिलता है, अतः y(2) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The highest derivative is order 4, and its highest power is 4.",
+        "hi": "उच्चतम अवकलज की कोटि 4 और उसकी घात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "The highest derivative is order 4, and its highest power is 4."
+        ],
+        "hi": [
+          "उच्चतम अवकलज की कोटि 4 और उसकी घात 4 है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating gives y(x) = 5x^3 + 6; thus y(1) = 5 + 6 = 11.",
+        "hi": "समाकलन करने पर y(x) = 5x^3 + 6, अतः y(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "Integrating gives y(x) = 5x^3 + 6; thus y(1) = 5 + 6 = 11."
+        ],
+        "hi": [
+          "समाकलन करने पर y(x) = 5x^3 + 6, अतः y(1) = 11।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7.",
+        "hi": "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+      },
+      "steps": {
+        "en": [
+          "IF = exp(∫(7/x)dx) = exp(7 ln x) = x^7."
+        ],
+        "hi": [
+          "समाकलन गुणक IF = e^(∫(7/x)dx) = e^(7 ln x) = x^7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 300 × 5 = 1500.",
+        "hi": "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1500।"
+      },
+      "steps": {
+        "en": [
+          "Since y(t) = y₀e^(kt), equal time steps multiply by the same factor 5: y(4) = 300 × 5 = 1500."
+        ],
+        "hi": [
+          "चरघातांकी नियम से समान समय अंतराल में मान 5 गुना होता है: y(4) = 1500।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 50 = k.",
+        "hi": "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 50।"
+      },
+      "steps": {
+        "en": [
+          "Exactness requires ∂M/∂y = ∂N/∂x ⇒ 50 = k."
+        ],
+        "hi": [
+          "यथार्थता शर्त ∂M/∂y = ∂N/∂x से k = 50।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5.",
+        "hi": "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+      },
+      "steps": {
+        "en": [
+          "Eliminating 5 independent arbitrary constants requires 5 differentiations, yielding order 5."
+        ],
+        "hi": [
+          "5 स्वतंत्र अचरों को हटाने हेतु 5 बार अवकलन आवश्यक है, अतः कोटि 5 होगी।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C.",
+        "hi": "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+      },
+      "steps": {
+        "en": [
+          "Slope of family is dy/dx = 7y/x; replacing by −dx/dy gives dy/dx = −x/(7y) ⇒ x² + 7y² = C."
+        ],
+        "hi": [
+          "दिए कुल की ढाल 7y/x है; −dx/dy रखने पर x dx + 7y dy = 0 ⇒ x² + 7y² = C।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 8 ⇒ C = 8, so y(e) = e(1 + 8) = 9e.",
+        "hi": "y = vx रखने पर y = x(ln x + 8) मिलता है, अतः y(e) = 9e।"
+      },
+      "steps": {
+        "en": [
+          "Setting y = vx gives x(dv/dx) = 1 ⇒ v = ln x + C; y(1) = 8 ⇒ C = 8, so y(e) = e(1 + 8) = 9e."
+        ],
+        "hi": [
+          "y = vx रखने पर y = x(ln x + 8) मिलता है, अतः y(e) = 9e।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17.",
+        "hi": "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Recognizing d(xy)/dx = 12x² gives xy = 4x³ + C; y(1) = 6 ⇒ C = 2, hence 2y(2) = 32 + 2 ⇒ y(2) = 17."
+        ],
+        "hi": [
+          "d(xy)/dx = 12x² से xy = 4x³ + 2 मिलता है, अतः y(2) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 3² + 4² = 5², so y(0) = 5.",
+        "hi": "x dx + y dy = 0 से x² + y² = 5², अतः y(0) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 3² + 4² = 5², so y(0) = 5."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 5², अतः y(0) = 5।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 2×3 = 6; thus y(1) = 6/1 = 6.",
+        "hi": "d(xy)/dx = 0 से xy = 6, अतः y(1) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 2×3 = 6; thus y(1) = 6/1 = 6."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 6, अतः y(1) = 6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Characteristic equation r² − 4 = 0 has roots r = ±2, giving y = C₁e^(2x) + C₂e^(−2x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 4 = 0 के मूल ±2 होने से व्यापक हल y = C₁e^(2x) + C₂e^(−2x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 4 = 0 has roots r = ±2, giving y = C₁e^(2x) + C₂e^(−2x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 4 = 0 के मूल ±2 होने से व्यापक हल y = C₁e^(2x) + C₂e^(−2x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 5² + 12² = 13², so y(0) = 13.",
+        "hi": "x dx + y dy = 0 से x² + y² = 13², अतः y(0) = 13।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 5² + 12² = 13², so y(0) = 13."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 13², अतः y(0) = 13।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Characteristic equation r² − 9 = 0 has roots r = ±3, giving y = C₁e^(3x) + C₂e^(−3x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 9 = 0 के मूल ±3 होने से व्यापक हल y = C₁e^(3x) + C₂e^(−3x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 9 = 0 has roots r = ±3, giving y = C₁e^(3x) + C₂e^(−3x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 9 = 0 के मूल ±3 होने से व्यापक हल y = C₁e^(3x) + C₂e^(−3x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 8² + 15² = 17², so y(0) = 17.",
+        "hi": "x dx + y dy = 0 से x² + y² = 17², अतः y(0) = 17।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 8² + 15² = 17², so y(0) = 17."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 17², अतः y(0) = 17।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 4×3 = 12; thus y(3) = 12/3 = 4.",
+        "hi": "d(xy)/dx = 0 से xy = 12, अतः y(3) = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 4×3 = 12; thus y(3) = 12/3 = 4."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 12, अतः y(3) = 4।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Characteristic equation r² − 16 = 0 has roots r = ±4, giving y = C₁e^(4x) + C₂e^(−4x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 16 = 0 के मूल ±4 होने से व्यापक हल y = C₁e^(4x) + C₂e^(−4x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 16 = 0 has roots r = ±4, giving y = C₁e^(4x) + C₂e^(−4x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 16 = 0 के मूल ±4 होने से व्यापक हल y = C₁e^(4x) + C₂e^(−4x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 6² + 8² = 10², so y(0) = 10.",
+        "hi": "x dx + y dy = 0 से x² + y² = 10², अतः y(0) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 6² + 8² = 10², so y(0) = 10."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 10², अतः y(0) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 5×3 = 15; thus y(1) = 15/1 = 15.",
+        "hi": "d(xy)/dx = 0 से xy = 15, अतः y(1) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 5×3 = 15; thus y(1) = 15/1 = 15."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 15, अतः y(1) = 15।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Characteristic equation r² − 25 = 0 has roots r = ±5, giving y = C₁e^(5x) + C₂e^(−5x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 25 = 0 के मूल ±5 होने से व्यापक हल y = C₁e^(5x) + C₂e^(−5x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 25 = 0 has roots r = ±5, giving y = C₁e^(5x) + C₂e^(−5x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 25 = 0 के मूल ±5 होने से व्यापक हल y = C₁e^(5x) + C₂e^(−5x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 6² + 8² = 10², so y(0) = 10.",
+        "hi": "x dx + y dy = 0 से x² + y² = 10², अतः y(0) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 6² + 8² = 10², so y(0) = 10."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 10², अतः y(0) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 6×3 = 18; thus y(2) = 18/2 = 9.",
+        "hi": "d(xy)/dx = 0 से xy = 18, अतः y(2) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 6×3 = 18; thus y(2) = 18/2 = 9."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 18, अतः y(2) = 9।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Characteristic equation r² − 36 = 0 has roots r = ±6, giving y = C₁e^(6x) + C₂e^(−6x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 36 = 0 के मूल ±6 होने से व्यापक हल y = C₁e^(6x) + C₂e^(−6x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 36 = 0 has roots r = ±6, giving y = C₁e^(6x) + C₂e^(−6x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 36 = 0 के मूल ±6 होने से व्यापक हल y = C₁e^(6x) + C₂e^(−6x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 10² + 24² = 26², so y(0) = 26.",
+        "hi": "x dx + y dy = 0 से x² + y² = 26², अतः y(0) = 26।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 10² + 24² = 26², so y(0) = 26."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 26², अतः y(0) = 26।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 7×3 = 21; thus y(3) = 21/3 = 7.",
+        "hi": "d(xy)/dx = 0 से xy = 21, अतः y(3) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 7×3 = 21; thus y(3) = 21/3 = 7."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 21, अतः y(3) = 7।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Characteristic equation r² − 49 = 0 has roots r = ±7, giving y = C₁e^(7x) + C₂e^(−7x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 49 = 0 के मूल ±7 होने से व्यापक हल y = C₁e^(7x) + C₂e^(−7x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 49 = 0 has roots r = ±7, giving y = C₁e^(7x) + C₂e^(−7x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 49 = 0 के मूल ±7 होने से व्यापक हल y = C₁e^(7x) + C₂e^(−7x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 16² + 30² = 34², so y(0) = 34.",
+        "hi": "x dx + y dy = 0 से x² + y² = 34², अतः y(0) = 34।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 16² + 30² = 34², so y(0) = 34."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 34², अतः y(0) = 34।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 2×4 = 8; thus y(1) = 8/1 = 8.",
+        "hi": "d(xy)/dx = 0 से xy = 8, अतः y(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 2×4 = 8; thus y(1) = 8/1 = 8."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 8, अतः y(1) = 8।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Characteristic equation r² − 64 = 0 has roots r = ±8, giving y = C₁e^(8x) + C₂e^(−8x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 64 = 0 के मूल ±8 होने से व्यापक हल y = C₁e^(8x) + C₂e^(−8x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 64 = 0 has roots r = ±8, giving y = C₁e^(8x) + C₂e^(−8x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 64 = 0 के मूल ±8 होने से व्यापक हल y = C₁e^(8x) + C₂e^(−8x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 12² + 16² = 20², so y(0) = 20.",
+        "hi": "x dx + y dy = 0 से x² + y² = 20², अतः y(0) = 20।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 12² + 16² = 20², so y(0) = 20."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 20², अतः y(0) = 20।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 3×4 = 12; thus y(2) = 12/2 = 6.",
+        "hi": "d(xy)/dx = 0 से xy = 12, अतः y(2) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 3×4 = 12; thus y(2) = 12/2 = 6."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 12, अतः y(2) = 6।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Characteristic equation r² − 81 = 0 has roots r = ±9, giving y = C₁e^(9x) + C₂e^(−9x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 81 = 0 के मूल ±9 होने से व्यापक हल y = C₁e^(9x) + C₂e^(−9x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 81 = 0 has roots r = ±9, giving y = C₁e^(9x) + C₂e^(−9x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 81 = 0 के मूल ±9 होने से व्यापक हल y = C₁e^(9x) + C₂e^(−9x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 9² + 12² = 15², so y(0) = 15.",
+        "hi": "x dx + y dy = 0 से x² + y² = 15², अतः y(0) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 9² + 12² = 15², so y(0) = 15."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 15², अतः y(0) = 15।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Characteristic equation r² − 4 = 0 has roots r = ±2, giving y = C₁e^(2x) + C₂e^(−2x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 4 = 0 के मूल ±2 होने से व्यापक हल y = C₁e^(2x) + C₂e^(−2x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 4 = 0 has roots r = ±2, giving y = C₁e^(2x) + C₂e^(−2x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 4 = 0 के मूल ±2 होने से व्यापक हल y = C₁e^(2x) + C₂e^(−2x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 15² + 36² = 39², so y(0) = 39.",
+        "hi": "x dx + y dy = 0 से x² + y² = 39², अतः y(0) = 39।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 15² + 36² = 39², so y(0) = 39."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 39², अतः y(0) = 39।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 5×4 = 20; thus y(1) = 20/1 = 20.",
+        "hi": "d(xy)/dx = 0 से xy = 20, अतः y(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 5×4 = 20; thus y(1) = 20/1 = 20."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 20, अतः y(1) = 20।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Characteristic equation r² − 9 = 0 has roots r = ±3, giving y = C₁e^(3x) + C₂e^(−3x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 9 = 0 के मूल ±3 होने से व्यापक हल y = C₁e^(3x) + C₂e^(−3x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 9 = 0 has roots r = ±3, giving y = C₁e^(3x) + C₂e^(−3x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 9 = 0 के मूल ±3 होने से व्यापक हल y = C₁e^(3x) + C₂e^(−3x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 24² + 45² = 51², so y(0) = 51.",
+        "hi": "x dx + y dy = 0 से x² + y² = 51², अतः y(0) = 51।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 24² + 45² = 51², so y(0) = 51."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 51², अतः y(0) = 51।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 6×4 = 24; thus y(2) = 24/2 = 12.",
+        "hi": "d(xy)/dx = 0 से xy = 24, अतः y(2) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 6×4 = 24; thus y(2) = 24/2 = 12."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 24, अतः y(2) = 12।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Characteristic equation r² − 16 = 0 has roots r = ±4, giving y = C₁e^(4x) + C₂e^(−4x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 16 = 0 के मूल ±4 होने से व्यापक हल y = C₁e^(4x) + C₂e^(−4x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 16 = 0 has roots r = ±4, giving y = C₁e^(4x) + C₂e^(−4x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 16 = 0 के मूल ±4 होने से व्यापक हल y = C₁e^(4x) + C₂e^(−4x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 18² + 24² = 30², so y(0) = 30.",
+        "hi": "x dx + y dy = 0 से x² + y² = 30², अतः y(0) = 30।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 18² + 24² = 30², so y(0) = 30."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 30², अतः y(0) = 30।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Characteristic equation r² − 25 = 0 has roots r = ±5, giving y = C₁e^(5x) + C₂e^(−5x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 25 = 0 के मूल ±5 होने से व्यापक हल y = C₁e^(5x) + C₂e^(−5x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 25 = 0 has roots r = ±5, giving y = C₁e^(5x) + C₂e^(−5x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 25 = 0 के मूल ±5 होने से व्यापक हल y = C₁e^(5x) + C₂e^(−5x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 12² + 16² = 20², so y(0) = 20.",
+        "hi": "x dx + y dy = 0 से x² + y² = 20², अतः y(0) = 20।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 12² + 16² = 20², so y(0) = 20."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 20², अतः y(0) = 20।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since d(xy)/dx = 0, xy = 2×5 = 10; thus y(1) = 10/1 = 10.",
+        "hi": "d(xy)/dx = 0 से xy = 10, अतः y(1) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Since d(xy)/dx = 0, xy = 2×5 = 10; thus y(1) = 10/1 = 10."
+        ],
+        "hi": [
+          "d(xy)/dx = 0 से xy = 10, अतः y(1) = 10।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Characteristic equation r² − 36 = 0 has roots r = ±6, giving y = C₁e^(6x) + C₂e^(−6x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 36 = 0 के मूल ±6 होने से व्यापक हल y = C₁e^(6x) + C₂e^(−6x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 36 = 0 has roots r = ±6, giving y = C₁e^(6x) + C₂e^(−6x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 36 = 0 के मूल ±6 होने से व्यापक हल y = C₁e^(6x) + C₂e^(−6x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 20² + 48² = 52², so y(0) = 52.",
+        "hi": "x dx + y dy = 0 से x² + y² = 52², अतः y(0) = 52।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 20² + 48² = 52², so y(0) = 52."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 52², अतः y(0) = 52।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Characteristic equation r² − 49 = 0 has roots r = ±7, giving y = C₁e^(7x) + C₂e^(−7x).",
+        "hi": "अभिलाक्षणिक समीकरण r² − 49 = 0 के मूल ±7 होने से व्यापक हल y = C₁e^(7x) + C₂e^(−7x) है।"
+      },
+      "steps": {
+        "en": [
+          "Characteristic equation r² − 49 = 0 has roots r = ±7, giving y = C₁e^(7x) + C₂e^(−7x)."
+        ],
+        "hi": [
+          "अभिलाक्षणिक समीकरण r² − 49 = 0 के मूल ±7 होने से व्यापक हल y = C₁e^(7x) + C₂e^(−7x) है।"
+        ]
+      }
+    },
+    "maths-differential-equations_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 32² + 60² = 68², so y(0) = 68.",
+        "hi": "x dx + y dy = 0 से x² + y² = 68², अतः y(0) = 68।"
+      },
+      "steps": {
+        "en": [
+          "Separating variables gives x dx + y dy = 0 ⇒ x² + y² = 32² + 60² = 68², so y(0) = 68."
+        ],
+        "hi": [
+          "x dx + y dy = 0 से x² + y² = 68², अतः y(0) = 68।"
+        ]
+      }
+    }
+  }
+};
+})(window);

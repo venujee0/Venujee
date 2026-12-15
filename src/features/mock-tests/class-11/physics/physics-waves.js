@@ -1,1 +1,12325 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-waves"]={"questions": [{"id": "physics-waves_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "540.0 m", "hi": "540.0 m"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "270.0 m", "hi": "270.0 m"}, {"en": "135.0 m", "hi": "135.0 m"}]}, {"id": "physics-waves_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "38.05 N", "hi": "38.05 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "50.05 N", "hi": "50.05 N"}]}, {"id": "physics-waves_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "396.0 kg·m²", "hi": "396.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "990.0 kg·m²", "hi": "990.0 kg·m²"}, {"en": "1188.0 kg·m²", "hi": "1188.0 kg·m²"}]}, {"id": "physics-waves_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 763 K and 253 K. Its maximum efficiency is:", "hi": "[JEE Main] 763 K व 253 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.13%", "hi": "50.13%"}, {"en": "66.84%", "hi": "66.84%"}, {"en": "79.34%", "hi": "79.34%"}, {"en": "33.16%", "hi": "33.16%"}]}, {"id": "physics-waves_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.66", "hi": "6.66"}, {"en": "3.33", "hi": "3.33"}, {"en": "1.67", "hi": "1.67"}, {"en": "18.33", "hi": "18.33"}]}, {"id": "physics-waves_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (327 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 327 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "327 Hz", "hi": "327 Hz"}, {"en": "285.08 Hz", "hi": "285.08 Hz"}, {"en": "383.38 Hz", "hi": "383.38 Hz"}, {"en": "401.38 Hz", "hi": "401.38 Hz"}]}, {"id": "physics-waves_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-waves_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^4 B^4 / C^2 with % errors 1.6%, 2.6%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.6%, 2.6%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.0%", "hi": "0.0%"}, {"en": "20.8%", "hi": "20.8%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "22.2%", "hi": "22.2%"}]}, {"id": "physics-waves_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "252.16 m", "hi": "252.16 m"}, {"en": "126.08 m", "hi": "126.08 m"}, {"en": "63.04 m", "hi": "63.04 m"}, {"en": "348.1 m", "hi": "348.1 m"}]}, {"id": "physics-waves_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "280 N", "hi": "280 N"}, {"en": "211.64 N", "hi": "211.64 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "199.64 N", "hi": "199.64 N"}]}, {"id": "physics-waves_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}]}, {"id": "physics-waves_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 844 K and 373 K. Its maximum efficiency is:", "hi": "[JEE Main] 844 K व 373 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.86%", "hi": "41.86%"}, {"en": "44.19%", "hi": "44.19%"}, {"en": "55.81%", "hi": "55.81%"}, {"en": "68.31%", "hi": "68.31%"}]}, {"id": "physics-waves_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.68", "hi": "32.68"}, {"en": "35.36", "hi": "35.36"}, {"en": "8.84", "hi": "8.84"}, {"en": "17.68", "hi": "17.68"}]}, {"id": "physics-waves_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (453 Hz) approaches a stationary listener at 43 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 453 Hz ध्वनि स्रोत 43 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "518.59 Hz", "hi": "518.59 Hz"}, {"en": "453 Hz", "hi": "453 Hz"}, {"en": "536.59 Hz", "hi": "536.59 Hz"}, {"en": "402.14 Hz", "hi": "402.14 Hz"}]}, {"id": "physics-waves_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.38 m/s²", "hi": "0.38 m/s²"}, {"en": "0.76 m/s²", "hi": "0.76 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "0.769 m/s²", "hi": "0.769 m/s²"}]}, {"id": "physics-waves_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^1 / C^4 with % errors 1.7%, 2.5%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 2.5%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-waves_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "81.67 m", "hi": "81.67 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "163.34 m", "hi": "163.34 m"}, {"en": "40.84 m", "hi": "40.84 m"}]}, {"id": "physics-waves_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 14 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "182.0 N", "hi": "182.0 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "194.0 N", "hi": "194.0 N"}]}, {"id": "physics-waves_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3150.0 kg·m²", "hi": "3150.0 kg·m²"}, {"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}, {"en": "1050.0 kg·m²", "hi": "1050.0 kg·m²"}, {"en": "2625.0 kg·m²", "hi": "2625.0 kg·m²"}]}, {"id": "physics-waves_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 644 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 644 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.94%", "hi": "59.94%"}, {"en": "30.05%", "hi": "30.05%"}, {"en": "52.56%", "hi": "52.56%"}, {"en": "40.06%", "hi": "40.06%"}]}, {"id": "physics-waves_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.62", "hi": "30.62"}, {"en": "45.62", "hi": "45.62"}, {"en": "61.24", "hi": "61.24"}, {"en": "15.31", "hi": "15.31"}]}, {"id": "physics-waves_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (337 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 337 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "302.32 Hz", "hi": "302.32 Hz"}, {"en": "398.66 Hz", "hi": "398.66 Hz"}, {"en": "380.66 Hz", "hi": "380.66 Hz"}, {"en": "337 Hz", "hi": "337 Hz"}]}, {"id": "physics-waves_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.82 m/s²", "hi": "0.82 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "1.64 m/s²", "hi": "1.64 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-waves_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^1 / C^4 with % errors 2.0%, 3.3%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.0%, 3.3%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "17.9%", "hi": "17.9%"}, {"en": "24.5%", "hi": "24.5%"}, {"en": "25.9%", "hi": "25.9%"}]}, {"id": "physics-waves_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "211.6 m", "hi": "211.6 m"}, {"en": "98.72 m", "hi": "98.72 m"}, {"en": "197.43 m", "hi": "197.43 m"}, {"en": "394.86 m", "hi": "394.86 m"}]}, {"id": "physics-waves_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "132.77 N", "hi": "132.77 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "144.77 N", "hi": "144.77 N"}]}, {"id": "physics-waves_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}]}, {"id": "physics-waves_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 700 K and 283 K. Its maximum efficiency is:", "hi": "[JEE Main] 700 K व 283 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.57%", "hi": "59.57%"}, {"en": "44.68%", "hi": "44.68%"}, {"en": "72.07%", "hi": "72.07%"}, {"en": "40.43%", "hi": "40.43%"}]}, {"id": "physics-waves_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.9", "hi": "14.9"}, {"en": "3.73", "hi": "3.73"}, {"en": "22.45", "hi": "22.45"}, {"en": "7.45", "hi": "7.45"}]}, {"id": "physics-waves_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (837 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 837 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "837 Hz", "hi": "837 Hz"}, {"en": "775.42 Hz", "hi": "775.42 Hz"}, {"en": "927.2 Hz", "hi": "927.2 Hz"}, {"en": "909.2 Hz", "hi": "909.2 Hz"}]}, {"id": "physics-waves_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}]}, {"id": "physics-waves_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^5 B^3 / C^1 with % errors 3.0%, 3.1%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^5 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 3.1%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.1%", "hi": "29.1%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "9.5%", "hi": "9.5%"}, {"en": "27.7%", "hi": "27.7%"}]}, {"id": "physics-waves_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "172.8 m", "hi": "172.8 m"}, {"en": "230.4 m", "hi": "230.4 m"}, {"en": "86.4 m", "hi": "86.4 m"}, {"en": "345.6 m", "hi": "345.6 m"}]}, {"id": "physics-waves_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "145 N", "hi": "145 N"}, {"en": "143.03 N", "hi": "143.03 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "131.03 N", "hi": "131.03 N"}]}, {"id": "physics-waves_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "256.5 kg·m²", "hi": "256.5 kg·m²"}, {"en": "42.75 kg·m²", "hi": "42.75 kg·m²"}, {"en": "213.75 kg·m²", "hi": "213.75 kg·m²"}, {"en": "85.5 kg·m²", "hi": "85.5 kg·m²"}]}, {"id": "physics-waves_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 796 K and 316 K. Its maximum efficiency is:", "hi": "[JEE Main] 796 K व 316 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.7%", "hi": "39.7%"}, {"en": "72.8%", "hi": "72.8%"}, {"en": "45.22%", "hi": "45.22%"}, {"en": "60.3%", "hi": "60.3%"}]}, {"id": "physics-waves_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.5", "hi": "27.5"}, {"en": "6.88", "hi": "6.88"}, {"en": "13.75", "hi": "13.75"}, {"en": "28.75", "hi": "28.75"}]}, {"id": "physics-waves_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (387 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 387 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "489.14 Hz", "hi": "489.14 Hz"}, {"en": "507.14 Hz", "hi": "507.14 Hz"}, {"en": "320.15 Hz", "hi": "320.15 Hz"}, {"en": "387 Hz", "hi": "387 Hz"}]}, {"id": "physics-waves_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.423 m/s²", "hi": "7.423 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "14.846 m/s²", "hi": "14.846 m/s²"}]}, {"id": "physics-waves_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^5 / C^2 with % errors 3.1%, 3.2%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.1%, 3.2%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.2%", "hi": "25.2%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "23.8%", "hi": "23.8%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-waves_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.12 m", "hi": "9.12 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "36.46 m", "hi": "36.46 m"}, {"en": "18.23 m", "hi": "18.23 m"}]}, {"id": "physics-waves_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "53.08 N", "hi": "53.08 N"}, {"en": "65.08 N", "hi": "65.08 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-waves_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "7.0 kg·m²", "hi": "7.0 kg·m²"}, {"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}, {"en": "35.0 kg·m²", "hi": "35.0 kg·m²"}, {"en": "42.0 kg·m²", "hi": "42.0 kg·m²"}]}, {"id": "physics-waves_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 802 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 802 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.75%", "hi": "63.75%"}, {"en": "48.75%", "hi": "48.75%"}, {"en": "51.25%", "hi": "51.25%"}, {"en": "38.44%", "hi": "38.44%"}]}, {"id": "physics-waves_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.14", "hi": "14.14"}, {"en": "43.28", "hi": "43.28"}, {"en": "56.56", "hi": "56.56"}, {"en": "28.28", "hi": "28.28"}]}, {"id": "physics-waves_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (454 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 454 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "425.23 Hz", "hi": "425.23 Hz"}, {"en": "504.94 Hz", "hi": "504.94 Hz"}, {"en": "454 Hz", "hi": "454 Hz"}, {"en": "486.94 Hz", "hi": "486.94 Hz"}]}, {"id": "physics-waves_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.945 m/s²", "hi": "0.945 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.89 m/s²", "hi": "1.89 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}]}, {"id": "physics-waves_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^4 B^3 / C^2 with % errors 2.0%, 0.8%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.0%, 0.8%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.6%", "hi": "11.6%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "13.0%", "hi": "13.0%"}]}, {"id": "physics-waves_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.05 m (alt 1)", "hi": "48.05 m (alt 1)"}, {"en": "48.05 m", "hi": "48.05 m"}, {"en": "24.02 m", "hi": "24.02 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-waves_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 9 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "146.25 N", "hi": "146.25 N"}, {"en": "158.25 N", "hi": "158.25 N"}]}, {"id": "physics-waves_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}]}, {"id": "physics-waves_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 704 K and 403 K. Its maximum efficiency is:", "hi": "[JEE Main] 704 K व 403 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.26%", "hi": "55.26%"}, {"en": "57.24%", "hi": "57.24%"}, {"en": "32.07%", "hi": "32.07%"}, {"en": "42.76%", "hi": "42.76%"}]}, {"id": "physics-waves_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "61.2", "hi": "61.2"}, {"en": "15.3", "hi": "15.3"}, {"en": "30.6", "hi": "30.6"}, {"en": "45.6", "hi": "45.6"}]}, {"id": "physics-waves_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (298 Hz) approaches a stationary listener at 35 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 298 Hz ध्वनि स्रोत 35 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "298 Hz", "hi": "298 Hz"}, {"en": "350.2 Hz", "hi": "350.2 Hz"}, {"en": "332.2 Hz", "hi": "332.2 Hz"}, {"en": "270.19 Hz", "hi": "270.19 Hz"}]}, {"id": "physics-waves_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-waves_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^3 / C^1 with % errors 3.4%, 3.4%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 3.4%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "18.7%", "hi": "18.7%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "1.7%", "hi": "1.7%"}]}, {"id": "physics-waves_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "324.78 m", "hi": "324.78 m"}, {"en": "162.39 m", "hi": "162.39 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "649.56 m", "hi": "649.56 m"}]}, {"id": "physics-waves_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "185.46 N", "hi": "185.46 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "173.46 N", "hi": "173.46 N"}]}, {"id": "physics-waves_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "11.25 kg·m²", "hi": "11.25 kg·m²"}, {"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}]}, {"id": "physics-waves_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 716 K and 293 K. Its maximum efficiency is:", "hi": "[JEE Main] 716 K व 293 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.58%", "hi": "71.58%"}, {"en": "59.08%", "hi": "59.08%"}, {"en": "44.31%", "hi": "44.31%"}, {"en": "40.92%", "hi": "40.92%"}]}, {"id": "physics-waves_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.11", "hi": "15.11"}, {"en": "30.22", "hi": "30.22"}, {"en": "30.11", "hi": "30.11"}, {"en": "7.55", "hi": "7.55"}]}, {"id": "physics-waves_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (738 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 738 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "738 Hz", "hi": "738 Hz"}, {"en": "937.12 Hz", "hi": "937.12 Hz"}, {"en": "919.12 Hz", "hi": "919.12 Hz"}, {"en": "616.51 Hz", "hi": "616.51 Hz"}]}, {"id": "physics-waves_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "3.246 m/s²", "hi": "3.246 m/s²"}, {"en": "1.623 m/s²", "hi": "1.623 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-waves_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^2 / C^2 with % errors 2.5%, 0.8%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 0.8%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.7%", "hi": "3.7%"}, {"en": "17.4%", "hi": "17.4%"}, {"en": "14.2%", "hi": "14.2%"}, {"en": "18.8%", "hi": "18.8%"}]}, {"id": "physics-waves_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "105.63 m", "hi": "105.63 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "211.26 m", "hi": "211.26 m"}, {"en": "52.81 m", "hi": "52.81 m"}]}, {"id": "physics-waves_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "246.32 N", "hi": "246.32 N"}, {"en": "258.32 N", "hi": "258.32 N"}]}, {"id": "physics-waves_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-waves_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 658 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 658 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.16%", "hi": "62.16%"}, {"en": "28.38%", "hi": "28.38%"}, {"en": "50.34%", "hi": "50.34%"}, {"en": "37.84%", "hi": "37.84%"}]}, {"id": "physics-waves_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.14", "hi": "34.14"}, {"en": "19.14", "hi": "19.14"}, {"en": "38.28", "hi": "38.28"}, {"en": "9.57", "hi": "9.57"}]}, {"id": "physics-waves_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (749 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 749 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "707.39 Hz", "hi": "707.39 Hz"}, {"en": "795.81 Hz", "hi": "795.81 Hz"}, {"en": "813.81 Hz", "hi": "813.81 Hz"}, {"en": "749 Hz", "hi": "749 Hz"}]}, {"id": "physics-waves_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-waves_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^4 / C^3 with % errors 1.3%, 2.8%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 2.8%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.0%", "hi": "21.0%"}, {"en": "19.6%", "hi": "19.6%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "2.8%", "hi": "2.8%"}]}, {"id": "physics-waves_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "240.1 m", "hi": "240.1 m"}, {"en": "224.02 m", "hi": "224.02 m"}, {"en": "112.01 m", "hi": "112.01 m"}, {"en": "448.04 m", "hi": "448.04 m"}]}, {"id": "physics-waves_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "112.54 N", "hi": "112.54 N"}, {"en": "100.54 N", "hi": "100.54 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-waves_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "224.0 kg·m²", "hi": "224.0 kg·m²"}, {"en": "112.0 kg·m²", "hi": "112.0 kg·m²"}, {"en": "560.0 kg·m²", "hi": "560.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}]}, {"id": "physics-waves_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 484 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 484 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.67%", "hi": "36.67%"}, {"en": "75.83%", "hi": "75.83%"}, {"en": "24.17%", "hi": "24.17%"}, {"en": "18.13%", "hi": "18.13%"}]}, {"id": "physics-waves_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "300.0", "hi": "300.0"}, {"en": "75.0", "hi": "75.0"}, {"en": "165.0", "hi": "165.0"}, {"en": "150.0", "hi": "150.0"}]}, {"id": "physics-waves_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (777 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 777 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "777 Hz", "hi": "777 Hz"}, {"en": "729.78 Hz", "hi": "729.78 Hz"}, {"en": "830.75 Hz", "hi": "830.75 Hz"}, {"en": "848.75 Hz", "hi": "848.75 Hz"}]}, {"id": "physics-waves_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}]}, {"id": "physics-waves_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^5 / C^4 with % errors 1.2%, 2.9%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 2.9%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.1%", "hi": "21.1%"}, {"en": "9.3%", "hi": "9.3%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "19.7%", "hi": "19.7%"}]}, {"id": "physics-waves_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.15 m", "hi": "14.15 m"}, {"en": "56.6 m", "hi": "56.6 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "28.3 m", "hi": "28.3 m"}]}, {"id": "physics-waves_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "126.21 N", "hi": "126.21 N"}, {"en": "114.21 N", "hi": "114.21 N"}]}, {"id": "physics-waves_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "218.75 kg·m²", "hi": "218.75 kg·m²"}, {"en": "43.75 kg·m²", "hi": "43.75 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "262.5 kg·m²", "hi": "262.5 kg·m²"}]}, {"id": "physics-waves_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 903 K and 227 K. Its maximum efficiency is:", "hi": "[JEE Main] 903 K व 227 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.14%", "hi": "25.14%"}, {"en": "87.36%", "hi": "87.36%"}, {"en": "56.14%", "hi": "56.14%"}, {"en": "74.86%", "hi": "74.86%"}]}, {"id": "physics-waves_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.76", "hi": "6.76"}, {"en": "3.38", "hi": "3.38"}, {"en": "13.52", "hi": "13.52"}, {"en": "21.76", "hi": "21.76"}]}, {"id": "physics-waves_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (857 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 857 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "781.18 Hz", "hi": "781.18 Hz"}, {"en": "857 Hz", "hi": "857 Hz"}, {"en": "967.12 Hz", "hi": "967.12 Hz"}, {"en": "949.12 Hz", "hi": "949.12 Hz"}]}, {"id": "physics-waves_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.769 m/s²", "hi": "0.769 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}]}, {"id": "physics-waves_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^4 / C^1 with % errors 1.6%, 2.6%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 2.6%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.5%", "hi": "18.5%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "19.9%", "hi": "19.9%"}, {"en": "7.5%", "hi": "7.5%"}]}, {"id": "physics-waves_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "102.31 N", "hi": "102.31 N"}, {"en": "114.31 N", "hi": "114.31 N"}]}, {"id": "physics-waves_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}]}, {"id": "physics-waves_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 622 K and 320 K. Its maximum efficiency is:", "hi": "[JEE Main] 622 K व 320 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.45%", "hi": "51.45%"}, {"en": "48.55%", "hi": "48.55%"}, {"en": "36.41%", "hi": "36.41%"}, {"en": "61.05%", "hi": "61.05%"}]}, {"id": "physics-waves_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.13", "hi": "35.13"}, {"en": "85.27", "hi": "85.27"}, {"en": "140.54", "hi": "140.54"}, {"en": "70.27", "hi": "70.27"}]}, {"id": "physics-waves_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (889 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 889 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "889 Hz", "hi": "889 Hz"}, {"en": "735.43 Hz", "hi": "735.43 Hz"}, {"en": "1123.64 Hz", "hi": "1123.64 Hz"}, {"en": "1141.64 Hz", "hi": "1141.64 Hz"}]}, {"id": "physics-waves_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}]}, {"id": "physics-waves_Q095", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^4 / C^3 with % errors 2.8%, 3.2%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.8%, 3.2%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "34.1%", "hi": "34.1%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "35.5%", "hi": "35.5%"}]}, {"id": "physics-waves_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "20.0 m", "hi": "20.0 m"}, {"en": "80.0 m", "hi": "80.0 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "160.0 m", "hi": "160.0 m"}]}, {"id": "physics-waves_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.04 N", "hi": "37.04 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "49.04 N", "hi": "49.04 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-waves_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "159.25 kg·m²", "hi": "159.25 kg·m²"}, {"en": "955.5 kg·m²", "hi": "955.5 kg·m²"}, {"en": "796.25 kg·m²", "hi": "796.25 kg·m²"}, {"en": "318.5 kg·m²", "hi": "318.5 kg·m²"}]}, {"id": "physics-waves_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1127 K and 372 K. Its maximum efficiency is:", "hi": "[JEE Main] 1127 K व 372 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.49%", "hi": "79.49%"}, {"en": "33.01%", "hi": "33.01%"}, {"en": "50.24%", "hi": "50.24%"}, {"en": "66.99%", "hi": "66.99%"}]}, {"id": "physics-waves_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "74.73", "hi": "74.73"}, {"en": "59.73", "hi": "59.73"}, {"en": "29.86", "hi": "29.86"}, {"en": "119.46", "hi": "119.46"}]}, {"id": "physics-waves_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (613 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 613 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "801.62 Hz", "hi": "801.62 Hz"}, {"en": "819.62 Hz", "hi": "819.62 Hz"}, {"en": "613 Hz", "hi": "613 Hz"}, {"en": "496.24 Hz", "hi": "496.24 Hz"}]}, {"id": "physics-waves_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}]}, {"id": "physics-waves_Q103", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^1 / C^4 with % errors 1.1%, 1.6%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 1.6%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.1%", "hi": "17.1%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "15.7%", "hi": "15.7%"}]}, {"id": "physics-waves_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "93.75 m", "hi": "93.75 m"}, {"en": "187.5 m", "hi": "187.5 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "375.0 m", "hi": "375.0 m"}]}, {"id": "physics-waves_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "117.0 N", "hi": "117.0 N"}, {"en": "105.0 N", "hi": "105.0 N"}]}, {"id": "physics-waves_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-waves_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 827 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 827 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.64%", "hi": "67.64%"}, {"en": "41.36%", "hi": "41.36%"}, {"en": "44.86%", "hi": "44.86%"}, {"en": "55.14%", "hi": "55.14%"}]}, {"id": "physics-waves_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "47.14", "hi": "47.14"}, {"en": "23.57", "hi": "23.57"}, {"en": "62.14", "hi": "62.14"}, {"en": "94.28", "hi": "94.28"}]}, {"id": "physics-waves_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (371 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 371 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "445.72 Hz", "hi": "445.72 Hz"}, {"en": "371 Hz", "hi": "371 Hz"}, {"en": "463.72 Hz", "hi": "463.72 Hz"}, {"en": "317.73 Hz", "hi": "317.73 Hz"}]}, {"id": "physics-waves_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "1.222 m/s²", "hi": "1.222 m/s²"}, {"en": "0.611 m/s²", "hi": "0.611 m/s²"}]}, {"id": "physics-waves_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^2 / C^1 with % errors 2.0%, 1.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 1.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "14.2%", "hi": "14.2%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "12.8%", "hi": "12.8%"}]}, {"id": "physics-waves_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.74 m", "hi": "36.74 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "18.37 m", "hi": "18.37 m"}, {"en": "73.48 m", "hi": "73.48 m"}]}, {"id": "physics-waves_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "186.55 N", "hi": "186.55 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "174.55 N", "hi": "174.55 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-waves_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "4500.0 kg·m²", "hi": "4500.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "5400.0 kg·m²", "hi": "5400.0 kg·m²"}]}, {"id": "physics-waves_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 939 K and 348 K. Its maximum efficiency is:", "hi": "[JEE Main] 939 K व 348 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.06%", "hi": "37.06%"}, {"en": "75.44%", "hi": "75.44%"}, {"en": "47.2%", "hi": "47.2%"}, {"en": "62.94%", "hi": "62.94%"}]}, {"id": "physics-waves_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.97", "hi": "5.97"}, {"en": "11.95", "hi": "11.95"}, {"en": "23.9", "hi": "23.9"}, {"en": "26.95", "hi": "26.95"}]}, {"id": "physics-waves_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (670 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 670 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "882.95 Hz", "hi": "882.95 Hz"}, {"en": "670 Hz", "hi": "670 Hz"}, {"en": "539.81 Hz", "hi": "539.81 Hz"}, {"en": "900.95 Hz", "hi": "900.95 Hz"}]}, {"id": "physics-waves_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "4.616 m/s²", "hi": "4.616 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-waves_Q119", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^3 / C^2 with % errors 1.2%, 2.6%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 2.6%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.0%", "hi": "0.0%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "17.0%", "hi": "17.0%"}, {"en": "15.6%", "hi": "15.6%"}]}, {"id": "physics-waves_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.26 m", "hi": "11.26 m"}, {"en": "2.81 m", "hi": "2.81 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "5.63 m", "hi": "5.63 m"}]}, {"id": "physics-waves_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "98.84 N", "hi": "98.84 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "86.84 N", "hi": "86.84 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-waves_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "114.0 kg·m²", "hi": "114.0 kg·m²"}, {"en": "95.0 kg·m²", "hi": "95.0 kg·m²"}, {"en": "38.0 kg·m²", "hi": "38.0 kg·m²"}, {"en": "19.0 kg·m²", "hi": "19.0 kg·m²"}]}, {"id": "physics-waves_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 548 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 548 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.28%", "hi": "51.28%"}, {"en": "36.54%", "hi": "36.54%"}, {"en": "48.72%", "hi": "48.72%"}, {"en": "61.22%", "hi": "61.22%"}]}, {"id": "physics-waves_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.5", "hi": "37.5"}, {"en": "9.38", "hi": "9.38"}, {"en": "18.75", "hi": "18.75"}, {"en": "33.75", "hi": "33.75"}]}, {"id": "physics-waves_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (581 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 581 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "708.7 Hz", "hi": "708.7 Hz"}, {"en": "690.7 Hz", "hi": "690.7 Hz"}, {"en": "581 Hz", "hi": "581 Hz"}, {"en": "501.37 Hz", "hi": "501.37 Hz"}]}, {"id": "physics-waves_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.223 m/s²", "hi": "2.223 m/s²"}, {"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "4.446 m/s²", "hi": "4.446 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-waves_Q127", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^2 / C^2 with % errors 1.0%, 2.5%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 1.0%, 2.5%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.6%", "hi": "13.6%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "15.0%", "hi": "15.0%"}]}, {"id": "physics-waves_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.87 m", "hi": "26.87 m"}, {"en": "53.74 m", "hi": "53.74 m"}, {"en": "107.48 m", "hi": "107.48 m"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-waves_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "176.0 N", "hi": "176.0 N"}, {"en": "188.0 N", "hi": "188.0 N"}]}, {"id": "physics-waves_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}]}, {"id": "physics-waves_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 623 K and 339 K. Its maximum efficiency is:", "hi": "[JEE Main] 623 K व 339 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.41%", "hi": "54.41%"}, {"en": "45.59%", "hi": "45.59%"}, {"en": "58.09%", "hi": "58.09%"}, {"en": "34.19%", "hi": "34.19%"}]}, {"id": "physics-waves_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "49.99", "hi": "49.99"}, {"en": "99.98", "hi": "99.98"}, {"en": "64.99", "hi": "64.99"}]}, {"id": "physics-waves_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (731 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 731 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "731 Hz", "hi": "731 Hz"}, {"en": "753.15 Hz", "hi": "753.15 Hz"}, {"en": "710.11 Hz", "hi": "710.11 Hz"}, {"en": "771.15 Hz", "hi": "771.15 Hz"}]}, {"id": "physics-waves_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.19 m/s²", "hi": "2.19 m/s²"}, {"en": "1.095 m/s²", "hi": "1.095 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}]}, {"id": "physics-waves_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^1 / C^2 with % errors 3.2%, 2.8%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 2.8%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.6%", "hi": "25.6%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "18.6%", "hi": "18.6%"}]}, {"id": "physics-waves_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "6.06 m", "hi": "6.06 m"}, {"en": "1.51 m", "hi": "1.51 m"}, {"en": "3.03 m", "hi": "3.03 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-waves_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "188.0 N", "hi": "188.0 N"}, {"en": "176.0 N", "hi": "176.0 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-waves_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1002 K and 310 K. Its maximum efficiency is:", "hi": "[JEE Main] 1002 K व 310 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.94%", "hi": "30.94%"}, {"en": "69.06%", "hi": "69.06%"}, {"en": "51.8%", "hi": "51.8%"}, {"en": "81.56%", "hi": "81.56%"}]}, {"id": "physics-waves_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "159.72", "hi": "159.72"}, {"en": "39.93", "hi": "39.93"}, {"en": "79.86", "hi": "79.86"}, {"en": "94.86", "hi": "94.86"}]}, {"id": "physics-waves_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (901 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 901 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "846.24 Hz", "hi": "846.24 Hz"}, {"en": "901 Hz", "hi": "901 Hz"}, {"en": "963.33 Hz", "hi": "963.33 Hz"}, {"en": "981.33 Hz", "hi": "981.33 Hz"}]}, {"id": "physics-waves_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-waves_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^4 B^1 / C^1 with % errors 2.6%, 0.5%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 0.5%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "12.2%", "hi": "12.2%"}, {"en": "14.6%", "hi": "14.6%"}, {"en": "13.2%", "hi": "13.2%"}]}, {"id": "physics-waves_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "56.79 m", "hi": "56.79 m"}, {"en": "227.16 m", "hi": "227.16 m"}, {"en": "313.6 m", "hi": "313.6 m"}, {"en": "113.58 m", "hi": "113.58 m"}]}, {"id": "physics-waves_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "130.91 N", "hi": "130.91 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "142.91 N", "hi": "142.91 N"}]}, {"id": "physics-waves_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1331.0 kg·m²", "hi": "1331.0 kg·m²"}, {"en": "3993.0 kg·m²", "hi": "3993.0 kg·m²"}, {"en": "3327.5 kg·m²", "hi": "3327.5 kg·m²"}, {"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}]}, {"id": "physics-waves_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 562 K and 403 K. Its maximum efficiency is:", "hi": "[JEE Main] 562 K व 403 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.71%", "hi": "71.71%"}, {"en": "28.29%", "hi": "28.29%"}, {"en": "21.22%", "hi": "21.22%"}, {"en": "40.79%", "hi": "40.79%"}]}, {"id": "physics-waves_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.35", "hi": "40.35"}, {"en": "25.35", "hi": "25.35"}, {"en": "12.68", "hi": "12.68"}, {"en": "50.7", "hi": "50.7"}]}, {"id": "physics-waves_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (855 Hz) approaches a stationary listener at 73 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 855 Hz ध्वनि स्रोत 73 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "703.87 Hz", "hi": "703.87 Hz"}, {"en": "855 Hz", "hi": "855 Hz"}, {"en": "1106.76 Hz", "hi": "1106.76 Hz"}, {"en": "1088.76 Hz", "hi": "1088.76 Hz"}]}, {"id": "physics-waves_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-waves_Q150", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^5 B^5 / C^1 with % errors 1.5%, 2.4%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.5%, 2.4%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.0%", "hi": "3.0%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "22.4%", "hi": "22.4%"}, {"en": "21.0%", "hi": "21.0%"}]}, {"id": "physics-waves_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "131.04 m", "hi": "131.04 m"}, {"en": "524.16 m", "hi": "524.16 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "262.08 m", "hi": "262.08 m"}]}, {"id": "physics-waves_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "92.31 N", "hi": "92.31 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "104.31 N", "hi": "104.31 N"}]}, {"id": "physics-waves_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}]}, {"id": "physics-waves_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 660 K and 258 K. Its maximum efficiency is:", "hi": "[JEE Main] 660 K व 258 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.91%", "hi": "60.91%"}, {"en": "45.68%", "hi": "45.68%"}, {"en": "39.09%", "hi": "39.09%"}, {"en": "73.41%", "hi": "73.41%"}]}, {"id": "physics-waves_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.5", "hi": "15.5"}, {"en": "3.88", "hi": "3.88"}, {"en": "22.75", "hi": "22.75"}, {"en": "7.75", "hi": "7.75"}]}, {"id": "physics-waves_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (615 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 615 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "719.68 Hz", "hi": "719.68 Hz"}, {"en": "615 Hz", "hi": "615 Hz"}, {"en": "701.68 Hz", "hi": "701.68 Hz"}, {"en": "547.38 Hz", "hi": "547.38 Hz"}]}, {"id": "physics-waves_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-waves_Q158", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^3 / C^1 with % errors 0.6%, 3.4%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^3 / C^1 में % त्रुटियाँ क्रमशः 0.6%, 3.4%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.5%", "hi": "17.5%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "4.3%", "hi": "4.3%"}]}, {"id": "physics-waves_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "152.1 m", "hi": "152.1 m"}, {"en": "141.91 m", "hi": "141.91 m"}, {"en": "283.82 m", "hi": "283.82 m"}, {"en": "70.95 m", "hi": "70.95 m"}]}, {"id": "physics-waves_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "219.64 N", "hi": "219.64 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "231.64 N", "hi": "231.64 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-waves_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}]}, {"id": "physics-waves_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 500 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 500 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.6%", "hi": "71.6%"}, {"en": "21.3%", "hi": "21.3%"}, {"en": "40.9%", "hi": "40.9%"}, {"en": "28.4%", "hi": "28.4%"}]}, {"id": "physics-waves_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.6", "hi": "18.6"}, {"en": "4.65", "hi": "4.65"}, {"en": "24.3", "hi": "24.3"}, {"en": "9.3", "hi": "9.3"}]}, {"id": "physics-waves_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (431 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 431 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "431 Hz", "hi": "431 Hz"}, {"en": "397.13 Hz", "hi": "397.13 Hz"}, {"en": "471.19 Hz", "hi": "471.19 Hz"}, {"en": "489.19 Hz", "hi": "489.19 Hz"}]}, {"id": "physics-waves_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.268 m/s²", "hi": "3.268 m/s²"}, {"en": "1.634 m/s²", "hi": "1.634 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}]}, {"id": "physics-waves_Q166", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^2 / C^1 with % errors 1.9%, 0.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.9%, 0.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "5.3%", "hi": "5.3%"}]}, {"id": "physics-waves_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "40.01 m", "hi": "40.01 m"}, {"en": "160.02 m", "hi": "160.02 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "80.01 m", "hi": "80.01 m"}]}, {"id": "physics-waves_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.78 N", "hi": "183.78 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "195.78 N", "hi": "195.78 N"}]}, {"id": "physics-waves_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}, {"en": "70.0 kg·m²", "hi": "70.0 kg·m²"}, {"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}]}, {"id": "physics-waves_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 451 K and 353 K. Its maximum efficiency is:", "hi": "[JEE Main] 451 K व 353 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "16.3%", "hi": "16.3%"}, {"en": "34.23%", "hi": "34.23%"}, {"en": "21.73%", "hi": "21.73%"}, {"en": "78.27%", "hi": "78.27%"}]}, {"id": "physics-waves_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.35", "hi": "43.35"}, {"en": "14.18", "hi": "14.18"}, {"en": "56.7", "hi": "56.7"}, {"en": "28.35", "hi": "28.35"}]}, {"id": "physics-waves_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (482 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 482 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "482 Hz", "hi": "482 Hz"}, {"en": "521.91 Hz", "hi": "521.91 Hz"}, {"en": "447.76 Hz", "hi": "447.76 Hz"}, {"en": "539.91 Hz", "hi": "539.91 Hz"}]}, {"id": "physics-waves_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-waves_Q174", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^1 / C^3 with % errors 0.3%, 2.1%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.3%, 2.1%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.6%", "hi": "2.6%"}, {"en": "1.2%", "hi": "1.2%"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "3.0%", "hi": "3.0%"}]}, {"id": "physics-waves_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.71 m", "hi": "1.71 m"}, {"en": "0.85 m", "hi": "0.85 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "3.42 m", "hi": "3.42 m"}]}, {"id": "physics-waves_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195.35 N", "hi": "195.35 N"}, {"en": "207.35 N", "hi": "207.35 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-waves_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1224.0 kg·m²", "hi": "1224.0 kg·m²"}, {"en": "3672.0 kg·m²", "hi": "3672.0 kg·m²"}, {"en": "612.0 kg·m²", "hi": "612.0 kg·m²"}, {"en": "3060.0 kg·m²", "hi": "3060.0 kg·m²"}]}, {"id": "physics-waves_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 861 K and 261 K. Its maximum efficiency is:", "hi": "[JEE Main] 861 K व 261 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.19%", "hi": "82.19%"}, {"en": "69.69%", "hi": "69.69%"}, {"en": "30.31%", "hi": "30.31%"}, {"en": "52.27%", "hi": "52.27%"}]}, {"id": "physics-waves_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.76", "hi": "30.76"}, {"en": "15.38", "hi": "15.38"}, {"en": "30.38", "hi": "30.38"}, {"en": "7.69", "hi": "7.69"}]}, {"id": "physics-waves_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (437 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 437 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "600.67 Hz", "hi": "600.67 Hz"}, {"en": "437 Hz", "hi": "437 Hz"}, {"en": "349.6 Hz", "hi": "349.6 Hz"}, {"en": "582.67 Hz", "hi": "582.67 Hz"}]}, {"id": "physics-waves_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "10.828 m/s²", "hi": "10.828 m/s²"}, {"en": "5.414 m/s²", "hi": "5.414 m/s²"}, {"en": "8.0 m/s²", "hi": "8.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-waves_Q182", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^5 B^5 / C^3 with % errors 3.5%, 1.5%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^5 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.5%, 1.5%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "31.3%", "hi": "31.3%"}, {"en": "16.3%", "hi": "16.3%"}, {"en": "32.7%", "hi": "32.7%"}]}, {"id": "physics-waves_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "179.16 m", "hi": "179.16 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "358.32 m", "hi": "358.32 m"}, {"en": "89.58 m", "hi": "89.58 m"}]}, {"id": "physics-waves_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240.34 N", "hi": "240.34 N"}, {"en": "252.34 N", "hi": "252.34 N"}, {"en": "290 N", "hi": "290 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-waves_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "147.0 kg·m²", "hi": "147.0 kg·m²"}, {"en": "735.0 kg·m²", "hi": "735.0 kg·m²"}, {"en": "882.0 kg·m²", "hi": "882.0 kg·m²"}, {"en": "294.0 kg·m²", "hi": "294.0 kg·m²"}]}, {"id": "physics-waves_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 632 K and 351 K. Its maximum efficiency is:", "hi": "[JEE Main] 632 K व 351 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.96%", "hi": "56.96%"}, {"en": "33.34%", "hi": "33.34%"}, {"en": "55.54%", "hi": "55.54%"}, {"en": "44.46%", "hi": "44.46%"}]}, {"id": "physics-waves_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "40.0", "hi": "40.0"}, {"en": "50.0", "hi": "50.0"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "physics-waves_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (464 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 464 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "374.73 Hz", "hi": "374.73 Hz"}, {"en": "627.11 Hz", "hi": "627.11 Hz"}, {"en": "464 Hz", "hi": "464 Hz"}, {"en": "609.11 Hz", "hi": "609.11 Hz"}]}, {"id": "physics-waves_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-waves_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^4 / C^2 with % errors 2.9%, 1.6%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 1.6%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "25.4%", "hi": "25.4%"}, {"en": "12.6%", "hi": "12.6%"}, {"en": "26.8%", "hi": "26.8%"}]}, {"id": "physics-waves_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.63 m", "hi": "4.63 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "9.27 m", "hi": "9.27 m"}, {"en": "18.54 m", "hi": "18.54 m"}]}, {"id": "physics-waves_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "103.7 N", "hi": "103.7 N"}, {"en": "115.7 N", "hi": "115.7 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-waves_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "551.25 kg·m²", "hi": "551.25 kg·m²"}, {"en": "661.5 kg·m²", "hi": "661.5 kg·m²"}, {"en": "110.25 kg·m²", "hi": "110.25 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}]}, {"id": "physics-waves_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 453 K and 393 K. Its maximum efficiency is:", "hi": "[JEE Main] 453 K व 393 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.75%", "hi": "25.75%"}, {"en": "86.75%", "hi": "86.75%"}, {"en": "13.25%", "hi": "13.25%"}, {"en": "9.94%", "hi": "9.94%"}]}, {"id": "physics-waves_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "62.8", "hi": "62.8"}, {"en": "15.7", "hi": "15.7"}, {"en": "46.4", "hi": "46.4"}, {"en": "31.4", "hi": "31.4"}]}, {"id": "physics-waves_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (508 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 508 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "413.21 Hz", "hi": "413.21 Hz"}, {"en": "508 Hz", "hi": "508 Hz"}, {"en": "659.24 Hz", "hi": "659.24 Hz"}, {"en": "677.24 Hz", "hi": "677.24 Hz"}]}, {"id": "physics-waves_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.165 m/s²", "hi": "2.165 m/s²"}, {"en": "4.33 m/s²", "hi": "4.33 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-waves_Q198", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^5 / C^4 with % errors 0.4%, 2.2%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.4%, 2.2%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "23.4%", "hi": "23.4%"}, {"en": "1.4%", "hi": "1.4%"}, {"en": "24.8%", "hi": "24.8%"}]}, {"id": "physics-waves_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.7 m", "hi": "28.7 m"}, {"en": "14.35 m", "hi": "14.35 m"}, {"en": "7.17 m", "hi": "7.17 m"}, {"en": "22.5 m", "hi": "22.5 m"}]}, {"id": "physics-waves_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "212.93 N", "hi": "212.93 N"}, {"en": "200.93 N", "hi": "200.93 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-waves_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 462 K and 215 K. Its maximum efficiency is:", "hi": "[JEE Main] 462 K व 215 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.96%", "hi": "65.96%"}, {"en": "53.46%", "hi": "53.46%"}, {"en": "46.54%", "hi": "46.54%"}, {"en": "40.09%", "hi": "40.09%"}]}, {"id": "physics-waves_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.39", "hi": "32.39"}, {"en": "34.78", "hi": "34.78"}, {"en": "17.39", "hi": "17.39"}, {"en": "8.7", "hi": "8.7"}]}, {"id": "physics-waves_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (855 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 855 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "712.5 Hz", "hi": "712.5 Hz"}, {"en": "855 Hz", "hi": "855 Hz"}, {"en": "1068.75 Hz", "hi": "1068.75 Hz"}, {"en": "1086.75 Hz", "hi": "1086.75 Hz"}]}, {"id": "physics-waves_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.259 m/s²", "hi": "2.259 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.518 m/s²", "hi": "4.518 m/s²"}]}, {"id": "physics-waves_Q205", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^3 / C^4 with % errors 0.4%, 0.8%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.4%, 0.8%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.4%", "hi": "2.4%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "1.8%", "hi": "1.8%"}]}, {"id": "physics-waves_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "6.4 m", "hi": "6.4 m"}, {"en": "3.2 m", "hi": "3.2 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "12.8 m", "hi": "12.8 m"}]}, {"id": "physics-waves_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "1296.0 kg·m²", "hi": "1296.0 kg·m²"}]}, {"id": "physics-waves_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 630 K and 295 K. Its maximum efficiency is:", "hi": "[JEE Main] 630 K व 295 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.17%", "hi": "53.17%"}, {"en": "65.67%", "hi": "65.67%"}, {"en": "39.88%", "hi": "39.88%"}, {"en": "46.83%", "hi": "46.83%"}]}, {"id": "physics-waves_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.49", "hi": "27.49"}, {"en": "54.98", "hi": "54.98"}, {"en": "13.74", "hi": "13.74"}, {"en": "42.49", "hi": "42.49"}]}, {"id": "physics-waves_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (667 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 667 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "802.71 Hz", "hi": "802.71 Hz"}, {"en": "784.71 Hz", "hi": "784.71 Hz"}, {"en": "667 Hz", "hi": "667 Hz"}, {"en": "580.0 Hz", "hi": "580.0 Hz"}]}, {"id": "physics-waves_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.083 m/s²", "hi": "1.083 m/s²"}]}, {"id": "physics-waves_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^5 B^2 / C^2 with % errors 2.6%, 0.9%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 0.9%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "15.4%", "hi": "15.4%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "20.4%", "hi": "20.4%"}]}, {"id": "physics-waves_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "172.47 m", "hi": "172.47 m"}, {"en": "344.94 m", "hi": "344.94 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "86.23 m", "hi": "86.23 m"}]}, {"id": "physics-waves_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5184.0 kg·m²", "hi": "5184.0 kg·m²"}, {"en": "1728.0 kg·m²", "hi": "1728.0 kg·m²"}, {"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "4320.0 kg·m²", "hi": "4320.0 kg·m²"}]}, {"id": "physics-waves_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1193 K and 249 K. Its maximum efficiency is:", "hi": "[JEE Main] 1193 K व 249 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.63%", "hi": "91.63%"}, {"en": "79.13%", "hi": "79.13%"}, {"en": "59.35%", "hi": "59.35%"}, {"en": "20.87%", "hi": "20.87%"}]}, {"id": "physics-waves_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "47.23", "hi": "47.23"}, {"en": "16.11", "hi": "16.11"}, {"en": "64.46", "hi": "64.46"}, {"en": "32.23", "hi": "32.23"}]}, {"id": "physics-waves_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (315 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 315 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "359.08 Hz", "hi": "359.08 Hz"}, {"en": "315 Hz", "hi": "315 Hz"}, {"en": "292.62 Hz", "hi": "292.62 Hz"}, {"en": "341.08 Hz", "hi": "341.08 Hz"}]}, {"id": "physics-waves_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.525 m/s²", "hi": "0.525 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "1.05 m/s²", "hi": "1.05 m/s²"}]}, {"id": "physics-waves_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^3 B^2 / C^3 with % errors 2.5%, 2.8%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^3 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.5%, 2.8%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.7%", "hi": "18.7%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-waves_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "191.49 N", "hi": "191.49 N"}, {"en": "179.49 N", "hi": "179.49 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-waves_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}]}, {"id": "physics-waves_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 609 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 609 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "58.29%", "hi": "58.29%"}, {"en": "41.71%", "hi": "41.71%"}, {"en": "31.28%", "hi": "31.28%"}, {"en": "54.21%", "hi": "54.21%"}]}, {"id": "physics-waves_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.71", "hi": "8.71"}, {"en": "32.41", "hi": "32.41"}, {"en": "17.41", "hi": "17.41"}, {"en": "34.82", "hi": "34.82"}]}, {"id": "physics-waves_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (825 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 825 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "825 Hz", "hi": "825 Hz"}, {"en": "674.28 Hz", "hi": "674.28 Hz"}, {"en": "1062.5 Hz", "hi": "1062.5 Hz"}, {"en": "1080.5 Hz", "hi": "1080.5 Hz"}]}, {"id": "physics-waves_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.724 m/s²", "hi": "4.724 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "9.448 m/s²", "hi": "9.448 m/s²"}]}, {"id": "physics-waves_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^3 / C^3 with % errors 2.9%, 2.8%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.9%, 2.8%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.8%", "hi": "2.8%"}, {"en": "21.0%", "hi": "21.0%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "19.6%", "hi": "19.6%"}]}, {"id": "physics-waves_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "73.15 m", "hi": "73.15 m"}, {"en": "146.3 m", "hi": "146.3 m"}, {"en": "36.58 m", "hi": "36.58 m"}, {"en": "78.4 m", "hi": "78.4 m"}]}, {"id": "physics-waves_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "200.0 N", "hi": "200.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "212.0 N", "hi": "212.0 N"}]}, {"id": "physics-waves_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}]}, {"id": "physics-waves_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 498 K and 292 K. Its maximum efficiency is:", "hi": "[JEE Main] 498 K व 292 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "31.03%", "hi": "31.03%"}, {"en": "53.87%", "hi": "53.87%"}, {"en": "41.37%", "hi": "41.37%"}, {"en": "58.63%", "hi": "58.63%"}]}, {"id": "physics-waves_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.88", "hi": "10.88"}, {"en": "5.44", "hi": "5.44"}, {"en": "20.44", "hi": "20.44"}, {"en": "2.72", "hi": "2.72"}]}, {"id": "physics-waves_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (716 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 716 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "800.79 Hz", "hi": "800.79 Hz"}, {"en": "716 Hz", "hi": "716 Hz"}, {"en": "818.79 Hz", "hi": "818.79 Hz"}, {"en": "647.45 Hz", "hi": "647.45 Hz"}]}, {"id": "physics-waves_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-waves_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^4 B^5 / C^1 with % errors 0.8%, 0.8%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^4 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.8%, 0.8%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.6%", "hi": "10.6%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "1.2%", "hi": "1.2%"}]}, {"id": "physics-waves_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.11 m", "hi": "23.11 m"}, {"en": "184.9 m", "hi": "184.9 m"}, {"en": "92.46 m", "hi": "92.46 m"}, {"en": "46.23 m", "hi": "46.23 m"}]}, {"id": "physics-waves_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "120.0 N", "hi": "120.0 N"}, {"en": "132.0 N", "hi": "132.0 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-waves_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "126.0 kg·m²", "hi": "126.0 kg·m²"}, {"en": "252.0 kg·m²", "hi": "252.0 kg·m²"}, {"en": "756.0 kg·m²", "hi": "756.0 kg·m²"}, {"en": "630.0 kg·m²", "hi": "630.0 kg·m²"}]}, {"id": "physics-waves_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1130 K and 314 K. Its maximum efficiency is:", "hi": "[JEE Main] 1130 K व 314 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "84.71%", "hi": "84.71%"}, {"en": "72.21%", "hi": "72.21%"}, {"en": "54.16%", "hi": "54.16%"}, {"en": "27.79%", "hi": "27.79%"}]}, {"id": "physics-waves_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.69", "hi": "24.69"}, {"en": "19.38", "hi": "19.38"}, {"en": "4.84", "hi": "4.84"}, {"en": "9.69", "hi": "9.69"}]}, {"id": "physics-waves_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (847 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 847 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "989.62 Hz", "hi": "989.62 Hz"}, {"en": "1007.62 Hz", "hi": "1007.62 Hz"}, {"en": "740.31 Hz", "hi": "740.31 Hz"}, {"en": "847 Hz", "hi": "847 Hz"}]}, {"id": "physics-waves_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.385 m/s²", "hi": "0.385 m/s²"}, {"en": "0.77 m/s²", "hi": "0.77 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}]}, {"id": "physics-waves_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^5 B^2 / C^4 with % errors 2.8%, 2.6%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 2.6%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.8%", "hi": "22.8%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "12.4%", "hi": "12.4%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-waves_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "22.06 m", "hi": "22.06 m"}, {"en": "5.51 m", "hi": "5.51 m"}, {"en": "11.03 m", "hi": "11.03 m"}]}, {"id": "physics-waves_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "174.96 N", "hi": "174.96 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "162.96 N", "hi": "162.96 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-waves_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1336.5 kg·m²", "hi": "1336.5 kg·m²"}, {"en": "1113.75 kg·m²", "hi": "1113.75 kg·m²"}, {"en": "222.75 kg·m²", "hi": "222.75 kg·m²"}, {"en": "445.5 kg·m²", "hi": "445.5 kg·m²"}]}, {"id": "physics-waves_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1190 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 1190 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.92%", "hi": "69.92%"}, {"en": "82.42%", "hi": "82.42%"}, {"en": "30.08%", "hi": "30.08%"}, {"en": "52.44%", "hi": "52.44%"}]}, {"id": "physics-waves_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "404.06", "hi": "404.06"}, {"en": "217.03", "hi": "217.03"}, {"en": "101.02", "hi": "101.02"}, {"en": "202.03", "hi": "202.03"}]}, {"id": "physics-waves_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (257 Hz) approaches a stationary listener at 43 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 257 Hz ध्वनि स्रोत 43 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "257 Hz", "hi": "257 Hz"}, {"en": "294.21 Hz", "hi": "294.21 Hz"}, {"en": "312.21 Hz", "hi": "312.21 Hz"}, {"en": "228.15 Hz", "hi": "228.15 Hz"}]}, {"id": "physics-waves_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.25 m/s²", "hi": "6.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.995 m/s²", "hi": "4.995 m/s²"}, {"en": "9.99 m/s²", "hi": "9.99 m/s²"}]}, {"id": "physics-waves_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^4 / C^2 with % errors 3.1%, 1.8%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 3.1%, 1.8%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.7%", "hi": "13.7%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "2.1%", "hi": "2.1%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-waves_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.34 m", "hi": "1.34 m"}, {"en": "0.67 m", "hi": "0.67 m"}, {"en": "0.34 m", "hi": "0.34 m"}, {"en": "10.0 m", "hi": "10.0 m"}]}, {"id": "physics-waves_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "232.94 N", "hi": "232.94 N"}, {"en": "244.94 N", "hi": "244.94 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-waves_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}]}, {"id": "physics-waves_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 601 K and 325 K. Its maximum efficiency is:", "hi": "[JEE Main] 601 K व 325 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.92%", "hi": "45.92%"}, {"en": "34.44%", "hi": "34.44%"}, {"en": "58.42%", "hi": "58.42%"}, {"en": "54.08%", "hi": "54.08%"}]}, {"id": "physics-waves_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.23", "hi": "29.23"}, {"en": "58.46", "hi": "58.46"}, {"en": "14.62", "hi": "14.62"}, {"en": "44.23", "hi": "44.23"}]}, {"id": "physics-waves_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (660 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 660 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "822.3 Hz", "hi": "822.3 Hz"}, {"en": "559.6 Hz", "hi": "559.6 Hz"}, {"en": "660 Hz", "hi": "660 Hz"}, {"en": "804.3 Hz", "hi": "804.3 Hz"}]}, {"id": "physics-waves_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.767 m/s²", "hi": "1.767 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "3.534 m/s²", "hi": "3.534 m/s²"}]}, {"id": "physics-waves_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^4 B^1 / C^3 with % errors 0.8%, 2.4%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^4 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 2.4%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.9%", "hi": "14.9%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "10.1%", "hi": "10.1%"}, {"en": "16.3%", "hi": "16.3%"}]}, {"id": "physics-waves_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "184.2 m", "hi": "184.2 m"}, {"en": "46.05 m", "hi": "46.05 m"}, {"en": "92.1 m", "hi": "92.1 m"}, {"en": "144.4 m", "hi": "144.4 m"}]}, {"id": "physics-waves_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "245.22 N", "hi": "245.22 N"}, {"en": "233.22 N", "hi": "233.22 N"}, {"en": "295 N", "hi": "295 N"}]}, {"id": "physics-waves_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1124 K and 403 K. Its maximum efficiency is:", "hi": "[JEE Main] 1124 K व 403 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.85%", "hi": "35.85%"}, {"en": "48.11%", "hi": "48.11%"}, {"en": "64.15%", "hi": "64.15%"}, {"en": "76.65%", "hi": "76.65%"}]}, {"id": "physics-waves_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.82", "hi": "55.82"}, {"en": "40.82", "hi": "40.82"}, {"en": "81.64", "hi": "81.64"}, {"en": "20.41", "hi": "20.41"}]}, {"id": "physics-waves_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (589 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 589 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "589 Hz", "hi": "589 Hz"}, {"en": "741.7 Hz", "hi": "741.7 Hz"}, {"en": "759.7 Hz", "hi": "759.7 Hz"}, {"en": "488.44 Hz", "hi": "488.44 Hz"}]}, {"id": "physics-waves_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.887 m/s²", "hi": "2.887 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "5.774 m/s²", "hi": "5.774 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-waves_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^5 / C^1 with % errors 0.9%, 1.4%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 1.4%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.5%", "hi": "12.5%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "11.1%", "hi": "11.1%"}]}, {"id": "physics-waves_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.53 m", "hi": "22.53 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "45.06 m", "hi": "45.06 m"}, {"en": "11.27 m", "hi": "11.27 m"}]}, {"id": "physics-waves_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.38 N", "hi": "147.38 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "135.38 N", "hi": "135.38 N"}, {"en": "260 N", "hi": "260 N"}]}, {"id": "physics-waves_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "153.0 kg·m²", "hi": "153.0 kg·m²"}, {"en": "765.0 kg·m²", "hi": "765.0 kg·m²"}, {"en": "306.0 kg·m²", "hi": "306.0 kg·m²"}, {"en": "918.0 kg·m²", "hi": "918.0 kg·m²"}]}, {"id": "physics-waves_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 706 K and 255 K. Its maximum efficiency is:", "hi": "[JEE Main] 706 K व 255 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.91%", "hi": "47.91%"}, {"en": "76.38%", "hi": "76.38%"}, {"en": "63.88%", "hi": "63.88%"}, {"en": "36.12%", "hi": "36.12%"}]}, {"id": "physics-waves_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.56", "hi": "55.56"}, {"en": "27.78", "hi": "27.78"}, {"en": "13.89", "hi": "13.89"}, {"en": "42.78", "hi": "42.78"}]}, {"id": "physics-waves_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (553 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 553 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "553 Hz", "hi": "553 Hz"}, {"en": "589.49 Hz", "hi": "589.49 Hz"}, {"en": "571.49 Hz", "hi": "571.49 Hz"}, {"en": "535.67 Hz", "hi": "535.67 Hz"}]}, {"id": "physics-waves_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.808 m/s²", "hi": "2.808 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "1.404 m/s²", "hi": "1.404 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-waves_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^1 B^1 / C^2 with % errors 2.5%, 2.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 2.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.1%", "hi": "9.1%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "7.7%", "hi": "7.7%"}]}, {"id": "physics-waves_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "382.16 m", "hi": "382.16 m"}, {"en": "764.32 m", "hi": "764.32 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "191.08 m", "hi": "191.08 m"}]}, {"id": "physics-waves_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "147.6 N", "hi": "147.6 N"}, {"en": "159.6 N", "hi": "159.6 N"}]}, {"id": "physics-waves_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}]}, {"id": "physics-waves_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 624 K and 402 K. Its maximum efficiency is:", "hi": "[JEE Main] 624 K व 402 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.42%", "hi": "64.42%"}, {"en": "35.58%", "hi": "35.58%"}, {"en": "26.68%", "hi": "26.68%"}, {"en": "48.08%", "hi": "48.08%"}]}, {"id": "physics-waves_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "170.9", "hi": "170.9"}, {"en": "155.9", "hi": "155.9"}, {"en": "311.8", "hi": "311.8"}, {"en": "77.95", "hi": "77.95"}]}, {"id": "physics-waves_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (528 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 528 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.48 Hz", "hi": "454.48 Hz"}, {"en": "647.89 Hz", "hi": "647.89 Hz"}, {"en": "629.89 Hz", "hi": "629.89 Hz"}, {"en": "528 Hz", "hi": "528 Hz"}]}, {"id": "physics-waves_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-waves_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^4 / C^2 with % errors 3.2%, 1.5%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 1.5%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.0%", "hi": "20.0%"}, {"en": "8.1%", "hi": "8.1%"}, {"en": "32.0%", "hi": "32.0%"}, {"en": "33.4%", "hi": "33.4%"}]}, {"id": "physics-waves_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.4 m", "hi": "14.4 m"}, {"en": "10.44 m", "hi": "10.44 m"}, {"en": "5.22 m", "hi": "5.22 m"}, {"en": "2.61 m", "hi": "2.61 m"}]}, {"id": "physics-waves_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "116.0 N", "hi": "116.0 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "104.0 N", "hi": "104.0 N"}]}, {"id": "physics-waves_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "85.75 kg·m²", "hi": "85.75 kg·m²"}, {"en": "171.5 kg·m²", "hi": "171.5 kg·m²"}, {"en": "514.5 kg·m²", "hi": "514.5 kg·m²"}, {"en": "428.75 kg·m²", "hi": "428.75 kg·m²"}]}, {"id": "physics-waves_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 786 K and 239 K. Its maximum efficiency is:", "hi": "[JEE Main] 786 K व 239 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.09%", "hi": "82.09%"}, {"en": "69.59%", "hi": "69.59%"}, {"en": "30.41%", "hi": "30.41%"}, {"en": "52.19%", "hi": "52.19%"}]}, {"id": "physics-waves_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.82", "hi": "8.82"}, {"en": "4.41", "hi": "4.41"}, {"en": "23.82", "hi": "23.82"}, {"en": "17.64", "hi": "17.64"}]}, {"id": "physics-waves_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (702 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 702 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "702 Hz", "hi": "702 Hz"}, {"en": "605.79 Hz", "hi": "605.79 Hz"}, {"en": "834.55 Hz", "hi": "834.55 Hz"}, {"en": "852.55 Hz", "hi": "852.55 Hz"}]}, {"id": "physics-waves_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "2.165 m/s²", "hi": "2.165 m/s²"}, {"en": "4.33 m/s²", "hi": "4.33 m/s²"}]}, {"id": "physics-waves_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^6 B^4 / C^3 with % errors 0.9%, 0.6%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.9%, 0.6%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.1%", "hi": "4.1%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "17.0%", "hi": "17.0%"}, {"en": "10.8%", "hi": "10.8%"}]}, {"id": "physics-waves_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "202.5 m", "hi": "202.5 m"}, {"en": "303.76 m", "hi": "303.76 m"}, {"en": "75.94 m", "hi": "75.94 m"}, {"en": "151.88 m", "hi": "151.88 m"}]}, {"id": "physics-waves_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185.26 N", "hi": "185.26 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "197.26 N", "hi": "197.26 N"}]}, {"id": "physics-waves_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "21.0 kg·m²", "hi": "21.0 kg·m²"}, {"en": "126.0 kg·m²", "hi": "126.0 kg·m²"}, {"en": "105.0 kg·m²", "hi": "105.0 kg·m²"}, {"en": "42.0 kg·m²", "hi": "42.0 kg·m²"}]}, {"id": "physics-waves_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 909 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 909 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.78%", "hi": "43.78%"}, {"en": "56.22%", "hi": "56.22%"}, {"en": "68.72%", "hi": "68.72%"}, {"en": "42.16%", "hi": "42.16%"}]}, {"id": "physics-waves_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.17", "hi": "7.17"}, {"en": "3.58", "hi": "3.58"}, {"en": "22.17", "hi": "22.17"}, {"en": "14.34", "hi": "14.34"}]}, {"id": "physics-waves_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (555 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 555 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "688.69 Hz", "hi": "688.69 Hz"}, {"en": "464.78 Hz", "hi": "464.78 Hz"}, {"en": "706.69 Hz", "hi": "706.69 Hz"}, {"en": "555 Hz", "hi": "555 Hz"}]}, {"id": "physics-waves_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.353 m/s²", "hi": "2.353 m/s²"}, {"en": "1.236 m/s²", "hi": "1.236 m/s²"}, {"en": "2.472 m/s²", "hi": "2.472 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-waves_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Waves: if Z = A^2 B^2 / C^3 with % errors 0.2%, 2.9%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] तरंगें: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 0.2%, 2.9%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.3%", "hi": "11.3%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "12.7%", "hi": "12.7%"}]}, {"id": "physics-waves_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m (alt 1)", "hi": "12.8 m (alt 1)"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "6.4 m", "hi": "6.4 m"}, {"en": "12.8 m", "hi": "12.8 m"}]}, {"id": "physics-waves_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "207.0 N", "hi": "207.0 N"}, {"en": "195.0 N", "hi": "195.0 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "260 N", "hi": "260 N"}]}, {"id": "physics-waves_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "635.25 kg·m²", "hi": "635.25 kg·m²"}, {"en": "3811.5 kg·m²", "hi": "3811.5 kg·m²"}, {"en": "3176.25 kg·m²", "hi": "3176.25 kg·m²"}, {"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}]}], "answerKeys": {"physics-waves_Q001": {"correctOption": 2, "explanation": {"en": "v_top = 60 cos30°, R = v_top²/g = 270.0 m.", "hi": "R = (u cos30°)²/g = 270.0 m।"}, "steps": {"en": ["At peak, v = 60 cos30°.", "R = v²/10 = 270.0 m."], "hi": ["शीर्ष पर v = 60 cos30°।", "R = 270.0 m।"]}}, "physics-waves_Q002": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.05 N।"]}}, "physics-waves_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 990.0 kg·m².", "hi": "I = 1.25 MR² = 990.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 990.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 990.0 kg·m²।"]}}, "physics-waves_Q004": {"correctOption": 1, "explanation": {"en": "η = (1 − 253/763)×100% = 66.84%.", "hi": "η = (1 − 253/763)×100% = 66.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.84%।"]}}, "physics-waves_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 3.33.", "hi": "Q = (1/R)√(L/C) = 3.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.33।"]}}, "physics-waves_Q006": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 383.38 Hz.", "hi": "f′ = 383.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 383.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 383.38 Hz।"]}}, "physics-waves_Q007": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-waves_Q008": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.6%) + 4(2.6%) + 2(2.0%) = 20.8%.", "hi": "ΔZ/Z = 20.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.6)+4(2.6)+2(2.0).", "Total = 20.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.8%।"]}}, "physics-waves_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 59 cos53°, R = v_top²/g = 126.08 m.", "hi": "R = (u cos53°)²/g = 126.08 m।"}, "steps": {"en": ["At peak, v = 59 cos53°.", "R = v²/10 = 126.08 m."], "hi": ["शीर्ष पर v = 59 cos53°।", "R = 126.08 m।"]}}, "physics-waves_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 199.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 199.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 199.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 199.64 N।"]}}, "physics-waves_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 22.5 kg·m².", "hi": "I = 1.25 MR² = 22.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 22.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 22.5 kg·m²।"]}}, "physics-waves_Q012": {"correctOption": 2, "explanation": {"en": "η = (1 − 373/844)×100% = 55.81%.", "hi": "η = (1 − 373/844)×100% = 55.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.81%।"]}}, "physics-waves_Q013": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 17.68.", "hi": "Q = (1/R)√(L/C) = 17.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.68।"]}}, "physics-waves_Q014": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 518.59 Hz.", "hi": "f′ = 518.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 518.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 518.59 Hz।"]}}, "physics-waves_Q015": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.38 m/s².", "hi": "a_w = 0.38 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.38 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.38 m/s²।"]}}, "physics-waves_Q016": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.7%) + 1(2.5%) + 4(0.8%) = 7.4%.", "hi": "ΔZ/Z = 7.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.7)+1(2.5)+4(0.8).", "Total = 7.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.4%।"]}}, "physics-waves_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos30°, R = v_top²/g = 81.67 m.", "hi": "R = (u cos30°)²/g = 81.67 m।"}, "steps": {"en": ["At peak, v = 33 cos30°.", "R = v²/10 = 81.67 m."], "hi": ["शीर्ष पर v = 33 cos30°।", "R = 81.67 m।"]}}, "physics-waves_Q018": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 182.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 182.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 182.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 182.0 N।"]}}, "physics-waves_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2625.0 kg·m².", "hi": "I = 1.25 MR² = 2625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2625.0 kg·m²।"]}}, "physics-waves_Q020": {"correctOption": 3, "explanation": {"en": "η = (1 − 386/644)×100% = 40.06%.", "hi": "η = (1 − 386/644)×100% = 40.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.06%।"]}}, "physics-waves_Q021": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 30.62.", "hi": "Q = (1/R)√(L/C) = 30.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.62।"]}}, "physics-waves_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 380.66 Hz.", "hi": "f′ = 380.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 380.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 380.66 Hz।"]}}, "physics-waves_Q023": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.82 m/s².", "hi": "a_w = 0.82 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.82 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.82 m/s²।"]}}, "physics-waves_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(2.0%) + 1(3.3%) + 4(2.3%) = 24.5%.", "hi": "ΔZ/Z = 24.5%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.0)+1(3.3)+4(2.3).", "Total = 24.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.5%।"]}}, "physics-waves_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 46 cos15°, R = v_top²/g = 197.43 m.", "hi": "R = (u cos15°)²/g = 197.43 m।"}, "steps": {"en": ["At peak, v = 46 cos15°.", "R = v²/10 = 197.43 m."], "hi": ["शीर्ष पर v = 46 cos15°।", "R = 197.43 m।"]}}, "physics-waves_Q026": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 132.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 132.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 132.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 132.77 N।"]}}, "physics-waves_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 100.0 kg·m².", "hi": "I = 1.25 MR² = 100.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 100.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 100.0 kg·m²।"]}}, "physics-waves_Q028": {"correctOption": 0, "explanation": {"en": "η = (1 − 283/700)×100% = 59.57%.", "hi": "η = (1 − 283/700)×100% = 59.57%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.57%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.57%।"]}}, "physics-waves_Q029": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.45.", "hi": "Q = (1/R)√(L/C) = 7.45।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.45."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.45।"]}}, "physics-waves_Q030": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 909.2 Hz.", "hi": "f′ = 909.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 909.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 909.2 Hz।"]}}, "physics-waves_Q031": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-waves_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.0%) + 3(3.1%) + 1(3.4%) = 27.7%.", "hi": "ΔZ/Z = 27.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.0)+3(3.1)+1(3.4).", "Total = 27.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.7%।"]}}, "physics-waves_Q033": {"correctOption": 0, "explanation": {"en": "v_top = 48 cos30°, R = v_top²/g = 172.8 m.", "hi": "R = (u cos30°)²/g = 172.8 m।"}, "steps": {"en": ["At peak, v = 48 cos30°.", "R = v²/10 = 172.8 m."], "hi": ["शीर्ष पर v = 48 cos30°।", "R = 172.8 m।"]}}, "physics-waves_Q034": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 131.03 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 131.03 N।"]}}, "physics-waves_Q035": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 213.75 kg·m².", "hi": "I = 1.25 MR² = 213.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 213.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 213.75 kg·m²।"]}}, "physics-waves_Q036": {"correctOption": 3, "explanation": {"en": "η = (1 − 316/796)×100% = 60.3%.", "hi": "η = (1 − 316/796)×100% = 60.3%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.3%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.3%।"]}}, "physics-waves_Q037": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.75.", "hi": "Q = (1/R)√(L/C) = 13.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.75।"]}}, "physics-waves_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 489.14 Hz.", "hi": "f′ = 489.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 489.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 489.14 Hz।"]}}, "physics-waves_Q039": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 7.423 m/s².", "hi": "a_w = 7.423 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 7.423 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 7.423 m/s²।"]}}, "physics-waves_Q040": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.1%) + 5(3.2%) + 2(0.8%) = 23.8%.", "hi": "ΔZ/Z = 23.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.1)+5(3.2)+2(0.8).", "Total = 23.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.8%।"]}}, "physics-waves_Q041": {"correctOption": 3, "explanation": {"en": "v_top = 27 cos60°, R = v_top²/g = 18.23 m.", "hi": "R = (u cos60°)²/g = 18.23 m।"}, "steps": {"en": ["At peak, v = 27 cos60°.", "R = v²/10 = 18.23 m."], "hi": ["शीर्ष पर v = 27 cos60°।", "R = 18.23 m।"]}}, "physics-waves_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.08 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.08 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.08 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.08 N।"]}}, "physics-waves_Q043": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 35.0 kg·m².", "hi": "I = 1.25 MR² = 35.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 35.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 35.0 kg·m²।"]}}, "physics-waves_Q044": {"correctOption": 2, "explanation": {"en": "η = (1 − 391/802)×100% = 51.25%.", "hi": "η = (1 − 391/802)×100% = 51.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.25%।"]}}, "physics-waves_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.28.", "hi": "Q = (1/R)√(L/C) = 28.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.28।"]}}, "physics-waves_Q046": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 486.94 Hz.", "hi": "f′ = 486.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 486.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 486.94 Hz।"]}}, "physics-waves_Q047": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.945 m/s².", "hi": "a_w = 0.945 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.945 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.945 m/s²।"]}}, "physics-waves_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.0%) + 3(0.8%) + 2(0.6%) = 11.6%.", "hi": "ΔZ/Z = 11.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.0)+3(0.8)+2(0.6).", "Total = 11.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.6%।"]}}, "physics-waves_Q049": {"correctOption": 1, "explanation": {"en": "v_top = 31 cos45°, R = v_top²/g = 48.05 m.", "hi": "R = (u cos45°)²/g = 48.05 m।"}, "steps": {"en": ["At peak, v = 31 cos45°.", "R = v²/10 = 48.05 m."], "hi": ["शीर्ष पर v = 31 cos45°।", "R = 48.05 m।"]}}, "physics-waves_Q050": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 146.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 146.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 146.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 146.25 N।"]}}, "physics-waves_Q051": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-waves_Q052": {"correctOption": 3, "explanation": {"en": "η = (1 − 403/704)×100% = 42.76%.", "hi": "η = (1 − 403/704)×100% = 42.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.76%।"]}}, "physics-waves_Q053": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 30.6.", "hi": "Q = (1/R)√(L/C) = 30.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.6।"]}}, "physics-waves_Q054": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 332.2 Hz.", "hi": "f′ = 332.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 332.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 332.2 Hz।"]}}, "physics-waves_Q055": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-waves_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.4%) + 3(3.4%) + 1(1.7%) = 18.7%.", "hi": "ΔZ/Z = 18.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.4)+3(3.4)+1(1.7).", "Total = 18.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.7%।"]}}, "physics-waves_Q057": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos15°, R = v_top²/g = 324.78 m.", "hi": "R = (u cos15°)²/g = 324.78 m।"}, "steps": {"en": ["At peak, v = 59 cos15°.", "R = v²/10 = 324.78 m."], "hi": ["शीर्ष पर v = 59 cos15°।", "R = 324.78 m।"]}}, "physics-waves_Q058": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.46 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.46 N।"]}}, "physics-waves_Q059": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 56.25 kg·m².", "hi": "I = 1.25 MR² = 56.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 56.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 56.25 kg·m²।"]}}, "physics-waves_Q060": {"correctOption": 1, "explanation": {"en": "η = (1 − 293/716)×100% = 59.08%.", "hi": "η = (1 − 293/716)×100% = 59.08%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.08%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.08%।"]}}, "physics-waves_Q061": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.11.", "hi": "Q = (1/R)√(L/C) = 15.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.11।"]}}, "physics-waves_Q062": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 919.12 Hz.", "hi": "f′ = 919.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 919.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 919.12 Hz।"]}}, "physics-waves_Q063": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.623 m/s².", "hi": "a_w = 1.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.623 m/s²।"]}}, "physics-waves_Q064": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.5%) + 2(0.8%) + 2(0.4%) = 17.4%.", "hi": "ΔZ/Z = 17.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.5)+2(0.8)+2(0.4).", "Total = 17.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.4%।"]}}, "physics-waves_Q065": {"correctOption": 0, "explanation": {"en": "v_top = 65 cos60°, R = v_top²/g = 105.63 m.", "hi": "R = (u cos60°)²/g = 105.63 m।"}, "steps": {"en": ["At peak, v = 65 cos60°.", "R = v²/10 = 105.63 m."], "hi": ["शीर्ष पर v = 65 cos60°।", "R = 105.63 m।"]}}, "physics-waves_Q066": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.32 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.32 N।"]}}, "physics-waves_Q067": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-waves_Q068": {"correctOption": 3, "explanation": {"en": "η = (1 − 409/658)×100% = 37.84%.", "hi": "η = (1 − 409/658)×100% = 37.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.84%।"]}}, "physics-waves_Q069": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 19.14.", "hi": "Q = (1/R)√(L/C) = 19.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.14।"]}}, "physics-waves_Q070": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 795.81 Hz.", "hi": "f′ = 795.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 795.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 795.81 Hz।"]}}, "physics-waves_Q071": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-waves_Q072": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 4(2.8%) + 3(0.2%) = 19.6%.", "hi": "ΔZ/Z = 19.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+4(2.8)+3(0.2).", "Total = 19.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.6%।"]}}, "physics-waves_Q073": {"correctOption": 1, "explanation": {"en": "v_top = 49 cos15°, R = v_top²/g = 224.02 m.", "hi": "R = (u cos15°)²/g = 224.02 m।"}, "steps": {"en": ["At peak, v = 49 cos15°.", "R = v²/10 = 224.02 m."], "hi": ["शीर्ष पर v = 49 cos15°।", "R = 224.02 m।"]}}, "physics-waves_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 100.54 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 100.54 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 100.54 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 100.54 N।"]}}, "physics-waves_Q075": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 560.0 kg·m².", "hi": "I = 1.25 MR² = 560.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 560.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 560.0 kg·m²।"]}}, "physics-waves_Q076": {"correctOption": 2, "explanation": {"en": "η = (1 − 367/484)×100% = 24.17%.", "hi": "η = (1 − 367/484)×100% = 24.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 24.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 24.17%।"]}}, "physics-waves_Q077": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 150.0.", "hi": "Q = (1/R)√(L/C) = 150.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 150.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 150.0।"]}}, "physics-waves_Q078": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 830.75 Hz.", "hi": "f′ = 830.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 830.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 830.75 Hz।"]}}, "physics-waves_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-waves_Q080": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.2%) + 5(2.9%) + 4(0.4%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.2)+5(2.9)+4(0.4).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-waves_Q081": {"correctOption": 3, "explanation": {"en": "v_top = 65 cos75°, R = v_top²/g = 28.3 m.", "hi": "R = (u cos75°)²/g = 28.3 m।"}, "steps": {"en": ["At peak, v = 65 cos75°.", "R = v²/10 = 28.3 m."], "hi": ["शीर्ष पर v = 65 cos75°।", "R = 28.3 m।"]}}, "physics-waves_Q082": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 114.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 114.21 N।"]}}, "physics-waves_Q083": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 218.75 kg·m².", "hi": "I = 1.25 MR² = 218.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 218.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 218.75 kg·m²।"]}}, "physics-waves_Q084": {"correctOption": 3, "explanation": {"en": "η = (1 − 227/903)×100% = 74.86%.", "hi": "η = (1 − 227/903)×100% = 74.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.86%।"]}}, "physics-waves_Q085": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.76.", "hi": "Q = (1/R)√(L/C) = 6.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.76।"]}}, "physics-waves_Q086": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 949.12 Hz.", "hi": "f′ = 949.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 949.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 949.12 Hz।"]}}, "physics-waves_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.769 m/s².", "hi": "a_w = 0.769 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.769 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.769 m/s²।"]}}, "physics-waves_Q088": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(1.6%) + 4(2.6%) + 1(3.3%) = 18.5%.", "hi": "ΔZ/Z = 18.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.6)+4(2.6)+1(3.3).", "Total = 18.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.5%।"]}}, "physics-waves_Q089": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.31 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.31 N।"]}}, "physics-waves_Q090": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 20.0 kg·m².", "hi": "I = 1.25 MR² = 20.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 20.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 20.0 kg·m²।"]}}, "physics-waves_Q091": {"correctOption": 1, "explanation": {"en": "η = (1 − 320/622)×100% = 48.55%.", "hi": "η = (1 − 320/622)×100% = 48.55%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.55%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.55%।"]}}, "physics-waves_Q092": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 70.27.", "hi": "Q = (1/R)√(L/C) = 70.27।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 70.27."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 70.27।"]}}, "physics-waves_Q093": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1123.64 Hz.", "hi": "f′ = 1123.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1123.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1123.64 Hz।"]}}, "physics-waves_Q094": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-waves_Q095": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.8%) + 4(3.2%) + 3(1.5%) = 34.1%.", "hi": "ΔZ/Z = 34.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.8)+4(3.2)+3(1.5).", "Total = 34.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.1%।"]}}, "physics-waves_Q096": {"correctOption": 2, "explanation": {"en": "v_top = 40 cos60°, R = v_top²/g = 40.0 m.", "hi": "R = (u cos60°)²/g = 40.0 m।"}, "steps": {"en": ["At peak, v = 40 cos60°.", "R = v²/10 = 40.0 m."], "hi": ["शीर्ष पर v = 40 cos60°।", "R = 40.0 m।"]}}, "physics-waves_Q097": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.04 N।"]}}, "physics-waves_Q098": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 796.25 kg·m².", "hi": "I = 1.25 MR² = 796.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 796.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 796.25 kg·m²।"]}}, "physics-waves_Q099": {"correctOption": 3, "explanation": {"en": "η = (1 − 372/1127)×100% = 66.99%.", "hi": "η = (1 − 372/1127)×100% = 66.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.99%।"]}}, "physics-waves_Q100": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 59.73.", "hi": "Q = (1/R)√(L/C) = 59.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 59.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 59.73।"]}}, "physics-waves_Q101": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 801.62 Hz.", "hi": "f′ = 801.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 801.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 801.62 Hz।"]}}, "physics-waves_Q102": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-waves_Q103": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.1%) + 1(1.6%) + 4(2.7%) = 15.7%.", "hi": "ΔZ/Z = 15.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.1)+1(1.6)+4(2.7).", "Total = 15.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.7%।"]}}, "physics-waves_Q104": {"correctOption": 1, "explanation": {"en": "v_top = 50 cos30°, R = v_top²/g = 187.5 m.", "hi": "R = (u cos30°)²/g = 187.5 m।"}, "steps": {"en": ["At peak, v = 50 cos30°.", "R = v²/10 = 187.5 m."], "hi": ["शीर्ष पर v = 50 cos30°।", "R = 187.5 m।"]}}, "physics-waves_Q105": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.0 N।"]}}, "physics-waves_Q106": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-waves_Q107": {"correctOption": 3, "explanation": {"en": "η = (1 − 371/827)×100% = 55.14%.", "hi": "η = (1 − 371/827)×100% = 55.14%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.14%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.14%।"]}}, "physics-waves_Q108": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 47.14.", "hi": "Q = (1/R)√(L/C) = 47.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 47.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 47.14।"]}}, "physics-waves_Q109": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 445.72 Hz.", "hi": "f′ = 445.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 445.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 445.72 Hz।"]}}, "physics-waves_Q110": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.611 m/s².", "hi": "a_w = 0.611 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.611 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.611 m/s²।"]}}, "physics-waves_Q111": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.0%) + 2(1.7%) + 1(3.4%) = 12.8%.", "hi": "ΔZ/Z = 12.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.0)+2(1.7)+1(3.4).", "Total = 12.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.8%।"]}}, "physics-waves_Q112": {"correctOption": 0, "explanation": {"en": "v_top = 24 cos37°, R = v_top²/g = 36.74 m.", "hi": "R = (u cos37°)²/g = 36.74 m।"}, "steps": {"en": ["At peak, v = 24 cos37°.", "R = v²/10 = 36.74 m."], "hi": ["शीर्ष पर v = 24 cos37°।", "R = 36.74 m।"]}}, "physics-waves_Q113": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 174.55 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 174.55 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 174.55 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 174.55 N।"]}}, "physics-waves_Q114": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4500.0 kg·m².", "hi": "I = 1.25 MR² = 4500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4500.0 kg·m²।"]}}, "physics-waves_Q115": {"correctOption": 3, "explanation": {"en": "η = (1 − 348/939)×100% = 62.94%.", "hi": "η = (1 − 348/939)×100% = 62.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.94%।"]}}, "physics-waves_Q116": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 11.95.", "hi": "Q = (1/R)√(L/C) = 11.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.95।"]}}, "physics-waves_Q117": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 882.95 Hz.", "hi": "f′ = 882.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 882.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 882.95 Hz।"]}}, "physics-waves_Q118": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.308 m/s².", "hi": "a_w = 2.308 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.308 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.308 m/s²।"]}}, "physics-waves_Q119": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.2%) + 3(2.6%) + 2(2.1%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.2)+3(2.6)+2(2.1).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-waves_Q120": {"correctOption": 3, "explanation": {"en": "v_top = 15 cos60°, R = v_top²/g = 5.63 m.", "hi": "R = (u cos60°)²/g = 5.63 m।"}, "steps": {"en": ["At peak, v = 15 cos60°.", "R = v²/10 = 5.63 m."], "hi": ["शीर्ष पर v = 15 cos60°।", "R = 5.63 m।"]}}, "physics-waves_Q121": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 86.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 86.84 N।"]}}, "physics-waves_Q122": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 95.0 kg·m².", "hi": "I = 1.25 MR² = 95.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 95.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 95.0 kg·m²।"]}}, "physics-waves_Q123": {"correctOption": 2, "explanation": {"en": "η = (1 − 281/548)×100% = 48.72%.", "hi": "η = (1 − 281/548)×100% = 48.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.72%।"]}}, "physics-waves_Q124": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 18.75.", "hi": "Q = (1/R)√(L/C) = 18.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.75।"]}}, "physics-waves_Q125": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 690.7 Hz.", "hi": "f′ = 690.7 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 690.7 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 690.7 Hz।"]}}, "physics-waves_Q126": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.223 m/s².", "hi": "a_w = 2.223 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.223 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.223 m/s²।"]}}, "physics-waves_Q127": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.0%) + 2(2.5%) + 2(3.3%) = 13.6%.", "hi": "ΔZ/Z = 13.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.0)+2(2.5)+2(3.3).", "Total = 13.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.6%।"]}}, "physics-waves_Q128": {"correctOption": 1, "explanation": {"en": "v_top = 24 cos15°, R = v_top²/g = 53.74 m.", "hi": "R = (u cos15°)²/g = 53.74 m।"}, "steps": {"en": ["At peak, v = 24 cos15°.", "R = v²/10 = 53.74 m."], "hi": ["शीर्ष पर v = 24 cos15°।", "R = 53.74 m।"]}}, "physics-waves_Q129": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.0 N।"]}}, "physics-waves_Q130": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1800.0 kg·m².", "hi": "I = 1.25 MR² = 1800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1800.0 kg·m²।"]}}, "physics-waves_Q131": {"correctOption": 1, "explanation": {"en": "η = (1 − 339/623)×100% = 45.59%.", "hi": "η = (1 − 339/623)×100% = 45.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.59%।"]}}, "physics-waves_Q132": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 49.99.", "hi": "Q = (1/R)√(L/C) = 49.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 49.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 49.99।"]}}, "physics-waves_Q133": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 753.15 Hz.", "hi": "f′ = 753.15 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 753.15 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 753.15 Hz।"]}}, "physics-waves_Q134": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.095 m/s².", "hi": "a_w = 1.095 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.095 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.095 m/s²।"]}}, "physics-waves_Q135": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 1(2.8%) + 2(1.1%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+1(2.8)+2(1.1).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-waves_Q136": {"correctOption": 2, "explanation": {"en": "v_top = 11 cos60°, R = v_top²/g = 3.03 m.", "hi": "R = (u cos60°)²/g = 3.03 m।"}, "steps": {"en": ["At peak, v = 11 cos60°.", "R = v²/10 = 3.03 m."], "hi": ["शीर्ष पर v = 11 cos60°।", "R = 3.03 m।"]}}, "physics-waves_Q137": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.0 N।"]}}, "physics-waves_Q138": {"correctOption": 1, "explanation": {"en": "η = (1 − 310/1002)×100% = 69.06%.", "hi": "η = (1 − 310/1002)×100% = 69.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.06%।"]}}, "physics-waves_Q139": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 79.86.", "hi": "Q = (1/R)√(L/C) = 79.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 79.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 79.86।"]}}, "physics-waves_Q140": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 963.33 Hz.", "hi": "f′ = 963.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 963.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 963.33 Hz।"]}}, "physics-waves_Q141": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-waves_Q142": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.6%) + 1(0.5%) + 1(2.3%) = 13.2%.", "hi": "ΔZ/Z = 13.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.6)+1(0.5)+1(2.3).", "Total = 13.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.2%।"]}}, "physics-waves_Q143": {"correctOption": 3, "explanation": {"en": "v_top = 56 cos53°, R = v_top²/g = 113.58 m.", "hi": "R = (u cos53°)²/g = 113.58 m।"}, "steps": {"en": ["At peak, v = 56 cos53°.", "R = v²/10 = 113.58 m."], "hi": ["शीर्ष पर v = 56 cos53°।", "R = 113.58 m।"]}}, "physics-waves_Q144": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 130.91 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 130.91 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 130.91 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 130.91 N।"]}}, "physics-waves_Q145": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3327.5 kg·m².", "hi": "I = 1.25 MR² = 3327.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3327.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3327.5 kg·m²।"]}}, "physics-waves_Q146": {"correctOption": 1, "explanation": {"en": "η = (1 − 403/562)×100% = 28.29%.", "hi": "η = (1 − 403/562)×100% = 28.29%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 28.29%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 28.29%।"]}}, "physics-waves_Q147": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.35.", "hi": "Q = (1/R)√(L/C) = 25.35।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.35."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.35।"]}}, "physics-waves_Q148": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1088.76 Hz.", "hi": "f′ = 1088.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1088.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1088.76 Hz।"]}}, "physics-waves_Q149": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-waves_Q150": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.5%) + 5(2.4%) + 1(1.5%) = 21.0%.", "hi": "ΔZ/Z = 21.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.5)+5(2.4)+1(1.5).", "Total = 21.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.0%।"]}}, "physics-waves_Q151": {"correctOption": 3, "explanation": {"en": "v_top = 53 cos15°, R = v_top²/g = 262.08 m.", "hi": "R = (u cos15°)²/g = 262.08 m।"}, "steps": {"en": ["At peak, v = 53 cos15°.", "R = v²/10 = 262.08 m."], "hi": ["शीर्ष पर v = 53 cos15°।", "R = 262.08 m।"]}}, "physics-waves_Q152": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 92.31 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 92.31 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 92.31 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 92.31 N।"]}}, "physics-waves_Q153": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-waves_Q154": {"correctOption": 0, "explanation": {"en": "η = (1 − 258/660)×100% = 60.91%.", "hi": "η = (1 − 258/660)×100% = 60.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.91%।"]}}, "physics-waves_Q155": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.75.", "hi": "Q = (1/R)√(L/C) = 7.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.75।"]}}, "physics-waves_Q156": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 701.68 Hz.", "hi": "f′ = 701.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 701.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 701.68 Hz।"]}}, "physics-waves_Q157": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-waves_Q158": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.6%) + 3(3.4%) + 1(2.3%) = 16.1%.", "hi": "ΔZ/Z = 16.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.6)+3(3.4)+1(2.3).", "Total = 16.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.1%।"]}}, "physics-waves_Q159": {"correctOption": 1, "explanation": {"en": "v_top = 39 cos15°, R = v_top²/g = 141.91 m.", "hi": "R = (u cos15°)²/g = 141.91 m।"}, "steps": {"en": ["At peak, v = 39 cos15°.", "R = v²/10 = 141.91 m."], "hi": ["शीर्ष पर v = 39 cos15°।", "R = 141.91 m।"]}}, "physics-waves_Q160": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 219.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 219.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 219.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 219.64 N।"]}}, "physics-waves_Q161": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 400.0 kg·m².", "hi": "I = 1.25 MR² = 400.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 400.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 400.0 kg·m²।"]}}, "physics-waves_Q162": {"correctOption": 3, "explanation": {"en": "η = (1 − 358/500)×100% = 28.4%.", "hi": "η = (1 − 358/500)×100% = 28.4%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 28.4%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 28.4%।"]}}, "physics-waves_Q163": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.3.", "hi": "Q = (1/R)√(L/C) = 9.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.3।"]}}, "physics-waves_Q164": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 471.19 Hz.", "hi": "f′ = 471.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 471.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 471.19 Hz।"]}}, "physics-waves_Q165": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.634 m/s².", "hi": "a_w = 1.634 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.634 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.634 m/s²।"]}}, "physics-waves_Q166": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.9%) + 2(0.4%) + 1(3.0%) = 7.6%.", "hi": "ΔZ/Z = 7.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.9)+2(0.4)+1(3.0).", "Total = 7.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.6%।"]}}, "physics-waves_Q167": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos53°, R = v_top²/g = 80.01 m.", "hi": "R = (u cos53°)²/g = 80.01 m।"}, "steps": {"en": ["At peak, v = 47 cos53°.", "R = v²/10 = 80.01 m."], "hi": ["शीर्ष पर v = 47 cos53°।", "R = 80.01 m।"]}}, "physics-waves_Q168": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.78 N।"]}}, "physics-waves_Q169": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 70.0 kg·m².", "hi": "I = 1.25 MR² = 70.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 70.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 70.0 kg·m²।"]}}, "physics-waves_Q170": {"correctOption": 2, "explanation": {"en": "η = (1 − 353/451)×100% = 21.73%.", "hi": "η = (1 − 353/451)×100% = 21.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 21.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 21.73%।"]}}, "physics-waves_Q171": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.35.", "hi": "Q = (1/R)√(L/C) = 28.35।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.35."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.35।"]}}, "physics-waves_Q172": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 521.91 Hz.", "hi": "f′ = 521.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 521.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 521.91 Hz।"]}}, "physics-waves_Q173": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-waves_Q174": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.3%) + 1(2.1%) + 3(0.2%) = 3.0%.", "hi": "ΔZ/Z = 3.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.3)+1(2.1)+3(0.2).", "Total = 3.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.0%।"]}}, "physics-waves_Q175": {"correctOption": 0, "explanation": {"en": "v_top = 16 cos75°, R = v_top²/g = 1.71 m.", "hi": "R = (u cos75°)²/g = 1.71 m।"}, "steps": {"en": ["At peak, v = 16 cos75°.", "R = v²/10 = 1.71 m."], "hi": ["शीर्ष पर v = 16 cos75°।", "R = 1.71 m।"]}}, "physics-waves_Q176": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.35 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.35 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.35 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.35 N।"]}}, "physics-waves_Q177": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3060.0 kg·m².", "hi": "I = 1.25 MR² = 3060.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3060.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3060.0 kg·m²।"]}}, "physics-waves_Q178": {"correctOption": 1, "explanation": {"en": "η = (1 − 261/861)×100% = 69.69%.", "hi": "η = (1 − 261/861)×100% = 69.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.69%।"]}}, "physics-waves_Q179": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 15.38.", "hi": "Q = (1/R)√(L/C) = 15.38।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.38."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.38।"]}}, "physics-waves_Q180": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 582.67 Hz.", "hi": "f′ = 582.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 582.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 582.67 Hz।"]}}, "physics-waves_Q181": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.414 m/s².", "hi": "a_w = 5.414 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.414 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.414 m/s²।"]}}, "physics-waves_Q182": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.5%) + 5(1.5%) + 3(2.1%) = 31.3%.", "hi": "ΔZ/Z = 31.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.5)+5(1.5)+3(2.1).", "Total = 31.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.3%।"]}}, "physics-waves_Q183": {"correctOption": 0, "explanation": {"en": "v_top = 53 cos37°, R = v_top²/g = 179.16 m.", "hi": "R = (u cos37°)²/g = 179.16 m।"}, "steps": {"en": ["At peak, v = 53 cos37°.", "R = v²/10 = 179.16 m."], "hi": ["शीर्ष पर v = 53 cos37°।", "R = 179.16 m।"]}}, "physics-waves_Q184": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 240.34 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 240.34 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 240.34 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 240.34 N।"]}}, "physics-waves_Q185": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 735.0 kg·m².", "hi": "I = 1.25 MR² = 735.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 735.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 735.0 kg·m²।"]}}, "physics-waves_Q186": {"correctOption": 3, "explanation": {"en": "η = (1 − 351/632)×100% = 44.46%.", "hi": "η = (1 − 351/632)×100% = 44.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.46%।"]}}, "physics-waves_Q187": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 25.0.", "hi": "Q = (1/R)√(L/C) = 25.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.0।"]}}, "physics-waves_Q188": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 609.11 Hz.", "hi": "f′ = 609.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 609.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 609.11 Hz।"]}}, "physics-waves_Q189": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-waves_Q190": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.9%) + 4(1.6%) + 2(0.8%) = 25.4%.", "hi": "ΔZ/Z = 25.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.9)+4(1.6)+2(0.8).", "Total = 25.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.4%।"]}}, "physics-waves_Q191": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-waves_Q192": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.7 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.7 N।"]}}, "physics-waves_Q193": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 551.25 kg·m².", "hi": "I = 1.25 MR² = 551.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 551.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 551.25 kg·m²।"]}}, "physics-waves_Q194": {"correctOption": 2, "explanation": {"en": "η = (1 − 393/453)×100% = 13.25%.", "hi": "η = (1 − 393/453)×100% = 13.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 13.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 13.25%।"]}}, "physics-waves_Q195": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 31.4.", "hi": "Q = (1/R)√(L/C) = 31.4।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.4."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.4।"]}}, "physics-waves_Q196": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 659.24 Hz.", "hi": "f′ = 659.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 659.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 659.24 Hz।"]}}, "physics-waves_Q197": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.165 m/s².", "hi": "a_w = 2.165 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.165 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.165 m/s²।"]}}, "physics-waves_Q198": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.4%) + 5(2.2%) + 4(3.0%) = 23.4%.", "hi": "ΔZ/Z = 23.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.4)+5(2.2)+4(3.0).", "Total = 23.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.4%।"]}}, "physics-waves_Q199": {"correctOption": 1, "explanation": {"en": "v_top = 15 cos37°, R = v_top²/g = 14.35 m.", "hi": "R = (u cos37°)²/g = 14.35 m।"}, "steps": {"en": ["At peak, v = 15 cos37°.", "R = v²/10 = 14.35 m."], "hi": ["शीर्ष पर v = 15 cos37°।", "R = 14.35 m।"]}}, "physics-waves_Q200": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.93 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.93 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.93 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.93 N।"]}}, "physics-waves_Q201": {"correctOption": 1, "explanation": {"en": "η = (1 − 215/462)×100% = 53.46%.", "hi": "η = (1 − 215/462)×100% = 53.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.46%।"]}}, "physics-waves_Q202": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 17.39.", "hi": "Q = (1/R)√(L/C) = 17.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.39।"]}}, "physics-waves_Q203": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1068.75 Hz.", "hi": "f′ = 1068.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1068.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1068.75 Hz।"]}}, "physics-waves_Q204": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.259 m/s².", "hi": "a_w = 2.259 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.259 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.259 m/s²।"]}}, "physics-waves_Q205": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 3(0.8%) + 4(0.6%) = 7.2%.", "hi": "ΔZ/Z = 7.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+3(0.8)+4(0.6).", "Total = 7.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.2%।"]}}, "physics-waves_Q206": {"correctOption": 0, "explanation": {"en": "v_top = 16 cos60°, R = v_top²/g = 6.4 m.", "hi": "R = (u cos60°)²/g = 6.4 m।"}, "steps": {"en": ["At peak, v = 16 cos60°.", "R = v²/10 = 6.4 m."], "hi": ["शीर्ष पर v = 16 cos60°।", "R = 6.4 m।"]}}, "physics-waves_Q207": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1080.0 kg·m².", "hi": "I = 1.25 MR² = 1080.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1080.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1080.0 kg·m²।"]}}, "physics-waves_Q208": {"correctOption": 0, "explanation": {"en": "η = (1 − 295/630)×100% = 53.17%.", "hi": "η = (1 − 295/630)×100% = 53.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.17%।"]}}, "physics-waves_Q209": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 27.49.", "hi": "Q = (1/R)√(L/C) = 27.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.49।"]}}, "physics-waves_Q210": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 784.71 Hz.", "hi": "f′ = 784.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 784.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 784.71 Hz।"]}}, "physics-waves_Q211": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-waves_Q212": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.6%) + 2(0.9%) + 2(2.1%) = 19.0%.", "hi": "ΔZ/Z = 19.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.6)+2(0.9)+2(2.1).", "Total = 19.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.0%।"]}}, "physics-waves_Q213": {"correctOption": 0, "explanation": {"en": "v_top = 52 cos37°, R = v_top²/g = 172.47 m.", "hi": "R = (u cos37°)²/g = 172.47 m।"}, "steps": {"en": ["At peak, v = 52 cos37°.", "R = v²/10 = 172.47 m."], "hi": ["शीर्ष पर v = 52 cos37°।", "R = 172.47 m।"]}}, "physics-waves_Q214": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4320.0 kg·m².", "hi": "I = 1.25 MR² = 4320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4320.0 kg·m²।"]}}, "physics-waves_Q215": {"correctOption": 1, "explanation": {"en": "η = (1 − 249/1193)×100% = 79.13%.", "hi": "η = (1 − 249/1193)×100% = 79.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.13%।"]}}, "physics-waves_Q216": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 32.23.", "hi": "Q = (1/R)√(L/C) = 32.23।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.23."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.23।"]}}, "physics-waves_Q217": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 341.08 Hz.", "hi": "f′ = 341.08 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 341.08 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 341.08 Hz।"]}}, "physics-waves_Q218": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.525 m/s².", "hi": "a_w = 0.525 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.525 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.525 m/s²।"]}}, "physics-waves_Q219": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.5%) + 2(2.8%) + 3(1.4%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.5)+2(2.8)+3(1.4).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-waves_Q220": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 179.49 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 179.49 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 179.49 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 179.49 N।"]}}, "physics-waves_Q221": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-waves_Q222": {"correctOption": 1, "explanation": {"en": "η = (1 − 355/609)×100% = 41.71%.", "hi": "η = (1 − 355/609)×100% = 41.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 41.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 41.71%।"]}}, "physics-waves_Q223": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 17.41.", "hi": "Q = (1/R)√(L/C) = 17.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.41।"]}}, "physics-waves_Q224": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1062.5 Hz.", "hi": "f′ = 1062.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1062.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1062.5 Hz।"]}}, "physics-waves_Q225": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.724 m/s².", "hi": "a_w = 4.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.724 m/s²।"]}}, "physics-waves_Q226": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 3(2.8%) + 3(1.8%) = 19.6%.", "hi": "ΔZ/Z = 19.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+3(2.8)+3(1.8).", "Total = 19.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.6%।"]}}, "physics-waves_Q227": {"correctOption": 0, "explanation": {"en": "v_top = 28 cos15°, R = v_top²/g = 73.15 m.", "hi": "R = (u cos15°)²/g = 73.15 m।"}, "steps": {"en": ["At peak, v = 28 cos15°.", "R = v²/10 = 73.15 m."], "hi": ["शीर्ष पर v = 28 cos15°।", "R = 73.15 m।"]}}, "physics-waves_Q228": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.0 N।"]}}, "physics-waves_Q229": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-waves_Q230": {"correctOption": 2, "explanation": {"en": "η = (1 − 292/498)×100% = 41.37%.", "hi": "η = (1 − 292/498)×100% = 41.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 41.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 41.37%।"]}}, "physics-waves_Q231": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 5.44.", "hi": "Q = (1/R)√(L/C) = 5.44।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.44."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.44।"]}}, "physics-waves_Q232": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 800.79 Hz.", "hi": "f′ = 800.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 800.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 800.79 Hz।"]}}, "physics-waves_Q233": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-waves_Q234": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 5(0.8%) + 1(2.0%) = 9.2%.", "hi": "ΔZ/Z = 9.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+5(0.8)+1(2.0).", "Total = 9.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.2%।"]}}, "physics-waves_Q235": {"correctOption": 3, "explanation": {"en": "v_top = 43 cos60°, R = v_top²/g = 46.23 m.", "hi": "R = (u cos60°)²/g = 46.23 m।"}, "steps": {"en": ["At peak, v = 43 cos60°.", "R = v²/10 = 46.23 m."], "hi": ["शीर्ष पर v = 43 cos60°।", "R = 46.23 m।"]}}, "physics-waves_Q236": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 120.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 120.0 N।"]}}, "physics-waves_Q237": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 630.0 kg·m².", "hi": "I = 1.25 MR² = 630.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 630.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 630.0 kg·m²।"]}}, "physics-waves_Q238": {"correctOption": 1, "explanation": {"en": "η = (1 − 314/1130)×100% = 72.21%.", "hi": "η = (1 − 314/1130)×100% = 72.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.21%।"]}}, "physics-waves_Q239": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.69.", "hi": "Q = (1/R)√(L/C) = 9.69।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.69."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.69।"]}}, "physics-waves_Q240": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 989.62 Hz.", "hi": "f′ = 989.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 989.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 989.62 Hz।"]}}, "physics-waves_Q241": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.385 m/s².", "hi": "a_w = 0.385 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.385 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.385 m/s²।"]}}, "physics-waves_Q242": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 2(2.6%) + 4(0.9%) = 22.8%.", "hi": "ΔZ/Z = 22.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+2(2.6)+4(0.9).", "Total = 22.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.8%।"]}}, "physics-waves_Q243": {"correctOption": 3, "explanation": {"en": "v_top = 21 cos60°, R = v_top²/g = 11.03 m.", "hi": "R = (u cos60°)²/g = 11.03 m।"}, "steps": {"en": ["At peak, v = 21 cos60°.", "R = v²/10 = 11.03 m."], "hi": ["शीर्ष पर v = 21 cos60°।", "R = 11.03 m।"]}}, "physics-waves_Q244": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 162.96 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 162.96 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 162.96 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 162.96 N।"]}}, "physics-waves_Q245": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1113.75 kg·m².", "hi": "I = 1.25 MR² = 1113.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1113.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1113.75 kg·m²।"]}}, "physics-waves_Q246": {"correctOption": 0, "explanation": {"en": "η = (1 − 358/1190)×100% = 69.92%.", "hi": "η = (1 − 358/1190)×100% = 69.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.92%।"]}}, "physics-waves_Q247": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 202.03.", "hi": "Q = (1/R)√(L/C) = 202.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 202.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 202.03।"]}}, "physics-waves_Q248": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 294.21 Hz.", "hi": "f′ = 294.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 294.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 294.21 Hz।"]}}, "physics-waves_Q249": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.995 m/s².", "hi": "a_w = 4.995 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.995 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.995 m/s²।"]}}, "physics-waves_Q250": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 4(1.8%) + 2(1.0%) = 12.3%.", "hi": "ΔZ/Z = 12.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+4(1.8)+2(1.0).", "Total = 12.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.3%।"]}}, "physics-waves_Q251": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos75°, R = v_top²/g = 0.67 m.", "hi": "R = (u cos75°)²/g = 0.67 m।"}, "steps": {"en": ["At peak, v = 10 cos75°.", "R = v²/10 = 0.67 m."], "hi": ["शीर्ष पर v = 10 cos75°।", "R = 0.67 m।"]}}, "physics-waves_Q252": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 232.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 232.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 232.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 232.94 N।"]}}, "physics-waves_Q253": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-waves_Q254": {"correctOption": 0, "explanation": {"en": "η = (1 − 325/601)×100% = 45.92%.", "hi": "η = (1 − 325/601)×100% = 45.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.92%।"]}}, "physics-waves_Q255": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 29.23.", "hi": "Q = (1/R)√(L/C) = 29.23।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.23."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.23।"]}}, "physics-waves_Q256": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 804.3 Hz.", "hi": "f′ = 804.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 804.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 804.3 Hz।"]}}, "physics-waves_Q257": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.767 m/s².", "hi": "a_w = 1.767 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.767 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.767 m/s²।"]}}, "physics-waves_Q258": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 1(2.4%) + 3(3.1%) = 14.9%.", "hi": "ΔZ/Z = 14.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+1(2.4)+3(3.1).", "Total = 14.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.9%।"]}}, "physics-waves_Q259": {"correctOption": 2, "explanation": {"en": "v_top = 38 cos37°, R = v_top²/g = 92.1 m.", "hi": "R = (u cos37°)²/g = 92.1 m।"}, "steps": {"en": ["At peak, v = 38 cos37°.", "R = v²/10 = 92.1 m."], "hi": ["शीर्ष पर v = 38 cos37°।", "R = 92.1 m।"]}}, "physics-waves_Q260": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 233.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 233.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 233.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 233.22 N।"]}}, "physics-waves_Q261": {"correctOption": 2, "explanation": {"en": "η = (1 − 403/1124)×100% = 64.15%.", "hi": "η = (1 − 403/1124)×100% = 64.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.15%।"]}}, "physics-waves_Q262": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-waves_Q263": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 741.7 Hz.", "hi": "f′ = 741.7 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 741.7 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 741.7 Hz।"]}}, "physics-waves_Q264": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.887 m/s².", "hi": "a_w = 2.887 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.887 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.887 m/s²।"]}}, "physics-waves_Q265": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.9%) + 5(1.4%) + 1(3.2%) = 11.1%.", "hi": "ΔZ/Z = 11.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.9)+5(1.4)+1(3.2).", "Total = 11.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.1%।"]}}, "physics-waves_Q266": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos75°, R = v_top²/g = 22.53 m.", "hi": "R = (u cos75°)²/g = 22.53 m।"}, "steps": {"en": ["At peak, v = 58 cos75°.", "R = v²/10 = 22.53 m."], "hi": ["शीर्ष पर v = 58 cos75°।", "R = 22.53 m।"]}}, "physics-waves_Q267": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 135.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 135.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 135.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 135.38 N।"]}}, "physics-waves_Q268": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 765.0 kg·m².", "hi": "I = 1.25 MR² = 765.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 765.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 765.0 kg·m²।"]}}, "physics-waves_Q269": {"correctOption": 2, "explanation": {"en": "η = (1 − 255/706)×100% = 63.88%.", "hi": "η = (1 − 255/706)×100% = 63.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.88%।"]}}, "physics-waves_Q270": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 27.78.", "hi": "Q = (1/R)√(L/C) = 27.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.78।"]}}, "physics-waves_Q271": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 571.49 Hz.", "hi": "f′ = 571.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 571.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 571.49 Hz।"]}}, "physics-waves_Q272": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.404 m/s².", "hi": "a_w = 1.404 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.404 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.404 m/s²।"]}}, "physics-waves_Q273": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.5%) + 1(2.4%) + 2(1.4%) = 7.7%.", "hi": "ΔZ/Z = 7.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.5)+1(2.4)+2(1.4).", "Total = 7.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.7%।"]}}, "physics-waves_Q274": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos15°, R = v_top²/g = 382.16 m.", "hi": "R = (u cos15°)²/g = 382.16 m।"}, "steps": {"en": ["At peak, v = 64 cos15°.", "R = v²/10 = 382.16 m."], "hi": ["शीर्ष पर v = 64 cos15°।", "R = 382.16 m।"]}}, "physics-waves_Q275": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.6 N।"]}}, "physics-waves_Q276": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1500.0 kg·m².", "hi": "I = 1.25 MR² = 1500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1500.0 kg·m²।"]}}, "physics-waves_Q277": {"correctOption": 1, "explanation": {"en": "η = (1 − 402/624)×100% = 35.58%.", "hi": "η = (1 − 402/624)×100% = 35.58%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.58%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.58%।"]}}, "physics-waves_Q278": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 155.9.", "hi": "Q = (1/R)√(L/C) = 155.9।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 155.9."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 155.9।"]}}, "physics-waves_Q279": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 629.89 Hz.", "hi": "f′ = 629.89 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 629.89 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 629.89 Hz।"]}}, "physics-waves_Q280": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-waves_Q281": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 4(1.5%) + 2(3.4%) = 32.0%.", "hi": "ΔZ/Z = 32.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+4(1.5)+2(3.4).", "Total = 32.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 32.0%।"]}}, "physics-waves_Q282": {"correctOption": 2, "explanation": {"en": "v_top = 12 cos53°, R = v_top²/g = 5.22 m.", "hi": "R = (u cos53°)²/g = 5.22 m।"}, "steps": {"en": ["At peak, v = 12 cos53°.", "R = v²/10 = 5.22 m."], "hi": ["शीर्ष पर v = 12 cos53°।", "R = 5.22 m।"]}}, "physics-waves_Q283": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 104.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 104.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 104.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 104.0 N।"]}}, "physics-waves_Q284": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 428.75 kg·m².", "hi": "I = 1.25 MR² = 428.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 428.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 428.75 kg·m²।"]}}, "physics-waves_Q285": {"correctOption": 1, "explanation": {"en": "η = (1 − 239/786)×100% = 69.59%.", "hi": "η = (1 − 239/786)×100% = 69.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.59%।"]}}, "physics-waves_Q286": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.82.", "hi": "Q = (1/R)√(L/C) = 8.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.82।"]}}, "physics-waves_Q287": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 834.55 Hz.", "hi": "f′ = 834.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 834.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 834.55 Hz।"]}}, "physics-waves_Q288": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.165 m/s².", "hi": "a_w = 2.165 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.165 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.165 m/s²।"]}}, "physics-waves_Q289": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.9%) + 4(0.6%) + 3(2.6%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.9)+4(0.6)+3(2.6).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-waves_Q290": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos30°, R = v_top²/g = 151.88 m.", "hi": "R = (u cos30°)²/g = 151.88 m।"}, "steps": {"en": ["At peak, v = 45 cos30°.", "R = v²/10 = 151.88 m."], "hi": ["शीर्ष पर v = 45 cos30°।", "R = 151.88 m।"]}}, "physics-waves_Q291": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.26 N।"]}}, "physics-waves_Q292": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 105.0 kg·m².", "hi": "I = 1.25 MR² = 105.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 105.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 105.0 kg·m²।"]}}, "physics-waves_Q293": {"correctOption": 1, "explanation": {"en": "η = (1 − 398/909)×100% = 56.22%.", "hi": "η = (1 − 398/909)×100% = 56.22%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.22%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.22%।"]}}, "physics-waves_Q294": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.17.", "hi": "Q = (1/R)√(L/C) = 7.17।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.17."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.17।"]}}, "physics-waves_Q295": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 688.69 Hz.", "hi": "f′ = 688.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 688.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 688.69 Hz।"]}}, "physics-waves_Q296": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.236 m/s².", "hi": "a_w = 1.236 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.236 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.236 m/s²।"]}}, "physics-waves_Q297": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.2%) + 2(2.9%) + 3(1.7%) = 11.3%.", "hi": "ΔZ/Z = 11.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.2)+2(2.9)+3(1.7).", "Total = 11.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.3%।"]}}, "physics-waves_Q298": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos45°, R = v_top²/g = 12.8 m.", "hi": "R = (u cos45°)²/g = 12.8 m।"}, "steps": {"en": ["At peak, v = 16 cos45°.", "R = v²/10 = 12.8 m."], "hi": ["शीर्ष पर v = 16 cos45°।", "R = 12.8 m।"]}}, "physics-waves_Q299": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.0 N।"]}}, "physics-waves_Q300": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3176.25 kg·m².", "hi": "I = 1.25 MR² = 3176.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3176.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3176.25 kg·m²।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-waves"] = {
+  "questions": [
+    {
+      "id": "physics-waves_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A progressive transverse wave is described by y(x, t) = 0.05 sin(20t − 2x) (in SI units). Find the wave propagation speed.",
+        "hi": "एक प्रगामी अनुप्रस्थ तरंग y(x, t) = 0.05 sin(20t − 2x) (SI मात्रक) द्वारा व्यक्त की जाती है। तरंग संचरण की चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the fundamental frequency of an organ pipe closed at one end of length 25 cm (speed of sound = 340 m/s).",
+        "hi": "25 cm लंबाई वाले एक सिरे पर बंद ऑर्गन पाइप की मूल आवृत्ति ज्ञात कीजिए (ध्वनि की चाल = 340 m/s)।"
+      },
+      "options": [
+        {
+          "en": "680 Hz",
+          "hi": "680 Hz"
+        },
+        {
+          "en": "390 Hz",
+          "hi": "390 Hz"
+        },
+        {
+          "en": "170 Hz",
+          "hi": "170 Hz"
+        },
+        {
+          "en": "340 Hz",
+          "hi": "340 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q003",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Wave Speed (Frequency-Wavelength), how does v depend on frequency f when wavelength λ is held constant?",
+        "hi": "Wave Speed (Frequency-Wavelength) में जब तरंगदैर्घ्य λ नियत हो, तो तरंग चाल v, आवृत्ति f पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Directly proportional to frequency f",
+          "hi": "आवृत्ति f के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to frequency f",
+          "hi": "आवृत्ति f के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Proportional to (frequency f)²",
+          "hi": "(आवृत्ति f)² के समानुपाती"
+        },
+        {
+          "en": "Independent of frequency f",
+          "hi": "आवृत्ति f से स्वतंत्र"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the fundamental frequency of an organ pipe open at both ends of length 50 cm (speed of sound = 340 m/s).",
+        "hi": "50 cm लंबाई वाले दोनों सिरों पर खुले ऑर्गन पाइप की मूल आवृत्ति ज्ञात कीजिए (ध्वनि की चाल = 340 m/s)।"
+      },
+      "options": [
+        {
+          "en": "680 Hz",
+          "hi": "680 Hz"
+        },
+        {
+          "en": "170 Hz",
+          "hi": "170 Hz"
+        },
+        {
+          "en": "390 Hz",
+          "hi": "390 Hz"
+        },
+        {
+          "en": "340 Hz",
+          "hi": "340 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of v (vertical axis) versus wavelength λ (horizontal axis) at constant frequency f in Frequency-Wavelength, what does the slope represent?",
+        "hi": "Frequency-Wavelength में नियत आवृत्ति f पर तरंग चाल v (ऊर्ध्वाधर अक्ष) बनाम तरंगदैर्घ्य λ (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to frequency f",
+          "hi": "आवृत्ति f के समानुपाती"
+        },
+        {
+          "en": "Inversely proportional to frequency f",
+          "hi": "आवृत्ति f के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to v × wavelength λ",
+          "hi": "तरंग चाल v × तरंगदैर्घ्य λ के बराबर"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q006",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In String Wave (Tension-Speed²), how does T_st depend on linear density μ when speed squared v² is held constant?",
+        "hi": "String Wave (Tension-Speed²) में जब चाल वर्ग v² नियत हो, तो डोरी तनाव T_st, रैखिक घनत्व μ पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Proportional to (linear density μ)²",
+          "hi": "(रैखिक घनत्व μ)² के समानुपाती"
+        },
+        {
+          "en": "Independent of linear density μ",
+          "hi": "रैखिक घनत्व μ से स्वतंत्र"
+        },
+        {
+          "en": "Directly proportional to linear density μ",
+          "hi": "रैखिक घनत्व μ के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to linear density μ",
+          "hi": "रैखिक घनत्व μ के व्युत्क्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of T_st (vertical axis) versus speed squared v² (horizontal axis) at constant linear density μ in Tension-Speed², what does the slope represent?",
+        "hi": "Tension-Speed² में नियत रैखिक घनत्व μ पर डोरी तनाव T_st (ऊर्ध्वाधर अक्ष) बनाम चाल वर्ग v² (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Inversely proportional to linear density μ",
+          "hi": "रैखिक घनत्व μ के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to T_st × speed squared v²",
+          "hi": "डोरी तनाव T_st × चाल वर्ग v² के बराबर"
+        },
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to linear density μ",
+          "hi": "रैखिक घनत्व μ के समानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q008",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Harmonic Power (Average Wave Power), how does P_w depend on (1/2)μv factor when ω²A² product is held constant?",
+        "hi": "Harmonic Power (Average Wave Power) में जब ω²A² गुणनफल नियत हो, तो औसत तरंग शक्ति P_w, (1/2)μv गुणक पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Directly proportional to (1/2)μv factor",
+          "hi": "(1/2)μv गुणक के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to (1/2)μv factor",
+          "hi": "(1/2)μv गुणक के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Proportional to ((1/2)μv factor)²",
+          "hi": "((1/2)μv गुणक)² के समानुपाती"
+        },
+        {
+          "en": "Independent of (1/2)μv factor",
+          "hi": "(1/2)μv गुणक से स्वतंत्र"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of P_w (vertical axis) versus ω²A² product (horizontal axis) at constant (1/2)μv factor in Average Wave Power, what does the slope represent?",
+        "hi": "Average Wave Power में नियत (1/2)μv गुणक पर औसत तरंग शक्ति P_w (ऊर्ध्वाधर अक्ष) बनाम ω²A² गुणनफल (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to (1/2)μv factor",
+          "hi": "(1/2)μv गुणक के समानुपाती"
+        },
+        {
+          "en": "Inversely proportional to (1/2)μv factor",
+          "hi": "(1/2)μv गुणक के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to P_w × ω²A² product",
+          "hi": "औसत तरंग शक्ति P_w × ω²A² गुणनफल के बराबर"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In harmonic wave speed v=fλ, frequency f is 500 Hz and wavelength λ is 0.68 m. Calculate wave speed v.",
+        "hi": "संनादी तरंग चाल v=fλ में आवृत्ति f = 500 Hz तथा तरंगदैर्ध्य λ = 0.68 m है। तरंग चाल v की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "340 m/s",
+          "hi": "340 m/s"
+        },
+        {
+          "en": "342 m/s",
+          "hi": "342 m/s"
+        },
+        {
+          "en": "170 m/s",
+          "hi": "170 m/s"
+        },
+        {
+          "en": "680 m/s",
+          "hi": "680 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During harmonic wave speed v=fλ, wave speed v equals 612 m/s at wavelength λ = 0.816 m. Find frequency f.",
+        "hi": "संनादी तरंग चाल v=fλ के दौरान तरंगदैर्ध्य λ = 0.816 m पर तरंग चाल v = 612 m/s है। आवृत्ति f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 Hz",
+          "hi": "1500 Hz"
+        },
+        {
+          "en": "750 Hz",
+          "hi": "750 Hz"
+        },
+        {
+          "en": "752 Hz",
+          "hi": "752 Hz"
+        },
+        {
+          "en": "375 Hz",
+          "hi": "375 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q012",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A harmonic wave speed v=fλ measurement yields wave speed v = 850 m/s when frequency f is 1000 Hz. Determine wavelength λ.",
+        "hi": "संनादी तरंग चाल v=fλ मापन में आवृत्ति f = 1000 Hz पर तरंग चाल v = 850 m/s मिलता है। तरंगदैर्ध्य λ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.42 m",
+          "hi": "0.42 m"
+        },
+        {
+          "en": "1.27 m",
+          "hi": "1.27 m"
+        },
+        {
+          "en": "0.85 m",
+          "hi": "0.85 m"
+        },
+        {
+          "en": "1.7 m",
+          "hi": "1.7 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q013",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In harmonic wave speed v=fλ, which physical principle governs wave speed v?",
+        "hi": "संनादी तरंग चाल v=fλ में तरंग चाल v को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Frequency is fixed by the source while wavelength adapts to medium",
+          "hi": "आवृत्ति स्रोत तय करता है जबकि तरंगदैर्ध्य माध्यम पर निर्भर है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q014",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For harmonic wave speed v=fλ at fixed wavelength λ, how does doubling frequency f affect wave speed v?",
+        "hi": "नियत तरंगदैर्ध्य λ पर संनादी तरंग चाल v=fλ में आवृत्ति f दुगुना करने पर तरंग चाल v पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In stretched string wave speed, string tension T is 160 N and inverse linear density 1/μ is 100 m/kg. Calculate squared wave speed v².",
+        "hi": "तनी डोरी तरंग चाल में डोरी तनाव T = 160 N तथा व्युत्क्रम रैखिक घनत्व = 100 m/kg है। वर्ग तरंग चाल v² की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32000 m²/s²",
+          "hi": "32000 m²/s²"
+        },
+        {
+          "en": "16000 m²/s²",
+          "hi": "16000 m²/s²"
+        },
+        {
+          "en": "16002 m²/s²",
+          "hi": "16002 m²/s²"
+        },
+        {
+          "en": "8000 m²/s²",
+          "hi": "8000 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During stretched string wave speed, squared wave speed v² equals 28800 m²/s² at inverse linear density 1/μ = 120 m/kg. Find string tension T.",
+        "hi": "तनी डोरी तरंग चाल के दौरान व्युत्क्रम रैखिक घनत्व = 120 m/kg पर वर्ग तरंग चाल v² = 28800 m²/s² है। डोरी तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "480 N",
+          "hi": "480 N"
+        },
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "242 N",
+          "hi": "242 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A stretched string wave speed measurement yields squared wave speed v² = 40000 m²/s² when string tension T is 320 N. Determine inverse linear density 1/μ.",
+        "hi": "तनी डोरी तरंग चाल मापन में डोरी तनाव T = 320 N पर वर्ग तरंग चाल v² = 40000 m²/s² मिलता है। व्युत्क्रम रैखिक घनत्व ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "127 m/kg",
+          "hi": "127 m/kg"
+        },
+        {
+          "en": "62 m/kg",
+          "hi": "62 m/kg"
+        },
+        {
+          "en": "250 m/kg",
+          "hi": "250 m/kg"
+        },
+        {
+          "en": "125 m/kg",
+          "hi": "125 m/kg"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q018",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In stretched string wave speed, which physical principle governs squared wave speed v²?",
+        "hi": "तनी डोरी तरंग चाल में वर्ग तरंग चाल v² को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Transverse wave speed depends on tension and mass per unit length",
+          "hi": "अनुप्रस्थ तरंग चाल तनाव व एकांक लंबाई द्रव्यमान पर निर्भर है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q019",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For stretched string wave speed at fixed inverse linear density 1/μ, how does doubling string tension T affect squared wave speed v²?",
+        "hi": "नियत व्युत्क्रम रैखिक घनत्व पर तनी डोरी तरंग चाल में डोरी तनाव T दुगुना करने पर वर्ग तरंग चाल v² पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In open organ pipe harmonics, harmonic order n is 3 and fundamental frequency f_1 is 220 Hz. Calculate harmonic frequency f_n.",
+        "hi": "खुला ऑर्गन पाइप संनादी में संनादी क्रम n = 3 तथा मूल आवृत्ति f_1 = 220 Hz है। संनादी आवृत्ति f_n की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "330 Hz",
+          "hi": "330 Hz"
+        },
+        {
+          "en": "1320 Hz",
+          "hi": "1320 Hz"
+        },
+        {
+          "en": "660 Hz",
+          "hi": "660 Hz"
+        },
+        {
+          "en": "662 Hz",
+          "hi": "662 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During open organ pipe harmonics, harmonic frequency f_n equals 1188 Hz at fundamental frequency f_1 = 264 Hz. Find harmonic order n.",
+        "hi": "खुला ऑर्गन पाइप संनादी के दौरान मूल आवृत्ति f_1 = 264 Hz पर संनादी आवृत्ति f_n = 1188 Hz है। संनादी क्रम n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "2.25",
+          "hi": "2.25"
+        },
+        {
+          "en": "6.75",
+          "hi": "6.75"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A open organ pipe harmonics measurement yields harmonic frequency f_n = 1650 Hz when harmonic order n is 6. Determine fundamental frequency f_1.",
+        "hi": "खुला ऑर्गन पाइप संनादी मापन में संनादी क्रम n = 6 पर संनादी आवृत्ति f_n = 1650 Hz मिलता है। मूल आवृत्ति f_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "275 Hz",
+          "hi": "275 Hz"
+        },
+        {
+          "en": "277 Hz",
+          "hi": "277 Hz"
+        },
+        {
+          "en": "137 Hz",
+          "hi": "137 Hz"
+        },
+        {
+          "en": "550 Hz",
+          "hi": "550 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q023",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In open organ pipe harmonics, which physical principle governs harmonic frequency f_n?",
+        "hi": "खुला ऑर्गन पाइप संनादी में संनादी आवृत्ति f_n को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Open pipes support both odd and even harmonics with antinodes at ends",
+          "hi": "खुले पाइप दोनों सिरों पर प्रस्पंद के साथ सभी संनादी देते हैं"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q024",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For open organ pipe harmonics at fixed fundamental frequency f_1, how does doubling harmonic order n affect harmonic frequency f_n?",
+        "hi": "नियत मूल आवृत्ति f_1 पर खुला ऑर्गन पाइप संनादी में संनादी क्रम n दुगुना करने पर संनादी आवृत्ति f_n पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In closed organ pipe odd harmonics, odd harmonic index is 5 and fundamental f_1 is 150 Hz. Calculate overtone frequency f_m.",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी में विषम संनादी क्रम = 5 तथा मूल आवृत्ति f_1 = 150 Hz है। अधिस्वरक आवृत्ति f_m की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "752 Hz",
+          "hi": "752 Hz"
+        },
+        {
+          "en": "375 Hz",
+          "hi": "375 Hz"
+        },
+        {
+          "en": "1500 Hz",
+          "hi": "1500 Hz"
+        },
+        {
+          "en": "750 Hz",
+          "hi": "750 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During closed organ pipe odd harmonics, overtone frequency f_m equals 1350 Hz at fundamental f_1 = 180 Hz. Find odd harmonic index.",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी के दौरान मूल आवृत्ति f_1 = 180 Hz पर अधिस्वरक आवृत्ति f_m = 1350 Hz है। विषम संनादी क्रम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3.75",
+          "hi": "3.75"
+        },
+        {
+          "en": "11.25",
+          "hi": "11.25"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A closed organ pipe odd harmonics measurement yields overtone frequency f_m = 1875 Hz when odd harmonic index is 10. Determine fundamental f_1.",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी मापन में विषम संनादी क्रम = 10 पर अधिस्वरक आवृत्ति f_m = 1875 Hz मिलता है। मूल आवृत्ति f_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "281.25 Hz",
+          "hi": "281.25 Hz"
+        },
+        {
+          "en": "187.5 Hz",
+          "hi": "187.5 Hz"
+        },
+        {
+          "en": "375 Hz",
+          "hi": "375 Hz"
+        },
+        {
+          "en": "93.75 Hz",
+          "hi": "93.75 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q028",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In closed organ pipe odd harmonics, which physical principle governs overtone frequency f_m?",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी में अधिस्वरक आवृत्ति f_m को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Closed end enforces displacement node, allowing only odd harmonics",
+          "hi": "बंद सिरे पर निस्पंद बनने से केवल विषम संनादी संभव हैं"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q029",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For closed organ pipe odd harmonics at fixed fundamental f_1, how does doubling odd harmonic index affect overtone frequency f_m?",
+        "hi": "नियत मूल आवृत्ति f_1 पर बंद ऑर्गन पाइप विषम संनादी में विषम संनादी क्रम दुगुना करने पर अधिस्वरक आवृत्ति f_m पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In acoustic beat counting, beat frequency |f₁-f₂| is 4 Hz and observation time t is 5 s. Calculate total beats heard N.",
+        "hi": "ध्वनिक विस्पंद गणना में विस्पंद आवृत्ति = 4 Hz तथा प्रेक्षण समय t = 5 s है। सुने गए कुल विस्पंद N की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During acoustic beat counting, total beats heard N equals 36 at observation time t = 6 s. Find beat frequency |f₁-f₂|.",
+        "hi": "ध्वनिक विस्पंद गणना के दौरान प्रेक्षण समय t = 6 s पर सुने गए कुल विस्पंद N = 36 है। विस्पंद आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "8 Hz",
+          "hi": "8 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q032",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A acoustic beat counting measurement yields total beats heard N = 50 when beat frequency |f₁-f₂| is 8 Hz. Determine observation time t.",
+        "hi": "ध्वनिक विस्पंद गणना मापन में विस्पंद आवृत्ति = 8 Hz पर सुने गए कुल विस्पंद N = 50 मिलता है। प्रेक्षण समय t ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.12 s",
+          "hi": "3.12 s"
+        },
+        {
+          "en": "9.38 s",
+          "hi": "9.38 s"
+        },
+        {
+          "en": "6.25 s",
+          "hi": "6.25 s"
+        },
+        {
+          "en": "12.5 s",
+          "hi": "12.5 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q033",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In acoustic beat counting, which physical principle governs total beats heard N?",
+        "hi": "ध्वनिक विस्पंद गणना में सुने गए कुल विस्पंद N को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Periodic constructive and destructive interference produces beats",
+          "hi": "आवर्ती संपोषी व विनाशी व्यतिकरण से विस्पंद उत्पन्न होते हैं"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q034",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For acoustic beat counting at fixed observation time t, how does doubling beat frequency |f₁-f₂| affect total beats heard N?",
+        "hi": "नियत प्रेक्षण समय t पर ध्वनिक विस्पंद गणना में विस्पंद आवृत्ति दुगुना करने पर सुने गए कुल विस्पंद N पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q035",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Doppler shift moving source, source frequency f is 600 Hz and Doppler factor v/(v-v_s) is 1.1. Calculate apparent frequency f'.",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन में स्रोत आवृत्ति f = 600 Hz तथा डॉप्लर गुणक = 1.1 है। आभासी आवृत्ति f' की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1320 Hz",
+          "hi": "1320 Hz"
+        },
+        {
+          "en": "660 Hz",
+          "hi": "660 Hz"
+        },
+        {
+          "en": "662 Hz",
+          "hi": "662 Hz"
+        },
+        {
+          "en": "330 Hz",
+          "hi": "330 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q036",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Doppler shift moving source, apparent frequency f' equals 1188 Hz at Doppler factor v/(v-v_s) = 1.32. Find source frequency f.",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन के दौरान डॉप्लर गुणक = 1.32 पर आभासी आवृत्ति f' = 1188 Hz है। स्रोत आवृत्ति f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "450 Hz",
+          "hi": "450 Hz"
+        },
+        {
+          "en": "1800 Hz",
+          "hi": "1800 Hz"
+        },
+        {
+          "en": "900 Hz",
+          "hi": "900 Hz"
+        },
+        {
+          "en": "902 Hz",
+          "hi": "902 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q037",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Doppler shift moving source measurement yields apparent frequency f' = 1650 Hz when source frequency f is 1200 Hz. Determine Doppler factor v/(v-v_s).",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन मापन में स्रोत आवृत्ति f = 1200 Hz पर आभासी आवृत्ति f' = 1650 Hz मिलता है। डॉप्लर गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.75",
+          "hi": "2.75"
+        },
+        {
+          "en": "0.69",
+          "hi": "0.69"
+        },
+        {
+          "en": "2.06",
+          "hi": "2.06"
+        },
+        {
+          "en": "1.38",
+          "hi": "1.38"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q038",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Doppler shift moving source, which physical principle governs apparent frequency f'?",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन में आभासी आवृत्ति f' को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Approaching source compresses wavefronts in front of it",
+          "hi": "पास आता स्रोत आगे के तरंगाग्रों को संपीडित करता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q039",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Doppler shift moving source at fixed Doppler factor v/(v-v_s), how does doubling source frequency f affect apparent frequency f'?",
+        "hi": "नियत डॉप्लर गुणक पर गतिशील स्रोत डॉप्लर विस्थापन में स्रोत आवृत्ति f दुगुना करने पर आभासी आवृत्ति f' पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In progressive wave phase shift, wave number k=2π/λ is 2 rad/m and path separation Δx is 1.5 m. Calculate phase difference Δφ.",
+        "hi": "प्रगामी तरंग कला विस्थापन में तरंग संख्या k = 2 rad/m तथा पथांतर Δx = 1.5 m है। कलांतर Δφ की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 rad",
+          "hi": "1 rad"
+        },
+        {
+          "en": "6 rad",
+          "hi": "6 rad"
+        },
+        {
+          "en": "3 rad",
+          "hi": "3 rad"
+        },
+        {
+          "en": "5 rad",
+          "hi": "5 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q041",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During progressive wave phase shift, phase difference Δφ equals 5.4 rad at path separation Δx = 1.8 m. Find wave number k=2π/λ.",
+        "hi": "प्रगामी तरंग कला विस्थापन के दौरान पथांतर Δx = 1.8 m पर कलांतर Δφ = 5.4 rad है। तरंग संख्या k ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/m",
+          "hi": "5 rad/m"
+        },
+        {
+          "en": "1 rad/m",
+          "hi": "1 rad/m"
+        },
+        {
+          "en": "6 rad/m",
+          "hi": "6 rad/m"
+        },
+        {
+          "en": "3 rad/m",
+          "hi": "3 rad/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A progressive wave phase shift measurement yields phase difference Δφ = 7.5 rad when wave number k=2π/λ is 4 rad/m. Determine path separation Δx.",
+        "hi": "प्रगामी तरंग कला विस्थापन मापन में तरंग संख्या k = 4 rad/m पर कलांतर Δφ = 7.5 rad मिलता है। पथांतर Δx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.88 m",
+          "hi": "1.88 m"
+        },
+        {
+          "en": "3.75 m",
+          "hi": "3.75 m"
+        },
+        {
+          "en": "0.94 m",
+          "hi": "0.94 m"
+        },
+        {
+          "en": "2.81 m",
+          "hi": "2.81 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q043",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In progressive wave phase shift, which physical principle governs phase difference Δφ?",
+        "hi": "प्रगामी तरंग कला विस्थापन में कलांतर Δφ को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Points separated by one full wavelength differ in phase by 2π",
+          "hi": "एक तरंगदैर्ध्य दूरी पर कलांतर 2π होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q044",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For progressive wave phase shift at fixed path separation Δx, how does doubling wave number k=2π/λ affect phase difference Δφ?",
+        "hi": "नियत पथांतर Δx पर प्रगामी तरंग कला विस्थापन में तरंग संख्या k दुगुना करने पर कलांतर Δφ पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q045",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In waves, which physical quantity remains invariant under ideal steady-state scaling?",
+        "hi": "waves में आदर्श स्थायी अवस्था में कौन-सी भौतिक राशि अपरिवर्तित रहती है?"
+      },
+      "options": [
+        {
+          "en": "Specimen length",
+          "hi": "नमूने की लंबाई"
+        },
+        {
+          "en": "Intensive material/constitutive constants",
+          "hi": "गहन पदार्थ/संघटक नियतांक"
+        },
+        {
+          "en": "Total system volume",
+          "hi": "कुल निकाय आयतन"
+        },
+        {
+          "en": "Absolute boundary force",
+          "hi": "परम सीमा बल"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which experimental law directly relates flux/response to the driving gradient in waves?",
+        "hi": "waves में फ्लक्स/अनुक्रिया को चालक प्रवणता से कौन-सा प्रायोगिक नियम जोड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Photoelectric threshold law",
+          "hi": "प्रकाश-विद्युत देहली नियम"
+        },
+        {
+          "en": "Radioactive half-life law",
+          "hi": "रेडियोधर्मी अर्ध-आयु नियम"
+        },
+        {
+          "en": "Linear constitutive transport law",
+          "hi": "रैखिक संघटक परिवहन नियम"
+        },
+        {
+          "en": "Nuclear binding law",
+          "hi": "नाभिकीय बंधन नियम"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q047",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the v when frequency f is 10 Hz and wavelength λ is 2 m (Wave Speed: Frequency-Wavelength).",
+        "hi": "Wave Speed (Frequency-Wavelength) में जब आवृत्ति f 10 Hz और तरंगदैर्घ्य λ 2 m हो, तो तरंग चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits v of 45 m/s for wavelength λ = 3 m. Calculate the corresponding frequency f.",
+        "hi": "एक निकाय में तरंगदैर्घ्य λ = 3 m के लिए तरंग चाल v 45 m/s है। संगत आवृत्ति f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Hz",
+          "hi": "15 Hz"
+        },
+        {
+          "en": "30 Hz",
+          "hi": "30 Hz"
+        },
+        {
+          "en": "7 Hz",
+          "hi": "7 Hz"
+        },
+        {
+          "en": "25 Hz",
+          "hi": "25 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed v equals 80 m/s while frequency f is maintained at 20 Hz, what must be the wavelength λ?",
+        "hi": "यदि आवृत्ति f को 20 Hz पर बनाए रखते हुए प्रेक्षित तरंग चाल v 80 m/s है, तो तरंगदैर्घ्य λ क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q050",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Frequency-Wavelength, if frequency f is doubled and wavelength λ is tripled simultaneously, by what factor does v change?",
+        "hi": "Frequency-Wavelength में यदि आवृत्ति f को दोगुना और तरंगदैर्घ्य λ को तिगुना कर दिया जाए, तो तरंग चाल v किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q051",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the ω when wave speed v is 11 m/s and wave number k is 3 m⁻¹ (Angular Wave: Wave Number k).",
+        "hi": "Angular Wave (Wave Number k) में जब तरंग चाल v 11 m/s और तरंग संख्या k 3 m⁻¹ हो, तो कोणीय आवृत्ति ω ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 rad/s",
+          "hi": "66 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "43 rad/s",
+          "hi": "43 rad/s"
+        },
+        {
+          "en": "33 rad/s",
+          "hi": "33 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits ω of 64 rad/s for wave number k = 4 m⁻¹. Calculate the corresponding wave speed v.",
+        "hi": "एक निकाय में तरंग संख्या k = 4 m⁻¹ के लिए कोणीय आवृत्ति ω 64 rad/s है। संगत तरंग चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "32 m/s",
+          "hi": "32 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "26 m/s",
+          "hi": "26 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q053",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed ω equals 105 rad/s while wave speed v is maintained at 21 m/s, what must be the wave number k?",
+        "hi": "यदि तरंग चाल v को 21 m/s पर बनाए रखते हुए प्रेक्षित कोणीय आवृत्ति ω 105 rad/s है, तो तरंग संख्या k क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 m⁻¹",
+          "hi": "9 m⁻¹"
+        },
+        {
+          "en": "5 m⁻¹",
+          "hi": "5 m⁻¹"
+        },
+        {
+          "en": "10 m⁻¹",
+          "hi": "10 m⁻¹"
+        },
+        {
+          "en": "2 m⁻¹",
+          "hi": "2 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q054",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Wave Number k, if wave speed v is doubled and wave number k is tripled simultaneously, by what factor does ω change?",
+        "hi": "Wave Number k में यदि तरंग चाल v को दोगुना और तरंग संख्या k को तिगुना कर दिया जाए, तो कोणीय आवृत्ति ω किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q055",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the T_st when linear density μ is 12 kg/m and speed squared v² is 4 m²/s² (String Wave: Tension-Speed²).",
+        "hi": "String Wave (Tension-Speed²) में जब रैखिक घनत्व μ 12 kg/m और चाल वर्ग v² 4 m²/s² हो, तो डोरी तनाव T_st ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 N",
+          "hi": "96 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q056",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits T_st of 85 N for speed squared v² = 5 m²/s². Calculate the corresponding linear density μ.",
+        "hi": "एक निकाय में चाल वर्ग v² = 5 m²/s² के लिए डोरी तनाव T_st 85 N है। संगत रैखिक घनत्व μ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 kg/m",
+          "hi": "17 kg/m"
+        },
+        {
+          "en": "34 kg/m",
+          "hi": "34 kg/m"
+        },
+        {
+          "en": "8 kg/m",
+          "hi": "8 kg/m"
+        },
+        {
+          "en": "27 kg/m",
+          "hi": "27 kg/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed T_st equals 132 N while linear density μ is maintained at 22 kg/m, what must be the speed squared v²?",
+        "hi": "यदि रैखिक घनत्व μ को 22 kg/m पर बनाए रखते हुए प्रेक्षित डोरी तनाव T_st 132 N है, तो चाल वर्ग v² क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "12 m²/s²",
+          "hi": "12 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q058",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Tension-Speed², if linear density μ is doubled and speed squared v² is tripled simultaneously, by what factor does T_st change?",
+        "hi": "Tension-Speed² में यदि रैखिक घनत्व μ को दोगुना और चाल वर्ग v² को तिगुना कर दिया जाए, तो डोरी तनाव T_st किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q059",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the P_w when (1/2)μv factor is 13 kg/s and ω²A² product is 5 m²/s² (Harmonic Power: Average Wave Power).",
+        "hi": "Harmonic Power (Average Wave Power) में जब (1/2)μv गुणक 13 kg/s और ω²A² गुणनफल 5 m²/s² हो, तो औसत तरंग शक्ति P_w ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 W",
+          "hi": "130 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "75 W",
+          "hi": "75 W"
+        },
+        {
+          "en": "65 W",
+          "hi": "65 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q060",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits P_w of 54 W for ω²A² product = 3 m²/s². Calculate the corresponding (1/2)μv factor.",
+        "hi": "एक निकाय में ω²A² गुणनफल = 3 m²/s² के लिए औसत तरंग शक्ति P_w 54 W है। संगत (1/2)μv गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 kg/s",
+          "hi": "18 kg/s"
+        },
+        {
+          "en": "36 kg/s",
+          "hi": "36 kg/s"
+        },
+        {
+          "en": "9 kg/s",
+          "hi": "9 kg/s"
+        },
+        {
+          "en": "28 kg/s",
+          "hi": "28 kg/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed P_w equals 92 W while (1/2)μv factor is maintained at 23 kg/s, what must be the ω²A² product?",
+        "hi": "यदि (1/2)μv गुणक को 23 kg/s पर बनाए रखते हुए प्रेक्षित औसत तरंग शक्ति P_w 92 W है, तो ω²A² गुणनफल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "11 m²/s²",
+          "hi": "11 m²/s²"
+        },
+        {
+          "en": "4 m²/s²",
+          "hi": "4 m²/s²"
+        },
+        {
+          "en": "8 m²/s²",
+          "hi": "8 m²/s²"
+        },
+        {
+          "en": "2 m²/s²",
+          "hi": "2 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q062",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the Δφ when wave number k is 14 rad/m and path difference Δx is 2 m (Phase-Path: Phase Difference).",
+        "hi": "Phase-Path (Phase Difference) में जब तरंग संख्या k 14 rad/m और पथांतर Δx 2 m हो, तो कलांतर Δφ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 rad",
+          "hi": "14 rad"
+        },
+        {
+          "en": "38 rad",
+          "hi": "38 rad"
+        },
+        {
+          "en": "28 rad",
+          "hi": "28 rad"
+        },
+        {
+          "en": "56 rad",
+          "hi": "56 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In standing wave internodal span, loop count n is 4 and half wavelength λ/2 is 0.35 m. Calculate string length L.",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी में लूप संख्या n = 4 तथा अर्ध तरंगदैर्ध्य λ/2 = 0.35 m है। डोरी लंबाई L की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.8 m",
+          "hi": "2.8 m"
+        },
+        {
+          "en": "0.7 m",
+          "hi": "0.7 m"
+        },
+        {
+          "en": "2.1 m",
+          "hi": "2.1 m"
+        },
+        {
+          "en": "1.4 m",
+          "hi": "1.4 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits f_n of 100 Hz for fundamental f_1 = 5 Hz. Calculate the corresponding harmonic order n.",
+        "hi": "एक निकाय में मूल आवृत्ति f_1 = 5 Hz के लिए संन्नादी आवृत्ति f_n 100 Hz है। संगत संन्नादी क्रम n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed f_n equals 150 Hz while harmonic order n is maintained at 25, what must be the fundamental f_1?",
+        "hi": "यदि संन्नादी क्रम n को 25 पर बनाए रखते हुए प्रेक्षित संन्नादी आवृत्ति f_n 150 Hz है, तो मूल आवृत्ति f_1 क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During standing wave internodal span, string length L equals 2.52 m at half wavelength λ/2 = 0.42 m. Find loop count n.",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी के दौरान अर्ध तरंगदैर्ध्य λ/2 = 0.42 m पर डोरी लंबाई L = 2.52 m है। लूप संख्या n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A standing wave internodal span measurement yields string length L = 3.5 m when loop count n is 8. Determine half wavelength λ/2.",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी मापन में लूप संख्या n = 8 पर डोरी लंबाई L = 3.5 m मिलता है। अर्ध तरंगदैर्ध्य λ/2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.66 m",
+          "hi": "0.66 m"
+        },
+        {
+          "en": "0.44 m",
+          "hi": "0.44 m"
+        },
+        {
+          "en": "0.88 m",
+          "hi": "0.88 m"
+        },
+        {
+          "en": "0.22 m",
+          "hi": "0.22 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q068",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Odd Harmonic, if odd integer (2m−1) is doubled and fundamental f_1 is tripled simultaneously, by what factor does f_m change?",
+        "hi": "Odd Harmonic में यदि विषम पूर्णांक (2m−1) को दोगुना और मूल आवृत्ति f_1 को तिगुना कर दिया जाए, तो विषम संन्नादी f_m किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q069",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In standing wave internodal span, which physical principle governs string length L?",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी में डोरी लंबाई L को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Adjacent nodes or adjacent antinodes are separated by λ/2",
+          "hi": "दो आसन्न निस्पंदों के बीच दूरी λ/2 होती है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q070",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For standing wave internodal span at fixed half wavelength λ/2, how does doubling loop count n affect string length L?",
+        "hi": "नियत अर्ध तरंगदैर्ध्य λ/2 पर अप्रगामी तरंग निस्पंद दूरी में लूप संख्या n दुगुना करने पर डोरी लंबाई L पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In sound wave energy intensity, acoustic power P_avg is 20 W and inverse area 1/A is 0.25 m⁻². Calculate sound intensity I.",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता में ध्वनि शक्ति P_avg = 20 W तथा व्युत्क्रम क्षेत्रफल 1/A = 0.25 m⁻² है। ध्वनि तीव्रता I की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 W/m²",
+          "hi": "5 W/m²"
+        },
+        {
+          "en": "7 W/m²",
+          "hi": "7 W/m²"
+        },
+        {
+          "en": "2 W/m²",
+          "hi": "2 W/m²"
+        },
+        {
+          "en": "10 W/m²",
+          "hi": "10 W/m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During sound wave energy intensity, sound intensity I equals 9 W/m² at inverse area 1/A = 0.3 m⁻². Find acoustic power P_avg.",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता के दौरान व्युत्क्रम क्षेत्रफल 1/A = 0.3 m⁻² पर ध्वनि तीव्रता I = 9 W/m² है। ध्वनि शक्ति P_avg ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 W",
+          "hi": "60 W"
+        },
+        {
+          "en": "30 W",
+          "hi": "30 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "15 W",
+          "hi": "15 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q073",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Power per Area, if source power P is doubled and inverse 4πr² is tripled simultaneously, by what factor does I_s change?",
+        "hi": "Power per Area में यदि स्रोत शक्ति P को दोगुना और व्युत्क्रम 4πr² को तिगुना कर दिया जाए, तो ध्वनि तीव्रता I_s किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A sound wave energy intensity measurement yields sound intensity I = 12.5 W/m² when acoustic power P_avg is 40 W. Determine inverse area 1/A.",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता मापन में ध्वनि शक्ति P_avg = 40 W पर ध्वनि तीव्रता I = 12.5 W/m² मिलता है। व्युत्क्रम क्षेत्रफल 1/A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.16 m⁻²",
+          "hi": "0.16 m⁻²"
+        },
+        {
+          "en": "0.47 m⁻²",
+          "hi": "0.47 m⁻²"
+        },
+        {
+          "en": "0.31 m⁻²",
+          "hi": "0.31 m⁻²"
+        },
+        {
+          "en": "0.62 m⁻²",
+          "hi": "0.62 m⁻²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q075",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In sound wave energy intensity, which physical principle governs sound intensity I?",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता में ध्वनि तीव्रता I को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Spherical wave intensity decays inversely as square of distance r²",
+          "hi": "गोलाकार तरंग तीव्रता दूरी के वर्ग r² के व्युत्क्रमानुपाती घटती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two tuning forks A and B produce 4 beats/s when sounded together. Fork A has frequency 256 Hz. When a small amount of wax is placed on fork B, the beat frequency decreases to 2 beats/s. Find the original frequency of fork B.",
+        "hi": "दो स्वरित्र द्विभुज A और B एक साथ बजाने पर 4 विस्पंद/सेकंड उत्पन्न करते हैं। A की आवृत्ति 256 Hz है। जब B पर थोड़ा मोम लगाया जाता है, तो विस्पंद आवृत्ति घटकर 2 विस्पंद/सेकंड हो जाती है। B की मूल आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "254 Hz",
+          "hi": "254 Hz"
+        },
+        {
+          "en": "260 Hz",
+          "hi": "260 Hz"
+        },
+        {
+          "en": "252 Hz",
+          "hi": "252 Hz"
+        },
+        {
+          "en": "258 Hz",
+          "hi": "258 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A car moving at 20 m/s directly toward a stationary vertical wall sounds a horn of frequency 320 Hz (speed of sound c = 340 m/s). Find the frequency of the reflected sound heard by the driver.",
+        "hi": "एक स्थिर ऊर्ध्वाधर दीवार की ओर सीधे 20 m/s से चलती कार 320 Hz आवृत्ति का हॉर्न बजाती है (ध्वनि चाल c = 340 m/s)। चालक द्वारा सुनी गई परावर्तित ध्वनि की आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "340 Hz",
+          "hi": "340 Hz"
+        },
+        {
+          "en": "2560/9 Hz",
+          "hi": "2560/9 Hz"
+        },
+        {
+          "en": "360 Hz",
+          "hi": "360 Hz"
+        },
+        {
+          "en": "380 Hz",
+          "hi": "380 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q078",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For sound wave energy intensity at fixed inverse area 1/A, how does doubling acoustic power P_avg affect sound intensity I?",
+        "hi": "नियत व्युत्क्रम क्षेत्रफल 1/A पर ध्वनि तरंग ऊर्जा तीव्रता में ध्वनि शक्ति P_avg दुगुना करने पर ध्वनि तीव्रता I पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In string transverse particle speed, angular frequency ω is 200 rad/s and wave amplitude A is 0.005 m. Calculate peak particle speed.",
+        "hi": "डोरी अनुप्रस्थ कण चाल में कोणीय आवृत्ति ω = 200 rad/s तथा तरंग आयाम A = 0.005 m है। शिखर कण चाल की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q080",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During string transverse particle speed, peak particle speed equals 1.8 m/s at wave amplitude A = 0.006 m. Find angular frequency ω.",
+        "hi": "डोरी अनुप्रस्थ कण चाल के दौरान तरंग आयाम A = 0.006 m पर शिखर कण चाल = 1.8 m/s है। कोणीय आवृत्ति ω ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 rad/s",
+          "hi": "150 rad/s"
+        },
+        {
+          "en": "600 rad/s",
+          "hi": "600 rad/s"
+        },
+        {
+          "en": "300 rad/s",
+          "hi": "300 rad/s"
+        },
+        {
+          "en": "302 rad/s",
+          "hi": "302 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q081",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In string transverse particle speed, which physical principle governs peak particle speed?",
+        "hi": "डोरी अनुप्रस्थ कण चाल में शिखर कण चाल को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Maximum transverse particle speed occurs at mean displacement y = 0",
+          "hi": "कण की अधिकतम अनुप्रस्थ चाल माध्य स्थिति y = 0 पर होती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q082",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For string transverse particle speed at fixed wave amplitude A, how does doubling angular frequency ω affect peak particle speed?",
+        "hi": "नियत तरंग आयाम A पर डोरी अनुप्रस्थ कण चाल में कोणीय आवृत्ति ω दुगुना करने पर शिखर कण चाल पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During solid rod longitudinal speed, squared sound speed v_L² equals 4.5e+07 m²/s² at inverse density 1/ρ = 0 m³/kg. Find Young's modulus Y.",
+        "hi": "ठोस छड़ अनुदैर्ध्य तरंग चाल के दौरान व्युत्क्रम घनत्व 1/ρ = 0 m³/kg पर वर्ग ध्वनि चाल v_L² = 4.5e+07 m²/s² है। यंग गुणांक Y ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 GPa",
+          "hi": "600 GPa"
+        },
+        {
+          "en": "300 GPa",
+          "hi": "300 GPa"
+        },
+        {
+          "en": "302 GPa",
+          "hi": "302 GPa"
+        },
+        {
+          "en": "150 GPa",
+          "hi": "150 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A longitudinal wave travels in a solid rod of Young's modulus Y = 2.0 × 10¹¹ Pa at speed v = 5000 m/s. Calculate the rod's density ρ.",
+        "hi": "Y = 2.0 × 10¹¹ Pa यंग गुणांक वाली ठोस छड़ में अनुदैर्ध्य तरंग v = 5000 m/s चाल से चलती है। छड़ का घनत्व ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8000 kg/m³",
+          "hi": "8000 kg/m³"
+        },
+        {
+          "en": "4000 kg/m³",
+          "hi": "4000 kg/m³"
+        },
+        {
+          "en": "10000 kg/m³",
+          "hi": "10000 kg/m³"
+        },
+        {
+          "en": "6000 kg/m³",
+          "hi": "6000 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q085",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In solid rod longitudinal speed, which physical principle governs squared sound speed v_L²?",
+        "hi": "ठोस छड़ अनुदैर्ध्य तरंग चाल में वर्ग ध्वनि चाल v_L² को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Longitudinal waves travel much faster in solids than in gases",
+          "hi": "ठोसों में अनुदैर्ध्य तरंगें गैसों से बहुत तेज चलती हैं"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q086",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For solid rod longitudinal speed at fixed inverse density 1/ρ, how does doubling Young's modulus Y affect squared sound speed v_L²?",
+        "hi": "नियत व्युत्क्रम घनत्व 1/ρ पर ठोस छड़ अनुदैर्ध्य तरंग चाल में यंग गुणांक Y दुगुना करने पर वर्ग ध्वनि चाल v_L² पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In end correction resonance tube, Rayleigh factor 0.6 is 0.6 and pipe inner radius r is 25 mm. Calculate end correction e.",
+        "hi": "अनुनाद नली अंत्य संशोधन में रेले गुणक 0.6 = 0.6 तथा नली आंतरिक त्रिज्या r = 25 mm है। अंत्य संशोधन e की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 mm",
+          "hi": "30 mm"
+        },
+        {
+          "en": "15 mm",
+          "hi": "15 mm"
+        },
+        {
+          "en": "17 mm",
+          "hi": "17 mm"
+        },
+        {
+          "en": "7 mm",
+          "hi": "7 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During end correction resonance tube, end correction e equals 27 mm at pipe inner radius r = 30 mm. Find Rayleigh factor 0.6.",
+        "hi": "अनुनाद नली अंत्य संशोधन के दौरान नली आंतरिक त्रिज्या r = 30 mm पर अंत्य संशोधन e = 27 mm है। रेले गुणक 0.6 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.45",
+          "hi": "0.45"
+        },
+        {
+          "en": "1.35",
+          "hi": "1.35"
+        },
+        {
+          "en": "0.9",
+          "hi": "0.9"
+        },
+        {
+          "en": "1.8",
+          "hi": "1.8"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q089",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A end correction resonance tube measurement yields end correction e = 37.5 mm when Rayleigh factor 0.6 is 1.2. Determine pipe inner radius r.",
+        "hi": "अनुनाद नली अंत्य संशोधन मापन में रेले गुणक 0.6 = 1.2 पर अंत्य संशोधन e = 37.5 mm मिलता है। नली आंतरिक त्रिज्या r ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62.5 mm",
+          "hi": "62.5 mm"
+        },
+        {
+          "en": "15.62 mm",
+          "hi": "15.62 mm"
+        },
+        {
+          "en": "46.88 mm",
+          "hi": "46.88 mm"
+        },
+        {
+          "en": "31.25 mm",
+          "hi": "31.25 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q090",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In end correction resonance tube, which physical principle governs end correction e?",
+        "hi": "अनुनाद नली अंत्य संशोधन में अंत्य संशोधन e को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pressure antinode forms slightly outside the open end of the pipe",
+          "hi": "दाब प्रस्पंद नली के खुले सिरे से थोड़ा बाहर बनता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q091",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For end correction resonance tube at fixed pipe inner radius r, how does doubling Rayleigh factor 0.6 affect end correction e?",
+        "hi": "नियत नली आंतरिक त्रिज्या r पर अनुनाद नली अंत्य संशोधन में रेले गुणक 0.6 दुगुना करने पर अंत्य संशोधन e पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In sonometer tension tuning, inverse 2L is 1 m⁻¹ and wave speed √(T/μ) is 180 m/s. Calculate fundamental f_1.",
+        "hi": "सोनोमीटर तनाव समस्वरन में व्युत्क्रम 2L = 1 m⁻¹ तथा तरंग चाल √(T/μ) = 180 m/s है। मूल आवृत्ति f_1 की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 Hz",
+          "hi": "45 Hz"
+        },
+        {
+          "en": "180 Hz",
+          "hi": "180 Hz"
+        },
+        {
+          "en": "90 Hz",
+          "hi": "90 Hz"
+        },
+        {
+          "en": "92 Hz",
+          "hi": "92 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During sonometer tension tuning, fundamental f_1 equals 162 Hz at wave speed √(T/μ) = 216 m/s. Find inverse 2L.",
+        "hi": "सोनोमीटर तनाव समस्वरन के दौरान तरंग चाल √(T/μ) = 216 m/s पर मूल आवृत्ति f_1 = 162 Hz है। व्युत्क्रम 2L ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m⁻¹",
+          "hi": "3 m⁻¹"
+        },
+        {
+          "en": "0.75 m⁻¹",
+          "hi": "0.75 m⁻¹"
+        },
+        {
+          "en": "2.25 m⁻¹",
+          "hi": "2.25 m⁻¹"
+        },
+        {
+          "en": "1.5 m⁻¹",
+          "hi": "1.5 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A sonometer tension tuning measurement yields fundamental f_1 = 225 Hz when inverse 2L is 2 m⁻¹. Determine wave speed √(T/μ).",
+        "hi": "सोनोमीटर तनाव समस्वरन मापन में व्युत्क्रम 2L = 2 m⁻¹ पर मूल आवृत्ति f_1 = 225 Hz मिलता है। तरंग चाल √(T/μ) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225 m/s",
+          "hi": "225 m/s"
+        },
+        {
+          "en": "227 m/s",
+          "hi": "227 m/s"
+        },
+        {
+          "en": "112 m/s",
+          "hi": "112 m/s"
+        },
+        {
+          "en": "450 m/s",
+          "hi": "450 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q095",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In sonometer tension tuning, which physical principle governs fundamental f_1?",
+        "hi": "सोनोमीटर तनाव समस्वरन में मूल आवृत्ति f_1 को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Bridges divide sonometer wire into resonant segments with nodes at ends",
+          "hi": "सेतु तार को सिरों पर निस्पंद वाले अनुनादी खंडों में बाँटते हैं"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q096",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For sonometer tension tuning at fixed wave speed √(T/μ), how does doubling inverse 2L affect fundamental f_1?",
+        "hi": "नियत तरंग चाल √(T/μ) पर सोनोमीटर तनाव समस्वरन में व्युत्क्रम 2L दुगुना करने पर मूल आवृत्ति f_1 पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q097",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In wave energy density in string, half linear density ½μ is 0.01 kg/m and ω²A² factor is 400 m²/s². Calculate average energy density u_avg.",
+        "hi": "डोरी तरंग ऊर्जा घनत्व में अर्ध रैखिक घनत्व = 0.01 kg/m तथा ω²A² गुणक = 400 m²/s² है। औसत ऊर्जा घनत्व की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 J/m",
+          "hi": "6 J/m"
+        },
+        {
+          "en": "2 J/m",
+          "hi": "2 J/m"
+        },
+        {
+          "en": "8 J/m",
+          "hi": "8 J/m"
+        },
+        {
+          "en": "4 J/m",
+          "hi": "4 J/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q098",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During wave energy density in string, average energy density u_avg equals 7.2 J/m at ω²A² factor = 480 m²/s². Find half linear density ½μ.",
+        "hi": "डोरी तरंग ऊर्जा घनत्व के दौरान ω²A² गुणक = 480 m²/s² पर औसत ऊर्जा घनत्व = 7.2 J/m है। अर्ध रैखिक घनत्व ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.01 kg/m",
+          "hi": "0.01 kg/m"
+        },
+        {
+          "en": "0.03 kg/m",
+          "hi": "0.03 kg/m"
+        },
+        {
+          "en": "0.02 kg/m",
+          "hi": "0.02 kg/m"
+        },
+        {
+          "en": "1.26 kg/m",
+          "hi": "1.26 kg/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A wave energy density in string measurement yields average energy density u_avg = 10 J/m when half linear density ½μ is 0.02 kg/m. Determine ω²A² factor.",
+        "hi": "डोरी तरंग ऊर्जा घनत्व मापन में अर्ध रैखिक घनत्व = 0.02 kg/m पर औसत ऊर्जा घनत्व = 10 J/m मिलता है। ω²A² गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 m²/s²",
+          "hi": "1000 m²/s²"
+        },
+        {
+          "en": "500 m²/s²",
+          "hi": "500 m²/s²"
+        },
+        {
+          "en": "502 m²/s²",
+          "hi": "502 m²/s²"
+        },
+        {
+          "en": "250 m²/s²",
+          "hi": "250 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q100",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In wave energy density in string, which physical principle governs average energy density u_avg?",
+        "hi": "डोरी तरंग ऊर्जा घनत्व में औसत ऊर्जा घनत्व को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "In a travelling wave, average kinetic equals average potential energy",
+          "hi": "प्रगामी तरंग में औसत गतिज व स्थितिज ऊर्जा बराबर होती है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q101",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For wave energy density in string at fixed ω²A² factor, how does doubling half linear density ½μ affect average energy density u_avg?",
+        "hi": "नियत ω²A² गुणक पर डोरी तरंग ऊर्जा घनत्व में अर्ध रैखिक घनत्व दुगुना करने पर औसत ऊर्जा घनत्व पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q102",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In pipe thermal frequency drift, half factor 0.5 is 0.5 and fractional Kelvin ΔT/T is 0.04. Calculate fractional frequency Δf/f.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन में अर्ध गुणक 0.5 = 0.5 तथा भिन्नात्मक ताप ΔT/T = 0.04 है। भिन्नात्मक आवृत्ति Δf/f की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.02",
+          "hi": "0.02"
+        },
+        {
+          "en": "0.04",
+          "hi": "0.04"
+        },
+        {
+          "en": "0.01",
+          "hi": "0.01"
+        },
+        {
+          "en": "0.03",
+          "hi": "0.03"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During pipe thermal frequency drift, fractional frequency Δf/f equals 0.036 at fractional Kelvin ΔT/T = 0.048. Find half factor 0.5.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन के दौरान भिन्नात्मक ताप ΔT/T = 0.048 पर भिन्नात्मक आवृत्ति Δf/f = 0.036 है। अर्ध गुणक 0.5 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.12",
+          "hi": "1.12"
+        },
+        {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        {
+          "en": "0.38",
+          "hi": "0.38"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A pipe thermal frequency drift measurement yields fractional frequency Δf/f = 0.05 when half factor 0.5 is 1. Determine fractional Kelvin ΔT/T.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन मापन में अर्ध गुणक 0.5 = 1 पर भिन्नात्मक आवृत्ति Δf/f = 0.05 मिलता है। भिन्नात्मक ताप ΔT/T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.03",
+          "hi": "0.03"
+        },
+        {
+          "en": "0.08",
+          "hi": "0.08"
+        },
+        {
+          "en": "0.05",
+          "hi": "0.05"
+        },
+        {
+          "en": "0.1",
+          "hi": "0.1"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q105",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In pipe thermal frequency drift, which physical principle governs fractional frequency Δf/f?",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन में भिन्नात्मक आवृत्ति Δf/f को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Heating air raises sound speed √T and raises organ pipe pitch",
+          "hi": "वायु गर्म होने पर ध्वनि चाल √T बढ़ने से पाइप आवृत्ति बढ़ती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q106",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For pipe thermal frequency drift at fixed fractional Kelvin ΔT/T, how does doubling half factor 0.5 affect fractional frequency Δf/f?",
+        "hi": "नियत भिन्नात्मक ताप ΔT/T पर पाइप ऊष्मीय आवृत्ति विचलन में अर्ध गुणक 0.5 दुगुना करने पर भिन्नात्मक आवृत्ति Δf/f पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q107",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Kundt's tube dust heap spacing, factor 2 is 2 and adjacent heap spacing d_heap is 0.17 m. Calculate sound wavelength λ_air.",
+        "hi": "कुंड्ट नली धूल ढेर दूरी में गुणक 2 = 2 तथा आसन्न ढेर दूरी = 0.17 m है। ध्वनि तरंगदैर्ध्य λ_air की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.51 m",
+          "hi": "0.51 m"
+        },
+        {
+          "en": "0.34 m",
+          "hi": "0.34 m"
+        },
+        {
+          "en": "0.68 m",
+          "hi": "0.68 m"
+        },
+        {
+          "en": "0.17 m",
+          "hi": "0.17 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q108",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Kundt's tube dust heap spacing, sound wavelength λ_air equals 0.612 m at adjacent heap spacing d_heap = 0.204 m. Find factor 2.",
+        "hi": "कुंड्ट नली धूल ढेर दूरी के दौरान आसन्न ढेर दूरी = 0.204 m पर ध्वनि तरंगदैर्ध्य λ_air = 0.612 m है। गुणक 2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Kundt's tube dust heap spacing measurement yields sound wavelength λ_air = 0.85 m when factor 2 is 4. Determine adjacent heap spacing d_heap.",
+        "hi": "कुंड्ट नली धूल ढेर दूरी मापन में गुणक 2 = 4 पर ध्वनि तरंगदैर्ध्य λ_air = 0.85 m मिलता है। आसन्न ढेर दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.43 m",
+          "hi": "0.43 m"
+        },
+        {
+          "en": "0.11 m",
+          "hi": "0.11 m"
+        },
+        {
+          "en": "0.32 m",
+          "hi": "0.32 m"
+        },
+        {
+          "en": "0.21 m",
+          "hi": "0.21 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q110",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Kundt's tube dust heap spacing, which physical principle governs sound wavelength λ_air?",
+        "hi": "कुंड्ट नली धूल ढेर दूरी में ध्वनि तरंगदैर्ध्य λ_air को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Lycopodium powder collects at displacement nodes spaced λ/2 apart",
+          "hi": "धूल कण λ/2 दूरी पर स्थित विस्थापन निस्पंदों पर एकत्रित होते हैं"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q111",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Kundt's tube dust heap spacing at fixed adjacent heap spacing d_heap, how does doubling factor 2 affect sound wavelength λ_air?",
+        "hi": "नियत आसन्न ढेर दूरी पर कुंड्ट नली धूल ढेर दूरी में गुणक 2 दुगुना करने पर ध्वनि तरंगदैर्ध्य λ_air पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q112",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Mach cone shock wave angle, sound speed v_sound is 340 m/s and inverse jet speed 1/v_jet is 0.00147 s/m. Calculate Mach sine sin α.",
+        "hi": "मैक शंकु प्रघाती तरंग कोण में ध्वनि चाल = 340 m/s तथा व्युत्क्रम जेट चाल = 0.00147 s/m है। मैक ज्या sin α की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q113",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Mach cone shock wave angle, Mach sine sin α equals 0.9 at inverse jet speed 1/v_jet = 0.002 s/m. Find sound speed v_sound.",
+        "hi": "मैक शंकु प्रघाती तरंग कोण के दौरान व्युत्क्रम जेट चाल = 0.002 s/m पर मैक ज्या sin α = 0.9 है। ध्वनि चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512 m/s",
+          "hi": "512 m/s"
+        },
+        {
+          "en": "255 m/s",
+          "hi": "255 m/s"
+        },
+        {
+          "en": "1020 m/s",
+          "hi": "1020 m/s"
+        },
+        {
+          "en": "510 m/s",
+          "hi": "510 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q114",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Mach cone shock wave angle, which physical principle governs Mach sine sin α?",
+        "hi": "मैक शंकु प्रघाती तरंग कोण में मैक ज्या sin α को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Supersonic source outruns its own spherical acoustic wavefronts",
+          "hi": "पराध्वनिक स्रोत अपने ही ध्वनि तरंगाग्रों से आगे निकल जाता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q115",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Mach cone shock wave angle at fixed inverse jet speed 1/v_jet, how does doubling sound speed v_sound affect Mach sine sin α?",
+        "hi": "नियत व्युत्क्रम जेट चाल पर मैक शंकु प्रघाती तरंग कोण में ध्वनि चाल दुगुना करने पर मैक ज्या sin α पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In two-source interference amplitude, constructive sum is 1 and amplitude sum A₁+A₂ is 7 mm. Calculate maximum resultant amplitude.",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम में संपोषी योग = 1 तथा आयाम योग A₁+A₂ = 7 mm है। अधिकतम परिणामी आयाम की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "14 mm",
+          "hi": "14 mm"
+        },
+        {
+          "en": "7 mm",
+          "hi": "7 mm"
+        },
+        {
+          "en": "9 mm",
+          "hi": "9 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During two-source interference amplitude, maximum resultant amplitude equals 12.6 mm at amplitude sum A₁+A₂ = 8.4 mm. Find constructive sum.",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम के दौरान आयाम योग A₁+A₂ = 8.4 mm पर अधिकतम परिणामी आयाम = 12.6 mm है। संपोषी योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        {
+          "en": "2.25",
+          "hi": "2.25"
+        },
+        {
+          "en": "1.5",
+          "hi": "1.5"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A two-source interference amplitude measurement yields maximum resultant amplitude = 17.5 mm when constructive sum is 2. Determine amplitude sum A₁+A₂.",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम मापन में संपोषी योग = 2 पर अधिकतम परिणामी आयाम = 17.5 mm मिलता है। आयाम योग A₁+A₂ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.75 mm",
+          "hi": "8.75 mm"
+        },
+        {
+          "en": "17.5 mm",
+          "hi": "17.5 mm"
+        },
+        {
+          "en": "4.38 mm",
+          "hi": "4.38 mm"
+        },
+        {
+          "en": "13.12 mm",
+          "hi": "13.12 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q119",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In two-source interference amplitude, which physical principle governs maximum resultant amplitude?",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम में अधिकतम परिणामी आयाम को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Constructive interference occurs at path difference nλ (phase 2nπ)",
+          "hi": "संपोषी व्यतिकरण पथांतर nλ (कलांतर 2nπ) पर होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q120",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For two-source interference amplitude at fixed amplitude sum A₁+A₂, how does doubling constructive sum affect maximum resultant amplitude?",
+        "hi": "नियत आयाम योग A₁+A₂ पर द्वि-स्रोत व्यतिकरण आयाम में संपोषी योग दुगुना करने पर अधिकतम परिणामी आयाम पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In destructive interference minimum, intensity factor is 1 and (√I₁-√I₂)² value is 4 W/m². Calculate minimum intensity I_min.",
+        "hi": "विनाशी व्यतिकरण न्यूनतम में तीव्रता गुणक = 1 तथा (√I₁-√I₂)² मान = 4 W/m² है। न्यूनतम तीव्रता I_min की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 W/m²",
+          "hi": "6 W/m²"
+        },
+        {
+          "en": "2 W/m²",
+          "hi": "2 W/m²"
+        },
+        {
+          "en": "8 W/m²",
+          "hi": "8 W/m²"
+        },
+        {
+          "en": "4 W/m²",
+          "hi": "4 W/m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q122",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During destructive interference minimum, minimum intensity I_min equals 7.2 W/m² at (√I₁-√I₂)² value = 4.8 W/m². Find intensity factor.",
+        "hi": "विनाशी व्यतिकरण न्यूनतम के दौरान (√I₁-√I₂)² मान = 4.8 W/m² पर न्यूनतम तीव्रता I_min = 7.2 W/m² है। तीव्रता गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        {
+          "en": "2.25",
+          "hi": "2.25"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A destructive interference minimum measurement yields minimum intensity I_min = 10 W/m² when intensity factor is 2. Determine (√I₁-√I₂)² value.",
+        "hi": "विनाशी व्यतिकरण न्यूनतम मापन में तीव्रता गुणक = 2 पर न्यूनतम तीव्रता I_min = 10 W/m² मिलता है। (√I₁-√I₂)² मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 W/m²",
+          "hi": "10 W/m²"
+        },
+        {
+          "en": "5 W/m²",
+          "hi": "5 W/m²"
+        },
+        {
+          "en": "7 W/m²",
+          "hi": "7 W/m²"
+        },
+        {
+          "en": "2 W/m²",
+          "hi": "2 W/m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q124",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In destructive interference minimum, which physical principle governs minimum intensity I_min?",
+        "hi": "विनाशी व्यतिकरण न्यूनतम में न्यूनतम तीव्रता I_min को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Complete darkness or silence occurs when coherent amplitudes match",
+          "hi": "समान आयाम की कला-संबद्ध तरंगों पर पूर्ण विनाशी व्यतिकरण होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q125",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For destructive interference minimum at fixed (√I₁-√I₂)² value, how does doubling intensity factor affect minimum intensity I_min?",
+        "hi": "नियत (√I₁-√I₂)² मान पर विनाशी व्यतिकरण न्यूनतम में तीव्रता गुणक दुगुना करने पर न्यूनतम तीव्रता I_min पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In acoustic pressure-displacement, bulk modulus B is 140 kPa and kA strain amplitude is 0.0002. Calculate pressure amplitude ΔP_0.",
+        "hi": "ध्वनिक दाब-विस्थापन कला में आयतन गुणांक B = 140 kPa तथा kA विकृति आयाम = 0.0002 है। दाब आयाम ΔP_0 की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 Pa",
+          "hi": "28 Pa"
+        },
+        {
+          "en": "30 Pa",
+          "hi": "30 Pa"
+        },
+        {
+          "en": "14 Pa",
+          "hi": "14 Pa"
+        },
+        {
+          "en": "56 Pa",
+          "hi": "56 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During acoustic pressure-displacement, pressure amplitude ΔP_0 equals 50.4 Pa at kA strain amplitude = 0. Find bulk modulus B.",
+        "hi": "ध्वनिक दाब-विस्थापन कला के दौरान kA विकृति आयाम = 0 पर दाब आयाम ΔP_0 = 50.4 Pa है। आयतन गुणांक B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "420 kPa",
+          "hi": "420 kPa"
+        },
+        {
+          "en": "210 kPa",
+          "hi": "210 kPa"
+        },
+        {
+          "en": "212 kPa",
+          "hi": "212 kPa"
+        },
+        {
+          "en": "105 kPa",
+          "hi": "105 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic v when frequency f = 2 Hz and wavelength λ = 2 m in Frequency-Wavelength.",
+        "hi": "Frequency-Wavelength में आवृत्ति f = 2 Hz तथा तरंगदैर्घ्य λ = 2 m होने पर द्विघात तरंग चाल v की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        },
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q129",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For frequency f = 4 Hz, the resulting quadratic v is 18 m/s. Determine the magnitude of wavelength λ.",
+        "hi": "आवृत्ति f = 4 Hz के लिए परिणामी द्विघात तरंग चाल v 18 m/s है। तरंगदैर्घ्य λ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic v = 48 m/s and wavelength λ = 4 m, evaluate frequency f for this Frequency-Wavelength configuration.",
+        "hi": "दिया गया है कि द्विघात तरंग चाल v = 48 m/s और तरंगदैर्घ्य λ = 4 m, तो इस Frequency-Wavelength विन्यास के लिए आवृत्ति f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q131",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic v change in Frequency-Wavelength if wavelength λ is tripled while frequency f is halved?",
+        "hi": "Frequency-Wavelength में यदि तरंगदैर्घ्य λ को तिगुना और आवृत्ति f को आधा कर दिया जाए, तो द्विघात तरंग चाल v कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic ω when wave speed v = 4 m/s and wave number k = 2 m⁻¹ in Wave Number k.",
+        "hi": "Wave Number k में तरंग चाल v = 4 m/s तथा तरंग संख्या k = 2 m⁻¹ होने पर द्विघात कोणीय आवृत्ति ω की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q133",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For wave speed v = 8 m/s, the resulting quadratic ω is 36 rad/s. Determine the magnitude of wave number k.",
+        "hi": "तरंग चाल v = 8 m/s के लिए परिणामी द्विघात कोणीय आवृत्ति ω 36 rad/s है। तरंग संख्या k का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m⁻¹",
+          "hi": "6 m⁻¹"
+        },
+        {
+          "en": "1 m⁻¹",
+          "hi": "1 m⁻¹"
+        },
+        {
+          "en": "7 m⁻¹",
+          "hi": "7 m⁻¹"
+        },
+        {
+          "en": "3 m⁻¹",
+          "hi": "3 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic ω = 96 rad/s and wave number k = 4 m⁻¹, evaluate wave speed v for this Wave Number k configuration.",
+        "hi": "दिया गया है कि द्विघात कोणीय आवृत्ति ω = 96 rad/s और तरंग संख्या k = 4 m⁻¹, तो इस Wave Number k विन्यास के लिए तरंग चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "22 m/s",
+          "hi": "22 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic ω change in Wave Number k if wave number k is tripled while wave speed v is halved?",
+        "hi": "Wave Number k में यदि तरंग संख्या k को तिगुना और तरंग चाल v को आधा कर दिया जाए, तो द्विघात कोणीय आवृत्ति ω कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q136",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic T_st when linear density μ = 6 kg/m and speed squared v² = 2 m²/s² in Tension-Speed².",
+        "hi": "Tension-Speed² में रैखिक घनत्व μ = 6 kg/m तथा चाल वर्ग v² = 2 m²/s² होने पर द्विघात डोरी तनाव T_st की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q137",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For linear density μ = 12 kg/m, the resulting quadratic T_st is 54 N. Determine the magnitude of speed squared v².",
+        "hi": "रैखिक घनत्व μ = 12 kg/m के लिए परिणामी द्विघात डोरी तनाव T_st 54 N है। चाल वर्ग v² का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "1 m²/s²",
+          "hi": "1 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q138",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic T_st = 144 N and speed squared v² = 4 m²/s², evaluate linear density μ for this Tension-Speed² configuration.",
+        "hi": "दिया गया है कि द्विघात डोरी तनाव T_st = 144 N और चाल वर्ग v² = 4 m²/s², तो इस Tension-Speed² विन्यास के लिए रैखिक घनत्व μ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 kg/m",
+          "hi": "18 kg/m"
+        },
+        {
+          "en": "36 kg/m",
+          "hi": "36 kg/m"
+        },
+        {
+          "en": "9 kg/m",
+          "hi": "9 kg/m"
+        },
+        {
+          "en": "28 kg/m",
+          "hi": "28 kg/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q139",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic T_st change in Tension-Speed² if speed squared v² is tripled while linear density μ is halved?",
+        "hi": "Tension-Speed² में यदि चाल वर्ग v² को तिगुना और रैखिक घनत्व μ को आधा कर दिया जाए, तो द्विघात डोरी तनाव T_st कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic P_w when (1/2)μv factor = 8 kg/s and ω²A² product = 2 m²/s² in Average Wave Power.",
+        "hi": "Average Wave Power में (1/2)μv गुणक = 8 kg/s तथा ω²A² गुणनफल = 2 m²/s² होने पर द्विघात औसत तरंग शक्ति P_w की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "26 W",
+          "hi": "26 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q141",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For (1/2)μv factor = 16 kg/s, the resulting quadratic P_w is 72 W. Determine the magnitude of ω²A² product.",
+        "hi": "(1/2)μv गुणक = 16 kg/s के लिए परिणामी द्विघात औसत तरंग शक्ति P_w 72 W है। ω²A² गुणनफल का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "1 m²/s²",
+          "hi": "1 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic P_w = 192 W and ω²A² product = 4 m²/s², evaluate (1/2)μv factor for this Average Wave Power configuration.",
+        "hi": "दिया गया है कि द्विघात औसत तरंग शक्ति P_w = 192 W और ω²A² गुणनफल = 4 m²/s², तो इस Average Wave Power विन्यास के लिए (1/2)μv गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 kg/s",
+          "hi": "24 kg/s"
+        },
+        {
+          "en": "48 kg/s",
+          "hi": "48 kg/s"
+        },
+        {
+          "en": "12 kg/s",
+          "hi": "12 kg/s"
+        },
+        {
+          "en": "34 kg/s",
+          "hi": "34 kg/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q143",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic P_w change in Average Wave Power if ω²A² product is tripled while (1/2)μv factor is halved?",
+        "hi": "Average Wave Power में यदि ω²A² गुणनफल को तिगुना और (1/2)μv गुणक को आधा कर दिया जाए, तो द्विघात औसत तरंग शक्ति P_w कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Δφ when wave number k = 10 rad/m and path difference Δx = 2 m in Phase Difference.",
+        "hi": "Phase Difference में तरंग संख्या k = 10 rad/m तथा पथांतर Δx = 2 m होने पर द्विघात कलांतर Δφ की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad",
+          "hi": "10 rad"
+        },
+        {
+          "en": "30 rad",
+          "hi": "30 rad"
+        },
+        {
+          "en": "20 rad",
+          "hi": "20 rad"
+        },
+        {
+          "en": "40 rad",
+          "hi": "40 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Δφ = 240 rad and path difference Δx = 4 m, evaluate wave number k for this Phase Difference configuration.",
+        "hi": "दिया गया है कि द्विघात कलांतर Δφ = 240 rad और पथांतर Δx = 4 m, तो इस Phase Difference विन्यास के लिए तरंग संख्या k ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 rad/m",
+          "hi": "60 rad/m"
+        },
+        {
+          "en": "15 rad/m",
+          "hi": "15 rad/m"
+        },
+        {
+          "en": "40 rad/m",
+          "hi": "40 rad/m"
+        },
+        {
+          "en": "30 rad/m",
+          "hi": "30 rad/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_n when harmonic order n = 12  and fundamental f_1 = 2 Hz in Harmonic Frequency.",
+        "hi": "Harmonic Frequency में संन्नादी क्रम n = 12  तथा मूल आवृत्ति f_1 = 2 Hz होने पर द्विघात संन्नादी आवृत्ति f_n की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Hz",
+          "hi": "24 Hz"
+        },
+        {
+          "en": "48 Hz",
+          "hi": "48 Hz"
+        },
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "34 Hz",
+          "hi": "34 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q147",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For harmonic order n = 24, the resulting quadratic f_n is 108 Hz. Determine the magnitude of fundamental f_1.",
+        "hi": "संन्नादी क्रम n = 24 के लिए परिणामी द्विघात संन्नादी आवृत्ति f_n 108 Hz है। मूल आवृत्ति f_1 का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 Hz",
+          "hi": "7 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "1 Hz",
+          "hi": "1 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q148",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_n = 288 Hz and fundamental f_1 = 4 Hz, evaluate harmonic order n for this Harmonic Frequency configuration.",
+        "hi": "दिया गया है कि द्विघात संन्नादी आवृत्ति f_n = 288 Hz और मूल आवृत्ति f_1 = 4 Hz, तो इस Harmonic Frequency विन्यास के लिए संन्नादी क्रम n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q149",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_m when odd integer (2m−1) = 14  and fundamental f_1 = 2 Hz in Odd Harmonic.",
+        "hi": "Odd Harmonic में विषम पूर्णांक (2m−1) = 14  तथा मूल आवृत्ति f_1 = 2 Hz होने पर द्विघात विषम संन्नादी f_m की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 Hz",
+          "hi": "56 Hz"
+        },
+        {
+          "en": "14 Hz",
+          "hi": "14 Hz"
+        },
+        {
+          "en": "38 Hz",
+          "hi": "38 Hz"
+        },
+        {
+          "en": "28 Hz",
+          "hi": "28 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q150",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For odd integer (2m−1) = 28, the resulting quadratic f_m is 126 Hz. Determine the magnitude of fundamental f_1.",
+        "hi": "विषम पूर्णांक (2m−1) = 28 के लिए परिणामी द्विघात विषम संन्नादी f_m 126 Hz है। मूल आवृत्ति f_1 का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "1 Hz",
+          "hi": "1 Hz"
+        },
+        {
+          "en": "7 Hz",
+          "hi": "7 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A sonometer wire stretched by a solid block of relative density 9/5 resonates in its fundamental mode at 300 Hz in air. When the hanging block is completely immersed in water, what is the new fundamental frequency?",
+        "hi": "9/5 आपेक्षिक घनत्व वाले ठोस गुटके से तनित एक सोनोमीटर तार वायु में 300 Hz पर मूल विधा में अनुनाद करता है। जब लटके हुए गुटके को जल में पूर्णतः डुबो दिया जाता है, तो नई मूल आवृत्ति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "300 Hz",
+          "hi": "300 Hz"
+        },
+        {
+          "en": "230 Hz",
+          "hi": "230 Hz"
+        },
+        {
+          "en": "200 Hz",
+          "hi": "200 Hz"
+        },
+        {
+          "en": "240 Hz",
+          "hi": "240 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A single machine produces a sound intensity level of 60 dB at a point. What will be the sound level at the same point when 100 identical incoherent machines operate simultaneously?",
+        "hi": "एक अकेली मशीन किसी बिंदु पर 60 dB का ध्वनि तीव्रता स्तर उत्पन्न करती है। जब 100 एकसमान असंबद्ध मशीनें एक साथ चलें, तो उसी बिंदु पर ध्वनि स्तर क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "80 dB",
+          "hi": "80 dB"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q153",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_m = 336 Hz and fundamental f_1 = 4 Hz, evaluate odd integer (2m−1) for this Odd Harmonic configuration.",
+        "hi": "दिया गया है कि द्विघात विषम संन्नादी f_m = 336 Hz और मूल आवृत्ति f_1 = 4 Hz, तो इस Odd Harmonic विन्यास के लिए विषम पूर्णांक (2m−1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic f_m change in Odd Harmonic if fundamental f_1 is tripled while odd integer (2m−1) is halved?",
+        "hi": "Odd Harmonic में यदि मूल आवृत्ति f_1 को तिगुना और विषम पूर्णांक (2m−1) को आधा कर दिया जाए, तो द्विघात विषम संन्नादी f_m कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic N_b when beat frequency Δf = 16 Hz and duration t = 2 s in Beat Count.",
+        "hi": "Beat Count में विस्पंद आवृत्ति Δf = 16 Hz तथा समयांतराल t = 2 s होने पर द्विघात कुल विस्पंद N_b की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic N_b = 384  and duration t = 4 s, evaluate beat frequency Δf for this Beat Count configuration.",
+        "hi": "दिया गया है कि द्विघात कुल विस्पंद N_b = 384  और समयांतराल t = 4 s, तो इस Beat Count विन्यास के लिए विस्पंद आवृत्ति Δf ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 Hz",
+          "hi": "48 Hz"
+        },
+        {
+          "en": "96 Hz",
+          "hi": "96 Hz"
+        },
+        {
+          "en": "24 Hz",
+          "hi": "24 Hz"
+        },
+        {
+          "en": "58 Hz",
+          "hi": "58 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic I_s when source power P = 18 W and inverse 4πr² = 2 m⁻² in Power per Area.",
+        "hi": "Power per Area में स्रोत शक्ति P = 18 W तथा व्युत्क्रम 4πr² = 2 m⁻² होने पर द्विघात ध्वनि तीव्रता I_s की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 W/m²",
+          "hi": "46 W/m²"
+        },
+        {
+          "en": "36 W/m²",
+          "hi": "36 W/m²"
+        },
+        {
+          "en": "72 W/m²",
+          "hi": "72 W/m²"
+        },
+        {
+          "en": "18 W/m²",
+          "hi": "18 W/m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q158",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For source power P = 36 W, the resulting quadratic I_s is 162 W/m². Determine the magnitude of inverse 4πr².",
+        "hi": "स्रोत शक्ति P = 36 W के लिए परिणामी द्विघात ध्वनि तीव्रता I_s 162 W/m² है। व्युत्क्रम 4πr² का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m⁻²",
+          "hi": "1 m⁻²"
+        },
+        {
+          "en": "7 m⁻²",
+          "hi": "7 m⁻²"
+        },
+        {
+          "en": "3 m⁻²",
+          "hi": "3 m⁻²"
+        },
+        {
+          "en": "6 m⁻²",
+          "hi": "6 m⁻²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic I_s = 432 W/m² and inverse 4πr² = 4 m⁻², evaluate source power P for this Power per Area configuration.",
+        "hi": "दिया गया है कि द्विघात ध्वनि तीव्रता I_s = 432 W/m² और व्युत्क्रम 4πr² = 4 m⁻², तो इस Power per Area विन्यास के लिए स्रोत शक्ति P ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        },
+        {
+          "en": "27 W",
+          "hi": "27 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "54 W",
+          "hi": "54 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic I_s change in Power per Area if inverse 4πr² is tripled while source power P is halved?",
+        "hi": "Power per Area में यदि व्युत्क्रम 4πr² को तिगुना और स्रोत शक्ति P को आधा कर दिया जाए, तो द्विघात ध्वनि तीव्रता I_s कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q161",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic ΔP_0 when bulk modulus B = 20 kPa and strain amplitude ks_0 = 2 ×10⁻³ in Pressure Amplitude.",
+        "hi": "Pressure Amplitude में आयतन गुणांक B = 20 kPa तथा विकृति आयाम ks_0 = 2 ×10⁻³ होने पर द्विघात दाब आयाम ΔP_0 की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 Pa",
+          "hi": "50 Pa"
+        },
+        {
+          "en": "40 Pa",
+          "hi": "40 Pa"
+        },
+        {
+          "en": "80 Pa",
+          "hi": "80 Pa"
+        },
+        {
+          "en": "20 Pa",
+          "hi": "20 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q162",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For bulk modulus B = 40 kPa, the resulting quadratic ΔP_0 is 180 Pa. Determine the magnitude of strain amplitude ks_0.",
+        "hi": "आयतन गुणांक B = 40 kPa के लिए परिणामी द्विघात दाब आयाम ΔP_0 180 Pa है। विकृति आयाम ks_0 का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 ×10⁻³",
+          "hi": "1 ×10⁻³"
+        },
+        {
+          "en": "7 ×10⁻³",
+          "hi": "7 ×10⁻³"
+        },
+        {
+          "en": "3 ×10⁻³",
+          "hi": "3 ×10⁻³"
+        },
+        {
+          "en": "6 ×10⁻³",
+          "hi": "6 ×10⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic ΔP_0 = 480 Pa and strain amplitude ks_0 = 4 ×10⁻³, evaluate bulk modulus B for this Pressure Amplitude configuration.",
+        "hi": "दिया गया है कि द्विघात दाब आयाम ΔP_0 = 480 Pa और विकृति आयाम ks_0 = 4 ×10⁻³, तो इस Pressure Amplitude विन्यास के लिए आयतन गुणांक B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kPa",
+          "hi": "120 kPa"
+        },
+        {
+          "en": "30 kPa",
+          "hi": "30 kPa"
+        },
+        {
+          "en": "70 kPa",
+          "hi": "70 kPa"
+        },
+        {
+          "en": "60 kPa",
+          "hi": "60 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic ΔP_0 change in Pressure Amplitude if strain amplitude ks_0 is tripled while bulk modulus B is halved?",
+        "hi": "Pressure Amplitude में यदि विकृति आयाम ks_0 को तिगुना और आयतन गुणांक B को आधा कर दिया जाए, तो द्विघात दाब आयाम ΔP_0 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_app when emitted freq f_0 = 22 Hz and ratio v/(v−v_s) = 2  in Approaching Shift.",
+        "hi": "Approaching Shift में उत्सर्जित आवृत्ति f_0 = 22 Hz तथा अनुपात v/(v−v_s) = 2  होने पर द्विघात आभासी आवृत्ति f_app की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 Hz",
+          "hi": "54 Hz"
+        },
+        {
+          "en": "44 Hz",
+          "hi": "44 Hz"
+        },
+        {
+          "en": "88 Hz",
+          "hi": "88 Hz"
+        },
+        {
+          "en": "22 Hz",
+          "hi": "22 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q166",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For emitted freq f_0 = 44 Hz, the resulting quadratic f_app is 198 Hz. Determine the magnitude of ratio v/(v−v_s).",
+        "hi": "उत्सर्जित आवृत्ति f_0 = 44 Hz के लिए परिणामी द्विघात आभासी आवृत्ति f_app 198 Hz है। अनुपात v/(v−v_s) का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_app = 528 Hz and ratio v/(v−v_s) = 4, evaluate emitted freq f_0 for this Approaching Shift configuration.",
+        "hi": "दिया गया है कि द्विघात आभासी आवृत्ति f_app = 528 Hz और अनुपात v/(v−v_s) = 4, तो इस Approaching Shift विन्यास के लिए उत्सर्जित आवृत्ति f_0 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "132 Hz",
+          "hi": "132 Hz"
+        },
+        {
+          "en": "33 Hz",
+          "hi": "33 Hz"
+        },
+        {
+          "en": "76 Hz",
+          "hi": "76 Hz"
+        },
+        {
+          "en": "66 Hz",
+          "hi": "66 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic f_app change in Approaching Shift if ratio v/(v−v_s) is tripled while emitted freq f_0 is halved?",
+        "hi": "Approaching Shift में यदि अनुपात v/(v−v_s) को तिगुना और उत्सर्जित आवृत्ति f_0 को आधा कर दिया जाए, तो द्विघात आभासी आवृत्ति f_app कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_obs when source freq f_0 = 24 Hz and ratio (v+v_o)/v = 2  in Moving Listener.",
+        "hi": "Moving Listener में स्रोत आवृत्ति f_0 = 24 Hz तथा अनुपात (v+v_o)/v = 2  होने पर द्विघात श्रोता आवृत्ति f_obs की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58 Hz",
+          "hi": "58 Hz"
+        },
+        {
+          "en": "48 Hz",
+          "hi": "48 Hz"
+        },
+        {
+          "en": "96 Hz",
+          "hi": "96 Hz"
+        },
+        {
+          "en": "24 Hz",
+          "hi": "24 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q170",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_obs = 576 Hz and ratio (v+v_o)/v = 4, evaluate source freq f_0 for this Moving Listener configuration.",
+        "hi": "दिया गया है कि द्विघात श्रोता आवृत्ति f_obs = 576 Hz और अनुपात (v+v_o)/v = 4, तो इस Moving Listener विन्यास के लिए स्रोत आवृत्ति f_0 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 Hz",
+          "hi": "36 Hz"
+        },
+        {
+          "en": "82 Hz",
+          "hi": "82 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "144 Hz",
+          "hi": "144 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic f_obs change in Moving Listener if ratio (v+v_o)/v is tripled while source freq f_0 is halved?",
+        "hi": "Moving Listener में यदि अनुपात (v+v_o)/v को तिगुना और स्रोत आवृत्ति f_0 को आधा कर दिया जाए, तो द्विघात श्रोता आवृत्ति f_obs कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic L_seg when number of loops p = 26  and half wavelength λ/2 = 2 cm in Node Spacing.",
+        "hi": "Node Spacing में लूप संख्या p = 26  तथा अर्ध तरंगदैर्घ्य λ/2 = 2 cm होने पर द्विघात लूप लंबाई L_seg की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 cm",
+          "hi": "52 cm"
+        },
+        {
+          "en": "104 cm",
+          "hi": "104 cm"
+        },
+        {
+          "en": "26 cm",
+          "hi": "26 cm"
+        },
+        {
+          "en": "62 cm",
+          "hi": "62 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q173",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For number of loops p = 52, the resulting quadratic L_seg is 234 cm. Determine the magnitude of half wavelength λ/2.",
+        "hi": "लूप संख्या p = 52 के लिए परिणामी द्विघात लूप लंबाई L_seg 234 cm है। अर्ध तरंगदैर्घ्य λ/2 का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "1 cm",
+          "hi": "1 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q174",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic L_seg = 624 cm and half wavelength λ/2 = 4 cm, evaluate number of loops p for this Node Spacing configuration.",
+        "hi": "दिया गया है कि द्विघात लूप लंबाई L_seg = 624 cm और अर्ध तरंगदैर्घ्य λ/2 = 4 cm, तो इस Node Spacing विन्यास के लिए लूप संख्या p ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic L_seg change in Node Spacing if half wavelength λ/2 is tripled while number of loops p is halved?",
+        "hi": "Node Spacing में यदि अर्ध तरंगदैर्घ्य λ/2 को तिगुना और लूप संख्या p को आधा कर दिया जाए, तो द्विघात लूप लंबाई L_seg कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q176",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic e when pipe radius r = 28 cm and Rayleigh factor 0.6 = 2  in Resonance Tube.",
+        "hi": "Resonance Tube में पाइप त्रिज्या r = 28 cm तथा रैले गुणक 0.6 = 2  होने पर द्विघात अंत्य संशोधन e की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "112 cm",
+          "hi": "112 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "66 cm",
+          "hi": "66 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q177",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For pipe radius r = 56 cm, the resulting quadratic e is 252 cm. Determine the magnitude of Rayleigh factor 0.6.",
+        "hi": "पाइप त्रिज्या r = 56 cm के लिए परिणामी द्विघात अंत्य संशोधन e 252 cm है। रैले गुणक 0.6 का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic e = 672 cm and Rayleigh factor 0.6 = 4, evaluate pipe radius r for this Resonance Tube configuration.",
+        "hi": "दिया गया है कि द्विघात अंत्य संशोधन e = 672 cm और रैले गुणक 0.6 = 4, तो इस Resonance Tube विन्यास के लिए पाइप त्रिज्या r ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "94 cm",
+          "hi": "94 cm"
+        },
+        {
+          "en": "84 cm",
+          "hi": "84 cm"
+        },
+        {
+          "en": "168 cm",
+          "hi": "168 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic e change in Resonance Tube if Rayleigh factor 0.6 is tripled while pipe radius r is halved?",
+        "hi": "Resonance Tube में यदि रैले गुणक 0.6 को तिगुना और पाइप त्रिज्या r को आधा कर दिया जाए, तो द्विघात अंत्य संशोधन e कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic v_max when angular freq ω = 30 rad/s and amplitude A = 2 mm in Max Transverse Speed.",
+        "hi": "Max Transverse Speed में कोणीय आवृत्ति ω = 30 rad/s तथा आयाम A = 2 mm होने पर द्विघात अधिकतम कण चाल v_max की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "120 m/s",
+          "hi": "120 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "70 m/s",
+          "hi": "70 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q181",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For angular freq ω = 60 rad/s, the resulting quadratic v_max is 270 m/s. Determine the magnitude of amplitude A.",
+        "hi": "कोणीय आवृत्ति ω = 60 rad/s के लिए परिणामी द्विघात अधिकतम कण चाल v_max 270 m/s है। आयाम A का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 mm",
+          "hi": "7 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic v_max = 720 m/s and amplitude A = 4 mm, evaluate angular freq ω for this Max Transverse Speed configuration.",
+        "hi": "दिया गया है कि द्विघात अधिकतम कण चाल v_max = 720 m/s और आयाम A = 4 mm, तो इस Max Transverse Speed विन्यास के लिए कोणीय आवृत्ति ω ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 rad/s",
+          "hi": "45 rad/s"
+        },
+        {
+          "en": "100 rad/s",
+          "hi": "100 rad/s"
+        },
+        {
+          "en": "90 rad/s",
+          "hi": "90 rad/s"
+        },
+        {
+          "en": "180 rad/s",
+          "hi": "180 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic v_max change in Max Transverse Speed if amplitude A is tripled while angular freq ω is halved?",
+        "hi": "Max Transverse Speed में यदि आयाम A को तिगुना और कोणीय आवृत्ति ω को आधा कर दिया जाए, तो द्विघात अधिकतम कण चाल v_max कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic a_max when ω² factor = 32 s⁻² and amplitude A = 2 mm in Max Transverse Accel.",
+        "hi": "Max Transverse Accel में ω² गुणक = 32 s⁻² तथा आयाम A = 2 mm होने पर द्विघात अधिकतम कण त्वरण की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        },
+        {
+          "en": "128 m/s²",
+          "hi": "128 m/s²"
+        },
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        },
+        {
+          "en": "74 m/s²",
+          "hi": "74 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q185",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For ω² factor = 64 s⁻², the resulting quadratic a_max is 288 m/s². Determine the magnitude of amplitude A.",
+        "hi": "ω² गुणक = 64 s⁻² के लिए परिणामी द्विघात अधिकतम कण त्वरण 288 m/s² है। आयाम A का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 mm",
+          "hi": "7 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic a_max = 768 m/s² and amplitude A = 4 mm, evaluate ω² factor for this Max Transverse Accel configuration.",
+        "hi": "दिया गया है कि द्विघात अधिकतम कण त्वरण = 768 m/s² और आयाम A = 4 mm, तो इस Max Transverse Accel विन्यास के लिए ω² गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 s⁻²",
+          "hi": "48 s⁻²"
+        },
+        {
+          "en": "106 s⁻²",
+          "hi": "106 s⁻²"
+        },
+        {
+          "en": "96 s⁻²",
+          "hi": "96 s⁻²"
+        },
+        {
+          "en": "192 s⁻²",
+          "hi": "192 s⁻²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_son when frequency factor 1/(2L) = 34 m⁻¹ and wave speed v = 2 m/s in Sonometer Tension.",
+        "hi": "Sonometer Tension में गुणक 1/(2L) = 34 m⁻¹ तथा तरंग चाल v = 2 m/s होने पर द्विघात सोनोमीटर आवृत्ति की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "136 Hz",
+          "hi": "136 Hz"
+        },
+        {
+          "en": "34 Hz",
+          "hi": "34 Hz"
+        },
+        {
+          "en": "78 Hz",
+          "hi": "78 Hz"
+        },
+        {
+          "en": "68 Hz",
+          "hi": "68 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q188",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For frequency factor 1/(2L) = 68 m⁻¹, the resulting quadratic f_son is 306 Hz. Determine the magnitude of wave speed v.",
+        "hi": "गुणक 1/(2L) = 68 m⁻¹ के लिए परिणामी द्विघात सोनोमीटर आवृत्ति 306 Hz है। तरंग चाल v का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_son = 816 Hz and wave speed v = 4 m/s, evaluate frequency factor 1/(2L) for this Sonometer Tension configuration.",
+        "hi": "दिया गया है कि द्विघात सोनोमीटर आवृत्ति = 816 Hz और तरंग चाल v = 4 m/s, तो इस Sonometer Tension विन्यास के लिए गुणक 1/(2L) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 m⁻¹",
+          "hi": "112 m⁻¹"
+        },
+        {
+          "en": "102 m⁻¹",
+          "hi": "102 m⁻¹"
+        },
+        {
+          "en": "204 m⁻¹",
+          "hi": "204 m⁻¹"
+        },
+        {
+          "en": "51 m⁻¹",
+          "hi": "51 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic f_son change in Sonometer Tension if wave speed v is tripled while frequency factor 1/(2L) is halved?",
+        "hi": "Sonometer Tension में यदि तरंग चाल v को तिगुना और गुणक 1/(2L) को आधा कर दिया जाए, तो द्विघात सोनोमीटर आवृत्ति कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic A_max when amplitudes sum = 36 mm and unit multiplier = 2  in Max Amplitude.",
+        "hi": "Max Amplitude में आयाम योग = 36 mm तथा इकाई गुणक = 2  होने पर द्विघात अधिकतम आयाम A_max की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 mm",
+          "hi": "144 mm"
+        },
+        {
+          "en": "36 mm",
+          "hi": "36 mm"
+        },
+        {
+          "en": "82 mm",
+          "hi": "82 mm"
+        },
+        {
+          "en": "72 mm",
+          "hi": "72 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q192",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For amplitudes sum = 72 mm, the resulting quadratic A_max is 324 mm. Determine the magnitude of unit multiplier.",
+        "hi": "आयाम योग = 72 mm के लिए परिणामी द्विघात अधिकतम आयाम A_max 324 mm है। इकाई गुणक का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic A_max = 864 mm and unit multiplier = 4, evaluate amplitudes sum for this Max Amplitude configuration.",
+        "hi": "दिया गया है कि द्विघात अधिकतम आयाम A_max = 864 mm और इकाई गुणक = 4, तो इस Max Amplitude विन्यास के लिए आयाम योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "118 mm",
+          "hi": "118 mm"
+        },
+        {
+          "en": "108 mm",
+          "hi": "108 mm"
+        },
+        {
+          "en": "216 mm",
+          "hi": "216 mm"
+        },
+        {
+          "en": "54 mm",
+          "hi": "54 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q194",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic A_max change in Max Amplitude if unit multiplier is tripled while amplitudes sum is halved?",
+        "hi": "Max Amplitude में यदि इकाई गुणक को तिगुना और आयाम योग को आधा कर दिया जाए, तो द्विघात अधिकतम आयाम A_max कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic sin α when sound speed v = 38 m/s and inverse source speed 1/v_s = 2 s/m in Shock Half-Angle.",
+        "hi": "Shock Half-Angle में ध्वनि चाल v = 38 m/s तथा व्युत्क्रम स्रोत चाल = 2 s/m होने पर द्विघात शॉक कोण sin α की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "152",
+          "hi": "152"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q196",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For sound speed v = 76 m/s, the resulting quadratic sin α is 342. Determine the magnitude of inverse source speed 1/v_s.",
+        "hi": "ध्वनि चाल v = 76 m/s के लिए परिणामी द्विघात शॉक कोण sin α 342 है। व्युत्क्रम स्रोत चाल का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 s/m",
+          "hi": "3 s/m"
+        },
+        {
+          "en": "6 s/m",
+          "hi": "6 s/m"
+        },
+        {
+          "en": "1 s/m",
+          "hi": "1 s/m"
+        },
+        {
+          "en": "7 s/m",
+          "hi": "7 s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q197",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic sin α = 912  and inverse source speed 1/v_s = 4 s/m, evaluate sound speed v for this Shock Half-Angle configuration.",
+        "hi": "दिया गया है कि द्विघात शॉक कोण sin α = 912  और व्युत्क्रम स्रोत चाल = 4 s/m, तो इस Shock Half-Angle विन्यास के लिए ध्वनि चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "124 m/s",
+          "hi": "124 m/s"
+        },
+        {
+          "en": "114 m/s",
+          "hi": "114 m/s"
+        },
+        {
+          "en": "228 m/s",
+          "hi": "228 m/s"
+        },
+        {
+          "en": "57 m/s",
+          "hi": "57 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q198",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic sin α change in Shock Half-Angle if inverse source speed 1/v_s is tripled while sound speed v is halved?",
+        "hi": "Shock Half-Angle में यदि व्युत्क्रम स्रोत चाल को तिगुना और ध्वनि चाल v को आधा कर दिया जाए, तो द्विघात शॉक कोण sin α कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q199",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic t_e when round trip 2d = 40 m and inverse sound speed 1/v = 2 s/m in Reflection Delay.",
+        "hi": "Reflection Delay में द्विपथ दूरी 2d = 40 m तथा व्युत्क्रम ध्वनि चाल = 2 s/m होने पर द्विघात प्रतिध्वनि समय t_e की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 s",
+          "hi": "160 s"
+        },
+        {
+          "en": "40 s",
+          "hi": "40 s"
+        },
+        {
+          "en": "90 s",
+          "hi": "90 s"
+        },
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic t_e = 960 s and inverse sound speed 1/v = 4 s/m, evaluate round trip 2d for this Reflection Delay configuration.",
+        "hi": "दिया गया है कि द्विघात प्रतिध्वनि समय t_e = 960 s और व्युत्क्रम ध्वनि चाल = 4 s/m, तो इस Reflection Delay विन्यास के लिए द्विपथ दूरी 2d ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 m",
+          "hi": "120 m"
+        },
+        {
+          "en": "240 m",
+          "hi": "240 m"
+        },
+        {
+          "en": "60 m",
+          "hi": "60 m"
+        },
+        {
+          "en": "130 m",
+          "hi": "130 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic t_e change in Reflection Delay if inverse sound speed 1/v is tripled while round trip 2d is halved?",
+        "hi": "Reflection Delay में यदि व्युत्क्रम ध्वनि चाल को तिगुना और द्विपथ दूरी 2d को आधा कर दिया जाए, तो द्विघात प्रतिध्वनि समय t_e कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q202",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Δf when base frequency f_0 = 42 Hz and fractional ΔT/(2T) = 2  in Temperature Shift.",
+        "hi": "Temperature Shift में मूल आवृत्ति f_0 = 42 Hz तथा भिन्नात्मक ΔT/(2T) = 2  होने पर द्विघात आवृत्ति परिवर्तन Δf की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 Hz",
+          "hi": "42 Hz"
+        },
+        {
+          "en": "94 Hz",
+          "hi": "94 Hz"
+        },
+        {
+          "en": "84 Hz",
+          "hi": "84 Hz"
+        },
+        {
+          "en": "168 Hz",
+          "hi": "168 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Δf = 1008 Hz and fractional ΔT/(2T) = 4, evaluate base frequency f_0 for this Temperature Shift configuration.",
+        "hi": "दिया गया है कि द्विघात आवृत्ति परिवर्तन Δf = 1008 Hz और भिन्नात्मक ΔT/(2T) = 4, तो इस Temperature Shift विन्यास के लिए मूल आवृत्ति f_0 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "252 Hz",
+          "hi": "252 Hz"
+        },
+        {
+          "en": "63 Hz",
+          "hi": "63 Hz"
+        },
+        {
+          "en": "136 Hz",
+          "hi": "136 Hz"
+        },
+        {
+          "en": "126 Hz",
+          "hi": "126 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Δf change in Temperature Shift if fractional ΔT/(2T) is tripled while base frequency f_0 is halved?",
+        "hi": "Temperature Shift में यदि भिन्नात्मक ΔT/(2T) को तिगुना और मूल आवृत्ति f_0 को आधा कर दिया जाए, तो द्विघात आवृत्ति परिवर्तन Δf कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic u_ac when (1/2)ρ factor = 44 kg/m³ and ω²A² product = 2 m²/s² in Acoustic Energy.",
+        "hi": "Acoustic Energy में (1/2)ρ गुणक = 44 kg/m³ तथा ω²A² गुणनफल = 2 m²/s² होने पर द्विघात ध्वनि ऊर्जा घनत्व की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "98 J/m³",
+          "hi": "98 J/m³"
+        },
+        {
+          "en": "88 J/m³",
+          "hi": "88 J/m³"
+        },
+        {
+          "en": "176 J/m³",
+          "hi": "176 J/m³"
+        },
+        {
+          "en": "44 J/m³",
+          "hi": "44 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q206",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic u_ac = 1056 J/m³ and ω²A² product = 4 m²/s², evaluate (1/2)ρ factor for this Acoustic Energy configuration.",
+        "hi": "दिया गया है कि द्विघात ध्वनि ऊर्जा घनत्व = 1056 J/m³ और ω²A² गुणनफल = 4 m²/s², तो इस Acoustic Energy विन्यास के लिए (1/2)ρ गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 kg/m³",
+          "hi": "66 kg/m³"
+        },
+        {
+          "en": "142 kg/m³",
+          "hi": "142 kg/m³"
+        },
+        {
+          "en": "132 kg/m³",
+          "hi": "132 kg/m³"
+        },
+        {
+          "en": "264 kg/m³",
+          "hi": "264 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic u_ac change in Acoustic Energy if ω²A² product is tripled while (1/2)ρ factor is halved?",
+        "hi": "Acoustic Energy में यदि ω²A² गुणनफल को तिगुना और (1/2)ρ गुणक को आधा कर दिया जाए, तो द्विघात ध्वनि ऊर्जा घनत्व कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic R_amp when ΔZ difference = 46 rayl and inverse Z₁+Z₂ = 2 rayl⁻¹ in Impedance Contrast.",
+        "hi": "Impedance Contrast में ΔZ अंतर = 46 rayl तथा व्युत्क्रम Z₁+Z₂ = 2 rayl⁻¹ होने पर द्विघात परावर्तन गुणांक की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "184",
+          "hi": "184"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q209",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For ΔZ difference = 92 rayl, the resulting quadratic R_amp is 414. Determine the magnitude of inverse Z₁+Z₂.",
+        "hi": "ΔZ अंतर = 92 rayl के लिए परिणामी द्विघात परावर्तन गुणांक 414 है। व्युत्क्रम Z₁+Z₂ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 rayl⁻¹",
+          "hi": "7 rayl⁻¹"
+        },
+        {
+          "en": "3 rayl⁻¹",
+          "hi": "3 rayl⁻¹"
+        },
+        {
+          "en": "6 rayl⁻¹",
+          "hi": "6 rayl⁻¹"
+        },
+        {
+          "en": "1 rayl⁻¹",
+          "hi": "1 rayl⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic R_amp = 1104  and inverse Z₁+Z₂ = 4 rayl⁻¹, evaluate ΔZ difference for this Impedance Contrast configuration.",
+        "hi": "दिया गया है कि द्विघात परावर्तन गुणांक = 1104  और व्युत्क्रम Z₁+Z₂ = 4 rayl⁻¹, तो इस Impedance Contrast विन्यास के लिए ΔZ अंतर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69 rayl",
+          "hi": "69 rayl"
+        },
+        {
+          "en": "148 rayl",
+          "hi": "148 rayl"
+        },
+        {
+          "en": "138 rayl",
+          "hi": "138 rayl"
+        },
+        {
+          "en": "276 rayl",
+          "hi": "276 rayl"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic R_amp change in Impedance Contrast if inverse Z₁+Z₂ is tripled while ΔZ difference is halved?",
+        "hi": "Impedance Contrast में यदि व्युत्क्रम Z₁+Z₂ को तिगुना और ΔZ अंतर को आधा कर दिया जाए, तो द्विघात परावर्तन गुणांक कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic f_new when reference f_ref = 48 Hz and beat offset = 2 Hz in Loading Beat Shift.",
+        "hi": "Loading Beat Shift में संदर्भ f_ref = 48 Hz तथा विस्पंद अंतर = 2 Hz होने पर द्विघात नई आवृत्ति f_new की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 Hz",
+          "hi": "96 Hz"
+        },
+        {
+          "en": "192 Hz",
+          "hi": "192 Hz"
+        },
+        {
+          "en": "48 Hz",
+          "hi": "48 Hz"
+        },
+        {
+          "en": "106 Hz",
+          "hi": "106 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q213",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For reference f_ref = 96 Hz, the resulting quadratic f_new is 432 Hz. Determine the magnitude of beat offset.",
+        "hi": "संदर्भ f_ref = 96 Hz के लिए परिणामी द्विघात नई आवृत्ति f_new 432 Hz है। विस्पंद अंतर का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 Hz",
+          "hi": "7 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "1 Hz",
+          "hi": "1 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic f_new = 1152 Hz and beat offset = 4 Hz, evaluate reference f_ref for this Loading Beat Shift configuration.",
+        "hi": "दिया गया है कि द्विघात नई आवृत्ति f_new = 1152 Hz और विस्पंद अंतर = 4 Hz, तो इस Loading Beat Shift विन्यास के लिए संदर्भ f_ref ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "154 Hz",
+          "hi": "154 Hz"
+        },
+        {
+          "en": "144 Hz",
+          "hi": "144 Hz"
+        },
+        {
+          "en": "288 Hz",
+          "hi": "288 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic f_new change in Loading Beat Shift if beat offset is tripled while reference f_ref is halved?",
+        "hi": "Loading Beat Shift में यदि विस्पंद अंतर को तिगुना और संदर्भ f_ref को आधा कर दिया जाए, तो द्विघात नई आवृत्ति f_new कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic m_st when linear density μ = 50 g/m and string length L = 2 m in Total String Mass.",
+        "hi": "Total String Mass में रैखिक घनत्व μ = 50 g/m तथा डोरी लंबाई L = 2 m होने पर द्विघात डोरी द्रव्यमान m_st की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 g",
+          "hi": "100 g"
+        },
+        {
+          "en": "200 g",
+          "hi": "200 g"
+        },
+        {
+          "en": "50 g",
+          "hi": "50 g"
+        },
+        {
+          "en": "110 g",
+          "hi": "110 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q217",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For linear density μ = 100 g/m, the resulting quadratic m_st is 450 g. Determine the magnitude of string length L.",
+        "hi": "रैखिक घनत्व μ = 100 g/m के लिए परिणामी द्विघात डोरी द्रव्यमान m_st 450 g है। डोरी लंबाई L का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q218",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic m_st = 1200 g and string length L = 4 m, evaluate linear density μ for this Total String Mass configuration.",
+        "hi": "दिया गया है कि द्विघात डोरी द्रव्यमान m_st = 1200 g और डोरी लंबाई L = 4 m, तो इस Total String Mass विन्यास के लिए रैखिक घनत्व μ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 g/m",
+          "hi": "75 g/m"
+        },
+        {
+          "en": "160 g/m",
+          "hi": "160 g/m"
+        },
+        {
+          "en": "150 g/m",
+          "hi": "150 g/m"
+        },
+        {
+          "en": "300 g/m",
+          "hi": "300 g/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic m_st change in Total String Mass if string length L is tripled while linear density μ is halved?",
+        "hi": "Total String Mass में यदि डोरी लंबाई L को तिगुना और रैखिक घनत्व μ को आधा कर दिया जाए, तो द्विघात डोरी द्रव्यमान m_st कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q220",
+      "difficulty": "Easy",
+      "question": {
+        "en": "An acoustic wave in a fluid of bulk modulus B = 2.0 × 10⁹ Pa has pressure amplitude ΔP₀ = 4000 Pa. Calculate the displacement strain amplitude kA.",
+        "hi": "B = 2.0 × 10⁹ Pa आयतन प्रत्यास्थता गुणांक वाले द्रव में ध्वनि तरंग का दाब आयाम ΔP₀ = 4000 Pa है। विस्थापन विकृति आयाम kA ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.0 × 10⁻⁶",
+          "hi": "2.0 × 10⁻⁶"
+        },
+        {
+          "en": "4.0 × 10⁻⁶",
+          "hi": "4.0 × 10⁻⁶"
+        },
+        {
+          "en": "1.0 × 10⁻⁶",
+          "hi": "1.0 × 10⁻⁶"
+        },
+        {
+          "en": "8.0 × 10⁻⁶",
+          "hi": "8.0 × 10⁻⁶"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q221",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When v is 18 m/s, the measured specific frequency f is 3 Hz. Find the value of wavelength λ.",
+        "hi": "जब तरंग चाल v 18 m/s हो, तो मापा गया विशिष्ट आवृत्ति f 3 Hz है। तरंगदैर्घ्य λ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q222",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific frequency f = 6 Hz with wavelength λ = 4 m, what v is required?",
+        "hi": "तरंगदैर्घ्य λ = 4 m के साथ विशिष्ट आवृत्ति f = 6 Hz प्राप्त करने के लिए कितना तरंग चाल v आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "34 m/s",
+          "hi": "34 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If v is increased by 50% and wavelength λ is decreased by 25%, how does specific frequency f change?",
+        "hi": "यदि तरंग चाल v में 50% की वृद्धि और तरंगदैर्घ्य λ में 25% की कमी की जाए, तो विशिष्ट आवृत्ति f कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q224",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In acoustic pressure-displacement, which physical principle governs pressure amplitude ΔP_0?",
+        "hi": "ध्वनिक दाब-विस्थापन कला में दाब आयाम ΔP_0 को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Pressure wave leads displacement wave by π/2 (node ↔ antinode)",
+          "hi": "दाब तरंग विस्थापन तरंग से π/2 कलांतर पर होती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When ω is 36 rad/s, the measured specific wave speed v is 6 m/s. Find the value of wave number k.",
+        "hi": "जब कोणीय आवृत्ति ω 36 rad/s हो, तो मापा गया विशिष्ट तरंग चाल v 6 m/s है। तरंग संख्या k ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m⁻¹",
+          "hi": "16 m⁻¹"
+        },
+        {
+          "en": "6 m⁻¹",
+          "hi": "6 m⁻¹"
+        },
+        {
+          "en": "12 m⁻¹",
+          "hi": "12 m⁻¹"
+        },
+        {
+          "en": "3 m⁻¹",
+          "hi": "3 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A uniform heavy rope of length 10 m hangs vertically from a rigid support (g = 10 m/s²). A transverse pulse is generated at its bottom end. How much time does the pulse take to reach the top support?",
+        "hi": "ओलंपियाड स्तर: 10 m लंबाई की एक एकसमान भारी रस्सी एक दृढ़ आधार से ऊर्ध्वाधर लटकी है (g = 10 m/s²)। इसके निचले सिरे पर एक अनुप्रस्थ स्पंद उत्पन्न किया जाता है। स्पंद को ऊपरी आधार तक पहुँचने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Two strings of equal length L and linear mass densities μ and 4μ are joined end-to-end under the same tension and fixed at both outer ends. In the lowest-frequency standing-wave mode for which the joint is a node, what is the total number of antinodes (loops) on the composite string?",
+        "hi": "ओलंपियाड स्तर: समान लंबाई L तथा रैखिक द्रव्यमान घनत्व μ और 4μ वाले दो तारों को समान तनाव के अंतर्गत जोड़कर दोनों बाहरी सिरों पर कसा गया है। सबसे कम आवृत्ति वाली अप्रगामी तरंग विधा में, जहाँ जोड़ एक निस्पंद है, कुल प्रस्पंदों (लूपों) की संख्या कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific wave speed v = 12 m/s with wave number k = 4 m⁻¹, what ω is required?",
+        "hi": "तरंग संख्या k = 4 m⁻¹ के साथ विशिष्ट तरंग चाल v = 12 m/s प्राप्त करने के लिए कितना कोणीय आवृत्ति ω आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "58 rad/s",
+          "hi": "58 rad/s"
+        },
+        {
+          "en": "48 rad/s",
+          "hi": "48 rad/s"
+        },
+        {
+          "en": "96 rad/s",
+          "hi": "96 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If ω is increased by 50% and wave number k is decreased by 25%, how does specific wave speed v change?",
+        "hi": "यदि कोणीय आवृत्ति ω में 50% की वृद्धि और तरंग संख्या k में 25% की कमी की जाए, तो विशिष्ट तरंग चाल v कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q230",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For acoustic pressure-displacement at fixed kA strain amplitude, how does doubling bulk modulus B affect pressure amplitude ΔP_0?",
+        "hi": "नियत kA विकृति आयाम पर ध्वनिक दाब-विस्थापन कला में आयतन गुणांक B दुगुना करने पर दाब आयाम ΔP_0 पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When T_st is 54 N, the measured specific linear density μ is 9 kg/m. Find the value of speed squared v².",
+        "hi": "जब डोरी तनाव T_st 54 N हो, तो मापा गया विशिष्ट रैखिक घनत्व μ 9 kg/m है। चाल वर्ग v² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "12 m²/s²",
+          "hi": "12 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific linear density μ = 18 kg/m with speed squared v² = 4 m²/s², what T_st is required?",
+        "hi": "चाल वर्ग v² = 4 m²/s² के साथ विशिष्ट रैखिक घनत्व μ = 18 kg/m प्राप्त करने के लिए कितना डोरी तनाव T_st आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "82 N",
+          "hi": "82 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "144 N",
+          "hi": "144 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If T_st is increased by 50% and speed squared v² is decreased by 25%, how does specific linear density μ change?",
+        "hi": "यदि डोरी तनाव T_st में 50% की वृद्धि और चाल वर्ग v² में 25% की कमी की जाए, तो विशिष्ट रैखिक घनत्व μ कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In decibel sound level step, decibel factor 10 is 10 dB and decade log₁₀(I/I₀) is 6. Calculate sound level β.",
+        "hi": "डेसीबल ध्वनि स्तर चरण में डेसीबल गुणक 10 = 10 dB तथा दशक log₁₀(I/I₀) = 6 है। ध्वनि स्तर β की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 dB",
+          "hi": "120 dB"
+        },
+        {
+          "en": "60 dB",
+          "hi": "60 dB"
+        },
+        {
+          "en": "62 dB",
+          "hi": "62 dB"
+        },
+        {
+          "en": "30 dB",
+          "hi": "30 dB"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When P_w is 72 W, the measured specific (1/2)μv factor is 12 kg/s. Find the value of ω²A² product.",
+        "hi": "जब औसत तरंग शक्ति P_w 72 W हो, तो मापा गया विशिष्ट (1/2)μv गुणक 12 kg/s है। ω²A² गुणनफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "12 m²/s²",
+          "hi": "12 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q236",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific (1/2)μv factor = 24 kg/s with ω²A² product = 4 m²/s², what P_w is required?",
+        "hi": "ω²A² गुणनफल = 4 m²/s² के साथ विशिष्ट (1/2)μv गुणक = 24 kg/s प्राप्त करने के लिए कितना औसत तरंग शक्ति P_w आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "106 W",
+          "hi": "106 W"
+        },
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "192 W",
+          "hi": "192 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If P_w is increased by 50% and ω²A² product is decreased by 25%, how does specific (1/2)μv factor change?",
+        "hi": "यदि औसत तरंग शक्ति P_w में 50% की वृद्धि और ω²A² गुणनफल में 25% की कमी की जाए, तो विशिष्ट (1/2)μv गुणक कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During decibel sound level step, sound level β equals 108 dB at decade log₁₀(I/I₀) = 7.2. Find decibel factor 10.",
+        "hi": "डेसीबल ध्वनि स्तर चरण के दौरान दशक log₁₀(I/I₀) = 7.2 पर ध्वनि स्तर β = 108 dB है। डेसीबल गुणक 10 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 dB",
+          "hi": "7 dB"
+        },
+        {
+          "en": "30 dB",
+          "hi": "30 dB"
+        },
+        {
+          "en": "15 dB",
+          "hi": "15 dB"
+        },
+        {
+          "en": "17 dB",
+          "hi": "17 dB"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific wave number k = 30 rad/m with path difference Δx = 4 m, what Δφ is required?",
+        "hi": "पथांतर Δx = 4 m के साथ विशिष्ट तरंग संख्या k = 30 rad/m प्राप्त करने के लिए कितना कलांतर Δφ आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "130 rad",
+          "hi": "130 rad"
+        },
+        {
+          "en": "120 rad",
+          "hi": "120 rad"
+        },
+        {
+          "en": "240 rad",
+          "hi": "240 rad"
+        },
+        {
+          "en": "60 rad",
+          "hi": "60 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A decibel sound level step measurement yields sound level β = 150 dB when decibel factor 10 is 20 dB. Determine decade log₁₀(I/I₀).",
+        "hi": "डेसीबल ध्वनि स्तर चरण मापन में डेसीबल गुणक 10 = 20 dB पर ध्वनि स्तर β = 150 dB मिलता है। दशक log₁₀(I/I₀) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3.75",
+          "hi": "3.75"
+        },
+        {
+          "en": "11.25",
+          "hi": "11.25"
+        },
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When f_n is 108 Hz, the measured specific harmonic order n is 18. Find the value of fundamental f_1.",
+        "hi": "जब संन्नादी आवृत्ति f_n 108 Hz हो, तो मापा गया विशिष्ट संन्नादी क्रम n 18 है। मूल आवृत्ति f_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific harmonic order n = 36  with fundamental f_1 = 4 Hz, what f_n is required?",
+        "hi": "मूल आवृत्ति f_1 = 4 Hz के साथ विशिष्ट संन्नादी क्रम n = 36  प्राप्त करने के लिए कितना संन्नादी आवृत्ति f_n आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "144 Hz",
+          "hi": "144 Hz"
+        },
+        {
+          "en": "288 Hz",
+          "hi": "288 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "154 Hz",
+          "hi": "154 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If f_n is increased by 50% and fundamental f_1 is decreased by 25%, how does specific harmonic order n change?",
+        "hi": "यदि संन्नादी आवृत्ति f_n में 50% की वृद्धि और मूल आवृत्ति f_1 में 25% की कमी की जाए, तो विशिष्ट संन्नादी क्रम n कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q244",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In decibel sound level step, which physical principle governs sound level β?",
+        "hi": "डेसीबल ध्वनि स्तर चरण में ध्वनि स्तर β को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Every 10 dB rise multiplies acoustic intensity by a factor of 10",
+          "hi": "प्रत्येक 10 dB वृद्धि पर ध्वनि तीव्रता 10 गुना बढ़ जाती है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q245",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When f_m is 126 Hz, the measured specific odd integer (2m−1) is 21. Find the value of fundamental f_1.",
+        "hi": "जब विषम संन्नादी f_m 126 Hz हो, तो मापा गया विशिष्ट विषम पूर्णांक (2m−1) 21 है। मूल आवृत्ति f_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        },
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific odd integer (2m−1) = 42  with fundamental f_1 = 4 Hz, what f_m is required?",
+        "hi": "मूल आवृत्ति f_1 = 4 Hz के साथ विशिष्ट विषम पूर्णांक (2m−1) = 42  प्राप्त करने के लिए कितना विषम संन्नादी f_m आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "168 Hz",
+          "hi": "168 Hz"
+        },
+        {
+          "en": "336 Hz",
+          "hi": "336 Hz"
+        },
+        {
+          "en": "84 Hz",
+          "hi": "84 Hz"
+        },
+        {
+          "en": "178 Hz",
+          "hi": "178 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q247",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For decibel sound level step at fixed decade log₁₀(I/I₀), how does doubling decibel factor 10 affect sound level β?",
+        "hi": "नियत दशक log₁₀(I/I₀) पर डेसीबल ध्वनि स्तर चरण में डेसीबल गुणक 10 दुगुना करने पर ध्वनि स्तर β पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q248",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Quincke tube interference, path doubling 2 is 2 and trombone slide shift ΔL is 0.085 m. Calculate total path shift Δx.",
+        "hi": "क्विंके नली व्यतिकरण में पथ द्विगुणन 2 = 2 तथा स्लाइड विस्थापन ΔL = 0.085 m है। कुल पथांतर Δx की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.09 m",
+          "hi": "0.09 m"
+        },
+        {
+          "en": "0.26 m",
+          "hi": "0.26 m"
+        },
+        {
+          "en": "0.17 m",
+          "hi": "0.17 m"
+        },
+        {
+          "en": "0.34 m",
+          "hi": "0.34 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q249",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When I_s is 162 W/m², the measured specific source power P is 27 W. Find the value of inverse 4πr².",
+        "hi": "जब ध्वनि तीव्रता I_s 162 W/m² हो, तो मापा गया विशिष्ट स्रोत शक्ति P 27 W है। व्युत्क्रम 4πr² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m⁻²",
+          "hi": "12 m⁻²"
+        },
+        {
+          "en": "3 m⁻²",
+          "hi": "3 m⁻²"
+        },
+        {
+          "en": "16 m⁻²",
+          "hi": "16 m⁻²"
+        },
+        {
+          "en": "6 m⁻²",
+          "hi": "6 m⁻²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific source power P = 54 W with inverse 4πr² = 4 m⁻², what I_s is required?",
+        "hi": "व्युत्क्रम 4πr² = 4 m⁻² के साथ विशिष्ट स्रोत शक्ति P = 54 W प्राप्त करने के लिए कितना ध्वनि तीव्रता I_s आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "216 W/m²",
+          "hi": "216 W/m²"
+        },
+        {
+          "en": "432 W/m²",
+          "hi": "432 W/m²"
+        },
+        {
+          "en": "108 W/m²",
+          "hi": "108 W/m²"
+        },
+        {
+          "en": "226 W/m²",
+          "hi": "226 W/m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If I_s is increased by 50% and inverse 4πr² is decreased by 25%, how does specific source power P change?",
+        "hi": "यदि ध्वनि तीव्रता I_s में 50% की वृद्धि और व्युत्क्रम 4πr² में 25% की कमी की जाए, तो विशिष्ट स्रोत शक्ति P कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Quincke tube interference, total path shift Δx equals 0.306 m at trombone slide shift ΔL = 0.102 m. Find path doubling 2.",
+        "hi": "क्विंके नली व्यतिकरण के दौरान स्लाइड विस्थापन ΔL = 0.102 m पर कुल पथांतर Δx = 0.306 m है। पथ द्विगुणन 2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When ΔP_0 is 180 Pa, the measured specific bulk modulus B is 30 kPa. Find the value of strain amplitude ks_0.",
+        "hi": "जब दाब आयाम ΔP_0 180 Pa हो, तो मापा गया विशिष्ट आयतन गुणांक B 30 kPa है। विकृति आयाम ks_0 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 ×10⁻³",
+          "hi": "12 ×10⁻³"
+        },
+        {
+          "en": "3 ×10⁻³",
+          "hi": "3 ×10⁻³"
+        },
+        {
+          "en": "16 ×10⁻³",
+          "hi": "16 ×10⁻³"
+        },
+        {
+          "en": "6 ×10⁻³",
+          "hi": "6 ×10⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific bulk modulus B = 60 kPa with strain amplitude ks_0 = 4 ×10⁻³, what ΔP_0 is required?",
+        "hi": "विकृति आयाम ks_0 = 4 ×10⁻³ के साथ विशिष्ट आयतन गुणांक B = 60 kPa प्राप्त करने के लिए कितना दाब आयाम ΔP_0 आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "240 Pa",
+          "hi": "240 Pa"
+        },
+        {
+          "en": "480 Pa",
+          "hi": "480 Pa"
+        },
+        {
+          "en": "120 Pa",
+          "hi": "120 Pa"
+        },
+        {
+          "en": "250 Pa",
+          "hi": "250 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If ΔP_0 is increased by 50% and strain amplitude ks_0 is decreased by 25%, how does specific bulk modulus B change?",
+        "hi": "यदि दाब आयाम ΔP_0 में 50% की वृद्धि और विकृति आयाम ks_0 में 25% की कमी की जाए, तो विशिष्ट आयतन गुणांक B कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Quincke tube interference measurement yields total path shift Δx = 0.425 m when path doubling 2 is 4. Determine trombone slide shift ΔL.",
+        "hi": "क्विंके नली व्यतिकरण मापन में पथ द्विगुणन 2 = 4 पर कुल पथांतर Δx = 0.425 m मिलता है। स्लाइड विस्थापन ΔL ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.11 m",
+          "hi": "0.11 m"
+        },
+        {
+          "en": "0.21 m",
+          "hi": "0.21 m"
+        },
+        {
+          "en": "0.05 m",
+          "hi": "0.05 m"
+        },
+        {
+          "en": "0.16 m",
+          "hi": "0.16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q257",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When f_app is 198 Hz, the measured specific emitted freq f_0 is 33 Hz. Find the value of ratio v/(v−v_s).",
+        "hi": "जब आभासी आवृत्ति f_app 198 Hz हो, तो मापा गया विशिष्ट उत्सर्जित आवृत्ति f_0 33 Hz है। अनुपात v/(v−v_s) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific emitted freq f_0 = 66 Hz with ratio v/(v−v_s) = 4, what f_app is required?",
+        "hi": "अनुपात v/(v−v_s) = 4 के साथ विशिष्ट उत्सर्जित आवृत्ति f_0 = 66 Hz प्राप्त करने के लिए कितना आभासी आवृत्ति f_app आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "264 Hz",
+          "hi": "264 Hz"
+        },
+        {
+          "en": "528 Hz",
+          "hi": "528 Hz"
+        },
+        {
+          "en": "132 Hz",
+          "hi": "132 Hz"
+        },
+        {
+          "en": "274 Hz",
+          "hi": "274 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q259",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If f_app is increased by 50% and ratio v/(v−v_s) is decreased by 25%, how does specific emitted freq f_0 change?",
+        "hi": "यदि आभासी आवृत्ति f_app में 50% की वृद्धि और अनुपात v/(v−v_s) में 25% की कमी की जाए, तो विशिष्ट उत्सर्जित आवृत्ति f_0 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q260",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Quincke tube interference, which physical principle governs total path shift Δx?",
+        "hi": "क्विंके नली व्यतिकरण में कुल पथांतर Δx को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Pulling U-tube slide by λ/4 shifts total path by λ/2 to cancel sound",
+          "hi": "नली को λ/4 खींचने पर पथांतर λ/2 बदलकर ध्वनि निरस्त करता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q261",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific source freq f_0 = 72 Hz with ratio (v+v_o)/v = 4, what f_obs is required?",
+        "hi": "अनुपात (v+v_o)/v = 4 के साथ विशिष्ट स्रोत आवृत्ति f_0 = 72 Hz प्राप्त करने के लिए कितना श्रोता आवृत्ति f_obs आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "576 Hz",
+          "hi": "576 Hz"
+        },
+        {
+          "en": "144 Hz",
+          "hi": "144 Hz"
+        },
+        {
+          "en": "298 Hz",
+          "hi": "298 Hz"
+        },
+        {
+          "en": "288 Hz",
+          "hi": "288 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q262",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Quincke tube interference at fixed trombone slide shift ΔL, how does doubling path doubling 2 affect total path shift Δx?",
+        "hi": "नियत स्लाइड विस्थापन ΔL पर क्विंके नली व्यतिकरण में पथ द्विगुणन 2 दुगुना करने पर कुल पथांतर Δx पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When L_seg is 234 cm, the measured specific number of loops p is 39. Find the value of half wavelength λ/2.",
+        "hi": "जब लूप लंबाई L_seg 234 cm हो, तो मापा गया विशिष्ट लूप संख्या p 39 है। अर्ध तरंगदैर्घ्य λ/2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific number of loops p = 78  with half wavelength λ/2 = 4 cm, what L_seg is required?",
+        "hi": "अर्ध तरंगदैर्घ्य λ/2 = 4 cm के साथ विशिष्ट लूप संख्या p = 78  प्राप्त करने के लिए कितना लूप लंबाई L_seg आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "156 cm",
+          "hi": "156 cm"
+        },
+        {
+          "en": "322 cm",
+          "hi": "322 cm"
+        },
+        {
+          "en": "312 cm",
+          "hi": "312 cm"
+        },
+        {
+          "en": "624 cm",
+          "hi": "624 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If L_seg is increased by 50% and half wavelength λ/2 is decreased by 25%, how does specific number of loops p change?",
+        "hi": "यदि लूप लंबाई L_seg में 50% की वृद्धि और अर्ध तरंगदैर्घ्य λ/2 में 25% की कमी की जाए, तो विशिष्ट लूप संख्या p कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In string power transmission, impedance ½μv is 0.5 kg/s and ω²A² factor is 0.04 m²/s². Calculate transmitted power P_avg.",
+        "hi": "डोरी शक्ति संचरण में प्रतिबाधा ½μv = 0.5 kg/s तथा ω²A² गुणक = 0.04 m²/s² है। संचरित शक्ति P_avg की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.04 W",
+          "hi": "0.04 W"
+        },
+        {
+          "en": "0.01 W",
+          "hi": "0.01 W"
+        },
+        {
+          "en": "0.03 W",
+          "hi": "0.03 W"
+        },
+        {
+          "en": "0.02 W",
+          "hi": "0.02 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When e is 252 cm, the measured specific pipe radius r is 42 cm. Find the value of Rayleigh factor 0.6.",
+        "hi": "जब अंत्य संशोधन e 252 cm हो, तो मापा गया विशिष्ट पाइप त्रिज्या r 42 cm है। रैले गुणक 0.6 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific pipe radius r = 84 cm with Rayleigh factor 0.6 = 4, what e is required?",
+        "hi": "रैले गुणक 0.6 = 4 के साथ विशिष्ट पाइप त्रिज्या r = 84 cm प्राप्त करने के लिए कितना अंत्य संशोधन e आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "168 cm",
+          "hi": "168 cm"
+        },
+        {
+          "en": "346 cm",
+          "hi": "346 cm"
+        },
+        {
+          "en": "336 cm",
+          "hi": "336 cm"
+        },
+        {
+          "en": "672 cm",
+          "hi": "672 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During string power transmission, transmitted power P_avg equals 0.036 W at ω²A² factor = 0.048 m²/s². Find impedance ½μv.",
+        "hi": "डोरी शक्ति संचरण के दौरान ω²A² गुणक = 0.048 m²/s² पर संचरित शक्ति P_avg = 0.036 W है। प्रतिबाधा ½μv ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.75 kg/s",
+          "hi": "0.75 kg/s"
+        },
+        {
+          "en": "1.5 kg/s",
+          "hi": "1.5 kg/s"
+        },
+        {
+          "en": "0.38 kg/s",
+          "hi": "0.38 kg/s"
+        },
+        {
+          "en": "1.12 kg/s",
+          "hi": "1.12 kg/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When v_max is 270 m/s, the measured specific angular freq ω is 45 rad/s. Find the value of amplitude A.",
+        "hi": "जब अधिकतम कण चाल v_max 270 m/s हो, तो मापा गया विशिष्ट कोणीय आवृत्ति ω 45 rad/s है। आयाम A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific angular freq ω = 90 rad/s with amplitude A = 4 mm, what v_max is required?",
+        "hi": "आयाम A = 4 mm के साथ विशिष्ट कोणीय आवृत्ति ω = 90 rad/s प्राप्त करने के लिए कितना अधिकतम कण चाल v_max आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "370 m/s",
+          "hi": "370 m/s"
+        },
+        {
+          "en": "360 m/s",
+          "hi": "360 m/s"
+        },
+        {
+          "en": "720 m/s",
+          "hi": "720 m/s"
+        },
+        {
+          "en": "180 m/s",
+          "hi": "180 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q272",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If v_max is increased by 50% and amplitude A is decreased by 25%, how does specific angular freq ω change?",
+        "hi": "यदि अधिकतम कण चाल v_max में 50% की वृद्धि और आयाम A में 25% की कमी की जाए, तो विशिष्ट कोणीय आवृत्ति ω कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q273",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A string power transmission measurement yields transmitted power P_avg = 0.05 W when impedance ½μv is 1 kg/s. Determine ω²A² factor.",
+        "hi": "डोरी शक्ति संचरण मापन में प्रतिबाधा ½μv = 1 kg/s पर संचरित शक्ति P_avg = 0.05 W मिलता है। ω²A² गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.08 m²/s²",
+          "hi": "0.08 m²/s²"
+        },
+        {
+          "en": "0.05 m²/s²",
+          "hi": "0.05 m²/s²"
+        },
+        {
+          "en": "0.1 m²/s²",
+          "hi": "0.1 m²/s²"
+        },
+        {
+          "en": "0.03 m²/s²",
+          "hi": "0.03 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When a_max is 288 m/s², the measured specific ω² factor is 48 s⁻². Find the value of amplitude A.",
+        "hi": "जब अधिकतम कण त्वरण 288 m/s² हो, तो मापा गया विशिष्ट ω² गुणक 48 s⁻² है। आयाम A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific ω² factor = 96 s⁻² with amplitude A = 4 mm, what a_max is required?",
+        "hi": "आयाम A = 4 mm के साथ विशिष्ट ω² गुणक = 96 s⁻² प्राप्त करने के लिए कितना अधिकतम कण त्वरण आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "394 m/s²",
+          "hi": "394 m/s²"
+        },
+        {
+          "en": "384 m/s²",
+          "hi": "384 m/s²"
+        },
+        {
+          "en": "768 m/s²",
+          "hi": "768 m/s²"
+        },
+        {
+          "en": "192 m/s²",
+          "hi": "192 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q276",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In string power transmission, which physical principle governs transmitted power P_avg?",
+        "hi": "डोरी शक्ति संचरण में संचरित शक्ति P_avg को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Mechanical power flows at wave speed v along a taut string",
+          "hi": "यांत्रिक शक्ति तनी डोरी के अनुदिश तरंग चाल v से प्रवाहित होती है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When f_son is 306 Hz, the measured specific frequency factor 1/(2L) is 51 m⁻¹. Find the value of wave speed v.",
+        "hi": "जब सोनोमीटर आवृत्ति 306 Hz हो, तो मापा गया विशिष्ट गुणक 1/(2L) 51 m⁻¹ है। तरंग चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q278",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific frequency factor 1/(2L) = 102 m⁻¹ with wave speed v = 4 m/s, what f_son is required?",
+        "hi": "तरंग चाल v = 4 m/s के साथ विशिष्ट गुणक 1/(2L) = 102 m⁻¹ प्राप्त करने के लिए कितना सोनोमीटर आवृत्ति आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "408 Hz",
+          "hi": "408 Hz"
+        },
+        {
+          "en": "816 Hz",
+          "hi": "816 Hz"
+        },
+        {
+          "en": "204 Hz",
+          "hi": "204 Hz"
+        },
+        {
+          "en": "418 Hz",
+          "hi": "418 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q279",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For string power transmission at fixed ω²A² factor, how does doubling impedance ½μv affect transmitted power P_avg?",
+        "hi": "नियत ω²A² गुणक पर डोरी शक्ति संचरण में प्रतिबाधा ½μv दुगुना करने पर संचरित शक्ति P_avg पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When A_max is 324 mm, the measured specific amplitudes sum is 54 mm. Find the value of unit multiplier.",
+        "hi": "जब अधिकतम आयाम A_max 324 mm हो, तो मापा गया विशिष्ट आयाम योग 54 mm है। इकाई गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific amplitudes sum = 108 mm with unit multiplier = 4, what A_max is required?",
+        "hi": "इकाई गुणक = 4 के साथ विशिष्ट आयाम योग = 108 mm प्राप्त करने के लिए कितना अधिकतम आयाम A_max आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "864 mm",
+          "hi": "864 mm"
+        },
+        {
+          "en": "216 mm",
+          "hi": "216 mm"
+        },
+        {
+          "en": "442 mm",
+          "hi": "442 mm"
+        },
+        {
+          "en": "432 mm",
+          "hi": "432 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q282",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If A_max is increased by 50% and unit multiplier is decreased by 25%, how does specific amplitudes sum change?",
+        "hi": "यदि अधिकतम आयाम A_max में 50% की वृद्धि और इकाई गुणक में 25% की कमी की जाए, तो विशिष्ट आयाम योग कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q283",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In reflection at rigid boundary, pi phase jump is 3.14 rad and boundary factor is 1. Calculate reflected phase jump.",
+        "hi": "दृढ़ परिसीमा पर परावर्तन में π कला विस्थापन = 3.14 rad तथा परिसीमा गुणक = 1 है। परावर्तित कलांतर की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.14 rad",
+          "hi": "3.14 rad"
+        },
+        {
+          "en": "6.28 rad",
+          "hi": "6.28 rad"
+        },
+        {
+          "en": "1.57 rad",
+          "hi": "1.57 rad"
+        },
+        {
+          "en": "4.71 rad",
+          "hi": "4.71 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q284",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When sin α is 342, the measured specific sound speed v is 57 m/s. Find the value of inverse source speed 1/v_s.",
+        "hi": "जब शॉक कोण sin α 342 हो, तो मापा गया विशिष्ट ध्वनि चाल v 57 m/s है। व्युत्क्रम स्रोत चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 s/m",
+          "hi": "3 s/m"
+        },
+        {
+          "en": "16 s/m",
+          "hi": "16 s/m"
+        },
+        {
+          "en": "6 s/m",
+          "hi": "6 s/m"
+        },
+        {
+          "en": "12 s/m",
+          "hi": "12 s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q285",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific sound speed v = 114 m/s with inverse source speed 1/v_s = 4 s/m, what sin α is required?",
+        "hi": "व्युत्क्रम स्रोत चाल = 4 s/m के साथ विशिष्ट ध्वनि चाल v = 114 m/s प्राप्त करने के लिए कितना शॉक कोण sin α आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "912",
+          "hi": "912"
+        },
+        {
+          "en": "228",
+          "hi": "228"
+        },
+        {
+          "en": "466",
+          "hi": "466"
+        },
+        {
+          "en": "456",
+          "hi": "456"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During reflection at rigid boundary, reflected phase jump equals 5.652 rad at boundary factor = 1.2. Find pi phase jump.",
+        "hi": "दृढ़ परिसीमा पर परावर्तन के दौरान परिसीमा गुणक = 1.2 पर परावर्तित कलांतर = 5.652 rad है। π कला विस्थापन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.06 rad",
+          "hi": "7.06 rad"
+        },
+        {
+          "en": "4.71 rad",
+          "hi": "4.71 rad"
+        },
+        {
+          "en": "9.42 rad",
+          "hi": "9.42 rad"
+        },
+        {
+          "en": "2.35 rad",
+          "hi": "2.35 rad"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific round trip 2d = 120 m with inverse sound speed 1/v = 4 s/m, what t_e is required?",
+        "hi": "व्युत्क्रम ध्वनि चाल = 4 s/m के साथ विशिष्ट द्विपथ दूरी 2d = 120 m प्राप्त करने के लिए कितना प्रतिध्वनि समय t_e आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "490 s",
+          "hi": "490 s"
+        },
+        {
+          "en": "480 s",
+          "hi": "480 s"
+        },
+        {
+          "en": "960 s",
+          "hi": "960 s"
+        },
+        {
+          "en": "240 s",
+          "hi": "240 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If t_e is increased by 50% and inverse sound speed 1/v is decreased by 25%, how does specific round trip 2d change?",
+        "hi": "यदि प्रतिध्वनि समय t_e में 50% की वृद्धि और व्युत्क्रम ध्वनि चाल में 25% की कमी की जाए, तो विशिष्ट द्विपथ दूरी 2d कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q289",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In reflection at rigid boundary, which physical principle governs reflected phase jump?",
+        "hi": "दृढ़ परिसीमा पर परावर्तन में परावर्तित कलांतर को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Rigid end inverts transverse pulse (π shift); free end reflects upright",
+          "hi": "दृढ़ सिरा तरंग को उलट देता है (π कलांतर); मुक्त सिरा सीधा परावर्तित करता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q290",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For reflection at rigid boundary at fixed boundary factor, how does doubling pi phase jump affect reflected phase jump?",
+        "hi": "नियत परिसीमा गुणक पर दृढ़ परिसीमा पर परावर्तन में π कला विस्थापन दुगुना करने पर परावर्तित कलांतर पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In wave group velocity dispersion, dispersion slope is 1 and dω/dk derivative is 25 m/s. Calculate group velocity v_g.",
+        "hi": "तरंग समूह वेग परिक्षेपण में परिक्षेपण ढाल = 1 तथा dω/dk अवकलज = 25 m/s है। समूह वेग v_g की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 m/s",
+          "hi": "25 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When R_amp is 414, the measured specific ΔZ difference is 69 rayl. Find the value of inverse Z₁+Z₂.",
+        "hi": "जब परावर्तन गुणांक 414 हो, तो मापा गया विशिष्ट ΔZ अंतर 69 rayl है। व्युत्क्रम Z₁+Z₂ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rayl⁻¹",
+          "hi": "3 rayl⁻¹"
+        },
+        {
+          "en": "16 rayl⁻¹",
+          "hi": "16 rayl⁻¹"
+        },
+        {
+          "en": "6 rayl⁻¹",
+          "hi": "6 rayl⁻¹"
+        },
+        {
+          "en": "12 rayl⁻¹",
+          "hi": "12 rayl⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific ΔZ difference = 138 rayl with inverse Z₁+Z₂ = 4 rayl⁻¹, what R_amp is required?",
+        "hi": "व्युत्क्रम Z₁+Z₂ = 4 rayl⁻¹ के साथ विशिष्ट ΔZ अंतर = 138 rayl प्राप्त करने के लिए कितना परावर्तन गुणांक आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "1104",
+          "hi": "1104"
+        },
+        {
+          "en": "276",
+          "hi": "276"
+        },
+        {
+          "en": "562",
+          "hi": "562"
+        },
+        {
+          "en": "552",
+          "hi": "552"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During wave group velocity dispersion, group velocity v_g equals 45 m/s at dω/dk derivative = 30 m/s. Find dispersion slope.",
+        "hi": "तरंग समूह वेग परिक्षेपण के दौरान dω/dk अवकलज = 30 m/s पर समूह वेग v_g = 45 m/s है। परिक्षेपण ढाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.25",
+          "hi": "2.25"
+        },
+        {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0.75",
+          "hi": "0.75"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q295",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When f_new is 432 Hz, the measured specific reference f_ref is 72 Hz. Find the value of beat offset.",
+        "hi": "जब नई आवृत्ति f_new 432 Hz हो, तो मापा गया विशिष्ट संदर्भ f_ref 72 Hz है। विस्पंद अंतर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        },
+        {
+          "en": "6 Hz",
+          "hi": "6 Hz"
+        },
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "3 Hz",
+          "hi": "3 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific reference f_ref = 144 Hz with beat offset = 4 Hz, what f_new is required?",
+        "hi": "विस्पंद अंतर = 4 Hz के साथ विशिष्ट संदर्भ f_ref = 144 Hz प्राप्त करने के लिए कितना नई आवृत्ति f_new आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "288 Hz",
+          "hi": "288 Hz"
+        },
+        {
+          "en": "586 Hz",
+          "hi": "586 Hz"
+        },
+        {
+          "en": "576 Hz",
+          "hi": "576 Hz"
+        },
+        {
+          "en": "1152 Hz",
+          "hi": "1152 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If f_new is increased by 50% and beat offset is decreased by 25%, how does specific reference f_ref change?",
+        "hi": "यदि नई आवृत्ति f_new में 50% की वृद्धि और विस्पंद अंतर में 25% की कमी की जाए, तो विशिष्ट संदर्भ f_ref कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A wave group velocity dispersion measurement yields group velocity v_g = 62.5 m/s when dispersion slope is 2. Determine dω/dk derivative.",
+        "hi": "तरंग समूह वेग परिक्षेपण मापन में परिक्षेपण ढाल = 2 पर समूह वेग v_g = 62.5 m/s मिलता है। dω/dk अवकलज ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.62 m/s",
+          "hi": "15.62 m/s"
+        },
+        {
+          "en": "46.88 m/s",
+          "hi": "46.88 m/s"
+        },
+        {
+          "en": "31.25 m/s",
+          "hi": "31.25 m/s"
+        },
+        {
+          "en": "62.5 m/s",
+          "hi": "62.5 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When m_st is 450 g, the measured specific linear density μ is 75 g/m. Find the value of string length L.",
+        "hi": "जब डोरी द्रव्यमान m_st 450 g हो, तो मापा गया विशिष्ट रैखिक घनत्व μ 75 g/m है। डोरी लंबाई L ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-waves_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific linear density μ = 150 g/m with string length L = 4 m, what m_st is required?",
+        "hi": "डोरी लंबाई L = 4 m के साथ विशिष्ट रैखिक घनत्व μ = 150 g/m प्राप्त करने के लिए कितना डोरी द्रव्यमान m_st आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "300 g",
+          "hi": "300 g"
+        },
+        {
+          "en": "610 g",
+          "hi": "610 g"
+        },
+        {
+          "en": "600 g",
+          "hi": "600 g"
+        },
+        {
+          "en": "1200 g",
+          "hi": "1200 g"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-waves_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wave speed v = ω/k = 20/2 = 10 m/s.",
+        "hi": "तरंग चाल v = ω/k = 20/2 = 10 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Identify ω and k from y = A sin(ωt − kx).",
+          "v = ω/k = 10 m/s."
+        ],
+        "hi": [
+          "ω और k की पहचान करें।",
+          "v = 10 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Fundamental frequency f = v/(4L) = 340/(4×0.25) = 340 Hz.",
+        "hi": "बंद आर्गन पाइप की मूल आवृत्ति f = v / (4L) = 340 / (4 × 0.25) = 340 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Convert L to meters and apply organ pipe formula.",
+          "Fundamental frequency f = v/(4L) = 340/(4×0.25) = 340 Hz."
+        ],
+        "hi": [
+          "बंद आर्गन पाइप की मूल आवृत्ति f = v / (4L) = 340 / (4 × 0.25) = 340 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From the governing constitutive relation for Frequency-Wavelength, v scales linearly with frequency f at fixed wavelength λ.",
+        "hi": "Frequency-Wavelength के संघटक संबंध से नियत तरंगदैर्घ्य λ पर तरंग चाल v, आवृत्ति f के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Frequency-Wavelength, v scales linearly with frequency f at fixed wavelength λ."
+        ],
+        "hi": [
+          "Frequency-Wavelength के संघटक संबंध से नियत तरंगदैर्घ्य λ पर तरंग चाल v, आवृत्ति f के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Fundamental frequency f = v/(2L) = 340/(2×0.5) = 340 Hz.",
+        "hi": "खुले आर्गन पाइप की मूल आवृत्ति f = v / (2L) = 340 / (2 × 0.5) = 340 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Convert L to meters and apply organ pipe formula.",
+          "Fundamental frequency f = v/(2L) = 340/(2×0.5) = 340 Hz."
+        ],
+        "hi": [
+          "खुले आर्गन पाइप की मूल आवृत्ति f = v / (2L) = 340 / (2 × 0.5) = 340 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v = (frequency f)·(wavelength λ) in the linear regime of Frequency-Wavelength, the slope d(v)/d(wavelength λ) equals frequency f.",
+        "hi": "Frequency-Wavelength के रैखिक क्षेत्र में ढाल d(तरंग चाल v)/d(तरंगदैर्घ्य λ) का मान आवृत्ति f के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since v = (frequency f)·(wavelength λ) in the linear regime of Frequency-Wavelength, the slope d(v)/d(wavelength λ) equals frequency f."
+        ],
+        "hi": [
+          "Frequency-Wavelength के रैखिक क्षेत्र में ढाल d(तरंग चाल v)/d(तरंगदैर्घ्य λ) का मान आवृत्ति f के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From the governing constitutive relation for Tension-Speed², T_st scales linearly with linear density μ at fixed speed squared v².",
+        "hi": "Tension-Speed² के संघटक संबंध से नियत चाल वर्ग v² पर डोरी तनाव T_st, रैखिक घनत्व μ के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Tension-Speed², T_st scales linearly with linear density μ at fixed speed squared v²."
+        ],
+        "hi": [
+          "Tension-Speed² के संघटक संबंध से नियत चाल वर्ग v² पर डोरी तनाव T_st, रैखिक घनत्व μ के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T_st = (linear density μ)·(speed squared v²) in the linear regime of Tension-Speed², the slope d(T_st)/d(speed squared v²) equals linear density μ.",
+        "hi": "Tension-Speed² के रैखिक क्षेत्र में ढाल d(डोरी तनाव T_st)/d(चाल वर्ग v²) का मान रैखिक घनत्व μ के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T_st = (linear density μ)·(speed squared v²) in the linear regime of Tension-Speed², the slope d(T_st)/d(speed squared v²) equals linear density μ."
+        ],
+        "hi": [
+          "Tension-Speed² के रैखिक क्षेत्र में ढाल d(डोरी तनाव T_st)/d(चाल वर्ग v²) का मान रैखिक घनत्व μ के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From the governing constitutive relation for Average Wave Power, P_w scales linearly with (1/2)μv factor at fixed ω²A² product.",
+        "hi": "Average Wave Power के संघटक संबंध से नियत ω²A² गुणनफल पर औसत तरंग शक्ति P_w, (1/2)μv गुणक के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Average Wave Power, P_w scales linearly with (1/2)μv factor at fixed ω²A² product."
+        ],
+        "hi": [
+          "Average Wave Power के संघटक संबंध से नियत ω²A² गुणनफल पर औसत तरंग शक्ति P_w, (1/2)μv गुणक के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since P_w = ((1/2)μv factor)·(ω²A² product) in the linear regime of Average Wave Power, the slope d(P_w)/d(ω²A² product) equals (1/2)μv factor.",
+        "hi": "Average Wave Power के रैखिक क्षेत्र में ढाल d(औसत तरंग शक्ति P_w)/d(ω²A² गुणनफल) का मान (1/2)μv गुणक के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since P_w = ((1/2)μv factor)·(ω²A² product) in the linear regime of Average Wave Power, the slope d(P_w)/d(ω²A² product) equals (1/2)μv factor."
+        ],
+        "hi": [
+          "Average Wave Power के रैखिक क्षेत्र में ढाल d(औसत तरंग शक्ति P_w)/d(ω²A² गुणनफल) का मान (1/2)μv गुणक के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying v = f·λ for harmonic wave speed v=fλ gives wave speed v = 340 m/s.",
+        "hi": "संनादी तरंग चाल v=fλ में v = f·λ से तरंग चाल v = 340 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying v = f·λ for harmonic wave speed v=fλ gives wave speed v = 340 m/s."
+        ],
+        "hi": [
+          "संनादी तरंग चाल v=fλ में v = f·λ से तरंग चाल v = 340 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting v = f·λ in harmonic wave speed v=fλ yields frequency f = 750 Hz.",
+        "hi": "संनादी तरंग चाल v=fλ में v = f·λ से आवृत्ति f = 750 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v = f·λ in harmonic wave speed v=fλ yields frequency f = 750 Hz."
+        ],
+        "hi": [
+          "संनादी तरंग चाल v=fλ में v = f·λ से आवृत्ति f = 750 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving v = f·λ for wavelength λ in harmonic wave speed v=fλ gives 0.85 m.",
+        "hi": "संनादी तरंग चाल v=fλ में v = f·λ से तरंगदैर्ध्य λ = 0.85 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving v = f·λ for wavelength λ in harmonic wave speed v=fλ gives 0.85 m."
+        ],
+        "hi": [
+          "संनादी तरंग चाल v=fλ में v = f·λ से तरंगदैर्ध्य λ = 0.85 m।"
+        ]
+      }
+    },
+    "physics-waves_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By v = f·λ, Frequency is fixed by the source while wavelength adapts to medium governs harmonic wave speed v=fλ.",
+        "hi": "v = f·λ के अनुसार आवृत्ति स्रोत तय करता है जबकि तरंगदैर्ध्य माध्यम पर निर्भर है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v = f·λ, Frequency is fixed by the source while wavelength adapts to medium governs harmonic wave speed v=fλ."
+        ],
+        "hi": [
+          "v = f·λ के अनुसार आवृत्ति स्रोत तय करता है जबकि तरंगदैर्ध्य माध्यम पर निर्भर है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From v = f·λ, wave speed v scales as Doubles with frequency f.",
+        "hi": "v = f·λ से तरंग चाल v दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v = f·λ, wave speed v scales as Doubles with frequency f."
+        ],
+        "hi": [
+          "v = f·λ से तरंग चाल v दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying v² = T·(1/μ) for stretched string wave speed gives squared wave speed v² = 16000 m²/s².",
+        "hi": "तनी डोरी तरंग चाल में v² = T·(1/μ) से वर्ग तरंग चाल v² = 16000 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Applying v² = T·(1/μ) for stretched string wave speed gives squared wave speed v² = 16000 m²/s²."
+        ],
+        "hi": [
+          "तनी डोरी तरंग चाल में v² = T·(1/μ) से वर्ग तरंग चाल v² = 16000 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting v² = T·(1/μ) in stretched string wave speed yields string tension T = 240 N.",
+        "hi": "तनी डोरी तरंग चाल में v² = T·(1/μ) से डोरी तनाव T = 240 N।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v² = T·(1/μ) in stretched string wave speed yields string tension T = 240 N."
+        ],
+        "hi": [
+          "तनी डोरी तरंग चाल में v² = T·(1/μ) से डोरी तनाव T = 240 N।"
+        ]
+      }
+    },
+    "physics-waves_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving v² = T·(1/μ) for inverse linear density 1/μ in stretched string wave speed gives 125 m/kg.",
+        "hi": "तनी डोरी तरंग चाल में v² = T·(1/μ) से व्युत्क्रम रैखिक घनत्व = 125 m/kg।"
+      },
+      "steps": {
+        "en": [
+          "Solving v² = T·(1/μ) for inverse linear density 1/μ in stretched string wave speed gives 125 m/kg."
+        ],
+        "hi": [
+          "तनी डोरी तरंग चाल में v² = T·(1/μ) से व्युत्क्रम रैखिक घनत्व = 125 m/kg।"
+        ]
+      }
+    },
+    "physics-waves_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By v² = T·(1/μ), Transverse wave speed depends on tension and mass per unit length governs stretched string wave speed.",
+        "hi": "v² = T·(1/μ) के अनुसार अनुप्रस्थ तरंग चाल तनाव व एकांक लंबाई द्रव्यमान पर निर्भर है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v² = T·(1/μ), Transverse wave speed depends on tension and mass per unit length governs stretched string wave speed."
+        ],
+        "hi": [
+          "v² = T·(1/μ) के अनुसार अनुप्रस्थ तरंग चाल तनाव व एकांक लंबाई द्रव्यमान पर निर्भर है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From v² = T·(1/μ), squared wave speed v² scales as Doubles with string tension T.",
+        "hi": "v² = T·(1/μ) से वर्ग तरंग चाल v² दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v² = T·(1/μ), squared wave speed v² scales as Doubles with string tension T."
+        ],
+        "hi": [
+          "v² = T·(1/μ) से वर्ग तरंग चाल v² दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying f_n = n·f_1 for open organ pipe harmonics gives harmonic frequency f_n = 660 Hz.",
+        "hi": "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से संनादी आवृत्ति f_n = 660 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying f_n = n·f_1 for open organ pipe harmonics gives harmonic frequency f_n = 660 Hz."
+        ],
+        "hi": [
+          "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से संनादी आवृत्ति f_n = 660 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting f_n = n·f_1 in open organ pipe harmonics yields harmonic order n = 4.5 .",
+        "hi": "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से संनादी क्रम n = 4.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting f_n = n·f_1 in open organ pipe harmonics yields harmonic order n = 4.5 ."
+        ],
+        "hi": [
+          "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से संनादी क्रम n = 4.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving f_n = n·f_1 for fundamental frequency f_1 in open organ pipe harmonics gives 275 Hz.",
+        "hi": "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से मूल आवृत्ति f_1 = 275 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving f_n = n·f_1 for fundamental frequency f_1 in open organ pipe harmonics gives 275 Hz."
+        ],
+        "hi": [
+          "खुला ऑर्गन पाइप संनादी में f_n = n·f_1 से मूल आवृत्ति f_1 = 275 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By f_n = n·f_1, Open pipes support both odd and even harmonics with antinodes at ends governs open organ pipe harmonics.",
+        "hi": "f_n = n·f_1 के अनुसार खुले पाइप दोनों सिरों पर प्रस्पंद के साथ सभी संनादी देते हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By f_n = n·f_1, Open pipes support both odd and even harmonics with antinodes at ends governs open organ pipe harmonics."
+        ],
+        "hi": [
+          "f_n = n·f_1 के अनुसार खुले पाइप दोनों सिरों पर प्रस्पंद के साथ सभी संनादी देते हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q024": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From f_n = n·f_1, harmonic frequency f_n scales as Doubles with harmonic order n.",
+        "hi": "f_n = n·f_1 से संनादी आवृत्ति f_n दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From f_n = n·f_1, harmonic frequency f_n scales as Doubles with harmonic order n."
+        ],
+        "hi": [
+          "f_n = n·f_1 से संनादी आवृत्ति f_n दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying f_m = (2k-1)·f_1 for closed organ pipe odd harmonics gives overtone frequency f_m = 750 Hz.",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से अधिस्वरक आवृत्ति f_m = 750 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying f_m = (2k-1)·f_1 for closed organ pipe odd harmonics gives overtone frequency f_m = 750 Hz."
+        ],
+        "hi": [
+          "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से अधिस्वरक आवृत्ति f_m = 750 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting f_m = (2k-1)·f_1 in closed organ pipe odd harmonics yields odd harmonic index = 7.5 .",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से विषम संनादी क्रम = 7.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting f_m = (2k-1)·f_1 in closed organ pipe odd harmonics yields odd harmonic index = 7.5 ."
+        ],
+        "hi": [
+          "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से विषम संनादी क्रम = 7.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving f_m = (2k-1)·f_1 for fundamental f_1 in closed organ pipe odd harmonics gives 187.5 Hz.",
+        "hi": "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से मूल आवृत्ति f_1 = 187.5 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving f_m = (2k-1)·f_1 for fundamental f_1 in closed organ pipe odd harmonics gives 187.5 Hz."
+        ],
+        "hi": [
+          "बंद ऑर्गन पाइप विषम संनादी में f_m = (2k-1)·f_1 से मूल आवृत्ति f_1 = 187.5 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By f_m = (2k-1)·f_1, Closed end enforces displacement node, allowing only odd harmonics governs closed organ pipe odd harmonics.",
+        "hi": "f_m = (2k-1)·f_1 के अनुसार बंद सिरे पर निस्पंद बनने से केवल विषम संनादी संभव हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By f_m = (2k-1)·f_1, Closed end enforces displacement node, allowing only odd harmonics governs closed organ pipe odd harmonics."
+        ],
+        "hi": [
+          "f_m = (2k-1)·f_1 के अनुसार बंद सिरे पर निस्पंद बनने से केवल विषम संनादी संभव हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From f_m = (2k-1)·f_1, overtone frequency f_m scales as Doubles with odd harmonic index.",
+        "hi": "f_m = (2k-1)·f_1 से अधिस्वरक आवृत्ति f_m दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From f_m = (2k-1)·f_1, overtone frequency f_m scales as Doubles with odd harmonic index."
+        ],
+        "hi": [
+          "f_m = (2k-1)·f_1 से अधिस्वरक आवृत्ति f_m दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying N = f_beat·t for acoustic beat counting gives total beats heard N = 20 .",
+        "hi": "ध्वनिक विस्पंद गणना में N = f_beat·t से सुने गए कुल विस्पंद N = 20 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying N = f_beat·t for acoustic beat counting gives total beats heard N = 20 ."
+        ],
+        "hi": [
+          "ध्वनिक विस्पंद गणना में N = f_beat·t से सुने गए कुल विस्पंद N = 20 ।"
+        ]
+      }
+    },
+    "physics-waves_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting N = f_beat·t in acoustic beat counting yields beat frequency |f₁-f₂| = 6 Hz.",
+        "hi": "ध्वनिक विस्पंद गणना में N = f_beat·t से विस्पंद आवृत्ति = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Inverting N = f_beat·t in acoustic beat counting yields beat frequency |f₁-f₂| = 6 Hz."
+        ],
+        "hi": [
+          "ध्वनिक विस्पंद गणना में N = f_beat·t से विस्पंद आवृत्ति = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving N = f_beat·t for observation time t in acoustic beat counting gives 6.25 s.",
+        "hi": "ध्वनिक विस्पंद गणना में N = f_beat·t से प्रेक्षण समय t = 6.25 s।"
+      },
+      "steps": {
+        "en": [
+          "Solving N = f_beat·t for observation time t in acoustic beat counting gives 6.25 s."
+        ],
+        "hi": [
+          "ध्वनिक विस्पंद गणना में N = f_beat·t से प्रेक्षण समय t = 6.25 s।"
+        ]
+      }
+    },
+    "physics-waves_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By N = f_beat·t, Periodic constructive and destructive interference produces beats governs acoustic beat counting.",
+        "hi": "N = f_beat·t के अनुसार आवर्ती संपोषी व विनाशी व्यतिकरण से विस्पंद उत्पन्न होते हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By N = f_beat·t, Periodic constructive and destructive interference produces beats governs acoustic beat counting."
+        ],
+        "hi": [
+          "N = f_beat·t के अनुसार आवर्ती संपोषी व विनाशी व्यतिकरण से विस्पंद उत्पन्न होते हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From N = f_beat·t, total beats heard N scales as Doubles with beat frequency |f₁-f₂|.",
+        "hi": "N = f_beat·t से सुने गए कुल विस्पंद N दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From N = f_beat·t, total beats heard N scales as Doubles with beat frequency |f₁-f₂|."
+        ],
+        "hi": [
+          "N = f_beat·t से सुने गए कुल विस्पंद N दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying f' = f·[v/(v-v_s)] for Doppler shift moving source gives apparent frequency f' = 660 Hz.",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से आभासी आवृत्ति f' = 660 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying f' = f·[v/(v-v_s)] for Doppler shift moving source gives apparent frequency f' = 660 Hz."
+        ],
+        "hi": [
+          "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से आभासी आवृत्ति f' = 660 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting f' = f·[v/(v-v_s)] in Doppler shift moving source yields source frequency f = 900 Hz.",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से स्रोत आवृत्ति f = 900 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Inverting f' = f·[v/(v-v_s)] in Doppler shift moving source yields source frequency f = 900 Hz."
+        ],
+        "hi": [
+          "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से स्रोत आवृत्ति f = 900 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving f' = f·[v/(v-v_s)] for Doppler factor v/(v-v_s) in Doppler shift moving source gives 1.375 .",
+        "hi": "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से डॉप्लर गुणक = 1.375 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving f' = f·[v/(v-v_s)] for Doppler factor v/(v-v_s) in Doppler shift moving source gives 1.375 ."
+        ],
+        "hi": [
+          "गतिशील स्रोत डॉप्लर विस्थापन में f' = f·[v/(v-v_s)] से डॉप्लर गुणक = 1.375 ।"
+        ]
+      }
+    },
+    "physics-waves_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By f' = f·[v/(v-v_s)], Approaching source compresses wavefronts in front of it governs Doppler shift moving source.",
+        "hi": "f' = f·[v/(v-v_s)] के अनुसार पास आता स्रोत आगे के तरंगाग्रों को संपीडित करता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By f' = f·[v/(v-v_s)], Approaching source compresses wavefronts in front of it governs Doppler shift moving source."
+        ],
+        "hi": [
+          "f' = f·[v/(v-v_s)] के अनुसार पास आता स्रोत आगे के तरंगाग्रों को संपीडित करता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From f' = f·[v/(v-v_s)], apparent frequency f' scales as Doubles with source frequency f.",
+        "hi": "f' = f·[v/(v-v_s)] से आभासी आवृत्ति f' दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From f' = f·[v/(v-v_s)], apparent frequency f' scales as Doubles with source frequency f."
+        ],
+        "hi": [
+          "f' = f·[v/(v-v_s)] से आभासी आवृत्ति f' दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying Δφ = k·Δx for progressive wave phase shift gives phase difference Δφ = 3 rad.",
+        "hi": "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से कलांतर Δφ = 3 rad।"
+      },
+      "steps": {
+        "en": [
+          "Applying Δφ = k·Δx for progressive wave phase shift gives phase difference Δφ = 3 rad."
+        ],
+        "hi": [
+          "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से कलांतर Δφ = 3 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting Δφ = k·Δx in progressive wave phase shift yields wave number k=2π/λ = 3 rad/m.",
+        "hi": "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से तरंग संख्या k = 3 rad/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Δφ = k·Δx in progressive wave phase shift yields wave number k=2π/λ = 3 rad/m."
+        ],
+        "hi": [
+          "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से तरंग संख्या k = 3 rad/m।"
+        ]
+      }
+    },
+    "physics-waves_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving Δφ = k·Δx for path separation Δx in progressive wave phase shift gives 1.875 m.",
+        "hi": "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से पथांतर Δx = 1.875 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving Δφ = k·Δx for path separation Δx in progressive wave phase shift gives 1.875 m."
+        ],
+        "hi": [
+          "प्रगामी तरंग कला विस्थापन में Δφ = k·Δx से पथांतर Δx = 1.875 m।"
+        ]
+      }
+    },
+    "physics-waves_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Δφ = k·Δx, Points separated by one full wavelength differ in phase by 2π governs progressive wave phase shift.",
+        "hi": "Δφ = k·Δx के अनुसार एक तरंगदैर्ध्य दूरी पर कलांतर 2π होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Δφ = k·Δx, Points separated by one full wavelength differ in phase by 2π governs progressive wave phase shift."
+        ],
+        "hi": [
+          "Δφ = k·Δx के अनुसार एक तरंगदैर्ध्य दूरी पर कलांतर 2π होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From Δφ = k·Δx, phase difference Δφ scales as Doubles with wave number k=2π/λ.",
+        "hi": "Δφ = k·Δx से कलांतर Δφ दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Δφ = k·Δx, phase difference Δφ scales as Doubles with wave number k=2π/λ."
+        ],
+        "hi": [
+          "Δφ = k·Δx से कलांतर Δφ दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Intensive properties depend only on material/state, not specimen dimensions.",
+        "hi": "गहन गुण केवल पदार्थ व अवस्था पर निर्भर करते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Intensive properties depend only on material/state, not specimen dimensions."
+        ],
+        "hi": [
+          "गहन गुण केवल पदार्थ व अवस्था पर निर्भर करते हैं।"
+        ]
+      }
+    },
+    "physics-waves_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear response laws express flux proportional to spatial or temporal gradient.",
+        "hi": "रैखिक अनुक्रिया नियम फ्लक्स को प्रवणता के समानुपाती बताते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Linear response laws express flux proportional to spatial or temporal gradient."
+        ],
+        "hi": [
+          "रैखिक अनुक्रिया नियम फ्लक्स को प्रवणता के समानुपाती बताते हैं।"
+        ]
+      }
+    },
+    "physics-waves_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = frequency f × wavelength λ, v = 20 m/s.",
+        "hi": "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से तरंग चाल v = 20 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = frequency f × wavelength λ, v = 20 m/s."
+        ],
+        "hi": [
+          "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से तरंग चाल v = 20 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging v = frequency f × wavelength λ gives frequency f = 15 Hz.",
+        "hi": "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से आवृत्ति f = 15 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging v = frequency f × wavelength λ gives frequency f = 15 Hz."
+        ],
+        "hi": [
+          "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से आवृत्ति f = 15 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving v = frequency f × wavelength λ for wavelength λ yields 4 m.",
+        "hi": "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से तरंगदैर्घ्य λ = 4 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving v = frequency f × wavelength λ for wavelength λ yields 4 m."
+        ],
+        "hi": [
+          "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ से तरंगदैर्घ्य λ = 4 m।"
+        ]
+      }
+    },
+    "physics-waves_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v = frequency f × wavelength λ is bilinear in frequency f and wavelength λ, scaling them by 2 and 3 multiplies v by 6.",
+        "hi": "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since v = frequency f × wavelength λ is bilinear in frequency f and wavelength λ, scaling them by 2 and 3 multiplies v by 6."
+        ],
+        "hi": [
+          "तरंग चाल v = आवृत्ति f × तरंगदैर्घ्य λ दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-waves_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using ω = wave speed v × wave number k, ω = 33 rad/s.",
+        "hi": "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से कोणीय आवृत्ति ω = 33 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Using ω = wave speed v × wave number k, ω = 33 rad/s."
+        ],
+        "hi": [
+          "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से कोणीय आवृत्ति ω = 33 rad/s।"
+        ]
+      }
+    },
+    "physics-waves_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging ω = wave speed v × wave number k gives wave speed v = 16 m/s.",
+        "hi": "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से तरंग चाल v = 16 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging ω = wave speed v × wave number k gives wave speed v = 16 m/s."
+        ],
+        "hi": [
+          "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से तरंग चाल v = 16 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving ω = wave speed v × wave number k for wave number k yields 5 m⁻¹.",
+        "hi": "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से तरंग संख्या k = 5 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving ω = wave speed v × wave number k for wave number k yields 5 m⁻¹."
+        ],
+        "hi": [
+          "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k से तरंग संख्या k = 5 m⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since ω = wave speed v × wave number k is bilinear in wave speed v and wave number k, scaling them by 2 and 3 multiplies ω by 6.",
+        "hi": "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since ω = wave speed v × wave number k is bilinear in wave speed v and wave number k, scaling them by 2 and 3 multiplies ω by 6."
+        ],
+        "hi": [
+          "कोणीय आवृत्ति ω = तरंग चाल v × तरंग संख्या k दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-waves_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using T_st = linear density μ × speed squared v², T_st = 48 N.",
+        "hi": "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से डोरी तनाव T_st = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "Using T_st = linear density μ × speed squared v², T_st = 48 N."
+        ],
+        "hi": [
+          "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से डोरी तनाव T_st = 48 N।"
+        ]
+      }
+    },
+    "physics-waves_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging T_st = linear density μ × speed squared v² gives linear density μ = 17 kg/m.",
+        "hi": "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से रैखिक घनत्व μ = 17 kg/m।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging T_st = linear density μ × speed squared v² gives linear density μ = 17 kg/m."
+        ],
+        "hi": [
+          "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से रैखिक घनत्व μ = 17 kg/m।"
+        ]
+      }
+    },
+    "physics-waves_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving T_st = linear density μ × speed squared v² for speed squared v² yields 6 m²/s².",
+        "hi": "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving T_st = linear density μ × speed squared v² for speed squared v² yields 6 m²/s²."
+        ],
+        "hi": [
+          "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T_st = linear density μ × speed squared v² is bilinear in linear density μ and speed squared v², scaling them by 2 and 3 multiplies T_st by 6.",
+        "hi": "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T_st = linear density μ × speed squared v² is bilinear in linear density μ and speed squared v², scaling them by 2 and 3 multiplies T_st by 6."
+        ],
+        "hi": [
+          "डोरी तनाव T_st = रैखिक घनत्व μ × चाल वर्ग v² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-waves_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using P_w = (1/2)μv factor × ω²A² product, P_w = 65 W.",
+        "hi": "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से औसत तरंग शक्ति P_w = 65 W।"
+      },
+      "steps": {
+        "en": [
+          "Using P_w = (1/2)μv factor × ω²A² product, P_w = 65 W."
+        ],
+        "hi": [
+          "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से औसत तरंग शक्ति P_w = 65 W।"
+        ]
+      }
+    },
+    "physics-waves_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging P_w = (1/2)μv factor × ω²A² product gives (1/2)μv factor = 18 kg/s.",
+        "hi": "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से (1/2)μv गुणक = 18 kg/s।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging P_w = (1/2)μv factor × ω²A² product gives (1/2)μv factor = 18 kg/s."
+        ],
+        "hi": [
+          "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से (1/2)μv गुणक = 18 kg/s।"
+        ]
+      }
+    },
+    "physics-waves_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving P_w = (1/2)μv factor × ω²A² product for ω²A² product yields 4 m²/s².",
+        "hi": "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से ω²A² गुणनफल = 4 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P_w = (1/2)μv factor × ω²A² product for ω²A² product yields 4 m²/s²."
+        ],
+        "hi": [
+          "औसत तरंग शक्ति P_w = (1/2)μv गुणक × ω²A² गुणनफल से ω²A² गुणनफल = 4 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δφ = wave number k × path difference Δx, Δφ = 28 rad.",
+        "hi": "कलांतर Δφ = तरंग संख्या k × पथांतर Δx से कलांतर Δφ = 28 rad।"
+      },
+      "steps": {
+        "en": [
+          "Using Δφ = wave number k × path difference Δx, Δφ = 28 rad."
+        ],
+        "hi": [
+          "कलांतर Δφ = तरंग संख्या k × पथांतर Δx से कलांतर Δφ = 28 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying L = n·(λ/2) for standing wave internodal span gives string length L = 1.4 m.",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से डोरी लंबाई L = 1.4 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying L = n·(λ/2) for standing wave internodal span gives string length L = 1.4 m."
+        ],
+        "hi": [
+          "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से डोरी लंबाई L = 1.4 m।"
+        ]
+      }
+    },
+    "physics-waves_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging f_n = harmonic order n × fundamental f_1 gives harmonic order n = 20 .",
+        "hi": "संन्नादी आवृत्ति f_n = संन्नादी क्रम n × मूल आवृत्ति f_1 से संन्नादी क्रम n = 20 ।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging f_n = harmonic order n × fundamental f_1 gives harmonic order n = 20 ."
+        ],
+        "hi": [
+          "संन्नादी आवृत्ति f_n = संन्नादी क्रम n × मूल आवृत्ति f_1 से संन्नादी क्रम n = 20 ।"
+        ]
+      }
+    },
+    "physics-waves_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving f_n = harmonic order n × fundamental f_1 for fundamental f_1 yields 6 Hz.",
+        "hi": "संन्नादी आवृत्ति f_n = संन्नादी क्रम n × मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving f_n = harmonic order n × fundamental f_1 for fundamental f_1 yields 6 Hz."
+        ],
+        "hi": [
+          "संन्नादी आवृत्ति f_n = संन्नादी क्रम n × मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting L = n·(λ/2) in standing wave internodal span yields loop count n = 6 .",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से लूप संख्या n = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting L = n·(λ/2) in standing wave internodal span yields loop count n = 6 ."
+        ],
+        "hi": [
+          "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से लूप संख्या n = 6 ।"
+        ]
+      }
+    },
+    "physics-waves_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving L = n·(λ/2) for half wavelength λ/2 in standing wave internodal span gives 0.438 m.",
+        "hi": "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से अर्ध तरंगदैर्ध्य λ/2 = 0.438 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving L = n·(λ/2) for half wavelength λ/2 in standing wave internodal span gives 0.438 m."
+        ],
+        "hi": [
+          "अप्रगामी तरंग निस्पंद दूरी में L = n·(λ/2) से अर्ध तरंगदैर्ध्य λ/2 = 0.438 m।"
+        ]
+      }
+    },
+    "physics-waves_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since f_m = odd integer (2m−1) × fundamental f_1 is bilinear in odd integer (2m−1) and fundamental f_1, scaling them by 2 and 3 multiplies f_m by 6.",
+        "hi": "विषम संन्नादी f_m = विषम पूर्णांक (2m−1) × मूल आवृत्ति f_1 दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since f_m = odd integer (2m−1) × fundamental f_1 is bilinear in odd integer (2m−1) and fundamental f_1, scaling them by 2 and 3 multiplies f_m by 6."
+        ],
+        "hi": [
+          "विषम संन्नादी f_m = विषम पूर्णांक (2m−1) × मूल आवृत्ति f_1 दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-waves_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = n·(λ/2), Adjacent nodes or adjacent antinodes are separated by λ/2 governs standing wave internodal span.",
+        "hi": "L = n·(λ/2) के अनुसार दो आसन्न निस्पंदों के बीच दूरी λ/2 होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By L = n·(λ/2), Adjacent nodes or adjacent antinodes are separated by λ/2 governs standing wave internodal span."
+        ],
+        "hi": [
+          "L = n·(λ/2) के अनुसार दो आसन्न निस्पंदों के बीच दूरी λ/2 होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From L = n·(λ/2), string length L scales as Doubles with loop count n.",
+        "hi": "L = n·(λ/2) से डोरी लंबाई L दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From L = n·(λ/2), string length L scales as Doubles with loop count n."
+        ],
+        "hi": [
+          "L = n·(λ/2) से डोरी लंबाई L दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying I = P_avg·(1/A) for sound wave energy intensity gives sound intensity I = 5 W/m².",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से ध्वनि तीव्रता I = 5 W/m²।"
+      },
+      "steps": {
+        "en": [
+          "Applying I = P_avg·(1/A) for sound wave energy intensity gives sound intensity I = 5 W/m²."
+        ],
+        "hi": [
+          "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से ध्वनि तीव्रता I = 5 W/m²।"
+        ]
+      }
+    },
+    "physics-waves_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting I = P_avg·(1/A) in sound wave energy intensity yields acoustic power P_avg = 30 W.",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से ध्वनि शक्ति P_avg = 30 W।"
+      },
+      "steps": {
+        "en": [
+          "Inverting I = P_avg·(1/A) in sound wave energy intensity yields acoustic power P_avg = 30 W."
+        ],
+        "hi": [
+          "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से ध्वनि शक्ति P_avg = 30 W।"
+        ]
+      }
+    },
+    "physics-waves_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since I_s = source power P × inverse 4πr² is bilinear in source power P and inverse 4πr², scaling them by 2 and 3 multiplies I_s by 6.",
+        "hi": "ध्वनि तीव्रता I_s = स्रोत शक्ति P × व्युत्क्रम 4πr² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since I_s = source power P × inverse 4πr² is bilinear in source power P and inverse 4πr², scaling them by 2 and 3 multiplies I_s by 6."
+        ],
+        "hi": [
+          "ध्वनि तीव्रता I_s = स्रोत शक्ति P × व्युत्क्रम 4πr² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-waves_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving I = P_avg·(1/A) for inverse area 1/A in sound wave energy intensity gives 0.312 m⁻².",
+        "hi": "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से व्युत्क्रम क्षेत्रफल 1/A = 0.312 m⁻²।"
+      },
+      "steps": {
+        "en": [
+          "Solving I = P_avg·(1/A) for inverse area 1/A in sound wave energy intensity gives 0.312 m⁻²."
+        ],
+        "hi": [
+          "ध्वनि तरंग ऊर्जा तीव्रता में I = P_avg·(1/A) से व्युत्क्रम क्षेत्रफल 1/A = 0.312 m⁻²।"
+        ]
+      }
+    },
+    "physics-waves_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By I = P_avg·(1/A), Spherical wave intensity decays inversely as square of distance r² governs sound wave energy intensity.",
+        "hi": "I = P_avg·(1/A) के अनुसार गोलाकार तरंग तीव्रता दूरी के वर्ग r² के व्युत्क्रमानुपाती घटती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By I = P_avg·(1/A), Spherical wave intensity decays inversely as square of distance r² governs sound wave energy intensity."
+        ],
+        "hi": [
+          "I = P_avg·(1/A) के अनुसार गोलाकार तरंग तीव्रता दूरी के वर्ग r² के व्युत्क्रमानुपाती घटती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_B = 256 ± 4. Adding wax decreases f_B; since beat frequency |f_B − f_A| decreases, f_B must be greater than f_A, so f_B = 256 + 4 = 260 Hz.",
+        "hi": "मोम लगाने से f_B घटता है और विस्पंद आवृत्ति भी घटती है, अतः f_B > f_A ⇒ f_B = 256 + 4 = 260 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Initial possibilities: 260 Hz or 252 Hz.",
+          "Wax lowers f_B and reduces |f_B − f_A|, so f_B = 260 Hz."
+        ],
+        "hi": [
+          "संभावित मान: 260 Hz या 252 Hz।",
+          "f_B = 260 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Frequency received by wall: f_w = f₀·c/(c − v_s). Reflected to moving driver: f' = f_w(c + v_s)/c = f₀(c + v_s)/(c − v_s) = 360 Hz.",
+        "hi": "दीवार से परावर्तित होकर चालक तक पहुँचने वाली आवृत्ति f' = f₀(c + v_s)/(c − v_s) = 360 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Apply two-step Doppler shift: wall as receiver, then wall as source.",
+          "f' = 320×(360)/(320) = 360 Hz."
+        ],
+        "hi": [
+          "दो-चरणीय डॉप्लर प्रभाव लागू करें।",
+          "f' = 360 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From I = P_avg·(1/A), sound intensity I scales as Doubles with acoustic power P_avg.",
+        "hi": "I = P_avg·(1/A) से ध्वनि तीव्रता I दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From I = P_avg·(1/A), sound intensity I scales as Doubles with acoustic power P_avg."
+        ],
+        "hi": [
+          "I = P_avg·(1/A) से ध्वनि तीव्रता I दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying v_p,max = ω·A for string transverse particle speed gives peak particle speed = 1 m/s.",
+        "hi": "डोरी अनुप्रस्थ कण चाल में v_p,max = ω·A से शिखर कण चाल = 1 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying v_p,max = ω·A for string transverse particle speed gives peak particle speed = 1 m/s."
+        ],
+        "hi": [
+          "डोरी अनुप्रस्थ कण चाल में v_p,max = ω·A से शिखर कण चाल = 1 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting v_p,max = ω·A in string transverse particle speed yields angular frequency ω = 300 rad/s.",
+        "hi": "डोरी अनुप्रस्थ कण चाल में v_p,max = ω·A से कोणीय आवृत्ति ω = 300 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v_p,max = ω·A in string transverse particle speed yields angular frequency ω = 300 rad/s."
+        ],
+        "hi": [
+          "डोरी अनुप्रस्थ कण चाल में v_p,max = ω·A से कोणीय आवृत्ति ω = 300 rad/s।"
+        ]
+      }
+    },
+    "physics-waves_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By v_p,max = ω·A, Maximum transverse particle speed occurs at mean displacement y = 0 governs string transverse particle speed.",
+        "hi": "v_p,max = ω·A के अनुसार कण की अधिकतम अनुप्रस्थ चाल माध्य स्थिति y = 0 पर होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v_p,max = ω·A, Maximum transverse particle speed occurs at mean displacement y = 0 governs string transverse particle speed."
+        ],
+        "hi": [
+          "v_p,max = ω·A के अनुसार कण की अधिकतम अनुप्रस्थ चाल माध्य स्थिति y = 0 पर होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From v_p,max = ω·A, peak particle speed scales as Doubles with angular frequency ω.",
+        "hi": "v_p,max = ω·A से शिखर कण चाल दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v_p,max = ω·A, peak particle speed scales as Doubles with angular frequency ω."
+        ],
+        "hi": [
+          "v_p,max = ω·A से शिखर कण चाल दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting v_L² = Y·(1/ρ) in solid rod longitudinal speed yields Young's modulus Y = 300 GPa.",
+        "hi": "ठोस छड़ अनुदैर्ध्य तरंग चाल में v_L² = Y·(1/ρ) से यंग गुणांक Y = 300 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v_L² = Y·(1/ρ) in solid rod longitudinal speed yields Young's modulus Y = 300 GPa."
+        ],
+        "hi": [
+          "ठोस छड़ अनुदैर्ध्य तरंग चाल में v_L² = Y·(1/ρ) से यंग गुणांक Y = 300 GPa।"
+        ]
+      }
+    },
+    "physics-waves_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v² = Y / ρ, ρ = 2.0 × 10¹¹ / (5000)² = 2.0 × 10¹¹ / (2.5 × 10⁷) = 8000 kg/m³.",
+        "hi": "v² = Y / ρ से, ρ = 2.0 × 10¹¹ / (2.5 × 10⁷) = 8000 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Using v² = Y / ρ, ρ = 2.0 × 10¹¹ / (5000)² = 2.0 × 10¹¹ / (2.5 × 10⁷) = 8000 kg/m³."
+        ],
+        "hi": [
+          "v² = Y / ρ से, ρ = 2.0 × 10¹¹ / (2.5 × 10⁷) = 8000 kg/m³।"
+        ]
+      }
+    },
+    "physics-waves_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By v_L² = Y·(1/ρ), Longitudinal waves travel much faster in solids than in gases governs solid rod longitudinal speed.",
+        "hi": "v_L² = Y·(1/ρ) के अनुसार ठोसों में अनुदैर्ध्य तरंगें गैसों से बहुत तेज चलती हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v_L² = Y·(1/ρ), Longitudinal waves travel much faster in solids than in gases governs solid rod longitudinal speed."
+        ],
+        "hi": [
+          "v_L² = Y·(1/ρ) के अनुसार ठोसों में अनुदैर्ध्य तरंगें गैसों से बहुत तेज चलती हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From v_L² = Y·(1/ρ), squared sound speed v_L² scales as Doubles with Young's modulus Y.",
+        "hi": "v_L² = Y·(1/ρ) से वर्ग ध्वनि चाल v_L² दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v_L² = Y·(1/ρ), squared sound speed v_L² scales as Doubles with Young's modulus Y."
+        ],
+        "hi": [
+          "v_L² = Y·(1/ρ) से वर्ग ध्वनि चाल v_L² दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying e = 0.6·r for end correction resonance tube gives end correction e = 15 mm.",
+        "hi": "अनुनाद नली अंत्य संशोधन में e = 0.6·r से अंत्य संशोधन e = 15 mm।"
+      },
+      "steps": {
+        "en": [
+          "Applying e = 0.6·r for end correction resonance tube gives end correction e = 15 mm."
+        ],
+        "hi": [
+          "अनुनाद नली अंत्य संशोधन में e = 0.6·r से अंत्य संशोधन e = 15 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting e = 0.6·r in end correction resonance tube yields Rayleigh factor 0.6 = 0.9 .",
+        "hi": "अनुनाद नली अंत्य संशोधन में e = 0.6·r से रेले गुणक 0.6 = 0.9 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting e = 0.6·r in end correction resonance tube yields Rayleigh factor 0.6 = 0.9 ."
+        ],
+        "hi": [
+          "अनुनाद नली अंत्य संशोधन में e = 0.6·r से रेले गुणक 0.6 = 0.9 ।"
+        ]
+      }
+    },
+    "physics-waves_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving e = 0.6·r for pipe inner radius r in end correction resonance tube gives 31.25 mm.",
+        "hi": "अनुनाद नली अंत्य संशोधन में e = 0.6·r से नली आंतरिक त्रिज्या r = 31.25 mm।"
+      },
+      "steps": {
+        "en": [
+          "Solving e = 0.6·r for pipe inner radius r in end correction resonance tube gives 31.25 mm."
+        ],
+        "hi": [
+          "अनुनाद नली अंत्य संशोधन में e = 0.6·r से नली आंतरिक त्रिज्या r = 31.25 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By e = 0.6·r, Pressure antinode forms slightly outside the open end of the pipe governs end correction resonance tube.",
+        "hi": "e = 0.6·r के अनुसार दाब प्रस्पंद नली के खुले सिरे से थोड़ा बाहर बनता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By e = 0.6·r, Pressure antinode forms slightly outside the open end of the pipe governs end correction resonance tube."
+        ],
+        "hi": [
+          "e = 0.6·r के अनुसार दाब प्रस्पंद नली के खुले सिरे से थोड़ा बाहर बनता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From e = 0.6·r, end correction e scales as Doubles with Rayleigh factor 0.6.",
+        "hi": "e = 0.6·r से अंत्य संशोधन e दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From e = 0.6·r, end correction e scales as Doubles with Rayleigh factor 0.6."
+        ],
+        "hi": [
+          "e = 0.6·r से अंत्य संशोधन e दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying f_1 = (1/2L)·√(T/μ) for sonometer tension tuning gives fundamental f_1 = 90 Hz.",
+        "hi": "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से मूल आवृत्ति f_1 = 90 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying f_1 = (1/2L)·√(T/μ) for sonometer tension tuning gives fundamental f_1 = 90 Hz."
+        ],
+        "hi": [
+          "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से मूल आवृत्ति f_1 = 90 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting f_1 = (1/2L)·√(T/μ) in sonometer tension tuning yields inverse 2L = 1.5 m⁻¹.",
+        "hi": "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से व्युत्क्रम 2L = 1.5 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Inverting f_1 = (1/2L)·√(T/μ) in sonometer tension tuning yields inverse 2L = 1.5 m⁻¹."
+        ],
+        "hi": [
+          "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से व्युत्क्रम 2L = 1.5 m⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving f_1 = (1/2L)·√(T/μ) for wave speed √(T/μ) in sonometer tension tuning gives 225 m/s.",
+        "hi": "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से तरंग चाल √(T/μ) = 225 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving f_1 = (1/2L)·√(T/μ) for wave speed √(T/μ) in sonometer tension tuning gives 225 m/s."
+        ],
+        "hi": [
+          "सोनोमीटर तनाव समस्वरन में f_1 = (1/2L)·√(T/μ) से तरंग चाल √(T/μ) = 225 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By f_1 = (1/2L)·√(T/μ), Bridges divide sonometer wire into resonant segments with nodes at ends governs sonometer tension tuning.",
+        "hi": "f_1 = (1/2L)·√(T/μ) के अनुसार सेतु तार को सिरों पर निस्पंद वाले अनुनादी खंडों में बाँटते हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By f_1 = (1/2L)·√(T/μ), Bridges divide sonometer wire into resonant segments with nodes at ends governs sonometer tension tuning."
+        ],
+        "hi": [
+          "f_1 = (1/2L)·√(T/μ) के अनुसार सेतु तार को सिरों पर निस्पंद वाले अनुनादी खंडों में बाँटते हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From f_1 = (1/2L)·√(T/μ), fundamental f_1 scales as Doubles with inverse 2L.",
+        "hi": "f_1 = (1/2L)·√(T/μ) से मूल आवृत्ति f_1 दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From f_1 = (1/2L)·√(T/μ), fundamental f_1 scales as Doubles with inverse 2L."
+        ],
+        "hi": [
+          "f_1 = (1/2L)·√(T/μ) से मूल आवृत्ति f_1 दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying u_avg = ½μ·ω²A² for wave energy density in string gives average energy density u_avg = 4 J/m.",
+        "hi": "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से औसत ऊर्जा घनत्व = 4 J/m।"
+      },
+      "steps": {
+        "en": [
+          "Applying u_avg = ½μ·ω²A² for wave energy density in string gives average energy density u_avg = 4 J/m."
+        ],
+        "hi": [
+          "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से औसत ऊर्जा घनत्व = 4 J/m।"
+        ]
+      }
+    },
+    "physics-waves_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting u_avg = ½μ·ω²A² in wave energy density in string yields half linear density ½μ = 0.015 kg/m.",
+        "hi": "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से अर्ध रैखिक घनत्व = 0.015 kg/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting u_avg = ½μ·ω²A² in wave energy density in string yields half linear density ½μ = 0.015 kg/m."
+        ],
+        "hi": [
+          "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से अर्ध रैखिक घनत्व = 0.015 kg/m।"
+        ]
+      }
+    },
+    "physics-waves_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving u_avg = ½μ·ω²A² for ω²A² factor in wave energy density in string gives 500 m²/s².",
+        "hi": "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से ω²A² गुणक = 500 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving u_avg = ½μ·ω²A² for ω²A² factor in wave energy density in string gives 500 m²/s²."
+        ],
+        "hi": [
+          "डोरी तरंग ऊर्जा घनत्व में u_avg = ½μ·ω²A² से ω²A² गुणक = 500 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By u_avg = ½μ·ω²A², In a travelling wave, average kinetic equals average potential energy governs wave energy density in string.",
+        "hi": "u_avg = ½μ·ω²A² के अनुसार प्रगामी तरंग में औसत गतिज व स्थितिज ऊर्जा बराबर होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By u_avg = ½μ·ω²A², In a travelling wave, average kinetic equals average potential energy governs wave energy density in string."
+        ],
+        "hi": [
+          "u_avg = ½μ·ω²A² के अनुसार प्रगामी तरंग में औसत गतिज व स्थितिज ऊर्जा बराबर होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From u_avg = ½μ·ω²A², average energy density u_avg scales as Doubles with half linear density ½μ.",
+        "hi": "u_avg = ½μ·ω²A² से औसत ऊर्जा घनत्व दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From u_avg = ½μ·ω²A², average energy density u_avg scales as Doubles with half linear density ½μ."
+        ],
+        "hi": [
+          "u_avg = ½μ·ω²A² से औसत ऊर्जा घनत्व दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying Δf/f = ½·(ΔT/T) for pipe thermal frequency drift gives fractional frequency Δf/f = 0.02.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से भिन्नात्मक आवृत्ति Δf/f = 0.02।"
+      },
+      "steps": {
+        "en": [
+          "Applying Δf/f = ½·(ΔT/T) for pipe thermal frequency drift gives fractional frequency Δf/f = 0.02 ."
+        ],
+        "hi": [
+          "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से भिन्नात्मक आवृत्ति Δf/f = 0.02 ।"
+        ]
+      }
+    },
+    "physics-waves_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting Δf/f = ½·(ΔT/T) in pipe thermal frequency drift yields half factor 0.5 = 0.75.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से अर्ध गुणक 0.5 = 0.75।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Δf/f = ½·(ΔT/T) in pipe thermal frequency drift yields half factor 0.5 = 0.75 ."
+        ],
+        "hi": [
+          "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से अर्ध गुणक 0.5 = 0.75 ।"
+        ]
+      }
+    },
+    "physics-waves_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving Δf/f = ½·(ΔT/T) for fractional Kelvin ΔT/T in pipe thermal frequency drift gives 0.05.",
+        "hi": "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से भिन्नात्मक ताप ΔT/T = 0.05।"
+      },
+      "steps": {
+        "en": [
+          "Solving Δf/f = ½·(ΔT/T) for fractional Kelvin ΔT/T in pipe thermal frequency drift gives 0.05 ."
+        ],
+        "hi": [
+          "पाइप ऊष्मीय आवृत्ति विचलन में Δf/f = ½·(ΔT/T) से भिन्नात्मक ताप ΔT/T = 0.05 ।"
+        ]
+      }
+    },
+    "physics-waves_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Δf/f = ½·(ΔT/T), Heating air raises sound speed √T and raises organ pipe pitch governs pipe thermal frequency drift.",
+        "hi": "Δf/f = ½·(ΔT/T) के अनुसार वायु गर्म होने पर ध्वनि चाल √T बढ़ने से पाइप आवृत्ति बढ़ती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Δf/f = ½·(ΔT/T), Heating air raises sound speed √T and raises organ pipe pitch governs pipe thermal frequency drift."
+        ],
+        "hi": [
+          "Δf/f = ½·(ΔT/T) के अनुसार वायु गर्म होने पर ध्वनि चाल √T बढ़ने से पाइप आवृत्ति बढ़ती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From Δf/f = ½·(ΔT/T), fractional frequency Δf/f scales as Doubles with half factor 0.5.",
+        "hi": "Δf/f = ½·(ΔT/T) से भिन्नात्मक आवृत्ति Δf/f दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Δf/f = ½·(ΔT/T), fractional frequency Δf/f scales as Doubles with half factor 0.5."
+        ],
+        "hi": [
+          "Δf/f = ½·(ΔT/T) से भिन्नात्मक आवृत्ति Δf/f दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying λ_air = 2·d_heap for Kundt's tube dust heap spacing gives sound wavelength λ_air = 0.34 m.",
+        "hi": "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से ध्वनि तरंगदैर्ध्य λ_air = 0.34 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying λ_air = 2·d_heap for Kundt's tube dust heap spacing gives sound wavelength λ_air = 0.34 m."
+        ],
+        "hi": [
+          "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से ध्वनि तरंगदैर्ध्य λ_air = 0.34 m।"
+        ]
+      }
+    },
+    "physics-waves_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting λ_air = 2·d_heap in Kundt's tube dust heap spacing yields factor 2 = 3 .",
+        "hi": "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से गुणक 2 = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting λ_air = 2·d_heap in Kundt's tube dust heap spacing yields factor 2 = 3 ."
+        ],
+        "hi": [
+          "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से गुणक 2 = 3 ।"
+        ]
+      }
+    },
+    "physics-waves_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving λ_air = 2·d_heap for adjacent heap spacing d_heap in Kundt's tube dust heap spacing gives 0.213 m.",
+        "hi": "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से आसन्न ढेर दूरी = 0.213 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving λ_air = 2·d_heap for adjacent heap spacing d_heap in Kundt's tube dust heap spacing gives 0.213 m."
+        ],
+        "hi": [
+          "कुंड्ट नली धूल ढेर दूरी में λ_air = 2·d_heap से आसन्न ढेर दूरी = 0.213 m।"
+        ]
+      }
+    },
+    "physics-waves_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By λ_air = 2·d_heap, Lycopodium powder collects at displacement nodes spaced λ/2 apart governs Kundt's tube dust heap spacing.",
+        "hi": "λ_air = 2·d_heap के अनुसार धूल कण λ/2 दूरी पर स्थित विस्थापन निस्पंदों पर एकत्रित होते हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By λ_air = 2·d_heap, Lycopodium powder collects at displacement nodes spaced λ/2 apart governs Kundt's tube dust heap spacing."
+        ],
+        "hi": [
+          "λ_air = 2·d_heap के अनुसार धूल कण λ/2 दूरी पर स्थित विस्थापन निस्पंदों पर एकत्रित होते हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From λ_air = 2·d_heap, sound wavelength λ_air scales as Doubles with factor 2.",
+        "hi": "λ_air = 2·d_heap से ध्वनि तरंगदैर्ध्य λ_air दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From λ_air = 2·d_heap, sound wavelength λ_air scales as Doubles with factor 2."
+        ],
+        "hi": [
+          "λ_air = 2·d_heap से ध्वनि तरंगदैर्ध्य λ_air दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying sin α = v_sound·(1/v_jet) for Mach cone shock wave angle gives Mach sine sin α = 0.5 .",
+        "hi": "मैक शंकु प्रघाती तरंग कोण में sin α = v_sound·(1/v_jet) से मैक ज्या sin α = 0.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying sin α = v_sound·(1/v_jet) for Mach cone shock wave angle gives Mach sine sin α = 0.5 ."
+        ],
+        "hi": [
+          "मैक शंकु प्रघाती तरंग कोण में sin α = v_sound·(1/v_jet) से मैक ज्या sin α = 0.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting sin α = v_sound·(1/v_jet) in Mach cone shock wave angle yields sound speed v_sound = 510 m/s.",
+        "hi": "मैक शंकु प्रघाती तरंग कोण में sin α = v_sound·(1/v_jet) से ध्वनि चाल = 510 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting sin α = v_sound·(1/v_jet) in Mach cone shock wave angle yields sound speed v_sound = 510 m/s."
+        ],
+        "hi": [
+          "मैक शंकु प्रघाती तरंग कोण में sin α = v_sound·(1/v_jet) से ध्वनि चाल = 510 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By sin α = v_sound·(1/v_jet), Supersonic source outruns its own spherical acoustic wavefronts governs Mach cone shock wave angle.",
+        "hi": "sin α = v_sound·(1/v_jet) के अनुसार पराध्वनिक स्रोत अपने ही ध्वनि तरंगाग्रों से आगे निकल जाता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By sin α = v_sound·(1/v_jet), Supersonic source outruns its own spherical acoustic wavefronts governs Mach cone shock wave angle."
+        ],
+        "hi": [
+          "sin α = v_sound·(1/v_jet) के अनुसार पराध्वनिक स्रोत अपने ही ध्वनि तरंगाग्रों से आगे निकल जाता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From sin α = v_sound·(1/v_jet), Mach sine sin α scales as Doubles with sound speed v_sound.",
+        "hi": "sin α = v_sound·(1/v_jet) से मैक ज्या sin α दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From sin α = v_sound·(1/v_jet), Mach sine sin α scales as Doubles with sound speed v_sound."
+        ],
+        "hi": [
+          "sin α = v_sound·(1/v_jet) से मैक ज्या sin α दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying A_max = A₁ + A₂ for two-source interference amplitude gives maximum resultant amplitude = 7 mm.",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से अधिकतम परिणामी आयाम = 7 mm।"
+      },
+      "steps": {
+        "en": [
+          "Applying A_max = A₁ + A₂ for two-source interference amplitude gives maximum resultant amplitude = 7 mm."
+        ],
+        "hi": [
+          "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से अधिकतम परिणामी आयाम = 7 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting A_max = A₁ + A₂ in two-source interference amplitude yields constructive sum = 1.5 .",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से संपोषी योग = 1.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting A_max = A₁ + A₂ in two-source interference amplitude yields constructive sum = 1.5 ."
+        ],
+        "hi": [
+          "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से संपोषी योग = 1.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving A_max = A₁ + A₂ for amplitude sum A₁+A₂ in two-source interference amplitude gives 8.75 mm.",
+        "hi": "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से आयाम योग A₁+A₂ = 8.75 mm।"
+      },
+      "steps": {
+        "en": [
+          "Solving A_max = A₁ + A₂ for amplitude sum A₁+A₂ in two-source interference amplitude gives 8.75 mm."
+        ],
+        "hi": [
+          "द्वि-स्रोत व्यतिकरण आयाम में A_max = A₁ + A₂ से आयाम योग A₁+A₂ = 8.75 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By A_max = A₁ + A₂, Constructive interference occurs at path difference nλ (phase 2nπ) governs two-source interference amplitude.",
+        "hi": "A_max = A₁ + A₂ के अनुसार संपोषी व्यतिकरण पथांतर nλ (कलांतर 2nπ) पर होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By A_max = A₁ + A₂, Constructive interference occurs at path difference nλ (phase 2nπ) governs two-source interference amplitude."
+        ],
+        "hi": [
+          "A_max = A₁ + A₂ के अनुसार संपोषी व्यतिकरण पथांतर nλ (कलांतर 2nπ) पर होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From A_max = A₁ + A₂, maximum resultant amplitude scales as Doubles with constructive sum.",
+        "hi": "A_max = A₁ + A₂ से अधिकतम परिणामी आयाम दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From A_max = A₁ + A₂, maximum resultant amplitude scales as Doubles with constructive sum."
+        ],
+        "hi": [
+          "A_max = A₁ + A₂ से अधिकतम परिणामी आयाम दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying I_min = (√I₁ - √I₂)² for destructive interference minimum gives minimum intensity I_min = 4 W/m².",
+        "hi": "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से न्यूनतम तीव्रता I_min = 4 W/m²।"
+      },
+      "steps": {
+        "en": [
+          "Applying I_min = (√I₁ - √I₂)² for destructive interference minimum gives minimum intensity I_min = 4 W/m²."
+        ],
+        "hi": [
+          "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से न्यूनतम तीव्रता I_min = 4 W/m²।"
+        ]
+      }
+    },
+    "physics-waves_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting I_min = (√I₁ - √I₂)² in destructive interference minimum yields intensity factor = 1.5 .",
+        "hi": "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से तीव्रता गुणक = 1.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting I_min = (√I₁ - √I₂)² in destructive interference minimum yields intensity factor = 1.5 ."
+        ],
+        "hi": [
+          "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से तीव्रता गुणक = 1.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving I_min = (√I₁ - √I₂)² for (√I₁-√I₂)² value in destructive interference minimum gives 5 W/m².",
+        "hi": "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से (√I₁-√I₂)² मान = 5 W/m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving I_min = (√I₁ - √I₂)² for (√I₁-√I₂)² value in destructive interference minimum gives 5 W/m²."
+        ],
+        "hi": [
+          "विनाशी व्यतिकरण न्यूनतम में I_min = (√I₁ - √I₂)² से (√I₁-√I₂)² मान = 5 W/m²।"
+        ]
+      }
+    },
+    "physics-waves_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By I_min = (√I₁ - √I₂)², Complete darkness or silence occurs when coherent amplitudes match governs destructive interference minimum.",
+        "hi": "I_min = (√I₁ - √I₂)² के अनुसार समान आयाम की कला-संबद्ध तरंगों पर पूर्ण विनाशी व्यतिकरण होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By I_min = (√I₁ - √I₂)², Complete darkness or silence occurs when coherent amplitudes match governs destructive interference minimum."
+        ],
+        "hi": [
+          "I_min = (√I₁ - √I₂)² के अनुसार समान आयाम की कला-संबद्ध तरंगों पर पूर्ण विनाशी व्यतिकरण होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From I_min = (√I₁ - √I₂)², minimum intensity I_min scales as Doubles with intensity factor.",
+        "hi": "I_min = (√I₁ - √I₂)² से न्यूनतम तीव्रता I_min दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From I_min = (√I₁ - √I₂)², minimum intensity I_min scales as Doubles with intensity factor."
+        ],
+        "hi": [
+          "I_min = (√I₁ - √I₂)² से न्यूनतम तीव्रता I_min दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying ΔP_0 = B·kA for acoustic pressure-displacement gives pressure amplitude ΔP_0 = 28 Pa.",
+        "hi": "ध्वनिक दाब-विस्थापन कला में ΔP_0 = B·kA से दाब आयाम ΔP_0 = 28 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP_0 = B·kA for acoustic pressure-displacement gives pressure amplitude ΔP_0 = 28 Pa."
+        ],
+        "hi": [
+          "ध्वनिक दाब-विस्थापन कला में ΔP_0 = B·kA से दाब आयाम ΔP_0 = 28 Pa।"
+        ]
+      }
+    },
+    "physics-waves_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting ΔP_0 = B·kA in acoustic pressure-displacement yields bulk modulus B = 210 kPa.",
+        "hi": "ध्वनिक दाब-विस्थापन कला में ΔP_0 = B·kA से आयतन गुणांक B = 210 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP_0 = B·kA in acoustic pressure-displacement yields bulk modulus B = 210 kPa."
+        ],
+        "hi": [
+          "ध्वनिक दाब-विस्थापन कला में ΔP_0 = B·kA से आयतन गुणांक B = 210 kPa।"
+        ]
+      }
+    },
+    "physics-waves_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·frequency f·(wavelength λ)², quadratic v = 4 m/s.",
+        "hi": "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से द्विघात तरंग चाल v = 4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·frequency f·(wavelength λ)², quadratic v = 4 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से द्विघात तरंग चाल v = 4 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·frequency f·(wavelength λ)² for wavelength λ gives 3 m.",
+        "hi": "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से तरंगदैर्घ्य λ = 3 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·frequency f·(wavelength λ)² for wavelength λ gives 3 m."
+        ],
+        "hi": [
+          "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से तरंगदैर्घ्य λ = 3 m।"
+        ]
+      }
+    },
+    "physics-waves_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·frequency f·(wavelength λ)², frequency f = 6 Hz.",
+        "hi": "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से आवृत्ति f = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·frequency f·(wavelength λ)², frequency f = 6 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·आवृत्ति f·(तरंगदैर्घ्य λ)² से आवृत्ति f = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic v ∝ frequency f·(wavelength λ)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic v ∝ frequency f·(wavelength λ)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·wave speed v·(wave number k)², quadratic ω = 8 rad/s.",
+        "hi": "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से द्विघात कोणीय आवृत्ति ω = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·wave speed v·(wave number k)², quadratic ω = 8 rad/s."
+        ],
+        "hi": [
+          "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से द्विघात कोणीय आवृत्ति ω = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-waves_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·wave speed v·(wave number k)² for wave number k gives 3 m⁻¹.",
+        "hi": "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से तरंग संख्या k = 3 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·wave speed v·(wave number k)² for wave number k gives 3 m⁻¹."
+        ],
+        "hi": [
+          "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से तरंग संख्या k = 3 m⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·wave speed v·(wave number k)², wave speed v = 12 m/s.",
+        "hi": "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से तरंग चाल v = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·wave speed v·(wave number k)², wave speed v = 12 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·तरंग चाल v·(तरंग संख्या k)² से तरंग चाल v = 12 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic ω ∝ wave speed v·(wave number k)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic ω ∝ wave speed v·(wave number k)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·linear density μ·(speed squared v²)², quadratic T_st = 12 N.",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से द्विघात डोरी तनाव T_st = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·linear density μ·(speed squared v²)², quadratic T_st = 12 N."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से द्विघात डोरी तनाव T_st = 12 N।"
+        ]
+      }
+    },
+    "physics-waves_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·linear density μ·(speed squared v²)² for speed squared v² gives 3 m²/s².",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से चाल वर्ग v² = 3 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·linear density μ·(speed squared v²)² for speed squared v² gives 3 m²/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से चाल वर्ग v² = 3 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·linear density μ·(speed squared v²)², linear density μ = 18 kg/m.",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से रैखिक घनत्व μ = 18 kg/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·linear density μ·(speed squared v²)², linear density μ = 18 kg/m."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(चाल वर्ग v²)² से रैखिक घनत्व μ = 18 kg/m।"
+        ]
+      }
+    },
+    "physics-waves_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic T_st ∝ linear density μ·(speed squared v²)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic T_st ∝ linear density μ·(speed squared v²)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·(1/2)μv factor·(ω²A² product)², quadratic P_w = 16 W.",
+        "hi": "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से द्विघात औसत तरंग शक्ति P_w = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·(1/2)μv factor·(ω²A² product)², quadratic P_w = 16 W."
+        ],
+        "hi": [
+          "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से द्विघात औसत तरंग शक्ति P_w = 16 W।"
+        ]
+      }
+    },
+    "physics-waves_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·(1/2)μv factor·(ω²A² product)² for ω²A² product gives 3 m²/s².",
+        "hi": "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से ω²A² गुणनफल = 3 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·(1/2)μv factor·(ω²A² product)² for ω²A² product gives 3 m²/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से ω²A² गुणनफल = 3 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·(1/2)μv factor·(ω²A² product)², (1/2)μv factor = 24 kg/s.",
+        "hi": "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से (1/2)μv गुणक = 24 kg/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·(1/2)μv factor·(ω²A² product)², (1/2)μv factor = 24 kg/s."
+        ],
+        "hi": [
+          "E_q = 0.5·(1/2)μv गुणक·(ω²A² गुणनफल)² से (1/2)μv गुणक = 24 kg/s।"
+        ]
+      }
+    },
+    "physics-waves_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic P_w ∝ (1/2)μv factor·(ω²A² product)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic P_w ∝ (1/2)μv factor·(ω²A² product)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·wave number k·(path difference Δx)², quadratic Δφ = 20 rad.",
+        "hi": "E_q = 0.5·तरंग संख्या k·(पथांतर Δx)² से द्विघात कलांतर Δφ = 20 rad।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·wave number k·(path difference Δx)², quadratic Δφ = 20 rad."
+        ],
+        "hi": [
+          "E_q = 0.5·तरंग संख्या k·(पथांतर Δx)² से द्विघात कलांतर Δφ = 20 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·wave number k·(path difference Δx)², wave number k = 30 rad/m.",
+        "hi": "E_q = 0.5·तरंग संख्या k·(पथांतर Δx)² से तरंग संख्या k = 30 rad/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·wave number k·(path difference Δx)², wave number k = 30 rad/m."
+        ],
+        "hi": [
+          "E_q = 0.5·तरंग संख्या k·(पथांतर Δx)² से तरंग संख्या k = 30 rad/m।"
+        ]
+      }
+    },
+    "physics-waves_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·harmonic order n·(fundamental f_1)², quadratic f_n = 24 Hz.",
+        "hi": "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से द्विघात संन्नादी आवृत्ति f_n = 24 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·harmonic order n·(fundamental f_1)², quadratic f_n = 24 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से द्विघात संन्नादी आवृत्ति f_n = 24 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·harmonic order n·(fundamental f_1)² for fundamental f_1 gives 3 Hz.",
+        "hi": "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से मूल आवृत्ति f_1 = 3 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·harmonic order n·(fundamental f_1)² for fundamental f_1 gives 3 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से मूल आवृत्ति f_1 = 3 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·harmonic order n·(fundamental f_1)², harmonic order n = 36 .",
+        "hi": "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से संन्नादी क्रम n = 36 ।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·harmonic order n·(fundamental f_1)², harmonic order n = 36 ."
+        ],
+        "hi": [
+          "E_q = 0.5·संन्नादी क्रम n·(मूल आवृत्ति f_1)² से संन्नादी क्रम n = 36 ।"
+        ]
+      }
+    },
+    "physics-waves_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·odd integer (2m−1)·(fundamental f_1)², quadratic f_m = 28 Hz.",
+        "hi": "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से द्विघात विषम संन्नादी f_m = 28 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·odd integer (2m−1)·(fundamental f_1)², quadratic f_m = 28 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से द्विघात विषम संन्नादी f_m = 28 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving E_q = 0.5·odd integer (2m−1)·(fundamental f_1)² for fundamental f_1 gives 3 Hz.",
+        "hi": "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से मूल आवृत्ति f_1 = 3 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·odd integer (2m−1)·(fundamental f_1)² for fundamental f_1 gives 3 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से मूल आवृत्ति f_1 = 3 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tension reduces to T' = T(1 − 1/ρ_rel). Since f ∝ √T, f' = 300√(1 − 1/9/5) = 300×2/3 = 200 Hz.",
+        "hi": "तनाव T' = T(1 − 1/ρ_rel) हो जाता है। चूँकि f ∝ √T, अतः f' = 200 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Compute buoyant reduction factor 1 − 1/ρ_rel.",
+          "f' = f₀√(T'/T) = 200 Hz."
+        ],
+        "hi": [
+          "उत्प्लावन के कारण तनाव गुणक 1 − 1/ρ_rel निकालें।",
+          "f' = 200 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For incoherent sources, I_total = 100 I₁, so Δβ = 10 log₁₀(100) = 20 dB ⇒ β_total = 60 + 20 = 80 dB.",
+        "hi": "असंबद्ध स्रोतों के लिए I_total = 100I₁, अतः Δβ = 10 log₁₀(100) = 20 dB ⇒ कुल स्तर = 80 dB।"
+      },
+      "steps": {
+        "en": [
+          "Intensity scales by 100.",
+          "Add 10 log₁₀(100) = 20 dB to 60 dB → 80 dB."
+        ],
+        "hi": [
+          "तीव्रता 100 गुनी होती है।",
+          "60 + 20 = 80 dB।"
+        ]
+      }
+    },
+    "physics-waves_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From E_q = 0.5·odd integer (2m−1)·(fundamental f_1)², odd integer (2m−1) = 42 .",
+        "hi": "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से विषम पूर्णांक (2m−1) = 42 ।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·odd integer (2m−1)·(fundamental f_1)², odd integer (2m−1) = 42 ."
+        ],
+        "hi": [
+          "E_q = 0.5·विषम पूर्णांक (2m−1)·(मूल आवृत्ति f_1)² से विषम पूर्णांक (2m−1) = 42 ।"
+        ]
+      }
+    },
+    "physics-waves_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since quadratic f_m ∝ odd integer (2m−1)·(fundamental f_1)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic f_m ∝ odd integer (2m−1)·(fundamental f_1)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·beat frequency Δf·(duration t)², quadratic N_b = 32 .",
+        "hi": "E_q = 0.5·विस्पंद आवृत्ति Δf·(समयांतराल t)² से द्विघात कुल विस्पंद N_b = 32 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·beat frequency Δf·(duration t)², quadratic N_b = 32 ."
+        ],
+        "hi": [
+          "E_q = 0.5·विस्पंद आवृत्ति Δf·(समयांतराल t)² से द्विघात कुल विस्पंद N_b = 32 ।"
+        ]
+      }
+    },
+    "physics-waves_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·beat frequency Δf·(duration t)², beat frequency Δf = 48 Hz.",
+        "hi": "E_q = 0.5·विस्पंद आवृत्ति Δf·(समयांतराल t)² से विस्पंद आवृत्ति Δf = 48 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·beat frequency Δf·(duration t)², beat frequency Δf = 48 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·विस्पंद आवृत्ति Δf·(समयांतराल t)² से विस्पंद आवृत्ति Δf = 48 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying E_q = 0.5·source power P·(inverse 4πr²)², quadratic I_s = 36 W/m².",
+        "hi": "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से द्विघात ध्वनि तीव्रता I_s = 36 W/m²।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·source power P·(inverse 4πr²)², quadratic I_s = 36 W/m²."
+        ],
+        "hi": [
+          "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से द्विघात ध्वनि तीव्रता I_s = 36 W/m²।"
+        ]
+      }
+    },
+    "physics-waves_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving E_q = 0.5·source power P·(inverse 4πr²)² for inverse 4πr² gives 3 m⁻².",
+        "hi": "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से व्युत्क्रम 4πr² = 3 m⁻²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·source power P·(inverse 4πr²)² for inverse 4πr² gives 3 m⁻²."
+        ],
+        "hi": [
+          "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से व्युत्क्रम 4πr² = 3 m⁻²।"
+        ]
+      }
+    },
+    "physics-waves_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·source power P·(inverse 4πr²)², source power P = 54 W.",
+        "hi": "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से स्रोत शक्ति P = 54 W।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·source power P·(inverse 4πr²)², source power P = 54 W."
+        ],
+        "hi": [
+          "E_q = 0.5·स्रोत शक्ति P·(व्युत्क्रम 4πr²)² से स्रोत शक्ति P = 54 W।"
+        ]
+      }
+    },
+    "physics-waves_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since quadratic I_s ∝ source power P·(inverse 4πr²)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic I_s ∝ source power P·(inverse 4πr²)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying E_q = 0.5·bulk modulus B·(strain amplitude ks_0)², quadratic ΔP_0 = 40 Pa.",
+        "hi": "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से द्विघात दाब आयाम ΔP_0 = 40 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·bulk modulus B·(strain amplitude ks_0)², quadratic ΔP_0 = 40 Pa."
+        ],
+        "hi": [
+          "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से द्विघात दाब आयाम ΔP_0 = 40 Pa।"
+        ]
+      }
+    },
+    "physics-waves_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving E_q = 0.5·bulk modulus B·(strain amplitude ks_0)² for strain amplitude ks_0 gives 3 ×10⁻³.",
+        "hi": "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से विकृति आयाम ks_0 = 3 ×10⁻³।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·bulk modulus B·(strain amplitude ks_0)² for strain amplitude ks_0 gives 3 ×10⁻³."
+        ],
+        "hi": [
+          "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से विकृति आयाम ks_0 = 3 ×10⁻³।"
+        ]
+      }
+    },
+    "physics-waves_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·bulk modulus B·(strain amplitude ks_0)², bulk modulus B = 60 kPa.",
+        "hi": "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से आयतन गुणांक B = 60 kPa।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·bulk modulus B·(strain amplitude ks_0)², bulk modulus B = 60 kPa."
+        ],
+        "hi": [
+          "E_q = 0.5·आयतन गुणांक B·(विकृति आयाम ks_0)² से आयतन गुणांक B = 60 kPa।"
+        ]
+      }
+    },
+    "physics-waves_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since quadratic ΔP_0 ∝ bulk modulus B·(strain amplitude ks_0)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic ΔP_0 ∝ bulk modulus B·(strain amplitude ks_0)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))², quadratic f_app = 44 Hz.",
+        "hi": "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से द्विघात आभासी आवृत्ति f_app = 44 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))², quadratic f_app = 44 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से द्विघात आभासी आवृत्ति f_app = 44 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))² for ratio v/(v−v_s) gives 3 .",
+        "hi": "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से अनुपात v/(v−v_s) = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))² for ratio v/(v−v_s) gives 3 ."
+        ],
+        "hi": [
+          "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से अनुपात v/(v−v_s) = 3 ।"
+        ]
+      }
+    },
+    "physics-waves_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))², emitted freq f_0 = 66 Hz.",
+        "hi": "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से उत्सर्जित आवृत्ति f_0 = 66 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·emitted freq f_0·(ratio v/(v−v_s))², emitted freq f_0 = 66 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·उत्सर्जित आवृत्ति f_0·(अनुपात v/(v−v_s))² से उत्सर्जित आवृत्ति f_0 = 66 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since quadratic f_app ∝ emitted freq f_0·(ratio v/(v−v_s))², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic f_app ∝ emitted freq f_0·(ratio v/(v−v_s))², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying E_q = 0.5·source freq f_0·(ratio (v+v_o)/v)², quadratic f_obs = 48 Hz.",
+        "hi": "E_q = 0.5·स्रोत आवृत्ति f_0·(अनुपात (v+v_o)/v)² से द्विघात श्रोता आवृत्ति f_obs = 48 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·source freq f_0·(ratio (v+v_o)/v)², quadratic f_obs = 48 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·स्रोत आवृत्ति f_0·(अनुपात (v+v_o)/v)² से द्विघात श्रोता आवृत्ति f_obs = 48 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·source freq f_0·(ratio (v+v_o)/v)², source freq f_0 = 72 Hz.",
+        "hi": "E_q = 0.5·स्रोत आवृत्ति f_0·(अनुपात (v+v_o)/v)² से स्रोत आवृत्ति f_0 = 72 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·source freq f_0·(ratio (v+v_o)/v)², source freq f_0 = 72 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·स्रोत आवृत्ति f_0·(अनुपात (v+v_o)/v)² से स्रोत आवृत्ति f_0 = 72 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic f_obs ∝ source freq f_0·(ratio (v+v_o)/v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic f_obs ∝ source freq f_0·(ratio (v+v_o)/v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·number of loops p·(half wavelength λ/2)², quadratic L_seg = 52 cm.",
+        "hi": "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से द्विघात लूप लंबाई L_seg = 52 cm।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·number of loops p·(half wavelength λ/2)², quadratic L_seg = 52 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से द्विघात लूप लंबाई L_seg = 52 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·number of loops p·(half wavelength λ/2)² for half wavelength λ/2 gives 3 cm.",
+        "hi": "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से अर्ध तरंगदैर्घ्य λ/2 = 3 cm।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·number of loops p·(half wavelength λ/2)² for half wavelength λ/2 gives 3 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से अर्ध तरंगदैर्घ्य λ/2 = 3 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·number of loops p·(half wavelength λ/2)², number of loops p = 78 .",
+        "hi": "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से लूप संख्या p = 78 ।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·number of loops p·(half wavelength λ/2)², number of loops p = 78 ."
+        ],
+        "hi": [
+          "E_q = 0.5·लूप संख्या p·(अर्ध तरंगदैर्घ्य λ/2)² से लूप संख्या p = 78 ।"
+        ]
+      }
+    },
+    "physics-waves_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic L_seg ∝ number of loops p·(half wavelength λ/2)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic L_seg ∝ number of loops p·(half wavelength λ/2)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)², quadratic e = 56 cm.",
+        "hi": "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से द्विघात अंत्य संशोधन e = 56 cm।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)², quadratic e = 56 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से द्विघात अंत्य संशोधन e = 56 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)² for Rayleigh factor 0.6 gives 3 .",
+        "hi": "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से रैले गुणक 0.6 = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)² for Rayleigh factor 0.6 gives 3 ."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से रैले गुणक 0.6 = 3 ।"
+        ]
+      }
+    },
+    "physics-waves_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)², pipe radius r = 84 cm.",
+        "hi": "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से पाइप त्रिज्या r = 84 cm।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·pipe radius r·(Rayleigh factor 0.6)², pipe radius r = 84 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप त्रिज्या r·(रैले गुणक 0.6)² से पाइप त्रिज्या r = 84 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic e ∝ pipe radius r·(Rayleigh factor 0.6)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic e ∝ pipe radius r·(Rayleigh factor 0.6)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·angular freq ω·(amplitude A)², quadratic v_max = 60 m/s.",
+        "hi": "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से द्विघात अधिकतम कण चाल v_max = 60 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·angular freq ω·(amplitude A)², quadratic v_max = 60 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से द्विघात अधिकतम कण चाल v_max = 60 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·angular freq ω·(amplitude A)² for amplitude A gives 3 mm.",
+        "hi": "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से आयाम A = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·angular freq ω·(amplitude A)² for amplitude A gives 3 mm."
+        ],
+        "hi": [
+          "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से आयाम A = 3 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·angular freq ω·(amplitude A)², angular freq ω = 90 rad/s.",
+        "hi": "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से कोणीय आवृत्ति ω = 90 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·angular freq ω·(amplitude A)², angular freq ω = 90 rad/s."
+        ],
+        "hi": [
+          "E_q = 0.5·कोणीय आवृत्ति ω·(आयाम A)² से कोणीय आवृत्ति ω = 90 rad/s।"
+        ]
+      }
+    },
+    "physics-waves_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic v_max ∝ angular freq ω·(amplitude A)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic v_max ∝ angular freq ω·(amplitude A)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·ω² factor·(amplitude A)², quadratic a_max = 64 m/s².",
+        "hi": "E_q = 0.5·ω² गुणक·(आयाम A)² से द्विघात अधिकतम कण त्वरण = 64 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·ω² factor·(amplitude A)², quadratic a_max = 64 m/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·ω² गुणक·(आयाम A)² से द्विघात अधिकतम कण त्वरण = 64 m/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·ω² factor·(amplitude A)² for amplitude A gives 3 mm.",
+        "hi": "E_q = 0.5·ω² गुणक·(आयाम A)² से आयाम A = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·ω² factor·(amplitude A)² for amplitude A gives 3 mm."
+        ],
+        "hi": [
+          "E_q = 0.5·ω² गुणक·(आयाम A)² से आयाम A = 3 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·ω² factor·(amplitude A)², ω² factor = 96 s⁻².",
+        "hi": "E_q = 0.5·ω² गुणक·(आयाम A)² से ω² गुणक = 96 s⁻²।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·ω² factor·(amplitude A)², ω² factor = 96 s⁻²."
+        ],
+        "hi": [
+          "E_q = 0.5·ω² गुणक·(आयाम A)² से ω² गुणक = 96 s⁻²।"
+        ]
+      }
+    },
+    "physics-waves_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·frequency factor 1/(2L)·(wave speed v)², quadratic f_son = 68 Hz.",
+        "hi": "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से द्विघात सोनोमीटर आवृत्ति = 68 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·frequency factor 1/(2L)·(wave speed v)², quadratic f_son = 68 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से द्विघात सोनोमीटर आवृत्ति = 68 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving E_q = 0.5·frequency factor 1/(2L)·(wave speed v)² for wave speed v gives 3 m/s.",
+        "hi": "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से तरंग चाल v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·frequency factor 1/(2L)·(wave speed v)² for wave speed v gives 3 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से तरंग चाल v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From E_q = 0.5·frequency factor 1/(2L)·(wave speed v)², frequency factor 1/(2L) = 102 m⁻¹.",
+        "hi": "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से गुणक 1/(2L) = 102 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·frequency factor 1/(2L)·(wave speed v)², frequency factor 1/(2L) = 102 m⁻¹."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 1/(2L)·(तरंग चाल v)² से गुणक 1/(2L) = 102 m⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since quadratic f_son ∝ frequency factor 1/(2L)·(wave speed v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic f_son ∝ frequency factor 1/(2L)·(wave speed v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·amplitudes sum·(unit multiplier)², quadratic A_max = 72 mm.",
+        "hi": "E_q = 0.5·आयाम योग·(इकाई गुणक)² से द्विघात अधिकतम आयाम A_max = 72 mm।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·amplitudes sum·(unit multiplier)², quadratic A_max = 72 mm."
+        ],
+        "hi": [
+          "E_q = 0.5·आयाम योग·(इकाई गुणक)² से द्विघात अधिकतम आयाम A_max = 72 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving E_q = 0.5·amplitudes sum·(unit multiplier)² for unit multiplier gives 3 .",
+        "hi": "E_q = 0.5·आयाम योग·(इकाई गुणक)² से इकाई गुणक = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·amplitudes sum·(unit multiplier)² for unit multiplier gives 3 ."
+        ],
+        "hi": [
+          "E_q = 0.5·आयाम योग·(इकाई गुणक)² से इकाई गुणक = 3 ।"
+        ]
+      }
+    },
+    "physics-waves_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From E_q = 0.5·amplitudes sum·(unit multiplier)², amplitudes sum = 108 mm.",
+        "hi": "E_q = 0.5·आयाम योग·(इकाई गुणक)² से आयाम योग = 108 mm।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·amplitudes sum·(unit multiplier)², amplitudes sum = 108 mm."
+        ],
+        "hi": [
+          "E_q = 0.5·आयाम योग·(इकाई गुणक)² से आयाम योग = 108 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since quadratic A_max ∝ amplitudes sum·(unit multiplier)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic A_max ∝ amplitudes sum·(unit multiplier)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·sound speed v·(inverse source speed 1/v_s)², quadratic sin α = 76 .",
+        "hi": "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से द्विघात शॉक कोण sin α = 76 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·sound speed v·(inverse source speed 1/v_s)², quadratic sin α = 76 ."
+        ],
+        "hi": [
+          "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से द्विघात शॉक कोण sin α = 76 ।"
+        ]
+      }
+    },
+    "physics-waves_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving E_q = 0.5·sound speed v·(inverse source speed 1/v_s)² for inverse source speed 1/v_s gives 3 s/m.",
+        "hi": "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से व्युत्क्रम स्रोत चाल = 3 s/m।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·sound speed v·(inverse source speed 1/v_s)² for inverse source speed 1/v_s gives 3 s/m."
+        ],
+        "hi": [
+          "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से व्युत्क्रम स्रोत चाल = 3 s/m।"
+        ]
+      }
+    },
+    "physics-waves_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From E_q = 0.5·sound speed v·(inverse source speed 1/v_s)², sound speed v = 114 m/s.",
+        "hi": "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से ध्वनि चाल v = 114 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·sound speed v·(inverse source speed 1/v_s)², sound speed v = 114 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·ध्वनि चाल v·(व्युत्क्रम स्रोत चाल)² से ध्वनि चाल v = 114 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since quadratic sin α ∝ sound speed v·(inverse source speed 1/v_s)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic sin α ∝ sound speed v·(inverse source speed 1/v_s)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·round trip 2d·(inverse sound speed 1/v)², quadratic t_e = 80 s.",
+        "hi": "E_q = 0.5·द्विपथ दूरी 2d·(व्युत्क्रम ध्वनि चाल)² से द्विघात प्रतिध्वनि समय t_e = 80 s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·round trip 2d·(inverse sound speed 1/v)², quadratic t_e = 80 s."
+        ],
+        "hi": [
+          "E_q = 0.5·द्विपथ दूरी 2d·(व्युत्क्रम ध्वनि चाल)² से द्विघात प्रतिध्वनि समय t_e = 80 s।"
+        ]
+      }
+    },
+    "physics-waves_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·round trip 2d·(inverse sound speed 1/v)², round trip 2d = 120 m.",
+        "hi": "E_q = 0.5·द्विपथ दूरी 2d·(व्युत्क्रम ध्वनि चाल)² से द्विपथ दूरी 2d = 120 m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·round trip 2d·(inverse sound speed 1/v)², round trip 2d = 120 m."
+        ],
+        "hi": [
+          "E_q = 0.5·द्विपथ दूरी 2d·(व्युत्क्रम ध्वनि चाल)² से द्विपथ दूरी 2d = 120 m।"
+        ]
+      }
+    },
+    "physics-waves_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic t_e ∝ round trip 2d·(inverse sound speed 1/v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic t_e ∝ round trip 2d·(inverse sound speed 1/v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·base frequency f_0·(fractional ΔT/(2T))², quadratic Δf = 84 Hz.",
+        "hi": "E_q = 0.5·मूल आवृत्ति f_0·(भिन्नात्मक ΔT/(2T))² से द्विघात आवृत्ति परिवर्तन Δf = 84 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·base frequency f_0·(fractional ΔT/(2T))², quadratic Δf = 84 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·मूल आवृत्ति f_0·(भिन्नात्मक ΔT/(2T))² से द्विघात आवृत्ति परिवर्तन Δf = 84 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·base frequency f_0·(fractional ΔT/(2T))², base frequency f_0 = 126 Hz.",
+        "hi": "E_q = 0.5·मूल आवृत्ति f_0·(भिन्नात्मक ΔT/(2T))² से मूल आवृत्ति f_0 = 126 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·base frequency f_0·(fractional ΔT/(2T))², base frequency f_0 = 126 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·मूल आवृत्ति f_0·(भिन्नात्मक ΔT/(2T))² से मूल आवृत्ति f_0 = 126 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since quadratic Δf ∝ base frequency f_0·(fractional ΔT/(2T))², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Δf ∝ base frequency f_0·(fractional ΔT/(2T))², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying E_q = 0.5·(1/2)ρ factor·(ω²A² product)², quadratic u_ac = 88 J/m³.",
+        "hi": "E_q = 0.5·(1/2)ρ गुणक·(ω²A² गुणनफल)² से द्विघात ध्वनि ऊर्जा घनत्व = 88 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·(1/2)ρ factor·(ω²A² product)², quadratic u_ac = 88 J/m³."
+        ],
+        "hi": [
+          "E_q = 0.5·(1/2)ρ गुणक·(ω²A² गुणनफल)² से द्विघात ध्वनि ऊर्जा घनत्व = 88 J/m³।"
+        ]
+      }
+    },
+    "physics-waves_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·(1/2)ρ factor·(ω²A² product)², (1/2)ρ factor = 132 kg/m³.",
+        "hi": "E_q = 0.5·(1/2)ρ गुणक·(ω²A² गुणनफल)² से (1/2)ρ गुणक = 132 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·(1/2)ρ factor·(ω²A² product)², (1/2)ρ factor = 132 kg/m³."
+        ],
+        "hi": [
+          "E_q = 0.5·(1/2)ρ गुणक·(ω²A² गुणनफल)² से (1/2)ρ गुणक = 132 kg/m³।"
+        ]
+      }
+    },
+    "physics-waves_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic u_ac ∝ (1/2)ρ factor·(ω²A² product)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic u_ac ∝ (1/2)ρ factor·(ω²A² product)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)², quadratic R_amp = 92 .",
+        "hi": "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से द्विघात परावर्तन गुणांक = 92 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)², quadratic R_amp = 92 ."
+        ],
+        "hi": [
+          "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से द्विघात परावर्तन गुणांक = 92 ।"
+        ]
+      }
+    },
+    "physics-waves_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)² for inverse Z₁+Z₂ gives 3 rayl⁻¹.",
+        "hi": "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से व्युत्क्रम Z₁+Z₂ = 3 rayl⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)² for inverse Z₁+Z₂ gives 3 rayl⁻¹."
+        ],
+        "hi": [
+          "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से व्युत्क्रम Z₁+Z₂ = 3 rayl⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)², ΔZ difference = 138 rayl.",
+        "hi": "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से ΔZ अंतर = 138 rayl।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·ΔZ difference·(inverse Z₁+Z₂)², ΔZ difference = 138 rayl."
+        ],
+        "hi": [
+          "E_q = 0.5·ΔZ अंतर·(व्युत्क्रम Z₁+Z₂)² से ΔZ अंतर = 138 rayl।"
+        ]
+      }
+    },
+    "physics-waves_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic R_amp ∝ ΔZ difference·(inverse Z₁+Z₂)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic R_amp ∝ ΔZ difference·(inverse Z₁+Z₂)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·reference f_ref·(beat offset)², quadratic f_new = 96 Hz.",
+        "hi": "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से द्विघात नई आवृत्ति f_new = 96 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·reference f_ref·(beat offset)², quadratic f_new = 96 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से द्विघात नई आवृत्ति f_new = 96 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·reference f_ref·(beat offset)² for beat offset gives 3 Hz.",
+        "hi": "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से विस्पंद अंतर = 3 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·reference f_ref·(beat offset)² for beat offset gives 3 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से विस्पंद अंतर = 3 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·reference f_ref·(beat offset)², reference f_ref = 144 Hz.",
+        "hi": "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से संदर्भ f_ref = 144 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·reference f_ref·(beat offset)², reference f_ref = 144 Hz."
+        ],
+        "hi": [
+          "E_q = 0.5·संदर्भ f_ref·(विस्पंद अंतर)² से संदर्भ f_ref = 144 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic f_new ∝ reference f_ref·(beat offset)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic f_new ∝ reference f_ref·(beat offset)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·linear density μ·(string length L)², quadratic m_st = 100 g.",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से द्विघात डोरी द्रव्यमान m_st = 100 g।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·linear density μ·(string length L)², quadratic m_st = 100 g."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से द्विघात डोरी द्रव्यमान m_st = 100 g।"
+        ]
+      }
+    },
+    "physics-waves_Q217": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving E_q = 0.5·linear density μ·(string length L)² for string length L gives 3 m.",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से डोरी लंबाई L = 3 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·linear density μ·(string length L)² for string length L gives 3 m."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से डोरी लंबाई L = 3 m।"
+        ]
+      }
+    },
+    "physics-waves_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E_q = 0.5·linear density μ·(string length L)², linear density μ = 150 g/m.",
+        "hi": "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से रैखिक घनत्व μ = 150 g/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·linear density μ·(string length L)², linear density μ = 150 g/m."
+        ],
+        "hi": [
+          "E_q = 0.5·रैखिक घनत्व μ·(डोरी लंबाई L)² से रैखिक घनत्व μ = 150 g/m।"
+        ]
+      }
+    },
+    "physics-waves_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since quadratic m_st ∝ linear density μ·(string length L)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic m_st ∝ linear density μ·(string length L)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-waves_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using ΔP₀ = B (kA), kA = 4000 / (2.0 × 10⁹) = 2.0 × 10⁻⁶.",
+        "hi": "ΔP₀ = B (kA) से, kA = 2.0 × 10⁻⁶।"
+      },
+      "steps": {
+        "en": [
+          "Using ΔP₀ = B (kA), kA = 4000 / (2.0 × 10⁹) = 2.0 × 10⁻⁶."
+        ],
+        "hi": [
+          "ΔP₀ = B (kA) से, kA = 2.0 × 10⁻⁶।"
+        ]
+      }
+    },
+    "physics-waves_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = v/wavelength λ, wavelength λ = 6 m.",
+        "hi": "R = तरंग चाल v/तरंगदैर्घ्य λ से तरंगदैर्घ्य λ = 6 m।"
+      },
+      "steps": {
+        "en": [
+          "From R = v/wavelength λ, wavelength λ = 6 m."
+        ],
+        "hi": [
+          "R = तरंग चाल v/तरंगदैर्घ्य λ से तरंगदैर्घ्य λ = 6 m।"
+        ]
+      }
+    },
+    "physics-waves_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = v/wavelength λ, v = 24 m/s.",
+        "hi": "R = तरंग चाल v/तरंगदैर्घ्य λ से तरंग चाल v = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = v/wavelength λ, v = 24 m/s."
+        ],
+        "hi": [
+          "R = तरंग चाल v/तरंगदैर्घ्य λ से तरंग चाल v = 24 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific frequency f ∝ v/wavelength λ, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific frequency f ∝ v/wavelength λ, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By ΔP_0 = B·kA, Pressure wave leads displacement wave by π/2 (node ↔ antinode) governs acoustic pressure-displacement.",
+        "hi": "ΔP_0 = B·kA के अनुसार दाब तरंग विस्थापन तरंग से π/2 कलांतर पर होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP_0 = B·kA, Pressure wave leads displacement wave by π/2 (node ↔ antinode) governs acoustic pressure-displacement."
+        ],
+        "hi": [
+          "ΔP_0 = B·kA के अनुसार दाब तरंग विस्थापन तरंग से π/2 कलांतर पर होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = ω/wave number k, wave number k = 6 m⁻¹.",
+        "hi": "R = कोणीय आवृत्ति ω/तरंग संख्या k से तरंग संख्या k = 6 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "From R = ω/wave number k, wave number k = 6 m⁻¹."
+        ],
+        "hi": [
+          "R = कोणीय आवृत्ति ω/तरंग संख्या k से तरंग संख्या k = 6 m⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height y from bottom, tension T(y) = μgy, so wave speed v(y) = √(gy). Integrating dt = dy/√(gy) from 0 to 10 gives t = 2√(L/g) = 2√(10/10) = 2 s.",
+        "hi": "निचले सिरे से y ऊँचाई पर तरंग चाल v(y) = √(gy) है। समाकलन से t = 2√(L/g) = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "Use v(y) = √(T(y)/μ) = √(gy).",
+          "Integrate ∫₀^L dy/√(gy) = 2√(L/g) = 2 s."
+        ],
+        "hi": [
+          "v(y) = √(gy) का उपयोग करें।",
+          "t = 2√(L/g) = 2 s।"
+        ]
+      }
+    },
+    "physics-waves_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since joint is a node, f = n₁v₁/(2L) = n₂v₂/(2L) with v₁/v₂ = √(4) = 2. Thus n₂ = 2n₁; the minimum integer solution is n₁ = 1, n₂ = 2, giving 3 loops.",
+        "hi": "जोड़ निस्पंद होने से n₁v₁ = n₂v₂ जहाँ v₁ = 2v₂। न्यूनतम पूर्णांक हल n₁ = 1, n₂ = 2 से कुल 3 लूप बनते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Wave speed ratio v₁/v₂ = √(4) = 2.",
+          "Smallest integer n₁, n₂ satisfying 2n₁ = n₂ gives n₁+n₂ = 3."
+        ],
+        "hi": [
+          "तरंग चाल अनुपात v₁/v₂ = 2।",
+          "कुल लूप = 1 + 2 = 3।"
+        ]
+      }
+    },
+    "physics-waves_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = ω/wave number k, ω = 48 rad/s.",
+        "hi": "R = कोणीय आवृत्ति ω/तरंग संख्या k से कोणीय आवृत्ति ω = 48 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = ω/wave number k, ω = 48 rad/s."
+        ],
+        "hi": [
+          "R = कोणीय आवृत्ति ω/तरंग संख्या k से कोणीय आवृत्ति ω = 48 rad/s।"
+        ]
+      }
+    },
+    "physics-waves_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific wave speed v ∝ ω/wave number k, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific wave speed v ∝ ω/wave number k, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From ΔP_0 = B·kA, pressure amplitude ΔP_0 scales as Doubles with bulk modulus B.",
+        "hi": "ΔP_0 = B·kA से दाब आयाम ΔP_0 दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔP_0 = B·kA, pressure amplitude ΔP_0 scales as Doubles with bulk modulus B."
+        ],
+        "hi": [
+          "ΔP_0 = B·kA से दाब आयाम ΔP_0 दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = T_st/speed squared v², speed squared v² = 6 m²/s².",
+        "hi": "R = डोरी तनाव T_st/चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = T_st/speed squared v², speed squared v² = 6 m²/s²."
+        ],
+        "hi": [
+          "R = डोरी तनाव T_st/चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = T_st/speed squared v², T_st = 72 N.",
+        "hi": "R = डोरी तनाव T_st/चाल वर्ग v² से डोरी तनाव T_st = 72 N।"
+      },
+      "steps": {
+        "en": [
+          "From R = T_st/speed squared v², T_st = 72 N."
+        ],
+        "hi": [
+          "R = डोरी तनाव T_st/चाल वर्ग v² से डोरी तनाव T_st = 72 N।"
+        ]
+      }
+    },
+    "physics-waves_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific linear density μ ∝ T_st/speed squared v², new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific linear density μ ∝ T_st/speed squared v², new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying β = 10·log₁₀(I/I₀) for decibel sound level step gives sound level β = 60 dB.",
+        "hi": "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से ध्वनि स्तर β = 60 dB।"
+      },
+      "steps": {
+        "en": [
+          "Applying β = 10·log₁₀(I/I₀) for decibel sound level step gives sound level β = 60 dB."
+        ],
+        "hi": [
+          "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से ध्वनि स्तर β = 60 dB।"
+        ]
+      }
+    },
+    "physics-waves_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = P_w/ω²A² product, ω²A² product = 6 m²/s².",
+        "hi": "R = औसत तरंग शक्ति P_w/ω²A² गुणनफल से ω²A² गुणनफल = 6 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_w/ω²A² product, ω²A² product = 6 m²/s²."
+        ],
+        "hi": [
+          "R = औसत तरंग शक्ति P_w/ω²A² गुणनफल से ω²A² गुणनफल = 6 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = P_w/ω²A² product, P_w = 96 W.",
+        "hi": "R = औसत तरंग शक्ति P_w/ω²A² गुणनफल से औसत तरंग शक्ति P_w = 96 W।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_w/ω²A² product, P_w = 96 W."
+        ],
+        "hi": [
+          "R = औसत तरंग शक्ति P_w/ω²A² गुणनफल से औसत तरंग शक्ति P_w = 96 W।"
+        ]
+      }
+    },
+    "physics-waves_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific (1/2)μv factor ∝ P_w/ω²A² product, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific (1/2)μv factor ∝ P_w/ω²A² product, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting β = 10·log₁₀(I/I₀) in decibel sound level step yields decibel factor 10 = 15 dB.",
+        "hi": "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से डेसीबल गुणक 10 = 15 dB।"
+      },
+      "steps": {
+        "en": [
+          "Inverting β = 10·log₁₀(I/I₀) in decibel sound level step yields decibel factor 10 = 15 dB."
+        ],
+        "hi": [
+          "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से डेसीबल गुणक 10 = 15 dB।"
+        ]
+      }
+    },
+    "physics-waves_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = Δφ/path difference Δx, Δφ = 120 rad.",
+        "hi": "R = कलांतर Δφ/पथांतर Δx से कलांतर Δφ = 120 rad।"
+      },
+      "steps": {
+        "en": [
+          "From R = Δφ/path difference Δx, Δφ = 120 rad."
+        ],
+        "hi": [
+          "R = कलांतर Δφ/पथांतर Δx से कलांतर Δφ = 120 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving β = 10·log₁₀(I/I₀) for decade log₁₀(I/I₀) in decibel sound level step gives 7.5 .",
+        "hi": "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से दशक log₁₀(I/I₀) = 7.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving β = 10·log₁₀(I/I₀) for decade log₁₀(I/I₀) in decibel sound level step gives 7.5 ."
+        ],
+        "hi": [
+          "डेसीबल ध्वनि स्तर चरण में β = 10·log₁₀(I/I₀) से दशक log₁₀(I/I₀) = 7.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = f_n/fundamental f_1, fundamental f_1 = 6 Hz.",
+        "hi": "R = संन्नादी आवृत्ति f_n/मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_n/fundamental f_1, fundamental f_1 = 6 Hz."
+        ],
+        "hi": [
+          "R = संन्नादी आवृत्ति f_n/मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = f_n/fundamental f_1, f_n = 144 Hz.",
+        "hi": "R = संन्नादी आवृत्ति f_n/मूल आवृत्ति f_1 से संन्नादी आवृत्ति f_n = 144 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_n/fundamental f_1, f_n = 144 Hz."
+        ],
+        "hi": [
+          "R = संन्नादी आवृत्ति f_n/मूल आवृत्ति f_1 से संन्नादी आवृत्ति f_n = 144 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific harmonic order n ∝ f_n/fundamental f_1, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific harmonic order n ∝ f_n/fundamental f_1, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By β = 10·log₁₀(I/I₀), Every 10 dB rise multiplies acoustic intensity by a factor of 10 governs decibel sound level step.",
+        "hi": "β = 10·log₁₀(I/I₀) के अनुसार प्रत्येक 10 dB वृद्धि पर ध्वनि तीव्रता 10 गुना बढ़ जाती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By β = 10·log₁₀(I/I₀), Every 10 dB rise multiplies acoustic intensity by a factor of 10 governs decibel sound level step."
+        ],
+        "hi": [
+          "β = 10·log₁₀(I/I₀) के अनुसार प्रत्येक 10 dB वृद्धि पर ध्वनि तीव्रता 10 गुना बढ़ जाती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = f_m/fundamental f_1, fundamental f_1 = 6 Hz.",
+        "hi": "R = विषम संन्नादी f_m/मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_m/fundamental f_1, fundamental f_1 = 6 Hz."
+        ],
+        "hi": [
+          "R = विषम संन्नादी f_m/मूल आवृत्ति f_1 से मूल आवृत्ति f_1 = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = f_m/fundamental f_1, f_m = 168 Hz.",
+        "hi": "R = विषम संन्नादी f_m/मूल आवृत्ति f_1 से विषम संन्नादी f_m = 168 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_m/fundamental f_1, f_m = 168 Hz."
+        ],
+        "hi": [
+          "R = विषम संन्नादी f_m/मूल आवृत्ति f_1 से विषम संन्नादी f_m = 168 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From β = 10·log₁₀(I/I₀), sound level β scales as Doubles with decibel factor 10.",
+        "hi": "β = 10·log₁₀(I/I₀) से ध्वनि स्तर β दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From β = 10·log₁₀(I/I₀), sound level β scales as Doubles with decibel factor 10."
+        ],
+        "hi": [
+          "β = 10·log₁₀(I/I₀) से ध्वनि स्तर β दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying Δx = 2·ΔL_slide for Quincke tube interference gives total path shift Δx = 0.17 m.",
+        "hi": "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से कुल पथांतर Δx = 0.17 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying Δx = 2·ΔL_slide for Quincke tube interference gives total path shift Δx = 0.17 m."
+        ],
+        "hi": [
+          "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से कुल पथांतर Δx = 0.17 m।"
+        ]
+      }
+    },
+    "physics-waves_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = I_s/inverse 4πr², inverse 4πr² = 6 m⁻².",
+        "hi": "R = ध्वनि तीव्रता I_s/व्युत्क्रम 4πr² से व्युत्क्रम 4πr² = 6 m⁻²।"
+      },
+      "steps": {
+        "en": [
+          "From R = I_s/inverse 4πr², inverse 4πr² = 6 m⁻²."
+        ],
+        "hi": [
+          "R = ध्वनि तीव्रता I_s/व्युत्क्रम 4πr² से व्युत्क्रम 4πr² = 6 m⁻²।"
+        ]
+      }
+    },
+    "physics-waves_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = I_s/inverse 4πr², I_s = 216 W/m².",
+        "hi": "R = ध्वनि तीव्रता I_s/व्युत्क्रम 4πr² से ध्वनि तीव्रता I_s = 216 W/m²।"
+      },
+      "steps": {
+        "en": [
+          "From R = I_s/inverse 4πr², I_s = 216 W/m²."
+        ],
+        "hi": [
+          "R = ध्वनि तीव्रता I_s/व्युत्क्रम 4πr² से ध्वनि तीव्रता I_s = 216 W/m²।"
+        ]
+      }
+    },
+    "physics-waves_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific source power P ∝ I_s/inverse 4πr², new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific source power P ∝ I_s/inverse 4πr², new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting Δx = 2·ΔL_slide in Quincke tube interference yields path doubling 2 = 3 .",
+        "hi": "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से पथ द्विगुणन 2 = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Δx = 2·ΔL_slide in Quincke tube interference yields path doubling 2 = 3 ."
+        ],
+        "hi": [
+          "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से पथ द्विगुणन 2 = 3 ।"
+        ]
+      }
+    },
+    "physics-waves_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = ΔP_0/strain amplitude ks_0, strain amplitude ks_0 = 6 ×10⁻³.",
+        "hi": "R = दाब आयाम ΔP_0/विकृति आयाम ks_0 से विकृति आयाम ks_0 = 6 ×10⁻³।"
+      },
+      "steps": {
+        "en": [
+          "From R = ΔP_0/strain amplitude ks_0, strain amplitude ks_0 = 6 ×10⁻³."
+        ],
+        "hi": [
+          "R = दाब आयाम ΔP_0/विकृति आयाम ks_0 से विकृति आयाम ks_0 = 6 ×10⁻³।"
+        ]
+      }
+    },
+    "physics-waves_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = ΔP_0/strain amplitude ks_0, ΔP_0 = 240 Pa.",
+        "hi": "R = दाब आयाम ΔP_0/विकृति आयाम ks_0 से दाब आयाम ΔP_0 = 240 Pa।"
+      },
+      "steps": {
+        "en": [
+          "From R = ΔP_0/strain amplitude ks_0, ΔP_0 = 240 Pa."
+        ],
+        "hi": [
+          "R = दाब आयाम ΔP_0/विकृति आयाम ks_0 से दाब आयाम ΔP_0 = 240 Pa।"
+        ]
+      }
+    },
+    "physics-waves_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific bulk modulus B ∝ ΔP_0/strain amplitude ks_0, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific bulk modulus B ∝ ΔP_0/strain amplitude ks_0, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving Δx = 2·ΔL_slide for trombone slide shift ΔL in Quincke tube interference gives 0.106 m.",
+        "hi": "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से स्लाइड विस्थापन ΔL = 0.106 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving Δx = 2·ΔL_slide for trombone slide shift ΔL in Quincke tube interference gives 0.106 m."
+        ],
+        "hi": [
+          "क्विंके नली व्यतिकरण में Δx = 2·ΔL_slide से स्लाइड विस्थापन ΔL = 0.106 m।"
+        ]
+      }
+    },
+    "physics-waves_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = f_app/ratio v/(v−v_s), ratio v/(v−v_s) = 6 .",
+        "hi": "R = आभासी आवृत्ति f_app/अनुपात v/(v−v_s) से अनुपात v/(v−v_s) = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_app/ratio v/(v−v_s), ratio v/(v−v_s) = 6 ."
+        ],
+        "hi": [
+          "R = आभासी आवृत्ति f_app/अनुपात v/(v−v_s) से अनुपात v/(v−v_s) = 6 ।"
+        ]
+      }
+    },
+    "physics-waves_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = f_app/ratio v/(v−v_s), f_app = 264 Hz.",
+        "hi": "R = आभासी आवृत्ति f_app/अनुपात v/(v−v_s) से आभासी आवृत्ति f_app = 264 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_app/ratio v/(v−v_s), f_app = 264 Hz."
+        ],
+        "hi": [
+          "R = आभासी आवृत्ति f_app/अनुपात v/(v−v_s) से आभासी आवृत्ति f_app = 264 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific emitted freq f_0 ∝ f_app/ratio v/(v−v_s), new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific emitted freq f_0 ∝ f_app/ratio v/(v−v_s), new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Δx = 2·ΔL_slide, Pulling U-tube slide by λ/4 shifts total path by λ/2 to cancel sound governs Quincke tube interference.",
+        "hi": "Δx = 2·ΔL_slide के अनुसार नली को λ/4 खींचने पर पथांतर λ/2 बदलकर ध्वनि निरस्त करता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Δx = 2·ΔL_slide, Pulling U-tube slide by λ/4 shifts total path by λ/2 to cancel sound governs Quincke tube interference."
+        ],
+        "hi": [
+          "Δx = 2·ΔL_slide के अनुसार नली को λ/4 खींचने पर पथांतर λ/2 बदलकर ध्वनि निरस्त करता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = f_obs/ratio (v+v_o)/v, f_obs = 288 Hz.",
+        "hi": "R = श्रोता आवृत्ति f_obs/अनुपात (v+v_o)/v से श्रोता आवृत्ति f_obs = 288 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_obs/ratio (v+v_o)/v, f_obs = 288 Hz."
+        ],
+        "hi": [
+          "R = श्रोता आवृत्ति f_obs/अनुपात (v+v_o)/v से श्रोता आवृत्ति f_obs = 288 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From Δx = 2·ΔL_slide, total path shift Δx scales as Doubles with path doubling 2.",
+        "hi": "Δx = 2·ΔL_slide से कुल पथांतर Δx दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Δx = 2·ΔL_slide, total path shift Δx scales as Doubles with path doubling 2."
+        ],
+        "hi": [
+          "Δx = 2·ΔL_slide से कुल पथांतर Δx दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = L_seg/half wavelength λ/2, half wavelength λ/2 = 6 cm.",
+        "hi": "R = लूप लंबाई L_seg/अर्ध तरंगदैर्घ्य λ/2 से अर्ध तरंगदैर्घ्य λ/2 = 6 cm।"
+      },
+      "steps": {
+        "en": [
+          "From R = L_seg/half wavelength λ/2, half wavelength λ/2 = 6 cm."
+        ],
+        "hi": [
+          "R = लूप लंबाई L_seg/अर्ध तरंगदैर्घ्य λ/2 से अर्ध तरंगदैर्घ्य λ/2 = 6 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = L_seg/half wavelength λ/2, L_seg = 312 cm.",
+        "hi": "R = लूप लंबाई L_seg/अर्ध तरंगदैर्घ्य λ/2 से लूप लंबाई L_seg = 312 cm।"
+      },
+      "steps": {
+        "en": [
+          "From R = L_seg/half wavelength λ/2, L_seg = 312 cm."
+        ],
+        "hi": [
+          "R = लूप लंबाई L_seg/अर्ध तरंगदैर्घ्य λ/2 से लूप लंबाई L_seg = 312 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific number of loops p ∝ L_seg/half wavelength λ/2, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific number of loops p ∝ L_seg/half wavelength λ/2, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying P_avg = ½μv·ω²A² for string power transmission gives transmitted power P_avg = 0.02 W.",
+        "hi": "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से संचरित शक्ति P_avg = 0.02 W।"
+      },
+      "steps": {
+        "en": [
+          "Applying P_avg = ½μv·ω²A² for string power transmission gives transmitted power P_avg = 0.02 W."
+        ],
+        "hi": [
+          "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से संचरित शक्ति P_avg = 0.02 W।"
+        ]
+      }
+    },
+    "physics-waves_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = e/Rayleigh factor 0.6, Rayleigh factor 0.6 = 6 .",
+        "hi": "R = अंत्य संशोधन e/रैले गुणक 0.6 से रैले गुणक 0.6 = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = e/Rayleigh factor 0.6, Rayleigh factor 0.6 = 6 ."
+        ],
+        "hi": [
+          "R = अंत्य संशोधन e/रैले गुणक 0.6 से रैले गुणक 0.6 = 6 ।"
+        ]
+      }
+    },
+    "physics-waves_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = e/Rayleigh factor 0.6, e = 336 cm.",
+        "hi": "R = अंत्य संशोधन e/रैले गुणक 0.6 से अंत्य संशोधन e = 336 cm।"
+      },
+      "steps": {
+        "en": [
+          "From R = e/Rayleigh factor 0.6, e = 336 cm."
+        ],
+        "hi": [
+          "R = अंत्य संशोधन e/रैले गुणक 0.6 से अंत्य संशोधन e = 336 cm।"
+        ]
+      }
+    },
+    "physics-waves_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting P_avg = ½μv·ω²A² in string power transmission yields impedance ½μv = 0.75 kg/s.",
+        "hi": "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से प्रतिबाधा ½μv = 0.75 kg/s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting P_avg = ½μv·ω²A² in string power transmission yields impedance ½μv = 0.75 kg/s."
+        ],
+        "hi": [
+          "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से प्रतिबाधा ½μv = 0.75 kg/s।"
+        ]
+      }
+    },
+    "physics-waves_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = v_max/amplitude A, amplitude A = 6 mm.",
+        "hi": "R = अधिकतम कण चाल v_max/आयाम A से आयाम A = 6 mm।"
+      },
+      "steps": {
+        "en": [
+          "From R = v_max/amplitude A, amplitude A = 6 mm."
+        ],
+        "hi": [
+          "R = अधिकतम कण चाल v_max/आयाम A से आयाम A = 6 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = v_max/amplitude A, v_max = 360 m/s.",
+        "hi": "R = अधिकतम कण चाल v_max/आयाम A से अधिकतम कण चाल v_max = 360 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = v_max/amplitude A, v_max = 360 m/s."
+        ],
+        "hi": [
+          "R = अधिकतम कण चाल v_max/आयाम A से अधिकतम कण चाल v_max = 360 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since specific angular freq ω ∝ v_max/amplitude A, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific angular freq ω ∝ v_max/amplitude A, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving P_avg = ½μv·ω²A² for ω²A² factor in string power transmission gives 0.05 m²/s².",
+        "hi": "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से ω²A² गुणक = 0.05 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P_avg = ½μv·ω²A² for ω²A² factor in string power transmission gives 0.05 m²/s²."
+        ],
+        "hi": [
+          "डोरी शक्ति संचरण में P_avg = ½μv·ω²A² से ω²A² गुणक = 0.05 m²/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = a_max/amplitude A, amplitude A = 6 mm.",
+        "hi": "R = अधिकतम कण त्वरण/आयाम A से आयाम A = 6 mm।"
+      },
+      "steps": {
+        "en": [
+          "From R = a_max/amplitude A, amplitude A = 6 mm."
+        ],
+        "hi": [
+          "R = अधिकतम कण त्वरण/आयाम A से आयाम A = 6 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = a_max/amplitude A, a_max = 384 m/s².",
+        "hi": "R = अधिकतम कण त्वरण/आयाम A से अधिकतम कण त्वरण = 384 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = a_max/amplitude A, a_max = 384 m/s²."
+        ],
+        "hi": [
+          "R = अधिकतम कण त्वरण/आयाम A से अधिकतम कण त्वरण = 384 m/s²।"
+        ]
+      }
+    },
+    "physics-waves_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By P_avg = ½μv·ω²A², Mechanical power flows at wave speed v along a taut string governs string power transmission.",
+        "hi": "P_avg = ½μv·ω²A² के अनुसार यांत्रिक शक्ति तनी डोरी के अनुदिश तरंग चाल v से प्रवाहित होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By P_avg = ½μv·ω²A², Mechanical power flows at wave speed v along a taut string governs string power transmission."
+        ],
+        "hi": [
+          "P_avg = ½μv·ω²A² के अनुसार यांत्रिक शक्ति तनी डोरी के अनुदिश तरंग चाल v से प्रवाहित होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = f_son/wave speed v, wave speed v = 6 m/s.",
+        "hi": "R = सोनोमीटर आवृत्ति/तरंग चाल v से तरंग चाल v = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_son/wave speed v, wave speed v = 6 m/s."
+        ],
+        "hi": [
+          "R = सोनोमीटर आवृत्ति/तरंग चाल v से तरंग चाल v = 6 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = f_son/wave speed v, f_son = 408 Hz.",
+        "hi": "R = सोनोमीटर आवृत्ति/तरंग चाल v से सोनोमीटर आवृत्ति = 408 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_son/wave speed v, f_son = 408 Hz."
+        ],
+        "hi": [
+          "R = सोनोमीटर आवृत्ति/तरंग चाल v से सोनोमीटर आवृत्ति = 408 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From P_avg = ½μv·ω²A², transmitted power P_avg scales as Doubles with impedance ½μv.",
+        "hi": "P_avg = ½μv·ω²A² से संचरित शक्ति P_avg दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From P_avg = ½μv·ω²A², transmitted power P_avg scales as Doubles with impedance ½μv."
+        ],
+        "hi": [
+          "P_avg = ½μv·ω²A² से संचरित शक्ति P_avg दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = A_max/unit multiplier, unit multiplier = 6 .",
+        "hi": "R = अधिकतम आयाम A_max/इकाई गुणक से इकाई गुणक = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = A_max/unit multiplier, unit multiplier = 6 ."
+        ],
+        "hi": [
+          "R = अधिकतम आयाम A_max/इकाई गुणक से इकाई गुणक = 6 ।"
+        ]
+      }
+    },
+    "physics-waves_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = A_max/unit multiplier, A_max = 432 mm.",
+        "hi": "R = अधिकतम आयाम A_max/इकाई गुणक से अधिकतम आयाम A_max = 432 mm।"
+      },
+      "steps": {
+        "en": [
+          "From R = A_max/unit multiplier, A_max = 432 mm."
+        ],
+        "hi": [
+          "R = अधिकतम आयाम A_max/इकाई गुणक से अधिकतम आयाम A_max = 432 mm।"
+        ]
+      }
+    },
+    "physics-waves_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since specific amplitudes sum ∝ A_max/unit multiplier, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific amplitudes sum ∝ A_max/unit multiplier, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying Δφ_refl = π·1 for reflection at rigid boundary gives reflected phase jump = 3.14 rad.",
+        "hi": "दृढ़ परिसीमा पर परावर्तन में Δφ_refl = π·1 से परावर्तित कलांतर = 3.14 rad।"
+      },
+      "steps": {
+        "en": [
+          "Applying Δφ_refl = π·1 for reflection at rigid boundary gives reflected phase jump = 3.14 rad."
+        ],
+        "hi": [
+          "दृढ़ परिसीमा पर परावर्तन में Δφ_refl = π·1 से परावर्तित कलांतर = 3.14 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = sin α/inverse source speed 1/v_s, inverse source speed 1/v_s = 6 s/m.",
+        "hi": "R = शॉक कोण sin α/व्युत्क्रम स्रोत चाल से व्युत्क्रम स्रोत चाल = 6 s/m।"
+      },
+      "steps": {
+        "en": [
+          "From R = sin α/inverse source speed 1/v_s, inverse source speed 1/v_s = 6 s/m."
+        ],
+        "hi": [
+          "R = शॉक कोण sin α/व्युत्क्रम स्रोत चाल से व्युत्क्रम स्रोत चाल = 6 s/m।"
+        ]
+      }
+    },
+    "physics-waves_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = sin α/inverse source speed 1/v_s, sin α = 456 .",
+        "hi": "R = शॉक कोण sin α/व्युत्क्रम स्रोत चाल से शॉक कोण sin α = 456 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = sin α/inverse source speed 1/v_s, sin α = 456 ."
+        ],
+        "hi": [
+          "R = शॉक कोण sin α/व्युत्क्रम स्रोत चाल से शॉक कोण sin α = 456 ।"
+        ]
+      }
+    },
+    "physics-waves_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting Δφ_refl = π·1 in reflection at rigid boundary yields pi phase jump = 4.71 rad.",
+        "hi": "दृढ़ परिसीमा पर परावर्तन में Δφ_refl = π·1 से π कला विस्थापन = 4.71 rad।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Δφ_refl = π·1 in reflection at rigid boundary yields pi phase jump = 4.71 rad."
+        ],
+        "hi": [
+          "दृढ़ परिसीमा पर परावर्तन में Δφ_refl = π·1 से π कला विस्थापन = 4.71 rad।"
+        ]
+      }
+    },
+    "physics-waves_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = t_e/inverse sound speed 1/v, t_e = 480 s.",
+        "hi": "R = प्रतिध्वनि समय t_e/व्युत्क्रम ध्वनि चाल से प्रतिध्वनि समय t_e = 480 s।"
+      },
+      "steps": {
+        "en": [
+          "From R = t_e/inverse sound speed 1/v, t_e = 480 s."
+        ],
+        "hi": [
+          "R = प्रतिध्वनि समय t_e/व्युत्क्रम ध्वनि चाल से प्रतिध्वनि समय t_e = 480 s।"
+        ]
+      }
+    },
+    "physics-waves_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since specific round trip 2d ∝ t_e/inverse sound speed 1/v, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific round trip 2d ∝ t_e/inverse sound speed 1/v, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Δφ_refl = π·1, Rigid end inverts transverse pulse (π shift); free end reflects upright governs reflection at rigid boundary.",
+        "hi": "Δφ_refl = π·1 के अनुसार दृढ़ सिरा तरंग को उलट देता है (π कलांतर); मुक्त सिरा सीधा परावर्तित करता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Δφ_refl = π·1, Rigid end inverts transverse pulse (π shift); free end reflects upright governs reflection at rigid boundary."
+        ],
+        "hi": [
+          "Δφ_refl = π·1 के अनुसार दृढ़ सिरा तरंग को उलट देता है (π कलांतर); मुक्त सिरा सीधा परावर्तित करता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From Δφ_refl = π·1, reflected phase jump scales as Doubles with pi phase jump.",
+        "hi": "Δφ_refl = π·1 से परावर्तित कलांतर दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Δφ_refl = π·1, reflected phase jump scales as Doubles with pi phase jump."
+        ],
+        "hi": [
+          "Δφ_refl = π·1 से परावर्तित कलांतर दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-waves_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying v_g = dω/dk for wave group velocity dispersion gives group velocity v_g = 25 m/s.",
+        "hi": "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से समूह वेग v_g = 25 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying v_g = dω/dk for wave group velocity dispersion gives group velocity v_g = 25 m/s."
+        ],
+        "hi": [
+          "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से समूह वेग v_g = 25 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = R_amp/inverse Z₁+Z₂, inverse Z₁+Z₂ = 6 rayl⁻¹.",
+        "hi": "R = परावर्तन गुणांक/व्युत्क्रम Z₁+Z₂ से व्युत्क्रम Z₁+Z₂ = 6 rayl⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "From R = R_amp/inverse Z₁+Z₂, inverse Z₁+Z₂ = 6 rayl⁻¹."
+        ],
+        "hi": [
+          "R = परावर्तन गुणांक/व्युत्क्रम Z₁+Z₂ से व्युत्क्रम Z₁+Z₂ = 6 rayl⁻¹।"
+        ]
+      }
+    },
+    "physics-waves_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = R_amp/inverse Z₁+Z₂, R_amp = 552 .",
+        "hi": "R = परावर्तन गुणांक/व्युत्क्रम Z₁+Z₂ से परावर्तन गुणांक = 552 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = R_amp/inverse Z₁+Z₂, R_amp = 552 ."
+        ],
+        "hi": [
+          "R = परावर्तन गुणांक/व्युत्क्रम Z₁+Z₂ से परावर्तन गुणांक = 552 ।"
+        ]
+      }
+    },
+    "physics-waves_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting v_g = dω/dk in wave group velocity dispersion yields dispersion slope = 1.5 .",
+        "hi": "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से परिक्षेपण ढाल = 1.5 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v_g = dω/dk in wave group velocity dispersion yields dispersion slope = 1.5 ."
+        ],
+        "hi": [
+          "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से परिक्षेपण ढाल = 1.5 ।"
+        ]
+      }
+    },
+    "physics-waves_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = f_new/beat offset, beat offset = 6 Hz.",
+        "hi": "R = नई आवृत्ति f_new/विस्पंद अंतर से विस्पंद अंतर = 6 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_new/beat offset, beat offset = 6 Hz."
+        ],
+        "hi": [
+          "R = नई आवृत्ति f_new/विस्पंद अंतर से विस्पंद अंतर = 6 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = f_new/beat offset, f_new = 576 Hz.",
+        "hi": "R = नई आवृत्ति f_new/विस्पंद अंतर से नई आवृत्ति f_new = 576 Hz।"
+      },
+      "steps": {
+        "en": [
+          "From R = f_new/beat offset, f_new = 576 Hz."
+        ],
+        "hi": [
+          "R = नई आवृत्ति f_new/विस्पंद अंतर से नई आवृत्ति f_new = 576 Hz।"
+        ]
+      }
+    },
+    "physics-waves_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific reference f_ref ∝ f_new/beat offset, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific reference f_ref ∝ f_new/beat offset, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-waves_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving v_g = dω/dk for dω/dk derivative in wave group velocity dispersion gives 31.25 m/s.",
+        "hi": "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से dω/dk अवकलज = 31.25 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving v_g = dω/dk for dω/dk derivative in wave group velocity dispersion gives 31.25 m/s."
+        ],
+        "hi": [
+          "तरंग समूह वेग परिक्षेपण में v_g = dω/dk से dω/dk अवकलज = 31.25 m/s।"
+        ]
+      }
+    },
+    "physics-waves_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = m_st/string length L, string length L = 6 m.",
+        "hi": "R = डोरी द्रव्यमान m_st/डोरी लंबाई L से डोरी लंबाई L = 6 m।"
+      },
+      "steps": {
+        "en": [
+          "From R = m_st/string length L, string length L = 6 m."
+        ],
+        "hi": [
+          "R = डोरी द्रव्यमान m_st/डोरी लंबाई L से डोरी लंबाई L = 6 m।"
+        ]
+      }
+    },
+    "physics-waves_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = m_st/string length L, m_st = 600 g.",
+        "hi": "R = डोरी द्रव्यमान m_st/डोरी लंबाई L से डोरी द्रव्यमान m_st = 600 g।"
+      },
+      "steps": {
+        "en": [
+          "From R = m_st/string length L, m_st = 600 g."
+        ],
+        "hi": [
+          "R = डोरी द्रव्यमान m_st/डोरी लंबाई L से डोरी द्रव्यमान m_st = 600 g।"
+        ]
+      }
+    }
+  }
+};
+})(window);

@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-periodicity"]={"questions": [{"id": "chemistry-periodicity_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}]}, {"id": "chemistry-periodicity_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.04 and pK_a2 = 8.45. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.04 व pK_a2 = 8.45 है। विलयन का pH होगा:"}, "options": [{"en": "5.54", "hi": "5.54"}, {"en": "8.45", "hi": "8.45"}, {"en": "5.04", "hi": "5.04"}, {"en": "6.74", "hi": "6.74"}]}, {"id": "chemistry-periodicity_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 321 K to 655 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 321 K से 655 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.531", "hi": "7.531"}, {"en": "6.031", "hi": "6.031"}, {"en": "3.015", "hi": "3.015"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-periodicity_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.96 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.96 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.6", "hi": "32.6"}, {"en": "16.3", "hi": "16.3"}, {"en": "8.2", "hi": "8.2"}, {"en": "20.8", "hi": "20.8"}]}, {"id": "chemistry-periodicity_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 50% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 50% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.5", "hi": "1.5"}, {"en": "1.6", "hi": "1.6"}]}, {"id": "chemistry-periodicity_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 178 mL of 0.19 M HCl with 144 mL of 1.6 M HCl yields final molarity:", "hi": "[JEE Main] 178 mL, 0.19 M HCl को 144 mL, 1.6 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.493 M", "hi": "0.493 M"}, {"en": "1.071 M", "hi": "1.071 M"}, {"en": "0.895 M", "hi": "0.895 M"}, {"en": "0.821 M", "hi": "0.821 M"}]}, {"id": "chemistry-periodicity_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.91 and pK_a2 = 9.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.91 व pK_a2 = 9.4 है। विलयन का pH होगा:"}, "options": [{"en": "2.91", "hi": "2.91"}, {"en": "4.96", "hi": "4.96"}, {"en": "9.4", "hi": "9.4"}, {"en": "6.16", "hi": "6.16"}]}, {"id": "chemistry-periodicity_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 318 K to 582 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 318 K से 582 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.999", "hi": "7.999"}, {"en": "3.466", "hi": "3.466"}, {"en": "9.499", "hi": "9.499"}, {"en": "3.999", "hi": "3.999"}]}, {"id": "chemistry-periodicity_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "28.2", "hi": "28.2"}, {"en": "7.0", "hi": "7.0"}, {"en": "18.6", "hi": "18.6"}]}, {"id": "chemistry-periodicity_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.95", "hi": "0.95"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.7", "hi": "1.7"}, {"en": "1.35", "hi": "1.35"}]}, {"id": "chemistry-periodicity_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 307 mL of 1.1 M HCl with 357 mL of 1.54 M HCl yields final molarity:", "hi": "[JEE Main] 307 mL, 1.1 M HCl को 357 mL, 1.54 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.802 M", "hi": "0.802 M"}, {"en": "1.337 M", "hi": "1.337 M"}, {"en": "1.587 M", "hi": "1.587 M"}, {"en": "1.32 M", "hi": "1.32 M"}]}, {"id": "chemistry-periodicity_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}]}, {"id": "chemistry-periodicity_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.63 and pK_a2 = 11.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.63 व pK_a2 = 11.96 है। विलयन का pH होगा:"}, "options": [{"en": "7.09", "hi": "7.09"}, {"en": "4.63", "hi": "4.63"}, {"en": "11.96", "hi": "11.96"}, {"en": "8.29", "hi": "8.29"}]}, {"id": "chemistry-periodicity_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 363 K to 728 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 363 K से 728 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "14.581", "hi": "14.581"}, {"en": "8.318", "hi": "8.318"}, {"en": "7.29", "hi": "7.29"}, {"en": "16.081", "hi": "16.081"}]}, {"id": "chemistry-periodicity_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "49.8", "hi": "49.8"}, {"en": "54.3", "hi": "54.3"}, {"en": "99.6", "hi": "99.6"}, {"en": "24.9", "hi": "24.9"}]}, {"id": "chemistry-periodicity_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.58", "hi": "1.58"}, {"en": "2.16", "hi": "2.16"}]}, {"id": "chemistry-periodicity_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 215 mL of 1.0 M HCl with 165 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 215 mL, 1.0 M HCl को 165 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.628 M", "hi": "1.628 M"}, {"en": "1.435 M", "hi": "1.435 M"}, {"en": "0.827 M", "hi": "0.827 M"}, {"en": "1.378 M", "hi": "1.378 M"}]}, {"id": "chemistry-periodicity_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}]}, {"id": "chemistry-periodicity_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.41 and pK_a2 = 8.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.41 व pK_a2 = 8.55 है। विलयन का pH होगा:"}, "options": [{"en": "4.41", "hi": "4.41"}, {"en": "6.48", "hi": "6.48"}, {"en": "5.28", "hi": "5.28"}, {"en": "8.55", "hi": "8.55"}]}, {"id": "chemistry-periodicity_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 338 K to 749 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 338 K से 749 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.438", "hi": "6.438"}, {"en": "5.606", "hi": "5.606"}, {"en": "11.212", "hi": "11.212"}, {"en": "12.712", "hi": "12.712"}]}, {"id": "chemistry-periodicity_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "85.4", "hi": "85.4"}, {"en": "89.9", "hi": "89.9"}, {"en": "42.7", "hi": "42.7"}, {"en": "170.8", "hi": "170.8"}]}, {"id": "chemistry-periodicity_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.52", "hi": "3.52"}, {"en": "3.12", "hi": "3.12"}]}, {"id": "chemistry-periodicity_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 301 mL of 1.36 M HCl with 290 mL of 1.86 M HCl yields final molarity:", "hi": "[JEE Main] 301 mL, 1.36 M HCl को 290 mL, 1.86 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.963 M", "hi": "0.963 M"}, {"en": "1.855 M", "hi": "1.855 M"}, {"en": "1.605 M", "hi": "1.605 M"}, {"en": "1.61 M", "hi": "1.61 M"}]}, {"id": "chemistry-periodicity_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.77 and pK_a2 = 11.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.77 व pK_a2 = 11.82 है। विलयन का pH होगा:"}, "options": [{"en": "11.82", "hi": "11.82"}, {"en": "6.77", "hi": "6.77"}, {"en": "9.29", "hi": "9.29"}, {"en": "8.09", "hi": "8.09"}]}, {"id": "chemistry-periodicity_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 260 K to 639 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 260 K से 639 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.343", "hi": "7.343"}, {"en": "16.185", "hi": "16.185"}, {"en": "6.592", "hi": "6.592"}, {"en": "14.685", "hi": "14.685"}]}, {"id": "chemistry-periodicity_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "9.4", "hi": "9.4"}, {"en": "2.4", "hi": "2.4"}, {"en": "4.7", "hi": "4.7"}]}, {"id": "chemistry-periodicity_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.24", "hi": "1.24"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.84", "hi": "0.84"}, {"en": "1.48", "hi": "1.48"}]}, {"id": "chemistry-periodicity_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 429 mL of 1.59 M HCl with 68 mL of 2.17 M HCl yields final molarity:", "hi": "[JEE Main] 429 mL, 1.59 M HCl को 68 mL, 2.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.669 M", "hi": "1.669 M"}, {"en": "1.001 M", "hi": "1.001 M"}, {"en": "1.919 M", "hi": "1.919 M"}, {"en": "1.88 M", "hi": "1.88 M"}]}, {"id": "chemistry-periodicity_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}]}, {"id": "chemistry-periodicity_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.54 and pK_a2 = 9.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.54 व pK_a2 = 9.61 है। विलयन का pH होगा:"}, "options": [{"en": "5.54", "hi": "5.54"}, {"en": "6.37", "hi": "6.37"}, {"en": "7.57", "hi": "7.57"}, {"en": "9.61", "hi": "9.61"}]}, {"id": "chemistry-periodicity_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 344 K to 615 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 344 K से 615 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.375", "hi": "5.375"}, {"en": "3.995", "hi": "3.995"}, {"en": "9.49", "hi": "9.49"}, {"en": "7.99", "hi": "7.99"}]}, {"id": "chemistry-periodicity_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.06 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.06 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.9", "hi": "53.9"}, {"en": "26.9", "hi": "26.9"}, {"en": "107.8", "hi": "107.8"}, {"en": "58.4", "hi": "58.4"}]}, {"id": "chemistry-periodicity_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 74% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 74% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.74", "hi": "1.74"}, {"en": "2.48", "hi": "2.48"}, {"en": "2.08", "hi": "2.08"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 270 mL of 1.85 M HCl with 68 mL of 2.35 M HCl yields final molarity:", "hi": "[JEE Main] 270 mL, 1.85 M HCl को 68 mL, 2.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.201 M", "hi": "2.201 M"}, {"en": "1.171 M", "hi": "1.171 M"}, {"en": "1.951 M", "hi": "1.951 M"}, {"en": "2.1 M", "hi": "2.1 M"}]}, {"id": "chemistry-periodicity_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.77 and pK_a2 = 11.77. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.77 व pK_a2 = 11.77 है। विलयन का pH होगा:"}, "options": [{"en": "11.77", "hi": "11.77"}, {"en": "7.57", "hi": "7.57"}, {"en": "5.77", "hi": "5.77"}, {"en": "8.77", "hi": "8.77"}]}, {"id": "chemistry-periodicity_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 384 K to 520 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 384 K से 520 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.568", "hi": "6.568"}, {"en": "4.159", "hi": "4.159"}, {"en": "2.534", "hi": "2.534"}, {"en": "5.068", "hi": "5.068"}]}, {"id": "chemistry-periodicity_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.4", "hi": "19.4"}, {"en": "14.9", "hi": "14.9"}, {"en": "29.8", "hi": "29.8"}, {"en": "7.5", "hi": "7.5"}]}, {"id": "chemistry-periodicity_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 45% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 45% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.05", "hi": "1.05"}, {"en": "1.45", "hi": "1.45"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-periodicity_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 311 mL of 1.74 M HCl with 143 mL of 0.21 M HCl yields final molarity:", "hi": "[JEE Main] 311 mL, 1.74 M HCl को 143 mL, 0.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.975 M", "hi": "0.975 M"}, {"en": "0.755 M", "hi": "0.755 M"}, {"en": "1.258 M", "hi": "1.258 M"}, {"en": "1.508 M", "hi": "1.508 M"}]}, {"id": "chemistry-periodicity_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.11 and pK_a2 = 8.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.11 व pK_a2 = 8.38 है। विलयन का pH होगा:"}, "options": [{"en": "4.11", "hi": "4.11"}, {"en": "6.25", "hi": "6.25"}, {"en": "8.38", "hi": "8.38"}, {"en": "5.05", "hi": "5.05"}]}, {"id": "chemistry-periodicity_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 369 K to 687 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 369 K से 687 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.077", "hi": "5.077"}, {"en": "11.655", "hi": "11.655"}, {"en": "10.155", "hi": "10.155"}, {"en": "5.493", "hi": "5.493"}]}, {"id": "chemistry-periodicity_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "10.9", "hi": "10.9"}, {"en": "3.2", "hi": "3.2"}, {"en": "6.4", "hi": "6.4"}, {"en": "12.8", "hi": "12.8"}]}, {"id": "chemistry-periodicity_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.83", "hi": "1.83"}, {"en": "2.66", "hi": "2.66"}]}, {"id": "chemistry-periodicity_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 68 mL of 1.38 M HCl with 61 mL of 0.54 M HCl yields final molarity:", "hi": "[JEE Main] 68 mL, 1.38 M HCl को 61 mL, 0.54 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.233 M", "hi": "1.233 M"}, {"en": "0.59 M", "hi": "0.59 M"}, {"en": "0.983 M", "hi": "0.983 M"}, {"en": "0.96 M", "hi": "0.96 M"}]}, {"id": "chemistry-periodicity_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}]}, {"id": "chemistry-periodicity_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.74 and pK_a2 = 9.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.74 व pK_a2 = 9.02 है। विलयन का pH होगा:"}, "options": [{"en": "6.18", "hi": "6.18"}, {"en": "9.02", "hi": "9.02"}, {"en": "7.38", "hi": "7.38"}, {"en": "5.74", "hi": "5.74"}]}, {"id": "chemistry-periodicity_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 307 K to 646 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 307 K से 646 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "15.127", "hi": "15.127"}, {"en": "13.627", "hi": "13.627"}, {"en": "6.814", "hi": "6.814"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-periodicity_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.6", "hi": "7.6"}, {"en": "1.6", "hi": "1.6"}, {"en": "6.2", "hi": "6.2"}, {"en": "3.1", "hi": "3.1"}]}, {"id": "chemistry-periodicity_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.09", "hi": "3.09"}, {"en": "3.49", "hi": "3.49"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.83", "hi": "1.83"}]}, {"id": "chemistry-periodicity_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 453 mL of 2.14 M HCl with 120 mL of 1.93 M HCl yields final molarity:", "hi": "[JEE Main] 453 mL, 2.14 M HCl को 120 mL, 1.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.258 M", "hi": "1.258 M"}, {"en": "2.035 M", "hi": "2.035 M"}, {"en": "2.346 M", "hi": "2.346 M"}, {"en": "2.096 M", "hi": "2.096 M"}]}, {"id": "chemistry-periodicity_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.78 and pK_a2 = 11.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.78 व pK_a2 = 11.91 है। विलयन का pH होगा:"}, "options": [{"en": "5.78", "hi": "5.78"}, {"en": "8.85", "hi": "8.85"}, {"en": "7.65", "hi": "7.65"}, {"en": "11.91", "hi": "11.91"}]}, {"id": "chemistry-periodicity_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 327 K to 835 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 327 K से 835 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.505", "hi": "2.505"}, {"en": "6.51", "hi": "6.51"}, {"en": "2.197", "hi": "2.197"}, {"en": "5.01", "hi": "5.01"}]}, {"id": "chemistry-periodicity_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.9", "hi": "29.9"}, {"en": "12.7", "hi": "12.7"}, {"en": "50.8", "hi": "50.8"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-periodicity_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.16", "hi": "1.16"}, {"en": "1.56", "hi": "1.56"}, {"en": "1.28", "hi": "1.28"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 270 mL of 1.89 M HCl with 113 mL of 0.74 M HCl yields final molarity:", "hi": "[JEE Main] 270 mL, 1.89 M HCl को 113 mL, 0.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.801 M", "hi": "1.801 M"}, {"en": "1.551 M", "hi": "1.551 M"}, {"en": "0.931 M", "hi": "0.931 M"}, {"en": "1.315 M", "hi": "1.315 M"}]}, {"id": "chemistry-periodicity_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}]}, {"id": "chemistry-periodicity_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.79 and pK_a2 = 8.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.79 व pK_a2 = 8.71 है। विलयन का pH होगा:"}, "options": [{"en": "6.25", "hi": "6.25"}, {"en": "3.79", "hi": "3.79"}, {"en": "5.05", "hi": "5.05"}, {"en": "8.71", "hi": "8.71"}]}, {"id": "chemistry-periodicity_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 438 K to 646 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 438 K से 646 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "17.474", "hi": "17.474"}, {"en": "12.477", "hi": "12.477"}, {"en": "15.974", "hi": "15.974"}, {"en": "7.987", "hi": "7.987"}]}, {"id": "chemistry-periodicity_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.2", "hi": "11.2"}, {"en": "26.9", "hi": "26.9"}, {"en": "44.8", "hi": "44.8"}, {"en": "22.4", "hi": "22.4"}]}, {"id": "chemistry-periodicity_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.18", "hi": "1.18"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.29", "hi": "1.29"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 263 mL of 0.12 M HCl with 241 mL of 0.8 M HCl yields final molarity:", "hi": "[JEE Main] 263 mL, 0.12 M HCl को 241 mL, 0.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.46 M", "hi": "0.46 M"}, {"en": "0.267 M", "hi": "0.267 M"}, {"en": "0.445 M", "hi": "0.445 M"}, {"en": "0.695 M", "hi": "0.695 M"}]}, {"id": "chemistry-periodicity_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-periodicity_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.7 and pK_a2 = 10.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.7 व pK_a2 = 10.49 है। विलयन का pH होगा:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "10.49", "hi": "10.49"}, {"en": "7.6", "hi": "7.6"}, {"en": "4.7", "hi": "4.7"}]}, {"id": "chemistry-periodicity_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 449 K to 530 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 449 K से 530 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.477", "hi": "12.477"}, {"en": "15.469", "hi": "15.469"}, {"en": "6.984", "hi": "6.984"}, {"en": "13.969", "hi": "13.969"}]}, {"id": "chemistry-periodicity_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.54 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.54 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.1", "hi": "26.1"}, {"en": "30.6", "hi": "30.6"}, {"en": "13.1", "hi": "13.1"}, {"en": "52.2", "hi": "52.2"}]}, {"id": "chemistry-periodicity_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.21", "hi": "1.21"}, {"en": "1.42", "hi": "1.42"}, {"en": "1.02", "hi": "1.02"}]}, {"id": "chemistry-periodicity_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 138 mL of 1.47 M HCl with 410 mL of 0.59 M HCl yields final molarity:", "hi": "[JEE Main] 138 mL, 1.47 M HCl को 410 mL, 0.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.062 M", "hi": "1.062 M"}, {"en": "1.03 M", "hi": "1.03 M"}, {"en": "0.487 M", "hi": "0.487 M"}, {"en": "0.812 M", "hi": "0.812 M"}]}, {"id": "chemistry-periodicity_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.77 and pK_a2 = 12.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.77 व pK_a2 = 12.42 है। विलयन का pH होगा:"}, "options": [{"en": "12.42", "hi": "12.42"}, {"en": "6.39", "hi": "6.39"}, {"en": "7.59", "hi": "7.59"}, {"en": "2.77", "hi": "2.77"}]}, {"id": "chemistry-periodicity_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 316 K to 612 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 316 K से 612 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.875", "hi": "5.875"}, {"en": "7.784", "hi": "7.784"}, {"en": "11.75", "hi": "11.75"}, {"en": "13.25", "hi": "13.25"}]}, {"id": "chemistry-periodicity_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.0", "hi": "30.0"}, {"en": "60.0", "hi": "60.0"}, {"en": "120.0", "hi": "120.0"}, {"en": "64.5", "hi": "64.5"}]}, {"id": "chemistry-periodicity_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.44", "hi": "1.44"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.68", "hi": "2.68"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-periodicity_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 467 mL of 1.46 M HCl with 385 mL of 2.29 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 1.46 M HCl को 385 mL, 2.29 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.101 M", "hi": "1.101 M"}, {"en": "1.835 M", "hi": "1.835 M"}, {"en": "1.875 M", "hi": "1.875 M"}, {"en": "2.085 M", "hi": "2.085 M"}]}, {"id": "chemistry-periodicity_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-periodicity_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.09 and pK_a2 = 9.07. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.09 व pK_a2 = 9.07 है। विलयन का pH होगा:"}, "options": [{"en": "4.09", "hi": "4.09"}, {"en": "6.58", "hi": "6.58"}, {"en": "5.38", "hi": "5.38"}, {"en": "9.07", "hi": "9.07"}]}, {"id": "chemistry-periodicity_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 362 K to 815 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 362 K से 815 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.067", "hi": "7.067"}, {"en": "14.134", "hi": "14.134"}, {"en": "15.634", "hi": "15.634"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-periodicity_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "85.9", "hi": "85.9"}, {"en": "90.4", "hi": "90.4"}, {"en": "171.8", "hi": "171.8"}, {"en": "43.0", "hi": "43.0"}]}, {"id": "chemistry-periodicity_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 450 mL of 0.23 M HCl with 341 mL of 0.33 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 0.23 M HCl को 341 mL, 0.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.28 M", "hi": "0.28 M"}, {"en": "0.273 M", "hi": "0.273 M"}, {"en": "0.523 M", "hi": "0.523 M"}, {"en": "0.164 M", "hi": "0.164 M"}]}, {"id": "chemistry-periodicity_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.52 and pK_a2 = 9.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.52 व pK_a2 = 9.65 है। विलयन का pH होगा:"}, "options": [{"en": "9.65", "hi": "9.65"}, {"en": "5.38", "hi": "5.38"}, {"en": "3.52", "hi": "3.52"}, {"en": "6.58", "hi": "6.58"}]}, {"id": "chemistry-periodicity_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 328 K to 521 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 328 K से 521 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "6.241", "hi": "6.241"}, {"en": "12.482", "hi": "12.482"}, {"en": "13.982", "hi": "13.982"}]}, {"id": "chemistry-periodicity_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.04 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.04 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.8", "hi": "8.8"}, {"en": "22.1", "hi": "22.1"}, {"en": "17.6", "hi": "17.6"}, {"en": "35.2", "hi": "35.2"}]}, {"id": "chemistry-periodicity_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.26", "hi": "2.26"}]}, {"id": "chemistry-periodicity_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 353 mL of 1.68 M HCl with 148 mL of 0.26 M HCl yields final molarity:", "hi": "[JEE Main] 353 mL, 1.68 M HCl को 148 mL, 0.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.97 M", "hi": "0.97 M"}, {"en": "1.511 M", "hi": "1.511 M"}, {"en": "1.261 M", "hi": "1.261 M"}, {"en": "0.757 M", "hi": "0.757 M"}]}, {"id": "chemistry-periodicity_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.75 and pK_a2 = 12.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.75 व pK_a2 = 12.19 है। विलयन का pH होगा:"}, "options": [{"en": "3.75", "hi": "3.75"}, {"en": "7.97", "hi": "7.97"}, {"en": "12.19", "hi": "12.19"}, {"en": "6.77", "hi": "6.77"}]}, {"id": "chemistry-periodicity_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 320 K to 552 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 320 K से 552 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.346", "hi": "4.346"}, {"en": "6.238", "hi": "6.238"}, {"en": "10.192", "hi": "10.192"}, {"en": "8.692", "hi": "8.692"}]}, {"id": "chemistry-periodicity_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.2", "hi": "27.2"}, {"en": "18.1", "hi": "18.1"}, {"en": "13.6", "hi": "13.6"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "chemistry-periodicity_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 86% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 86% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.72", "hi": "2.72"}, {"en": "2.32", "hi": "2.32"}]}, {"id": "chemistry-periodicity_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 418 mL of 1.44 M HCl with 362 mL of 0.36 M HCl yields final molarity:", "hi": "[JEE Main] 418 mL, 1.44 M HCl को 362 mL, 0.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.563 M", "hi": "0.563 M"}, {"en": "1.189 M", "hi": "1.189 M"}, {"en": "0.939 M", "hi": "0.939 M"}, {"en": "0.9 M", "hi": "0.9 M"}]}, {"id": "chemistry-periodicity_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.09 and pK_a2 = 9.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.09 व pK_a2 = 9.33 है। विलयन का pH होगा:"}, "options": [{"en": "5.51", "hi": "5.51"}, {"en": "6.71", "hi": "6.71"}, {"en": "9.33", "hi": "9.33"}, {"en": "4.09", "hi": "4.09"}]}, {"id": "chemistry-periodicity_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 318 K to 760 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 318 K से 760 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.217", "hi": "7.217"}, {"en": "3.296", "hi": "3.296"}, {"en": "3.608", "hi": "3.608"}, {"en": "8.717", "hi": "8.717"}]}, {"id": "chemistry-periodicity_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "63.8", "hi": "63.8"}, {"en": "29.6", "hi": "29.6"}, {"en": "59.3", "hi": "59.3"}, {"en": "118.6", "hi": "118.6"}]}, {"id": "chemistry-periodicity_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.91", "hi": "2.91"}, {"en": "1.77", "hi": "1.77"}, {"en": "3.31", "hi": "3.31"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-periodicity_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 168 mL of 1.15 M HCl with 292 mL of 2.09 M HCl yields final molarity:", "hi": "[JEE Main] 168 mL, 1.15 M HCl को 292 mL, 2.09 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.997 M", "hi": "1.997 M"}, {"en": "1.048 M", "hi": "1.048 M"}, {"en": "1.62 M", "hi": "1.62 M"}, {"en": "1.747 M", "hi": "1.747 M"}]}, {"id": "chemistry-periodicity_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.49 and pK_a2 = 10.45. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.49 व pK_a2 = 10.45 है। विलयन का pH होगा:"}, "options": [{"en": "7.27", "hi": "7.27"}, {"en": "6.49", "hi": "6.49"}, {"en": "10.45", "hi": "10.45"}, {"en": "8.47", "hi": "8.47"}]}, {"id": "chemistry-periodicity_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 266 K to 853 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 266 K से 853 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.715", "hi": "6.715"}, {"en": "13.429", "hi": "13.429"}, {"en": "6.438", "hi": "6.438"}, {"en": "14.929", "hi": "14.929"}]}, {"id": "chemistry-periodicity_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "9.5", "hi": "9.5"}, {"en": "4.8", "hi": "4.8"}]}, {"id": "chemistry-periodicity_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.53", "hi": "2.53"}, {"en": "1.51", "hi": "1.51"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.13", "hi": "2.13"}]}, {"id": "chemistry-periodicity_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 377 mL of 0.3 M HCl with 282 mL of 1.81 M HCl yields final molarity:", "hi": "[JEE Main] 377 mL, 0.3 M HCl को 282 mL, 1.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.568 M", "hi": "0.568 M"}, {"en": "1.055 M", "hi": "1.055 M"}, {"en": "0.946 M", "hi": "0.946 M"}, {"en": "1.196 M", "hi": "1.196 M"}]}, {"id": "chemistry-periodicity_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.57 and pK_a2 = 8.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.57 व pK_a2 = 8.59 है। विलयन का pH होगा:"}, "options": [{"en": "8.59", "hi": "8.59"}, {"en": "5.58", "hi": "5.58"}, {"en": "2.57", "hi": "2.57"}, {"en": "4.38", "hi": "4.38"}]}, {"id": "chemistry-periodicity_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 366 K to 581 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 366 K से 581 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.605", "hi": "4.605"}, {"en": "2.303", "hi": "2.303"}, {"en": "3.219", "hi": "3.219"}, {"en": "6.105", "hi": "6.105"}]}, {"id": "chemistry-periodicity_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.78 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.78 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "120.6", "hi": "120.6"}, {"en": "60.3", "hi": "60.3"}, {"en": "30.1", "hi": "30.1"}, {"en": "64.8", "hi": "64.8"}]}, {"id": "chemistry-periodicity_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.58", "hi": "2.58"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.98", "hi": "2.98"}, {"en": "1.66", "hi": "1.66"}]}, {"id": "chemistry-periodicity_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 461 mL of 2.48 M HCl with 142 mL of 1.86 M HCl yields final molarity:", "hi": "[JEE Main] 461 mL, 2.48 M HCl को 142 mL, 1.86 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.4 M", "hi": "1.4 M"}, {"en": "2.17 M", "hi": "2.17 M"}, {"en": "2.334 M", "hi": "2.334 M"}, {"en": "2.584 M", "hi": "2.584 M"}]}, {"id": "chemistry-periodicity_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.87 and pK_a2 = 9.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.87 व pK_a2 = 9.59 है। विलयन का pH होगा:"}, "options": [{"en": "6.73", "hi": "6.73"}, {"en": "5.53", "hi": "5.53"}, {"en": "9.59", "hi": "9.59"}, {"en": "3.87", "hi": "3.87"}]}, {"id": "chemistry-periodicity_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 303 K to 501 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 303 K से 501 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "2.834", "hi": "2.834"}, {"en": "2.079", "hi": "2.079"}, {"en": "4.334", "hi": "4.334"}, {"en": "1.417", "hi": "1.417"}]}, {"id": "chemistry-periodicity_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.0", "hi": "55.0"}, {"en": "32.0", "hi": "32.0"}, {"en": "13.8", "hi": "13.8"}, {"en": "27.5", "hi": "27.5"}]}, {"id": "chemistry-periodicity_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "1.25", "hi": "1.25"}, {"en": "2.3", "hi": "2.3"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-periodicity_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 82 mL of 1.66 M HCl with 419 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 82 mL, 1.66 M HCl को 419 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.698 M", "hi": "0.698 M"}, {"en": "0.419 M", "hi": "0.419 M"}, {"en": "1.085 M", "hi": "1.085 M"}, {"en": "0.948 M", "hi": "0.948 M"}]}, {"id": "chemistry-periodicity_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-periodicity_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.73 and pK_a2 = 9.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.73 व pK_a2 = 9.74 है। विलयन का pH होगा:"}, "options": [{"en": "9.74", "hi": "9.74"}, {"en": "6.24", "hi": "6.24"}, {"en": "5.04", "hi": "5.04"}, {"en": "2.73", "hi": "2.73"}]}, {"id": "chemistry-periodicity_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 276 K to 513 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 276 K से 513 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "11.238", "hi": "11.238"}, {"en": "4.159", "hi": "4.159"}, {"en": "4.869", "hi": "4.869"}, {"en": "9.738", "hi": "9.738"}]}, {"id": "chemistry-periodicity_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "143.4", "hi": "143.4"}, {"en": "71.7", "hi": "71.7"}, {"en": "35.9", "hi": "35.9"}, {"en": "76.2", "hi": "76.2"}]}, {"id": "chemistry-periodicity_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.47", "hi": "1.47"}, {"en": "1.87", "hi": "1.87"}, {"en": "2.74", "hi": "2.74"}]}, {"id": "chemistry-periodicity_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 416 mL of 2.35 M HCl with 143 mL of 0.47 M HCl yields final molarity:", "hi": "[JEE Main] 416 mL, 2.35 M HCl को 143 mL, 0.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.41 M", "hi": "1.41 M"}, {"en": "1.121 M", "hi": "1.121 M"}, {"en": "2.119 M", "hi": "2.119 M"}, {"en": "1.869 M", "hi": "1.869 M"}]}, {"id": "chemistry-periodicity_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-periodicity_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.03 and pK_a2 = 9.5. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.03 व pK_a2 = 9.5 है। विलयन का pH होगा:"}, "options": [{"en": "6.07", "hi": "6.07"}, {"en": "7.27", "hi": "7.27"}, {"en": "9.5", "hi": "9.5"}, {"en": "5.03", "hi": "5.03"}]}, {"id": "chemistry-periodicity_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 269 K to 836 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 269 K से 836 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "11.978", "hi": "11.978"}, {"en": "5.375", "hi": "5.375"}, {"en": "5.239", "hi": "5.239"}, {"en": "10.478", "hi": "10.478"}]}, {"id": "chemistry-periodicity_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.78 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.78 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "95.0", "hi": "95.0"}, {"en": "181.0", "hi": "181.0"}, {"en": "45.2", "hi": "45.2"}, {"en": "90.5", "hi": "90.5"}]}, {"id": "chemistry-periodicity_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 46% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 46% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.92", "hi": "1.92"}, {"en": "1.52", "hi": "1.52"}, {"en": "1.46", "hi": "1.46"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 259 mL of 0.46 M HCl with 151 mL of 1.96 M HCl yields final molarity:", "hi": "[JEE Main] 259 mL, 0.46 M HCl को 151 mL, 1.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.012 M", "hi": "1.012 M"}, {"en": "1.262 M", "hi": "1.262 M"}, {"en": "0.607 M", "hi": "0.607 M"}, {"en": "1.21 M", "hi": "1.21 M"}]}, {"id": "chemistry-periodicity_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.6 and pK_a2 = 9.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.6 व pK_a2 = 9.19 है। विलयन का pH होगा:"}, "options": [{"en": "6.69", "hi": "6.69"}, {"en": "9.19", "hi": "9.19"}, {"en": "6.6", "hi": "6.6"}, {"en": "7.89", "hi": "7.89"}]}, {"id": "chemistry-periodicity_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 380 K to 653 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 380 K से 653 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "15.29", "hi": "15.29"}, {"en": "13.79", "hi": "13.79"}, {"en": "9.73", "hi": "9.73"}, {"en": "6.895", "hi": "6.895"}]}, {"id": "chemistry-periodicity_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.03 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.03 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.4", "hi": "52.4"}, {"en": "56.9", "hi": "56.9"}, {"en": "26.2", "hi": "26.2"}, {"en": "104.8", "hi": "104.8"}]}, {"id": "chemistry-periodicity_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.26", "hi": "2.26"}, {"en": "1.63", "hi": "1.63"}, {"en": "1.23", "hi": "1.23"}]}, {"id": "chemistry-periodicity_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 188 mL of 0.97 M HCl with 122 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 0.97 M HCl को 122 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.74 M", "hi": "0.74 M"}, {"en": "0.473 M", "hi": "0.473 M"}, {"en": "1.039 M", "hi": "1.039 M"}, {"en": "0.789 M", "hi": "0.789 M"}]}, {"id": "chemistry-periodicity_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.54 and pK_a2 = 10.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.54 व pK_a2 = 10.29 है। विलयन का pH होगा:"}, "options": [{"en": "10.29", "hi": "10.29"}, {"en": "7.41", "hi": "7.41"}, {"en": "6.21", "hi": "6.21"}, {"en": "4.54", "hi": "4.54"}]}, {"id": "chemistry-periodicity_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 264 K to 685 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 264 K से 685 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.949", "hi": "9.949"}, {"en": "4.224", "hi": "4.224"}, {"en": "8.449", "hi": "8.449"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-periodicity_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.36", "hi": "2.36"}, {"en": "2.76", "hi": "2.76"}, {"en": "1.88", "hi": "1.88"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 252 mL of 0.56 M HCl with 448 mL of 0.13 M HCl yields final molarity:", "hi": "[JEE Main] 252 mL, 0.56 M HCl को 448 mL, 0.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.171 M", "hi": "0.171 M"}, {"en": "0.345 M", "hi": "0.345 M"}, {"en": "0.535 M", "hi": "0.535 M"}, {"en": "0.285 M", "hi": "0.285 M"}]}, {"id": "chemistry-periodicity_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}]}, {"id": "chemistry-periodicity_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.44 and pK_a2 = 8.73. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.44 व pK_a2 = 8.73 है। विलयन का pH होगा:"}, "options": [{"en": "5.89", "hi": "5.89"}, {"en": "8.73", "hi": "8.73"}, {"en": "5.44", "hi": "5.44"}, {"en": "7.09", "hi": "7.09"}]}, {"id": "chemistry-periodicity_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 379 K to 879 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 379 K से 879 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.973", "hi": "3.973"}, {"en": "4.159", "hi": "4.159"}, {"en": "7.945", "hi": "7.945"}, {"en": "9.445", "hi": "9.445"}]}, {"id": "chemistry-periodicity_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "40.0", "hi": "40.0"}, {"en": "24.5", "hi": "24.5"}]}, {"id": "chemistry-periodicity_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.35", "hi": "1.35"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.25", "hi": "1.25"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-periodicity_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 276 mL of 1.3 M HCl with 309 mL of 2.43 M HCl yields final molarity:", "hi": "[JEE Main] 276 mL, 1.3 M HCl को 309 mL, 2.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.865 M", "hi": "1.865 M"}, {"en": "1.897 M", "hi": "1.897 M"}, {"en": "2.147 M", "hi": "2.147 M"}, {"en": "1.138 M", "hi": "1.138 M"}]}, {"id": "chemistry-periodicity_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-periodicity_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.07 and pK_a2 = 12.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.07 व pK_a2 = 12.38 है। विलयन का pH होगा:"}, "options": [{"en": "3.07", "hi": "3.07"}, {"en": "7.73", "hi": "7.73"}, {"en": "12.38", "hi": "12.38"}, {"en": "6.53", "hi": "6.53"}]}, {"id": "chemistry-periodicity_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 294 K to 536 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 294 K से 536 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "17.656", "hi": "17.656"}, {"en": "16.156", "hi": "16.156"}, {"en": "8.078", "hi": "8.078"}, {"en": "10.751", "hi": "10.751"}]}, {"id": "chemistry-periodicity_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "24.9", "hi": "24.9"}, {"en": "49.8", "hi": "49.8"}, {"en": "29.4", "hi": "29.4"}]}, {"id": "chemistry-periodicity_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.35", "hi": "1.35"}, {"en": "1.65", "hi": "1.65"}, {"en": "2.05", "hi": "2.05"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-periodicity_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 236 mL of 0.26 M HCl with 103 mL of 1.53 M HCl yields final molarity:", "hi": "[JEE Main] 236 mL, 0.26 M HCl को 103 mL, 1.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.388 M", "hi": "0.388 M"}, {"en": "0.896 M", "hi": "0.896 M"}, {"en": "0.646 M", "hi": "0.646 M"}, {"en": "0.895 M", "hi": "0.895 M"}]}, {"id": "chemistry-periodicity_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.08 and pK_a2 = 8.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.08 व pK_a2 = 8.96 है। विलयन का pH होगा:"}, "options": [{"en": "5.82", "hi": "5.82"}, {"en": "5.08", "hi": "5.08"}, {"en": "8.96", "hi": "8.96"}, {"en": "7.02", "hi": "7.02"}]}, {"id": "chemistry-periodicity_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 250 K to 782 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 250 K से 782 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.238", "hi": "6.238"}, {"en": "11.37", "hi": "11.37"}, {"en": "5.685", "hi": "5.685"}, {"en": "12.87", "hi": "12.87"}]}, {"id": "chemistry-periodicity_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.2 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.2 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "1.7", "hi": "1.7"}, {"en": "6.8", "hi": "6.8"}, {"en": "3.4", "hi": "3.4"}, {"en": "7.9", "hi": "7.9"}]}, {"id": "chemistry-periodicity_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.92", "hi": "1.92"}, {"en": "3.36", "hi": "3.36"}, {"en": "3.76", "hi": "3.76"}]}, {"id": "chemistry-periodicity_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 261 mL of 0.43 M HCl with 499 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 261 mL, 0.43 M HCl को 499 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.298 M", "hi": "0.298 M"}, {"en": "0.48 M", "hi": "0.48 M"}, {"en": "0.746 M", "hi": "0.746 M"}, {"en": "0.496 M", "hi": "0.496 M"}]}, {"id": "chemistry-periodicity_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.71 and pK_a2 = 9.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.71 व pK_a2 = 9.93 है। विलयन का pH होगा:"}, "options": [{"en": "5.62", "hi": "5.62"}, {"en": "3.71", "hi": "3.71"}, {"en": "9.93", "hi": "9.93"}, {"en": "6.82", "hi": "6.82"}]}, {"id": "chemistry-periodicity_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 359 K to 690 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 359 K से 690 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "17.037", "hi": "17.037"}, {"en": "7.769", "hi": "7.769"}, {"en": "9.657", "hi": "9.657"}, {"en": "15.537", "hi": "15.537"}]}, {"id": "chemistry-periodicity_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.9", "hi": "30.9"}, {"en": "52.8", "hi": "52.8"}, {"en": "26.4", "hi": "26.4"}, {"en": "13.2", "hi": "13.2"}]}, {"id": "chemistry-periodicity_Q154", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 26% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 26% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.26", "hi": "1.26"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.52", "hi": "1.52"}, {"en": "0.86", "hi": "0.86"}]}, {"id": "chemistry-periodicity_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 320 mL of 1.32 M HCl with 128 mL of 2.02 M HCl yields final molarity:", "hi": "[JEE Main] 320 mL, 1.32 M HCl को 128 mL, 2.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.77 M", "hi": "1.77 M"}, {"en": "1.67 M", "hi": "1.67 M"}, {"en": "1.52 M", "hi": "1.52 M"}, {"en": "0.912 M", "hi": "0.912 M"}]}, {"id": "chemistry-periodicity_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.23 and pK_a2 = 10.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.23 व pK_a2 = 10.8 है। विलयन का pH होगा:"}, "options": [{"en": "10.8", "hi": "10.8"}, {"en": "7.32", "hi": "7.32"}, {"en": "6.23", "hi": "6.23"}, {"en": "8.52", "hi": "8.52"}]}, {"id": "chemistry-periodicity_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 417 K to 667 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 417 K से 667 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.931", "hi": "6.931"}, {"en": "10.454", "hi": "10.454"}, {"en": "5.227", "hi": "5.227"}, {"en": "11.954", "hi": "11.954"}]}, {"id": "chemistry-periodicity_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.1", "hi": "25.1"}, {"en": "100.4", "hi": "100.4"}, {"en": "50.2", "hi": "50.2"}, {"en": "54.7", "hi": "54.7"}]}, {"id": "chemistry-periodicity_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.66", "hi": "2.66"}, {"en": "2.26", "hi": "2.26"}, {"en": "1.83", "hi": "1.83"}]}, {"id": "chemistry-periodicity_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 293 mL of 1.68 M HCl with 478 mL of 2.16 M HCl yields final molarity:", "hi": "[JEE Main] 293 mL, 1.68 M HCl को 478 mL, 2.16 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.978 M", "hi": "1.978 M"}, {"en": "1.92 M", "hi": "1.92 M"}, {"en": "1.187 M", "hi": "1.187 M"}, {"en": "2.228 M", "hi": "2.228 M"}]}, {"id": "chemistry-periodicity_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}]}, {"id": "chemistry-periodicity_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.37 and pK_a2 = 8.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.37 व pK_a2 = 8.91 है। विलयन का pH होगा:"}, "options": [{"en": "5.44", "hi": "5.44"}, {"en": "6.64", "hi": "6.64"}, {"en": "4.37", "hi": "4.37"}, {"en": "8.91", "hi": "8.91"}]}, {"id": "chemistry-periodicity_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 440 K to 793 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 440 K से 793 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.232", "hi": "6.232"}, {"en": "8.047", "hi": "8.047"}, {"en": "12.465", "hi": "12.465"}, {"en": "13.965", "hi": "13.965"}]}, {"id": "chemistry-periodicity_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.72", "hi": "1.72"}, {"en": "1.32", "hi": "1.32"}, {"en": "1.36", "hi": "1.36"}]}, {"id": "chemistry-periodicity_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 310 mL of 1.26 M HCl with 163 mL of 1.38 M HCl yields final molarity:", "hi": "[JEE Main] 310 mL, 1.26 M HCl को 163 mL, 1.38 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.32 M", "hi": "1.32 M"}, {"en": "1.301 M", "hi": "1.301 M"}, {"en": "0.781 M", "hi": "0.781 M"}, {"en": "1.551 M", "hi": "1.551 M"}]}, {"id": "chemistry-periodicity_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.54 and pK_a2 = 10.12. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.54 व pK_a2 = 10.12 है। विलयन का pH होगा:"}, "options": [{"en": "7.83", "hi": "7.83"}, {"en": "10.12", "hi": "10.12"}, {"en": "6.63", "hi": "6.63"}, {"en": "5.54", "hi": "5.54"}]}, {"id": "chemistry-periodicity_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 296 K to 741 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 296 K से 741 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "11.051", "hi": "11.051"}, {"en": "5.545", "hi": "5.545"}, {"en": "5.526", "hi": "5.526"}, {"en": "12.551", "hi": "12.551"}]}, {"id": "chemistry-periodicity_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "81.3", "hi": "81.3"}, {"en": "38.4", "hi": "38.4"}, {"en": "76.8", "hi": "76.8"}, {"en": "153.6", "hi": "153.6"}]}, {"id": "chemistry-periodicity_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 81 mL of 1.22 M HCl with 213 mL of 1.03 M HCl yields final molarity:", "hi": "[JEE Main] 81 mL, 1.22 M HCl को 213 mL, 1.03 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.649 M", "hi": "0.649 M"}, {"en": "1.082 M", "hi": "1.082 M"}, {"en": "1.332 M", "hi": "1.332 M"}, {"en": "1.125 M", "hi": "1.125 M"}]}, {"id": "chemistry-periodicity_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.5 and pK_a2 = 11.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.5 व pK_a2 = 11.47 है। विलयन का pH होगा:"}, "options": [{"en": "6.79", "hi": "6.79"}, {"en": "4.5", "hi": "4.5"}, {"en": "7.99", "hi": "7.99"}, {"en": "11.47", "hi": "11.47"}]}, {"id": "chemistry-periodicity_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 378 K to 741 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 378 K से 741 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.703", "hi": "1.703"}, {"en": "3.406", "hi": "3.406"}, {"en": "4.906", "hi": "4.906"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-periodicity_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.85 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.85 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.4", "hi": "14.4"}, {"en": "18.9", "hi": "18.9"}, {"en": "28.8", "hi": "28.8"}, {"en": "7.2", "hi": "7.2"}]}, {"id": "chemistry-periodicity_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.89", "hi": "1.89"}, {"en": "2.29", "hi": "2.29"}, {"en": "1.43", "hi": "1.43"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-periodicity_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 237 mL of 1.72 M HCl with 230 mL of 1.61 M HCl yields final molarity:", "hi": "[JEE Main] 237 mL, 1.72 M HCl को 230 mL, 1.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.0 M", "hi": "1.0 M"}, {"en": "1.916 M", "hi": "1.916 M"}, {"en": "1.665 M", "hi": "1.665 M"}, {"en": "1.666 M", "hi": "1.666 M"}]}, {"id": "chemistry-periodicity_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.0 and pK_a2 = 12.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.0 व pK_a2 = 12.13 है। विलयन का pH होगा:"}, "options": [{"en": "7.37", "hi": "7.37"}, {"en": "12.13", "hi": "12.13"}, {"en": "8.57", "hi": "8.57"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "chemistry-periodicity_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 308 K to 764 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 308 K से 764 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.444", "hi": "7.444"}, {"en": "5.944", "hi": "5.944"}, {"en": "2.972", "hi": "2.972"}, {"en": "3.219", "hi": "3.219"}]}, {"id": "chemistry-periodicity_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.77", "hi": "1.77"}, {"en": "2.17", "hi": "2.17"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "chemistry-periodicity_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 330 mL of 1.96 M HCl with 188 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 330 mL, 1.96 M HCl को 188 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.86 M", "hi": "0.86 M"}, {"en": "1.684 M", "hi": "1.684 M"}, {"en": "1.235 M", "hi": "1.235 M"}, {"en": "1.434 M", "hi": "1.434 M"}]}, {"id": "chemistry-periodicity_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 11.9. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 11.9 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "9.1", "hi": "9.1"}, {"en": "11.9", "hi": "11.9"}, {"en": "7.9", "hi": "7.9"}]}, {"id": "chemistry-periodicity_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 377 K to 649 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 377 K से 649 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.402", "hi": "4.402"}, {"en": "5.545", "hi": "5.545"}, {"en": "8.804", "hi": "8.804"}, {"en": "10.304", "hi": "10.304"}]}, {"id": "chemistry-periodicity_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.42 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.42 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "76.7", "hi": "76.7"}, {"en": "36.1", "hi": "36.1"}, {"en": "72.2", "hi": "72.2"}, {"en": "144.4", "hi": "144.4"}]}, {"id": "chemistry-periodicity_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "1.35", "hi": "1.35"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-periodicity_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 175 mL of 1.13 M HCl with 102 mL of 0.83 M HCl yields final molarity:", "hi": "[JEE Main] 175 mL, 1.13 M HCl को 102 mL, 0.83 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.02 M", "hi": "1.02 M"}, {"en": "0.612 M", "hi": "0.612 M"}, {"en": "0.98 M", "hi": "0.98 M"}, {"en": "1.27 M", "hi": "1.27 M"}]}, {"id": "chemistry-periodicity_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}]}, {"id": "chemistry-periodicity_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.46 and pK_a2 = 10.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.46 व pK_a2 = 10.48 है। विलयन का pH होगा:"}, "options": [{"en": "5.77", "hi": "5.77"}, {"en": "3.46", "hi": "3.46"}, {"en": "6.97", "hi": "6.97"}, {"en": "10.48", "hi": "10.48"}]}, {"id": "chemistry-periodicity_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 448 K to 854 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 448 K से 854 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "1.288", "hi": "1.288"}, {"en": "4.077", "hi": "4.077"}, {"en": "2.577", "hi": "2.577"}, {"en": "1.609", "hi": "1.609"}]}, {"id": "chemistry-periodicity_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.8", "hi": "25.8"}, {"en": "12.9", "hi": "12.9"}, {"en": "30.3", "hi": "30.3"}, {"en": "51.6", "hi": "51.6"}]}, {"id": "chemistry-periodicity_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 27% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 27% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.27", "hi": "1.27"}, {"en": "1.54", "hi": "1.54"}, {"en": "1.14", "hi": "1.14"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 383 mL of 0.35 M HCl with 232 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 383 mL, 0.35 M HCl को 232 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.685 M", "hi": "0.685 M"}, {"en": "0.853 M", "hi": "0.853 M"}, {"en": "0.362 M", "hi": "0.362 M"}, {"en": "0.603 M", "hi": "0.603 M"}]}, {"id": "chemistry-periodicity_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-periodicity_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.02 and pK_a2 = 10.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.02 व pK_a2 = 10.65 है। विलयन का pH होगा:"}, "options": [{"en": "4.02", "hi": "4.02"}, {"en": "6.13", "hi": "6.13"}, {"en": "7.33", "hi": "7.33"}, {"en": "10.65", "hi": "10.65"}]}, {"id": "chemistry-periodicity_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 281 K to 722 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 281 K से 722 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.104", "hi": "7.104"}, {"en": "2.773", "hi": "2.773"}, {"en": "2.802", "hi": "2.802"}, {"en": "5.604", "hi": "5.604"}]}, {"id": "chemistry-periodicity_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.27 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.27 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.2", "hi": "18.2"}, {"en": "6.8", "hi": "6.8"}, {"en": "27.4", "hi": "27.4"}, {"en": "13.7", "hi": "13.7"}]}, {"id": "chemistry-periodicity_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.7", "hi": "1.7"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.55", "hi": "1.55"}, {"en": "2.1", "hi": "2.1"}]}, {"id": "chemistry-periodicity_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 196 mL of 1.48 M HCl with 389 mL of 0.94 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 1.48 M HCl को 389 mL, 0.94 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.121 M", "hi": "1.121 M"}, {"en": "1.21 M", "hi": "1.21 M"}, {"en": "0.673 M", "hi": "0.673 M"}, {"en": "1.371 M", "hi": "1.371 M"}]}, {"id": "chemistry-periodicity_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.76 and pK_a2 = 10.57. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.76 व pK_a2 = 10.57 है। विलयन का pH होगा:"}, "options": [{"en": "8.66", "hi": "8.66"}, {"en": "6.76", "hi": "6.76"}, {"en": "7.46", "hi": "7.46"}, {"en": "10.57", "hi": "10.57"}]}, {"id": "chemistry-periodicity_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 423 K to 500 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 423 K से 500 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "10.801", "hi": "10.801"}, {"en": "9.301", "hi": "9.301"}, {"en": "4.651", "hi": "4.651"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-periodicity_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "3.0", "hi": "3.0"}, {"en": "10.6", "hi": "10.6"}, {"en": "12.2", "hi": "12.2"}]}, {"id": "chemistry-periodicity_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.41", "hi": "2.41"}, {"en": "2.01", "hi": "2.01"}, {"en": "1.47", "hi": "1.47"}]}, {"id": "chemistry-periodicity_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 443 mL of 2.25 M HCl with 203 mL of 0.9 M HCl yields final molarity:", "hi": "[JEE Main] 443 mL, 2.25 M HCl को 203 mL, 0.9 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.826 M", "hi": "1.826 M"}, {"en": "1.575 M", "hi": "1.575 M"}, {"en": "1.096 M", "hi": "1.096 M"}, {"en": "2.076 M", "hi": "2.076 M"}]}, {"id": "chemistry-periodicity_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-periodicity_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.24 and pK_a2 = 8.97. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.24 व pK_a2 = 8.97 है। विलयन का pH होगा:"}, "options": [{"en": "8.97", "hi": "8.97"}, {"en": "3.24", "hi": "3.24"}, {"en": "4.91", "hi": "4.91"}, {"en": "6.11", "hi": "6.11"}]}, {"id": "chemistry-periodicity_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 442 K to 659 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 442 K से 659 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.625", "hi": "6.625"}, {"en": "13.251", "hi": "13.251"}, {"en": "14.751", "hi": "14.751"}, {"en": "9.657", "hi": "9.657"}]}, {"id": "chemistry-periodicity_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.86 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.86 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.3", "hi": "7.3"}, {"en": "14.6", "hi": "14.6"}, {"en": "19.1", "hi": "19.1"}, {"en": "29.2", "hi": "29.2"}]}, {"id": "chemistry-periodicity_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 82% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 82% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.82", "hi": "1.82"}, {"en": "2.64", "hi": "2.64"}]}, {"id": "chemistry-periodicity_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 360 mL of 1.37 M HCl with 363 mL of 2.46 M HCl yields final molarity:", "hi": "[JEE Main] 360 mL, 1.37 M HCl को 363 mL, 2.46 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.167 M", "hi": "2.167 M"}, {"en": "1.917 M", "hi": "1.917 M"}, {"en": "1.15 M", "hi": "1.15 M"}, {"en": "1.915 M", "hi": "1.915 M"}]}, {"id": "chemistry-periodicity_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}]}, {"id": "chemistry-periodicity_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.41 and pK_a2 = 11.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.41 व pK_a2 = 11.86 है। विलयन का pH होगा:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "11.86", "hi": "11.86"}, {"en": "9.13", "hi": "9.13"}, {"en": "7.93", "hi": "7.93"}]}, {"id": "chemistry-periodicity_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 264 K to 620 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 264 K से 620 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "13.06", "hi": "13.06"}, {"en": "11.56", "hi": "11.56"}, {"en": "5.78", "hi": "5.78"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-periodicity_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.31", "hi": "1.31"}, {"en": "1.71", "hi": "1.71"}, {"en": "2.42", "hi": "2.42"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-periodicity_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 319 mL of 2.25 M HCl with 488 mL of 2.15 M HCl yields final molarity:", "hi": "[JEE Main] 319 mL, 2.25 M HCl को 488 mL, 2.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.314 M", "hi": "1.314 M"}, {"en": "2.19 M", "hi": "2.19 M"}, {"en": "2.2 M", "hi": "2.2 M"}, {"en": "2.44 M", "hi": "2.44 M"}]}, {"id": "chemistry-periodicity_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.56 and pK_a2 = 11.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.56 व pK_a2 = 11.79 है। विलयन का pH होगा:"}, "options": [{"en": "11.79", "hi": "11.79"}, {"en": "7.97", "hi": "7.97"}, {"en": "9.17", "hi": "9.17"}, {"en": "6.56", "hi": "6.56"}]}, {"id": "chemistry-periodicity_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 417 K to 627 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 417 K से 627 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.946", "hi": "1.946"}, {"en": "2.558", "hi": "2.558"}, {"en": "1.279", "hi": "1.279"}, {"en": "4.058", "hi": "4.058"}]}, {"id": "chemistry-periodicity_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "112.6", "hi": "112.6"}, {"en": "56.3", "hi": "56.3"}, {"en": "28.1", "hi": "28.1"}, {"en": "60.8", "hi": "60.8"}]}, {"id": "chemistry-periodicity_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 86% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 86% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.18", "hi": "3.18"}, {"en": "3.58", "hi": "3.58"}, {"en": "1.86", "hi": "1.86"}]}, {"id": "chemistry-periodicity_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 151 mL of 1.99 M HCl with 350 mL of 2.23 M HCl yields final molarity:", "hi": "[JEE Main] 151 mL, 1.99 M HCl को 350 mL, 2.23 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.408 M", "hi": "2.408 M"}, {"en": "2.158 M", "hi": "2.158 M"}, {"en": "2.11 M", "hi": "2.11 M"}, {"en": "1.295 M", "hi": "1.295 M"}]}, {"id": "chemistry-periodicity_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.84 and pK_a2 = 12.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.84 व pK_a2 = 12.49 है। विलयन का pH होगा:"}, "options": [{"en": "4.84", "hi": "4.84"}, {"en": "12.49", "hi": "12.49"}, {"en": "7.46", "hi": "7.46"}, {"en": "8.66", "hi": "8.66"}]}, {"id": "chemistry-periodicity_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 428 K to 729 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 428 K से 729 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.556", "hi": "6.556"}, {"en": "8.318", "hi": "8.318"}, {"en": "14.611", "hi": "14.611"}, {"en": "13.111", "hi": "13.111"}]}, {"id": "chemistry-periodicity_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "66.5", "hi": "66.5"}, {"en": "62.0", "hi": "62.0"}, {"en": "31.0", "hi": "31.0"}, {"en": "124.0", "hi": "124.0"}]}, {"id": "chemistry-periodicity_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 306 mL of 1.53 M HCl with 225 mL of 2.4 M HCl yields final molarity:", "hi": "[JEE Main] 306 mL, 1.53 M HCl को 225 mL, 2.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.965 M", "hi": "1.965 M"}, {"en": "2.149 M", "hi": "2.149 M"}, {"en": "1.899 M", "hi": "1.899 M"}, {"en": "1.139 M", "hi": "1.139 M"}]}, {"id": "chemistry-periodicity_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.36 and pK_a2 = 11.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.36 व pK_a2 = 11.86 है। विलयन का pH होगा:"}, "options": [{"en": "11.86", "hi": "11.86"}, {"en": "4.36", "hi": "4.36"}, {"en": "6.91", "hi": "6.91"}, {"en": "8.11", "hi": "8.11"}]}, {"id": "chemistry-periodicity_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 266 K to 785 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 266 K से 785 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.33", "hi": "8.33"}, {"en": "3.584", "hi": "3.584"}, {"en": "6.83", "hi": "6.83"}, {"en": "3.415", "hi": "3.415"}]}, {"id": "chemistry-periodicity_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.25 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.25 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "127.2", "hi": "127.2"}, {"en": "68.1", "hi": "68.1"}, {"en": "63.6", "hi": "63.6"}, {"en": "31.8", "hi": "31.8"}]}, {"id": "chemistry-periodicity_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.48", "hi": "1.48"}, {"en": "2.44", "hi": "2.44"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-periodicity_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 66 mL of 1.72 M HCl with 204 mL of 1.48 M HCl yields final molarity:", "hi": "[JEE Main] 66 mL, 1.72 M HCl को 204 mL, 1.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.6 M", "hi": "1.6 M"}, {"en": "0.923 M", "hi": "0.923 M"}, {"en": "1.789 M", "hi": "1.789 M"}, {"en": "1.539 M", "hi": "1.539 M"}]}, {"id": "chemistry-periodicity_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.69 and pK_a2 = 9.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.69 व pK_a2 = 9.82 है। विलयन का pH होगा:"}, "options": [{"en": "6.75", "hi": "6.75"}, {"en": "9.82", "hi": "9.82"}, {"en": "3.69", "hi": "3.69"}, {"en": "5.55", "hi": "5.55"}]}, {"id": "chemistry-periodicity_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 390 K to 766 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 390 K से 766 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.833", "hi": "7.833"}, {"en": "6.333", "hi": "6.333"}, {"en": "3.167", "hi": "3.167"}, {"en": "3.296", "hi": "3.296"}]}, {"id": "chemistry-periodicity_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.33 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.33 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.4", "hi": "22.4"}, {"en": "5.6", "hi": "5.6"}, {"en": "15.7", "hi": "15.7"}, {"en": "11.2", "hi": "11.2"}]}, {"id": "chemistry-periodicity_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 93% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 93% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.39", "hi": "3.39"}, {"en": "3.79", "hi": "3.79"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.93", "hi": "1.93"}]}, {"id": "chemistry-periodicity_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 328 mL of 0.2 M HCl with 162 mL of 0.75 M HCl yields final molarity:", "hi": "[JEE Main] 328 mL, 0.2 M HCl को 162 mL, 0.75 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.632 M", "hi": "0.632 M"}, {"en": "0.229 M", "hi": "0.229 M"}, {"en": "0.382 M", "hi": "0.382 M"}, {"en": "0.475 M", "hi": "0.475 M"}]}, {"id": "chemistry-periodicity_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.44 and pK_a2 = 12.35. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.44 व pK_a2 = 12.35 है। विलयन का pH होगा:"}, "options": [{"en": "12.35", "hi": "12.35"}, {"en": "7.89", "hi": "7.89"}, {"en": "3.44", "hi": "3.44"}, {"en": "6.69", "hi": "6.69"}]}, {"id": "chemistry-periodicity_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 403 K to 781 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 403 K से 781 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.392", "hi": "1.392"}, {"en": "1.792", "hi": "1.792"}, {"en": "4.284", "hi": "4.284"}, {"en": "2.784", "hi": "2.784"}]}, {"id": "chemistry-periodicity_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.2", "hi": "24.2"}, {"en": "19.7", "hi": "19.7"}, {"en": "39.4", "hi": "39.4"}, {"en": "9.8", "hi": "9.8"}]}, {"id": "chemistry-periodicity_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 69% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 69% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.69", "hi": "1.69"}, {"en": "1.98", "hi": "1.98"}]}, {"id": "chemistry-periodicity_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 450 mL of 1.44 M HCl with 106 mL of 1.8 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 1.44 M HCl को 106 mL, 1.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.759 M", "hi": "1.759 M"}, {"en": "0.905 M", "hi": "0.905 M"}, {"en": "1.509 M", "hi": "1.509 M"}, {"en": "1.62 M", "hi": "1.62 M"}]}, {"id": "chemistry-periodicity_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.38 and pK_a2 = 10.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.38 व pK_a2 = 10.59 है। विलयन का pH होगा:"}, "options": [{"en": "8.48", "hi": "8.48"}, {"en": "6.38", "hi": "6.38"}, {"en": "7.28", "hi": "7.28"}, {"en": "10.59", "hi": "10.59"}]}, {"id": "chemistry-periodicity_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 439 K to 534 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 439 K से 534 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "14.014", "hi": "14.014"}, {"en": "12.514", "hi": "12.514"}, {"en": "6.257", "hi": "6.257"}, {"en": "10.751", "hi": "10.751"}]}, {"id": "chemistry-periodicity_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.36", "hi": "1.36"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.08", "hi": "2.08"}, {"en": "1.68", "hi": "1.68"}]}, {"id": "chemistry-periodicity_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 272 mL of 1.1 M HCl with 302 mL of 0.31 M HCl yields final molarity:", "hi": "[JEE Main] 272 mL, 1.1 M HCl को 302 mL, 0.31 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.684 M", "hi": "0.684 M"}, {"en": "0.41 M", "hi": "0.41 M"}, {"en": "0.934 M", "hi": "0.934 M"}, {"en": "0.705 M", "hi": "0.705 M"}]}, {"id": "chemistry-periodicity_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.57 and pK_a2 = 12.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.57 व pK_a2 = 12.23 है। विलयन का pH होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "2.57", "hi": "2.57"}, {"en": "12.23", "hi": "12.23"}, {"en": "7.4", "hi": "7.4"}]}, {"id": "chemistry-periodicity_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 337 K to 676 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 337 K से 676 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.428", "hi": "6.428"}, {"en": "6.592", "hi": "6.592"}, {"en": "12.857", "hi": "12.857"}, {"en": "14.357", "hi": "14.357"}]}, {"id": "chemistry-periodicity_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "72.7", "hi": "72.7"}, {"en": "77.2", "hi": "77.2"}, {"en": "145.4", "hi": "145.4"}, {"en": "36.4", "hi": "36.4"}]}, {"id": "chemistry-periodicity_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.67", "hi": "3.67"}, {"en": "3.27", "hi": "3.27"}, {"en": "1.89", "hi": "1.89"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-periodicity_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 289 mL of 1.06 M HCl with 57 mL of 1.72 M HCl yields final molarity:", "hi": "[JEE Main] 289 mL, 1.06 M HCl को 57 mL, 1.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.169 M", "hi": "1.169 M"}, {"en": "0.701 M", "hi": "0.701 M"}, {"en": "1.419 M", "hi": "1.419 M"}, {"en": "1.39 M", "hi": "1.39 M"}]}, {"id": "chemistry-periodicity_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.11 and pK_a2 = 12.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.11 व pK_a2 = 12.28 है। विलयन का pH होगा:"}, "options": [{"en": "8.2", "hi": "8.2"}, {"en": "7.0", "hi": "7.0"}, {"en": "4.11", "hi": "4.11"}, {"en": "12.28", "hi": "12.28"}]}, {"id": "chemistry-periodicity_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 384 K to 538 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 384 K से 538 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.085", "hi": "4.085"}, {"en": "2.079", "hi": "2.079"}, {"en": "2.585", "hi": "2.585"}, {"en": "1.292", "hi": "1.292"}]}, {"id": "chemistry-periodicity_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "67.2", "hi": "67.2"}, {"en": "38.1", "hi": "38.1"}, {"en": "16.8", "hi": "16.8"}, {"en": "33.6", "hi": "33.6"}]}, {"id": "chemistry-periodicity_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.44", "hi": "1.44"}, {"en": "1.28", "hi": "1.28"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.84", "hi": "1.84"}]}, {"id": "chemistry-periodicity_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 97 mL of 1.34 M HCl with 86 mL of 2.48 M HCl yields final molarity:", "hi": "[JEE Main] 97 mL, 1.34 M HCl को 86 mL, 2.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.876 M", "hi": "1.876 M"}, {"en": "2.126 M", "hi": "2.126 M"}, {"en": "1.91 M", "hi": "1.91 M"}, {"en": "1.126 M", "hi": "1.126 M"}]}, {"id": "chemistry-periodicity_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.02 and pK_a2 = 8.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.02 व pK_a2 = 8.42 है। विलयन का pH होगा:"}, "options": [{"en": "5.02", "hi": "5.02"}, {"en": "4.02", "hi": "4.02"}, {"en": "8.42", "hi": "8.42"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "chemistry-periodicity_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 377 K to 600 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 377 K से 600 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.086", "hi": "2.086"}, {"en": "2.079", "hi": "2.079"}, {"en": "4.171", "hi": "4.171"}, {"en": "5.671", "hi": "5.671"}]}, {"id": "chemistry-periodicity_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "68.2", "hi": "68.2"}, {"en": "34.1", "hi": "34.1"}, {"en": "17.1", "hi": "17.1"}, {"en": "38.6", "hi": "38.6"}]}, {"id": "chemistry-periodicity_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.96", "hi": "1.96"}, {"en": "2.36", "hi": "2.36"}, {"en": "1.68", "hi": "1.68"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 168 mL of 0.71 M HCl with 418 mL of 1.05 M HCl yields final molarity:", "hi": "[JEE Main] 168 mL, 0.71 M HCl को 418 mL, 1.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.203 M", "hi": "1.203 M"}, {"en": "0.572 M", "hi": "0.572 M"}, {"en": "0.953 M", "hi": "0.953 M"}, {"en": "0.88 M", "hi": "0.88 M"}]}, {"id": "chemistry-periodicity_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.49 and pK_a2 = 9.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.49 व pK_a2 = 9.59 है। विलयन का pH होगा:"}, "options": [{"en": "5.34", "hi": "5.34"}, {"en": "9.59", "hi": "9.59"}, {"en": "6.54", "hi": "6.54"}, {"en": "3.49", "hi": "3.49"}]}, {"id": "chemistry-periodicity_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 291 K to 667 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 291 K से 667 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.493", "hi": "5.493"}, {"en": "13.214", "hi": "13.214"}, {"en": "11.714", "hi": "11.714"}, {"en": "5.857", "hi": "5.857"}]}, {"id": "chemistry-periodicity_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.0", "hi": "40.0"}, {"en": "24.5", "hi": "24.5"}, {"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "chemistry-periodicity_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.12", "hi": "1.12"}, {"en": "1.52", "hi": "1.52"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-periodicity_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 354 mL of 2.18 M HCl with 298 mL of 0.99 M HCl yields final molarity:", "hi": "[JEE Main] 354 mL, 2.18 M HCl को 298 mL, 0.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.982 M", "hi": "0.982 M"}, {"en": "1.886 M", "hi": "1.886 M"}, {"en": "1.636 M", "hi": "1.636 M"}, {"en": "1.585 M", "hi": "1.585 M"}]}, {"id": "chemistry-periodicity_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-periodicity_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.91 and pK_a2 = 9.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.91 व pK_a2 = 9.58 है। विलयन का pH होगा:"}, "options": [{"en": "3.91", "hi": "3.91"}, {"en": "6.75", "hi": "6.75"}, {"en": "9.58", "hi": "9.58"}, {"en": "5.55", "hi": "5.55"}]}, {"id": "chemistry-periodicity_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 398 K to 706 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 398 K से 706 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.106", "hi": "3.106"}, {"en": "1.386", "hi": "1.386"}, {"en": "1.553", "hi": "1.553"}, {"en": "4.606", "hi": "4.606"}]}, {"id": "chemistry-periodicity_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "3.3", "hi": "3.3"}, {"en": "6.6", "hi": "6.6"}, {"en": "13.2", "hi": "13.2"}, {"en": "11.1", "hi": "11.1"}]}, {"id": "chemistry-periodicity_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 372 mL of 0.49 M HCl with 411 mL of 1.43 M HCl yields final molarity:", "hi": "[JEE Main] 372 mL, 0.49 M HCl को 411 mL, 1.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.96 M", "hi": "0.96 M"}, {"en": "0.983 M", "hi": "0.983 M"}, {"en": "0.59 M", "hi": "0.59 M"}, {"en": "1.233 M", "hi": "1.233 M"}]}, {"id": "chemistry-periodicity_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.34 and pK_a2 = 9.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.34 व pK_a2 = 9.09 है। विलयन का pH होगा:"}, "options": [{"en": "9.09", "hi": "9.09"}, {"en": "4.34", "hi": "4.34"}, {"en": "5.51", "hi": "5.51"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "chemistry-periodicity_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 281 K to 799 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 281 K से 799 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.36", "hi": "3.36"}, {"en": "6.719", "hi": "6.719"}, {"en": "8.219", "hi": "8.219"}, {"en": "3.584", "hi": "3.584"}]}, {"id": "chemistry-periodicity_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.8", "hi": "32.8"}, {"en": "56.6", "hi": "56.6"}, {"en": "14.2", "hi": "14.2"}, {"en": "28.3", "hi": "28.3"}]}, {"id": "chemistry-periodicity_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 31% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 31% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "1.31", "hi": "1.31"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.22", "hi": "1.22"}]}, {"id": "chemistry-periodicity_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 128 mL of 2.22 M HCl with 220 mL of 2.13 M HCl yields final molarity:", "hi": "[JEE Main] 128 mL, 2.22 M HCl को 220 mL, 2.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.175 M", "hi": "2.175 M"}, {"en": "2.163 M", "hi": "2.163 M"}, {"en": "2.413 M", "hi": "2.413 M"}, {"en": "1.298 M", "hi": "1.298 M"}]}, {"id": "chemistry-periodicity_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}]}, {"id": "chemistry-periodicity_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.0 and pK_a2 = 8.78. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.0 व pK_a2 = 8.78 है। विलयन का pH होगा:"}, "options": [{"en": "8.78", "hi": "8.78"}, {"en": "6.19", "hi": "6.19"}, {"en": "6.0", "hi": "6.0"}, {"en": "7.39", "hi": "7.39"}]}, {"id": "chemistry-periodicity_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 417 K to 653 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 417 K से 653 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.619", "hi": "2.619"}, {"en": "1.31", "hi": "1.31"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.119", "hi": "4.119"}]}, {"id": "chemistry-periodicity_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.87 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.87 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.1", "hi": "22.1"}, {"en": "48.7", "hi": "48.7"}, {"en": "44.2", "hi": "44.2"}, {"en": "88.4", "hi": "88.4"}]}, {"id": "chemistry-periodicity_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.77", "hi": "2.77"}, {"en": "1.59", "hi": "1.59"}, {"en": "2.37", "hi": "2.37"}]}, {"id": "chemistry-periodicity_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 212 mL of 1.85 M HCl with 259 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 212 mL, 1.85 M HCl को 259 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.117 M", "hi": "1.117 M"}, {"en": "1.86 M", "hi": "1.86 M"}, {"en": "2.111 M", "hi": "2.111 M"}, {"en": "1.861 M", "hi": "1.861 M"}]}, {"id": "chemistry-periodicity_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.19 and pK_a2 = 9.76. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.19 व pK_a2 = 9.76 है। विलयन का pH होगा:"}, "options": [{"en": "9.76", "hi": "9.76"}, {"en": "5.77", "hi": "5.77"}, {"en": "4.19", "hi": "4.19"}, {"en": "6.97", "hi": "6.97"}]}, {"id": "chemistry-periodicity_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 447 K to 887 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 447 K से 887 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "2.638", "hi": "2.638"}, {"en": "5.275", "hi": "5.275"}, {"en": "3.219", "hi": "3.219"}, {"en": "6.775", "hi": "6.775"}]}, {"id": "chemistry-periodicity_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "59.4", "hi": "59.4"}, {"en": "54.9", "hi": "54.9"}, {"en": "27.4", "hi": "27.4"}, {"en": "109.8", "hi": "109.8"}]}, {"id": "chemistry-periodicity_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 67% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 67% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.94", "hi": "1.94"}, {"en": "2.34", "hi": "2.34"}, {"en": "1.67", "hi": "1.67"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-periodicity_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 188 mL of 0.49 M HCl with 123 mL of 1.27 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 0.49 M HCl को 123 mL, 1.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.048 M", "hi": "1.048 M"}, {"en": "0.479 M", "hi": "0.479 M"}, {"en": "0.798 M", "hi": "0.798 M"}, {"en": "0.88 M", "hi": "0.88 M"}]}, {"id": "chemistry-periodicity_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.88 and pK_a2 = 10.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.88 व pK_a2 = 10.6 है। विलयन का pH होगा:"}, "options": [{"en": "5.88", "hi": "5.88"}, {"en": "7.04", "hi": "7.04"}, {"en": "10.6", "hi": "10.6"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "chemistry-periodicity_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 408 K to 700 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 408 K से 700 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "17.109", "hi": "17.109"}, {"en": "7.804", "hi": "7.804"}, {"en": "15.609", "hi": "15.609"}]}, {"id": "chemistry-periodicity_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 386 mL of 2.32 M HCl with 447 mL of 2.38 M HCl yields final molarity:", "hi": "[JEE Main] 386 mL, 2.32 M HCl को 447 mL, 2.38 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.35 M", "hi": "2.35 M"}, {"en": "2.602 M", "hi": "2.602 M"}, {"en": "2.352 M", "hi": "2.352 M"}, {"en": "1.411 M", "hi": "1.411 M"}]}, {"id": "chemistry-periodicity_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}]}, {"id": "chemistry-periodicity_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.01 and pK_a2 = 9.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.01 व pK_a2 = 9.7 है। विलयन का pH होगा:"}, "options": [{"en": "6.15", "hi": "6.15"}, {"en": "5.01", "hi": "5.01"}, {"en": "7.35", "hi": "7.35"}, {"en": "9.7", "hi": "9.7"}]}, {"id": "chemistry-periodicity_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 401 K to 828 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 401 K से 828 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.394", "hi": "4.394"}, {"en": "4.372", "hi": "4.372"}, {"en": "8.745", "hi": "8.745"}, {"en": "10.245", "hi": "10.245"}]}, {"id": "chemistry-periodicity_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.99 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.99 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.6", "hi": "33.6"}, {"en": "8.4", "hi": "8.4"}, {"en": "21.3", "hi": "21.3"}, {"en": "16.8", "hi": "16.8"}]}, {"id": "chemistry-periodicity_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.38", "hi": "1.38"}, {"en": "0.98", "hi": "0.98"}]}, {"id": "chemistry-periodicity_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 244 mL of 0.23 M HCl with 119 mL of 1.53 M HCl yields final molarity:", "hi": "[JEE Main] 244 mL, 0.23 M HCl को 119 mL, 1.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.656 M", "hi": "0.656 M"}, {"en": "0.394 M", "hi": "0.394 M"}, {"en": "0.906 M", "hi": "0.906 M"}, {"en": "0.88 M", "hi": "0.88 M"}]}, {"id": "chemistry-periodicity_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.87 and pK_a2 = 9.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.87 व pK_a2 = 9.55 है। विलयन का pH होगा:"}, "options": [{"en": "5.87", "hi": "5.87"}, {"en": "9.55", "hi": "9.55"}, {"en": "6.51", "hi": "6.51"}, {"en": "7.71", "hi": "7.71"}]}, {"id": "chemistry-periodicity_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 416 K to 888 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 416 K से 888 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.584", "hi": "3.584"}, {"en": "2.929", "hi": "2.929"}, {"en": "5.858", "hi": "5.858"}, {"en": "7.358", "hi": "7.358"}]}, {"id": "chemistry-periodicity_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.2", "hi": "15.2"}, {"en": "7.6", "hi": "7.6"}, {"en": "12.1", "hi": "12.1"}, {"en": "3.8", "hi": "3.8"}]}, {"id": "chemistry-periodicity_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.94", "hi": "1.94"}, {"en": "1.54", "hi": "1.54"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.47", "hi": "1.47"}]}, {"id": "chemistry-periodicity_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 78 mL of 1.5 M HCl with 206 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 78 mL, 1.5 M HCl को 206 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.0 M", "hi": "2.0 M"}, {"en": "1.2 M", "hi": "1.2 M"}, {"en": "2.25 M", "hi": "2.25 M"}, {"en": "1.845 M", "hi": "1.845 M"}]}, {"id": "chemistry-periodicity_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.43 and pK_a2 = 8.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.43 व pK_a2 = 8.71 है। विलयन का pH होगा:"}, "options": [{"en": "5.43", "hi": "5.43"}, {"en": "8.71", "hi": "8.71"}, {"en": "5.87", "hi": "5.87"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "chemistry-periodicity_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 372 K to 885 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 372 K से 885 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "6.759", "hi": "6.759"}, {"en": "15.018", "hi": "15.018"}, {"en": "13.518", "hi": "13.518"}]}, {"id": "chemistry-periodicity_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "107.8", "hi": "107.8"}, {"en": "58.4", "hi": "58.4"}, {"en": "53.9", "hi": "53.9"}, {"en": "26.9", "hi": "26.9"}]}, {"id": "chemistry-periodicity_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.68", "hi": "2.68"}, {"en": "1.84", "hi": "1.84"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.28", "hi": "2.28"}]}, {"id": "chemistry-periodicity_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 341 mL of 2.0 M HCl with 242 mL of 1.72 M HCl yields final molarity:", "hi": "[JEE Main] 341 mL, 2.0 M HCl को 242 mL, 1.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.86 M", "hi": "1.86 M"}, {"en": "1.13 M", "hi": "1.13 M"}, {"en": "2.134 M", "hi": "2.134 M"}, {"en": "1.884 M", "hi": "1.884 M"}]}], "answerKeys": {"chemistry-periodicity_Q001": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-periodicity_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.74।"]}}, "chemistry-periodicity_Q003": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.031.", "hi": "ΔS/R = 6.031।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.031."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.031।"]}}, "chemistry-periodicity_Q004": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.3.", "hi": "log₁₀K = 16.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.3।"]}}, "chemistry-periodicity_Q005": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.5 = 2.0.", "hi": "i = 1 + (3−1)×0.5 = 2.0।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.0."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.0।"]}}, "chemistry-periodicity_Q006": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.821 M.", "hi": "M_mix = 0.821 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.821 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.821 M।"]}}, "chemistry-periodicity_Q007": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q008": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.16।"]}}, "chemistry-periodicity_Q009": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.999.", "hi": "ΔS/R = 7.999।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.999."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.999।"]}}, "chemistry-periodicity_Q010": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.1.", "hi": "log₁₀K = 14.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.1।"]}}, "chemistry-periodicity_Q011": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.35 = 1.35.", "hi": "i = 1 + (2−1)×0.35 = 1.35।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.35."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.35।"]}}, "chemistry-periodicity_Q012": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.337 M.", "hi": "M_mix = 1.337 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.337 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.337 M।"]}}, "chemistry-periodicity_Q013": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q014": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.29।"]}}, "chemistry-periodicity_Q015": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.581.", "hi": "ΔS/R = 14.581।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.581."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.581।"]}}, "chemistry-periodicity_Q016": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.8.", "hi": "log₁₀K = 49.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.8।"]}}, "chemistry-periodicity_Q017": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.58 = 2.16.", "hi": "i = 1 + (3−1)×0.58 = 2.16।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.16."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.16।"]}}, "chemistry-periodicity_Q018": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.378 M.", "hi": "M_mix = 1.378 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.378 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.378 M।"]}}, "chemistry-periodicity_Q019": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-periodicity_Q020": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.48।"]}}, "chemistry-periodicity_Q021": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.212.", "hi": "ΔS/R = 11.212।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.212."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.212।"]}}, "chemistry-periodicity_Q022": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 85.4.", "hi": "log₁₀K = 85.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 85.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 85.4।"]}}, "chemistry-periodicity_Q023": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.84 = 3.52.", "hi": "i = 1 + (4−1)×0.84 = 3.52।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.52."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.52।"]}}, "chemistry-periodicity_Q024": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.605 M.", "hi": "M_mix = 1.605 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.605 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.605 M।"]}}, "chemistry-periodicity_Q025": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.29।"]}}, "chemistry-periodicity_Q026": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 14.685.", "hi": "ΔS/R = 14.685।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.685."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.685।"]}}, "chemistry-periodicity_Q027": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.7.", "hi": "log₁₀K = 4.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.7।"]}}, "chemistry-periodicity_Q028": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.24 = 1.24.", "hi": "i = 1 + (2−1)×0.24 = 1.24।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.24."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.24।"]}}, "chemistry-periodicity_Q029": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.669 M.", "hi": "M_mix = 1.669 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.669 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.669 M।"]}}, "chemistry-periodicity_Q030": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q031": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.57।"]}}, "chemistry-periodicity_Q032": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 7.99.", "hi": "ΔS/R = 7.99।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.99."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.99।"]}}, "chemistry-periodicity_Q033": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-periodicity_Q034": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.74 = 2.48.", "hi": "i = 1 + (3−1)×0.74 = 2.48।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.48."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.48।"]}}, "chemistry-periodicity_Q035": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.951 M.", "hi": "M_mix = 1.951 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.951 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.951 M।"]}}, "chemistry-periodicity_Q036": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-periodicity_Q037": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.77।"]}}, "chemistry-periodicity_Q038": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 5.068.", "hi": "ΔS/R = 5.068।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.068."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.068।"]}}, "chemistry-periodicity_Q039": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.9.", "hi": "log₁₀K = 14.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.9।"]}}, "chemistry-periodicity_Q040": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.45 = 1.45.", "hi": "i = 1 + (2−1)×0.45 = 1.45।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.45."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.45।"]}}, "chemistry-periodicity_Q041": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.258 M.", "hi": "M_mix = 1.258 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.258 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.258 M।"]}}, "chemistry-periodicity_Q042": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q043": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.25।"]}}, "chemistry-periodicity_Q044": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.155.", "hi": "ΔS/R = 10.155।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.155."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.155।"]}}, "chemistry-periodicity_Q045": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.4.", "hi": "log₁₀K = 6.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.4।"]}}, "chemistry-periodicity_Q046": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.83 = 1.83.", "hi": "i = 1 + (2−1)×0.83 = 1.83।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.83."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.83।"]}}, "chemistry-periodicity_Q047": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.983 M.", "hi": "M_mix = 0.983 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.983 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.983 M।"]}}, "chemistry-periodicity_Q048": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-periodicity_Q049": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-periodicity_Q050": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.627.", "hi": "ΔS/R = 13.627।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.627."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.627।"]}}, "chemistry-periodicity_Q051": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.1.", "hi": "log₁₀K = 3.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.1।"]}}, "chemistry-periodicity_Q052": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.83 = 3.49.", "hi": "i = 1 + (4−1)×0.83 = 3.49।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.49."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.49।"]}}, "chemistry-periodicity_Q053": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.096 M.", "hi": "M_mix = 2.096 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.096 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.096 M।"]}}, "chemistry-periodicity_Q054": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.85।"]}}, "chemistry-periodicity_Q055": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.01.", "hi": "ΔS/R = 5.01।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.01."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.01।"]}}, "chemistry-periodicity_Q056": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.4.", "hi": "log₁₀K = 25.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.4।"]}}, "chemistry-periodicity_Q057": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.28 = 1.56.", "hi": "i = 1 + (3−1)×0.28 = 1.56।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.56."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.56।"]}}, "chemistry-periodicity_Q058": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.551 M.", "hi": "M_mix = 1.551 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.551 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.551 M।"]}}, "chemistry-periodicity_Q059": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-periodicity_Q060": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.25।"]}}, "chemistry-periodicity_Q061": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 15.974.", "hi": "ΔS/R = 15.974।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.974."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.974।"]}}, "chemistry-periodicity_Q062": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.4.", "hi": "log₁₀K = 22.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.4।"]}}, "chemistry-periodicity_Q063": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.29 = 1.58.", "hi": "i = 1 + (3−1)×0.29 = 1.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-periodicity_Q064": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.445 M.", "hi": "M_mix = 0.445 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.445 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.445 M।"]}}, "chemistry-periodicity_Q065": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q066": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.6.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.6।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.6."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.6।"]}}, "chemistry-periodicity_Q067": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 13.969.", "hi": "ΔS/R = 13.969।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.969."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.969।"]}}, "chemistry-periodicity_Q068": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.1.", "hi": "log₁₀K = 26.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.1।"]}}, "chemistry-periodicity_Q069": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.21 = 1.42.", "hi": "i = 1 + (3−1)×0.21 = 1.42।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.42."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.42।"]}}, "chemistry-periodicity_Q070": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.812 M.", "hi": "M_mix = 0.812 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.812 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.812 M।"]}}, "chemistry-periodicity_Q071": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-periodicity_Q072": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.75.", "hi": "ΔS/R = 11.75।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.75."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.75।"]}}, "chemistry-periodicity_Q073": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.0.", "hi": "log₁₀K = 60.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.0।"]}}, "chemistry-periodicity_Q074": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.84 = 1.84.", "hi": "i = 1 + (2−1)×0.84 = 1.84।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.84."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-periodicity_Q075": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.835 M.", "hi": "M_mix = 1.835 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.835 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.835 M।"]}}, "chemistry-periodicity_Q076": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-periodicity_Q077": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.58।"]}}, "chemistry-periodicity_Q078": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.134.", "hi": "ΔS/R = 14.134।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.134."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.134।"]}}, "chemistry-periodicity_Q079": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 85.9.", "hi": "log₁₀K = 85.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 85.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 85.9।"]}}, "chemistry-periodicity_Q080": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.273 M.", "hi": "M_mix = 0.273 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.273 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.273 M।"]}}, "chemistry-periodicity_Q081": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.58।"]}}, "chemistry-periodicity_Q082": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 12.482.", "hi": "ΔS/R = 12.482।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.482."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.482।"]}}, "chemistry-periodicity_Q083": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.6.", "hi": "log₁₀K = 17.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.6।"]}}, "chemistry-periodicity_Q084": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.63 = 2.26.", "hi": "i = 1 + (3−1)×0.63 = 2.26।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.26."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.26।"]}}, "chemistry-periodicity_Q085": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.261 M.", "hi": "M_mix = 1.261 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.261 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.261 M।"]}}, "chemistry-periodicity_Q086": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.97।"]}}, "chemistry-periodicity_Q087": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 8.692.", "hi": "ΔS/R = 8.692।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.692."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.692।"]}}, "chemistry-periodicity_Q088": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.6.", "hi": "log₁₀K = 13.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.6।"]}}, "chemistry-periodicity_Q089": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.86 = 2.72.", "hi": "i = 1 + (3−1)×0.86 = 2.72।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.72."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.72।"]}}, "chemistry-periodicity_Q090": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.939 M.", "hi": "M_mix = 0.939 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.939 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.939 M।"]}}, "chemistry-periodicity_Q091": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-periodicity_Q092": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 7.217.", "hi": "ΔS/R = 7.217।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.217."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.217।"]}}, "chemistry-periodicity_Q093": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.3.", "hi": "log₁₀K = 59.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.3।"]}}, "chemistry-periodicity_Q094": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.77 = 3.31.", "hi": "i = 1 + (4−1)×0.77 = 3.31।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.31."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.31।"]}}, "chemistry-periodicity_Q095": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.747 M.", "hi": "M_mix = 1.747 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.747 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.747 M।"]}}, "chemistry-periodicity_Q096": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.47.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.47।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.47."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.47।"]}}, "chemistry-periodicity_Q097": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.429.", "hi": "ΔS/R = 13.429।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.429."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.429।"]}}, "chemistry-periodicity_Q098": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.5.", "hi": "log₁₀K = 9.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.5।"]}}, "chemistry-periodicity_Q099": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.51 = 2.53.", "hi": "i = 1 + (4−1)×0.51 = 2.53।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.53."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.53।"]}}, "chemistry-periodicity_Q100": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.946 M.", "hi": "M_mix = 0.946 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.946 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.946 M।"]}}, "chemistry-periodicity_Q101": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q102": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.58।"]}}, "chemistry-periodicity_Q103": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.605.", "hi": "ΔS/R = 4.605।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.605."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.605।"]}}, "chemistry-periodicity_Q104": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.3.", "hi": "log₁₀K = 60.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.3।"]}}, "chemistry-periodicity_Q105": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.66 = 2.98.", "hi": "i = 1 + (4−1)×0.66 = 2.98।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.98."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.98।"]}}, "chemistry-periodicity_Q106": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.334 M.", "hi": "M_mix = 2.334 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.334 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.334 M।"]}}, "chemistry-periodicity_Q107": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.73।"]}}, "chemistry-periodicity_Q108": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.834.", "hi": "ΔS/R = 2.834।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.834."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.834।"]}}, "chemistry-periodicity_Q109": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.5.", "hi": "log₁₀K = 27.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.5।"]}}, "chemistry-periodicity_Q110": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.65 = 1.65.", "hi": "i = 1 + (2−1)×0.65 = 1.65।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.65."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.65।"]}}, "chemistry-periodicity_Q111": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.698 M.", "hi": "M_mix = 0.698 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.698 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.698 M।"]}}, "chemistry-periodicity_Q112": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-periodicity_Q113": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.24.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.24।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.24."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.24।"]}}, "chemistry-periodicity_Q114": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.738.", "hi": "ΔS/R = 9.738।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.738."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.738।"]}}, "chemistry-periodicity_Q115": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 71.7.", "hi": "log₁₀K = 71.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 71.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 71.7।"]}}, "chemistry-periodicity_Q116": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.87 = 1.87.", "hi": "i = 1 + (2−1)×0.87 = 1.87।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.87."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.87।"]}}, "chemistry-periodicity_Q117": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.869 M.", "hi": "M_mix = 1.869 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.869 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.869 M।"]}}, "chemistry-periodicity_Q118": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q119": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.27.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.27।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.27."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.27।"]}}, "chemistry-periodicity_Q120": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.478.", "hi": "ΔS/R = 10.478।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.478."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.478।"]}}, "chemistry-periodicity_Q121": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 90.5.", "hi": "log₁₀K = 90.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 90.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 90.5।"]}}, "chemistry-periodicity_Q122": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.46 = 1.92.", "hi": "i = 1 + (3−1)×0.46 = 1.92।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.92."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-periodicity_Q123": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.012 M.", "hi": "M_mix = 1.012 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.012 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.012 M।"]}}, "chemistry-periodicity_Q124": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.89।"]}}, "chemistry-periodicity_Q125": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.79.", "hi": "ΔS/R = 13.79।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.79."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.79।"]}}, "chemistry-periodicity_Q126": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.4.", "hi": "log₁₀K = 52.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.4।"]}}, "chemistry-periodicity_Q127": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.63 = 1.63.", "hi": "i = 1 + (2−1)×0.63 = 1.63।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.63."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-periodicity_Q128": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.789 M.", "hi": "M_mix = 0.789 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.789 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.789 M।"]}}, "chemistry-periodicity_Q129": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q130": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.41।"]}}, "chemistry-periodicity_Q131": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.449.", "hi": "ΔS/R = 8.449।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.449."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.449।"]}}, "chemistry-periodicity_Q132": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.88 = 2.76.", "hi": "i = 1 + (3−1)×0.88 = 2.76।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.76."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.76।"]}}, "chemistry-periodicity_Q133": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.285 M.", "hi": "M_mix = 0.285 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.285 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.285 M।"]}}, "chemistry-periodicity_Q134": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-periodicity_Q135": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.09।"]}}, "chemistry-periodicity_Q136": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.945.", "hi": "ΔS/R = 7.945।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.945."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.945।"]}}, "chemistry-periodicity_Q137": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-periodicity_Q138": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-periodicity_Q139": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.897 M.", "hi": "M_mix = 1.897 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.897 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.897 M।"]}}, "chemistry-periodicity_Q140": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q141": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.73।"]}}, "chemistry-periodicity_Q142": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 16.156.", "hi": "ΔS/R = 16.156।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.156."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.156।"]}}, "chemistry-periodicity_Q143": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.9.", "hi": "log₁₀K = 24.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.9।"]}}, "chemistry-periodicity_Q144": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.35 = 2.05.", "hi": "i = 1 + (4−1)×0.35 = 2.05।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.05."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.05।"]}}, "chemistry-periodicity_Q145": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.646 M.", "hi": "M_mix = 0.646 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.646 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.646 M।"]}}, "chemistry-periodicity_Q146": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.02।"]}}, "chemistry-periodicity_Q147": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 11.37.", "hi": "ΔS/R = 11.37।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.37."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.37।"]}}, "chemistry-periodicity_Q148": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.4.", "hi": "log₁₀K = 3.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.4।"]}}, "chemistry-periodicity_Q149": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.92 = 3.76.", "hi": "i = 1 + (4−1)×0.92 = 3.76।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.76."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.76।"]}}, "chemistry-periodicity_Q150": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.496 M.", "hi": "M_mix = 0.496 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.496 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.496 M।"]}}, "chemistry-periodicity_Q151": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.82.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.82।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.82."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.82।"]}}, "chemistry-periodicity_Q152": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.537.", "hi": "ΔS/R = 15.537।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.537."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.537।"]}}, "chemistry-periodicity_Q153": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.4.", "hi": "log₁₀K = 26.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.4।"]}}, "chemistry-periodicity_Q154": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.26 = 1.26.", "hi": "i = 1 + (2−1)×0.26 = 1.26।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.26."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.26।"]}}, "chemistry-periodicity_Q155": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.52 M.", "hi": "M_mix = 1.52 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.52 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.52 M।"]}}, "chemistry-periodicity_Q156": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q157": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.52।"]}}, "chemistry-periodicity_Q158": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.454.", "hi": "ΔS/R = 10.454।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.454."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.454।"]}}, "chemistry-periodicity_Q159": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.2.", "hi": "log₁₀K = 50.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.2।"]}}, "chemistry-periodicity_Q160": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.83 = 2.66.", "hi": "i = 1 + (3−1)×0.83 = 2.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.66।"]}}, "chemistry-periodicity_Q161": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.978 M.", "hi": "M_mix = 1.978 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.978 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.978 M।"]}}, "chemistry-periodicity_Q162": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-periodicity_Q163": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.64.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.64।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.64."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.64।"]}}, "chemistry-periodicity_Q164": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.465.", "hi": "ΔS/R = 12.465।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.465."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.465।"]}}, "chemistry-periodicity_Q165": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.36 = 1.72.", "hi": "i = 1 + (3−1)×0.36 = 1.72।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.72."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-periodicity_Q166": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.301 M.", "hi": "M_mix = 1.301 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.301 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.301 M।"]}}, "chemistry-periodicity_Q167": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.83.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.83।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.83."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.83।"]}}, "chemistry-periodicity_Q168": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 11.051.", "hi": "ΔS/R = 11.051।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.051."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.051।"]}}, "chemistry-periodicity_Q169": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 76.8.", "hi": "log₁₀K = 76.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 76.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 76.8।"]}}, "chemistry-periodicity_Q170": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.082 M.", "hi": "M_mix = 1.082 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.082 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.082 M।"]}}, "chemistry-periodicity_Q171": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.99।"]}}, "chemistry-periodicity_Q172": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.406.", "hi": "ΔS/R = 3.406।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.406."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.406।"]}}, "chemistry-periodicity_Q173": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.4.", "hi": "log₁₀K = 14.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.4।"]}}, "chemistry-periodicity_Q174": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.43 = 2.29.", "hi": "i = 1 + (4−1)×0.43 = 2.29।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.29."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.29।"]}}, "chemistry-periodicity_Q175": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.666 M.", "hi": "M_mix = 1.666 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.666 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.666 M।"]}}, "chemistry-periodicity_Q176": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.57।"]}}, "chemistry-periodicity_Q177": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.944.", "hi": "ΔS/R = 5.944।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.944."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.944।"]}}, "chemistry-periodicity_Q178": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-periodicity_Q179": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.434 M.", "hi": "M_mix = 1.434 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.434 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.434 M।"]}}, "chemistry-periodicity_Q180": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.1.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.1।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.1."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.1।"]}}, "chemistry-periodicity_Q181": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.804.", "hi": "ΔS/R = 8.804।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.804."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.804।"]}}, "chemistry-periodicity_Q182": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 72.2.", "hi": "log₁₀K = 72.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 72.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 72.2।"]}}, "chemistry-periodicity_Q183": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.75 = 1.75.", "hi": "i = 1 + (2−1)×0.75 = 1.75।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.75."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-periodicity_Q184": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.02 M.", "hi": "M_mix = 1.02 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.02 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.02 M।"]}}, "chemistry-periodicity_Q185": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-periodicity_Q186": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.97।"]}}, "chemistry-periodicity_Q187": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.577.", "hi": "ΔS/R = 2.577।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.577."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.577।"]}}, "chemistry-periodicity_Q188": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.8.", "hi": "log₁₀K = 25.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.8।"]}}, "chemistry-periodicity_Q189": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.27 = 1.54.", "hi": "i = 1 + (3−1)×0.27 = 1.54।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.54."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-periodicity_Q190": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.603 M.", "hi": "M_mix = 0.603 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.603 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.603 M।"]}}, "chemistry-periodicity_Q191": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-periodicity_Q192": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.33।"]}}, "chemistry-periodicity_Q193": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.604.", "hi": "ΔS/R = 5.604।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.604."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.604।"]}}, "chemistry-periodicity_Q194": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.7.", "hi": "log₁₀K = 13.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.7।"]}}, "chemistry-periodicity_Q195": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.55 = 2.1.", "hi": "i = 1 + (3−1)×0.55 = 2.1।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.1."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.1।"]}}, "chemistry-periodicity_Q196": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.121 M.", "hi": "M_mix = 1.121 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.121 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.121 M।"]}}, "chemistry-periodicity_Q197": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.66.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.66।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.66."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.66।"]}}, "chemistry-periodicity_Q198": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.301.", "hi": "ΔS/R = 9.301।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.301."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.301।"]}}, "chemistry-periodicity_Q199": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.1.", "hi": "log₁₀K = 6.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.1।"]}}, "chemistry-periodicity_Q200": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.47 = 2.41.", "hi": "i = 1 + (4−1)×0.47 = 2.41।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.41."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.41।"]}}, "chemistry-periodicity_Q201": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.826 M.", "hi": "M_mix = 1.826 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.826 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.826 M।"]}}, "chemistry-periodicity_Q202": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-periodicity_Q203": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.11.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.11।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.11."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.11।"]}}, "chemistry-periodicity_Q204": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.251.", "hi": "ΔS/R = 13.251।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.251."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.251।"]}}, "chemistry-periodicity_Q205": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.6.", "hi": "log₁₀K = 14.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.6।"]}}, "chemistry-periodicity_Q206": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.82 = 2.64.", "hi": "i = 1 + (3−1)×0.82 = 2.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.64।"]}}, "chemistry-periodicity_Q207": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.917 M.", "hi": "M_mix = 1.917 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.917 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.917 M।"]}}, "chemistry-periodicity_Q208": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-periodicity_Q209": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.13।"]}}, "chemistry-periodicity_Q210": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.56.", "hi": "ΔS/R = 11.56।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.56."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.56।"]}}, "chemistry-periodicity_Q211": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.71 = 1.71.", "hi": "i = 1 + (2−1)×0.71 = 1.71।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.71."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.71।"]}}, "chemistry-periodicity_Q212": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.19 M.", "hi": "M_mix = 2.19 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.19 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.19 M।"]}}, "chemistry-periodicity_Q213": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.17.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.17।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.17."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.17।"]}}, "chemistry-periodicity_Q214": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.558.", "hi": "ΔS/R = 2.558।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.558."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.558।"]}}, "chemistry-periodicity_Q215": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.3.", "hi": "log₁₀K = 56.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.3।"]}}, "chemistry-periodicity_Q216": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.86 = 3.58.", "hi": "i = 1 + (4−1)×0.86 = 3.58।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.58."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.58।"]}}, "chemistry-periodicity_Q217": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.158 M.", "hi": "M_mix = 2.158 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.158 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.158 M।"]}}, "chemistry-periodicity_Q218": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.66.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.66।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.66."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.66।"]}}, "chemistry-periodicity_Q219": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.111.", "hi": "ΔS/R = 13.111।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.111."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.111।"]}}, "chemistry-periodicity_Q220": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.0.", "hi": "log₁₀K = 62.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.0।"]}}, "chemistry-periodicity_Q221": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.899 M.", "hi": "M_mix = 1.899 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.899 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.899 M।"]}}, "chemistry-periodicity_Q222": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.11.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.11।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.11."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.11।"]}}, "chemistry-periodicity_Q223": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 6.83.", "hi": "ΔS/R = 6.83।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.83."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.83।"]}}, "chemistry-periodicity_Q224": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 63.6.", "hi": "log₁₀K = 63.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 63.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 63.6।"]}}, "chemistry-periodicity_Q225": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.48 = 2.44.", "hi": "i = 1 + (4−1)×0.48 = 2.44।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.44."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-periodicity_Q226": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.539 M.", "hi": "M_mix = 1.539 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.539 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.539 M।"]}}, "chemistry-periodicity_Q227": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.75।"]}}, "chemistry-periodicity_Q228": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.333.", "hi": "ΔS/R = 6.333।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.333."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.333।"]}}, "chemistry-periodicity_Q229": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.2.", "hi": "log₁₀K = 11.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.2।"]}}, "chemistry-periodicity_Q230": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.93 = 3.79.", "hi": "i = 1 + (4−1)×0.93 = 3.79।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.79."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.79।"]}}, "chemistry-periodicity_Q231": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.382 M.", "hi": "M_mix = 0.382 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.382 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.382 M।"]}}, "chemistry-periodicity_Q232": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.89।"]}}, "chemistry-periodicity_Q233": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.784.", "hi": "ΔS/R = 2.784।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.784."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.784।"]}}, "chemistry-periodicity_Q234": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.7.", "hi": "log₁₀K = 19.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.7।"]}}, "chemistry-periodicity_Q235": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.69 = 2.38.", "hi": "i = 1 + (3−1)×0.69 = 2.38।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.38."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.38।"]}}, "chemistry-periodicity_Q236": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.509 M.", "hi": "M_mix = 1.509 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.509 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.509 M।"]}}, "chemistry-periodicity_Q237": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.48।"]}}, "chemistry-periodicity_Q238": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.514.", "hi": "ΔS/R = 12.514।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.514."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.514।"]}}, "chemistry-periodicity_Q239": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.36 = 2.08.", "hi": "i = 1 + (4−1)×0.36 = 2.08।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.08."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-periodicity_Q240": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.684 M.", "hi": "M_mix = 0.684 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.684 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.684 M।"]}}, "chemistry-periodicity_Q241": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.4।"]}}, "chemistry-periodicity_Q242": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.857.", "hi": "ΔS/R = 12.857।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.857."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.857।"]}}, "chemistry-periodicity_Q243": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 72.7.", "hi": "log₁₀K = 72.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 72.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 72.7।"]}}, "chemistry-periodicity_Q244": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.89 = 3.67.", "hi": "i = 1 + (4−1)×0.89 = 3.67।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.67."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.67।"]}}, "chemistry-periodicity_Q245": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.169 M.", "hi": "M_mix = 1.169 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.169 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.169 M।"]}}, "chemistry-periodicity_Q246": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.2।"]}}, "chemistry-periodicity_Q247": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.585.", "hi": "ΔS/R = 2.585।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.585."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.585।"]}}, "chemistry-periodicity_Q248": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.6.", "hi": "log₁₀K = 33.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.6।"]}}, "chemistry-periodicity_Q249": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.28 = 1.84.", "hi": "i = 1 + (4−1)×0.28 = 1.84।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.84."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-periodicity_Q250": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.876 M.", "hi": "M_mix = 1.876 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.876 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.876 M।"]}}, "chemistry-periodicity_Q251": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.22।"]}}, "chemistry-periodicity_Q252": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.171.", "hi": "ΔS/R = 4.171।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.171."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.171।"]}}, "chemistry-periodicity_Q253": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 34.1.", "hi": "log₁₀K = 34.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 34.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 34.1।"]}}, "chemistry-periodicity_Q254": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.68 = 2.36.", "hi": "i = 1 + (3−1)×0.68 = 2.36।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.36."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.36।"]}}, "chemistry-periodicity_Q255": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.953 M.", "hi": "M_mix = 0.953 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.953 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.953 M।"]}}, "chemistry-periodicity_Q256": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.54।"]}}, "chemistry-periodicity_Q257": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.714.", "hi": "ΔS/R = 11.714।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.714."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.714।"]}}, "chemistry-periodicity_Q258": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-periodicity_Q259": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.52 = 1.52.", "hi": "i = 1 + (2−1)×0.52 = 1.52।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.52."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.52।"]}}, "chemistry-periodicity_Q260": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.636 M.", "hi": "M_mix = 1.636 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.636 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.636 M।"]}}, "chemistry-periodicity_Q261": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-periodicity_Q262": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.75।"]}}, "chemistry-periodicity_Q263": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.106.", "hi": "ΔS/R = 3.106।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.106."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.106।"]}}, "chemistry-periodicity_Q264": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.6.", "hi": "log₁₀K = 6.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.6।"]}}, "chemistry-periodicity_Q265": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.983 M.", "hi": "M_mix = 0.983 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.983 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.983 M।"]}}, "chemistry-periodicity_Q266": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-periodicity_Q267": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 6.719.", "hi": "ΔS/R = 6.719।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.719."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.719।"]}}, "chemistry-periodicity_Q268": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.3.", "hi": "log₁₀K = 28.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.3।"]}}, "chemistry-periodicity_Q269": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.31 = 1.62.", "hi": "i = 1 + (3−1)×0.31 = 1.62।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.62."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-periodicity_Q270": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.163 M.", "hi": "M_mix = 2.163 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.163 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.163 M।"]}}, "chemistry-periodicity_Q271": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-periodicity_Q272": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.39।"]}}, "chemistry-periodicity_Q273": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.619.", "hi": "ΔS/R = 2.619।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.619."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.619।"]}}, "chemistry-periodicity_Q274": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 44.2.", "hi": "log₁₀K = 44.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 44.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 44.2।"]}}, "chemistry-periodicity_Q275": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.59 = 2.77.", "hi": "i = 1 + (4−1)×0.59 = 2.77।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.77."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.77।"]}}, "chemistry-periodicity_Q276": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.861 M.", "hi": "M_mix = 1.861 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.861 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.861 M।"]}}, "chemistry-periodicity_Q277": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.97।"]}}, "chemistry-periodicity_Q278": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.275.", "hi": "ΔS/R = 5.275।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.275."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.275।"]}}, "chemistry-periodicity_Q279": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.9.", "hi": "log₁₀K = 54.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.9।"]}}, "chemistry-periodicity_Q280": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.67 = 2.34.", "hi": "i = 1 + (3−1)×0.67 = 2.34।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.34."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.34।"]}}, "chemistry-periodicity_Q281": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.798 M.", "hi": "M_mix = 0.798 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.798 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.798 M।"]}}, "chemistry-periodicity_Q282": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.24.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.24।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.24."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.24।"]}}, "chemistry-periodicity_Q283": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 15.609.", "hi": "ΔS/R = 15.609।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.609."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.609।"]}}, "chemistry-periodicity_Q284": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.352 M.", "hi": "M_mix = 2.352 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.352 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.352 M।"]}}, "chemistry-periodicity_Q285": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-periodicity_Q286": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.35.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.35।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.35."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.35।"]}}, "chemistry-periodicity_Q287": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 8.745.", "hi": "ΔS/R = 8.745।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.745."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.745।"]}}, "chemistry-periodicity_Q288": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.8.", "hi": "log₁₀K = 16.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.8।"]}}, "chemistry-periodicity_Q289": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.38 = 1.38.", "hi": "i = 1 + (2−1)×0.38 = 1.38।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.38."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-periodicity_Q290": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.656 M.", "hi": "M_mix = 0.656 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.656 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.656 M।"]}}, "chemistry-periodicity_Q291": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.71।"]}}, "chemistry-periodicity_Q292": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 5.858.", "hi": "ΔS/R = 5.858।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.858."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.858।"]}}, "chemistry-periodicity_Q293": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.6.", "hi": "log₁₀K = 7.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.6।"]}}, "chemistry-periodicity_Q294": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.47 = 1.94.", "hi": "i = 1 + (3−1)×0.47 = 1.94।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.94."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.94।"]}}, "chemistry-periodicity_Q295": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.0 M.", "hi": "M_mix = 2.0 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.0 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.0 M।"]}}, "chemistry-periodicity_Q296": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.07।"]}}, "chemistry-periodicity_Q297": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 13.518.", "hi": "ΔS/R = 13.518।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.518."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.518।"]}}, "chemistry-periodicity_Q298": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-periodicity_Q299": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.84 = 2.68.", "hi": "i = 1 + (3−1)×0.84 = 2.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-periodicity_Q300": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.884 M.", "hi": "M_mix = 1.884 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.884 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.884 M।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-periodicity"] = {
+  "questions": [
+    {
+      "id": "chemistry-periodicity_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the following isoelectronic species in decreasing order of ionic radius: N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺.",
+        "hi": "निम्नलिखित समइलेक्ट्रॉनिक स्पीशीज़ को आयनिक त्रिज्या के घटते क्रम में व्यवस्थित कीजिए: N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺।"
+      },
+      "options": [
+        {
+          "en": "F⁻ > O²⁻ > N³⁻ > Na⁺ > Mg²⁺",
+          "hi": "F⁻ > O²⁻ > N³⁻ > Na⁺ > Mg²⁺"
+        },
+        {
+          "en": "Mg²⁺ > Na⁺ > F⁻ > O²⁻ > N³⁻",
+          "hi": "Mg²⁺ > Na⁺ > F⁻ > O²⁻ > N³⁻"
+        },
+        {
+          "en": "N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺",
+          "hi": "N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺"
+        },
+        {
+          "en": "Na⁺ > Mg²⁺ > N³⁻ > O²⁻ > F⁻",
+          "hi": "Na⁺ > Mg²⁺ > N³⁻ > O²⁻ > F⁻"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the elements B, Be, C, N, O in decreasing order of their first ionization enthalpy (IE₁).",
+        "hi": "तत्वों B, Be, C, N, O को उनकी प्रथम आयनन एन्थैल्पी (IE₁) के घटते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "N > O > C > Be > B",
+          "hi": "N > O > C > Be > B"
+        },
+        {
+          "en": "O > N > C > Be > B",
+          "hi": "O > N > C > Be > B"
+        },
+        {
+          "en": "N > C > O > B > Be",
+          "hi": "N > C > O > B > Be"
+        },
+        {
+          "en": "O > C > N > Be > B",
+          "hi": "O > C > N > Be > B"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q003",
+      "difficulty": "Easy",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Be vs B Anomaly",
+      "question": {
+        "en": "Why is the first ionization enthalpy of beryllium (Be) higher than that of boron (B)?",
+        "hi": "बेरिलियम (Be) की प्रथम आयनन एन्थैल्पी बोरॉन (B) से अधिक क्यों होती है?"
+      },
+      "options": [
+        {
+          "en": "Be has a fully filled 2s² subshell with greater penetration than B's 2p¹ electron",
+          "hi": "Be में पूर्णतः पूरित 2s² उपकोश होता है जिसकी भेदन क्षमता B के 2p¹ इलेक्ट्रॉन से अधिक है"
+        },
+        {
+          "en": "Boron has a smaller nuclear charge than beryllium",
+          "hi": "बोरॉन का नाभिकीय आवेश बेरिलियम से कम होता है"
+        },
+        {
+          "en": "Be has a larger atomic radius than B",
+          "hi": "Be की परमाणु त्रिज्या B से बड़ी होती है"
+        },
+        {
+          "en": "Boron's 2p electron is closer to the nucleus than 2s",
+          "hi": "बोरॉन का 2p इलेक्ट्रॉन 2s से नाभिक के अधिक निकट है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q004",
+      "difficulty": "Easy",
+      "topic": "Electron Gain Enthalpy",
+      "subtopic": "Chlorine vs Fluorine",
+      "question": {
+        "en": "Which halogen has the most negative electron gain enthalpy (highest electron affinity) in the periodic table?",
+        "hi": "आवर्त सारणी में किस हैलोजन की इलेक्ट्रॉन लब्धि एन्थैल्पी सर्वाधिक ऋणात्मक होती है?"
+      },
+      "options": [
+        {
+          "en": "Chlorine (Cl)",
+          "hi": "क्लोरीन (Cl)"
+        },
+        {
+          "en": "Fluorine (F)",
+          "hi": "फ्लोरीन (F)"
+        },
+        {
+          "en": "Bromine (Br)",
+          "hi": "ब्रोमीन (Br)"
+        },
+        {
+          "en": "Iodine (I)",
+          "hi": "आयोडीन (I)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q005",
+      "difficulty": "Medium",
+      "topic": "Diagonal Relationship",
+      "subtopic": "Lithium and Magnesium",
+      "question": {
+        "en": "Lithium shows chemical similarities with magnesium (diagonal relationship) primarily due to what shared property?",
+        "hi": "लिथियम और मैग्नीशियम के बीच विकर्ण संबंध (diagonal relationship) मुख्यतः किस समान गुण के कारण होता है?"
+      },
+      "options": [
+        {
+          "en": "Identical valence electron count",
+          "hi": "समान संयोजी इलेक्ट्रॉन संख्या"
+        },
+        {
+          "en": "Same crystal lattice packing at room temperature",
+          "hi": "कमरे के ताप पर समान क्रिस्टल जालक"
+        },
+        {
+          "en": "Identical atomic mass numbers",
+          "hi": "समान परमाणु द्रव्यमान संख्या"
+        },
+        {
+          "en": "Similar ionic charge-to-radius ratio (polarizing power) and electronegativity",
+          "hi": "समान आवेश-त्रिज्या अनुपात (ध्रुवण क्षमता) और विद्युत-ऋणात्मकता"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q006",
+      "difficulty": "Hard",
+      "topic": "Isoelectronic Series",
+      "subtopic": "Ionic Radius Ordering",
+      "question": {
+        "en": "Arrange the isoelectronic ions N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ in increasing order of ionic radius.",
+        "hi": "समइलेक्ट्रॉनिक आयनों N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ को आयनिक त्रिज्या के बढ़ते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "N³⁻ < O²⁻ < F⁻ < Na⁺ < Mg²⁺",
+          "hi": "N³⁻ < O²⁻ < F⁻ < Na⁺ < Mg²⁺"
+        },
+        {
+          "en": "Na⁺ < Mg²⁺ < F⁻ < O²⁻ < N³⁻",
+          "hi": "Na⁺ < Mg²⁺ < F⁻ < O²⁻ < N³⁻"
+        },
+        {
+          "en": "F⁻ < O²⁻ < N³⁻ < Na⁺ < Mg²⁺",
+          "hi": "F⁻ < O²⁻ < N³⁻ < Na⁺ < Mg²⁺"
+        },
+        {
+          "en": "Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻",
+          "hi": "Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q007",
+      "difficulty": "Pro Max",
+      "topic": "Lanthanoid Contraction",
+      "subtopic": "4d vs 5d Atomic Radii",
+      "question": {
+        "en": "Why do zirconium (Zr, 4d) and hafnium (Hf, 5d) have nearly identical atomic radii and very similar chemistry?",
+        "hi": "ज़िरकोनियम (Zr, 4d) और हैफ्नियम (Hf, 5d) की परमाणु त्रिज्याएँ लगभग समान तथा रासायनिक गुण अत्यंत मिलते-जुलते क्यों होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Hf has fewer protons than Zr",
+          "hi": "Hf में Zr से कम प्रोटॉन होते हैं"
+        },
+        {
+          "en": "Poor shielding by 4f electrons causes lanthanoid contraction, offsetting the extra shell",
+          "hi": "4f इलेक्ट्रॉनों के दुर्बल परिरक्षण से होने वाला लैंथेनॉयड संकुचन अतिरिक्त कोश के प्रभाव को संतुलित कर देता है"
+        },
+        {
+          "en": "Zr and Hf belong to the same period",
+          "hi": "Zr और Hf एक ही आवर्त में आते हैं"
+        },
+        {
+          "en": "5d orbitals have zero radial nodes",
+          "hi": "5d कक्षकों में त्रिज्य नोड शून्य होते हैं"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q008",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in an organic synthesis lab, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q009",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 102 during a qualitative reagent assay?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान परमाणु क्रमांक Z = 102 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unnilbium (Unb)",
+          "hi": "Unnilbium (Unb)"
+        },
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q010",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 21 is analyzed in an anhydrous reaction flask. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में परमाणु क्रमांक Z = 21 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 3, Period 3",
+          "hi": "Group 3, Period 3"
+        },
+        {
+          "en": "Group 2, Period 4",
+          "hi": "Group 2, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q011",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms under controlled reflux conditions have an electronegativity difference Δχ = 0.8. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.8 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.0%",
+          "hi": "25.0%"
+        },
+        {
+          "en": "7.0%",
+          "hi": "7.0%"
+        },
+        {
+          "en": "15.0%",
+          "hi": "15.0%"
+        },
+        {
+          "en": "12.8%",
+          "hi": "12.8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q012",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element within an inert argon atmosphere are 620, 6520. How many valence electrons does it possess?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6520 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q013",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a preparative chromatography run, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q014",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a standard volumetric titration has a 3d^7 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^7 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "63 BM²",
+          "hi": "63 BM²"
+        },
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q015",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule at 298 K and 1 bar pressure, how many total elements can hypothetically fit in Period 10?",
+        "hi": "298 K और 1 बार दाब पर माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q016",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a polar aprotic solvent medium, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q017",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 110 during a spectroscopic structure check?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान परमाणु क्रमांक Z = 110 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbinilium (Ubn)",
+          "hi": "Unbinilium (Ubn)"
+        },
+        {
+          "en": "Unquadnilium (Uqn)",
+          "hi": "Unquadnilium (Uqn)"
+        },
+        {
+          "en": "Ununnilium (Uun)",
+          "hi": "Ununnilium (Uun)"
+        },
+        {
+          "en": "Binilnilium (Bnn)",
+          "hi": "Binilnilium (Bnn)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q018",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 29 is analyzed in an aqueous buffered solution. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक जलीय बफर विलयन में परमाणु क्रमांक Z = 29 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        },
+        {
+          "en": "Group 11, Period 3",
+          "hi": "Group 11, Period 3"
+        },
+        {
+          "en": "Group 10, Period 4",
+          "hi": "Group 10, Period 4"
+        },
+        {
+          "en": "Group 13, Period 4",
+          "hi": "Group 13, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q019",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms over a freshly activated catalyst have an electronegativity difference Δχ = 1.6. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.6 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34.6%",
+          "hi": "34.6%"
+        },
+        {
+          "en": "44.6%",
+          "hi": "44.6%"
+        },
+        {
+          "en": "26.6%",
+          "hi": "26.6%"
+        },
+        {
+          "en": "25.6%",
+          "hi": "25.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q020",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a sealed borosilicate ampoule are 620, 6120. How many valence electrons does it possess?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6120 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q021",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a mechanism elucidation study, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q022",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a dilute alcoholic medium has a 3d^6 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^6 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 BM²",
+          "hi": "48 BM²"
+        },
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q023",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule under low-temperature ice-bath cooling, how many total elements can hypothetically fit in Period 8?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q024",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a quantitative elemental analysis, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q025",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 118 for an inorganic periodicity benchmark?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए परमाणु क्रमांक Z = 118 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Ununoctium (Uuo)",
+          "hi": "Ununoctium (Uuo)"
+        },
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q026",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 19 is analyzed during a functional group transformation. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान परमाणु क्रमांक Z = 19 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 1, Period 3",
+          "hi": "Group 1, Period 3"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 1, Period 4",
+          "hi": "Group 1, Period 4"
+        },
+        {
+          "en": "Group 1, Period 5",
+          "hi": "Group 1, Period 5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q027",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a fractional distillation column have an electronegativity difference Δχ = 0.9. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.9 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27.2%",
+          "hi": "27.2%"
+        },
+        {
+          "en": "17.2%",
+          "hi": "17.2%"
+        },
+        {
+          "en": "9.2%",
+          "hi": "9.2%"
+        },
+        {
+          "en": "14.4%",
+          "hi": "14.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q028",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element within a dry ether suspension are 620, 6920. How many valence electrons does it possess?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6920 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q029",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a stoichiometric oxidation test, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q030",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a stereochemical inversion check has a 3d^5 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^5 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "39 BM²",
+          "hi": "39 BM²"
+        },
+        {
+          "en": "35 BM²",
+          "hi": "35 BM²"
+        },
+        {
+          "en": "32 BM²",
+          "hi": "32 BM²"
+        },
+        {
+          "en": "25 BM²",
+          "hi": "25 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q031",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule for a JEE Advanced organic drill, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q032",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a benchtop acid-base extraction, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q033",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 108 under photochemical UV irradiation?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में परमाणु क्रमांक Z = 108 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unniloctium (Uno)",
+          "hi": "Unniloctium (Uno)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q034",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during a kinetic rate-law verification have an electronegativity difference Δχ = 1.7. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.7 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37.3%",
+          "hi": "37.3%"
+        },
+        {
+          "en": "47.3%",
+          "hi": "47.3%"
+        },
+        {
+          "en": "29.3%",
+          "hi": "29.3%"
+        },
+        {
+          "en": "27.2%",
+          "hi": "27.2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q035",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element inside a thermostated reaction bath are 620, 6520. How many valence electrons does it possess?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6520 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q036",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a crystalline solid purification, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q037",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a gas-phase ionization study has a 3d^4 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^4 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        },
+        {
+          "en": "16 BM²",
+          "hi": "16 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q038",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in an electrophilic substitution trial, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q039",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules under mild Lewis-acid catalysis, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q040",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 116 during a nucleophilic displacement run?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान परमाणु क्रमांक Z = 116 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Ununhexium (Uuh)",
+          "hi": "Ununhexium (Uuh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q041",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 35 is analyzed in a calibrated polarimeter tube. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में परमाणु क्रमांक Z = 35 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        },
+        {
+          "en": "Group 17, Period 3",
+          "hi": "Group 17, Period 3"
+        },
+        {
+          "en": "Group 16, Period 4",
+          "hi": "Group 16, Period 4"
+        },
+        {
+          "en": "Group 18, Period 4",
+          "hi": "Group 18, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q042",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms across a two-phase organic-aqueous mixture have an electronegativity difference Δχ = 1.0. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.0 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29.5%",
+          "hi": "29.5%"
+        },
+        {
+          "en": "11.5%",
+          "hi": "11.5%"
+        },
+        {
+          "en": "19.5%",
+          "hi": "19.5%"
+        },
+        {
+          "en": "16.0%",
+          "hi": "16.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q043",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during an aldol condensation check are 620, 6120. How many valence electrons does it possess?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6120 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a Grignard reagent preparation, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q045",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion under controlled catalytic hydrogenation has a 3d^3 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^3 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "9 BM²",
+          "hi": "9 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q046",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule for a competitive chemistry evaluation, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q047",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in an analytical purity determination, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q048",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 106 during a halogenation selectivity test?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान परमाणु क्रमांक Z = 106 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unnilhexium (Unh)",
+          "hi": "Unnilhexium (Unh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q049",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 25 is analyzed within a moisture-free drying tube. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर परमाणु क्रमांक Z = 25 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 7, Period 3",
+          "hi": "Group 7, Period 3"
+        },
+        {
+          "en": "Group 6, Period 4",
+          "hi": "Group 6, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q050",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a standard carbonyl derivatization have an electronegativity difference Δχ = 1.8. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.8 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50.1%",
+          "hi": "50.1%"
+        },
+        {
+          "en": "32.1%",
+          "hi": "32.1%"
+        },
+        {
+          "en": "40.1%",
+          "hi": "40.1%"
+        },
+        {
+          "en": "28.8%",
+          "hi": "28.8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q051",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a phenolic acidity comparison are 620, 6920. How many valence electrons does it possess?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6920 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q052",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a peroxide-free hydrocarbon sample, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q053",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion under mild alkaline hydrolysis has a 3d^2 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^2 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        },
+        {
+          "en": "4 BM²",
+          "hi": "4 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q054",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in an organic synthesis lab, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q055",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules during a qualitative reagent assay, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q056",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 114 in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में परमाणु क्रमांक Z = 114 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Ununquadium (Uuq)",
+          "hi": "Ununquadium (Uuq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q057",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 33 is analyzed under controlled reflux conditions. Identify its group and period in the modern long-form periodic table.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में परमाणु क्रमांक Z = 33 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 15, Period 3",
+          "hi": "Group 15, Period 3"
+        },
+        {
+          "en": "Group 14, Period 4",
+          "hi": "Group 14, Period 4"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        },
+        {
+          "en": "Group 15, Period 4",
+          "hi": "Group 15, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q058",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms within an inert argon atmosphere have an electronegativity difference Δχ = 1.1. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.1 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.8%",
+          "hi": "21.8%"
+        },
+        {
+          "en": "31.8%",
+          "hi": "31.8%"
+        },
+        {
+          "en": "13.8%",
+          "hi": "13.8%"
+        },
+        {
+          "en": "17.6%",
+          "hi": "17.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q059",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a preparative chromatography run are 740, 6640. How many valence electrons does it possess?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6640 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a standard volumetric titration, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q061",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion at 298 K and 1 bar pressure has a 3d^1 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "298 K और 1 बार दाब पर एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^1 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        },
+        {
+          "en": "11 BM²",
+          "hi": "11 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q062",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a polar aprotic solvent medium, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q063",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 104 in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में परमाणु क्रमांक Z = 104 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        },
+        {
+          "en": "Unnilquadium (Unq)",
+          "hi": "Unnilquadium (Unq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q064",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 23 is analyzed over a freshly activated catalyst. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर परमाणु क्रमांक Z = 23 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        },
+        {
+          "en": "Group 5, Period 3",
+          "hi": "Group 5, Period 3"
+        },
+        {
+          "en": "Group 4, Period 4",
+          "hi": "Group 4, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q065",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a sealed borosilicate ampoule have an electronegativity difference Δχ = 1.9. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.9 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53.0%",
+          "hi": "53.0%"
+        },
+        {
+          "en": "43.0%",
+          "hi": "43.0%"
+        },
+        {
+          "en": "35.0%",
+          "hi": "35.0%"
+        },
+        {
+          "en": "30.4%",
+          "hi": "30.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q066",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a mechanism elucidation study are 740, 6240. How many valence electrons does it possess?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6240 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q067",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a dilute alcoholic medium, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q068",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion under low-temperature ice-bath cooling has a 3d^9 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^9 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "99 BM²",
+          "hi": "99 BM²"
+        },
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q069",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a quantitative elemental analysis, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q070",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules for an inorganic periodicity benchmark, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q071",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 112 during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान परमाणु क्रमांक Z = 112 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Ununbium (Uub)",
+          "hi": "Ununbium (Uub)"
+        },
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q072",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 31 is analyzed in a fractional distillation column. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में परमाणु क्रमांक Z = 31 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 13, Period 4",
+          "hi": "Group 13, Period 4"
+        },
+        {
+          "en": "Group 13, Period 3",
+          "hi": "Group 13, Period 3"
+        },
+        {
+          "en": "Group 12, Period 4",
+          "hi": "Group 12, Period 4"
+        },
+        {
+          "en": "Group 15, Period 4",
+          "hi": "Group 15, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q073",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms within a dry ether suspension have an electronegativity difference Δχ = 1.2. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.2 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34.2%",
+          "hi": "34.2%"
+        },
+        {
+          "en": "16.2%",
+          "hi": "16.2%"
+        },
+        {
+          "en": "24.2%",
+          "hi": "24.2%"
+        },
+        {
+          "en": "19.2%",
+          "hi": "19.2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q074",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a stoichiometric oxidation test are 740, 7040. How many valence electrons does it possess?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 7040 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q075",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a stereochemical inversion check, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Using Slater's rules, calculate the effective nuclear charge (Z_eff) experienced by a 2p valence electron in a neutral Carbon (Z=6) atom.",
+        "hi": "स्लेटर के नियमों का उपयोग करते हुए उदासीन Carbon (Z=6) परमाणु के 2p संयोजी इलेक्ट्रॉन द्वारा अनुभव किया जाने वाला प्रभावी नाभिकीय आवेश (Z_eff) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.6",
+          "hi": "2.6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "3.9",
+          "hi": "3.9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Arrange the Group elements F, Cl, Br, I in decreasing order of the magnitude of their negative electron gain enthalpy (|Δ_eg H|).",
+        "hi": "समूह के तत्वों F, Cl, Br, I को उनकी ऋणात्मक इलेक्ट्रॉन लब्धि एन्थैल्पी के परिमाण (|Δ_eg H|) के घटते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "I > Br > Cl > F",
+          "hi": "I > Br > Cl > F"
+        },
+        {
+          "en": "F > Cl > Br > I",
+          "hi": "F > Cl > Br > I"
+        },
+        {
+          "en": "Cl > F > Br > I",
+          "hi": "Cl > F > Br > I"
+        },
+        {
+          "en": "Cl > Br > F > I",
+          "hi": "Cl > Br > F > I"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q078",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion for a JEE Advanced organic drill has a 3d^8 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^8 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "80 BM²",
+          "hi": "80 BM²"
+        },
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q079",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a benchtop acid-base extraction, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q080",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 102 in a standard NCERT reaction scheme?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में परमाणु क्रमांक Z = 102 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unnilbium (Unb)",
+          "hi": "Unnilbium (Unb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q081",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 21 is analyzed during a kinetic rate-law verification. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान परमाणु क्रमांक Z = 21 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 3, Period 3",
+          "hi": "Group 3, Period 3"
+        },
+        {
+          "en": "Group 2, Period 4",
+          "hi": "Group 2, Period 4"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q082",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms inside a thermostated reaction bath have an electronegativity difference Δχ = 0.5. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.5 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18.9%",
+          "hi": "18.9%"
+        },
+        {
+          "en": "1.0%",
+          "hi": "1.0%"
+        },
+        {
+          "en": "8.0%",
+          "hi": "8.0%"
+        },
+        {
+          "en": "8.9%",
+          "hi": "8.9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q083",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a crystalline solid purification are 740, 6640. How many valence electrons does it possess?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6640 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a gas-phase ionization study, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q085",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in an electrophilic substitution trial has a 3d^7 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^7 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "63 BM²",
+          "hi": "63 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q086",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule under mild Lewis-acid catalysis, how many total elements can hypothetically fit in Period 12?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q087",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 110 in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में परमाणु क्रमांक Z = 110 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbinilium (Ubn)",
+          "hi": "Unbinilium (Ubn)"
+        },
+        {
+          "en": "Unquadnilium (Uqn)",
+          "hi": "Unquadnilium (Uqn)"
+        },
+        {
+          "en": "Binilnilium (Bnn)",
+          "hi": "Binilnilium (Bnn)"
+        },
+        {
+          "en": "Ununnilium (Uun)",
+          "hi": "Ununnilium (Uun)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q088",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 29 is analyzed across a two-phase organic-aqueous mixture. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में परमाणु क्रमांक Z = 29 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 11, Period 3",
+          "hi": "Group 11, Period 3"
+        },
+        {
+          "en": "Group 10, Period 4",
+          "hi": "Group 10, Period 4"
+        },
+        {
+          "en": "Group 13, Period 4",
+          "hi": "Group 13, Period 4"
+        },
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q089",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during an aldol condensation check have an electronegativity difference Δχ = 1.3. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.3 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36.7%",
+          "hi": "36.7%"
+        },
+        {
+          "en": "18.7%",
+          "hi": "18.7%"
+        },
+        {
+          "en": "26.7%",
+          "hi": "26.7%"
+        },
+        {
+          "en": "20.8%",
+          "hi": "20.8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q090",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a Grignard reagent preparation are 740, 6240. How many valence electrons does it possess?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6240 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q091",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under controlled catalytic hydrogenation, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q092",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion for a competitive chemistry evaluation has a 3d^6 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^6 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 BM²",
+          "hi": "48 BM²"
+        },
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q093",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in an analytical purity determination, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q094",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 118 within a moisture-free drying tube?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर परमाणु क्रमांक Z = 118 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Ununoctium (Uuo)",
+          "hi": "Ununoctium (Uuo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q095",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 19 is analyzed in a standard carbonyl derivatization. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में परमाणु क्रमांक Z = 19 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 1, Period 3",
+          "hi": "Group 1, Period 3"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 1, Period 5",
+          "hi": "Group 1, Period 5"
+        },
+        {
+          "en": "Group 1, Period 4",
+          "hi": "Group 1, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q096",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during a phenolic acidity comparison have an electronegativity difference Δχ = 0.6. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.6 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.9%",
+          "hi": "10.9%"
+        },
+        {
+          "en": "20.9%",
+          "hi": "20.9%"
+        },
+        {
+          "en": "2.9%",
+          "hi": "2.9%"
+        },
+        {
+          "en": "9.6%",
+          "hi": "9.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q097",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a peroxide-free hydrocarbon sample are 740, 7040. How many valence electrons does it possess?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 7040 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q098",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under mild alkaline hydrolysis, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q099",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in an organic synthesis lab has a 3d^5 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^5 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "39 BM²",
+          "hi": "39 BM²"
+        },
+        {
+          "en": "32 BM²",
+          "hi": "32 BM²"
+        },
+        {
+          "en": "25 BM²",
+          "hi": "25 BM²"
+        },
+        {
+          "en": "35 BM²",
+          "hi": "35 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q100",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a qualitative reagent assay, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q101",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in an anhydrous reaction flask, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q102",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 27 is analyzed within an inert argon atmosphere. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर परमाणु क्रमांक Z = 27 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 9, Period 3",
+          "hi": "Group 9, Period 3"
+        },
+        {
+          "en": "Group 8, Period 4",
+          "hi": "Group 8, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        },
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q103",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during a preparative chromatography run have an electronegativity difference Δχ = 1.4. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.4 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39.3%",
+          "hi": "39.3%"
+        },
+        {
+          "en": "29.3%",
+          "hi": "29.3%"
+        },
+        {
+          "en": "21.3%",
+          "hi": "21.3%"
+        },
+        {
+          "en": "22.4%",
+          "hi": "22.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q104",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a standard volumetric titration are 860, 6760. How many valence electrons does it possess?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6760 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) at 298 K and 1 bar pressure, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "298 K और 1 बार दाब पर पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q106",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a spectroscopic structure check, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q107",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in an aqueous buffered solution, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक जलीय बफर विलयन में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q108",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 116 over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर परमाणु क्रमांक Z = 116 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Ununhexium (Uuh)",
+          "hi": "Ununhexium (Uuh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q109",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 35 is analyzed in a sealed borosilicate ampoule. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में परमाणु क्रमांक Z = 35 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 17, Period 3",
+          "hi": "Group 17, Period 3"
+        },
+        {
+          "en": "Group 16, Period 4",
+          "hi": "Group 16, Period 4"
+        },
+        {
+          "en": "Group 18, Period 4",
+          "hi": "Group 18, Period 4"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q110",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during a mechanism elucidation study have an electronegativity difference Δχ = 0.7. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.7 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.9%",
+          "hi": "22.9%"
+        },
+        {
+          "en": "4.9%",
+          "hi": "4.9%"
+        },
+        {
+          "en": "12.9%",
+          "hi": "12.9%"
+        },
+        {
+          "en": "11.2%",
+          "hi": "11.2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q111",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a dilute alcoholic medium are 860, 6360. How many valence electrons does it possess?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6360 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q112",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under low-temperature ice-bath cooling, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q113",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a quantitative elemental analysis has a 3d^3 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^3 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "9 BM²",
+          "hi": "9 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q114",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule for an inorganic periodicity benchmark, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q115",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 106 in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में परमाणु क्रमांक Z = 106 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        },
+        {
+          "en": "Unnilhexium (Unh)",
+          "hi": "Unnilhexium (Unh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q116",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 25 is analyzed within a dry ether suspension. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर परमाणु क्रमांक Z = 25 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 7, Period 3",
+          "hi": "Group 7, Period 3"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        },
+        {
+          "en": "Group 6, Period 4",
+          "hi": "Group 6, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q117",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a stoichiometric oxidation test have an electronegativity difference Δχ = 1.5. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.5 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41.9%",
+          "hi": "41.9%"
+        },
+        {
+          "en": "31.9%",
+          "hi": "31.9%"
+        },
+        {
+          "en": "23.9%",
+          "hi": "23.9%"
+        },
+        {
+          "en": "24.0%",
+          "hi": "24.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q118",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a stereochemical inversion check are 860, 7160. How many valence electrons does it possess?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 7160 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) for a JEE Advanced organic drill, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q120",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a benchtop acid-base extraction has a 3d^2 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^2 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        },
+        {
+          "en": "4 BM²",
+          "hi": "4 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q121",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule under photochemical UV irradiation, how many total elements can hypothetically fit in Period 12?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q122",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 114 during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान परमाणु क्रमांक Z = 114 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Ununquadium (Uuq)",
+          "hi": "Ununquadium (Uuq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q123",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a crystalline solid purification have an electronegativity difference Δχ = 0.8. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.8 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.0%",
+          "hi": "15.0%"
+        },
+        {
+          "en": "25.0%",
+          "hi": "25.0%"
+        },
+        {
+          "en": "7.0%",
+          "hi": "7.0%"
+        },
+        {
+          "en": "12.8%",
+          "hi": "12.8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q124",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a gas-phase ionization study are 860, 6760. How many valence electrons does it possess?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6760 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q125",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in an electrophilic substitution trial, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q126",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a nucleophilic displacement run, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q127",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a calibrated polarimeter tube, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q128",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 104 across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में परमाणु क्रमांक Z = 104 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unnilquadium (Unq)",
+          "hi": "Unnilquadium (Unq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q129",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a Grignard reagent preparation have an electronegativity difference Δχ = 1.6. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.6 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44.6%",
+          "hi": "44.6%"
+        },
+        {
+          "en": "34.6%",
+          "hi": "34.6%"
+        },
+        {
+          "en": "26.6%",
+          "hi": "26.6%"
+        },
+        {
+          "en": "25.6%",
+          "hi": "25.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q130",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under controlled catalytic hydrogenation are 860, 6360. How many valence electrons does it possess?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6360 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q131",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) for a competitive chemistry evaluation, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q132",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in an analytical purity determination has a 3d^9 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^9 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "99 BM²",
+          "hi": "99 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        },
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q133",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a halogenation selectivity test, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q134",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 112 in a standard carbonyl derivatization?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में परमाणु क्रमांक Z = 112 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        },
+        {
+          "en": "Ununbium (Uub)",
+          "hi": "Ununbium (Uub)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q135",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a peroxide-free hydrocarbon sample have an electronegativity difference Δχ = 0.9. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.9 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27.2%",
+          "hi": "27.2%"
+        },
+        {
+          "en": "9.2%",
+          "hi": "9.2%"
+        },
+        {
+          "en": "17.2%",
+          "hi": "17.2%"
+        },
+        {
+          "en": "14.4%",
+          "hi": "14.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q136",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under mild alkaline hydrolysis are 860, 7160. How many valence electrons does it possess?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 7160 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q137",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in an organic synthesis lab, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q138",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a qualitative reagent assay has a 3d^8 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^8 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "80 BM²",
+          "hi": "80 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in an anhydrous reaction flask, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q140",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules under controlled reflux conditions, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q141",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 102 within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर परमाणु क्रमांक Z = 102 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Unnilbium (Unb)",
+          "hi": "Unnilbium (Unb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q142",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element at 298 K and 1 bar pressure are 500, 6400. How many valence electrons does it possess?",
+        "hi": "298 K और 1 बार दाब पर एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6400 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q143",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a polar aprotic solvent medium, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in an aqueous buffered solution, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक जलीय बफर विलयन में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q145",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules over a freshly activated catalyst, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q146",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 110 in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में परमाणु क्रमांक Z = 110 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbinilium (Ubn)",
+          "hi": "Unbinilium (Ubn)"
+        },
+        {
+          "en": "Unquadnilium (Uqn)",
+          "hi": "Unquadnilium (Uqn)"
+        },
+        {
+          "en": "Ununnilium (Uun)",
+          "hi": "Ununnilium (Uun)"
+        },
+        {
+          "en": "Binilnilium (Bnn)",
+          "hi": "Binilnilium (Bnn)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q147",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a dilute alcoholic medium have an electronegativity difference Δχ = 1.0. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.0 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29.5%",
+          "hi": "29.5%"
+        },
+        {
+          "en": "11.5%",
+          "hi": "11.5%"
+        },
+        {
+          "en": "16.0%",
+          "hi": "16.0%"
+        },
+        {
+          "en": "19.5%",
+          "hi": "19.5%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q148",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under low-temperature ice-bath cooling are 500, 6000. How many valence electrons does it possess?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6000 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q149",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a quantitative elemental analysis, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q150",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion for an inorganic periodicity benchmark has a 3d^6 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^6 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "48 BM²",
+          "hi": "48 BM²"
+        },
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Which set consists EXCLUSIVELY of amphoteric oxides?",
+        "hi": "निम्नलिखित में से किस समुच्चय में केवल उभयधर्मी (amphoteric) ऑक्साइड हैं?"
+      },
+      "options": [
+        {
+          "en": "Na₂O, MgO, Al₂O₃, SiO₂",
+          "hi": "Na₂O, MgO, Al₂O₃, SiO₂"
+        },
+        {
+          "en": "CO, NO, N₂O, Al₂O₃",
+          "hi": "CO, NO, N₂O, Al₂O₃"
+        },
+        {
+          "en": "SO₂, Cl₂O₇, ZnO, P₄O₁₀",
+          "hi": "SO₂, Cl₂O₇, ZnO, P₄O₁₀"
+        },
+        {
+          "en": "BeO, Al₂O₃, ZnO, SnO₂",
+          "hi": "BeO, Al₂O₃, ZnO, SnO₂"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "An element in the 3rd period has successive ionization enthalpies: IE₁ = 577, IE₂ = 1817, IE₃ = 2745, IE₄ = 11577 kJ/mol. Identify the element.",
+        "hi": "तीसरे आवर्त के एक तत्व की क्रमिक आयनन एन्थैल्पी IE₁ = 577, IE₂ = 1817, IE₃ = 2745, IE₄ = 11577 kJ/mol हैं। तत्व की पहचान कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Si (Group 14)",
+          "hi": "Si (Group 14)"
+        },
+        {
+          "en": "Mg (Group 2)",
+          "hi": "Mg (Group 2)"
+        },
+        {
+          "en": "Al (Group 13)",
+          "hi": "Al (Group 13)"
+        },
+        {
+          "en": "Na (Group 1)",
+          "hi": "Na (Group 1)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Which set consists EXCLUSIVELY of neutral oxides (neither acidic nor basic)?",
+        "hi": "निम्नलिखित में से किस समुच्चय में केवल उदासीन ऑक्साइड हैं?"
+      },
+      "options": [
+        {
+          "en": "Al₂O₃, ZnO, BeO",
+          "hi": "Al₂O₃, ZnO, BeO"
+        },
+        {
+          "en": "CO₂, NO₂, N₂O₅",
+          "hi": "CO₂, NO₂, N₂O₅"
+        },
+        {
+          "en": "Na₂O, CaO, BaO",
+          "hi": "Na₂O, CaO, BaO"
+        },
+        {
+          "en": "CO, NO, N₂O",
+          "hi": "CO, NO, N₂O"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q154",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a functional group transformation, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q155",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a fractional distillation column, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q156",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 118 within a dry ether suspension?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर परमाणु क्रमांक Z = 118 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Ununoctium (Uuo)",
+          "hi": "Ununoctium (Uuo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q157",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 19 is analyzed in a stoichiometric oxidation test. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में परमाणु क्रमांक Z = 19 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 1, Period 3",
+          "hi": "Group 1, Period 3"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 1, Period 4",
+          "hi": "Group 1, Period 4"
+        },
+        {
+          "en": "Group 1, Period 5",
+          "hi": "Group 1, Period 5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q158",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element for a JEE Advanced organic drill are 500, 6800. How many valence electrons does it possess?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6800 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q159",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a benchtop acid-base extraction, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q160",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a standard NCERT reaction scheme, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q161",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules during a kinetic rate-law verification, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q162",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 108 inside a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में परमाणु क्रमांक Z = 108 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Unniloctium (Uno)",
+          "hi": "Unniloctium (Uno)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q163",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 27 is analyzed in a crystalline solid purification. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में परमाणु क्रमांक Z = 27 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 9, Period 3",
+          "hi": "Group 9, Period 3"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        },
+        {
+          "en": "Group 8, Period 4",
+          "hi": "Group 8, Period 4"
+        },
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q164",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in an electrophilic substitution trial are 500, 6400. How many valence electrons does it possess?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6400 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q165",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under mild Lewis-acid catalysis, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q166",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a nucleophilic displacement run has a 3d^4 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^4 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        },
+        {
+          "en": "16 BM²",
+          "hi": "16 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a calibrated polarimeter tube, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q168",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules across a two-phase organic-aqueous mixture, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q169",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 116 during an aldol condensation check?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान परमाणु क्रमांक Z = 116 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Ununhexium (Uuh)",
+          "hi": "Ununhexium (Uuh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q170",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 35 is analyzed in a Grignard reagent preparation. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में परमाणु क्रमांक Z = 35 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 17, Period 3",
+          "hi": "Group 17, Period 3"
+        },
+        {
+          "en": "Group 16, Period 4",
+          "hi": "Group 16, Period 4"
+        },
+        {
+          "en": "Group 18, Period 4",
+          "hi": "Group 18, Period 4"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q171",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element for a competitive chemistry evaluation are 500, 6000. How many valence electrons does it possess?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6000 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in an analytical purity determination, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q173",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a halogenation selectivity test has a 3d^3 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^3 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "9 BM²",
+          "hi": "9 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule within a moisture-free drying tube, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q175",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a standard carbonyl derivatization, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q176",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 106 during a phenolic acidity comparison?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान परमाणु क्रमांक Z = 106 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unnilhexium (Unh)",
+          "hi": "Unnilhexium (Unh)"
+        },
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q177",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 25 is analyzed in a peroxide-free hydrocarbon sample. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में परमाणु क्रमांक Z = 25 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 7, Period 3",
+          "hi": "Group 7, Period 3"
+        },
+        {
+          "en": "Group 6, Period 4",
+          "hi": "Group 6, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q178",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms under mild alkaline hydrolysis have an electronegativity difference Δχ = 1.2. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.2 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34.2%",
+          "hi": "34.2%"
+        },
+        {
+          "en": "24.2%",
+          "hi": "24.2%"
+        },
+        {
+          "en": "16.2%",
+          "hi": "16.2%"
+        },
+        {
+          "en": "19.2%",
+          "hi": "19.2%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q179",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in an organic synthesis lab are 620, 6920. How many valence electrons does it possess?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6920 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a qualitative reagent assay, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q181",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in an anhydrous reaction flask has a 3d^2 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^2 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        },
+        {
+          "en": "4 BM²",
+          "hi": "4 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q182",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule under controlled reflux conditions, how many total elements can hypothetically fit in Period 9?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q183",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules within an inert argon atmosphere, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q184",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 114 during a preparative chromatography run?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान परमाणु क्रमांक Z = 114 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Ununquadium (Uuq)",
+          "hi": "Ununquadium (Uuq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q185",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms at 298 K and 1 bar pressure have an electronegativity difference Δχ = 0.5. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "298 K और 1 बार दाब पर दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.5 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.9%",
+          "hi": "8.9%"
+        },
+        {
+          "en": "18.9%",
+          "hi": "18.9%"
+        },
+        {
+          "en": "1.0%",
+          "hi": "1.0%"
+        },
+        {
+          "en": "8.0%",
+          "hi": "8.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q186",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a polar aprotic solvent medium are 620, 6520. How many valence electrons does it possess?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6520 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q187",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a spectroscopic structure check, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q188",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in an aqueous buffered solution has a 3d^1 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक जलीय बफर विलयन में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^1 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        },
+        {
+          "en": "11 BM²",
+          "hi": "11 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule over a freshly activated catalyst, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q190",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a sealed borosilicate ampoule, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q191",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 104 during a mechanism elucidation study?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान परमाणु क्रमांक Z = 104 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        },
+        {
+          "en": "Unnilquadium (Unq)",
+          "hi": "Unnilquadium (Unq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q192",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 23 is analyzed in a dilute alcoholic medium. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में परमाणु क्रमांक Z = 23 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 5, Period 3",
+          "hi": "Group 5, Period 3"
+        },
+        {
+          "en": "Group 4, Period 4",
+          "hi": "Group 4, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q193",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms under low-temperature ice-bath cooling have an electronegativity difference Δχ = 1.3. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.3 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36.7%",
+          "hi": "36.7%"
+        },
+        {
+          "en": "26.7%",
+          "hi": "26.7%"
+        },
+        {
+          "en": "18.7%",
+          "hi": "18.7%"
+        },
+        {
+          "en": "20.8%",
+          "hi": "20.8%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q194",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a quantitative elemental analysis are 620, 6120. How many valence electrons does it possess?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6120 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q195",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) for an inorganic periodicity benchmark, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q196",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a functional group transformation has a 3d^9 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^9 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "99 BM²",
+          "hi": "99 BM²"
+        },
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q197",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a fractional distillation column, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q198",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 112 in a stoichiometric oxidation test?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में परमाणु क्रमांक Z = 112 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Ununbium (Uub)",
+          "hi": "Ununbium (Uub)"
+        },
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q199",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms for a JEE Advanced organic drill have an electronegativity difference Δχ = 0.6. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.6 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.9%",
+          "hi": "10.9%"
+        },
+        {
+          "en": "20.9%",
+          "hi": "20.9%"
+        },
+        {
+          "en": "2.9%",
+          "hi": "2.9%"
+        },
+        {
+          "en": "9.6%",
+          "hi": "9.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q200",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a benchtop acid-base extraction are 620, 6920. How many valence electrons does it possess?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6920 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q201",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under photochemical UV irradiation, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q202",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a kinetic rate-law verification, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q203",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 102 in a crystalline solid purification?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में परमाणु क्रमांक Z = 102 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Unnilbium (Unb)",
+          "hi": "Unnilbium (Unb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q204",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 21 is analyzed during a gas-phase ionization study. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान परमाणु क्रमांक Z = 21 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 3, Period 3",
+          "hi": "Group 3, Period 3"
+        },
+        {
+          "en": "Group 2, Period 4",
+          "hi": "Group 2, Period 4"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q205",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in an electrophilic substitution trial have an electronegativity difference Δχ = 1.4. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.4 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39.3%",
+          "hi": "39.3%"
+        },
+        {
+          "en": "29.3%",
+          "hi": "29.3%"
+        },
+        {
+          "en": "21.3%",
+          "hi": "21.3%"
+        },
+        {
+          "en": "22.4%",
+          "hi": "22.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q206",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under mild Lewis-acid catalysis are 620, 6520. How many valence electrons does it possess?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6520 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q207",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a nucleophilic displacement run, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q208",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a calibrated polarimeter tube has a 3d^7 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^7 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "63 BM²",
+          "hi": "63 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q209",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule across a two-phase organic-aqueous mixture, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q210",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 110 in a Grignard reagent preparation?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में परमाणु क्रमांक Z = 110 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbinilium (Ubn)",
+          "hi": "Unbinilium (Ubn)"
+        },
+        {
+          "en": "Ununnilium (Uun)",
+          "hi": "Ununnilium (Uun)"
+        },
+        {
+          "en": "Unquadnilium (Uqn)",
+          "hi": "Unquadnilium (Uqn)"
+        },
+        {
+          "en": "Binilnilium (Bnn)",
+          "hi": "Binilnilium (Bnn)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q211",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms for a competitive chemistry evaluation have an electronegativity difference Δχ = 0.7. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.7 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.9%",
+          "hi": "22.9%"
+        },
+        {
+          "en": "4.9%",
+          "hi": "4.9%"
+        },
+        {
+          "en": "11.2%",
+          "hi": "11.2%"
+        },
+        {
+          "en": "12.9%",
+          "hi": "12.9%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q212",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in an analytical purity determination are 620, 6120. How many valence electrons does it possess?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 620, 6120 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a halogenation selectivity test, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q214",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a standard carbonyl derivatization, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q215",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 118 in a peroxide-free hydrocarbon sample?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में परमाणु क्रमांक Z = 118 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        },
+        {
+          "en": "Ununoctium (Uuo)",
+          "hi": "Ununoctium (Uuo)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q216",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 19 is analyzed under mild alkaline hydrolysis. Identify its group and period in the modern long-form periodic table.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत परमाणु क्रमांक Z = 19 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 1, Period 4",
+          "hi": "Group 1, Period 4"
+        },
+        {
+          "en": "Group 1, Period 3",
+          "hi": "Group 1, Period 3"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 1, Period 5",
+          "hi": "Group 1, Period 5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q217",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in an organic synthesis lab have an electronegativity difference Δχ = 1.5. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.5 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31.9%",
+          "hi": "31.9%"
+        },
+        {
+          "en": "41.9%",
+          "hi": "41.9%"
+        },
+        {
+          "en": "23.9%",
+          "hi": "23.9%"
+        },
+        {
+          "en": "24.0%",
+          "hi": "24.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q218",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a qualitative reagent assay are 740, 7040. How many valence electrons does it possess?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 7040 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in an anhydrous reaction flask, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule within an inert argon atmosphere, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q221",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 108 in a standard volumetric titration?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में परमाणु क्रमांक Z = 108 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unniloctium (Uno)",
+          "hi": "Unniloctium (Uno)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q222",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 27 is analyzed at 298 K and 1 bar pressure. Identify its group and period in the modern long-form periodic table.",
+        "hi": "298 K और 1 बार दाब पर परमाणु क्रमांक Z = 27 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 9, Period 3",
+          "hi": "Group 9, Period 3"
+        },
+        {
+          "en": "Group 8, Period 4",
+          "hi": "Group 8, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        },
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q223",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a spectroscopic structure check are 740, 6640. How many valence electrons does it possess?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6640 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q224",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in an aqueous buffered solution, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक जलीय बफर विलयन में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q225",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion over a freshly activated catalyst has a 3d^4 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^4 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        },
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "16 BM²",
+          "hi": "16 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Given for NaCl(s): ΔH_sub(Na) = +108, IE₁(Na) = +496, ½BDE(Cl₂) = +121, Δ_eg H(Cl) = -349, and lattice enthalpy U = -788 (all in kJ/mol). Calculate ΔH_f° of NaCl(s).",
+        "hi": "ओलंपियाड स्तर: NaCl(s) के लिए ΔH_sub(Na) = +108, IE₁(Na) = +496, ½BDE(Cl₂) = +121, Δ_eg H(Cl) = -349 तथा जालक एन्थैल्पी U = -788 kJ/mol है। NaCl(s) की ΔH_f° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-462",
+          "hi": "-462"
+        },
+        {
+          "en": "-312",
+          "hi": "-312"
+        },
+        {
+          "en": "-362",
+          "hi": "-362"
+        },
+        {
+          "en": "-412 kJ/mol",
+          "hi": "-412 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Using the Allred-Rochow relation χ_AR = 0.359(Z_eff / r²) + 0.744 (with r in Å), calculate the electronegativity of an atom having Z_eff = 4.0 and covalent radius r = 1.0 Å.",
+        "hi": "ओलंपियाड स्तर: ऑलरेड-रोचो संबंध χ_AR = 0.359(Z_eff / r²) + 0.744 (r, Å में) का उपयोग कर Z_eff = 4.0 और सहसंयोजक त्रिज्या r = 1.0 Å वाले परमाणु की विद्युतऋणात्मकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.68",
+          "hi": "1.68"
+        },
+        {
+          "en": "4.36",
+          "hi": "4.36"
+        },
+        {
+          "en": "2.18",
+          "hi": "2.18"
+        },
+        {
+          "en": "2.68",
+          "hi": "2.68"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q228",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a sealed borosilicate ampoule, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q229",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 116 in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में परमाणु क्रमांक Z = 116 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        },
+        {
+          "en": "Ununhexium (Uuh)",
+          "hi": "Ununhexium (Uuh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q230",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 35 is analyzed under low-temperature ice-bath cooling. Identify its group and period in the modern long-form periodic table.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में परमाणु क्रमांक Z = 35 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 17, Period 3",
+          "hi": "Group 17, Period 3"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        },
+        {
+          "en": "Group 16, Period 4",
+          "hi": "Group 16, Period 4"
+        },
+        {
+          "en": "Group 18, Period 4",
+          "hi": "Group 18, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q231",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a quantitative elemental analysis have an electronegativity difference Δχ = 1.6. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.6 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44.6%",
+          "hi": "44.6%"
+        },
+        {
+          "en": "34.6%",
+          "hi": "34.6%"
+        },
+        {
+          "en": "26.6%",
+          "hi": "26.6%"
+        },
+        {
+          "en": "25.6%",
+          "hi": "25.6%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q232",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element for an inorganic periodicity benchmark are 740, 6240. How many valence electrons does it possess?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6240 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q233",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a functional group transformation, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q234",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a fractional distillation column has a 3d^3 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^3 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "9 BM²",
+          "hi": "9 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule within a dry ether suspension, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q236",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a stoichiometric oxidation test, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q237",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 106 during a stereochemical inversion check?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान परमाणु क्रमांक Z = 106 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        },
+        {
+          "en": "Unnilhexium (Unh)",
+          "hi": "Unnilhexium (Unh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q238",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 25 is analyzed for a JEE Advanced organic drill. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए परमाणु क्रमांक Z = 25 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 7, Period 3",
+          "hi": "Group 7, Period 3"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        },
+        {
+          "en": "Group 6, Period 4",
+          "hi": "Group 6, Period 4"
+        },
+        {
+          "en": "Group 9, Period 4",
+          "hi": "Group 9, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q239",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in a benchtop acid-base extraction have an electronegativity difference Δχ = 0.9. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.9 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27.2%",
+          "hi": "27.2%"
+        },
+        {
+          "en": "17.2%",
+          "hi": "17.2%"
+        },
+        {
+          "en": "9.2%",
+          "hi": "9.2%"
+        },
+        {
+          "en": "14.4%",
+          "hi": "14.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q240",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under photochemical UV irradiation are 740, 7040. How many valence electrons does it possess?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 7040 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q241",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a standard NCERT reaction scheme, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q242",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a kinetic rate-law verification has a 3d^2 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^2 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        },
+        {
+          "en": "4 BM²",
+          "hi": "4 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q243",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule inside a thermostated reaction bath, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q244",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a crystalline solid purification, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q245",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 114 during a gas-phase ionization study?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान परमाणु क्रमांक Z = 114 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        },
+        {
+          "en": "Ununquadium (Uuq)",
+          "hi": "Ununquadium (Uuq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q246",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 33 is analyzed in an electrophilic substitution trial. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में परमाणु क्रमांक Z = 33 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 15, Period 3",
+          "hi": "Group 15, Period 3"
+        },
+        {
+          "en": "Group 14, Period 4",
+          "hi": "Group 14, Period 4"
+        },
+        {
+          "en": "Group 15, Period 4",
+          "hi": "Group 15, Period 4"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q247",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a calibrated polarimeter tube, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q248",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion across a two-phase organic-aqueous mixture has a 3d^1 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^1 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 BM²",
+          "hi": "7 BM²"
+        },
+        {
+          "en": "3 BM²",
+          "hi": "3 BM²"
+        },
+        {
+          "en": "1 BM²",
+          "hi": "1 BM²"
+        },
+        {
+          "en": "11 BM²",
+          "hi": "11 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q249",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 104 under controlled catalytic hydrogenation?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में परमाणु क्रमांक Z = 104 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        },
+        {
+          "en": "Unnilquadium (Unq)",
+          "hi": "Unnilquadium (Unq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q250",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 23 is analyzed for a competitive chemistry evaluation. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए परमाणु क्रमांक Z = 23 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 5, Period 3",
+          "hi": "Group 5, Period 3"
+        },
+        {
+          "en": "Group 4, Period 4",
+          "hi": "Group 4, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q251",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in an analytical purity determination have an electronegativity difference Δχ = 1.0. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.0 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29.5%",
+          "hi": "29.5%"
+        },
+        {
+          "en": "11.5%",
+          "hi": "11.5%"
+        },
+        {
+          "en": "19.5%",
+          "hi": "19.5%"
+        },
+        {
+          "en": "16.0%",
+          "hi": "16.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q252",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a halogenation selectivity test are 740, 6240. How many valence electrons does it possess?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 740, 6240 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) within a moisture-free drying tube, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a phenolic acidity comparison, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q255",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules in a peroxide-free hydrocarbon sample, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 8.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 8 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.20",
+          "hi": "5.20"
+        },
+        {
+          "en": "4.55",
+          "hi": "4.55"
+        },
+        {
+          "en": "3.85",
+          "hi": "3.85"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q256",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 112 under mild alkaline hydrolysis?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत परमाणु क्रमांक Z = 112 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Ununbium (Uub)",
+          "hi": "Ununbium (Uub)"
+        },
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q257",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 31 is analyzed in an organic synthesis lab. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में परमाणु क्रमांक Z = 31 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 13, Period 3",
+          "hi": "Group 13, Period 3"
+        },
+        {
+          "en": "Group 12, Period 4",
+          "hi": "Group 12, Period 4"
+        },
+        {
+          "en": "Group 13, Period 4",
+          "hi": "Group 13, Period 4"
+        },
+        {
+          "en": "Group 15, Period 4",
+          "hi": "Group 15, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q258",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in an anhydrous reaction flask are 860, 7160. How many valence electrons does it possess?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 7160 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) under controlled reflux conditions, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q260",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion within an inert argon atmosphere has a 3d^8 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^8 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 BM²",
+          "hi": "8 BM²"
+        },
+        {
+          "en": "80 BM²",
+          "hi": "80 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "5 BM²",
+          "hi": "5 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q261",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 102 at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर परमाणु क्रमांक Z = 102 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbibiium (Ubb)",
+          "hi": "Unbibiium (Ubb)"
+        },
+        {
+          "en": "Unquadbiium (Uqb)",
+          "hi": "Unquadbiium (Uqb)"
+        },
+        {
+          "en": "Binilbiium (Bnb)",
+          "hi": "Binilbiium (Bnb)"
+        },
+        {
+          "en": "Unnilbium (Unb)",
+          "hi": "Unnilbium (Unb)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q262",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in an aqueous buffered solution are 860, 6760. How many valence electrons does it possess?",
+        "hi": "एक जलीय बफर विलयन में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6760 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q263",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) over a freshly activated catalyst, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q264",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion in a sealed borosilicate ampoule has a 3d^7 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^7 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "63 BM²",
+          "hi": "63 BM²"
+        },
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule during a mechanism elucidation study, how many total elements can hypothetically fit in Period 8?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान माडेलुंग (n + l) नियम के अनुसार आवर्त 8 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q266",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 110 under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में परमाणु क्रमांक Z = 110 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbinilium (Ubn)",
+          "hi": "Unbinilium (Ubn)"
+        },
+        {
+          "en": "Unquadnilium (Uqn)",
+          "hi": "Unquadnilium (Uqn)"
+        },
+        {
+          "en": "Binilnilium (Bnn)",
+          "hi": "Binilnilium (Bnn)"
+        },
+        {
+          "en": "Ununnilium (Uun)",
+          "hi": "Ununnilium (Uun)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q267",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 29 is analyzed in a quantitative elemental analysis. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में परमाणु क्रमांक Z = 29 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 11, Period 3",
+          "hi": "Group 11, Period 3"
+        },
+        {
+          "en": "Group 10, Period 4",
+          "hi": "Group 10, Period 4"
+        },
+        {
+          "en": "Group 13, Period 4",
+          "hi": "Group 13, Period 4"
+        },
+        {
+          "en": "Group 11, Period 4",
+          "hi": "Group 11, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q268",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms for an inorganic periodicity benchmark have an electronegativity difference Δχ = 1.9. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.9 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53.0%",
+          "hi": "53.0%"
+        },
+        {
+          "en": "35.0%",
+          "hi": "35.0%"
+        },
+        {
+          "en": "30.4%",
+          "hi": "30.4%"
+        },
+        {
+          "en": "43.0%",
+          "hi": "43.0%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q269",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element during a functional group transformation are 860, 6360. How many valence electrons does it possess?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6360 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a fractional distillation column, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q271",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion within a dry ether suspension has a 3d^6 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^6 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 BM²",
+          "hi": "24 BM²"
+        },
+        {
+          "en": "48 BM²",
+          "hi": "48 BM²"
+        },
+        {
+          "en": "28 BM²",
+          "hi": "28 BM²"
+        },
+        {
+          "en": "21 BM²",
+          "hi": "21 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a stoichiometric oxidation test, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q273",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 118 for a JEE Advanced organic drill?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए परमाणु क्रमांक Z = 118 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Ununoctium (Uuo)",
+          "hi": "Ununoctium (Uuo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q274",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 19 is analyzed in a benchtop acid-base extraction. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में परमाणु क्रमांक Z = 19 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 1, Period 3",
+          "hi": "Group 1, Period 3"
+        },
+        {
+          "en": "Group 3, Period 4",
+          "hi": "Group 3, Period 4"
+        },
+        {
+          "en": "Group 1, Period 4",
+          "hi": "Group 1, Period 4"
+        },
+        {
+          "en": "Group 1, Period 5",
+          "hi": "Group 1, Period 5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) during a kinetic rate-law verification, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q276",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a crystalline solid purification, how many total elements can hypothetically fit in Period 9?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में माडेलुंग (n + l) नियम के अनुसार आवर्त 9 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q277",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules during a gas-phase ionization study, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q278",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 108 in an electrophilic substitution trial?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में परमाणु क्रमांक Z = 108 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbioctium (Ubo)",
+          "hi": "Unbioctium (Ubo)"
+        },
+        {
+          "en": "Unquadoctium (Uqo)",
+          "hi": "Unquadoctium (Uqo)"
+        },
+        {
+          "en": "Biniloctium (Bno)",
+          "hi": "Biniloctium (Bno)"
+        },
+        {
+          "en": "Unniloctium (Uno)",
+          "hi": "Unniloctium (Uno)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q279",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element in a calibrated polarimeter tube are 860, 6760. How many valence electrons does it possess?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6760 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q280",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) across a two-phase organic-aqueous mixture, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        },
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q281",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a Grignard reagent preparation, how many total elements can hypothetically fit in Period 12?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में माडेलुंग (n + l) नियम के अनुसार आवर्त 12 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q282",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 116 for a competitive chemistry evaluation?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए परमाणु क्रमांक Z = 116 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        },
+        {
+          "en": "Ununhexium (Uuh)",
+          "hi": "Ununhexium (Uuh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q283",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 35 is analyzed in an analytical purity determination. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में परमाणु क्रमांक Z = 35 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 17, Period 3",
+          "hi": "Group 17, Period 3"
+        },
+        {
+          "en": "Group 16, Period 4",
+          "hi": "Group 16, Period 4"
+        },
+        {
+          "en": "Group 18, Period 4",
+          "hi": "Group 18, Period 4"
+        },
+        {
+          "en": "Group 17, Period 4",
+          "hi": "Group 17, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q284",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element within a moisture-free drying tube are 860, 6360. How many valence electrons does it possess?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 860, 6360 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q285",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a standard carbonyl derivatization, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 9 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 9 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.248",
+          "hi": "1.248"
+        },
+        {
+          "en": "0.312",
+          "hi": "0.312"
+        },
+        {
+          "en": "0.624",
+          "hi": "0.624"
+        },
+        {
+          "en": "0.306",
+          "hi": "0.306"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q286",
+      "difficulty": "Medium",
+      "topic": "Electronic Configuration",
+      "subtopic": "Spin-Only Moment",
+      "question": {
+        "en": "A free gaseous transition-metal ion during a phenolic acidity comparison has a 3d^3 outer configuration. What is its spin-only magnetic moment squared (μ² in BM²)?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान एक मुक्त गैसीय संक्रमण धातु आयन का बाह्य विन्यास 3d^3 है। इसका चक्रण-मात्र चुंबकीय आघूर्ण का वर्ग (μ², BM² में) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "19 BM²",
+          "hi": "19 BM²"
+        },
+        {
+          "en": "15 BM²",
+          "hi": "15 BM²"
+        },
+        {
+          "en": "12 BM²",
+          "hi": "12 BM²"
+        },
+        {
+          "en": "9 BM²",
+          "hi": "9 BM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q287",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a peroxide-free hydrocarbon sample, how many total elements can hypothetically fit in Period 10?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में माडेलुंग (n + l) नियम के अनुसार आवर्त 10 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q288",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 106 in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में परमाणु क्रमांक Z = 106 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbihexium (Ubh)",
+          "hi": "Unbihexium (Ubh)"
+        },
+        {
+          "en": "Unquadhexium (Uqh)",
+          "hi": "Unquadhexium (Uqh)"
+        },
+        {
+          "en": "Unnilhexium (Unh)",
+          "hi": "Unnilhexium (Unh)"
+        },
+        {
+          "en": "Binilhexium (Bnh)",
+          "hi": "Binilhexium (Bnh)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q289",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element under controlled reflux conditions are 500, 6800. How many valence electrons does it possess?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6800 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) within an inert argon atmosphere, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 25 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 25 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.080",
+          "hi": "2.080"
+        },
+        {
+          "en": "0.520",
+          "hi": "0.520"
+        },
+        {
+          "en": "0.510",
+          "hi": "0.510"
+        },
+        {
+          "en": "1.040",
+          "hi": "1.040"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q291",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules at 298 K and 1 bar pressure, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 4.",
+        "hi": "298 K और 1 बार दाब पर स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 4 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.60",
+          "hi": "2.60"
+        },
+        {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        {
+          "en": "1.95",
+          "hi": "1.95"
+        },
+        {
+          "en": "2.00",
+          "hi": "2.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q292",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 114 in a polar aprotic solvent medium?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में परमाणु क्रमांक Z = 114 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Ununquadium (Uuq)",
+          "hi": "Ununquadium (Uuq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q293",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms in an aqueous buffered solution have an electronegativity difference Δχ = 1.4. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक जलीय बफर विलयन में दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 1.4 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39.3%",
+          "hi": "39.3%"
+        },
+        {
+          "en": "29.3%",
+          "hi": "29.3%"
+        },
+        {
+          "en": "21.3%",
+          "hi": "21.3%"
+        },
+        {
+          "en": "22.4%",
+          "hi": "22.4%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q294",
+      "difficulty": "Medium",
+      "topic": "Ionization Enthalpy",
+      "subtopic": "Successive IE Jump",
+      "question": {
+        "en": "Successive ionization enthalpies (kJ/mol) of a representative element over a freshly activated catalyst are 500, 6400. How many valence electrons does it possess?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर एक प्रतिनिधि तत्व की क्रमिक आयनन एन्थैल्पी (kJ/mol) 500, 6400 है। इसमें कितने संयोजी इलेक्ट्रॉन हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Electronegativity",
+      "subtopic": "Pauling Scale",
+      "question": {
+        "en": "In Pauling's scale (kcal/mol) in a sealed borosilicate ampoule, if the resonance energy Δ = E_AB − √(E_AA E_BB) equals 49 kcal/mol, calculate |χ_A − χ_B|.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में पॉलिंग पैमाने (kcal/mol) पर यदि अनुनाद ऊर्जा Δ = 49 kcal/mol है, तो |χ_A − χ_B| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.456",
+          "hi": "1.456"
+        },
+        {
+          "en": "2.912",
+          "hi": "2.912"
+        },
+        {
+          "en": "0.728",
+          "hi": "0.728"
+        },
+        {
+          "en": "0.714",
+          "hi": "0.714"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Periodicity Theory",
+      "subtopic": "Extended Period Capacity",
+      "question": {
+        "en": "Using the Madelung (n + l) filling rule in a dilute alcoholic medium, how many total elements can hypothetically fit in Period 11?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में माडेलुंग (n + l) नियम के अनुसार आवर्त 11 में सैद्धांतिक रूप से कुल कितने तत्व समा सकते हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q297",
+      "difficulty": "Hard",
+      "topic": "Effective Nuclear Charge",
+      "subtopic": "Slater Rules",
+      "question": {
+        "en": "Using Slater's rules under low-temperature ice-bath cooling, calculate the effective nuclear charge Z_eff felt by a valence 2p/2s electron in a neutral atom with atomic number Z = 6.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में स्लेटर के नियमों का उपयोग करके परमाणु क्रमांक Z = 6 वाले उदासीन परमाणु के संयोजी इलेक्ट्रॉन पर प्रभावी नाभिकीय आवेश Z_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.90",
+          "hi": "3.90"
+        },
+        {
+          "en": "2.55",
+          "hi": "2.55"
+        },
+        {
+          "en": "3.25",
+          "hi": "3.25"
+        },
+        {
+          "en": "4.00",
+          "hi": "4.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q298",
+      "difficulty": "Easy",
+      "topic": "IUPAC Nomenclature",
+      "subtopic": "Elements Z > 100",
+      "question": {
+        "en": "What is the official IUPAC systematic temporary name and symbol for the superheavy element with atomic number Z = 104 in a quantitative elemental analysis?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में परमाणु क्रमांक Z = 104 वाले अतिभारी तत्व का IUPAC क्रमबद्ध अस्थायी नाम और प्रतीक क्या है?"
+      },
+      "options": [
+        {
+          "en": "Unbiquadium (Ubq)",
+          "hi": "Unbiquadium (Ubq)"
+        },
+        {
+          "en": "Unquadquadium (Uqq)",
+          "hi": "Unquadquadium (Uqq)"
+        },
+        {
+          "en": "Unnilquadium (Unq)",
+          "hi": "Unnilquadium (Unq)"
+        },
+        {
+          "en": "Binilquadium (Bnq)",
+          "hi": "Binilquadium (Bnq)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q299",
+      "difficulty": "Easy",
+      "topic": "Periodic Classification",
+      "subtopic": "Group and Period",
+      "question": {
+        "en": "An element with atomic number Z = 23 is analyzed for an inorganic periodicity benchmark. Identify its group and period in the modern long-form periodic table.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए परमाणु क्रमांक Z = 23 वाले तत्व का विश्लेषण किया जाता है। आधुनिक आवर्त सारणी में इसका वर्ग और आवर्त ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "Group 5, Period 3",
+          "hi": "Group 5, Period 3"
+        },
+        {
+          "en": "Group 4, Period 4",
+          "hi": "Group 4, Period 4"
+        },
+        {
+          "en": "Group 5, Period 4",
+          "hi": "Group 5, Period 4"
+        },
+        {
+          "en": "Group 7, Period 4",
+          "hi": "Group 7, Period 4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-periodicity_Q300",
+      "difficulty": "Hard",
+      "topic": "Electronegativity",
+      "subtopic": "Hannay-Smyth Ionic %",
+      "question": {
+        "en": "Two bonded atoms during a functional group transformation have an electronegativity difference Δχ = 0.7. Estimate the percentage ionic character using the Hannay–Smyth equation.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान दो आबंधित परमाणुओं के बीच विद्युत-ऋणात्मकता अंतर Δχ = 0.7 है। हैनी–स्मिथ समीकरण से प्रतिशत आयनिक लक्षण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.9%",
+          "hi": "22.9%"
+        },
+        {
+          "en": "12.9%",
+          "hi": "12.9%"
+        },
+        {
+          "en": "4.9%",
+          "hi": "4.9%"
+        },
+        {
+          "en": "11.2%",
+          "hi": "11.2%"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-periodicity_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For isoelectronic species, higher nuclear charge (Z) pulls electrons closer, so ionic radius decreases as Z increases.",
+        "hi": "समइलेक्ट्रॉनिक स्पीशीज़ में परमाणु क्रमांक (Z) बढ़ने पर आयनिक त्रिज्या घटती है।"
+      },
+      "steps": {
+        "en": [
+          "Count Z for each species (all have equal electrons).",
+          "Order from lowest Z (largest radius) to highest Z."
+        ],
+        "hi": [
+          "प्रत्येक का Z देखें।",
+          "निम्न Z से उच्च Z के क्रम में लिखें।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Half-filled 2p³ makes N > O, and filled 2s² makes Be > B.",
+        "hi": "अर्ध-पूरित 2p³ विन्यास के कारण N > O तथा पूर्ण-पूरित 2s² विन्यास के कारण Be > B होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply period trend plus half-filled/full-filled subshell stability.",
+          "Half-filled 2p³ makes N > O, and filled 2s² makes Be > B."
+        ],
+        "hi": [
+          "आवर्त प्रवृत्ति व अर्ध/पूर्ण-पूरित उपकोश स्थायित्व लागू करें।",
+          "Half-filled 2p³ makes N > O, and filled 2s² makes Be > B."
+        ]
+      }
+    },
+    "chemistry-periodicity_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Removing a 2p¹ electron from B leaves a stable 2s² core and requires less energy than disrupting Be's 2s² subshell.",
+        "hi": "B से 2p¹ इलेक्ट्रॉन निकालना Be के पूर्ण पूरित 2s² उपकोश से इलेक्ट्रॉन निकालने की तुलना में आसान है।"
+      },
+      "steps": {
+        "en": [
+          "Removing a 2p¹ electron from B leaves a stable 2s² core and requires less energy than disrupting Be's 2s² subshell."
+        ],
+        "hi": [
+          "B से 2p¹ इलेक्ट्रॉन निकालना Be के पूर्ण पूरित 2s² उपकोश से इलेक्ट्रॉन निकालने की तुलना में आसान है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Fluorine's compact 2p shell suffers strong inter-electronic repulsion, making Cl's 3p addition more exothermic.",
+        "hi": "फ्लोरीन के छोटे 2p कक्षक में तीव्र अंतर-इलेक्ट्रॉनिक प्रतिकर्षण के कारण क्लोरीन की इलेक्ट्रॉन लब्धि एन्थैल्पी सर्वाधिक ऋणात्मक होती है।"
+      },
+      "steps": {
+        "en": [
+          "Fluorine's compact 2p shell suffers strong inter-electronic repulsion, making Cl's 3p addition more exothermic."
+        ],
+        "hi": [
+          "फ्लोरीन के छोटे 2p कक्षक में तीव्र अंतर-इलेक्ट्रॉनिक प्रतिकर्षण के कारण क्लोरीन की इलेक्ट्रॉन लब्धि एन्थैल्पी सर्वाधिक ऋणात्मक होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moving right and down balances size and charge changes, giving Li⁺ and Mg²⁺ comparable polarizing power.",
+        "hi": "आवर्त में दाएँ और वर्ग में नीचे जाने पर आकार व आवेश का प्रभाव संतुलित होकर Li⁺ और Mg²⁺ को समान ध्रुवण क्षमता देता है।"
+      },
+      "steps": {
+        "en": [
+          "Moving right and down balances size and charge changes, giving Li⁺ and Mg²⁺ comparable polarizing power."
+        ],
+        "hi": [
+          "आवर्त में दाएँ और वर्ग में नीचे जाने पर आकार व आवेश का प्रभाव संतुलित होकर Li⁺ और Mg²⁺ को समान ध्रुवण क्षमता देता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All five species have 10 electrons; higher nuclear charge Z pulls the electron cloud closer, so radius decreases as Z increases (Mg: 12 → N: 7).",
+        "hi": "सभी में 10 इलेक्ट्रॉन हैं; नाभिकीय आवेश Z बढ़ने पर इलेक्ट्रॉन अभ्र अधिक खिंचता है, अतः त्रिज्या घटती है।"
+      },
+      "steps": {
+        "en": [
+          "All five species have 10 electrons; higher nuclear charge Z pulls the electron cloud closer, so radius decreases as Z increases (Mg: 12 → N: 7)."
+        ],
+        "hi": [
+          "सभी में 10 इलेक्ट्रॉन हैं; नाभिकीय आवेश Z बढ़ने पर इलेक्ट्रॉन अभ्र अधिक खिंचता है, अतः त्रिज्या घटती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The 14 intervening 4f electrons shield nuclear charge poorly, contracting 5d radii to match 4d radii.",
+        "hi": "14 4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव से नाभिकीय आकर्षण बढ़ता है जिसे लैंथेनॉयड संकुचन कहते हैं।"
+      },
+      "steps": {
+        "en": [
+          "The 14 intervening 4f electrons shield nuclear charge poorly, contracting 5d radii to match 4d radii."
+        ],
+        "hi": [
+          "14 4f इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव से नाभिकीय आकर्षण बढ़ता है जिसे लैंथेनॉयड संकुचन कहते हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q009": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb).",
+        "hi": "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.8) + 3.5(0.8)² = 15.0%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 15.0%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.8) + 3.5(0.8)² = 15.0%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 15.0%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun).",
+        "hi": "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q025": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo).",
+        "hi": "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^5 ion has n = 5 unpaired electron(s), giving μ² = n(n + 2) = 5(7) = 35 BM².",
+        "hi": "3d^5 विन्यास में n = 5 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 35 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^5 ion has n = 5 unpaired electron(s), giving μ² = n(n + 2) = 5(7) = 35 BM²."
+        ],
+        "hi": [
+          "3d^5 विन्यास में n = 5 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 35 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno).",
+        "hi": "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.7) + 3.5(1.7)² = 37.3%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 37.3%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.7) + 3.5(1.7)² = 37.3%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 37.3%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh).",
+        "hi": "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh).",
+        "hi": "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.8) + 3.5(1.8)² = 40.1%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 40.1%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.8) + 3.5(1.8)² = 40.1%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 40.1%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq).",
+        "hi": "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 33 is the 15th element of Period 4 (Group 15).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 33 आवर्त 4 के वर्ग 15 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 33 is the 15th element of Period 4 (Group 15)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 33 आवर्त 4 के वर्ग 15 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.1) + 3.5(1.1)² = 21.8%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 21.8%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.1) + 3.5(1.1)² = 21.8%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 21.8%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq).",
+        "hi": "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.9) + 3.5(1.9)² = 43.0%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 43.0%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.9) + 3.5(1.9)² = 43.0%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 43.0%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub).",
+        "hi": "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 31 is the 13th element of Period 4 (Group 13).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 31 आवर्त 4 के वर्ग 13 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 31 is the 13th element of Period 4 (Group 13)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 31 आवर्त 4 के वर्ग 13 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.2) + 3.5(1.2)² = 24.2%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 24.2%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.2) + 3.5(1.2)² = 24.2%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 24.2%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 3×0.35 + 2×0.85 = 2.75, so Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "परिरक्षण स्थिरांक σ = 3×0.35 + 2×0.85 = 2.75 ⇒ Z_eff = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "Sum shielding: 3 (n=2) × 0.35 + 2 (n=1) × 0.85.",
+          "Z_eff = 6 − σ = 3.25."
+        ],
+        "hi": [
+          "σ = 3×0.35 + 2×0.85 निकालें।",
+          "Z_eff = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Due to small 2p size and high inter-electronic repulsion in F, Cl has the most negative Δ_eg H.",
+        "hi": "F के छोटे 2p आकार और उच्च अंतर-इलेक्ट्रॉनिक प्रतिकर्षण के कारण Cl की इलेक्ट्रॉन लब्धि एन्थैल्पी (Δ_eg H) सर्वाधिक ऋणात्मक होती है।"
+      },
+      "steps": {
+        "en": [
+          "Account for 2p inter-electronic repulsion in the second-period element.",
+          "Due to small 2p size and high inter-electronic repulsion in F, Cl has the most negative Δ_eg H."
+        ],
+        "hi": [
+          "द्वितीय आवर्त के छोटे 2p कक्षक में प्रतिकर्षण पर विचार करें।",
+          "Due to small 2p size and high inter-electronic repulsion in F, Cl has the most negative Δ_eg H."
+        ]
+      }
+    },
+    "chemistry-periodicity_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb).",
+        "hi": "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.5) + 3.5(0.5)² = 8.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 8.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.5) + 3.5(0.5)² = 8.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 8.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun).",
+        "hi": "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.3) + 3.5(1.3)² = 26.7%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 26.7%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.3) + 3.5(1.3)² = 26.7%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 26.7%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo).",
+        "hi": "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.6) + 3.5(0.6)² = 10.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 10.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.6) + 3.5(0.6)² = 10.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 10.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A 3d^5 ion has n = 5 unpaired electron(s), giving μ² = n(n + 2) = 5(7) = 35 BM².",
+        "hi": "3d^5 विन्यास में n = 5 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 35 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^5 ion has n = 5 unpaired electron(s), giving μ² = n(n + 2) = 5(7) = 35 BM²."
+        ],
+        "hi": [
+          "3d^5 विन्यास में n = 5 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 35 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh).",
+        "hi": "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh).",
+        "hi": "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.5) + 3.5(1.5)² = 31.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 31.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.5) + 3.5(1.5)² = 31.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 31.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq).",
+        "hi": "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.8) + 3.5(0.8)² = 15.0%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 15.0%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.8) + 3.5(0.8)² = 15.0%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 15.0%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq).",
+        "hi": "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub).",
+        "hi": "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb).",
+        "hi": "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q145": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun).",
+        "hi": "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "BeO, Al₂O₃, ZnO, and SnO₂ all react with both acids and bases (amphoteric), whereas CO/NO/N₂O are neutral.",
+        "hi": "BeO, Al₂O₃, ZnO और SnO₂ सभी अम्ल तथा क्षार दोनों से अभिक्रिया करते हैं (उभयधर्मी), जबकि CO/NO/N₂O उदासीन ऑक्साइड हैं।"
+      },
+      "steps": {
+        "en": [
+          "Classify each oxide as acidic, basic, amphoteric, or neutral.",
+          "BeO, Al₂O₃, ZnO, and SnO₂ all react with both acids and bases (amphoteric), whereas CO/NO/N₂O are neutral."
+        ],
+        "hi": [
+          "प्रत्येक ऑक्साइड की प्रकृति वर्गीकृत करें।",
+          "BeO, Al₂O₃, ZnO, and SnO₂ all react with both acids and bases (amphoteric), whereas CO/NO/N₂O are neutral."
+        ]
+      }
+    },
+    "chemistry-periodicity_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The massive jump after removing the valence electrons identifies the group and hence Al (Group 13).",
+        "hi": "संयोजी इलेक्ट्रॉनों के निकलने के बाद भारी उछाल से तत्व Al (Group 13) सिद्ध होता है।"
+      },
+      "steps": {
+        "en": [
+          "Locate the largest relative jump between IE_k and IE_(k+1).",
+          "Element has k valence electrons → Al (Group 13)."
+        ],
+        "hi": [
+          "सबसे बड़ा क्रमिक उछाल देखें।",
+          "तत्व = Al (Group 13)।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "CO, NO, and N₂O are classic neutral oxides.",
+        "hi": "CO, NO और N₂O प्रमुख उदासीन ऑक्साइड हैं।"
+      },
+      "steps": {
+        "en": [
+          "Classify each oxide as acidic, basic, amphoteric, or neutral.",
+          "CO, NO, and N₂O are classic neutral oxides."
+        ],
+        "hi": [
+          "प्रत्येक ऑक्साइड की प्रकृति वर्गीकृत करें।",
+          "CO, NO, and N₂O are classic neutral oxides."
+        ]
+      }
+    },
+    "chemistry-periodicity_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo).",
+        "hi": "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno).",
+        "hi": "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh).",
+        "hi": "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh).",
+        "hi": "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.2) + 3.5(1.2)² = 24.2%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 24.2%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.2) + 3.5(1.2)² = 24.2%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 24.2%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq).",
+        "hi": "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.5) + 3.5(0.5)² = 8.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 8.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.5) + 3.5(0.5)² = 8.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 8.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq).",
+        "hi": "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.3) + 3.5(1.3)² = 26.7%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 26.7%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.3) + 3.5(1.3)² = 26.7%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 26.7%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^9 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^9 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub).",
+        "hi": "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.6) + 3.5(0.6)² = 10.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 10.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.6) + 3.5(0.6)² = 10.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 10.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb).",
+        "hi": "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 21 is the 3th element of Period 4 (Group 3)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 21 आवर्त 4 के वर्ग 3 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun).",
+        "hi": "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo).",
+        "hi": "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.5) + 3.5(1.5)² = 31.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 31.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.5) + 3.5(1.5)² = 31.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 31.9%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno).",
+        "hi": "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 27 is the 9th element of Period 4 (Group 9)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 27 आवर्त 4 के वर्ग 9 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^4 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^4 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Born-Haber cycle, ΔH_f° = 108 + 496 + 121 + (-349) + (-788) = -412 kJ/mol.",
+        "hi": "बोर्न-हैबर चक्र से ΔH_f° = -412 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum all Born-Haber enthalpy steps.",
+          "ΔH_f° = -412 kJ/mol."
+        ],
+        "hi": [
+          "बोर्न-हैबर चक्र के सभी पद जोड़ें।",
+          "ΔH_f° = -412 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "χ_AR = 0.359×(4.0/1.0²) + 0.744 = 2.18.",
+        "hi": "χ_AR = 0.359×(4.0/1.0²) + 0.744 = 2.18।"
+      },
+      "steps": {
+        "en": [
+          "Substitute Z_eff and r into Allred-Rochow equation.",
+          "χ_AR = 2.18."
+        ],
+        "hi": [
+          "ऑलरेड-रोचो समीकरण में मान रखें।",
+          "χ_AR = 2.18।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh).",
+        "hi": "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.6) + 3.5(1.6)² = 34.6%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 34.6%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh).",
+        "hi": "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 25 is the 7th element of Period 4 (Group 7)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 25 आवर्त 4 के वर्ग 7 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.9) + 3.5(0.9)² = 17.2%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 17.2%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^2 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^2 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq).",
+        "hi": "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 33 is the 15th element of Period 4 (Group 15).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 33 आवर्त 4 के वर्ग 15 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 33 is the 15th element of Period 4 (Group 15)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 33 आवर्त 4 के वर्ग 15 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM².",
+        "hi": "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^1 ion has n = 1 unpaired electron(s), giving μ² = n(n + 2) = 1(3) = 3 BM²."
+        ],
+        "hi": [
+          "3d^1 विन्यास में n = 1 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 3 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq).",
+        "hi": "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.0) + 3.5(1.0)² = 19.5%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 19.5%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55.",
+        "hi": "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 5(0.35) = 3.45; Z_eff = 8 − 3.45 = 4.55."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 3.45, अतः Z_eff = 8 − 3.45 = 4.55।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub).",
+        "hi": "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 112 gives Ununbium (Uub)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 112 का नाम Ununbium (Uub) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 31 is the 13th element of Period 4 (Group 13).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 31 आवर्त 4 के वर्ग 13 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 31 is the 13th element of Period 4 (Group 13)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 31 आवर्त 4 के वर्ग 13 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM².",
+        "hi": "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^8 ion has n = 2 unpaired electron(s), giving μ² = n(n + 2) = 2(4) = 8 BM²."
+        ],
+        "hi": [
+          "3d^8 विन्यास में n = 2 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 8 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb).",
+        "hi": "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 102 gives Unnilbium (Unb)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 102 का नाम Unnilbium (Unb) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^7 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^7 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 8 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 8 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun).",
+        "hi": "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 110 gives Ununnilium (Uun)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 110 का नाम Ununnilium (Uun) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 29 is the 11th element of Period 4 (Group 11)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 29 आवर्त 4 के वर्ग 11 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.9) + 3.5(1.9)² = 43.0%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 43.0%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.9) + 3.5(1.9)² = 43.0%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 43.0%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM².",
+        "hi": "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^6 ion has n = 4 unpaired electron(s), giving μ² = n(n + 2) = 4(6) = 24 BM²."
+        ],
+        "hi": [
+          "3d^6 विन्यास में n = 4 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 24 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo).",
+        "hi": "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 118 gives Ununoctium (Uuo)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 118 का नाम Ununoctium (Uuo) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 19 is the 1th element of Period 4 (Group 1)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 19 आवर्त 4 के वर्ग 1 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements.",
+        "hi": "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 9 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 50 elements."
+        ],
+        "hi": [
+          "आवर्त 9 की कुल क्षमता 2⌊(p+2)/2⌋² = 50 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno).",
+        "hi": "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 108 gives Unniloctium (Uno)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 108 का नाम Unniloctium (Uno) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements.",
+        "hi": "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 12 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 98 elements."
+        ],
+        "hi": [
+          "आवर्त 12 की कुल क्षमता 2⌊(p+2)/2⌋² = 98 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh).",
+        "hi": "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 116 gives Ununhexium (Uuh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 116 का नाम Ununhexium (Uuh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 35 is the 17th element of Period 4 (Group 17)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 35 आवर्त 4 के वर्ग 17 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √9 = 0.208 × 3 = 0.624."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √9 = 0.624।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM².",
+        "hi": "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+      },
+      "steps": {
+        "en": [
+          "A 3d^3 ion has n = 3 unpaired electron(s), giving μ² = n(n + 2) = 3(5) = 15 BM²."
+        ],
+        "hi": [
+          "3d^3 विन्यास में n = 3 अयुग्मित इलेक्ट्रॉन हैं, अतः μ² = n(n + 2) = 15 BM²।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 10 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 10 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh).",
+        "hi": "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 106 gives Unnilhexium (Unh)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 106 का नाम Unnilhexium (Unh) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √25 = 0.208 × 5 = 1.040."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √25 = 1.040।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95.",
+        "hi": "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 1(0.35) = 2.05; Z_eff = 4 − 2.05 = 1.95."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.05, अतः Z_eff = 4 − 2.05 = 1.95।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq).",
+        "hi": "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 114 gives Ununquadium (Uuq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 114 का नाम Ununquadium (Uuq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(1.4) + 3.5(1.4)² = 29.3%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 29.3%।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s).",
+        "hi": "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "The sharp jump occurs between IE_1 and IE_2, indicating removal of a core electron after 1 valence electron(s)."
+        ],
+        "hi": [
+          "IE_1 और IE_2 के बीच तीव्र उछाल दर्शाता है कि तत्व में 1 संयोजी इलेक्ट्रॉन हैं।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456.",
+        "hi": "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+      },
+      "steps": {
+        "en": [
+          "|χ_A − χ_B| = 0.208 √Δ = 0.208 × √49 = 0.208 × 7 = 1.456."
+        ],
+        "hi": [
+          "पॉलिंग सूत्र |χ_A − χ_B| = 0.208 √49 = 1.456।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements.",
+        "hi": "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+      },
+      "steps": {
+        "en": [
+          "Period 11 fills s, g/f/d/p subshells with capacity 2[(p+2)/2]² = 72 elements."
+        ],
+        "hi": [
+          "आवर्त 11 की कुल क्षमता 2⌊(p+2)/2⌋² = 72 तत्व होती है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25.",
+        "hi": "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+      },
+      "steps": {
+        "en": [
+          "σ = 2(0.85) + 3(0.35) = 2.75; Z_eff = 6 − 2.75 = 3.25."
+        ],
+        "hi": [
+          "स्लेटर नियम से σ = 2.75, अतः Z_eff = 6 − 2.75 = 3.25।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq).",
+        "hi": "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using IUPAC roots (1=un, 0=nil, 2=bi, etc.) for 104 gives Unnilquadium (Unq)."
+        ],
+        "hi": [
+          "IUPAC मूल शब्दों से Z = 104 का नाम Unnilquadium (Unq) प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5).",
+        "hi": "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Since Ar ends Period 3 at Z = 18, Z = 23 is the 5th element of Period 4 (Group 5)."
+        ],
+        "hi": [
+          "Ar (Z = 18) पर आवर्त 3 समाप्त होता है, अतः Z = 23 आवर्त 4 के वर्ग 5 में स्थित है।"
+        ]
+      }
+    },
+    "chemistry-periodicity_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%.",
+        "hi": "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+      },
+      "steps": {
+        "en": [
+          "% ionic = 16(Δχ) + 3.5(Δχ)² = 16(0.7) + 3.5(0.7)² = 12.9%."
+        ],
+        "hi": [
+          "प्रतिशत आयनिक लक्षण = 16(Δχ) + 3.5(Δχ)² = 12.9%।"
+        ]
+      }
+    }
+  }
+};

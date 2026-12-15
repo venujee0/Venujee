@@ -248,6 +248,7 @@ chapters.forEach(function(ch){
  var chapterSlug=String(ch.id).replace(/[^a-z0-9-]/gi,'-');
  (ch.sections||[]).forEach(function(s,i){
   if(!s||!s.h||!s.h.en||/practice exercise|answer key|solutions$/i.test(s.h.en))return;
+  if(s.body&&/data-part-complete/.test(s.body.en||'')&&!s.d3)return;
   if(ch.id==='physics-motion-straight-line'&&(s.d3==='motiontrack'||s.d3==='graph3d'||s.d3==='piecewise3d'||s.d3==='positionTimePiecewise3d'))return;
   var isPart=(s.body&&s.body.en&&/data-part-complete/.test(s.body.en));
   if(isPart&&!s.d3)return;

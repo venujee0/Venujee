@@ -41,10 +41,6 @@
     };
     d.getElementById('venu-signup-open').onclick = signupView;
     d.getElementById('venu-guest').onclick = function () {
-      // Clear any protected hash left by the preceding route before the guest
-      // profile is rendered. A queued hashchange must not re-run the old route
-      // guard and replace this profile screen.
-      history.replaceState(null, '', location.pathname + location.search + '#login');
       try { sessionStorage.setItem('venu.guestMode', '1'); sessionStorage.removeItem('venu.guestProfile'); } catch (_) {}
       guest = true; user = null; profile = null; profileView(true);
     };
@@ -146,15 +142,15 @@
   function logout() {
     if(data.endSession)data.endSession();
     var p=api.token()?api.logout().catch(function(){}):Promise.resolve();
-    return p.finally(function(){user=null;guest=false;profile=null;role='guest';w.VENU_PROFILE=null;w.VENU_AUTH_LOCKED=true;w.VENU_AUTH_SCREEN='';try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView();});
+    p.finally(function(){user=null;guest=false;profile=null;role='guest';w.VENU_PROFILE=null;w.VENU_AUTH_LOCKED=true;w.VENU_AUTH_SCREEN='';try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView();});
   }
   function goHome(){w.VENU_AUTH_LOCKED=false;w.VENU_AUTH_SCREEN='';location.hash='home';renderHeader();}
   function guardRoute() {
     var h=(location.hash||'').replace(/^#/,'');
     if(guest && /^(mock|mock-|mock\d|t11|t12|pyq|instructions)/.test(h)){guest=false;profile=null;try{sessionStorage.removeItem('venu.guestMode');sessionStorage.removeItem('venu.guestProfile');}catch(_){}location.hash='login';loginView(tr('Sign in to access Mock Tests and PYQs.','मॉक टेस्ट और PYQ के लिए लॉगिन करें।'));return;}
-    if(!user&&!guest&&h!=='login'&&h!=='signup'&&h!=='help'){var protectedRoute=/^(mock|mock-|mock\d|t11|t12|pyq|instructions)/.test(h);if(protectedRoute)pendingRoute=h;history.replaceState(null,'',location.pathname+location.search+'#login');loginView(protectedRoute?tr('Sign in to access Mock Tests and PYQs.','मॉक टेस्ट और PYQ के लिए लॉगिन करें।'):'');return;}
+    if(!user&&!guest&&h!=='login'&&h!=='signup'&&h!=='help'){var protectedRoute=/^(mock|mock-|mock\\d|t11|t12|pyq|instructions)/.test(h);if(protectedRoute)pendingRoute=h;history.replaceState(null,'',location.pathname+location.search+'#login');loginView(protectedRoute?tr('Sign in to access Mock Tests and PYQs.','मॉक टेस्ट और PYQ के लिए लॉगिन करें।'):'');return;}
     if(h==='help'){helpView();return;}
-    if(h==='login'){if(user){goHome();}else if(authScreen==='login'){loginView();}}
+    if(h==='login'){if(user){goHome();}else loginView();}
   }
   w.addEventListener('hashchange',guardRoute);
   w.addEventListener('venu:languagechange',function(){if(authScreen==='login')loginView();else if(authScreen==='signup')signupView();else if(authScreen==='profile')profileView(guest);else if(authScreen==='help')helpView();renderHeader();});

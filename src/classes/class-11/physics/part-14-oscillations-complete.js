@@ -1,9 +1,21 @@
 // Part 14 Complete Upgrade: Class 11 Physics — Chapter 13: Oscillations
 (function () {
   'use strict';
+  var STEP3B_RULES = [{"re": "shm|simple harmonic|kinematics|phase|phasor|velocity|acceleration|energy", "cEn": "Assumptions & Boundary Conditions: Ideal SHM requires linear restoring force $F = -kx$ (small amplitude around stable equilibrium $U'(x_0)=0, U''(x_0)>0$) and zero damping. Boundary conditions at $t=0$ ($x_0, v_0$) uniquely fix amplitude $A=\\sqrt{x_0^2+(v_0/\\omega)^2}$ and initial phase $\\phi$.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: आदर्श SHM के लिए रैखिक प्रत्यानयन बल $F=-kx$ (स्थायी साम्यावस्था के निकट अल्प आयाम) और शून्य अवमंदन आवश्यक है; $t=0$ की शर्तें $A$ व $\\phi$ तय करती हैं।", "sEn": "Special Cases & Applications: At $x=\\pm A$, $v=0$ and $|a|=\\omega^2 A$ (max), $U=E, K=0$; at $x=0$, $a=0$ and $|v|=\\omega A$ (max), $K=E, U=0$. Average $K$ equals average $U$ ($=E/2$) over one full cycle; $K$ and $U$ oscillate at frequency $2f$.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: चरम बिंदु पर $v=0, |a|=\\omega^2A$ और माध्य बिंदु पर $a=0, |v|=\\omega A$ होता है; गतिज व स्थितिज ऊर्जा $2f$ आवृत्ति से दोलन करती हैं।"}, {"re": "pendulum|spring|combination|reduced mass|physical|torsional|tunnel", "cEn": "Assumptions & Boundary Conditions: Simple pendulum $T = 2\\pi\\sqrt{L/g}$ assumes point mass, massless inextensible string, and small angle ($\\theta \\lesssim 10^\\circ$ so $\\sin\\theta\\approx\\theta$). Spring $T=2\\pi\\sqrt{m/k}$ assumes massless spring obeying Hooke’s law.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: सरल लोलक सूत्र $T=2\\pi\\sqrt{L/g}$ अल्प कोण ($\\sin\\theta\\approx\\theta$) तथा द्रव्यमानहीन डोरी मानता है; स्प्रिंग में हुक नियम व भारहीन स्प्रिंग मानी जाती है।", "sEn": "Special Cases & Applications: Long pendulum ($L \\sim R_e$): $T = 2\\pi\\sqrt{\\frac{1}{g(1/L + 1/R_e)}}$ (for $L\\to\\infty$, $T = 2\\pi\\sqrt{R_e/g} \\approx 84.6\\text{ min}$). Spring of mass $m_s$ adds $m_s/3$ to oscillating mass. Series springs: $1/k_{\\text{eq}}=1/k_1+1/k_2$; parallel: $k_{\\text{eq}}=k_1+k_2$.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: अनंत लंबाई के लोलक का आवर्तकाल $84.6\\text{ min}$ होता है; स्प्रिंग द्रव्यमान $m_s$ होने पर प्रभावी द्रव्यमान $M+m_s/3$ लेते हैं।"}, {"re": "damped|forced|resonance", "cEn": "Assumptions & Boundary Conditions: Damped oscillator $m\\ddot{x}+b\\dot{x}+kx=0$ assumes viscous drag proportional to velocity; underdamped ($b &lt; 2\\sqrt{mk}$) gives exponentially decaying amplitude $A(t)=A_0 e^{-bt/(2m)}$.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: अवमंदित दोलन में श्यान बल वेग के अनुक्रमानुपाती माना जाता है; न्यून अवमंदन में आयाम $A_0 e^{-bt/(2m)}$ से चरघातांकी रूप से घटता है।", "sEn": "Special Cases & Applications: Resonance occurs when driving frequency $\\omega_d$ equals natural frequency $\\omega_0$ (for light damping), maximizing energy transfer; sharper resonance corresponds to smaller damping $b$ (higher quality factor $Q$).", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: प्रणोदित दोलन में $\\omega_d = \\omega_0$ पर अनुनाद होता है; कम अवमंदन पर अनुनाद शिखर अधिक तीक्ष्ण होता है।"}];
+  function stripGenericDef(html) {
+    return String(html || '').replace(/<div class="def-box"><b>📘 Definition &amp; Core Meaning:&lt;\/b>[\s\S]*?this topic explains what[\s\S]*?&lt;\/div>/gi, '')
+      .replace(/<div class="def-box"><b>📘 परिभाषा एवं मुख्य अर्थ:&lt;\/b>[\s\S]*?सरल भाषा में समझाई गई हैं।&lt;\/div>/gi, '');
+  }
+  function getStep3bEnrich(title) {
+    for (var k = 0; k < STEP3B_RULES.length; k++) {
+      if (new RegExp(STEP3B_RULES[k].re, 'i').test(title)) return STEP3B_RULES[k];
+    }
+    return STEP3B_RULES[0];
+  }
+
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys13_shm_i2d'] = window.VENU_I2D_SVG('shm_2d');
+  DG['phys13_shm_i2d'] = '<div class="i2d" data-i2d="shm_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -91,7 +103,7 @@
     var use3D = !!info.has3D;
 
     function buildBody(isHi) {
-      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;
+      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = stripGenericDef(isHi ? origHi : origEn);
       var out = '<div class="part-topic" data-part-complete="1">';
       out += '<h3>1. ' + L('Introduction', 'Topic का परिचय (Introduction)') + '</h3><p>' + L('This topic covers <b>' + tEn + '</b> completely—from restoring forces and phasors to JEE Advanced physical pendulums & coupled SHM.', 'इस टॉपिक में <b>' + tHi + '</b> की पूरी अवधारणा—प्रत्यानयन बल व फेज़र से लेकर JEE Advanced भौतिक लोलक व अवमंदित दोलन तक—शामिल है।') + '</p>';
       out += '<h3>2. ' + L('Basic Concept — From Scratch', 'Basic Concept – बिल्कुल शुरुआत से') + '</h3>' + orig;
@@ -100,28 +112,50 @@
       out += '<h3>5. ' + L('Types / Classification', 'सभी प्रकार (Types / Classification)') + '</h3><ul><li>' + L('Linear vs Angular SHM, and Free/Damped/Forced Oscillations in ' + title + '.', title + ' में रेखीय बनाम कोणीय SHM तथा मुक्त/अवमंदित/प्रणोदित दोलन।') + '</li></ul>';
       out += '<h3>6. ' + L('All Necessary Formulas', 'सभी जरूरी Formulas') + '</h3><div class="fbox">' + info.fx.map(function (f) { return '<div class="frow"><div class="fl">' + L(f[0], f[1]) + '</div><div class="fx">' + f[2] + '</div></div>'; }).join('') + '</div>';
       out += '<h3>7. ' + L('Formula Derivation — Step by Step', 'Formula की Derivation – Step by Step') + '</h3><ol><li>' + L(info.derivEn, info.derivHi) + '</li></ol>';
-      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li></ul>';
+      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li><li>' + L(getStep3bEnrich(tEn).cEn, getStep3bEnrich(tEn).cHi) + '</li></ul>';
       out += '<h3>9. ' + L('2D Diagrams & Graphs', '2D Diagrams और Graphs') + '</h3><p>' + L('Use the interactive SHM Phasor & Wave simulator below.', 'नीचे दिए गए SHM सिमुलेटर में आयाम A, ω व कला कोण बदलकर x, v, a का बदलाव देखें।') + '</p><div class="slot-2d"></div>';
       if (use3D) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Explore the interactive 3D pendulum / oscillator model below.', 'नीचे दिए गए 3D मॉडल में दोलक की त्रिविमीय गति देखें।') + '</p><div class="slot-3d"></div>';
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Hard Solved Example', 'कठिन हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Find equilibrium, displace by x, compute restoring force F = −k_eq x (or τ = −Cθ), and extract ω = √(k_eq/m).', 'साम्य स्थिति से x विस्थापित कर प्रत्यानयन बल F = −k_eq x निकालें और ω = √(k_eq/m) लिखें।') + '</li></ol>';
-      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
+      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li><li>' + L(getStep3bEnrich(tEn).sEn, getStep3bEnrich(tEn).sHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly.', 'सीधे मुख्य सूत्र का उपयोग करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve a phasor-time or series/parallel spring problem on ' + tEn + '.', tHi + ' पर फेज़र-समय या श्रेणी/समानांतर स्प्रिंग प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Find T for a physical/reduced-mass/accelerated oscillator in ' + tEn + '.', '[Olympiad] ' + tHi + ' में भौतिक/समानीत-द्रव्यमान/त्वरित दोलक का आवर्तकाल ज्ञात करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State and derive the core SHM relation of ' + tEn + '.', tHi + ' का मुख्य SHM समीकरण व्युत्पत्ति सहित लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'A spring of k = 100 N/m carries a 1 kg mass. Find its oscillation time period.'; l1Hi = 'k = 100 N/m की स्प्रिंग से 1 kg द्रव्यमान लटका है। आवर्तकाल ज्ञात करें।'; l1sEn = 'T = 2π√(1/100) = π/5 ≈ 0.628 s.'; l1sHi = 'T = 2π√(1/100) = π/5 ≈ 0.628 s.';
+      l2En = 'In SHM of amplitude 10 cm, at what displacement does KE equal PE?'; l2Hi = '10 cm आयाम की SHM में किस विस्थापन पर गतिज व स्थितिज ऊर्जा बराबर होंगी?'; l2sEn = 'x = ±A/√2 = ±10/√2 ≈ ±7.07 cm.'; l2sHi = 'x = ±A/√2 = ±10/√2 ≈ ±7.07 cm.';
+      l3En = '[JEE Main] Two particles execute SHMs of the same amplitude A and frequency ω along the same line: x₁ = A sin(ωt) and x₂ = A sin(ωt + π/3). Find the amplitude of their superposition and the maximum distance between them at any instant.'; l3Hi = '[JEE Main] एक ही रेखा पर दो कण x₁ = A sin(ωt) व x₂ = A sin(ωt + π/3) से SHM करते हैं। परिणामी आयाम तथा किसी भी क्षण दोनों के बीच अधिकतम दूरी ज्ञात करें।'; l3sEn = 'Superposition: A_res = √(A² + A² + 2A² cos 60°) = √3 A. Separation |x₂ − x₁| has amplitude √(A² + A² − 2A² cos 60°) = A!'; l3sHi = 'Superposition: A_res = √(A² + A² + 2A² cos 60°) = √3 A. Separation |x₂ − x₁| has amplitude √(A² + A² − 2A² cos 60°) = A!';
+      l5En = '[Olympiad / Irodov] A solid cylinder of mass m and radius R rolls without slipping on a cylindrical surface of radius R_0 (R_0 > R) near the bottom. Find the time period of small oscillations.'; l5Hi = '[Olympiad / Irodov] m द्रव्यमान व R त्रिज्या का ठोस बेलन R_0 त्रिज्या (R_0 > R) के अवतल बेलनाकार तल के निम्नतम बिंदु के परितः बिना फिसले लुढ़कता है। छोटे दोलनों का आवर्तकाल ज्ञात करें।'; l5sEn = 'Effective radius for CM is (R_0 − R), and rolling factor (1 + K²/R²) = 1 + 1/2 = 3/2 ⇒ T = 2π √[3(R_0 − R) / (2g)]!'; l5sHi = 'Effective radius for CM is (R_0 − R), and rolling factor (1 + K²/R²) = 1 + 1/2 = 3/2 ⇒ T = 2π √[3(R_0 − R) / (2g)]!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: (use3D ? info.d3Key : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch13 = CH.filter(function (c) { return c.id === 'physics-oscillations'; })[0];

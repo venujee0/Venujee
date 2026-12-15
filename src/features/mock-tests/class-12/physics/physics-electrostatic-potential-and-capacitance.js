@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-electrostatic-potential-and-capacitance"]={"questions": [{"id": "physics-electrostatic-potential-and-capacitance_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.46 m", "hi": "14.46 m"}, {"en": "3.62 m", "hi": "3.62 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "7.23 m", "hi": "7.23 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "126.21 N", "hi": "126.21 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "114.21 N", "hi": "114.21 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "2592.0 kg·m²", "hi": "2592.0 kg·m²"}, {"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 868 K and 236 K. Its maximum efficiency is:", "hi": "[JEE Main] 868 K व 236 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.19%", "hi": "27.19%"}, {"en": "85.31%", "hi": "85.31%"}, {"en": "72.81%", "hi": "72.81%"}, {"en": "54.61%", "hi": "54.61%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.73", "hi": "20.73"}, {"en": "5.73", "hi": "5.73"}, {"en": "2.87", "hi": "2.87"}, {"en": "11.46", "hi": "11.46"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (610 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 610 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "610 Hz", "hi": "610 Hz"}, {"en": "550.13 Hz", "hi": "550.13 Hz"}, {"en": "684.49 Hz", "hi": "684.49 Hz"}, {"en": "702.49 Hz", "hi": "702.49 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.064 m/s²", "hi": "3.064 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "1.532 m/s²", "hi": "1.532 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^1 / C^2 with % errors 0.4%, 0.6%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 0.6%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "6.6%", "hi": "6.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.48 m", "hi": "67.48 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "16.87 m", "hi": "16.87 m"}, {"en": "33.74 m", "hi": "33.74 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 14 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "176.71 N", "hi": "176.71 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "164.71 N", "hi": "164.71 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 915 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 915 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "73.37%", "hi": "73.37%"}, {"en": "45.65%", "hi": "45.65%"}, {"en": "60.87%", "hi": "60.87%"}, {"en": "39.13%", "hi": "39.13%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.2", "hi": "12.2"}, {"en": "27.2", "hi": "27.2"}, {"en": "24.4", "hi": "24.4"}, {"en": "6.1", "hi": "6.1"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (475 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 475 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "498.46 Hz", "hi": "498.46 Hz"}, {"en": "453.65 Hz", "hi": "453.65 Hz"}, {"en": "475 Hz", "hi": "475 Hz"}, {"en": "516.46 Hz", "hi": "516.46 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.454 m/s²", "hi": "1.454 m/s²"}, {"en": "2.908 m/s²", "hi": "2.908 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^3 B^1 / C^3 with % errors 2.1%, 3.4%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.1%, 3.4%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.7%", "hi": "14.7%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "13.3%", "hi": "13.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "93.03 m", "hi": "93.03 m"}, {"en": "186.06 m", "hi": "186.06 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "46.52 m", "hi": "46.52 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 9 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "155.18 N", "hi": "155.18 N"}, {"en": "143.18 N", "hi": "143.18 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1110 K and 334 K. Its maximum efficiency is:", "hi": "[JEE Main] 1110 K व 334 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.41%", "hi": "82.41%"}, {"en": "69.91%", "hi": "69.91%"}, {"en": "30.09%", "hi": "30.09%"}, {"en": "52.43%", "hi": "52.43%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.25", "hi": "25.25"}, {"en": "10.25", "hi": "10.25"}, {"en": "20.5", "hi": "20.5"}, {"en": "5.12", "hi": "5.12"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (890 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 890 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "890 Hz", "hi": "890 Hz"}, {"en": "829.04 Hz", "hi": "829.04 Hz"}, {"en": "960.63 Hz", "hi": "960.63 Hz"}, {"en": "978.63 Hz", "hi": "978.63 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.294 m/s²", "hi": "0.294 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.588 m/s²", "hi": "0.588 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^1 / C^2 with % errors 1.7%, 0.3%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 0.3%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "15.4%", "hi": "15.4%"}, {"en": "14.8%", "hi": "14.8%"}, {"en": "16.8%", "hi": "16.8%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.87 m", "hi": "26.87 m"}, {"en": "107.48 m", "hi": "107.48 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "53.74 m", "hi": "53.74 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "132.0 N", "hi": "132.0 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "120.0 N", "hi": "120.0 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 793 K and 245 K. Its maximum efficiency is:", "hi": "[JEE Main] 793 K व 245 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.1%", "hi": "69.1%"}, {"en": "30.9%", "hi": "30.9%"}, {"en": "51.82%", "hi": "51.82%"}, {"en": "81.6%", "hi": "81.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.82", "hi": "27.82"}, {"en": "12.82", "hi": "12.82"}, {"en": "25.64", "hi": "25.64"}, {"en": "6.41", "hi": "6.41"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "518.17 Hz", "hi": "518.17 Hz"}, {"en": "834.52 Hz", "hi": "834.52 Hz"}, {"en": "816.52 Hz", "hi": "816.52 Hz"}, {"en": "634 Hz", "hi": "634 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "17.32 m/s²", "hi": "17.32 m/s²"}, {"en": "8.0 m/s²", "hi": "8.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^4 / C^3 with % errors 1.6%, 0.7%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.6%, 0.7%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "152.1 m", "hi": "152.1 m"}, {"en": "55.09 m", "hi": "55.09 m"}, {"en": "110.18 m", "hi": "110.18 m"}, {"en": "27.55 m", "hi": "27.55 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220.7 N", "hi": "220.7 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "208.7 N", "hi": "208.7 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 569 K and 383 K. Its maximum efficiency is:", "hi": "[JEE Main] 569 K व 383 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.31%", "hi": "67.31%"}, {"en": "32.69%", "hi": "32.69%"}, {"en": "45.19%", "hi": "45.19%"}, {"en": "24.52%", "hi": "24.52%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.57", "hi": "17.57"}, {"en": "8.79", "hi": "8.79"}, {"en": "32.57", "hi": "32.57"}, {"en": "35.14", "hi": "35.14"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (508 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 508 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "626.17 Hz", "hi": "626.17 Hz"}, {"en": "436.16 Hz", "hi": "436.16 Hz"}, {"en": "608.17 Hz", "hi": "608.17 Hz"}, {"en": "508 Hz", "hi": "508 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "11.112 m/s²", "hi": "11.112 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^3 / C^1 with % errors 1.9%, 1.0%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.9%, 1.0%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.4%", "hi": "18.4%"}, {"en": "17.0%", "hi": "17.0%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "11.0%", "hi": "11.0%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.81 m", "hi": "0.81 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "1.62 m", "hi": "1.62 m"}, {"en": "0.41 m", "hi": "0.41 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "105.0 N", "hi": "105.0 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "117.0 N", "hi": "117.0 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "306.25 kg·m²", "hi": "306.25 kg·m²"}, {"en": "1531.25 kg·m²", "hi": "1531.25 kg·m²"}, {"en": "612.5 kg·m²", "hi": "612.5 kg·m²"}, {"en": "1837.5 kg·m²", "hi": "1837.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 650 K and 202 K. Its maximum efficiency is:", "hi": "[JEE Main] 650 K व 202 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.69%", "hi": "51.69%"}, {"en": "68.92%", "hi": "68.92%"}, {"en": "31.08%", "hi": "31.08%"}, {"en": "81.42%", "hi": "81.42%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "59.72", "hi": "59.72"}, {"en": "14.93", "hi": "14.93"}, {"en": "29.86", "hi": "29.86"}, {"en": "44.86", "hi": "44.86"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (617 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 617 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "552.05 Hz", "hi": "552.05 Hz"}, {"en": "717.27 Hz", "hi": "717.27 Hz"}, {"en": "617 Hz", "hi": "617 Hz"}, {"en": "699.27 Hz", "hi": "699.27 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.348 m/s²", "hi": "4.348 m/s²"}, {"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "2.174 m/s²", "hi": "2.174 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^3 / C^1 with % errors 1.3%, 2.1%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.3%, 2.1%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.3%", "hi": "16.3%"}, {"en": "17.7%", "hi": "17.7%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "5.6%", "hi": "5.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "717.3 m", "hi": "717.3 m"}, {"en": "358.65 m", "hi": "358.65 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "179.32 m", "hi": "179.32 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "114.0 N", "hi": "114.0 N"}, {"en": "102.0 N", "hi": "102.0 N"}, {"en": "200 N", "hi": "200 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 609 K and 289 K. Its maximum efficiency is:", "hi": "[JEE Main] 609 K व 289 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.41%", "hi": "39.41%"}, {"en": "52.55%", "hi": "52.55%"}, {"en": "47.45%", "hi": "47.45%"}, {"en": "65.05%", "hi": "65.05%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.03", "hi": "11.03"}, {"en": "22.06", "hi": "22.06"}, {"en": "37.06", "hi": "37.06"}, {"en": "44.12", "hi": "44.12"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (387 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 387 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "344.45 Hz", "hi": "344.45 Hz"}, {"en": "441.54 Hz", "hi": "441.54 Hz"}, {"en": "387 Hz", "hi": "387 Hz"}, {"en": "459.54 Hz", "hi": "459.54 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q055", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^1 / C^2 with % errors 0.8%, 2.8%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 2.8%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "0.2%", "hi": "0.2%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.9 m", "hi": "28.9 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "57.8 m", "hi": "57.8 m"}, {"en": "57.8 m (alt 1)", "hi": "57.8 m (alt 1)"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "83.11 N", "hi": "83.11 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "71.11 N", "hi": "71.11 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "787.5 kg·m²", "hi": "787.5 kg·m²"}, {"en": "131.25 kg·m²", "hi": "131.25 kg·m²"}, {"en": "262.5 kg·m²", "hi": "262.5 kg·m²"}, {"en": "656.25 kg·m²", "hi": "656.25 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 867 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 867 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.17%", "hi": "59.17%"}, {"en": "40.83%", "hi": "40.83%"}, {"en": "71.67%", "hi": "71.67%"}, {"en": "44.38%", "hi": "44.38%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "56.56", "hi": "56.56"}, {"en": "43.28", "hi": "43.28"}, {"en": "14.14", "hi": "14.14"}, {"en": "28.28", "hi": "28.28"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (580 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 580 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "630.03 Hz", "hi": "630.03 Hz"}, {"en": "580 Hz", "hi": "580 Hz"}, {"en": "648.03 Hz", "hi": "648.03 Hz"}, {"en": "537.33 Hz", "hi": "537.33 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q063", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^3 B^5 / C^4 with % errors 1.9%, 2.3%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^3 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 2.3%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "30.6%", "hi": "30.6%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "29.2%", "hi": "29.2%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "524.16 m", "hi": "524.16 m"}, {"en": "131.04 m", "hi": "131.04 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "262.08 m", "hi": "262.08 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "89.8 N", "hi": "89.8 N"}, {"en": "101.8 N", "hi": "101.8 N"}, {"en": "245 N", "hi": "245 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}, {"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}, {"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 901 K and 310 K. Its maximum efficiency is:", "hi": "[JEE Main] 901 K व 310 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.09%", "hi": "78.09%"}, {"en": "65.59%", "hi": "65.59%"}, {"en": "49.19%", "hi": "49.19%"}, {"en": "34.41%", "hi": "34.41%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.79", "hi": "30.79"}, {"en": "31.58", "hi": "31.58"}, {"en": "15.79", "hi": "15.79"}, {"en": "7.89", "hi": "7.89"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (659 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 659 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "554.6 Hz", "hi": "554.6 Hz"}, {"en": "659 Hz", "hi": "659 Hz"}, {"en": "829.81 Hz", "hi": "829.81 Hz"}, {"en": "811.81 Hz", "hi": "811.81 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.515 m/s²", "hi": "1.515 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "3.03 m/s²", "hi": "3.03 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q071", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^4 B^3 / C^3 with % errors 1.6%, 0.5%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.6%, 0.5%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.1%", "hi": "3.1%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "12.3%", "hi": "12.3%"}, {"en": "7.9%", "hi": "7.9%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "127.78 m", "hi": "127.78 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "31.95 m", "hi": "31.95 m"}, {"en": "63.89 m", "hi": "63.89 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "129.21 N", "hi": "129.21 N"}, {"en": "117.21 N", "hi": "117.21 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2227.5 kg·m²", "hi": "2227.5 kg·m²"}, {"en": "891.0 kg·m²", "hi": "891.0 kg·m²"}, {"en": "445.5 kg·m²", "hi": "445.5 kg·m²"}, {"en": "2673.0 kg·m²", "hi": "2673.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 620 K and 266 K. Its maximum efficiency is:", "hi": "[JEE Main] 620 K व 266 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.6%", "hi": "69.6%"}, {"en": "42.9%", "hi": "42.9%"}, {"en": "57.1%", "hi": "57.1%"}, {"en": "42.83%", "hi": "42.83%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.32", "hi": "24.32"}, {"en": "6.08", "hi": "6.08"}, {"en": "27.16", "hi": "27.16"}, {"en": "12.16", "hi": "12.16"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (424 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 424 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "424 Hz", "hi": "424 Hz"}, {"en": "482.14 Hz", "hi": "482.14 Hz"}, {"en": "500.14 Hz", "hi": "500.14 Hz"}, {"en": "378.37 Hz", "hi": "378.37 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.076 m/s²", "hi": "3.076 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q079", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^1 / C^3 with % errors 2.0%, 0.4%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 0.4%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.9%", "hi": "3.9%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "18.3%", "hi": "18.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "64.17 N", "hi": "64.17 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "52.17 N", "hi": "52.17 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}, {"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 704 K and 390 K. Its maximum efficiency is:", "hi": "[JEE Main] 704 K व 390 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.6%", "hi": "44.6%"}, {"en": "33.45%", "hi": "33.45%"}, {"en": "55.4%", "hi": "55.4%"}, {"en": "57.1%", "hi": "57.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.0", "hi": "40.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "12.5", "hi": "12.5"}, {"en": "50.0", "hi": "50.0"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (308 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 308 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "338.24 Hz", "hi": "338.24 Hz"}, {"en": "296.66 Hz", "hi": "296.66 Hz"}, {"en": "308 Hz", "hi": "308 Hz"}, {"en": "320.24 Hz", "hi": "320.24 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q086", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^3 / C^2 with % errors 0.4%, 2.0%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 2.0%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.4%", "hi": "12.4%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "1.0%", "hi": "1.0%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.0 m", "hi": "10.0 m"}, {"en": "18.66 m", "hi": "18.66 m"}, {"en": "4.67 m", "hi": "4.67 m"}, {"en": "9.33 m", "hi": "9.33 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "48.52 N", "hi": "48.52 N"}, {"en": "36.52 N", "hi": "36.52 N"}, {"en": "115 N", "hi": "115 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 822 K and 254 K. Its maximum efficiency is:", "hi": "[JEE Main] 822 K व 254 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.6%", "hi": "81.6%"}, {"en": "51.82%", "hi": "51.82%"}, {"en": "69.1%", "hi": "69.1%"}, {"en": "30.9%", "hi": "30.9%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.41", "hi": "25.41"}, {"en": "50.82", "hi": "50.82"}, {"en": "65.82", "hi": "65.82"}, {"en": "101.64", "hi": "101.64"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (488 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 488 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "488 Hz", "hi": "488 Hz"}, {"en": "404.68 Hz", "hi": "404.68 Hz"}, {"en": "614.52 Hz", "hi": "614.52 Hz"}, {"en": "632.52 Hz", "hi": "632.52 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.246 m/s²", "hi": "3.246 m/s²"}, {"en": "1.623 m/s²", "hi": "1.623 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q094", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^3 B^3 / C^2 with % errors 2.2%, 0.5%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.2%, 0.5%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.5%", "hi": "10.5%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "6.1%", "hi": "6.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "15.12 m", "hi": "15.12 m"}, {"en": "30.23 m", "hi": "30.23 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "60.46 m", "hi": "60.46 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "111.43 N", "hi": "111.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "99.43 N", "hi": "99.43 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "304.0 kg·m²", "hi": "304.0 kg·m²"}, {"en": "1824.0 kg·m²", "hi": "1824.0 kg·m²"}, {"en": "608.0 kg·m²", "hi": "608.0 kg·m²"}, {"en": "1520.0 kg·m²", "hi": "1520.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 891 K and 217 K. Its maximum efficiency is:", "hi": "[JEE Main] 891 K व 217 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.65%", "hi": "75.65%"}, {"en": "24.35%", "hi": "24.35%"}, {"en": "56.74%", "hi": "56.74%"}, {"en": "88.15%", "hi": "88.15%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "48.61", "hi": "48.61"}, {"en": "97.22", "hi": "97.22"}, {"en": "63.61", "hi": "63.61"}, {"en": "24.3", "hi": "24.3"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (268 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 268 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "268 Hz", "hi": "268 Hz"}, {"en": "360.56 Hz", "hi": "360.56 Hz"}, {"en": "220.1 Hz", "hi": "220.1 Hz"}, {"en": "342.56 Hz", "hi": "342.56 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.549 m/s²", "hi": "8.549 m/s²"}, {"en": "17.098 m/s²", "hi": "17.098 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "8.333 m/s²", "hi": "8.333 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q102", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^2 / C^1 with % errors 3.3%, 2.8%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 2.8%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.9%", "hi": "28.9%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "16.3%", "hi": "16.3%"}, {"en": "27.5%", "hi": "27.5%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "174.05 m (alt 1)", "hi": "174.05 m (alt 1)"}, {"en": "87.03 m", "hi": "87.03 m"}, {"en": "174.05 m", "hi": "174.05 m"}, {"en": "348.1 m", "hi": "348.1 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "139.39 N", "hi": "139.39 N"}, {"en": "151.39 N", "hi": "151.39 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2208.0 kg·m²", "hi": "2208.0 kg·m²"}, {"en": "1840.0 kg·m²", "hi": "1840.0 kg·m²"}, {"en": "736.0 kg·m²", "hi": "736.0 kg·m²"}, {"en": "368.0 kg·m²", "hi": "368.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 840 K and 278 K. Its maximum efficiency is:", "hi": "[JEE Main] 840 K व 278 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.9%", "hi": "66.9%"}, {"en": "33.1%", "hi": "33.1%"}, {"en": "50.18%", "hi": "50.18%"}, {"en": "79.4%", "hi": "79.4%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.2", "hi": "15.2"}, {"en": "22.6", "hi": "22.6"}, {"en": "7.6", "hi": "7.6"}, {"en": "3.8", "hi": "3.8"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (852 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 852 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "852 Hz", "hi": "852 Hz"}, {"en": "925.5 Hz", "hi": "925.5 Hz"}, {"en": "943.5 Hz", "hi": "943.5 Hz"}, {"en": "789.32 Hz", "hi": "789.32 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q110", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^1 / C^1 with % errors 2.6%, 0.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 0.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "5.3%", "hi": "5.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "291.6 m", "hi": "291.6 m"}, {"en": "272.07 m", "hi": "272.07 m"}, {"en": "136.03 m", "hi": "136.03 m"}, {"en": "544.14 m", "hi": "544.14 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "124.14 N", "hi": "124.14 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "136.14 N", "hi": "136.14 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1071 K and 305 K. Its maximum efficiency is:", "hi": "[JEE Main] 1071 K व 305 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.52%", "hi": "71.52%"}, {"en": "84.02%", "hi": "84.02%"}, {"en": "28.48%", "hi": "28.48%"}, {"en": "53.64%", "hi": "53.64%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "22.81", "hi": "22.81"}, {"en": "37.81", "hi": "37.81"}, {"en": "45.62", "hi": "45.62"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (527 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 527 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "480.38 Hz", "hi": "480.38 Hz"}, {"en": "583.65 Hz", "hi": "583.65 Hz"}, {"en": "601.65 Hz", "hi": "601.65 Hz"}, {"en": "527 Hz", "hi": "527 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.519 m/s²", "hi": "1.519 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "3.038 m/s²", "hi": "3.038 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q118", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^5 / C^4 with % errors 2.6%, 2.0%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.6%, 2.0%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "30.6%", "hi": "30.6%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "29.2%", "hi": "29.2%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.25 m", "hi": "23.25 m"}, {"en": "93.0 m", "hi": "93.0 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "46.5 m", "hi": "46.5 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "270 N", "hi": "270 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "207.41 N", "hi": "207.41 N"}, {"en": "219.41 N", "hi": "219.41 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 857 K and 213 K. Its maximum efficiency is:", "hi": "[JEE Main] 857 K व 213 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.85%", "hi": "24.85%"}, {"en": "87.65%", "hi": "87.65%"}, {"en": "56.36%", "hi": "56.36%"}, {"en": "75.15%", "hi": "75.15%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "33.03", "hi": "33.03"}, {"en": "36.06", "hi": "36.06"}, {"en": "18.03", "hi": "18.03"}, {"en": "9.02", "hi": "9.02"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "634 Hz", "hi": "634 Hz"}, {"en": "593.83 Hz", "hi": "593.83 Hz"}, {"en": "698.0 Hz", "hi": "698.0 Hz"}, {"en": "680.0 Hz", "hi": "680.0 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "9.09 m/s²", "hi": "9.09 m/s²"}, {"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "6.25 m/s²", "hi": "6.25 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q126", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^3 / C^1 with % errors 1.0%, 1.6%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.0%, 1.6%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "13.1%", "hi": "13.1%"}, {"en": "14.5%", "hi": "14.5%"}, {"en": "3.5%", "hi": "3.5%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "76.05 m (alt 1)", "hi": "76.05 m (alt 1)"}, {"en": "38.02 m", "hi": "38.02 m"}, {"en": "152.1 m", "hi": "152.1 m"}, {"en": "76.05 m", "hi": "76.05 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "208.16 N", "hi": "208.16 N"}, {"en": "220.16 N", "hi": "220.16 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "544.0 kg·m²", "hi": "544.0 kg·m²"}, {"en": "1360.0 kg·m²", "hi": "1360.0 kg·m²"}, {"en": "272.0 kg·m²", "hi": "272.0 kg·m²"}, {"en": "1632.0 kg·m²", "hi": "1632.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 571 K and 346 K. Its maximum efficiency is:", "hi": "[JEE Main] 571 K व 346 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.55%", "hi": "29.55%"}, {"en": "51.9%", "hi": "51.9%"}, {"en": "60.6%", "hi": "60.6%"}, {"en": "39.4%", "hi": "39.4%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "54.78", "hi": "54.78"}, {"en": "13.7", "hi": "13.7"}, {"en": "42.39", "hi": "42.39"}, {"en": "27.39", "hi": "27.39"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (669 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 669 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "763.29 Hz", "hi": "763.29 Hz"}, {"en": "669 Hz", "hi": "669 Hz"}, {"en": "595.45 Hz", "hi": "595.45 Hz"}, {"en": "781.29 Hz", "hi": "781.29 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q133", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^5 / C^1 with % errors 3.0%, 0.5%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^5 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 0.5%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.6%", "hi": "2.6%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "252.16 m", "hi": "252.16 m"}, {"en": "126.08 m", "hi": "126.08 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "63.04 m", "hi": "63.04 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "140.78 N", "hi": "140.78 N"}, {"en": "128.78 N", "hi": "128.78 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 665 K and 210 K. Its maximum efficiency is:", "hi": "[JEE Main] 665 K व 210 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "31.58%", "hi": "31.58%"}, {"en": "80.92%", "hi": "80.92%"}, {"en": "51.31%", "hi": "51.31%"}, {"en": "68.42%", "hi": "68.42%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.59", "hi": "37.59"}, {"en": "11.29", "hi": "11.29"}, {"en": "45.18", "hi": "45.18"}, {"en": "22.59", "hi": "22.59"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (708 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 708 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "729.45 Hz", "hi": "729.45 Hz"}, {"en": "747.45 Hz", "hi": "747.45 Hz"}, {"en": "687.77 Hz", "hi": "687.77 Hz"}, {"en": "708 Hz", "hi": "708 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.812 m/s²", "hi": "1.812 m/s²"}, {"en": "0.906 m/s²", "hi": "0.906 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q141", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^4 B^3 / C^3 with % errors 2.9%, 3.1%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.9%, 3.1%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.4%", "hi": "27.4%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "26.0%", "hi": "26.0%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "261.25 m", "hi": "261.25 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "522.5 m", "hi": "522.5 m"}, {"en": "130.62 m", "hi": "130.62 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "209.73 N", "hi": "209.73 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "197.73 N", "hi": "197.73 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "51.75 kg·m²", "hi": "51.75 kg·m²"}, {"en": "258.75 kg·m²", "hi": "258.75 kg·m²"}, {"en": "103.5 kg·m²", "hi": "103.5 kg·m²"}, {"en": "310.5 kg·m²", "hi": "310.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1122 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 1122 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.29%", "hi": "35.29%"}, {"en": "77.21%", "hi": "77.21%"}, {"en": "48.53%", "hi": "48.53%"}, {"en": "64.71%", "hi": "64.71%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.82", "hi": "21.82"}, {"en": "25.91", "hi": "25.91"}, {"en": "10.91", "hi": "10.91"}, {"en": "5.46", "hi": "5.46"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (748 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 748 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "700.61 Hz", "hi": "700.61 Hz"}, {"en": "748 Hz", "hi": "748 Hz"}, {"en": "802.27 Hz", "hi": "802.27 Hz"}, {"en": "820.27 Hz", "hi": "820.27 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q148", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^1 / C^3 with % errors 0.5%, 0.8%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.5%, 0.8%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "8.6%", "hi": "8.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "172.51 m", "hi": "172.51 m"}, {"en": "86.25 m", "hi": "86.25 m"}, {"en": "345.02 m", "hi": "345.02 m"}, {"en": "184.9 m", "hi": "184.9 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "174.05 N", "hi": "174.05 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "186.05 N", "hi": "186.05 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "272.25 kg·m²", "hi": "272.25 kg·m²"}, {"en": "1361.25 kg·m²", "hi": "1361.25 kg·m²"}, {"en": "1633.5 kg·m²", "hi": "1633.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1062 K and 356 K. Its maximum efficiency is:", "hi": "[JEE Main] 1062 K व 356 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.52%", "hi": "33.52%"}, {"en": "49.86%", "hi": "49.86%"}, {"en": "66.48%", "hi": "66.48%"}, {"en": "78.98%", "hi": "78.98%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "125.24", "hi": "125.24"}, {"en": "110.24", "hi": "110.24"}, {"en": "220.48", "hi": "220.48"}, {"en": "55.12", "hi": "55.12"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (751 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 751 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "610.86 Hz", "hi": "610.86 Hz"}, {"en": "751 Hz", "hi": "751 Hz"}, {"en": "974.58 Hz", "hi": "974.58 Hz"}, {"en": "992.58 Hz", "hi": "992.58 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.333 m/s²", "hi": "8.333 m/s²"}, {"en": "9.623 m/s²", "hi": "9.623 m/s²"}, {"en": "19.246 m/s²", "hi": "19.246 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q156", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^1 / C^2 with % errors 3.1%, 1.8%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.1%, 1.8%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.7%", "hi": "10.7%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "9.3%", "hi": "9.3%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "179.49 N", "hi": "179.49 N"}, {"en": "191.49 N", "hi": "191.49 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "303.75 kg·m²", "hi": "303.75 kg·m²"}, {"en": "1518.75 kg·m²", "hi": "1518.75 kg·m²"}, {"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 618 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 618 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.13%", "hi": "47.13%"}, {"en": "34.63%", "hi": "34.63%"}, {"en": "25.97%", "hi": "25.97%"}, {"en": "65.37%", "hi": "65.37%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.71", "hi": "3.71"}, {"en": "7.41", "hi": "7.41"}, {"en": "22.41", "hi": "22.41"}, {"en": "14.82", "hi": "14.82"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (833 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 833 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1070.86 Hz", "hi": "1070.86 Hz"}, {"en": "1052.86 Hz", "hi": "1052.86 Hz"}, {"en": "689.1 Hz", "hi": "689.1 Hz"}, {"en": "833 Hz", "hi": "833 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q163", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^5 / C^4 with % errors 2.2%, 2.4%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.2%, 2.4%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.0%", "hi": "25.0%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "26.4%", "hi": "26.4%"}, {"en": "5.1%", "hi": "5.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "49.58 m", "hi": "49.58 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "24.79 m", "hi": "24.79 m"}, {"en": "99.16 m", "hi": "99.16 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "202.38 N", "hi": "202.38 N"}, {"en": "214.38 N", "hi": "214.38 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.5 kg·m²", "hi": "10.5 kg·m²"}, {"en": "8.75 kg·m²", "hi": "8.75 kg·m²"}, {"en": "1.75 kg·m²", "hi": "1.75 kg·m²"}, {"en": "3.5 kg·m²", "hi": "3.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1085 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 1085 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.63%", "hi": "75.63%"}, {"en": "47.35%", "hi": "47.35%"}, {"en": "36.87%", "hi": "36.87%"}, {"en": "63.13%", "hi": "63.13%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "85.42", "hi": "85.42"}, {"en": "70.42", "hi": "70.42"}, {"en": "140.84", "hi": "140.84"}, {"en": "35.21", "hi": "35.21"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (387 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 387 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "455.29 Hz", "hi": "455.29 Hz"}, {"en": "387 Hz", "hi": "387 Hz"}, {"en": "473.29 Hz", "hi": "473.29 Hz"}, {"en": "336.52 Hz", "hi": "336.52 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q171", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^1 / C^1 with % errors 0.2%, 3.3%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.2%, 3.3%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.5%", "hi": "0.5%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "8.5%", "hi": "8.5%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "125.0 m", "hi": "125.0 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "31.25 m", "hi": "31.25 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "84.56 N", "hi": "84.56 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "72.56 N", "hi": "72.56 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "60.75 kg·m²", "hi": "60.75 kg·m²"}, {"en": "303.75 kg·m²", "hi": "303.75 kg·m²"}, {"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 696 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 696 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.2%", "hi": "59.2%"}, {"en": "35.03%", "hi": "35.03%"}, {"en": "46.7%", "hi": "46.7%"}, {"en": "53.3%", "hi": "53.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.46", "hi": "21.46"}, {"en": "3.23", "hi": "3.23"}, {"en": "12.92", "hi": "12.92"}, {"en": "6.46", "hi": "6.46"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (617 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 617 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "661.77 Hz", "hi": "661.77 Hz"}, {"en": "617 Hz", "hi": "617 Hz"}, {"en": "577.91 Hz", "hi": "577.91 Hz"}, {"en": "679.77 Hz", "hi": "679.77 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q179", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^4 B^4 / C^3 with % errors 0.9%, 1.0%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.9%, 1.0%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.0%", "hi": "15.0%"}, {"en": "3.9%", "hi": "3.9%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "13.6%", "hi": "13.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "88.2 m (alt 1)", "hi": "88.2 m (alt 1)"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "88.2 m", "hi": "88.2 m"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "134.14 N", "hi": "134.14 N"}, {"en": "122.14 N", "hi": "122.14 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "140 N", "hi": "140 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1625.0 kg·m²", "hi": "1625.0 kg·m²"}, {"en": "1950.0 kg·m²", "hi": "1950.0 kg·m²"}, {"en": "650.0 kg·m²", "hi": "650.0 kg·m²"}, {"en": "325.0 kg·m²", "hi": "325.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 675 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 675 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.46%", "hi": "55.46%"}, {"en": "42.96%", "hi": "42.96%"}, {"en": "57.04%", "hi": "57.04%"}, {"en": "32.22%", "hi": "32.22%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.26", "hi": "42.26"}, {"en": "10.56", "hi": "10.56"}, {"en": "21.13", "hi": "21.13"}, {"en": "36.13", "hi": "36.13"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (442 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 442 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "442 Hz", "hi": "442 Hz"}, {"en": "560.53 Hz", "hi": "560.53 Hz"}, {"en": "542.53 Hz", "hi": "542.53 Hz"}, {"en": "372.9 Hz", "hi": "372.9 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}, {"en": "5.454 m/s²", "hi": "5.454 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q187", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^4 / C^2 with % errors 2.7%, 2.3%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 2.3%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.6%", "hi": "1.6%"}, {"en": "21.4%", "hi": "21.4%"}, {"en": "20.0%", "hi": "20.0%"}, {"en": "7.7%", "hi": "7.7%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "230.4 m", "hi": "230.4 m"}, {"en": "107.48 m", "hi": "107.48 m"}, {"en": "214.97 m", "hi": "214.97 m"}, {"en": "429.94 m", "hi": "429.94 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "130.22 N", "hi": "130.22 N"}, {"en": "118.22 N", "hi": "118.22 N"}, {"en": "225 N", "hi": "225 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1051 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 1051 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.44%", "hi": "74.44%"}, {"en": "46.45%", "hi": "46.45%"}, {"en": "61.94%", "hi": "61.94%"}, {"en": "38.06%", "hi": "38.06%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.43", "hi": "6.43"}, {"en": "21.43", "hi": "21.43"}, {"en": "12.86", "hi": "12.86"}, {"en": "3.21", "hi": "3.21"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (262 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 262 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "325.11 Hz", "hi": "325.11 Hz"}, {"en": "343.11 Hz", "hi": "343.11 Hz"}, {"en": "262 Hz", "hi": "262 Hz"}, {"en": "219.41 Hz", "hi": "219.41 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "1.334 m/s²", "hi": "1.334 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q195", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^1 / C^2 with % errors 3.3%, 2.5%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.3%, 2.5%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.9%", "hi": "13.9%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "15.3%", "hi": "15.3%"}, {"en": "8.2%", "hi": "8.2%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.6 m", "hi": "48.6 m"}, {"en": "24.3 m", "hi": "24.3 m"}, {"en": "12.15 m", "hi": "12.15 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "102.31 N", "hi": "102.31 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "114.31 N", "hi": "114.31 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}, {"en": "1215.0 kg·m²", "hi": "1215.0 kg·m²"}, {"en": "1458.0 kg·m²", "hi": "1458.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 826 K and 377 K. Its maximum efficiency is:", "hi": "[JEE Main] 826 K व 377 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.86%", "hi": "66.86%"}, {"en": "40.77%", "hi": "40.77%"}, {"en": "45.64%", "hi": "45.64%"}, {"en": "54.36%", "hi": "54.36%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "100.0", "hi": "100.0"}, {"en": "50.0", "hi": "50.0"}, {"en": "65.0", "hi": "65.0"}, {"en": "25.0", "hi": "25.0"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (363 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 363 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "417.42 Hz", "hi": "417.42 Hz"}, {"en": "363 Hz", "hi": "363 Hz"}, {"en": "332.67 Hz", "hi": "332.67 Hz"}, {"en": "399.42 Hz", "hi": "399.42 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q202", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^3 / C^3 with % errors 1.8%, 1.4%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.8%, 1.4%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.4%", "hi": "13.4%"}, {"en": "12.0%", "hi": "12.0%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "3.6%", "hi": "3.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "302.5 m", "hi": "302.5 m"}, {"en": "54.78 m", "hi": "54.78 m"}, {"en": "219.12 m", "hi": "219.12 m"}, {"en": "109.56 m", "hi": "109.56 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "49.58 N", "hi": "49.58 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "37.58 N", "hi": "37.58 N"}, {"en": "165 N", "hi": "165 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "49.5 kg·m²", "hi": "49.5 kg·m²"}, {"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "247.5 kg·m²", "hi": "247.5 kg·m²"}, {"en": "297.0 kg·m²", "hi": "297.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1049 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 1049 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.59%", "hi": "65.59%"}, {"en": "49.19%", "hi": "49.19%"}, {"en": "34.41%", "hi": "34.41%"}, {"en": "78.09%", "hi": "78.09%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "51.36", "hi": "51.36"}, {"en": "18.18", "hi": "18.18"}, {"en": "72.72", "hi": "72.72"}, {"en": "36.36", "hi": "36.36"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (616 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 616 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "616 Hz", "hi": "616 Hz"}, {"en": "709.97 Hz", "hi": "709.97 Hz"}, {"en": "544.0 Hz", "hi": "544.0 Hz"}, {"en": "727.97 Hz", "hi": "727.97 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.06 m/s²", "hi": "1.06 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.12 m/s²", "hi": "2.12 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q210", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^1 / C^2 with % errors 3.0%, 1.1%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.0%, 1.1%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.3%", "hi": "18.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "4.5%", "hi": "4.5%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "191.08 m", "hi": "191.08 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "47.77 m", "hi": "47.77 m"}, {"en": "95.54 m", "hi": "95.54 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195.12 N", "hi": "195.12 N"}, {"en": "207.12 N", "hi": "207.12 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}, {"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1077 K and 341 K. Its maximum efficiency is:", "hi": "[JEE Main] 1077 K व 341 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.34%", "hi": "68.34%"}, {"en": "51.26%", "hi": "51.26%"}, {"en": "31.66%", "hi": "31.66%"}, {"en": "80.84%", "hi": "80.84%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "39.84", "hi": "39.84"}, {"en": "19.92", "hi": "19.92"}, {"en": "79.68", "hi": "79.68"}, {"en": "54.84", "hi": "54.84"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (256 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 256 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "240.44 Hz", "hi": "240.44 Hz"}, {"en": "256 Hz", "hi": "256 Hz"}, {"en": "273.71 Hz", "hi": "273.71 Hz"}, {"en": "291.71 Hz", "hi": "291.71 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^2 / C^3 with % errors 0.9%, 0.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^2 / C^3 में % त्रुटियाँ क्रमशः 0.9%, 0.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.6%", "hi": "17.6%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "13.8%", "hi": "13.8%"}, {"en": "16.2%", "hi": "16.2%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.63 m", "hi": "4.63 m"}, {"en": "18.54 m", "hi": "18.54 m"}, {"en": "9.27 m", "hi": "9.27 m"}, {"en": "25.6 m", "hi": "25.6 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "153.94 N", "hi": "153.94 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "141.94 N", "hi": "141.94 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "3600.0 kg·m²", "hi": "3600.0 kg·m²"}, {"en": "3000.0 kg·m²", "hi": "3000.0 kg·m²"}, {"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 696 K and 316 K. Its maximum efficiency is:", "hi": "[JEE Main] 696 K व 316 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.4%", "hi": "45.4%"}, {"en": "54.6%", "hi": "54.6%"}, {"en": "67.1%", "hi": "67.1%"}, {"en": "40.95%", "hi": "40.95%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.33", "hi": "5.33"}, {"en": "10.67", "hi": "10.67"}, {"en": "25.67", "hi": "25.67"}, {"en": "21.34", "hi": "21.34"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (796 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 796 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "866.4 Hz", "hi": "866.4 Hz"}, {"en": "749.7 Hz", "hi": "749.7 Hz"}, {"en": "848.4 Hz", "hi": "848.4 Hz"}, {"en": "796 Hz", "hi": "796 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^4 B^2 / C^4 with % errors 0.6%, 1.6%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 1.6%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.2%", "hi": "13.2%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "14.6%", "hi": "14.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "214.56 m", "hi": "214.56 m"}, {"en": "429.12 m", "hi": "429.12 m"}, {"en": "107.28 m", "hi": "107.28 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "198.52 N", "hi": "198.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "186.52 N", "hi": "186.52 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "702.0 kg·m²", "hi": "702.0 kg·m²"}, {"en": "117.0 kg·m²", "hi": "117.0 kg·m²"}, {"en": "234.0 kg·m²", "hi": "234.0 kg·m²"}, {"en": "585.0 kg·m²", "hi": "585.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 656 K and 332 K. Its maximum efficiency is:", "hi": "[JEE Main] 656 K व 332 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.04%", "hi": "37.04%"}, {"en": "49.39%", "hi": "49.39%"}, {"en": "50.61%", "hi": "50.61%"}, {"en": "61.89%", "hi": "61.89%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.73", "hi": "26.73"}, {"en": "53.46", "hi": "53.46"}, {"en": "13.37", "hi": "13.37"}, {"en": "41.73", "hi": "41.73"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (422 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 422 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "539.75 Hz", "hi": "539.75 Hz"}, {"en": "354.27 Hz", "hi": "354.27 Hz"}, {"en": "422 Hz", "hi": "422 Hz"}, {"en": "521.75 Hz", "hi": "521.75 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^3 B^2 / C^4 with % errors 3.3%, 1.5%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^3 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 1.5%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.5%", "hi": "27.5%"}, {"en": "26.1%", "hi": "26.1%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "8.1%", "hi": "8.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "336.4 m", "hi": "336.4 m"}, {"en": "243.68 m", "hi": "243.68 m"}, {"en": "121.84 m", "hi": "121.84 m"}, {"en": "60.92 m", "hi": "60.92 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.56 N", "hi": "211.56 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "223.56 N", "hi": "223.56 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 911 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 911 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.09%", "hi": "56.09%"}, {"en": "42.07%", "hi": "42.07%"}, {"en": "68.59%", "hi": "68.59%"}, {"en": "43.91%", "hi": "43.91%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.32", "hi": "9.32"}, {"en": "4.66", "hi": "4.66"}, {"en": "18.64", "hi": "18.64"}, {"en": "24.32", "hi": "24.32"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (717 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 717 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "677.17 Hz", "hi": "677.17 Hz"}, {"en": "779.81 Hz", "hi": "779.81 Hz"}, {"en": "761.81 Hz", "hi": "761.81 Hz"}, {"en": "717 Hz", "hi": "717 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.358 m/s²", "hi": "3.358 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^3 B^2 / C^4 with % errors 0.9%, 2.4%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^3 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 2.4%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "15.5%", "hi": "15.5%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "17.53 m", "hi": "17.53 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "8.77 m", "hi": "8.77 m"}, {"en": "35.06 m", "hi": "35.06 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "154.86 N", "hi": "154.86 N"}, {"en": "142.86 N", "hi": "142.86 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "448.0 kg·m²", "hi": "448.0 kg·m²"}, {"en": "1120.0 kg·m²", "hi": "1120.0 kg·m²"}, {"en": "1344.0 kg·m²", "hi": "1344.0 kg·m²"}, {"en": "224.0 kg·m²", "hi": "224.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 517 K and 278 K. Its maximum efficiency is:", "hi": "[JEE Main] 517 K व 278 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.23%", "hi": "46.23%"}, {"en": "58.73%", "hi": "58.73%"}, {"en": "34.67%", "hi": "34.67%"}, {"en": "53.77%", "hi": "53.77%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.91", "hi": "4.91"}, {"en": "19.64", "hi": "19.64"}, {"en": "9.82", "hi": "9.82"}, {"en": "24.82", "hi": "24.82"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (467 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 467 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "525.28 Hz", "hi": "525.28 Hz"}, {"en": "432.64 Hz", "hi": "432.64 Hz"}, {"en": "507.28 Hz", "hi": "507.28 Hz"}, {"en": "467 Hz", "hi": "467 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^3 / C^4 with % errors 1.9%, 3.3%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 3.3%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.3%", "hi": "8.3%"}, {"en": "26.1%", "hi": "26.1%"}, {"en": "27.5%", "hi": "27.5%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.7 m", "hi": "86.7 m"}, {"en": "43.35 m", "hi": "43.35 m"}, {"en": "173.4 m", "hi": "173.4 m"}, {"en": "115.6 m", "hi": "115.6 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "201.47 N", "hi": "201.47 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "189.47 N", "hi": "189.47 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "3024.0 kg·m²", "hi": "3024.0 kg·m²"}, {"en": "1008.0 kg·m²", "hi": "1008.0 kg·m²"}, {"en": "2520.0 kg·m²", "hi": "2520.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 657 K and 419 K. Its maximum efficiency is:", "hi": "[JEE Main] 657 K व 419 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.73%", "hi": "48.73%"}, {"en": "27.17%", "hi": "27.17%"}, {"en": "63.77%", "hi": "63.77%"}, {"en": "36.23%", "hi": "36.23%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.04", "hi": "30.04"}, {"en": "30.08", "hi": "30.08"}, {"en": "15.04", "hi": "15.04"}, {"en": "7.52", "hi": "7.52"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (876 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 876 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1000.97 Hz", "hi": "1000.97 Hz"}, {"en": "876 Hz", "hi": "876 Hz"}, {"en": "982.97 Hz", "hi": "982.97 Hz"}, {"en": "790.03 Hz", "hi": "790.03 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.0 m/s²", "hi": "8.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "10.828 m/s²", "hi": "10.828 m/s²"}, {"en": "5.414 m/s²", "hi": "5.414 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^3 / C^1 with % errors 3.3%, 3.4%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 3.4%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "17.2%", "hi": "17.2%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "18.6%", "hi": "18.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "42.05 m", "hi": "42.05 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "42.05 m (alt 1)", "hi": "42.05 m (alt 1)"}, {"en": "21.02 m", "hi": "21.02 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "144.44 N", "hi": "144.44 N"}, {"en": "156.44 N", "hi": "156.44 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "605.0 kg·m²", "hi": "605.0 kg·m²"}, {"en": "121.0 kg·m²", "hi": "121.0 kg·m²"}, {"en": "242.0 kg·m²", "hi": "242.0 kg·m²"}, {"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 981 K and 260 K. Its maximum efficiency is:", "hi": "[JEE Main] 981 K व 260 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "26.5%", "hi": "26.5%"}, {"en": "86.0%", "hi": "86.0%"}, {"en": "73.5%", "hi": "73.5%"}, {"en": "55.12%", "hi": "55.12%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.44", "hi": "23.44"}, {"en": "38.44", "hi": "38.44"}, {"en": "11.72", "hi": "11.72"}, {"en": "46.88", "hi": "46.88"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (690 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 690 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "559.9 Hz", "hi": "559.9 Hz"}, {"en": "690 Hz", "hi": "690 Hz"}, {"en": "916.85 Hz", "hi": "916.85 Hz"}, {"en": "898.85 Hz", "hi": "898.85 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.092 m/s²", "hi": "5.092 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "2.546 m/s²", "hi": "2.546 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^1 B^2 / C^2 with % errors 1.8%, 1.3%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.3%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "1.6%", "hi": "1.6%"}, {"en": "6.8%", "hi": "6.8%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "33.76 m", "hi": "33.76 m"}, {"en": "16.88 m", "hi": "16.88 m"}, {"en": "8.44 m", "hi": "8.44 m"}, {"en": "22.5 m", "hi": "22.5 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "209.3 N", "hi": "209.3 N"}, {"en": "221.3 N", "hi": "221.3 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "211.75 kg·m²", "hi": "211.75 kg·m²"}, {"en": "423.5 kg·m²", "hi": "423.5 kg·m²"}, {"en": "1058.75 kg·m²", "hi": "1058.75 kg·m²"}, {"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1157 K and 349 K. Its maximum efficiency is:", "hi": "[JEE Main] 1157 K व 349 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.34%", "hi": "82.34%"}, {"en": "69.84%", "hi": "69.84%"}, {"en": "52.38%", "hi": "52.38%"}, {"en": "30.16%", "hi": "30.16%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "136.63", "hi": "136.63"}, {"en": "121.63", "hi": "121.63"}, {"en": "243.26", "hi": "243.26"}, {"en": "60.81", "hi": "60.81"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (861 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 861 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "861 Hz", "hi": "861 Hz"}, {"en": "907.79 Hz", "hi": "907.79 Hz"}, {"en": "889.79 Hz", "hi": "889.79 Hz"}, {"en": "834.02 Hz", "hi": "834.02 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^5 B^4 / C^1 with % errors 0.7%, 1.3%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.7%, 1.3%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.5%", "hi": "11.5%"}, {"en": "10.1%", "hi": "10.1%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "3.4%", "hi": "3.4%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.51 m", "hi": "25.51 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "51.02 m", "hi": "51.02 m"}, {"en": "12.76 m", "hi": "12.76 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "161.54 N", "hi": "161.54 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "173.54 N", "hi": "173.54 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "4968.0 kg·m²", "hi": "4968.0 kg·m²"}, {"en": "828.0 kg·m²", "hi": "828.0 kg·m²"}, {"en": "4140.0 kg·m²", "hi": "4140.0 kg·m²"}, {"en": "1656.0 kg·m²", "hi": "1656.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1153 K and 245 K. Its maximum efficiency is:", "hi": "[JEE Main] 1153 K व 245 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.25%", "hi": "21.25%"}, {"en": "91.25%", "hi": "91.25%"}, {"en": "78.75%", "hi": "78.75%"}, {"en": "59.06%", "hi": "59.06%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.75", "hi": "6.75"}, {"en": "28.51", "hi": "28.51"}, {"en": "13.51", "hi": "13.51"}, {"en": "27.02", "hi": "27.02"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (753 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 753 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "828.54 Hz", "hi": "828.54 Hz"}, {"en": "846.54 Hz", "hi": "846.54 Hz"}, {"en": "753 Hz", "hi": "753 Hz"}, {"en": "690.08 Hz", "hi": "690.08 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^2 B^3 / C^2 with % errors 2.2%, 1.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^2 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.2%, 1.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "17.7%", "hi": "17.7%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "16.3%", "hi": "16.3%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.4 m", "hi": "14.4 m"}, {"en": "3.6 m", "hi": "3.6 m"}, {"en": "7.2 m", "hi": "7.2 m"}, {"en": "1.8 m", "hi": "1.8 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "177.56 N", "hi": "177.56 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "189.56 N", "hi": "189.56 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 486 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 486 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.01%", "hi": "36.01%"}, {"en": "63.99%", "hi": "63.99%"}, {"en": "48.51%", "hi": "48.51%"}, {"en": "27.01%", "hi": "27.01%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.08", "hi": "35.08"}, {"en": "8.77", "hi": "8.77"}, {"en": "17.54", "hi": "17.54"}, {"en": "32.54", "hi": "32.54"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "740.76 Hz", "hi": "740.76 Hz"}, {"en": "758.76 Hz", "hi": "758.76 Hz"}, {"en": "554.14 Hz", "hi": "554.14 Hz"}, {"en": "634 Hz", "hi": "634 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^6 B^1 / C^3 with % errors 2.7%, 0.4%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.7%, 0.4%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.5%", "hi": "19.5%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "18.1%", "hi": "18.1%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "121.76 m", "hi": "121.76 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "60.88 m", "hi": "60.88 m"}, {"en": "30.44 m", "hi": "30.44 m"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "149.37 N", "hi": "149.37 N"}, {"en": "137.37 N", "hi": "137.37 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "0.5 kg·m²", "hi": "0.5 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}, {"en": "1.0 kg·m²", "hi": "1.0 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 457 K and 283 K. Its maximum efficiency is:", "hi": "[JEE Main] 457 K व 283 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.57%", "hi": "50.57%"}, {"en": "38.07%", "hi": "38.07%"}, {"en": "28.55%", "hi": "28.55%"}, {"en": "61.93%", "hi": "61.93%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.47", "hi": "25.47"}, {"en": "12.73", "hi": "12.73"}, {"en": "40.47", "hi": "40.47"}, {"en": "50.94", "hi": "50.94"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (526 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 526 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "682.83 Hz", "hi": "682.83 Hz"}, {"en": "664.83 Hz", "hi": "664.83 Hz"}, {"en": "435.13 Hz", "hi": "435.13 Hz"}, {"en": "526 Hz", "hi": "526 Hz"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.949 m/s²", "hi": "4.949 m/s²"}, {"en": "9.898 m/s²", "hi": "9.898 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electrostatic Potential and Capacitance: if Z = A^4 B^3 / C^3 with % errors 2.1%, 3.1%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] वैद्युत विभव तथा धारिता: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.1%, 3.1%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.3%", "hi": "6.3%"}, {"en": "24.9%", "hi": "24.9%"}, {"en": "26.3%", "hi": "26.3%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "51.2 m", "hi": "51.2 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "51.2 m (alt 1)", "hi": "51.2 m (alt 1)"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "169.76 N", "hi": "169.76 N"}, {"en": "181.76 N", "hi": "181.76 N"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "1250.0 kg·m²", "hi": "1250.0 kg·m²"}]}, {"id": "physics-electrostatic-potential-and-capacitance_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 628 K and 264 K. Its maximum efficiency is:", "hi": "[JEE Main] 628 K व 264 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.96%", "hi": "57.96%"}, {"en": "43.47%", "hi": "43.47%"}, {"en": "42.04%", "hi": "42.04%"}, {"en": "70.46%", "hi": "70.46%"}]}], "answerKeys": {"physics-electrostatic-potential-and-capacitance_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 17 cos60°, R = v_top²/g = 7.23 m.", "hi": "R = (u cos60°)²/g = 7.23 m।"}, "steps": {"en": ["At peak, v = 17 cos60°.", "R = v²/10 = 7.23 m."], "hi": ["शीर्ष पर v = 17 cos60°।", "R = 7.23 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q002": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 114.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 114.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 114.21 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2160.0 kg·m².", "hi": "I = 1.25 MR² = 2160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2160.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q004": {"correctOption": 2, "explanation": {"en": "η = (1 − 236/868)×100% = 72.81%.", "hi": "η = (1 − 236/868)×100% = 72.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.81%।"]}}, "physics-electrostatic-potential-and-capacitance_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 5.73.", "hi": "Q = (1/R)√(L/C) = 5.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.73।"]}}, "physics-electrostatic-potential-and-capacitance_Q006": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 684.49 Hz.", "hi": "f′ = 684.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 684.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 684.49 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q007": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.532 m/s².", "hi": "a_w = 1.532 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.532 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.532 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q008": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 1(0.6%) + 2(2.4%) = 7.8%.", "hi": "ΔZ/Z = 7.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+1(0.6)+2(2.4).", "Total = 7.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.8%।"]}}, "physics-electrostatic-potential-and-capacitance_Q009": {"correctOption": 3, "explanation": {"en": "v_top = 23 cos37°, R = v_top²/g = 33.74 m.", "hi": "R = (u cos37°)²/g = 33.74 m।"}, "steps": {"en": ["At peak, v = 23 cos37°.", "R = v²/10 = 33.74 m."], "hi": ["शीर्ष पर v = 23 cos37°।", "R = 33.74 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 164.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 164.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 164.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 164.71 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q011": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 45.0 kg·m².", "hi": "I = 1.25 MR² = 45.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 45.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 45.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q012": {"correctOption": 2, "explanation": {"en": "η = (1 − 358/915)×100% = 60.87%.", "hi": "η = (1 − 358/915)×100% = 60.87%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.87%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.87%।"]}}, "physics-electrostatic-potential-and-capacitance_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.2.", "hi": "Q = (1/R)√(L/C) = 12.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.2।"]}}, "physics-electrostatic-potential-and-capacitance_Q014": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 498.46 Hz.", "hi": "f′ = 498.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 498.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 498.46 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.454 m/s².", "hi": "a_w = 1.454 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.454 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.454 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q016": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.1%) + 1(3.4%) + 3(1.2%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.1)+1(3.4)+3(1.2).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-electrostatic-potential-and-capacitance_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 61 cos60°, R = v_top²/g = 93.03 m.", "hi": "R = (u cos60°)²/g = 93.03 m।"}, "steps": {"en": ["At peak, v = 61 cos60°.", "R = v²/10 = 93.03 m."], "hi": ["शीर्ष पर v = 61 cos60°।", "R = 93.03 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q018": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 143.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 143.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 143.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 143.18 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 334/1110)×100% = 69.91%.", "hi": "η = (1 − 334/1110)×100% = 69.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.91%।"]}}, "physics-electrostatic-potential-and-capacitance_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.25.", "hi": "Q = (1/R)√(L/C) = 10.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.25।"]}}, "physics-electrostatic-potential-and-capacitance_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 960.63 Hz.", "hi": "f′ = 960.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 960.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 960.63 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q023": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.294 m/s².", "hi": "a_w = 0.294 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.294 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.294 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(0.3%) + 2(3.3%) = 15.4%.", "hi": "ΔZ/Z = 15.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(0.3)+2(3.3).", "Total = 15.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.4%।"]}}, "physics-electrostatic-potential-and-capacitance_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 24 cos15°, R = v_top²/g = 53.74 m.", "hi": "R = (u cos15°)²/g = 53.74 m।"}, "steps": {"en": ["At peak, v = 24 cos15°.", "R = v²/10 = 53.74 m."], "hi": ["शीर्ष पर v = 24 cos15°।", "R = 53.74 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q026": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 120.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 120.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 120.0 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q027": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q028": {"correctOption": 0, "explanation": {"en": "η = (1 − 245/793)×100% = 69.1%.", "hi": "η = (1 − 245/793)×100% = 69.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.82.", "hi": "Q = (1/R)√(L/C) = 12.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.82।"]}}, "physics-electrostatic-potential-and-capacitance_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 816.52 Hz.", "hi": "f′ = 816.52 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 816.52 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 816.52 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q031": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 8.66 m/s².", "hi": "a_w = 8.66 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 8.66 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 8.66 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q032": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(1.6%) + 4(0.7%) + 3(1.0%) = 7.4%.", "hi": "ΔZ/Z = 7.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.6)+4(0.7)+3(1.0).", "Total = 7.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.4%।"]}}, "physics-electrostatic-potential-and-capacitance_Q033": {"correctOption": 1, "explanation": {"en": "v_top = 39 cos53°, R = v_top²/g = 55.09 m.", "hi": "R = (u cos53°)²/g = 55.09 m।"}, "steps": {"en": ["At peak, v = 39 cos53°.", "R = v²/10 = 55.09 m."], "hi": ["शीर्ष पर v = 39 cos53°।", "R = 55.09 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q034": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.7 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.7 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.7 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.7 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q035": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q036": {"correctOption": 1, "explanation": {"en": "η = (1 − 383/569)×100% = 32.69%.", "hi": "η = (1 − 383/569)×100% = 32.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.69%।"]}}, "physics-electrostatic-potential-and-capacitance_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.57.", "hi": "Q = (1/R)√(L/C) = 17.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.57।"]}}, "physics-electrostatic-potential-and-capacitance_Q038": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 608.17 Hz.", "hi": "f′ = 608.17 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 608.17 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 608.17 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q039": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.556 m/s².", "hi": "a_w = 5.556 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.556 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.556 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 3(1.0%) + 1(2.6%) = 17.0%.", "hi": "ΔZ/Z = 17.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+3(1.0)+1(2.6).", "Total = 17.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q041": {"correctOption": 0, "explanation": {"en": "v_top = 11 cos75°, R = v_top²/g = 0.81 m.", "hi": "R = (u cos75°)²/g = 0.81 m।"}, "steps": {"en": ["At peak, v = 11 cos75°.", "R = v²/10 = 0.81 m."], "hi": ["शीर्ष पर v = 11 cos75°।", "R = 0.81 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.0 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q043": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1531.25 kg·m².", "hi": "I = 1.25 MR² = 1531.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1531.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1531.25 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q044": {"correctOption": 1, "explanation": {"en": "η = (1 − 202/650)×100% = 68.92%.", "hi": "η = (1 − 202/650)×100% = 68.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.92%।"]}}, "physics-electrostatic-potential-and-capacitance_Q045": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 29.86.", "hi": "Q = (1/R)√(L/C) = 29.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.86।"]}}, "physics-electrostatic-potential-and-capacitance_Q046": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 699.27 Hz.", "hi": "f′ = 699.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 699.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 699.27 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q047": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.174 m/s².", "hi": "a_w = 2.174 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.174 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.174 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 3(2.1%) + 1(2.2%) = 16.3%.", "hi": "ΔZ/Z = 16.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+3(2.1)+1(2.2).", "Total = 16.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.3%।"]}}, "physics-electrostatic-potential-and-capacitance_Q049": {"correctOption": 1, "explanation": {"en": "v_top = 62 cos15°, R = v_top²/g = 358.65 m.", "hi": "R = (u cos15°)²/g = 358.65 m।"}, "steps": {"en": ["At peak, v = 62 cos15°.", "R = v²/10 = 358.65 m."], "hi": ["शीर्ष पर v = 62 cos15°।", "R = 358.65 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q050": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.0 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q051": {"correctOption": 1, "explanation": {"en": "η = (1 − 289/609)×100% = 52.55%.", "hi": "η = (1 − 289/609)×100% = 52.55%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.55%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.55%।"]}}, "physics-electrostatic-potential-and-capacitance_Q052": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 22.06.", "hi": "Q = (1/R)√(L/C) = 22.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.06।"]}}, "physics-electrostatic-potential-and-capacitance_Q053": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 441.54 Hz.", "hi": "f′ = 441.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 441.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 441.54 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q054": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q055": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.8%) + 1(2.8%) + 2(1.1%) = 5.8%.", "hi": "ΔZ/Z = 5.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.8)+1(2.8)+2(1.1).", "Total = 5.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.8%।"]}}, "physics-electrostatic-potential-and-capacitance_Q056": {"correctOption": 2, "explanation": {"en": "v_top = 34 cos45°, R = v_top²/g = 57.8 m.", "hi": "R = (u cos45°)²/g = 57.8 m।"}, "steps": {"en": ["At peak, v = 34 cos45°.", "R = v²/10 = 57.8 m."], "hi": ["शीर्ष पर v = 34 cos45°।", "R = 57.8 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q057": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.11 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.11 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q058": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 656.25 kg·m².", "hi": "I = 1.25 MR² = 656.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 656.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 656.25 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q059": {"correctOption": 0, "explanation": {"en": "η = (1 − 354/867)×100% = 59.17%.", "hi": "η = (1 − 354/867)×100% = 59.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.17%।"]}}, "physics-electrostatic-potential-and-capacitance_Q060": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.28.", "hi": "Q = (1/R)√(L/C) = 28.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.28।"]}}, "physics-electrostatic-potential-and-capacitance_Q061": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 630.03 Hz.", "hi": "f′ = 630.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 630.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 630.03 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q062": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q063": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.9%) + 5(2.3%) + 4(3.0%) = 29.2%.", "hi": "ΔZ/Z = 29.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.9)+5(2.3)+4(3.0).", "Total = 29.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q064": {"correctOption": 3, "explanation": {"en": "v_top = 53 cos15°, R = v_top²/g = 262.08 m.", "hi": "R = (u cos15°)²/g = 262.08 m।"}, "steps": {"en": ["At peak, v = 53 cos15°.", "R = v²/10 = 262.08 m."], "hi": ["शीर्ष पर v = 53 cos15°।", "R = 262.08 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q065": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 89.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 89.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 89.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 89.8 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q066": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 607.5 kg·m².", "hi": "I = 1.25 MR² = 607.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 607.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 607.5 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q067": {"correctOption": 1, "explanation": {"en": "η = (1 − 310/901)×100% = 65.59%.", "hi": "η = (1 − 310/901)×100% = 65.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.59%।"]}}, "physics-electrostatic-potential-and-capacitance_Q068": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 15.79.", "hi": "Q = (1/R)√(L/C) = 15.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.79।"]}}, "physics-electrostatic-potential-and-capacitance_Q069": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 811.81 Hz.", "hi": "f′ = 811.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 811.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 811.81 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q070": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.515 m/s².", "hi": "a_w = 1.515 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.515 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.515 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q071": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.6%) + 3(0.5%) + 3(1.0%) = 10.9%.", "hi": "ΔZ/Z = 10.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.6)+3(0.5)+3(1.0).", "Total = 10.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q072": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos53°, R = v_top²/g = 63.89 m.", "hi": "R = (u cos53°)²/g = 63.89 m।"}, "steps": {"en": ["At peak, v = 42 cos53°.", "R = v²/10 = 63.89 m."], "hi": ["शीर्ष पर v = 42 cos53°।", "R = 63.89 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q073": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 117.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 117.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 117.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 117.21 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q074": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2227.5 kg·m².", "hi": "I = 1.25 MR² = 2227.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2227.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2227.5 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q075": {"correctOption": 2, "explanation": {"en": "η = (1 − 266/620)×100% = 57.1%.", "hi": "η = (1 − 266/620)×100% = 57.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q076": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 12.16.", "hi": "Q = (1/R)√(L/C) = 12.16।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.16."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.16।"]}}, "physics-electrostatic-potential-and-capacitance_Q077": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 482.14 Hz.", "hi": "f′ = 482.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 482.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 482.14 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q078": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.538 m/s².", "hi": "a_w = 1.538 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.538 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.538 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q079": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.0%) + 1(0.4%) + 3(1.5%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.0)+1(0.4)+3(1.5).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q080": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.17 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q081": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 93.75 kg·m².", "hi": "I = 1.25 MR² = 93.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 93.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 93.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q082": {"correctOption": 0, "explanation": {"en": "η = (1 − 390/704)×100% = 44.6%.", "hi": "η = (1 − 390/704)×100% = 44.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.6%।"]}}, "physics-electrostatic-potential-and-capacitance_Q083": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.0.", "hi": "Q = (1/R)√(L/C) = 25.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.0।"]}}, "physics-electrostatic-potential-and-capacitance_Q084": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 320.24 Hz.", "hi": "f′ = 320.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 320.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 320.24 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q085": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q086": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 3(2.0%) + 2(1.3%) = 11.0%.", "hi": "ΔZ/Z = 11.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+3(2.0)+2(1.3).", "Total = 11.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q087": {"correctOption": 3, "explanation": {"en": "v_top = 10 cos15°, R = v_top²/g = 9.33 m.", "hi": "R = (u cos15°)²/g = 9.33 m।"}, "steps": {"en": ["At peak, v = 10 cos15°.", "R = v²/10 = 9.33 m."], "hi": ["शीर्ष पर v = 10 cos15°।", "R = 9.33 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q088": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.52 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q089": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 312.5 kg·m².", "hi": "I = 1.25 MR² = 312.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 312.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 312.5 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q090": {"correctOption": 2, "explanation": {"en": "η = (1 − 254/822)×100% = 69.1%.", "hi": "η = (1 − 254/822)×100% = 69.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q091": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 50.82.", "hi": "Q = (1/R)√(L/C) = 50.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.82।"]}}, "physics-electrostatic-potential-and-capacitance_Q092": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 614.52 Hz.", "hi": "f′ = 614.52 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 614.52 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 614.52 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q093": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.623 m/s².", "hi": "a_w = 1.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.623 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q094": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.2%) + 3(0.5%) + 2(0.5%) = 9.1%.", "hi": "ΔZ/Z = 9.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.2)+3(0.5)+2(0.5).", "Total = 9.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q095": {"correctOption": 1, "explanation": {"en": "v_top = 18 cos15°, R = v_top²/g = 30.23 m.", "hi": "R = (u cos15°)²/g = 30.23 m।"}, "steps": {"en": ["At peak, v = 18 cos15°.", "R = v²/10 = 30.23 m."], "hi": ["शीर्ष पर v = 18 cos15°।", "R = 30.23 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q096": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 99.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 99.43 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q097": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1520.0 kg·m².", "hi": "I = 1.25 MR² = 1520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1520.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q098": {"correctOption": 0, "explanation": {"en": "η = (1 − 217/891)×100% = 75.65%.", "hi": "η = (1 − 217/891)×100% = 75.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.65%।"]}}, "physics-electrostatic-potential-and-capacitance_Q099": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 48.61.", "hi": "Q = (1/R)√(L/C) = 48.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 48.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 48.61।"]}}, "physics-electrostatic-potential-and-capacitance_Q100": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 342.56 Hz.", "hi": "f′ = 342.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 342.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 342.56 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q101": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 8.549 m/s².", "hi": "a_w = 8.549 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 8.549 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 8.549 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q102": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(3.3%) + 2(2.8%) + 1(2.1%) = 27.5%.", "hi": "ΔZ/Z = 27.5%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.3)+2(2.8)+1(2.1).", "Total = 27.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.5%।"]}}, "physics-electrostatic-potential-and-capacitance_Q103": {"correctOption": 2, "explanation": {"en": "v_top = 59 cos45°, R = v_top²/g = 174.05 m.", "hi": "R = (u cos45°)²/g = 174.05 m।"}, "steps": {"en": ["At peak, v = 59 cos45°.", "R = v²/10 = 174.05 m."], "hi": ["शीर्ष पर v = 59 cos45°।", "R = 174.05 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q104": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 139.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 139.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 139.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 139.39 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q105": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1840.0 kg·m².", "hi": "I = 1.25 MR² = 1840.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1840.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1840.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q106": {"correctOption": 0, "explanation": {"en": "η = (1 − 278/840)×100% = 66.9%.", "hi": "η = (1 − 278/840)×100% = 66.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q107": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 7.6.", "hi": "Q = (1/R)√(L/C) = 7.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.6।"]}}, "physics-electrostatic-potential-and-capacitance_Q108": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 925.5 Hz.", "hi": "f′ = 925.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 925.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 925.5 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q109": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q110": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 1(0.3%) + 1(0.4%) = 5.9%.", "hi": "ΔZ/Z = 5.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+1(0.3)+1(0.4).", "Total = 5.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q111": {"correctOption": 1, "explanation": {"en": "v_top = 54 cos15°, R = v_top²/g = 272.07 m.", "hi": "R = (u cos15°)²/g = 272.07 m।"}, "steps": {"en": ["At peak, v = 54 cos15°.", "R = v²/10 = 272.07 m."], "hi": ["शीर्ष पर v = 54 cos15°।", "R = 272.07 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q112": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 124.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 124.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 124.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 124.14 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q113": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 200.0 kg·m².", "hi": "I = 1.25 MR² = 200.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 200.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 200.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q114": {"correctOption": 0, "explanation": {"en": "η = (1 − 305/1071)×100% = 71.52%.", "hi": "η = (1 − 305/1071)×100% = 71.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.52%।"]}}, "physics-electrostatic-potential-and-capacitance_Q115": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 22.81.", "hi": "Q = (1/R)√(L/C) = 22.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.81।"]}}, "physics-electrostatic-potential-and-capacitance_Q116": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 583.65 Hz.", "hi": "f′ = 583.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 583.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 583.65 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q117": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.519 m/s².", "hi": "a_w = 1.519 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.519 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.519 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q118": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.6%) + 5(2.0%) + 4(0.9%) = 29.2%.", "hi": "ΔZ/Z = 29.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.6)+5(2.0)+4(0.9).", "Total = 29.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q119": {"correctOption": 3, "explanation": {"en": "v_top = 27 cos37°, R = v_top²/g = 46.5 m.", "hi": "R = (u cos37°)²/g = 46.5 m।"}, "steps": {"en": ["At peak, v = 27 cos37°.", "R = v²/10 = 46.5 m."], "hi": ["शीर्ष पर v = 27 cos37°।", "R = 46.5 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q120": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 207.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 207.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 207.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 207.41 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q121": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 125.0 kg·m².", "hi": "I = 1.25 MR² = 125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 125.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q122": {"correctOption": 3, "explanation": {"en": "η = (1 − 213/857)×100% = 75.15%.", "hi": "η = (1 − 213/857)×100% = 75.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.15%।"]}}, "physics-electrostatic-potential-and-capacitance_Q123": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 18.03.", "hi": "Q = (1/R)√(L/C) = 18.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.03।"]}}, "physics-electrostatic-potential-and-capacitance_Q124": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 680.0 Hz.", "hi": "f′ = 680.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 680.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 680.0 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q125": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.545 m/s².", "hi": "a_w = 4.545 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.545 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.545 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q126": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.0%) + 3(1.6%) + 1(3.3%) = 13.1%.", "hi": "ΔZ/Z = 13.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.0)+3(1.6)+1(3.3).", "Total = 13.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q127": {"correctOption": 3, "explanation": {"en": "v_top = 39 cos45°, R = v_top²/g = 76.05 m.", "hi": "R = (u cos45°)²/g = 76.05 m।"}, "steps": {"en": ["At peak, v = 39 cos45°.", "R = v²/10 = 76.05 m."], "hi": ["शीर्ष पर v = 39 cos45°।", "R = 76.05 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q128": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.16 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.16 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.16 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.16 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q129": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1360.0 kg·m².", "hi": "I = 1.25 MR² = 1360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1360.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q130": {"correctOption": 3, "explanation": {"en": "η = (1 − 346/571)×100% = 39.4%.", "hi": "η = (1 − 346/571)×100% = 39.4%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.4%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.4%।"]}}, "physics-electrostatic-potential-and-capacitance_Q131": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 27.39.", "hi": "Q = (1/R)√(L/C) = 27.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.39।"]}}, "physics-electrostatic-potential-and-capacitance_Q132": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 763.29 Hz.", "hi": "f′ = 763.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 763.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 763.29 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q133": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(3.0%) + 5(0.5%) + 1(2.1%) = 7.6%.", "hi": "ΔZ/Z = 7.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.0)+5(0.5)+1(2.1).", "Total = 7.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.6%।"]}}, "physics-electrostatic-potential-and-capacitance_Q134": {"correctOption": 1, "explanation": {"en": "v_top = 59 cos53°, R = v_top²/g = 126.08 m.", "hi": "R = (u cos53°)²/g = 126.08 m।"}, "steps": {"en": ["At peak, v = 59 cos53°.", "R = v²/10 = 126.08 m."], "hi": ["शीर्ष पर v = 59 cos53°।", "R = 126.08 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q135": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 128.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 128.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 128.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 128.78 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q136": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 750.0 kg·m².", "hi": "I = 1.25 MR² = 750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 750.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q137": {"correctOption": 3, "explanation": {"en": "η = (1 − 210/665)×100% = 68.42%.", "hi": "η = (1 − 210/665)×100% = 68.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.42%।"]}}, "physics-electrostatic-potential-and-capacitance_Q138": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.59.", "hi": "Q = (1/R)√(L/C) = 22.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.59।"]}}, "physics-electrostatic-potential-and-capacitance_Q139": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 729.45 Hz.", "hi": "f′ = 729.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 729.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 729.45 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q140": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.906 m/s².", "hi": "a_w = 0.906 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.906 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.906 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q141": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.9%) + 3(3.1%) + 3(1.7%) = 26.0%.", "hi": "ΔZ/Z = 26.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.9)+3(3.1)+3(1.7).", "Total = 26.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q142": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos37°, R = v_top²/g = 261.25 m.", "hi": "R = (u cos37°)²/g = 261.25 m।"}, "steps": {"en": ["At peak, v = 64 cos37°.", "R = v²/10 = 261.25 m."], "hi": ["शीर्ष पर v = 64 cos37°।", "R = 261.25 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q143": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 197.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 197.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 197.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 197.73 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q144": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 258.75 kg·m².", "hi": "I = 1.25 MR² = 258.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 258.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 258.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q145": {"correctOption": 3, "explanation": {"en": "η = (1 − 396/1122)×100% = 64.71%.", "hi": "η = (1 − 396/1122)×100% = 64.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.71%।"]}}, "physics-electrostatic-potential-and-capacitance_Q146": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 10.91.", "hi": "Q = (1/R)√(L/C) = 10.91।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.91."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.91।"]}}, "physics-electrostatic-potential-and-capacitance_Q147": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 802.27 Hz.", "hi": "f′ = 802.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 802.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 802.27 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q148": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.5%) + 1(0.8%) + 3(1.3%) = 7.2%.", "hi": "ΔZ/Z = 7.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.5)+1(0.8)+3(1.3).", "Total = 7.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q149": {"correctOption": 0, "explanation": {"en": "v_top = 43 cos15°, R = v_top²/g = 172.51 m.", "hi": "R = (u cos15°)²/g = 172.51 m।"}, "steps": {"en": ["At peak, v = 43 cos15°.", "R = v²/10 = 172.51 m."], "hi": ["शीर्ष पर v = 43 cos15°।", "R = 172.51 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q150": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 174.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 174.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 174.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 174.05 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q151": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1361.25 kg·m².", "hi": "I = 1.25 MR² = 1361.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1361.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1361.25 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q152": {"correctOption": 2, "explanation": {"en": "η = (1 − 356/1062)×100% = 66.48%.", "hi": "η = (1 − 356/1062)×100% = 66.48%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.48%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.48%।"]}}, "physics-electrostatic-potential-and-capacitance_Q153": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 110.24.", "hi": "Q = (1/R)√(L/C) = 110.24।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 110.24."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 110.24।"]}}, "physics-electrostatic-potential-and-capacitance_Q154": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 974.58 Hz.", "hi": "f′ = 974.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 974.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 974.58 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q155": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 9.623 m/s².", "hi": "a_w = 9.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 9.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 9.623 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q156": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 1(1.8%) + 2(2.2%) = 9.3%.", "hi": "ΔZ/Z = 9.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+1(1.8)+2(2.2).", "Total = 9.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.3%।"]}}, "physics-electrostatic-potential-and-capacitance_Q157": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 179.49 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 179.49 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 179.49 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 179.49 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q158": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1518.75 kg·m².", "hi": "I = 1.25 MR² = 1518.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1518.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1518.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q159": {"correctOption": 1, "explanation": {"en": "η = (1 − 404/618)×100% = 34.63%.", "hi": "η = (1 − 404/618)×100% = 34.63%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 34.63%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 34.63%।"]}}, "physics-electrostatic-potential-and-capacitance_Q160": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.41.", "hi": "Q = (1/R)√(L/C) = 7.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.41।"]}}, "physics-electrostatic-potential-and-capacitance_Q161": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1052.86 Hz.", "hi": "f′ = 1052.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1052.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1052.86 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q162": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q163": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.2%) + 5(2.4%) + 4(0.5%) = 25.0%.", "hi": "ΔZ/Z = 25.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.2)+5(2.4)+4(0.5).", "Total = 25.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q164": {"correctOption": 0, "explanation": {"en": "v_top = 37 cos53°, R = v_top²/g = 49.58 m.", "hi": "R = (u cos53°)²/g = 49.58 m।"}, "steps": {"en": ["At peak, v = 37 cos53°.", "R = v²/10 = 49.58 m."], "hi": ["शीर्ष पर v = 37 cos53°।", "R = 49.58 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q165": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 202.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 202.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 202.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 202.38 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q166": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 8.75 kg·m².", "hi": "I = 1.25 MR² = 8.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 8.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 8.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q167": {"correctOption": 3, "explanation": {"en": "η = (1 − 400/1085)×100% = 63.13%.", "hi": "η = (1 − 400/1085)×100% = 63.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.13%।"]}}, "physics-electrostatic-potential-and-capacitance_Q168": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 70.42.", "hi": "Q = (1/R)√(L/C) = 70.42।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 70.42."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 70.42।"]}}, "physics-electrostatic-potential-and-capacitance_Q169": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 455.29 Hz.", "hi": "f′ = 455.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 455.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 455.29 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q170": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q171": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.2%) + 1(3.3%) + 1(2.8%) = 7.1%.", "hi": "ΔZ/Z = 7.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.2)+1(3.3)+1(2.8).", "Total = 7.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q172": {"correctOption": 2, "explanation": {"en": "v_top = 50 cos60°, R = v_top²/g = 62.5 m.", "hi": "R = (u cos60°)²/g = 62.5 m।"}, "steps": {"en": ["At peak, v = 50 cos60°.", "R = v²/10 = 62.5 m."], "hi": ["शीर्ष पर v = 50 cos60°।", "R = 62.5 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q173": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.56 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q174": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 303.75 kg·m².", "hi": "I = 1.25 MR² = 303.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 303.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 303.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q175": {"correctOption": 2, "explanation": {"en": "η = (1 − 371/696)×100% = 46.7%.", "hi": "η = (1 − 371/696)×100% = 46.7%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.7%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.7%।"]}}, "physics-electrostatic-potential-and-capacitance_Q176": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.46.", "hi": "Q = (1/R)√(L/C) = 6.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.46।"]}}, "physics-electrostatic-potential-and-capacitance_Q177": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 661.77 Hz.", "hi": "f′ = 661.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 661.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 661.77 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q178": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q179": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(0.9%) + 4(1.0%) + 3(2.0%) = 13.6%.", "hi": "ΔZ/Z = 13.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.9)+4(1.0)+3(2.0).", "Total = 13.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.6%।"]}}, "physics-electrostatic-potential-and-capacitance_Q180": {"correctOption": 2, "explanation": {"en": "v_top = 42 cos45°, R = v_top²/g = 88.2 m.", "hi": "R = (u cos45°)²/g = 88.2 m।"}, "steps": {"en": ["At peak, v = 42 cos45°.", "R = v²/10 = 88.2 m."], "hi": ["शीर्ष पर v = 42 cos45°।", "R = 88.2 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q181": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 122.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 122.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 122.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 122.14 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q182": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1625.0 kg·m².", "hi": "I = 1.25 MR² = 1625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1625.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q183": {"correctOption": 1, "explanation": {"en": "η = (1 − 385/675)×100% = 42.96%.", "hi": "η = (1 − 385/675)×100% = 42.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.96%।"]}}, "physics-electrostatic-potential-and-capacitance_Q184": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 21.13.", "hi": "Q = (1/R)√(L/C) = 21.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.13।"]}}, "physics-electrostatic-potential-and-capacitance_Q185": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 542.53 Hz.", "hi": "f′ = 542.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 542.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 542.53 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q186": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.727 m/s².", "hi": "a_w = 2.727 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.727 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.727 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q187": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 4(2.3%) + 2(2.7%) = 20.0%.", "hi": "ΔZ/Z = 20.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+4(2.3)+2(2.7).", "Total = 20.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q188": {"correctOption": 2, "explanation": {"en": "v_top = 48 cos15°, R = v_top²/g = 214.97 m.", "hi": "R = (u cos15°)²/g = 214.97 m।"}, "steps": {"en": ["At peak, v = 48 cos15°.", "R = v²/10 = 214.97 m."], "hi": ["शीर्ष पर v = 48 cos15°।", "R = 214.97 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q189": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 118.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 118.22 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q190": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q191": {"correctOption": 2, "explanation": {"en": "η = (1 − 400/1051)×100% = 61.94%.", "hi": "η = (1 − 400/1051)×100% = 61.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.94%।"]}}, "physics-electrostatic-potential-and-capacitance_Q192": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.43.", "hi": "Q = (1/R)√(L/C) = 6.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.43।"]}}, "physics-electrostatic-potential-and-capacitance_Q193": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 325.11 Hz.", "hi": "f′ = 325.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 325.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 325.11 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q194": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.667 m/s².", "hi": "a_w = 0.667 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.667 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.667 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q195": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 1(2.5%) + 2(2.4%) = 13.9%.", "hi": "ΔZ/Z = 13.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+1(2.5)+2(2.4).", "Total = 13.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q196": {"correctOption": 1, "explanation": {"en": "v_top = 18 cos30°, R = v_top²/g = 24.3 m.", "hi": "R = (u cos30°)²/g = 24.3 m।"}, "steps": {"en": ["At peak, v = 18 cos30°.", "R = v²/10 = 24.3 m."], "hi": ["शीर्ष पर v = 18 cos30°।", "R = 24.3 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q197": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.31 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.31 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q198": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1215.0 kg·m².", "hi": "I = 1.25 MR² = 1215.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1215.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1215.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q199": {"correctOption": 3, "explanation": {"en": "η = (1 − 377/826)×100% = 54.36%.", "hi": "η = (1 − 377/826)×100% = 54.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.36%।"]}}, "physics-electrostatic-potential-and-capacitance_Q200": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 50.0.", "hi": "Q = (1/R)√(L/C) = 50.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.0।"]}}, "physics-electrostatic-potential-and-capacitance_Q201": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 399.42 Hz.", "hi": "f′ = 399.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 399.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 399.42 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q202": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 3(1.4%) + 3(2.0%) = 12.0%.", "hi": "ΔZ/Z = 12.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+3(1.4)+3(2.0).", "Total = 12.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.0%।"]}}, "physics-electrostatic-potential-and-capacitance_Q203": {"correctOption": 3, "explanation": {"en": "v_top = 55 cos53°, R = v_top²/g = 109.56 m.", "hi": "R = (u cos53°)²/g = 109.56 m।"}, "steps": {"en": ["At peak, v = 55 cos53°.", "R = v²/10 = 109.56 m."], "hi": ["शीर्ष पर v = 55 cos53°।", "R = 109.56 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q204": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.58 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q205": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 247.5 kg·m².", "hi": "I = 1.25 MR² = 247.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 247.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 247.5 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q206": {"correctOption": 0, "explanation": {"en": "η = (1 − 361/1049)×100% = 65.59%.", "hi": "η = (1 − 361/1049)×100% = 65.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.59%।"]}}, "physics-electrostatic-potential-and-capacitance_Q207": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 36.36.", "hi": "Q = (1/R)√(L/C) = 36.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.36।"]}}, "physics-electrostatic-potential-and-capacitance_Q208": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 709.97 Hz.", "hi": "f′ = 709.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 709.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 709.97 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q209": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.06 m/s².", "hi": "a_w = 1.06 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.06 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.06 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q210": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.0%) + 1(1.1%) + 2(0.4%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.0)+1(1.1)+2(0.4).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q211": {"correctOption": 3, "explanation": {"en": "v_top = 32 cos15°, R = v_top²/g = 95.54 m.", "hi": "R = (u cos15°)²/g = 95.54 m।"}, "steps": {"en": ["At peak, v = 32 cos15°.", "R = v²/10 = 95.54 m."], "hi": ["शीर्ष पर v = 32 cos15°।", "R = 95.54 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q212": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.12 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.12 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q213": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q214": {"correctOption": 0, "explanation": {"en": "η = (1 − 341/1077)×100% = 68.34%.", "hi": "η = (1 − 341/1077)×100% = 68.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.34%।"]}}, "physics-electrostatic-potential-and-capacitance_Q215": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 39.84.", "hi": "Q = (1/R)√(L/C) = 39.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.84।"]}}, "physics-electrostatic-potential-and-capacitance_Q216": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 273.71 Hz.", "hi": "f′ = 273.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 273.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 273.71 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q217": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q218": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.9%) + 2(0.6%) + 3(3.2%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.9)+2(0.6)+3(3.2).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q219": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q220": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 141.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 141.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 141.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 141.94 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q221": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3000.0 kg·m².", "hi": "I = 1.25 MR² = 3000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3000.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q222": {"correctOption": 1, "explanation": {"en": "η = (1 − 316/696)×100% = 54.6%.", "hi": "η = (1 − 316/696)×100% = 54.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.6%।"]}}, "physics-electrostatic-potential-and-capacitance_Q223": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.67.", "hi": "Q = (1/R)√(L/C) = 10.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.67।"]}}, "physics-electrostatic-potential-and-capacitance_Q224": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 848.4 Hz.", "hi": "f′ = 848.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 848.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 848.4 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q225": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q226": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.6%) + 2(1.6%) + 4(1.9%) = 13.2%.", "hi": "ΔZ/Z = 13.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.6)+2(1.6)+4(1.9).", "Total = 13.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q227": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos37°, R = v_top²/g = 214.56 m.", "hi": "R = (u cos37°)²/g = 214.56 m।"}, "steps": {"en": ["At peak, v = 58 cos37°.", "R = v²/10 = 214.56 m."], "hi": ["शीर्ष पर v = 58 cos37°।", "R = 214.56 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q228": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 186.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 186.52 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q229": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 585.0 kg·m².", "hi": "I = 1.25 MR² = 585.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 585.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 585.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q230": {"correctOption": 1, "explanation": {"en": "η = (1 − 332/656)×100% = 49.39%.", "hi": "η = (1 − 332/656)×100% = 49.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 49.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 49.39%।"]}}, "physics-electrostatic-potential-and-capacitance_Q231": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 26.73.", "hi": "Q = (1/R)√(L/C) = 26.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.73।"]}}, "physics-electrostatic-potential-and-capacitance_Q232": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 521.75 Hz.", "hi": "f′ = 521.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 521.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 521.75 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q233": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q234": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(3.3%) + 2(1.5%) + 4(3.3%) = 26.1%.", "hi": "ΔZ/Z = 26.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.3)+2(1.5)+4(3.3).", "Total = 26.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q235": {"correctOption": 2, "explanation": {"en": "v_top = 58 cos53°, R = v_top²/g = 121.84 m.", "hi": "R = (u cos53°)²/g = 121.84 m।"}, "steps": {"en": ["At peak, v = 58 cos53°.", "R = v²/10 = 121.84 m."], "hi": ["शीर्ष पर v = 58 cos53°।", "R = 121.84 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q236": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.56 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q237": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q238": {"correctOption": 0, "explanation": {"en": "η = (1 − 400/911)×100% = 56.09%.", "hi": "η = (1 − 400/911)×100% = 56.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.09%।"]}}, "physics-electrostatic-potential-and-capacitance_Q239": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.32.", "hi": "Q = (1/R)√(L/C) = 9.32।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.32."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.32।"]}}, "physics-electrostatic-potential-and-capacitance_Q240": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 761.81 Hz.", "hi": "f′ = 761.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 761.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 761.81 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q241": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q242": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.9%) + 2(2.4%) + 4(2.0%) = 15.5%.", "hi": "ΔZ/Z = 15.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.9)+2(2.4)+4(2.0).", "Total = 15.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.5%।"]}}, "physics-electrostatic-potential-and-capacitance_Q243": {"correctOption": 0, "explanation": {"en": "v_top = 22 cos53°, R = v_top²/g = 17.53 m.", "hi": "R = (u cos53°)²/g = 17.53 m।"}, "steps": {"en": ["At peak, v = 22 cos53°.", "R = v²/10 = 17.53 m."], "hi": ["शीर्ष पर v = 22 cos53°।", "R = 17.53 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q244": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 142.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 142.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 142.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 142.86 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q245": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1120.0 kg·m².", "hi": "I = 1.25 MR² = 1120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1120.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q246": {"correctOption": 0, "explanation": {"en": "η = (1 − 278/517)×100% = 46.23%.", "hi": "η = (1 − 278/517)×100% = 46.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.23%।"]}}, "physics-electrostatic-potential-and-capacitance_Q247": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 9.82.", "hi": "Q = (1/R)√(L/C) = 9.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.82।"]}}, "physics-electrostatic-potential-and-capacitance_Q248": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 507.28 Hz.", "hi": "f′ = 507.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 507.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 507.28 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q249": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q250": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.9%) + 3(3.3%) + 4(3.1%) = 26.1%.", "hi": "ΔZ/Z = 26.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.9)+3(3.3)+4(3.1).", "Total = 26.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q251": {"correctOption": 0, "explanation": {"en": "v_top = 34 cos30°, R = v_top²/g = 86.7 m.", "hi": "R = (u cos30°)²/g = 86.7 m।"}, "steps": {"en": ["At peak, v = 34 cos30°.", "R = v²/10 = 86.7 m."], "hi": ["शीर्ष पर v = 34 cos30°।", "R = 86.7 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q252": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 189.47 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 189.47 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 189.47 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 189.47 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q253": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2520.0 kg·m².", "hi": "I = 1.25 MR² = 2520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2520.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q254": {"correctOption": 3, "explanation": {"en": "η = (1 − 419/657)×100% = 36.23%.", "hi": "η = (1 − 419/657)×100% = 36.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 36.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 36.23%।"]}}, "physics-electrostatic-potential-and-capacitance_Q255": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 15.04.", "hi": "Q = (1/R)√(L/C) = 15.04।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.04."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.04।"]}}, "physics-electrostatic-potential-and-capacitance_Q256": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 982.97 Hz.", "hi": "f′ = 982.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 982.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 982.97 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q257": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.414 m/s².", "hi": "a_w = 5.414 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.414 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.414 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q258": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 3(3.4%) + 1(0.4%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+3(3.4)+1(0.4).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-electrostatic-potential-and-capacitance_Q259": {"correctOption": 0, "explanation": {"en": "v_top = 29 cos45°, R = v_top²/g = 42.05 m.", "hi": "R = (u cos45°)²/g = 42.05 m।"}, "steps": {"en": ["At peak, v = 29 cos45°.", "R = v²/10 = 42.05 m."], "hi": ["शीर्ष पर v = 29 cos45°।", "R = 42.05 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q260": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 144.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 144.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 144.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 144.44 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q261": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 605.0 kg·m².", "hi": "I = 1.25 MR² = 605.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 605.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 605.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q262": {"correctOption": 2, "explanation": {"en": "η = (1 − 260/981)×100% = 73.5%.", "hi": "η = (1 − 260/981)×100% = 73.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.5%।"]}}, "physics-electrostatic-potential-and-capacitance_Q263": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 23.44.", "hi": "Q = (1/R)√(L/C) = 23.44।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.44."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.44।"]}}, "physics-electrostatic-potential-and-capacitance_Q264": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 898.85 Hz.", "hi": "f′ = 898.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 898.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 898.85 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q265": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.546 m/s².", "hi": "a_w = 2.546 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.546 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.546 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q266": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 2(1.3%) + 2(1.2%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+2(1.3)+2(1.2).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-electrostatic-potential-and-capacitance_Q267": {"correctOption": 1, "explanation": {"en": "v_top = 15 cos30°, R = v_top²/g = 16.88 m.", "hi": "R = (u cos30°)²/g = 16.88 m।"}, "steps": {"en": ["At peak, v = 15 cos30°.", "R = v²/10 = 16.88 m."], "hi": ["शीर्ष पर v = 15 cos30°।", "R = 16.88 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q268": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 209.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 209.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 209.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 209.3 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q269": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1058.75 kg·m².", "hi": "I = 1.25 MR² = 1058.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1058.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1058.75 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q270": {"correctOption": 1, "explanation": {"en": "η = (1 − 349/1157)×100% = 69.84%.", "hi": "η = (1 − 349/1157)×100% = 69.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.84%।"]}}, "physics-electrostatic-potential-and-capacitance_Q271": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 121.63.", "hi": "Q = (1/R)√(L/C) = 121.63।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 121.63."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 121.63।"]}}, "physics-electrostatic-potential-and-capacitance_Q272": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 889.79 Hz.", "hi": "f′ = 889.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 889.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 889.79 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q273": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.7%) + 4(1.3%) + 1(1.4%) = 10.1%.", "hi": "ΔZ/Z = 10.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.7)+4(1.3)+1(1.4).", "Total = 10.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q274": {"correctOption": 0, "explanation": {"en": "v_top = 20 cos37°, R = v_top²/g = 25.51 m.", "hi": "R = (u cos37°)²/g = 25.51 m।"}, "steps": {"en": ["At peak, v = 20 cos37°.", "R = v²/10 = 25.51 m."], "hi": ["शीर्ष पर v = 20 cos37°।", "R = 25.51 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q275": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 161.54 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 161.54 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 161.54 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 161.54 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q276": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4140.0 kg·m².", "hi": "I = 1.25 MR² = 4140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4140.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q277": {"correctOption": 2, "explanation": {"en": "η = (1 − 245/1153)×100% = 78.75%.", "hi": "η = (1 − 245/1153)×100% = 78.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.75%।"]}}, "physics-electrostatic-potential-and-capacitance_Q278": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.51.", "hi": "Q = (1/R)√(L/C) = 13.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.51।"]}}, "physics-electrostatic-potential-and-capacitance_Q279": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 828.54 Hz.", "hi": "f′ = 828.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 828.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 828.54 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q280": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.2%) + 3(1.7%) + 2(3.4%) = 16.3%.", "hi": "ΔZ/Z = 16.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.2)+3(1.7)+2(3.4).", "Total = 16.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.3%।"]}}, "physics-electrostatic-potential-and-capacitance_Q281": {"correctOption": 1, "explanation": {"en": "v_top = 12 cos60°, R = v_top²/g = 3.6 m.", "hi": "R = (u cos60°)²/g = 3.6 m।"}, "steps": {"en": ["At peak, v = 12 cos60°.", "R = v²/10 = 3.6 m."], "hi": ["शीर्ष पर v = 12 cos60°।", "R = 3.6 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q282": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.56 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q283": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q284": {"correctOption": 0, "explanation": {"en": "η = (1 − 311/486)×100% = 36.01%.", "hi": "η = (1 − 311/486)×100% = 36.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 36.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 36.01%।"]}}, "physics-electrostatic-potential-and-capacitance_Q285": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 17.54.", "hi": "Q = (1/R)√(L/C) = 17.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.54।"]}}, "physics-electrostatic-potential-and-capacitance_Q286": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 740.76 Hz.", "hi": "f′ = 740.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 740.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 740.76 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q287": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q288": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.7%) + 1(0.4%) + 3(0.5%) = 18.1%.", "hi": "ΔZ/Z = 18.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.7)+1(0.4)+3(0.5).", "Total = 18.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.1%।"]}}, "physics-electrostatic-potential-and-capacitance_Q289": {"correctOption": 2, "explanation": {"en": "v_top = 41 cos53°, R = v_top²/g = 60.88 m.", "hi": "R = (u cos53°)²/g = 60.88 m।"}, "steps": {"en": ["At peak, v = 41 cos53°.", "R = v²/10 = 60.88 m."], "hi": ["शीर्ष पर v = 41 cos53°।", "R = 60.88 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q290": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 137.37 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 137.37 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q291": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2.5 kg·m².", "hi": "I = 1.25 MR² = 2.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2.5 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q292": {"correctOption": 1, "explanation": {"en": "η = (1 − 283/457)×100% = 38.07%.", "hi": "η = (1 − 283/457)×100% = 38.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.07%।"]}}, "physics-electrostatic-potential-and-capacitance_Q293": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 25.47.", "hi": "Q = (1/R)√(L/C) = 25.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.47।"]}}, "physics-electrostatic-potential-and-capacitance_Q294": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 664.83 Hz.", "hi": "f′ = 664.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 664.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 664.83 Hz।"]}}, "physics-electrostatic-potential-and-capacitance_Q295": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.949 m/s².", "hi": "a_w = 4.949 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.949 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.949 m/s²।"]}}, "physics-electrostatic-potential-and-capacitance_Q296": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(2.1%) + 3(3.1%) + 3(2.4%) = 24.9%.", "hi": "ΔZ/Z = 24.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.1)+3(3.1)+3(2.4).", "Total = 24.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.9%।"]}}, "physics-electrostatic-potential-and-capacitance_Q297": {"correctOption": 0, "explanation": {"en": "v_top = 32 cos45°, R = v_top²/g = 51.2 m.", "hi": "R = (u cos45°)²/g = 51.2 m।"}, "steps": {"en": ["At peak, v = 32 cos45°.", "R = v²/10 = 51.2 m."], "hi": ["शीर्ष पर v = 32 cos45°।", "R = 51.2 m।"]}}, "physics-electrostatic-potential-and-capacitance_Q298": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.76 N।"]}}, "physics-electrostatic-potential-and-capacitance_Q299": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1250.0 kg·m².", "hi": "I = 1.25 MR² = 1250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1250.0 kg·m²।"]}}, "physics-electrostatic-potential-and-capacitance_Q300": {"correctOption": 0, "explanation": {"en": "η = (1 − 264/628)×100% = 57.96%.", "hi": "η = (1 − 264/628)×100% = 57.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.96%।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-electrostatic-potential-and-capacitance"] = {
+  "questions": [
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A parallel-plate capacitor of capacitance 6 μF has a dielectric slab of constant K = 2 inserted to fill half the plate separation (full plate area). Find the new capacitance.",
+        "hi": "6 μF धारिता के समानांतर प्लेट संधारित्र में प्लेटों के बीच की आधी दूरी (पूर्ण क्षेत्रफल) में K = 2 परावैद्युतांक की पट्टिका रखी जाती है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A 2 μF capacitor charged to 10 V is isolated and connected in parallel to an uncharged 4 μF capacitor. Calculate the electrostatic energy dissipated as heat.",
+        "hi": "10 V तक आवेशित 2 μF के संधारित्र को अलग कर एक अनावेशित 4 μF संधारित्र के साथ समानांतर क्रम में जोड़ा जाता है। ऊष्मा के रूप में क्षयित स्थिरवैद्युत ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400/3",
+          "hi": "400/3"
+        },
+        {
+          "en": "100/3",
+          "hi": "100/3"
+        },
+        {
+          "en": "200/3 μJ",
+          "hi": "200/3 μJ"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q003",
+      "difficulty": "Easy",
+      "topic": "Equipotential Surfaces",
+      "subtopic": "Field-Surface Angle",
+      "question": {
+        "en": "What angle do electric field lines always make with an equipotential surface?",
+        "hi": "विद्युत क्षेत्र रेखाएँ समविभव पृष्ठ के साथ सदैव कितने अंश का कोण बनाती हैं?"
+      },
+      "options": [
+        {
+          "en": "0° (parallel)",
+          "hi": "0° (समानांतर)"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90° (perpendicular)",
+          "hi": "90° (लंबवत)"
+        },
+        {
+          "en": "180°",
+          "hi": "180°"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q004",
+      "difficulty": "Easy",
+      "topic": "Conductors",
+      "subtopic": "Interior Potential",
+      "question": {
+        "en": "Inside a charged hollow spherical conductor in electrostatic equilibrium, how do the electric field E and potential V behave?",
+        "hi": "स्थिरवैद्युत साम्यावस्था में आवेशित खोखले गोलीय चालक के भीतर विद्युत क्षेत्र E और विभव V कैसे रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "E = 0 and V = 0",
+          "hi": "E = 0 और V = 0"
+        },
+        {
+          "en": "Both E and V vary as 1/r",
+          "hi": "E और V दोनों 1/r के अनुसार बदलते हैं"
+        },
+        {
+          "en": "E = 0 and V is constant (equal to surface potential)",
+          "hi": "E = 0 और V नियत (सतह के विभव के बराबर)"
+        },
+        {
+          "en": "E is constant and V = 0",
+          "hi": "E नियत और V = 0"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q005",
+      "difficulty": "Medium",
+      "topic": "Dielectrics",
+      "subtopic": "Battery Connected vs Disconnected",
+      "question": {
+        "en": "A dielectric slab (K > 1) is inserted into a parallel-plate capacitor while it remains connected to a constant-voltage battery. Which quantity decreases?",
+        "hi": "एक समानांतर पट्टिका संधारित्र को नियत वोल्टता की बैटरी से जोड़े रखकर उसमें परावैद्युत पट्टिका (K > 1) डाली जाती है। कौन सी राशि घटती है?"
+      },
+      "options": [
+        {
+          "en": "Stored electrostatic energy",
+          "hi": "संचित स्थिरवैद्युत ऊर्जा"
+        },
+        {
+          "en": "None of charge, energy, or capacitance decreases (all increase or stay constant)",
+          "hi": "आवेश, ऊर्जा या धारिता में से कोई नहीं घटती"
+        },
+        {
+          "en": "Charge on the plates",
+          "hi": "पट्टिकाओं पर आवेश"
+        },
+        {
+          "en": "Capacitance",
+          "hi": "धारिता"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q006",
+      "difficulty": "Medium",
+      "topic": "Electric Dipole",
+      "subtopic": "Equatorial Potential",
+      "question": {
+        "en": "What is the electrostatic potential at every point on the equatorial plane of an ideal electric dipole?",
+        "hi": "एक आदर्श विद्युत द्विध्रुव के निरक्षीय तल के प्रत्येक बिंदु पर स्थिरवैद्युत विभव कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "p / (4πε₀r²)",
+          "hi": "p / (4πε₀r²)"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "−p / (4πε₀r²)",
+          "hi": "−p / (4πε₀r²)"
+        },
+        {
+          "en": "2p / (4πε₀r²)",
+          "hi": "2p / (4πε₀r²)"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q007",
+      "difficulty": "Hard",
+      "topic": "Capacitor Sharing",
+      "subtopic": "Energy Loss on Connection",
+      "question": {
+        "en": "When two isolated charged capacitors at different potentials are connected in parallel, why is total electrostatic energy reduced?",
+        "hi": "भिन्न विभवों वाले दो आवेशित संधारित्रों को समानांतर जोड़ने पर कुल स्थिरवैद्युत ऊर्जा कम क्यों हो जाती है?"
+      },
+      "options": [
+        {
+          "en": "Total charge is not conserved",
+          "hi": "कुल आवेश संरक्षित नहीं रहता"
+        },
+        {
+          "en": "Capacitance decreases in parallel",
+          "hi": "समानांतर क्रम में धारिता घटती है"
+        },
+        {
+          "en": "Energy is dissipated as heat in the connecting wires and electromagnetic radiation",
+          "hi": "ऊर्जा संयोजक तारों में ऊष्मा और विद्युतचुंबकीय विकिरण के रूप में क्षयित होती है"
+        },
+        {
+          "en": "Potential energy turns into gravitational energy",
+          "hi": "ऊर्जा गुरुत्वीय स्थितिज ऊर्जा में बदलती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Spherical Capacitor",
+      "subtopic": "Earth Capacitance",
+      "question": {
+        "en": "Taking Earth as an isolated conducting sphere of radius R = 6400 km, what is its approximate electrical capacitance?",
+        "hi": "पृथ्वी को R = 6400 km त्रिज्या का विलगित चालक गोला मानकर इसकी लगभग विद्युत धारिता कितनी होती है?"
+      },
+      "options": [
+        {
+          "en": "711 μF",
+          "hi": "711 μF"
+        },
+        {
+          "en": "711 pF",
+          "hi": "711 pF"
+        },
+        {
+          "en": "7.11 F",
+          "hi": "7.11 F"
+        },
+        {
+          "en": "71.1 mF",
+          "hi": "71.1 mF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q009",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 2 mC charge across a 15 V potential difference in a precision laboratory experiment requires how much external work?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "60 mJ",
+          "hi": "60 mJ"
+        },
+        {
+          "en": "30 mJ",
+          "hi": "30 mJ"
+        },
+        {
+          "en": "35 mJ",
+          "hi": "35 mJ"
+        },
+        {
+          "en": "40 mJ",
+          "hi": "40 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q010",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 4 μF capacitor is charged to 10 V in a precision laboratory experiment. Calculate the stored energy.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक 4 μF संधारित्र को 10 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 μJ",
+          "hi": "200 μJ"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        },
+        {
+          "en": "40 μJ",
+          "hi": "40 μJ"
+        },
+        {
+          "en": "300 μJ",
+          "hi": "300 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q011",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 12 μF are wired in series in a precision laboratory experiment. Find the equivalent capacitance.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 6 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 μF",
+          "hi": "18 μF"
+        },
+        {
+          "en": "4 μF",
+          "hi": "4 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "9 μF",
+          "hi": "9 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q012",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 10x) V in a precision laboratory experiment, find the x-component of electric field at x = 2 m.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में यदि विद्युत विभव V(x) = (−3x² + 10x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        },
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q013",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 10 V merge into one large drop in a precision laboratory experiment. Find the large drop's potential.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 10 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q014",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 10 μF air capacitor in a precision laboratory experiment has its area split equally between two dielectrics K₁ = 2 and K₂ = 4 in parallel. Find the new capacitance.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 10 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 2 और K₂ = 4 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "20 μF",
+          "hi": "20 μF"
+        },
+        {
+          "en": "40 μF",
+          "hi": "40 μF"
+        },
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q015",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 30 V is connected across an uncharged 4 μF capacitor in a precision laboratory experiment. Find the common potential.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 30 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q016",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +4 μC lie on a circle of radius 0.9 m in a precision laboratory experiment. What is the electric potential at the center?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 0.9 m त्रिज्या के वृत्त पर कुल +4 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "40 kV",
+          "hi": "40 kV"
+        },
+        {
+          "en": "80 kV",
+          "hi": "80 kV"
+        },
+        {
+          "en": "50 kV",
+          "hi": "50 kV"
+        },
+        {
+          "en": "4 kV",
+          "hi": "4 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q017",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 120 μJ in a precision laboratory experiment is filled completely with a dielectric of K = 2. Find the new stored energy.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 120 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 2 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q018",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 12 pF in a precision laboratory experiment. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक वायु संधारित्र की धारिता 12 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "3 pF",
+          "hi": "3 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q019",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a precision laboratory experiment, the electrostatic energy density is 5 J/m³. What does it become if the electric field triples?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 5 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "15 J/m³",
+          "hi": "15 J/m³"
+        },
+        {
+          "en": "45 J/m³",
+          "hi": "45 J/m³"
+        },
+        {
+          "en": "5 J/m³",
+          "hi": "5 J/m³"
+        },
+        {
+          "en": "50 J/m³",
+          "hi": "50 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 2 μF capacitor with 1 mm plate gap is charged to 100 V in a precision laboratory experiment. Find the attractive force between its plates.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 1 mm पट्टिका अंतराल वाले 2 μF संधारित्र को 100 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q021",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 3 mC charge across a 15 V potential difference for an ideal mechanical assembly requires how much external work?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 3 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "90 mJ",
+          "hi": "90 mJ"
+        },
+        {
+          "en": "5 mJ",
+          "hi": "5 mJ"
+        },
+        {
+          "en": "55 mJ",
+          "hi": "55 mJ"
+        },
+        {
+          "en": "45 mJ",
+          "hi": "45 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q022",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 6 μF capacitor is charged to 10 V for an ideal mechanical assembly. Calculate the stored energy.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक 6 μF संधारित्र को 10 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "300 μJ",
+          "hi": "300 μJ"
+        },
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q023",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 12 μF are wired in series for an ideal mechanical assembly. Find the equivalent capacitance.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 12 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 μF",
+          "hi": "24 μF"
+        },
+        {
+          "en": "6 μF",
+          "hi": "6 μF"
+        },
+        {
+          "en": "2 μF",
+          "hi": "2 μF"
+        },
+        {
+          "en": "12 μF",
+          "hi": "12 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q024",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 10x) V for an ideal mechanical assembly, find the x-component of electric field at x = 2 m.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए यदि विद्युत विभव V(x) = (−4x² + 10x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q025",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 10 V merge into one large drop for an ideal mechanical assembly. Find the large drop's potential.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 10 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "270 V",
+          "hi": "270 V"
+        },
+        {
+          "en": "110 V",
+          "hi": "110 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q026",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 20 μF air capacitor for an ideal mechanical assembly has its area split equally between two dielectrics K₁ = 2 and K₂ = 4 in parallel. Find the new capacitance.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 20 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 2 और K₂ = 4 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "40 μF",
+          "hi": "40 μF"
+        },
+        {
+          "en": "70 μF",
+          "hi": "70 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q027",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 30 V is connected across an uncharged 8 μF capacitor for an ideal mechanical assembly. Find the common potential.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 30 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q028",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +5 μC lie on a circle of radius 0.9 m for an ideal mechanical assembly. What is the electric potential at the center?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 0.9 m त्रिज्या के वृत्त पर कुल +5 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "100 kV",
+          "hi": "100 kV"
+        },
+        {
+          "en": "50 kV",
+          "hi": "50 kV"
+        },
+        {
+          "en": "60 kV",
+          "hi": "60 kV"
+        },
+        {
+          "en": "5 kV",
+          "hi": "5 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q029",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 240 μJ for an ideal mechanical assembly is filled completely with a dielectric of K = 2. Find the new stored energy.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 240 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 2 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "140 μJ",
+          "hi": "140 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q030",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 24 pF for an ideal mechanical assembly. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक वायु संधारित्र की धारिता 24 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "6 pF",
+          "hi": "6 pF"
+        },
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q031",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for an ideal mechanical assembly, the electrostatic energy density is 7 J/m³. What does it become if the electric field triples?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 7 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "21 J/m³",
+          "hi": "21 J/m³"
+        },
+        {
+          "en": "63 J/m³",
+          "hi": "63 J/m³"
+        },
+        {
+          "en": "7 J/m³",
+          "hi": "7 J/m³"
+        },
+        {
+          "en": "68 J/m³",
+          "hi": "68 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 4 μF capacitor with 1 mm plate gap is charged to 100 V for an ideal mechanical assembly. Find the attractive force between its plates.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 1 mm पट्टिका अंतराल वाले 4 μF संधारित्र को 100 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q033",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 4 mC charge across a 15 V potential difference during a controlled physics trial requires how much external work?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 4 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "120 mJ",
+          "hi": "120 mJ"
+        },
+        {
+          "en": "60 mJ",
+          "hi": "60 mJ"
+        },
+        {
+          "en": "65 mJ",
+          "hi": "65 mJ"
+        },
+        {
+          "en": "70 mJ",
+          "hi": "70 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q034",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 8 μF capacitor is charged to 10 V during a controlled physics trial. Calculate the stored energy.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक 8 μF संधारित्र को 10 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 μJ",
+          "hi": "800 μJ"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        },
+        {
+          "en": "500 μJ",
+          "hi": "500 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q035",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 12 μF are wired in series during a controlled physics trial. Find the equivalent capacitance.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 18 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "72/5 μF",
+          "hi": "72/5 μF"
+        },
+        {
+          "en": "36/5 μF",
+          "hi": "36/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q036",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 10x) V during a controlled physics trial, find the x-component of electric field at x = 2 m.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान यदि विद्युत विभव V(x) = (−5x² + 10x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q037",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 10 V merge into one large drop during a controlled physics trial. Find the large drop's potential.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 10 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "640 V",
+          "hi": "640 V"
+        },
+        {
+          "en": "180 V",
+          "hi": "180 V"
+        },
+        {
+          "en": "160 V",
+          "hi": "160 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q038",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 30 μF air capacitor during a controlled physics trial has its area split equally between two dielectrics K₁ = 2 and K₂ = 4 in parallel. Find the new capacitance.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 30 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 2 और K₂ = 4 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 μF",
+          "hi": "90 μF"
+        },
+        {
+          "en": "180 μF",
+          "hi": "180 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "100 μF",
+          "hi": "100 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q039",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 30 V is connected across an uncharged 12 μF capacitor during a controlled physics trial. Find the common potential.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 30 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q040",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +6 μC lie on a circle of radius 0.9 m during a controlled physics trial. What is the electric potential at the center?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 0.9 m त्रिज्या के वृत्त पर कुल +6 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "120 kV",
+          "hi": "120 kV"
+        },
+        {
+          "en": "70 kV",
+          "hi": "70 kV"
+        },
+        {
+          "en": "6 kV",
+          "hi": "6 kV"
+        },
+        {
+          "en": "60 kV",
+          "hi": "60 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q041",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 360 μJ during a controlled physics trial is filled completely with a dielectric of K = 2. Find the new stored energy.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 360 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 2 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 μJ",
+          "hi": "180 μJ"
+        },
+        {
+          "en": "720 μJ",
+          "hi": "720 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "200 μJ",
+          "hi": "200 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q042",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 36 pF during a controlled physics trial. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक वायु संधारित्र की धारिता 36 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "36 pF",
+          "hi": "36 pF"
+        },
+        {
+          "en": "9 pF",
+          "hi": "9 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q043",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region during a controlled physics trial, the electrostatic energy density is 9 J/m³. What does it become if the electric field triples?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 9 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "27 J/m³",
+          "hi": "27 J/m³"
+        },
+        {
+          "en": "9 J/m³",
+          "hi": "9 J/m³"
+        },
+        {
+          "en": "86 J/m³",
+          "hi": "86 J/m³"
+        },
+        {
+          "en": "81 J/m³",
+          "hi": "81 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 6 μF capacitor with 1 mm plate gap is charged to 100 V during a controlled physics trial. Find the attractive force between its plates.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 1 mm पट्टिका अंतराल वाले 6 μF संधारित्र को 100 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q045",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 5 mC charge across a 15 V potential difference in a calibrated measurement setup requires how much external work?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 5 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "150 mJ",
+          "hi": "150 mJ"
+        },
+        {
+          "en": "3 mJ",
+          "hi": "3 mJ"
+        },
+        {
+          "en": "85 mJ",
+          "hi": "85 mJ"
+        },
+        {
+          "en": "75 mJ",
+          "hi": "75 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q046",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 10 μF capacitor is charged to 10 V in a calibrated measurement setup. Calculate the stored energy.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक 10 μF संधारित्र को 10 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 μJ",
+          "hi": "500 μJ"
+        },
+        {
+          "en": "1000 μJ",
+          "hi": "1000 μJ"
+        },
+        {
+          "en": "100 μJ",
+          "hi": "100 μJ"
+        },
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q047",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 12 μF are wired in series in a calibrated measurement setup. Find the equivalent capacitance.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 24 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 μF",
+          "hi": "36 μF"
+        },
+        {
+          "en": "14 μF",
+          "hi": "14 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "16 μF",
+          "hi": "16 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q048",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 10x) V in a calibrated measurement setup, find the x-component of electric field at x = 2 m.",
+        "hi": "एक अंशांकित मापन व्यवस्था में यदि विद्युत विभव V(x) = (−6x² + 10x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "-14 V/m",
+          "hi": "-14 V/m"
+        },
+        {
+          "en": "18 V/m",
+          "hi": "18 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q049",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 10 V merge into one large drop in a calibrated measurement setup. Find the large drop's potential.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 10 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "1250 V",
+          "hi": "1250 V"
+        },
+        {
+          "en": "250 V",
+          "hi": "250 V"
+        },
+        {
+          "en": "270 V",
+          "hi": "270 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q050",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 40 μF air capacitor in a calibrated measurement setup has its area split equally between two dielectrics K₁ = 2 and K₂ = 4 in parallel. Find the new capacitance.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 40 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 2 और K₂ = 4 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 μF",
+          "hi": "240 μF"
+        },
+        {
+          "en": "80 μF",
+          "hi": "80 μF"
+        },
+        {
+          "en": "130 μF",
+          "hi": "130 μF"
+        },
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q051",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 30 V is connected across an uncharged 16 μF capacitor in a calibrated measurement setup. Find the common potential.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 30 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q052",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +7 μC lie on a circle of radius 0.9 m in a calibrated measurement setup. What is the electric potential at the center?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 0.9 m त्रिज्या के वृत्त पर कुल +7 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "140 kV",
+          "hi": "140 kV"
+        },
+        {
+          "en": "80 kV",
+          "hi": "80 kV"
+        },
+        {
+          "en": "7 kV",
+          "hi": "7 kV"
+        },
+        {
+          "en": "70 kV",
+          "hi": "70 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q053",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 480 μJ in a calibrated measurement setup is filled completely with a dielectric of K = 2. Find the new stored energy.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 480 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 2 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "960 μJ",
+          "hi": "960 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "260 μJ",
+          "hi": "260 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q054",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 48 pF in a calibrated measurement setup. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक वायु संधारित्र की धारिता 48 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        },
+        {
+          "en": "192 pF",
+          "hi": "192 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q055",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a calibrated measurement setup, the electrostatic energy density is 11 J/m³. What does it become if the electric field triples?",
+        "hi": "एक अंशांकित मापन व्यवस्था में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 11 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "99 J/m³",
+          "hi": "99 J/m³"
+        },
+        {
+          "en": "33 J/m³",
+          "hi": "33 J/m³"
+        },
+        {
+          "en": "11 J/m³",
+          "hi": "11 J/m³"
+        },
+        {
+          "en": "104 J/m³",
+          "hi": "104 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 8 μF capacitor with 1 mm plate gap is charged to 100 V in a calibrated measurement setup. Find the attractive force between its plates.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 1 mm पट्टिका अंतराल वाले 8 μF संधारित्र को 100 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q057",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 6 mC charge across a 15 V potential difference within an isolated physical system requires how much external work?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 6 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "180 mJ",
+          "hi": "180 mJ"
+        },
+        {
+          "en": "95 mJ",
+          "hi": "95 mJ"
+        },
+        {
+          "en": "100 mJ",
+          "hi": "100 mJ"
+        },
+        {
+          "en": "90 mJ",
+          "hi": "90 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q058",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 12 μF capacitor is charged to 10 V within an isolated physical system. Calculate the stored energy.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक 12 μF संधारित्र को 10 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "1200 μJ",
+          "hi": "1200 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "700 μJ",
+          "hi": "700 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q059",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 24 μF are wired in series within an isolated physical system. Find the equivalent capacitance.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 6 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/5 μF",
+          "hi": "24/5 μF"
+        },
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        },
+        {
+          "en": "20 μF",
+          "hi": "20 μF"
+        },
+        {
+          "en": "48/5 μF",
+          "hi": "48/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q060",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 14x) V within an isolated physical system, find the x-component of electric field at x = 2 m.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर यदि विद्युत विभव V(x) = (−3x² + 14x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        },
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q061",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 15 V merge into one large drop within an isolated physical system. Find the large drop's potential.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 15 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q062",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 50 μF air capacitor within an isolated physical system has its area split equally between two dielectrics K₁ = 2 and K₂ = 4 in parallel. Find the new capacitance.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 50 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 2 और K₂ = 4 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 μF",
+          "hi": "150 μF"
+        },
+        {
+          "en": "300 μF",
+          "hi": "300 μF"
+        },
+        {
+          "en": "100 μF",
+          "hi": "100 μF"
+        },
+        {
+          "en": "160 μF",
+          "hi": "160 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q063",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 45 V is connected across an uncharged 4 μF capacitor within an isolated physical system. Find the common potential.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 45 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q064",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +8 μC lie on a circle of radius 0.9 m within an isolated physical system. What is the electric potential at the center?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 0.9 m त्रिज्या के वृत्त पर कुल +8 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "160 kV",
+          "hi": "160 kV"
+        },
+        {
+          "en": "80 kV",
+          "hi": "80 kV"
+        },
+        {
+          "en": "90 kV",
+          "hi": "90 kV"
+        },
+        {
+          "en": "8 kV",
+          "hi": "8 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q065",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 600 μJ within an isolated physical system is filled completely with a dielectric of K = 2. Find the new stored energy.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 600 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 2 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 μJ",
+          "hi": "1200 μJ"
+        },
+        {
+          "en": "300 μJ",
+          "hi": "300 μJ"
+        },
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "320 μJ",
+          "hi": "320 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q066",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 60 pF within an isolated physical system. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक वायु संधारित्र की धारिता 60 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "240 pF",
+          "hi": "240 pF"
+        },
+        {
+          "en": "120 pF",
+          "hi": "120 pF"
+        },
+        {
+          "en": "60 pF",
+          "hi": "60 pF"
+        },
+        {
+          "en": "15 pF",
+          "hi": "15 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q067",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region within an isolated physical system, the electrostatic energy density is 13 J/m³. What does it become if the electric field triples?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 13 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "117 J/m³",
+          "hi": "117 J/m³"
+        },
+        {
+          "en": "39 J/m³",
+          "hi": "39 J/m³"
+        },
+        {
+          "en": "13 J/m³",
+          "hi": "13 J/m³"
+        },
+        {
+          "en": "122 J/m³",
+          "hi": "122 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 10 μF capacitor with 1 mm plate gap is charged to 100 V within an isolated physical system. Find the attractive force between its plates.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 1 mm पट्टिका अंतराल वाले 10 μF संधारित्र को 100 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        },
+        {
+          "en": "55 N",
+          "hi": "55 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q069",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 7 mC charge across a 15 V potential difference during a benchtop test observation requires how much external work?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 7 mC आवेश को 15 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "210 mJ",
+          "hi": "210 mJ"
+        },
+        {
+          "en": "110 mJ",
+          "hi": "110 mJ"
+        },
+        {
+          "en": "115 mJ",
+          "hi": "115 mJ"
+        },
+        {
+          "en": "105 mJ",
+          "hi": "105 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q070",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 4 μF capacitor is charged to 20 V during a benchtop test observation. Calculate the stored energy.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक 4 μF संधारित्र को 20 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 μJ",
+          "hi": "800 μJ"
+        },
+        {
+          "en": "1600 μJ",
+          "hi": "1600 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        },
+        {
+          "en": "900 μJ",
+          "hi": "900 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q071",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 24 μF are wired in series during a benchtop test observation. Find the equivalent capacitance.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 12 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 μF",
+          "hi": "36 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "14 μF",
+          "hi": "14 μF"
+        },
+        {
+          "en": "16 μF",
+          "hi": "16 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q072",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 14x) V during a benchtop test observation, find the x-component of electric field at x = 2 m.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान यदि विद्युत विभव V(x) = (−4x² + 14x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q073",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 15 V merge into one large drop during a benchtop test observation. Find the large drop's potential.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 15 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "405 V",
+          "hi": "405 V"
+        },
+        {
+          "en": "155 V",
+          "hi": "155 V"
+        },
+        {
+          "en": "135 V",
+          "hi": "135 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q074",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 10 μF air capacitor during a benchtop test observation has its area split equally between two dielectrics K₁ = 3 and K₂ = 5 in parallel. Find the new capacitance.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 10 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 3 और K₂ = 5 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 μF",
+          "hi": "80 μF"
+        },
+        {
+          "en": "40 μF",
+          "hi": "40 μF"
+        },
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        },
+        {
+          "en": "50 μF",
+          "hi": "50 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q075",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 45 V is connected across an uncharged 8 μF capacitor during a benchtop test observation. Find the common potential.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 45 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "8 identical spherical mercury drops, each charged to a potential of 10 V, coalesce into a single large spherical drop. Find the potential of the combined drop.",
+        "hi": "8 एकसमान गोलाकार पारे की बूँदें, जिनमें प्रत्येक 10 V विभव तक आवेशित है, मिलकर एक बड़ी बूँद बनाती हैं। संयुक्त बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "In a Wheatstone bridge of capacitors, the upper two arms have 2 μF and 4 μF, the lower two arms have 3 μF and 6 μF, and a 10 μF capacitor bridges the middle nodes. Find the equivalent capacitance across the bridge.",
+        "hi": "संधारित्रों के एक व्हीटस्टोन सेतु की ऊपरी दो भुजाओं में 2 μF और 4 μF, निचली दो भुजाओं में 3 μF और 6 μF तथा मध्य विकर्ण में 10 μF का संधारित्र है। सेतु की तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10/3 μF",
+          "hi": "10/3 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q078",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +9 μC lie on a circle of radius 0.9 m during a benchtop test observation. What is the electric potential at the center?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 0.9 m त्रिज्या के वृत्त पर कुल +9 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "180 kV",
+          "hi": "180 kV"
+        },
+        {
+          "en": "90 kV",
+          "hi": "90 kV"
+        },
+        {
+          "en": "100 kV",
+          "hi": "100 kV"
+        },
+        {
+          "en": "9 kV",
+          "hi": "9 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q079",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 120 μJ during a benchtop test observation is filled completely with a dielectric of K = 3. Find the new stored energy.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 120 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 3 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        },
+        {
+          "en": "40 μJ",
+          "hi": "40 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q080",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 72 pF during a benchtop test observation. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक वायु संधारित्र की धारिता 72 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "18 pF",
+          "hi": "18 pF"
+        },
+        {
+          "en": "288 pF",
+          "hi": "288 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q081",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region during a benchtop test observation, the electrostatic energy density is 15 J/m³. What does it become if the electric field triples?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 15 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "135 J/m³",
+          "hi": "135 J/m³"
+        },
+        {
+          "en": "45 J/m³",
+          "hi": "45 J/m³"
+        },
+        {
+          "en": "15 J/m³",
+          "hi": "15 J/m³"
+        },
+        {
+          "en": "140 J/m³",
+          "hi": "140 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 2 μF capacitor with 1 mm plate gap is charged to 200 V during a benchtop test observation. Find the attractive force between its plates.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 1 mm पट्टिका अंतराल वाले 2 μF संधारित्र को 200 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q083",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 2 mC charge across a 25 V potential difference for a standard reference apparatus requires how much external work?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 2 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "100 mJ",
+          "hi": "100 mJ"
+        },
+        {
+          "en": "55 mJ",
+          "hi": "55 mJ"
+        },
+        {
+          "en": "60 mJ",
+          "hi": "60 mJ"
+        },
+        {
+          "en": "50 mJ",
+          "hi": "50 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q084",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 6 μF capacitor is charged to 20 V for a standard reference apparatus. Calculate the stored energy.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक 6 μF संधारित्र को 20 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2400 μJ",
+          "hi": "2400 μJ"
+        },
+        {
+          "en": "1200 μJ",
+          "hi": "1200 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "1300 μJ",
+          "hi": "1300 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q085",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 24 μF are wired in series for a standard reference apparatus. Find the equivalent capacitance.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 18 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 μF",
+          "hi": "42 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "72/7 μF",
+          "hi": "72/7 μF"
+        },
+        {
+          "en": "144/7 μF",
+          "hi": "144/7 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q086",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 14x) V for a standard reference apparatus, find the x-component of electric field at x = 2 m.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए यदि विद्युत विभव V(x) = (−5x² + 14x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q087",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 15 V merge into one large drop for a standard reference apparatus. Find the large drop's potential.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 15 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "240 V",
+          "hi": "240 V"
+        },
+        {
+          "en": "960 V",
+          "hi": "960 V"
+        },
+        {
+          "en": "260 V",
+          "hi": "260 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q088",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 20 μF air capacitor for a standard reference apparatus has its area split equally between two dielectrics K₁ = 3 and K₂ = 5 in parallel. Find the new capacitance.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 20 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 3 और K₂ = 5 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 μF",
+          "hi": "160 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "90 μF",
+          "hi": "90 μF"
+        },
+        {
+          "en": "80 μF",
+          "hi": "80 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q089",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 45 V is connected across an uncharged 12 μF capacitor for a standard reference apparatus. Find the common potential.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 45 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q090",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +10 μC lie on a circle of radius 0.9 m for a standard reference apparatus. What is the electric potential at the center?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 0.9 m त्रिज्या के वृत्त पर कुल +10 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "200 kV",
+          "hi": "200 kV"
+        },
+        {
+          "en": "110 kV",
+          "hi": "110 kV"
+        },
+        {
+          "en": "100 kV",
+          "hi": "100 kV"
+        },
+        {
+          "en": "10 kV",
+          "hi": "10 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q091",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 240 μJ for a standard reference apparatus is filled completely with a dielectric of K = 3. Find the new stored energy.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 240 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 3 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "720 μJ",
+          "hi": "720 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        },
+        {
+          "en": "100 μJ",
+          "hi": "100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q092",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 12 pF for a standard reference apparatus. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक वायु संधारित्र की धारिता 12 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "3 pF",
+          "hi": "3 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q093",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for a standard reference apparatus, the electrostatic energy density is 17 J/m³. What does it become if the electric field triples?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 17 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "51 J/m³",
+          "hi": "51 J/m³"
+        },
+        {
+          "en": "153 J/m³",
+          "hi": "153 J/m³"
+        },
+        {
+          "en": "17 J/m³",
+          "hi": "17 J/m³"
+        },
+        {
+          "en": "158 J/m³",
+          "hi": "158 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 4 μF capacitor with 1 mm plate gap is charged to 200 V for a standard reference apparatus. Find the attractive force between its plates.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 1 mm पट्टिका अंतराल वाले 4 μF संधारित्र को 200 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q095",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 3 mC charge across a 25 V potential difference in an idealized theoretical model requires how much external work?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 3 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "150 mJ",
+          "hi": "150 mJ"
+        },
+        {
+          "en": "80 mJ",
+          "hi": "80 mJ"
+        },
+        {
+          "en": "75 mJ",
+          "hi": "75 mJ"
+        },
+        {
+          "en": "85 mJ",
+          "hi": "85 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q096",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 8 μF capacitor is charged to 20 V in an idealized theoretical model. Calculate the stored energy.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक 8 μF संधारित्र को 20 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 μJ",
+          "hi": "1600 μJ"
+        },
+        {
+          "en": "3200 μJ",
+          "hi": "3200 μJ"
+        },
+        {
+          "en": "160 μJ",
+          "hi": "160 μJ"
+        },
+        {
+          "en": "1700 μJ",
+          "hi": "1700 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q097",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 24 μF are wired in series in an idealized theoretical model. Find the equivalent capacitance.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 24 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 μF",
+          "hi": "12 μF"
+        },
+        {
+          "en": "48 μF",
+          "hi": "48 μF"
+        },
+        {
+          "en": "2 μF",
+          "hi": "2 μF"
+        },
+        {
+          "en": "24 μF",
+          "hi": "24 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q098",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 14x) V in an idealized theoretical model, find the x-component of electric field at x = 2 m.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में यदि विद्युत विभव V(x) = (−6x² + 14x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q099",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 15 V merge into one large drop in an idealized theoretical model. Find the large drop's potential.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 15 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "1875 V",
+          "hi": "1875 V"
+        },
+        {
+          "en": "395 V",
+          "hi": "395 V"
+        },
+        {
+          "en": "375 V",
+          "hi": "375 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q100",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 30 μF air capacitor in an idealized theoretical model has its area split equally between two dielectrics K₁ = 3 and K₂ = 5 in parallel. Find the new capacitance.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 30 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 3 और K₂ = 5 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "240 μF",
+          "hi": "240 μF"
+        },
+        {
+          "en": "90 μF",
+          "hi": "90 μF"
+        },
+        {
+          "en": "130 μF",
+          "hi": "130 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q101",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 45 V is connected across an uncharged 16 μF capacitor in an idealized theoretical model. Find the common potential.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 45 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q102",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +11 μC lie on a circle of radius 0.9 m in an idealized theoretical model. What is the electric potential at the center?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 0.9 m त्रिज्या के वृत्त पर कुल +11 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "220 kV",
+          "hi": "220 kV"
+        },
+        {
+          "en": "120 kV",
+          "hi": "120 kV"
+        },
+        {
+          "en": "11 kV",
+          "hi": "11 kV"
+        },
+        {
+          "en": "110 kV",
+          "hi": "110 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q103",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 360 μJ in an idealized theoretical model is filled completely with a dielectric of K = 3. Find the new stored energy.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 360 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 3 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1080 μJ",
+          "hi": "1080 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "140 μJ",
+          "hi": "140 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q104",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 24 pF in an idealized theoretical model. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक वायु संधारित्र की धारिता 24 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "6 pF",
+          "hi": "6 pF"
+        },
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q105",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in an idealized theoretical model, the electrostatic energy density is 19 J/m³. What does it become if the electric field triples?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 19 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "57 J/m³",
+          "hi": "57 J/m³"
+        },
+        {
+          "en": "171 J/m³",
+          "hi": "171 J/m³"
+        },
+        {
+          "en": "19 J/m³",
+          "hi": "19 J/m³"
+        },
+        {
+          "en": "176 J/m³",
+          "hi": "176 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q106",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 6 μF capacitor with 1 mm plate gap is charged to 200 V in an idealized theoretical model. Find the attractive force between its plates.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 1 mm पट्टिका अंतराल वाले 6 μF संधारित्र को 200 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "125 N",
+          "hi": "125 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q107",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 4 mC charge across a 25 V potential difference during an analytical evaluation requires how much external work?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 4 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "200 mJ",
+          "hi": "200 mJ"
+        },
+        {
+          "en": "100 mJ",
+          "hi": "100 mJ"
+        },
+        {
+          "en": "105 mJ",
+          "hi": "105 mJ"
+        },
+        {
+          "en": "110 mJ",
+          "hi": "110 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q108",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 10 μF capacitor is charged to 20 V during an analytical evaluation. Calculate the stored energy.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक 10 μF संधारित्र को 20 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 μJ",
+          "hi": "2000 μJ"
+        },
+        {
+          "en": "4000 μJ",
+          "hi": "4000 μJ"
+        },
+        {
+          "en": "200 μJ",
+          "hi": "200 μJ"
+        },
+        {
+          "en": "2100 μJ",
+          "hi": "2100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q109",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 36 μF are wired in series during an analytical evaluation. Find the equivalent capacitance.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 6 μF और 36 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 μF",
+          "hi": "42 μF"
+        },
+        {
+          "en": "36/7 μF",
+          "hi": "36/7 μF"
+        },
+        {
+          "en": "32 μF",
+          "hi": "32 μF"
+        },
+        {
+          "en": "72/7 μF",
+          "hi": "72/7 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q110",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 18x) V during an analytical evaluation, find the x-component of electric field at x = 2 m.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान यदि विद्युत विभव V(x) = (−3x² + 18x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q111",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 20 V merge into one large drop during an analytical evaluation. Find the large drop's potential.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 20 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "160 V",
+          "hi": "160 V"
+        },
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q112",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 60 V is connected across an uncharged 4 μF capacitor during an analytical evaluation. Find the common potential.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 60 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q113",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +12 μC lie on a circle of radius 0.9 m during an analytical evaluation. What is the electric potential at the center?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 0.9 m त्रिज्या के वृत्त पर कुल +12 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "240 kV",
+          "hi": "240 kV"
+        },
+        {
+          "en": "130 kV",
+          "hi": "130 kV"
+        },
+        {
+          "en": "12 kV",
+          "hi": "12 kV"
+        },
+        {
+          "en": "120 kV",
+          "hi": "120 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q114",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 480 μJ during an analytical evaluation is filled completely with a dielectric of K = 3. Find the new stored energy.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 480 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 3 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 μJ",
+          "hi": "160 μJ"
+        },
+        {
+          "en": "1440 μJ",
+          "hi": "1440 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "180 μJ",
+          "hi": "180 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q115",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 36 pF during an analytical evaluation. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक वायु संधारित्र की धारिता 36 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "36 pF",
+          "hi": "36 pF"
+        },
+        {
+          "en": "9 pF",
+          "hi": "9 pF"
+        },
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q116",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region during an analytical evaluation, the electrostatic energy density is 21 J/m³. What does it become if the electric field triples?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 21 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "63 J/m³",
+          "hi": "63 J/m³"
+        },
+        {
+          "en": "189 J/m³",
+          "hi": "189 J/m³"
+        },
+        {
+          "en": "21 J/m³",
+          "hi": "21 J/m³"
+        },
+        {
+          "en": "194 J/m³",
+          "hi": "194 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 8 μF capacitor with 1 mm plate gap is charged to 200 V during an analytical evaluation. Find the attractive force between its plates.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 1 mm पट्टिका अंतराल वाले 8 μF संधारित्र को 200 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "320 N",
+          "hi": "320 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "165 N",
+          "hi": "165 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q118",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 5 mC charge across a 25 V potential difference under frictionless standard conditions requires how much external work?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 5 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "250 mJ",
+          "hi": "250 mJ"
+        },
+        {
+          "en": "5 mJ",
+          "hi": "5 mJ"
+        },
+        {
+          "en": "125 mJ",
+          "hi": "125 mJ"
+        },
+        {
+          "en": "135 mJ",
+          "hi": "135 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q119",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 12 μF capacitor is charged to 20 V under frictionless standard conditions. Calculate the stored energy.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक 12 μF संधारित्र को 20 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4800 μJ",
+          "hi": "4800 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "2500 μJ",
+          "hi": "2500 μJ"
+        },
+        {
+          "en": "2400 μJ",
+          "hi": "2400 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q120",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 36 μF are wired in series under frictionless standard conditions. Find the equivalent capacitance.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 12 μF और 36 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 μF",
+          "hi": "48 μF"
+        },
+        {
+          "en": "26 μF",
+          "hi": "26 μF"
+        },
+        {
+          "en": "18 μF",
+          "hi": "18 μF"
+        },
+        {
+          "en": "9 μF",
+          "hi": "9 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q121",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 18x) V under frictionless standard conditions, find the x-component of electric field at x = 2 m.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में यदि विद्युत विभव V(x) = (−4x² + 18x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        },
+        {
+          "en": "18 V/m",
+          "hi": "18 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q122",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 20 V merge into one large drop under frictionless standard conditions. Find the large drop's potential.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 20 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "540 V",
+          "hi": "540 V"
+        },
+        {
+          "en": "200 V",
+          "hi": "200 V"
+        },
+        {
+          "en": "180 V",
+          "hi": "180 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q123",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 50 μF air capacitor under frictionless standard conditions has its area split equally between two dielectrics K₁ = 3 and K₂ = 5 in parallel. Find the new capacitance.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 50 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 3 और K₂ = 5 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 μF",
+          "hi": "200 μF"
+        },
+        {
+          "en": "400 μF",
+          "hi": "400 μF"
+        },
+        {
+          "en": "150 μF",
+          "hi": "150 μF"
+        },
+        {
+          "en": "210 μF",
+          "hi": "210 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q124",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 60 V is connected across an uncharged 8 μF capacitor under frictionless standard conditions. Find the common potential.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 60 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q125",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +13 μC lie on a circle of radius 0.9 m under frictionless standard conditions. What is the electric potential at the center?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 0.9 m त्रिज्या के वृत्त पर कुल +13 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "260 kV",
+          "hi": "260 kV"
+        },
+        {
+          "en": "140 kV",
+          "hi": "140 kV"
+        },
+        {
+          "en": "130 kV",
+          "hi": "130 kV"
+        },
+        {
+          "en": "13 kV",
+          "hi": "13 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q126",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 600 μJ under frictionless standard conditions is filled completely with a dielectric of K = 3. Find the new stored energy.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 600 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 3 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 μJ",
+          "hi": "1800 μJ"
+        },
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "200 μJ",
+          "hi": "200 μJ"
+        },
+        {
+          "en": "220 μJ",
+          "hi": "220 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q127",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 48 pF under frictionless standard conditions. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक वायु संधारित्र की धारिता 48 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        },
+        {
+          "en": "192 pF",
+          "hi": "192 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q128",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region under frictionless standard conditions, the electrostatic energy density is 23 J/m³. What does it become if the electric field triples?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 23 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "69 J/m³",
+          "hi": "69 J/m³"
+        },
+        {
+          "en": "23 J/m³",
+          "hi": "23 J/m³"
+        },
+        {
+          "en": "207 J/m³",
+          "hi": "207 J/m³"
+        },
+        {
+          "en": "212 J/m³",
+          "hi": "212 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 10 μF capacitor with 1 mm plate gap is charged to 200 V under frictionless standard conditions. Find the attractive force between its plates.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 1 mm पट्टिका अंतराल वाले 10 μF संधारित्र को 200 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "200 N",
+          "hi": "200 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "205 N",
+          "hi": "205 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q130",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 6 mC charge across a 25 V potential difference for a steady-state physical configuration requires how much external work?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 6 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "300 mJ",
+          "hi": "300 mJ"
+        },
+        {
+          "en": "155 mJ",
+          "hi": "155 mJ"
+        },
+        {
+          "en": "160 mJ",
+          "hi": "160 mJ"
+        },
+        {
+          "en": "150 mJ",
+          "hi": "150 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q131",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 4 μF capacitor is charged to 30 V for a steady-state physical configuration. Calculate the stored energy.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक 4 μF संधारित्र को 30 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3600 μJ",
+          "hi": "3600 μJ"
+        },
+        {
+          "en": "1800 μJ",
+          "hi": "1800 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "1900 μJ",
+          "hi": "1900 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q132",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 36 μF are wired in series for a steady-state physical configuration. Find the equivalent capacitance.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 18 μF और 36 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 μF",
+          "hi": "54 μF"
+        },
+        {
+          "en": "20 μF",
+          "hi": "20 μF"
+        },
+        {
+          "en": "12 μF",
+          "hi": "12 μF"
+        },
+        {
+          "en": "24 μF",
+          "hi": "24 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q133",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 18x) V for a steady-state physical configuration, find the x-component of electric field at x = 2 m.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए यदि विद्युत विभव V(x) = (−5x² + 18x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        },
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q134",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 20 V merge into one large drop for a steady-state physical configuration. Find the large drop's potential.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 20 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "1280 V",
+          "hi": "1280 V"
+        },
+        {
+          "en": "340 V",
+          "hi": "340 V"
+        },
+        {
+          "en": "320 V",
+          "hi": "320 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q135",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 10 μF air capacitor for a steady-state physical configuration has its area split equally between two dielectrics K₁ = 4 and K₂ = 6 in parallel. Find the new capacitance.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 10 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 4 और K₂ = 6 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 μF",
+          "hi": "100 μF"
+        },
+        {
+          "en": "40 μF",
+          "hi": "40 μF"
+        },
+        {
+          "en": "50 μF",
+          "hi": "50 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q136",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 60 V is connected across an uncharged 12 μF capacitor for a steady-state physical configuration. Find the common potential.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 60 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q137",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +14 μC lie on a circle of radius 0.9 m for a steady-state physical configuration. What is the electric potential at the center?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 0.9 m त्रिज्या के वृत्त पर कुल +14 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "280 kV",
+          "hi": "280 kV"
+        },
+        {
+          "en": "150 kV",
+          "hi": "150 kV"
+        },
+        {
+          "en": "140 kV",
+          "hi": "140 kV"
+        },
+        {
+          "en": "14 kV",
+          "hi": "14 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q138",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 120 μJ for a steady-state physical configuration is filled completely with a dielectric of K = 4. Find the new stored energy.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 120 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 4 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "50 μJ",
+          "hi": "50 μJ"
+        },
+        {
+          "en": "30 μJ",
+          "hi": "30 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q139",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 60 pF for a steady-state physical configuration. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक वायु संधारित्र की धारिता 60 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120 pF",
+          "hi": "120 pF"
+        },
+        {
+          "en": "60 pF",
+          "hi": "60 pF"
+        },
+        {
+          "en": "15 pF",
+          "hi": "15 pF"
+        },
+        {
+          "en": "240 pF",
+          "hi": "240 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q140",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for a steady-state physical configuration, the electrostatic energy density is 25 J/m³. What does it become if the electric field triples?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 25 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "75 J/m³",
+          "hi": "75 J/m³"
+        },
+        {
+          "en": "25 J/m³",
+          "hi": "25 J/m³"
+        },
+        {
+          "en": "225 J/m³",
+          "hi": "225 J/m³"
+        },
+        {
+          "en": "230 J/m³",
+          "hi": "230 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 2 μF capacitor with 1 mm plate gap is charged to 300 V for a steady-state physical configuration. Find the attractive force between its plates.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 1 mm पट्टिका अंतराल वाले 2 μF संधारित्र को 300 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "95 N",
+          "hi": "95 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q142",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 7 mC charge across a 25 V potential difference in a classroom demonstration rig requires how much external work?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 7 mC आवेश को 25 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "350 mJ",
+          "hi": "350 mJ"
+        },
+        {
+          "en": "180 mJ",
+          "hi": "180 mJ"
+        },
+        {
+          "en": "185 mJ",
+          "hi": "185 mJ"
+        },
+        {
+          "en": "175 mJ",
+          "hi": "175 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q143",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 6 μF capacitor is charged to 30 V in a classroom demonstration rig. Calculate the stored energy.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक 6 μF संधारित्र को 30 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5400 μJ",
+          "hi": "5400 μJ"
+        },
+        {
+          "en": "180 μJ",
+          "hi": "180 μJ"
+        },
+        {
+          "en": "2800 μJ",
+          "hi": "2800 μJ"
+        },
+        {
+          "en": "2700 μJ",
+          "hi": "2700 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q144",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 36 μF are wired in series in a classroom demonstration rig. Find the equivalent capacitance.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 24 μF और 36 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "14 μF",
+          "hi": "14 μF"
+        },
+        {
+          "en": "72/5 μF",
+          "hi": "72/5 μF"
+        },
+        {
+          "en": "144/5 μF",
+          "hi": "144/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q145",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 18x) V in a classroom demonstration rig, find the x-component of electric field at x = 2 m.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में यदि विद्युत विभव V(x) = (−6x² + 18x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q146",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 20 V merge into one large drop in a classroom demonstration rig. Find the large drop's potential.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 20 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 V",
+          "hi": "500 V"
+        },
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "2500 V",
+          "hi": "2500 V"
+        },
+        {
+          "en": "520 V",
+          "hi": "520 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q147",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 20 μF air capacitor in a classroom demonstration rig has its area split equally between two dielectrics K₁ = 4 and K₂ = 6 in parallel. Find the new capacitance.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 20 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 4 और K₂ = 6 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 μF",
+          "hi": "200 μF"
+        },
+        {
+          "en": "100 μF",
+          "hi": "100 μF"
+        },
+        {
+          "en": "80 μF",
+          "hi": "80 μF"
+        },
+        {
+          "en": "110 μF",
+          "hi": "110 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q148",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 60 V is connected across an uncharged 16 μF capacitor in a classroom demonstration rig. Find the common potential.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 60 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q149",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +15 μC lie on a circle of radius 0.9 m in a classroom demonstration rig. What is the electric potential at the center?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 0.9 m त्रिज्या के वृत्त पर कुल +15 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "300 kV",
+          "hi": "300 kV"
+        },
+        {
+          "en": "160 kV",
+          "hi": "160 kV"
+        },
+        {
+          "en": "150 kV",
+          "hi": "150 kV"
+        },
+        {
+          "en": "15 kV",
+          "hi": "15 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q150",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 240 μJ in a classroom demonstration rig is filled completely with a dielectric of K = 4. Find the new stored energy.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 240 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 4 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        },
+        {
+          "en": "960 μJ",
+          "hi": "960 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Two concentric conducting spherical shells of radii R and 2R are arranged such that the outer shell carries charge +4 μC and the inner shell is grounded (V_inner = 0). Find the charge induced on the inner shell.",
+        "hi": "R और 2R त्रिज्या के दो संकेंद्री चालक गोलीय कोशों में बाहरी कोश पर +4 μC आवेश है और आंतरिक कोश भूसंपर्कित (V_inner = 0) है। आंतरिक कोश पर प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-8 μC",
+          "hi": "-8 μC"
+        },
+        {
+          "en": "-4 μC",
+          "hi": "-4 μC"
+        },
+        {
+          "en": "2 μC",
+          "hi": "2 μC"
+        },
+        {
+          "en": "-2 μC",
+          "hi": "-2 μC"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "An air-filled 2 μF capacitor is connected to a 10 V battery. While the battery remains connected, a dielectric slab (K = 3) is slowly inserted to completely fill the gap. Find the work done by the battery.",
+        "hi": "एक 2 μF वायु संधारित्र को 10 V की बैटरी से जोड़ा गया है। बैटरी जुड़े रहते हुए अंतराल को पूरी तरह भरने के लिए K = 3 की परावैद्युत पट्टिका धीरे से डाली जाती है। बैटरी द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300",
+          "hi": "300"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q153",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 72 pF in a classroom demonstration rig. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक वायु संधारित्र की धारिता 72 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "18 pF",
+          "hi": "18 pF"
+        },
+        {
+          "en": "288 pF",
+          "hi": "288 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q154",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a classroom demonstration rig, the electrostatic energy density is 27 J/m³. What does it become if the electric field triples?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 27 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "243 J/m³",
+          "hi": "243 J/m³"
+        },
+        {
+          "en": "81 J/m³",
+          "hi": "81 J/m³"
+        },
+        {
+          "en": "27 J/m³",
+          "hi": "27 J/m³"
+        },
+        {
+          "en": "248 J/m³",
+          "hi": "248 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q155",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 4 μF capacitor with 1 mm plate gap is charged to 300 V in a classroom demonstration rig. Find the attractive force between its plates.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 1 mm पट्टिका अंतराल वाले 4 μF संधारित्र को 300 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        },
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "185 N",
+          "hi": "185 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q156",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 2 mC charge across a 35 V potential difference across a uniform test specimen requires how much external work?",
+        "hi": "एक समरूप परीक्षण नमूने पर 2 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "140 mJ",
+          "hi": "140 mJ"
+        },
+        {
+          "en": "70 mJ",
+          "hi": "70 mJ"
+        },
+        {
+          "en": "75 mJ",
+          "hi": "75 mJ"
+        },
+        {
+          "en": "80 mJ",
+          "hi": "80 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q157",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 8 μF capacitor is charged to 30 V across a uniform test specimen. Calculate the stored energy.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक 8 μF संधारित्र को 30 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7200 μJ",
+          "hi": "7200 μJ"
+        },
+        {
+          "en": "3600 μJ",
+          "hi": "3600 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "3700 μJ",
+          "hi": "3700 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q158",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 48 μF are wired in series across a uniform test specimen. Find the equivalent capacitance.",
+        "hi": "एक समरूप परीक्षण नमूने पर 6 μF और 48 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 μF",
+          "hi": "54 μF"
+        },
+        {
+          "en": "16/3 μF",
+          "hi": "16/3 μF"
+        },
+        {
+          "en": "44 μF",
+          "hi": "44 μF"
+        },
+        {
+          "en": "32/3 μF",
+          "hi": "32/3 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q159",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 22x) V across a uniform test specimen, find the x-component of electric field at x = 2 m.",
+        "hi": "एक समरूप परीक्षण नमूने पर यदि विद्युत विभव V(x) = (−3x² + 22x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q160",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 25 V merge into one large drop across a uniform test specimen. Find the large drop's potential.",
+        "hi": "एक समरूप परीक्षण नमूने पर 25 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "200 V",
+          "hi": "200 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q161",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 30 μF air capacitor across a uniform test specimen has its area split equally between two dielectrics K₁ = 4 and K₂ = 6 in parallel. Find the new capacitance.",
+        "hi": "एक समरूप परीक्षण नमूने पर 30 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 4 और K₂ = 6 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 μF",
+          "hi": "300 μF"
+        },
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "150 μF",
+          "hi": "150 μF"
+        },
+        {
+          "en": "160 μF",
+          "hi": "160 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q162",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 75 V is connected across an uncharged 4 μF capacitor across a uniform test specimen. Find the common potential.",
+        "hi": "एक समरूप परीक्षण नमूने पर 75 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 V",
+          "hi": "37 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q163",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +16 μC lie on a circle of radius 0.9 m across a uniform test specimen. What is the electric potential at the center?",
+        "hi": "एक समरूप परीक्षण नमूने पर 0.9 m त्रिज्या के वृत्त पर कुल +16 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "320 kV",
+          "hi": "320 kV"
+        },
+        {
+          "en": "170 kV",
+          "hi": "170 kV"
+        },
+        {
+          "en": "160 kV",
+          "hi": "160 kV"
+        },
+        {
+          "en": "16 kV",
+          "hi": "16 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q164",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 360 μJ across a uniform test specimen is filled completely with a dielectric of K = 4. Find the new stored energy.",
+        "hi": "एक समरूप परीक्षण नमूने पर 360 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 4 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1440 μJ",
+          "hi": "1440 μJ"
+        },
+        {
+          "en": "90 μJ",
+          "hi": "90 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "110 μJ",
+          "hi": "110 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q165",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 12 pF across a uniform test specimen. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक समरूप परीक्षण नमूने पर एक वायु संधारित्र की धारिता 12 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        },
+        {
+          "en": "3 pF",
+          "hi": "3 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q166",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region across a uniform test specimen, the electrostatic energy density is 29 J/m³. What does it become if the electric field triples?",
+        "hi": "एक समरूप परीक्षण नमूने पर किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 29 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "87 J/m³",
+          "hi": "87 J/m³"
+        },
+        {
+          "en": "261 J/m³",
+          "hi": "261 J/m³"
+        },
+        {
+          "en": "29 J/m³",
+          "hi": "29 J/m³"
+        },
+        {
+          "en": "266 J/m³",
+          "hi": "266 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 6 μF capacitor with 1 mm plate gap is charged to 300 V across a uniform test specimen. Find the attractive force between its plates.",
+        "hi": "एक समरूप परीक्षण नमूने पर 1 mm पट्टिका अंतराल वाले 6 μF संधारित्र को 300 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "540 N",
+          "hi": "540 N"
+        },
+        {
+          "en": "270 N",
+          "hi": "270 N"
+        },
+        {
+          "en": "135 N",
+          "hi": "135 N"
+        },
+        {
+          "en": "275 N",
+          "hi": "275 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q168",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 3 mC charge across a 35 V potential difference within a closed diagnostic chamber requires how much external work?",
+        "hi": "एक बंद निदान कक्ष के भीतर 3 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "210 mJ",
+          "hi": "210 mJ"
+        },
+        {
+          "en": "110 mJ",
+          "hi": "110 mJ"
+        },
+        {
+          "en": "115 mJ",
+          "hi": "115 mJ"
+        },
+        {
+          "en": "105 mJ",
+          "hi": "105 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q169",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 10 μF capacitor is charged to 30 V within a closed diagnostic chamber. Calculate the stored energy.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक 10 μF संधारित्र को 30 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9000 μJ",
+          "hi": "9000 μJ"
+        },
+        {
+          "en": "300 μJ",
+          "hi": "300 μJ"
+        },
+        {
+          "en": "4500 μJ",
+          "hi": "4500 μJ"
+        },
+        {
+          "en": "4600 μJ",
+          "hi": "4600 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q170",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 48 μF are wired in series within a closed diagnostic chamber. Find the equivalent capacitance.",
+        "hi": "एक बंद निदान कक्ष के भीतर 12 μF और 48 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "38 μF",
+          "hi": "38 μF"
+        },
+        {
+          "en": "48/5 μF",
+          "hi": "48/5 μF"
+        },
+        {
+          "en": "96/5 μF",
+          "hi": "96/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q171",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 22x) V within a closed diagnostic chamber, find the x-component of electric field at x = 2 m.",
+        "hi": "एक बंद निदान कक्ष के भीतर यदि विद्युत विभव V(x) = (−4x² + 22x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q172",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 25 V merge into one large drop within a closed diagnostic chamber. Find the large drop's potential.",
+        "hi": "एक बंद निदान कक्ष के भीतर 25 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "675 V",
+          "hi": "675 V"
+        },
+        {
+          "en": "225 V",
+          "hi": "225 V"
+        },
+        {
+          "en": "245 V",
+          "hi": "245 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q173",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 40 μF air capacitor within a closed diagnostic chamber has its area split equally between two dielectrics K₁ = 4 and K₂ = 6 in parallel. Find the new capacitance.",
+        "hi": "एक बंद निदान कक्ष के भीतर 40 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 4 और K₂ = 6 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 μF",
+          "hi": "400 μF"
+        },
+        {
+          "en": "200 μF",
+          "hi": "200 μF"
+        },
+        {
+          "en": "160 μF",
+          "hi": "160 μF"
+        },
+        {
+          "en": "210 μF",
+          "hi": "210 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q174",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 75 V is connected across an uncharged 8 μF capacitor within a closed diagnostic chamber. Find the common potential.",
+        "hi": "एक बंद निदान कक्ष के भीतर 75 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 V",
+          "hi": "37 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q175",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +17 μC lie on a circle of radius 0.9 m within a closed diagnostic chamber. What is the electric potential at the center?",
+        "hi": "एक बंद निदान कक्ष के भीतर 0.9 m त्रिज्या के वृत्त पर कुल +17 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "340 kV",
+          "hi": "340 kV"
+        },
+        {
+          "en": "180 kV",
+          "hi": "180 kV"
+        },
+        {
+          "en": "170 kV",
+          "hi": "170 kV"
+        },
+        {
+          "en": "17 kV",
+          "hi": "17 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q176",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 480 μJ within a closed diagnostic chamber is filled completely with a dielectric of K = 4. Find the new stored energy.",
+        "hi": "एक बंद निदान कक्ष के भीतर 480 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 4 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1920 μJ",
+          "hi": "1920 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "140 μJ",
+          "hi": "140 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q177",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 24 pF within a closed diagnostic chamber. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक बंद निदान कक्ष के भीतर एक वायु संधारित्र की धारिता 24 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "6 pF",
+          "hi": "6 pF"
+        },
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q178",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region within a closed diagnostic chamber, the electrostatic energy density is 31 J/m³. What does it become if the electric field triples?",
+        "hi": "एक बंद निदान कक्ष के भीतर किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 31 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "279 J/m³",
+          "hi": "279 J/m³"
+        },
+        {
+          "en": "93 J/m³",
+          "hi": "93 J/m³"
+        },
+        {
+          "en": "31 J/m³",
+          "hi": "31 J/m³"
+        },
+        {
+          "en": "284 J/m³",
+          "hi": "284 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q179",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 8 μF capacitor with 1 mm plate gap is charged to 300 V within a closed diagnostic chamber. Find the attractive force between its plates.",
+        "hi": "एक बंद निदान कक्ष के भीतर 1 mm पट्टिका अंतराल वाले 8 μF संधारित्र को 300 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "720 N",
+          "hi": "720 N"
+        },
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        },
+        {
+          "en": "365 N",
+          "hi": "365 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q180",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 4 mC charge across a 35 V potential difference for an equilibrium verification run requires how much external work?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 4 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "280 mJ",
+          "hi": "280 mJ"
+        },
+        {
+          "en": "145 mJ",
+          "hi": "145 mJ"
+        },
+        {
+          "en": "140 mJ",
+          "hi": "140 mJ"
+        },
+        {
+          "en": "150 mJ",
+          "hi": "150 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q181",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 12 μF capacitor is charged to 30 V for an equilibrium verification run. Calculate the stored energy.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक 12 μF संधारित्र को 30 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10800 μJ",
+          "hi": "10800 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "5400 μJ",
+          "hi": "5400 μJ"
+        },
+        {
+          "en": "5500 μJ",
+          "hi": "5500 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q182",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 48 μF are wired in series for an equilibrium verification run. Find the equivalent capacitance.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 18 μF और 48 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 μF",
+          "hi": "66 μF"
+        },
+        {
+          "en": "144/11 μF",
+          "hi": "144/11 μF"
+        },
+        {
+          "en": "32 μF",
+          "hi": "32 μF"
+        },
+        {
+          "en": "288/11 μF",
+          "hi": "288/11 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q183",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 22x) V for an equilibrium verification run, find the x-component of electric field at x = 2 m.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए यदि विद्युत विभव V(x) = (−5x² + 22x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "22 V/m",
+          "hi": "22 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q184",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 25 V merge into one large drop for an equilibrium verification run. Find the large drop's potential.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 25 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "1600 V",
+          "hi": "1600 V"
+        },
+        {
+          "en": "420 V",
+          "hi": "420 V"
+        },
+        {
+          "en": "400 V",
+          "hi": "400 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q185",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 50 μF air capacitor for an equilibrium verification run has its area split equally between two dielectrics K₁ = 4 and K₂ = 6 in parallel. Find the new capacitance.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 50 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 4 और K₂ = 6 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 μF",
+          "hi": "500 μF"
+        },
+        {
+          "en": "200 μF",
+          "hi": "200 μF"
+        },
+        {
+          "en": "260 μF",
+          "hi": "260 μF"
+        },
+        {
+          "en": "250 μF",
+          "hi": "250 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q186",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 75 V is connected across an uncharged 12 μF capacitor for an equilibrium verification run. Find the common potential.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 75 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 V",
+          "hi": "37 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q187",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +18 μC lie on a circle of radius 0.9 m for an equilibrium verification run. What is the electric potential at the center?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 0.9 m त्रिज्या के वृत्त पर कुल +18 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "180 kV",
+          "hi": "180 kV"
+        },
+        {
+          "en": "360 kV",
+          "hi": "360 kV"
+        },
+        {
+          "en": "190 kV",
+          "hi": "190 kV"
+        },
+        {
+          "en": "18 kV",
+          "hi": "18 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q188",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 600 μJ for an equilibrium verification run is filled completely with a dielectric of K = 4. Find the new stored energy.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 600 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 4 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2400 μJ",
+          "hi": "2400 μJ"
+        },
+        {
+          "en": "150 μJ",
+          "hi": "150 μJ"
+        },
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "170 μJ",
+          "hi": "170 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q189",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 36 pF for an equilibrium verification run. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक वायु संधारित्र की धारिता 36 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "36 pF",
+          "hi": "36 pF"
+        },
+        {
+          "en": "9 pF",
+          "hi": "9 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q190",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for an equilibrium verification run, the electrostatic energy density is 33 J/m³. What does it become if the electric field triples?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 33 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "99 J/m³",
+          "hi": "99 J/m³"
+        },
+        {
+          "en": "297 J/m³",
+          "hi": "297 J/m³"
+        },
+        {
+          "en": "33 J/m³",
+          "hi": "33 J/m³"
+        },
+        {
+          "en": "302 J/m³",
+          "hi": "302 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q191",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 10 μF capacitor with 1 mm plate gap is charged to 300 V for an equilibrium verification run. Find the attractive force between its plates.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 1 mm पट्टिका अंतराल वाले 10 μF संधारित्र को 300 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "900 N",
+          "hi": "900 N"
+        },
+        {
+          "en": "225 N",
+          "hi": "225 N"
+        },
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "455 N",
+          "hi": "455 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q192",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 5 mC charge across a 35 V potential difference in a high-accuracy sensor test requires how much external work?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 5 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "350 mJ",
+          "hi": "350 mJ"
+        },
+        {
+          "en": "7 mJ",
+          "hi": "7 mJ"
+        },
+        {
+          "en": "175 mJ",
+          "hi": "175 mJ"
+        },
+        {
+          "en": "185 mJ",
+          "hi": "185 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q193",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 4 μF capacitor is charged to 40 V in a high-accuracy sensor test. Calculate the stored energy.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक 4 μF संधारित्र को 40 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3200 μJ",
+          "hi": "3200 μJ"
+        },
+        {
+          "en": "6400 μJ",
+          "hi": "6400 μJ"
+        },
+        {
+          "en": "160 μJ",
+          "hi": "160 μJ"
+        },
+        {
+          "en": "3300 μJ",
+          "hi": "3300 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q194",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 48 μF are wired in series in a high-accuracy sensor test. Find the equivalent capacitance.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 24 μF और 48 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 μF",
+          "hi": "72 μF"
+        },
+        {
+          "en": "26 μF",
+          "hi": "26 μF"
+        },
+        {
+          "en": "16 μF",
+          "hi": "16 μF"
+        },
+        {
+          "en": "32 μF",
+          "hi": "32 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q195",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 22x) V in a high-accuracy sensor test, find the x-component of electric field at x = 2 m.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में यदि विद्युत विभव V(x) = (−6x² + 22x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        },
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q196",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 25 V merge into one large drop in a high-accuracy sensor test. Find the large drop's potential.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 25 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 V",
+          "hi": "125 V"
+        },
+        {
+          "en": "625 V",
+          "hi": "625 V"
+        },
+        {
+          "en": "3125 V",
+          "hi": "3125 V"
+        },
+        {
+          "en": "645 V",
+          "hi": "645 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q197",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 10 μF air capacitor in a high-accuracy sensor test has its area split equally between two dielectrics K₁ = 5 and K₂ = 7 in parallel. Find the new capacitance.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 10 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 5 और K₂ = 7 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "50 μF",
+          "hi": "50 μF"
+        },
+        {
+          "en": "70 μF",
+          "hi": "70 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q198",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 75 V is connected across an uncharged 16 μF capacitor in a high-accuracy sensor test. Find the common potential.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 75 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 V",
+          "hi": "37 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q199",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +19 μC lie on a circle of radius 0.9 m in a high-accuracy sensor test. What is the electric potential at the center?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 0.9 m त्रिज्या के वृत्त पर कुल +19 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "380 kV",
+          "hi": "380 kV"
+        },
+        {
+          "en": "200 kV",
+          "hi": "200 kV"
+        },
+        {
+          "en": "19 kV",
+          "hi": "19 kV"
+        },
+        {
+          "en": "190 kV",
+          "hi": "190 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q200",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 120 μJ in a high-accuracy sensor test is filled completely with a dielectric of K = 5. Find the new stored energy.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 120 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 5 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "24 μJ",
+          "hi": "24 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "44 μJ",
+          "hi": "44 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q201",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 48 pF in a high-accuracy sensor test. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक वायु संधारित्र की धारिता 48 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "192 pF",
+          "hi": "192 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q202",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a high-accuracy sensor test, the electrostatic energy density is 35 J/m³. What does it become if the electric field triples?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 35 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "315 J/m³",
+          "hi": "315 J/m³"
+        },
+        {
+          "en": "105 J/m³",
+          "hi": "105 J/m³"
+        },
+        {
+          "en": "35 J/m³",
+          "hi": "35 J/m³"
+        },
+        {
+          "en": "320 J/m³",
+          "hi": "320 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q203",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 2 μF capacitor with 1 mm plate gap is charged to 400 V in a high-accuracy sensor test. Find the attractive force between its plates.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 1 mm पट्टिका अंतराल वाले 2 μF संधारित्र को 400 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "320 N",
+          "hi": "320 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "165 N",
+          "hi": "165 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q204",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 6 mC charge across a 35 V potential difference during a dynamic response study requires how much external work?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 6 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "420 mJ",
+          "hi": "420 mJ"
+        },
+        {
+          "en": "215 mJ",
+          "hi": "215 mJ"
+        },
+        {
+          "en": "220 mJ",
+          "hi": "220 mJ"
+        },
+        {
+          "en": "210 mJ",
+          "hi": "210 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q205",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 6 μF capacitor is charged to 40 V during a dynamic response study. Calculate the stored energy.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक 6 μF संधारित्र को 40 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4800 μJ",
+          "hi": "4800 μJ"
+        },
+        {
+          "en": "9600 μJ",
+          "hi": "9600 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "4900 μJ",
+          "hi": "4900 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q206",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 12 μF are wired in series during a dynamic response study. Find the equivalent capacitance.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 6 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 μF",
+          "hi": "18 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "9 μF",
+          "hi": "9 μF"
+        },
+        {
+          "en": "4 μF",
+          "hi": "4 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q207",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 26x) V during a dynamic response study, find the x-component of electric field at x = 2 m.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान यदि विद्युत विभव V(x) = (−3x² + 26x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        },
+        {
+          "en": "-14 V/m",
+          "hi": "-14 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q208",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 30 V merge into one large drop during a dynamic response study. Find the large drop's potential.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 30 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "240 V",
+          "hi": "240 V"
+        },
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q209",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 20 μF air capacitor during a dynamic response study has its area split equally between two dielectrics K₁ = 5 and K₂ = 7 in parallel. Find the new capacitance.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 20 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 5 और K₂ = 7 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 μF",
+          "hi": "240 μF"
+        },
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "100 μF",
+          "hi": "100 μF"
+        },
+        {
+          "en": "130 μF",
+          "hi": "130 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q210",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 90 V is connected across an uncharged 4 μF capacitor during a dynamic response study. Find the common potential.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 90 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q211",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +20 μC lie on a circle of radius 0.9 m during a dynamic response study. What is the electric potential at the center?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 0.9 m त्रिज्या के वृत्त पर कुल +20 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "400 kV",
+          "hi": "400 kV"
+        },
+        {
+          "en": "210 kV",
+          "hi": "210 kV"
+        },
+        {
+          "en": "20 kV",
+          "hi": "20 kV"
+        },
+        {
+          "en": "200 kV",
+          "hi": "200 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q212",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 240 μJ during a dynamic response study is filled completely with a dielectric of K = 5. Find the new stored energy.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 240 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 5 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 μJ",
+          "hi": "48 μJ"
+        },
+        {
+          "en": "1200 μJ",
+          "hi": "1200 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "68 μJ",
+          "hi": "68 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q213",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 60 pF during a dynamic response study. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक वायु संधारित्र की धारिता 60 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120 pF",
+          "hi": "120 pF"
+        },
+        {
+          "en": "240 pF",
+          "hi": "240 pF"
+        },
+        {
+          "en": "60 pF",
+          "hi": "60 pF"
+        },
+        {
+          "en": "15 pF",
+          "hi": "15 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q214",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region during a dynamic response study, the electrostatic energy density is 37 J/m³. What does it become if the electric field triples?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 37 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "111 J/m³",
+          "hi": "111 J/m³"
+        },
+        {
+          "en": "333 J/m³",
+          "hi": "333 J/m³"
+        },
+        {
+          "en": "37 J/m³",
+          "hi": "37 J/m³"
+        },
+        {
+          "en": "338 J/m³",
+          "hi": "338 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q215",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 4 μF capacitor with 1 mm plate gap is charged to 400 V during a dynamic response study. Find the attractive force between its plates.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 1 mm पट्टिका अंतराल वाले 4 μF संधारित्र को 400 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "640 N",
+          "hi": "640 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "325 N",
+          "hi": "325 N"
+        },
+        {
+          "en": "320 N",
+          "hi": "320 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q216",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 7 mC charge across a 35 V potential difference on an optical-grade test bench requires how much external work?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 7 mC आवेश को 35 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "490 mJ",
+          "hi": "490 mJ"
+        },
+        {
+          "en": "5 mJ",
+          "hi": "5 mJ"
+        },
+        {
+          "en": "255 mJ",
+          "hi": "255 mJ"
+        },
+        {
+          "en": "245 mJ",
+          "hi": "245 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q217",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 8 μF capacitor is charged to 40 V on an optical-grade test bench. Calculate the stored energy.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक 8 μF संधारित्र को 40 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12800 μJ",
+          "hi": "12800 μJ"
+        },
+        {
+          "en": "320 μJ",
+          "hi": "320 μJ"
+        },
+        {
+          "en": "6500 μJ",
+          "hi": "6500 μJ"
+        },
+        {
+          "en": "6400 μJ",
+          "hi": "6400 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q218",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 12 μF are wired in series on an optical-grade test bench. Find the equivalent capacitance.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 12 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 μF",
+          "hi": "24 μF"
+        },
+        {
+          "en": "2 μF",
+          "hi": "2 μF"
+        },
+        {
+          "en": "6 μF",
+          "hi": "6 μF"
+        },
+        {
+          "en": "12 μF",
+          "hi": "12 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q219",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 26x) V on an optical-grade test bench, find the x-component of electric field at x = 2 m.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर यदि विद्युत विभव V(x) = (−4x² + 26x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q220",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 30 V merge into one large drop on an optical-grade test bench. Find the large drop's potential.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 30 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "270 V",
+          "hi": "270 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "810 V",
+          "hi": "810 V"
+        },
+        {
+          "en": "290 V",
+          "hi": "290 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q221",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 30 μF air capacitor on an optical-grade test bench has its area split equally between two dielectrics K₁ = 5 and K₂ = 7 in parallel. Find the new capacitance.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 30 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 5 और K₂ = 7 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 μF",
+          "hi": "360 μF"
+        },
+        {
+          "en": "150 μF",
+          "hi": "150 μF"
+        },
+        {
+          "en": "180 μF",
+          "hi": "180 μF"
+        },
+        {
+          "en": "190 μF",
+          "hi": "190 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q222",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 90 V is connected across an uncharged 8 μF capacitor on an optical-grade test bench. Find the common potential.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 90 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q223",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +21 μC lie on a circle of radius 0.9 m on an optical-grade test bench. What is the electric potential at the center?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 0.9 m त्रिज्या के वृत्त पर कुल +21 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "210 kV",
+          "hi": "210 kV"
+        },
+        {
+          "en": "420 kV",
+          "hi": "420 kV"
+        },
+        {
+          "en": "220 kV",
+          "hi": "220 kV"
+        },
+        {
+          "en": "21 kV",
+          "hi": "21 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q224",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 360 μJ on an optical-grade test bench is filled completely with a dielectric of K = 5. Find the new stored energy.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 360 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 5 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 μJ",
+          "hi": "1800 μJ"
+        },
+        {
+          "en": "72 μJ",
+          "hi": "72 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "92 μJ",
+          "hi": "92 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q225",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 72 pF on an optical-grade test bench. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक वायु संधारित्र की धारिता 72 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "288 pF",
+          "hi": "288 pF"
+        },
+        {
+          "en": "18 pF",
+          "hi": "18 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: An infinite ladder network of capacitors consists of repeating L-sections, each with a series capacitor of 4 μF and a parallel (shunt) capacitor of 2 μF. Find the equivalent capacitance across the input terminals.",
+        "hi": "ओलंपियाड स्तर: संधारित्रों के एक अनंत सीढ़ी नेटवर्क में प्रत्येक खंड में 4 μF का श्रेणी संधारित्र और 2 μF का समानांतर संधारित्र है। इनपुट सिरों के बीच तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2 μF",
+          "hi": "2 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A 2 μF capacitor charged to 10 V and a 6 μF capacitor charged to 20 V are connected together with opposite polarities (positive plate of one to negative plate of the other). Find the final common potential difference.",
+        "hi": "ओलंपियाड स्तर: 10 V तक आवेशित 2 μF संधारित्र और 20 V तक आवेशित 6 μF संधारित्र को विपरीत ध्रुवता के साथ आपस में जोड़ा जाता है। अंतिम उभयनिष्ठ विभवांतर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2 V",
+          "hi": "25/2 V"
+        },
+        {
+          "en": "35/2 V",
+          "hi": "35/2 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q228",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region on an optical-grade test bench, the electrostatic energy density is 39 J/m³. What does it become if the electric field triples?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 39 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "117 J/m³",
+          "hi": "117 J/m³"
+        },
+        {
+          "en": "39 J/m³",
+          "hi": "39 J/m³"
+        },
+        {
+          "en": "351 J/m³",
+          "hi": "351 J/m³"
+        },
+        {
+          "en": "356 J/m³",
+          "hi": "356 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q229",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 6 μF capacitor with 1 mm plate gap is charged to 400 V on an optical-grade test bench. Find the attractive force between its plates.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 1 mm पट्टिका अंतराल वाले 6 μF संधारित्र को 400 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        },
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "480 N",
+          "hi": "480 N"
+        },
+        {
+          "en": "485 N",
+          "hi": "485 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q230",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 2 mC charge across a 45 V potential difference in a cryogenic calibration unit requires how much external work?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 2 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "180 mJ",
+          "hi": "180 mJ"
+        },
+        {
+          "en": "95 mJ",
+          "hi": "95 mJ"
+        },
+        {
+          "en": "90 mJ",
+          "hi": "90 mJ"
+        },
+        {
+          "en": "100 mJ",
+          "hi": "100 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q231",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 10 μF capacitor is charged to 40 V in a cryogenic calibration unit. Calculate the stored energy.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक 10 μF संधारित्र को 40 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8000 μJ",
+          "hi": "8000 μJ"
+        },
+        {
+          "en": "16000 μJ",
+          "hi": "16000 μJ"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        },
+        {
+          "en": "8100 μJ",
+          "hi": "8100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q232",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 12 μF are wired in series in a cryogenic calibration unit. Find the equivalent capacitance.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 18 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "72/5 μF",
+          "hi": "72/5 μF"
+        },
+        {
+          "en": "36/5 μF",
+          "hi": "36/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q233",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 26x) V in a cryogenic calibration unit, find the x-component of electric field at x = 2 m.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में यदि विद्युत विभव V(x) = (−5x² + 26x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q234",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 30 V merge into one large drop in a cryogenic calibration unit. Find the large drop's potential.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 30 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "480 V",
+          "hi": "480 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "1920 V",
+          "hi": "1920 V"
+        },
+        {
+          "en": "500 V",
+          "hi": "500 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q235",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 40 μF air capacitor in a cryogenic calibration unit has its area split equally between two dielectrics K₁ = 5 and K₂ = 7 in parallel. Find the new capacitance.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 40 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 5 और K₂ = 7 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "480 μF",
+          "hi": "480 μF"
+        },
+        {
+          "en": "200 μF",
+          "hi": "200 μF"
+        },
+        {
+          "en": "240 μF",
+          "hi": "240 μF"
+        },
+        {
+          "en": "250 μF",
+          "hi": "250 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q236",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 90 V is connected across an uncharged 12 μF capacitor in a cryogenic calibration unit. Find the common potential.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 90 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q237",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +22 μC lie on a circle of radius 0.9 m in a cryogenic calibration unit. What is the electric potential at the center?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 0.9 m त्रिज्या के वृत्त पर कुल +22 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "440 kV",
+          "hi": "440 kV"
+        },
+        {
+          "en": "230 kV",
+          "hi": "230 kV"
+        },
+        {
+          "en": "22 kV",
+          "hi": "22 kV"
+        },
+        {
+          "en": "220 kV",
+          "hi": "220 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q238",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 480 μJ in a cryogenic calibration unit is filled completely with a dielectric of K = 5. Find the new stored energy.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 480 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 5 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2400 μJ",
+          "hi": "2400 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "116 μJ",
+          "hi": "116 μJ"
+        },
+        {
+          "en": "96 μJ",
+          "hi": "96 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q239",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 12 pF in a cryogenic calibration unit. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक वायु संधारित्र की धारिता 12 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "3 pF",
+          "hi": "3 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q240",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a cryogenic calibration unit, the electrostatic energy density is 41 J/m³. What does it become if the electric field triples?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 41 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "369 J/m³",
+          "hi": "369 J/m³"
+        },
+        {
+          "en": "123 J/m³",
+          "hi": "123 J/m³"
+        },
+        {
+          "en": "41 J/m³",
+          "hi": "41 J/m³"
+        },
+        {
+          "en": "374 J/m³",
+          "hi": "374 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q241",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 8 μF capacitor with 1 mm plate gap is charged to 400 V in a cryogenic calibration unit. Find the attractive force between its plates.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 1 mm पट्टिका अंतराल वाले 8 μF संधारित्र को 400 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1280 N",
+          "hi": "1280 N"
+        },
+        {
+          "en": "320 N",
+          "hi": "320 N"
+        },
+        {
+          "en": "640 N",
+          "hi": "640 N"
+        },
+        {
+          "en": "645 N",
+          "hi": "645 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q242",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 3 mC charge across a 45 V potential difference for a multi-stage engineering prototype requires how much external work?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 3 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "270 mJ",
+          "hi": "270 mJ"
+        },
+        {
+          "en": "15 mJ",
+          "hi": "15 mJ"
+        },
+        {
+          "en": "145 mJ",
+          "hi": "145 mJ"
+        },
+        {
+          "en": "135 mJ",
+          "hi": "135 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q243",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 12 μF capacitor is charged to 40 V for a multi-stage engineering prototype. Calculate the stored energy.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक 12 μF संधारित्र को 40 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19200 μJ",
+          "hi": "19200 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "9600 μJ",
+          "hi": "9600 μJ"
+        },
+        {
+          "en": "9700 μJ",
+          "hi": "9700 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q244",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 12 μF are wired in series for a multi-stage engineering prototype. Find the equivalent capacitance.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 24 μF और 12 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 μF",
+          "hi": "36 μF"
+        },
+        {
+          "en": "14 μF",
+          "hi": "14 μF"
+        },
+        {
+          "en": "16 μF",
+          "hi": "16 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q245",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 26x) V for a multi-stage engineering prototype, find the x-component of electric field at x = 2 m.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए यदि विद्युत विभव V(x) = (−6x² + 26x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 V/m",
+          "hi": "2 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        },
+        {
+          "en": "26 V/m",
+          "hi": "26 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q246",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 30 V merge into one large drop for a multi-stage engineering prototype. Find the large drop's potential.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 30 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 V",
+          "hi": "150 V"
+        },
+        {
+          "en": "750 V",
+          "hi": "750 V"
+        },
+        {
+          "en": "3750 V",
+          "hi": "3750 V"
+        },
+        {
+          "en": "770 V",
+          "hi": "770 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q247",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 50 μF air capacitor for a multi-stage engineering prototype has its area split equally between two dielectrics K₁ = 5 and K₂ = 7 in parallel. Find the new capacitance.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 50 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 5 और K₂ = 7 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 μF",
+          "hi": "300 μF"
+        },
+        {
+          "en": "600 μF",
+          "hi": "600 μF"
+        },
+        {
+          "en": "250 μF",
+          "hi": "250 μF"
+        },
+        {
+          "en": "310 μF",
+          "hi": "310 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q248",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 90 V is connected across an uncharged 16 μF capacitor for a multi-stage engineering prototype. Find the common potential.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 90 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q249",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +23 μC lie on a circle of radius 0.9 m for a multi-stage engineering prototype. What is the electric potential at the center?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 0.9 m त्रिज्या के वृत्त पर कुल +23 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "460 kV",
+          "hi": "460 kV"
+        },
+        {
+          "en": "230 kV",
+          "hi": "230 kV"
+        },
+        {
+          "en": "240 kV",
+          "hi": "240 kV"
+        },
+        {
+          "en": "23 kV",
+          "hi": "23 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q250",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 600 μJ for a multi-stage engineering prototype is filled completely with a dielectric of K = 5. Find the new stored energy.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 600 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 5 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 μJ",
+          "hi": "3000 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "600 μJ",
+          "hi": "600 μJ"
+        },
+        {
+          "en": "140 μJ",
+          "hi": "140 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q251",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 24 pF for a multi-stage engineering prototype. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक वायु संधारित्र की धारिता 24 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "24 pF",
+          "hi": "24 pF"
+        },
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        },
+        {
+          "en": "6 pF",
+          "hi": "6 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q252",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for a multi-stage engineering prototype, the electrostatic energy density is 43 J/m³. What does it become if the electric field triples?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 43 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "387 J/m³",
+          "hi": "387 J/m³"
+        },
+        {
+          "en": "129 J/m³",
+          "hi": "129 J/m³"
+        },
+        {
+          "en": "43 J/m³",
+          "hi": "43 J/m³"
+        },
+        {
+          "en": "392 J/m³",
+          "hi": "392 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 10 μF capacitor with 1 mm plate gap is charged to 400 V for a multi-stage engineering prototype. Find the attractive force between its plates.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 1 mm पट्टिका अंतराल वाले 10 μF संधारित्र को 400 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 N",
+          "hi": "1600 N"
+        },
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "800 N",
+          "hi": "800 N"
+        },
+        {
+          "en": "805 N",
+          "hi": "805 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q254",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 4 mC charge across a 45 V potential difference within a shielded vacuum enclosure requires how much external work?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 4 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "180 mJ",
+          "hi": "180 mJ"
+        },
+        {
+          "en": "360 mJ",
+          "hi": "360 mJ"
+        },
+        {
+          "en": "185 mJ",
+          "hi": "185 mJ"
+        },
+        {
+          "en": "190 mJ",
+          "hi": "190 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q255",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 4 μF capacitor is charged to 50 V within a shielded vacuum enclosure. Calculate the stored energy.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक 4 μF संधारित्र को 50 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 μJ",
+          "hi": "5000 μJ"
+        },
+        {
+          "en": "10000 μJ",
+          "hi": "10000 μJ"
+        },
+        {
+          "en": "200 μJ",
+          "hi": "200 μJ"
+        },
+        {
+          "en": "5100 μJ",
+          "hi": "5100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q256",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 6 μF and 24 μF are wired in series within a shielded vacuum enclosure. Find the equivalent capacitance.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 6 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 μF",
+          "hi": "30 μF"
+        },
+        {
+          "en": "24/5 μF",
+          "hi": "24/5 μF"
+        },
+        {
+          "en": "20 μF",
+          "hi": "20 μF"
+        },
+        {
+          "en": "48/5 μF",
+          "hi": "48/5 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q257",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−3x² + 30x) V within a shielded vacuum enclosure, find the x-component of electric field at x = 2 m.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर यदि विद्युत विभव V(x) = (−3x² + 30x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 V/m",
+          "hi": "18 V/m"
+        },
+        {
+          "en": "-14 V/m",
+          "hi": "-14 V/m"
+        },
+        {
+          "en": "-18 V/m",
+          "hi": "-18 V/m"
+        },
+        {
+          "en": "12 V/m",
+          "hi": "12 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q258",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "8 identical spherical drops each at potential 35 V merge into one large drop within a shielded vacuum enclosure. Find the large drop's potential.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 35 V विभव वाली 8 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "280 V",
+          "hi": "280 V"
+        },
+        {
+          "en": "160 V",
+          "hi": "160 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q259",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 10 μF air capacitor within a shielded vacuum enclosure has its area split equally between two dielectrics K₁ = 6 and K₂ = 8 in parallel. Find the new capacitance.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 10 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 6 और K₂ = 8 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 μF",
+          "hi": "140 μF"
+        },
+        {
+          "en": "60 μF",
+          "hi": "60 μF"
+        },
+        {
+          "en": "80 μF",
+          "hi": "80 μF"
+        },
+        {
+          "en": "70 μF",
+          "hi": "70 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q260",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 2 μF capacitor charged to 105 V is connected across an uncharged 4 μF capacitor within a shielded vacuum enclosure. Find the common potential.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 105 V तक आवेशित 2 μF संधारित्र को अनावेशित 4 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 V",
+          "hi": "52 V"
+        },
+        {
+          "en": "105 V",
+          "hi": "105 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q261",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +24 μC lie on a circle of radius 0.9 m within a shielded vacuum enclosure. What is the electric potential at the center?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 0.9 m त्रिज्या के वृत्त पर कुल +24 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "480 kV",
+          "hi": "480 kV"
+        },
+        {
+          "en": "250 kV",
+          "hi": "250 kV"
+        },
+        {
+          "en": "24 kV",
+          "hi": "24 kV"
+        },
+        {
+          "en": "240 kV",
+          "hi": "240 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q262",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 120 μJ within a shielded vacuum enclosure is filled completely with a dielectric of K = 6. Find the new stored energy.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 120 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 6 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "720 μJ",
+          "hi": "720 μJ"
+        },
+        {
+          "en": "120 μJ",
+          "hi": "120 μJ"
+        },
+        {
+          "en": "40 μJ",
+          "hi": "40 μJ"
+        },
+        {
+          "en": "20 μJ",
+          "hi": "20 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q263",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 36 pF within a shielded vacuum enclosure. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक वायु संधारित्र की धारिता 36 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "36 pF",
+          "hi": "36 pF"
+        },
+        {
+          "en": "9 pF",
+          "hi": "9 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q264",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region within a shielded vacuum enclosure, the electrostatic energy density is 45 J/m³. What does it become if the electric field triples?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 45 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "135 J/m³",
+          "hi": "135 J/m³"
+        },
+        {
+          "en": "45 J/m³",
+          "hi": "45 J/m³"
+        },
+        {
+          "en": "405 J/m³",
+          "hi": "405 J/m³"
+        },
+        {
+          "en": "410 J/m³",
+          "hi": "410 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 2 μF capacitor with 1 mm plate gap is charged to 500 V within a shielded vacuum enclosure. Find the attractive force between its plates.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 1 mm पट्टिका अंतराल वाले 2 μF संधारित्र को 500 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "125 N",
+          "hi": "125 N"
+        },
+        {
+          "en": "255 N",
+          "hi": "255 N"
+        },
+        {
+          "en": "250 N",
+          "hi": "250 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q266",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 5 mC charge across a 45 V potential difference during a harmonic stability check requires how much external work?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 5 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "450 mJ",
+          "hi": "450 mJ"
+        },
+        {
+          "en": "9 mJ",
+          "hi": "9 mJ"
+        },
+        {
+          "en": "235 mJ",
+          "hi": "235 mJ"
+        },
+        {
+          "en": "225 mJ",
+          "hi": "225 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q267",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 6 μF capacitor is charged to 50 V during a harmonic stability check. Calculate the stored energy.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक 6 μF संधारित्र को 50 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7500 μJ",
+          "hi": "7500 μJ"
+        },
+        {
+          "en": "15000 μJ",
+          "hi": "15000 μJ"
+        },
+        {
+          "en": "300 μJ",
+          "hi": "300 μJ"
+        },
+        {
+          "en": "7600 μJ",
+          "hi": "7600 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q268",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 12 μF and 24 μF are wired in series during a harmonic stability check. Find the equivalent capacitance.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 12 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 μF",
+          "hi": "36 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "14 μF",
+          "hi": "14 μF"
+        },
+        {
+          "en": "16 μF",
+          "hi": "16 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q269",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−4x² + 30x) V during a harmonic stability check, find the x-component of electric field at x = 2 m.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान यदि विद्युत विभव V(x) = (−4x² + 30x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-14 V/m",
+          "hi": "-14 V/m"
+        },
+        {
+          "en": "14 V/m",
+          "hi": "14 V/m"
+        },
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "16 V/m",
+          "hi": "16 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q270",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "27 identical spherical drops each at potential 35 V merge into one large drop during a harmonic stability check. Find the large drop's potential.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 35 V विभव वाली 27 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "315 V",
+          "hi": "315 V"
+        },
+        {
+          "en": "105 V",
+          "hi": "105 V"
+        },
+        {
+          "en": "945 V",
+          "hi": "945 V"
+        },
+        {
+          "en": "335 V",
+          "hi": "335 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q271",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 20 μF air capacitor during a harmonic stability check has its area split equally between two dielectrics K₁ = 6 and K₂ = 8 in parallel. Find the new capacitance.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 20 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 6 और K₂ = 8 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280 μF",
+          "hi": "280 μF"
+        },
+        {
+          "en": "140 μF",
+          "hi": "140 μF"
+        },
+        {
+          "en": "120 μF",
+          "hi": "120 μF"
+        },
+        {
+          "en": "150 μF",
+          "hi": "150 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q272",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 4 μF capacitor charged to 105 V is connected across an uncharged 8 μF capacitor during a harmonic stability check. Find the common potential.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 105 V तक आवेशित 4 μF संधारित्र को अनावेशित 8 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "52 V",
+          "hi": "52 V"
+        },
+        {
+          "en": "105 V",
+          "hi": "105 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q273",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +25 μC lie on a circle of radius 0.9 m during a harmonic stability check. What is the electric potential at the center?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 0.9 m त्रिज्या के वृत्त पर कुल +25 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "500 kV",
+          "hi": "500 kV"
+        },
+        {
+          "en": "260 kV",
+          "hi": "260 kV"
+        },
+        {
+          "en": "25 kV",
+          "hi": "25 kV"
+        },
+        {
+          "en": "250 kV",
+          "hi": "250 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q274",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 240 μJ during a harmonic stability check is filled completely with a dielectric of K = 6. Find the new stored energy.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 240 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 6 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1440 μJ",
+          "hi": "1440 μJ"
+        },
+        {
+          "en": "240 μJ",
+          "hi": "240 μJ"
+        },
+        {
+          "en": "40 μJ",
+          "hi": "40 μJ"
+        },
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q275",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 48 pF during a harmonic stability check. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक वायु संधारित्र की धारिता 48 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "96 pF",
+          "hi": "96 pF"
+        },
+        {
+          "en": "48 pF",
+          "hi": "48 pF"
+        },
+        {
+          "en": "192 pF",
+          "hi": "192 pF"
+        },
+        {
+          "en": "12 pF",
+          "hi": "12 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q276",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region during a harmonic stability check, the electrostatic energy density is 47 J/m³. What does it become if the electric field triples?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 47 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "141 J/m³",
+          "hi": "141 J/m³"
+        },
+        {
+          "en": "47 J/m³",
+          "hi": "47 J/m³"
+        },
+        {
+          "en": "423 J/m³",
+          "hi": "423 J/m³"
+        },
+        {
+          "en": "428 J/m³",
+          "hi": "428 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 4 μF capacitor with 1 mm plate gap is charged to 500 V during a harmonic stability check. Find the attractive force between its plates.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 1 mm पट्टिका अंतराल वाले 4 μF संधारित्र को 500 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 N",
+          "hi": "1000 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "250 N",
+          "hi": "250 N"
+        },
+        {
+          "en": "505 N",
+          "hi": "505 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q278",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 6 mC charge across a 45 V potential difference in a quantitative verification exercise requires how much external work?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 6 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "540 mJ",
+          "hi": "540 mJ"
+        },
+        {
+          "en": "275 mJ",
+          "hi": "275 mJ"
+        },
+        {
+          "en": "270 mJ",
+          "hi": "270 mJ"
+        },
+        {
+          "en": "280 mJ",
+          "hi": "280 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q279",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 8 μF capacitor is charged to 50 V in a quantitative verification exercise. Calculate the stored energy.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक 8 μF संधारित्र को 50 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20000 μJ",
+          "hi": "20000 μJ"
+        },
+        {
+          "en": "10000 μJ",
+          "hi": "10000 μJ"
+        },
+        {
+          "en": "400 μJ",
+          "hi": "400 μJ"
+        },
+        {
+          "en": "10100 μJ",
+          "hi": "10100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q280",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 18 μF and 24 μF are wired in series in a quantitative verification exercise. Find the equivalent capacitance.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 18 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 μF",
+          "hi": "42 μF"
+        },
+        {
+          "en": "8 μF",
+          "hi": "8 μF"
+        },
+        {
+          "en": "72/7 μF",
+          "hi": "72/7 μF"
+        },
+        {
+          "en": "144/7 μF",
+          "hi": "144/7 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q281",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−5x² + 30x) V in a quantitative verification exercise, find the x-component of electric field at x = 2 m.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में यदि विद्युत विभव V(x) = (−5x² + 30x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V/m",
+          "hi": "10 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "-10 V/m",
+          "hi": "-10 V/m"
+        },
+        {
+          "en": "20 V/m",
+          "hi": "20 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q282",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "64 identical spherical drops each at potential 35 V merge into one large drop in a quantitative verification exercise. Find the large drop's potential.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 35 V विभव वाली 64 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "560 V",
+          "hi": "560 V"
+        },
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "2240 V",
+          "hi": "2240 V"
+        },
+        {
+          "en": "580 V",
+          "hi": "580 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q283",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 6 μF capacitor charged to 105 V is connected across an uncharged 12 μF capacitor in a quantitative verification exercise. Find the common potential.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 105 V तक आवेशित 6 μF संधारित्र को अनावेशित 12 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 V",
+          "hi": "52 V"
+        },
+        {
+          "en": "105 V",
+          "hi": "105 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q284",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +26 μC lie on a circle of radius 0.9 m in a quantitative verification exercise. What is the electric potential at the center?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 0.9 m त्रिज्या के वृत्त पर कुल +26 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "260 kV",
+          "hi": "260 kV"
+        },
+        {
+          "en": "520 kV",
+          "hi": "520 kV"
+        },
+        {
+          "en": "270 kV",
+          "hi": "270 kV"
+        },
+        {
+          "en": "26 kV",
+          "hi": "26 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q285",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 360 μJ in a quantitative verification exercise is filled completely with a dielectric of K = 6. Find the new stored energy.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 360 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 6 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2160 μJ",
+          "hi": "2160 μJ"
+        },
+        {
+          "en": "360 μJ",
+          "hi": "360 μJ"
+        },
+        {
+          "en": "60 μJ",
+          "hi": "60 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q286",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 60 pF in a quantitative verification exercise. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक वायु संधारित्र की धारिता 60 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "120 pF",
+          "hi": "120 pF"
+        },
+        {
+          "en": "240 pF",
+          "hi": "240 pF"
+        },
+        {
+          "en": "60 pF",
+          "hi": "60 pF"
+        },
+        {
+          "en": "15 pF",
+          "hi": "15 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q287",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region in a quantitative verification exercise, the electrostatic energy density is 49 J/m³. What does it become if the electric field triples?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 49 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "147 J/m³",
+          "hi": "147 J/m³"
+        },
+        {
+          "en": "49 J/m³",
+          "hi": "49 J/m³"
+        },
+        {
+          "en": "446 J/m³",
+          "hi": "446 J/m³"
+        },
+        {
+          "en": "441 J/m³",
+          "hi": "441 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q288",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 6 μF capacitor with 1 mm plate gap is charged to 500 V in a quantitative verification exercise. Find the attractive force between its plates.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 1 mm पट्टिका अंतराल वाले 6 μF संधारित्र को 500 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 N",
+          "hi": "1500 N"
+        },
+        {
+          "en": "375 N",
+          "hi": "375 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "755 N",
+          "hi": "755 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q289",
+      "difficulty": "Easy",
+      "topic": "Electrostatic Potential",
+      "subtopic": "Work Done on Charge",
+      "question": {
+        "en": "Moving a 7 mC charge across a 45 V potential difference for a symmetric boundary arrangement requires how much external work?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 7 mC आवेश को 45 V विभवांतर के पार ले जाने में कितना बाह्य कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "630 mJ",
+          "hi": "630 mJ"
+        },
+        {
+          "en": "320 mJ",
+          "hi": "320 mJ"
+        },
+        {
+          "en": "325 mJ",
+          "hi": "325 mJ"
+        },
+        {
+          "en": "315 mJ",
+          "hi": "315 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q290",
+      "difficulty": "Easy",
+      "topic": "Capacitor Energy",
+      "subtopic": "Stored Electrostatic Energy",
+      "question": {
+        "en": "A 10 μF capacitor is charged to 50 V for a symmetric boundary arrangement. Calculate the stored energy.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक 10 μF संधारित्र को 50 V तक आवेशित किया गया है। इसमें संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25000 μJ",
+          "hi": "25000 μJ"
+        },
+        {
+          "en": "12500 μJ",
+          "hi": "12500 μJ"
+        },
+        {
+          "en": "500 μJ",
+          "hi": "500 μJ"
+        },
+        {
+          "en": "12600 μJ",
+          "hi": "12600 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q291",
+      "difficulty": "Easy",
+      "topic": "Capacitor Combinations",
+      "subtopic": "Series Equivalent",
+      "question": {
+        "en": "Two capacitors of 24 μF and 24 μF are wired in series for a symmetric boundary arrangement. Find the equivalent capacitance.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 24 μF और 24 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। तुल्य धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 μF",
+          "hi": "12 μF"
+        },
+        {
+          "en": "48 μF",
+          "hi": "48 μF"
+        },
+        {
+          "en": "2 μF",
+          "hi": "2 μF"
+        },
+        {
+          "en": "24 μF",
+          "hi": "24 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q292",
+      "difficulty": "Medium",
+      "topic": "Field-Potential Gradient",
+      "subtopic": "1D Potential Derivative",
+      "question": {
+        "en": "If electric potential varies as V(x) = (−6x² + 30x) V for a symmetric boundary arrangement, find the x-component of electric field at x = 2 m.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए यदि विद्युत विभव V(x) = (−6x² + 30x) V के अनुसार बदलता है, तो x = 2 m पर विद्युत क्षेत्र का x-घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V/m",
+          "hi": "6 V/m"
+        },
+        {
+          "en": "-2 V/m",
+          "hi": "-2 V/m"
+        },
+        {
+          "en": "-6 V/m",
+          "hi": "-6 V/m"
+        },
+        {
+          "en": "24 V/m",
+          "hi": "24 V/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q293",
+      "difficulty": "Hard",
+      "topic": "Spherical Conductors",
+      "subtopic": "Coalescing Charged Drops",
+      "question": {
+        "en": "125 identical spherical drops each at potential 35 V merge into one large drop for a symmetric boundary arrangement. Find the large drop's potential.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 35 V विभव वाली 125 समान गोलाकार बूँदें मिलकर एक बड़ी बूँद बनाती हैं। बड़ी बूँद का विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175 V",
+          "hi": "175 V"
+        },
+        {
+          "en": "875 V",
+          "hi": "875 V"
+        },
+        {
+          "en": "4375 V",
+          "hi": "4375 V"
+        },
+        {
+          "en": "895 V",
+          "hi": "895 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q294",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Side-by-Side Slab Split",
+      "question": {
+        "en": "A 40 μF air capacitor for a symmetric boundary arrangement has its area split equally between two dielectrics K₁ = 6 and K₂ = 8 in parallel. Find the new capacitance.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 40 μF के वायु संधारित्र के क्षेत्रफल को दो बराबर भागों में K₁ = 6 और K₂ = 8 परावैद्युतों से भरा गया है। नई धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280 μF",
+          "hi": "280 μF"
+        },
+        {
+          "en": "560 μF",
+          "hi": "560 μF"
+        },
+        {
+          "en": "240 μF",
+          "hi": "240 μF"
+        },
+        {
+          "en": "290 μF",
+          "hi": "290 μF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q295",
+      "difficulty": "Medium",
+      "topic": "Charge Sharing",
+      "subtopic": "Common Equilibrium Potential",
+      "question": {
+        "en": "A 8 μF capacitor charged to 105 V is connected across an uncharged 16 μF capacitor for a symmetric boundary arrangement. Find the common potential.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 105 V तक आवेशित 8 μF संधारित्र को अनावेशित 16 μF संधारित्र से जोड़ा जाता है। उभयनिष्ठ विभव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 V",
+          "hi": "52 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "105 V",
+          "hi": "105 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q296",
+      "difficulty": "Medium",
+      "topic": "Superposition of Potential",
+      "subtopic": "Circular Ring Charge Sum",
+      "question": {
+        "en": "Charges totaling +27 μC lie on a circle of radius 0.9 m for a symmetric boundary arrangement. What is the electric potential at the center?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 0.9 m त्रिज्या के वृत्त पर कुल +27 μC आवेश स्थित है। केंद्र पर विद्युत विभव कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "540 kV",
+          "hi": "540 kV"
+        },
+        {
+          "en": "280 kV",
+          "hi": "280 kV"
+        },
+        {
+          "en": "27 kV",
+          "hi": "27 kV"
+        },
+        {
+          "en": "270 kV",
+          "hi": "270 kV"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q297",
+      "difficulty": "Hard",
+      "topic": "Dielectrics in Capacitors",
+      "subtopic": "Isolated Capacitor Energy Change",
+      "question": {
+        "en": "An isolated capacitor storing 480 μJ for a symmetric boundary arrangement is filled completely with a dielectric of K = 6. Find the new stored energy.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 480 μJ ऊर्जा संचित रखने वाले विलगित संधारित्र को K = 6 परावैद्युत से भर दिया जाता है। नई संचित ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2880 μJ",
+          "hi": "2880 μJ"
+        },
+        {
+          "en": "480 μJ",
+          "hi": "480 μJ"
+        },
+        {
+          "en": "80 μJ",
+          "hi": "80 μJ"
+        },
+        {
+          "en": "100 μJ",
+          "hi": "100 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q298",
+      "difficulty": "Easy",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Geometry Scaling",
+      "question": {
+        "en": "An air capacitor has capacitance 72 pF for a symmetric boundary arrangement. Doubling plate area while halving plate gap yields what capacitance?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक वायु संधारित्र की धारिता 72 pF है। पट्टिका क्षेत्रफल दोगुना और दूरी आधी करने पर नई धारिता क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "288 pF",
+          "hi": "288 pF"
+        },
+        {
+          "en": "144 pF",
+          "hi": "144 pF"
+        },
+        {
+          "en": "72 pF",
+          "hi": "72 pF"
+        },
+        {
+          "en": "18 pF",
+          "hi": "18 pF"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q299",
+      "difficulty": "Medium",
+      "topic": "Electrostatic Energy Density",
+      "subtopic": "Field Scaling",
+      "question": {
+        "en": "In a region for a symmetric boundary arrangement, the electrostatic energy density is 51 J/m³. What does it become if the electric field triples?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए किसी क्षेत्र में स्थिरवैद्युत ऊर्जा घनत्व 51 J/m³ है। विद्युत क्षेत्र तिगुना करने पर ऊर्जा घनत्व कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "153 J/m³",
+          "hi": "153 J/m³"
+        },
+        {
+          "en": "51 J/m³",
+          "hi": "51 J/m³"
+        },
+        {
+          "en": "464 J/m³",
+          "hi": "464 J/m³"
+        },
+        {
+          "en": "459 J/m³",
+          "hi": "459 J/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-electrostatic-potential-and-capacitance_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Parallel-Plate Capacitor",
+      "subtopic": "Inter-Plate Attraction Force",
+      "question": {
+        "en": "A 8 μF capacitor with 1 mm plate gap is charged to 500 V for a symmetric boundary arrangement. Find the attractive force between its plates.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 1 mm पट्टिका अंतराल वाले 8 μF संधारित्र को 500 V तक आवेशित किया गया है। पट्टिकाओं के बीच आकर्षण बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 N",
+          "hi": "2000 N"
+        },
+        {
+          "en": "1000 N",
+          "hi": "1000 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "1005 N",
+          "hi": "1005 N"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-electrostatic-potential-and-capacitance_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Two half-gaps act in series: C₁ = 2C₀ and C₂ = 2KC₀ ⇒ C_eq = 2KC₀/(K+1) = 8 μF.",
+        "hi": "दोनों आधे भाग श्रेणीक्रम में हैं: C_eq = 2KC₀/(K+1) = 8 μF।"
+      },
+      "steps": {
+        "en": [
+          "Model as two series capacitors of thickness d/2.",
+          "C_eq = 2(2)(6)/(2+1) = 8 μF."
+        ],
+        "hi": [
+          "d/2 मोटाई के दो श्रेणी संधारित्र मानें।",
+          "C_eq = 8 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔU = ½[C₁C₂/(C₁ + C₂)]V₁² = ½[2×4/(2+4)]×10² = 200/3 μJ.",
+        "hi": "ऊर्जा हानि ΔU = ½[C₁C₂/(C₁ + C₂)]V₁² = 200/3 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Use ΔU = ½ C_eq (V₁ − V₂)² with V₂ = 0.",
+          "ΔU = 200/3 μJ."
+        ],
+        "hi": [
+          "ΔU = ½ C_eq (V₁ − V₂)² लागू करें।",
+          "ΔU = 200/3 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moving a charge along an equipotential requires zero work (dV = −E·dr = 0), so E must be perpendicular to the surface.",
+        "hi": "समविभव पृष्ठ पर विभवांतर शून्य होने से E·dr = 0, अतः विद्युत क्षेत्र पृष्ठ के लंबवत होता है।"
+      },
+      "steps": {
+        "en": [
+          "Moving a charge along an equipotential requires zero work (dV = −E·dr = 0), so E must be perpendicular to the surface."
+        ],
+        "hi": [
+          "समविभव पृष्ठ पर विभवांतर शून्य होने से E·dr = 0, अतः विद्युत क्षेत्र पृष्ठ के लंबवत होता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zero interior field implies dV/dr = 0, so potential remains constant throughout the interior and equals the surface value.",
+        "hi": "भीतर E = 0 होने से विभव पूरे आंतरिक आयतन में नियत और सतह के बराबर रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Zero interior field implies dV/dr = 0, so potential remains constant throughout the interior and equals the surface value."
+        ],
+        "hi": [
+          "भीतर E = 0 होने से विभव पूरे आंतरिक आयतन में नियत और सतह के बराबर रहता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With V fixed, C increases to KC, Q increases to KQ, and U = ½CV² increases to KU; E = V/d stays unchanged.",
+        "hi": "V नियत रहने से C, Q और U सभी K गुना बढ़ जाते हैं तथा विद्युत क्षेत्र E = V/d अपरिवर्तित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "With V fixed, C increases to KC, Q increases to KQ, and U = ½CV² increases to KU; E = V/d stays unchanged."
+        ],
+        "hi": [
+          "V नियत रहने से C, Q और U सभी K गुना बढ़ जाते हैं तथा विद्युत क्षेत्र E = V/d अपरिवर्तित रहता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every equatorial point is equidistant from +q and −q, so their potentials cancel identically to zero.",
+        "hi": "निरक्षीय तल का प्रत्येक बिंदु +q और −q से समान दूरी पर होता है, अतः कुल विभव शून्य होता है।"
+      },
+      "steps": {
+        "en": [
+          "Every equatorial point is equidistant from +q and −q, so their potentials cancel identically to zero."
+        ],
+        "hi": [
+          "निरक्षीय तल का प्रत्येक बिंदु +q और −q से समान दूरी पर होता है, अतः कुल विभव शून्य होता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Charge is conserved, forcing final potential to a weighted average; the energy difference ΔU is lost to Joule heating/radiation.",
+        "hi": "आवेश संरक्षण के कारण उभयनिष्ठ विभव बनता है और ऊर्जा अंतर ऊष्मा व विकिरण के रूप में नष्ट होता है।"
+      },
+      "steps": {
+        "en": [
+          "Charge is conserved, forcing final potential to a weighted average; the energy difference ΔU is lost to Joule heating/radiation."
+        ],
+        "hi": [
+          "आवेश संरक्षण के कारण उभयनिष्ठ विभव बनता है और ऊर्जा अंतर ऊष्मा व विकिरण के रूप में नष्ट होता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C = 4πε₀R = (6.4 × 10⁶) / (9 × 10⁹) ≈ 7.11 × 10⁻⁴ F = 711 μF.",
+        "hi": "C = 4πε₀R = (6.4 × 10⁶) / (9 × 10⁹) ≈ 711 μF।"
+      },
+      "steps": {
+        "en": [
+          "C = 4πε₀R = (6.4 × 10⁶) / (9 × 10⁹) ≈ 7.11 × 10⁻⁴ F = 711 μF."
+        ],
+        "hi": [
+          "C = 4πε₀R = (6.4 × 10⁶) / (9 × 10⁹) ≈ 711 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work W = qΔV = (2 mC)( 15 V) = 30 mJ.",
+        "hi": "कार्य W = qΔV = 2 × 15 = 30 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (2 mC)( 15 V) = 30 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 2 × 15 = 30 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 4 × 10² = 200 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 10² = 200 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 4 × 10² = 200 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 10² = 200 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (6×12)/(6+12) = 4 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×12)/(6+12) = 4 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×12)/(6+12) = 4 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×12)/(6+12) = 4 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 10; at x = 2 m, E_x = 12 − 10 = 2 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 10 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 10; at x = 2 m, E_x = 12 − 10 = 2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 10 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 10 = 40 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 10 = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 10 = 40 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 10 = 40 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(2+4)/2 = 30 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 30 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(2+4)/2 = 30 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 30 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×30)/(6) = 10 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×30)/(6) = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×30)/(6) = 10 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×30)/(6) = 10 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 4×10⁻⁶)/0.9 = 40 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 40 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 4×10⁻⁶)/0.9 = 40 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 40 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/2 = 60 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 120/2 = 60 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/2 = 60 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 120/2 = 60 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 45 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 5 = 45 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 45 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 5 = 45 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 100² / 10⁻³ = 10 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 10 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 100² / 10⁻³ = 10 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 10 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (3 mC)( 15 V) = 45 mJ.",
+        "hi": "कार्य W = qΔV = 3 × 15 = 45 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (3 mC)( 15 V) = 45 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 3 × 15 = 45 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 6 × 10² = 300 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 10² = 300 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 6 × 10² = 300 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 10² = 300 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (12×12)/(12+12) = 6 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×12)/(12+12) = 6 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×12)/(12+12) = 6 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×12)/(12+12) = 6 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 10; at x = 2 m, E_x = 16 − 10 = 6 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 10 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 10; at x = 2 m, E_x = 16 − 10 = 6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 10 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 10 = 90 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 10 = 90 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 10 = 90 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 10 = 90 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(2+4)/2 = 60 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 60 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(2+4)/2 = 60 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 60 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×30)/(12) = 10 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×30)/(12) = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×30)/(12) = 10 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×30)/(12) = 10 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 5×10⁻⁶)/0.9 = 50 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 50 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 5×10⁻⁶)/0.9 = 50 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 50 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/2 = 120 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 240/2 = 120 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/2 = 120 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 240/2 = 120 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 63 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 7 = 63 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 63 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 7 = 63 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q032": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 100² / 10⁻³ = 20 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 100² / 10⁻³ = 20 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 20 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work W = qΔV = (4 mC)( 15 V) = 60 mJ.",
+        "hi": "कार्य W = qΔV = 4 × 15 = 60 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (4 mC)( 15 V) = 60 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 4 × 15 = 60 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 8 × 10² = 400 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 10² = 400 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 8 × 10² = 400 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 10² = 400 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In series, C_eq = (18×12)/(18+12) = 36/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×12)/(18+12) = 36/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×12)/(18+12) = 36/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×12)/(18+12) = 36/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 10; at x = 2 m, E_x = 20 − 10 = 10 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 10 में x = 2 रखने पर E_x = 10 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 10; at x = 2 m, E_x = 20 − 10 = 10 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 10 में x = 2 रखने पर E_x = 10 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 10 = 160 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 10 = 160 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 10 = 160 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 10 = 160 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(2+4)/2 = 90 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 90 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(2+4)/2 = 90 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 90 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×30)/(18) = 10 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×30)/(18) = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×30)/(18) = 10 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×30)/(18) = 10 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 6×10⁻⁶)/0.9 = 60 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 60 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 6×10⁻⁶)/0.9 = 60 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 60 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/2 = 180 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 360/2 = 180 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/2 = 180 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 360/2 = 180 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 81 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 9 = 81 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 81 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 9 = 81 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 100² / 10⁻³ = 30 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 100² / 10⁻³ = 30 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 30 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (5 mC)( 15 V) = 75 mJ.",
+        "hi": "कार्य W = qΔV = 5 × 15 = 75 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (5 mC)( 15 V) = 75 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 5 × 15 = 75 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 10 × 10² = 500 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 10² = 500 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 10 × 10² = 500 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 10² = 500 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (24×12)/(24+12) = 8 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×12)/(24+12) = 8 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×12)/(24+12) = 8 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×12)/(24+12) = 8 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 10; at x = 2 m, E_x = 24 − 10 = 14 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 10 में x = 2 रखने पर E_x = 14 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 10; at x = 2 m, E_x = 24 − 10 = 14 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 10 में x = 2 रखने पर E_x = 14 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 10 = 250 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 10 = 250 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 10 = 250 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 10 = 250 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(2+4)/2 = 120 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(2+4)/2 = 120 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×30)/(24) = 10 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×30)/(24) = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×30)/(24) = 10 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×30)/(24) = 10 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 7×10⁻⁶)/0.9 = 70 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 70 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 7×10⁻⁶)/0.9 = 70 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 70 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/2 = 240 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 480/2 = 240 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/2 = 240 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 480/2 = 240 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 99 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 11 = 99 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 99 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 11 = 99 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 100² / 10⁻³ = 40 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 100² / 10⁻³ = 40 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 40 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (6 mC)( 15 V) = 90 mJ.",
+        "hi": "कार्य W = qΔV = 6 × 15 = 90 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (6 mC)( 15 V) = 90 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 6 × 15 = 90 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 12 × 10² = 600 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 10² = 600 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 12 × 10² = 600 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 10² = 600 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In series, C_eq = (6×24)/(6+24) = 24/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×24)/(6+24) = 24/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×24)/(6+24) = 24/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×24)/(6+24) = 24/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 14; at x = 2 m, E_x = 12 − 14 = -2 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 14 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 14; at x = 2 m, E_x = 12 − 14 = -2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 14 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 15 = 60 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 15 = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 15 = 60 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 15 = 60 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(2+4)/2 = 150 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 150 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(2+4)/2 = 150 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 150 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×45)/(6) = 15 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×45)/(6) = 15 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×45)/(6) = 15 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×45)/(6) = 15 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 8×10⁻⁶)/0.9 = 80 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 80 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 8×10⁻⁶)/0.9 = 80 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 80 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/2 = 300 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 600/2 = 300 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/2 = 300 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 600/2 = 300 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 117 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 13 = 117 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 117 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 13 = 117 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 100² / 10⁻³ = 50 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 50 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 100² / 10⁻³ = 50 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 50 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (7 mC)( 15 V) = 105 mJ.",
+        "hi": "कार्य W = qΔV = 7 × 15 = 105 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (7 mC)( 15 V) = 105 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 7 × 15 = 105 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 4 × 20² = 800 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 20² = 800 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 4 × 20² = 800 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 20² = 800 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (12×24)/(12+24) = 8 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×24)/(12+24) = 8 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×24)/(12+24) = 8 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×24)/(12+24) = 8 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 14; at x = 2 m, E_x = 16 − 14 = 2 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 14 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 14; at x = 2 m, E_x = 16 − 14 = 2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 14 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 15 = 135 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 15 = 135 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 15 = 135 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 15 = 135 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(3+5)/2 = 40 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 40 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(3+5)/2 = 40 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 40 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×45)/(12) = 15 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×45)/(12) = 15 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×45)/(12) = 15 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×45)/(12) = 15 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Q_new = 8q and R_new = 8^(1/3)r ⇒ V_new = kQ_new/R_new = 8^(2/3) V₀ = 4 × 10 = 40 V.",
+        "hi": "Q_new = 8q और R_new = 8^(1/3)r से V_new = 8^(2/3) V₀ = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "R_new = 8^(1/3) r and Q_new = 8 q.",
+          "V_new = 4 × 10 = 40 V."
+        ],
+        "hi": [
+          "R_new = 8^(1/3) r तथा Q_new = 8 q।",
+          "V_new = 40 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since 2/4 = 3/6 = 1/2, the bridge is balanced and the 10 μF diagonal carries no charge. C_eq = (2∥4 series) + (3∥6 series) = 10/3 μF.",
+        "hi": "चूँकि 2/4 = 3/6 = 1/2, सेतु संतुलित है। अतः C_eq = 10/3 μF।"
+      },
+      "steps": {
+        "en": [
+          "Check balance condition C₁/C₂ = C₃/C₄.",
+          "Combine upper and lower series branches in parallel: 10/3 μF."
+        ],
+        "hi": [
+          "संतुलन शर्त C₁/C₂ = C₃/C₄ जाँचें।",
+          "तुल्य धारिता = 10/3 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 9×10⁻⁶)/0.9 = 90 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 90 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 9×10⁻⁶)/0.9 = 90 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 90 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/3 = 40 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 120/3 = 40 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/3 = 40 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 120/3 = 40 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 135 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 15 = 135 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 135 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 15 = 135 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 200² / 10⁻³ = 40 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 200² / 10⁻³ = 40 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 40 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (2 mC)( 25 V) = 50 mJ.",
+        "hi": "कार्य W = qΔV = 2 × 25 = 50 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (2 mC)( 25 V) = 50 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 2 × 25 = 50 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 6 × 20² = 1200 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 20² = 1200 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 6 × 20² = 1200 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 20² = 1200 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (18×24)/(18+24) = 72/7 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×24)/(18+24) = 72/7 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×24)/(18+24) = 72/7 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×24)/(18+24) = 72/7 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 14; at x = 2 m, E_x = 20 − 14 = 6 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 14 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 14; at x = 2 m, E_x = 20 − 14 = 6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 14 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 15 = 240 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 15 = 240 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 15 = 240 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 15 = 240 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(3+5)/2 = 80 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 80 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(3+5)/2 = 80 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 80 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×45)/(18) = 15 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×45)/(18) = 15 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×45)/(18) = 15 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×45)/(18) = 15 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 10×10⁻⁶)/0.9 = 100 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 100 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 10×10⁻⁶)/0.9 = 100 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 100 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/3 = 80 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 240/3 = 80 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/3 = 80 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 240/3 = 80 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 153 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 17 = 153 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 153 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 17 = 153 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 200² / 10⁻³ = 80 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 80 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 200² / 10⁻³ = 80 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 80 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (3 mC)( 25 V) = 75 mJ.",
+        "hi": "कार्य W = qΔV = 3 × 25 = 75 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (3 mC)( 25 V) = 75 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 3 × 25 = 75 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 8 × 20² = 1600 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 20² = 1600 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 8 × 20² = 1600 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 20² = 1600 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In series, C_eq = (24×24)/(24+24) = 12 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×24)/(24+24) = 12 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×24)/(24+24) = 12 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×24)/(24+24) = 12 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 14; at x = 2 m, E_x = 24 − 14 = 10 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 14 में x = 2 रखने पर E_x = 10 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 14; at x = 2 m, E_x = 24 − 14 = 10 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 14 में x = 2 रखने पर E_x = 10 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 15 = 375 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 15 = 375 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 15 = 375 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 15 = 375 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(3+5)/2 = 120 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(3+5)/2 = 120 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×45)/(24) = 15 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×45)/(24) = 15 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×45)/(24) = 15 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×45)/(24) = 15 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 11×10⁻⁶)/0.9 = 110 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 110 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 11×10⁻⁶)/0.9 = 110 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 110 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/3 = 120 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 360/3 = 120 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/3 = 120 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 360/3 = 120 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 171 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 19 = 171 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 171 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 19 = 171 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 200² / 10⁻³ = 120 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 120 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 200² / 10⁻³ = 120 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 120 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work W = qΔV = (4 mC)( 25 V) = 100 mJ.",
+        "hi": "कार्य W = qΔV = 4 × 25 = 100 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (4 mC)( 25 V) = 100 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 4 × 25 = 100 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 10 × 20² = 2000 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 20² = 2000 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 10 × 20² = 2000 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 20² = 2000 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (6×36)/(6+36) = 36/7 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×36)/(6+36) = 36/7 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×36)/(6+36) = 36/7 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×36)/(6+36) = 36/7 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 18; at x = 2 m, E_x = 12 − 18 = -6 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 18 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 18; at x = 2 m, E_x = 12 − 18 = -6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 18 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 20 = 80 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 20 = 80 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 20 = 80 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 20 = 80 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×60)/(6) = 20 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×60)/(6) = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×60)/(6) = 20 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×60)/(6) = 20 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 12×10⁻⁶)/0.9 = 120 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 120 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 12×10⁻⁶)/0.9 = 120 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 120 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/3 = 160 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 480/3 = 160 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/3 = 160 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 480/3 = 160 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 189 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 21 = 189 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 189 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 21 = 189 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 200² / 10⁻³ = 160 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 160 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 200² / 10⁻³ = 160 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 160 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (5 mC)( 25 V) = 125 mJ.",
+        "hi": "कार्य W = qΔV = 5 × 25 = 125 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (5 mC)( 25 V) = 125 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 5 × 25 = 125 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 12 × 20² = 2400 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 20² = 2400 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 12 × 20² = 2400 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 20² = 2400 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In series, C_eq = (12×36)/(12+36) = 9 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×36)/(12+36) = 9 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×36)/(12+36) = 9 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×36)/(12+36) = 9 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 18; at x = 2 m, E_x = 16 − 18 = -2 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 18 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 18; at x = 2 m, E_x = 16 − 18 = -2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 18 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 20 = 180 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 20 = 180 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 20 = 180 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 20 = 180 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(3+5)/2 = 200 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 200 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(3+5)/2 = 200 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 200 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×60)/(12) = 20 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×60)/(12) = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×60)/(12) = 20 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×60)/(12) = 20 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 13×10⁻⁶)/0.9 = 130 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 130 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 13×10⁻⁶)/0.9 = 130 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 130 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/3 = 200 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 600/3 = 200 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/3 = 200 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 600/3 = 200 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 207 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 23 = 207 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 207 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 23 = 207 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 200² / 10⁻³ = 200 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 200 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 200² / 10⁻³ = 200 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 200 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (6 mC)( 25 V) = 150 mJ.",
+        "hi": "कार्य W = qΔV = 6 × 25 = 150 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (6 mC)( 25 V) = 150 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 6 × 25 = 150 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 4 × 30² = 1800 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 30² = 1800 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 4 × 30² = 1800 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 30² = 1800 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (18×36)/(18+36) = 12 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×36)/(18+36) = 12 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×36)/(18+36) = 12 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×36)/(18+36) = 12 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 18; at x = 2 m, E_x = 20 − 18 = 2 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 18 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 18; at x = 2 m, E_x = 20 − 18 = 2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 18 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 20 = 320 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 20 = 320 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 20 = 320 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 20 = 320 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(4+6)/2 = 50 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 50 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(4+6)/2 = 50 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 50 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×60)/(18) = 20 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×60)/(18) = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×60)/(18) = 20 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×60)/(18) = 20 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 14×10⁻⁶)/0.9 = 140 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 140 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 14×10⁻⁶)/0.9 = 140 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 140 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/4 = 30 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 120/4 = 30 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/4 = 30 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 120/4 = 30 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 225 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 25 = 225 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 225 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 25 = 225 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 300² / 10⁻³ = 90 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 90 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 300² / 10⁻³ = 90 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 90 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (7 mC)( 25 V) = 175 mJ.",
+        "hi": "कार्य W = qΔV = 7 × 25 = 175 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (7 mC)( 25 V) = 175 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 7 × 25 = 175 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 6 × 30² = 2700 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 30² = 2700 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 6 × 30² = 2700 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 30² = 2700 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (24×36)/(24+36) = 72/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×36)/(24+36) = 72/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×36)/(24+36) = 72/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×36)/(24+36) = 72/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 18; at x = 2 m, E_x = 24 − 18 = 6 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 18 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 18; at x = 2 m, E_x = 24 − 18 = 6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 18 में x = 2 रखने पर E_x = 6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 20 = 500 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 20 = 500 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 20 = 500 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 20 = 500 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(4+6)/2 = 100 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 100 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(4+6)/2 = 100 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 100 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×60)/(24) = 20 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×60)/(24) = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×60)/(24) = 20 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×60)/(24) = 20 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 15×10⁻⁶)/0.9 = 150 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 150 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 15×10⁻⁶)/0.9 = 150 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 150 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/4 = 60 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 240/4 = 60 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/4 = 60 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 240/4 = 60 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "V_inner = kq₁/R + k(4)/(2R) = 0 ⇒ q₁ = −4/2 = -2 μC.",
+        "hi": "V_inner = kq₁/R + k(4)/(2R) = 0 ⇒ q₁ = -2 μC।"
+      },
+      "steps": {
+        "en": [
+          "Set potential of inner shell to zero.",
+          "Solve q₁ = −4/2 = -2 μC."
+        ],
+        "hi": [
+          "आंतरिक कोश का विभव शून्य रखें।",
+          "q₁ = -2 μC।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔQ = (K − 1)C₀V, so W_battery = ΔQ·V = (3−1)×2×10² = 400 μJ.",
+        "hi": "बैटरी द्वारा कार्य W_battery = ΔQ·V = (K − 1)C₀V² = 400 μJ।"
+      },
+      "steps": {
+        "en": [
+          "At constant V, ΔQ = (K−1)C₀V.",
+          "W_bat = ΔQ·V = 400 μJ."
+        ],
+        "hi": [
+          "नियत V पर ΔQ = (K−1)C₀V।",
+          "W_bat = 400 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 243 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 27 = 243 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 243 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 27 = 243 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 300² / 10⁻³ = 180 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 180 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 300² / 10⁻³ = 180 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 180 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work W = qΔV = (2 mC)( 35 V) = 70 mJ.",
+        "hi": "कार्य W = qΔV = 2 × 35 = 70 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (2 mC)( 35 V) = 70 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 2 × 35 = 70 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 8 × 30² = 3600 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 30² = 3600 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 8 × 30² = 3600 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 30² = 3600 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (6×48)/(6+48) = 16/3 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×48)/(6+48) = 16/3 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×48)/(6+48) = 16/3 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×48)/(6+48) = 16/3 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 22; at x = 2 m, E_x = 12 − 22 = -10 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 22 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 22; at x = 2 m, E_x = 12 − 22 = -10 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 22 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 25 = 100 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 25 = 100 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 25 = 100 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 25 = 100 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(4+6)/2 = 150 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 150 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(4+6)/2 = 150 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 150 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×75)/(6) = 25 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×75)/(6) = 25 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×75)/(6) = 25 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×75)/(6) = 25 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 16×10⁻⁶)/0.9 = 160 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 160 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 16×10⁻⁶)/0.9 = 160 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 160 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/4 = 90 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 360/4 = 90 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/4 = 90 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 360/4 = 90 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 261 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 29 = 261 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 261 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 29 = 261 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 300² / 10⁻³ = 270 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 270 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 300² / 10⁻³ = 270 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 270 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (3 mC)( 35 V) = 105 mJ.",
+        "hi": "कार्य W = qΔV = 3 × 35 = 105 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (3 mC)( 35 V) = 105 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 3 × 35 = 105 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 10 × 30² = 4500 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 30² = 4500 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 10 × 30² = 4500 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 30² = 4500 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (12×48)/(12+48) = 48/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×48)/(12+48) = 48/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×48)/(12+48) = 48/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×48)/(12+48) = 48/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 22; at x = 2 m, E_x = 16 − 22 = -6 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 22 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 22; at x = 2 m, E_x = 16 − 22 = -6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 22 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 25 = 225 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 25 = 225 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 25 = 225 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 25 = 225 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(4+6)/2 = 200 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 200 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(4+6)/2 = 200 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 200 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×75)/(12) = 25 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×75)/(12) = 25 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×75)/(12) = 25 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×75)/(12) = 25 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 17×10⁻⁶)/0.9 = 170 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 170 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 17×10⁻⁶)/0.9 = 170 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 170 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/4 = 120 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 480/4 = 120 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/4 = 120 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 480/4 = 120 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 279 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 31 = 279 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 279 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 31 = 279 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 300² / 10⁻³ = 360 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 360 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 300² / 10⁻³ = 360 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 360 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (4 mC)( 35 V) = 140 mJ.",
+        "hi": "कार्य W = qΔV = 4 × 35 = 140 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (4 mC)( 35 V) = 140 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 4 × 35 = 140 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 12 × 30² = 5400 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 30² = 5400 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 12 × 30² = 5400 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 30² = 5400 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (18×48)/(18+48) = 144/11 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×48)/(18+48) = 144/11 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×48)/(18+48) = 144/11 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×48)/(18+48) = 144/11 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 22; at x = 2 m, E_x = 20 − 22 = -2 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 22 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 22; at x = 2 m, E_x = 20 − 22 = -2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 22 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 25 = 400 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 25 = 400 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 25 = 400 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 25 = 400 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(4+6)/2 = 250 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 250 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(4+6)/2 = 250 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 250 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×75)/(18) = 25 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×75)/(18) = 25 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×75)/(18) = 25 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×75)/(18) = 25 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 18×10⁻⁶)/0.9 = 180 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 180 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 18×10⁻⁶)/0.9 = 180 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 180 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/4 = 150 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 600/4 = 150 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/4 = 150 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 600/4 = 150 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 297 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 33 = 297 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 297 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 33 = 297 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 300² / 10⁻³ = 450 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 450 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 300² / 10⁻³ = 450 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 450 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (5 mC)( 35 V) = 175 mJ.",
+        "hi": "कार्य W = qΔV = 5 × 35 = 175 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (5 mC)( 35 V) = 175 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 5 × 35 = 175 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 4 × 40² = 3200 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 40² = 3200 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 4 × 40² = 3200 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 40² = 3200 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (24×48)/(24+48) = 16 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×48)/(24+48) = 16 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×48)/(24+48) = 16 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×48)/(24+48) = 16 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 22; at x = 2 m, E_x = 24 − 22 = 2 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 22 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 22; at x = 2 m, E_x = 24 − 22 = 2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 22 में x = 2 रखने पर E_x = 2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 25 = 625 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 25 = 625 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 25 = 625 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 25 = 625 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(5+7)/2 = 60 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 60 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(5+7)/2 = 60 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 60 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×75)/(24) = 25 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×75)/(24) = 25 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×75)/(24) = 25 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×75)/(24) = 25 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 19×10⁻⁶)/0.9 = 190 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 190 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 19×10⁻⁶)/0.9 = 190 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 190 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/5 = 24 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 120/5 = 24 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/5 = 24 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 120/5 = 24 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 315 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 35 = 315 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 315 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 35 = 315 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 400² / 10⁻³ = 160 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 160 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 400² / 10⁻³ = 160 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 160 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (6 mC)( 35 V) = 210 mJ.",
+        "hi": "कार्य W = qΔV = 6 × 35 = 210 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (6 mC)( 35 V) = 210 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 6 × 35 = 210 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 6 × 40² = 4800 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 40² = 4800 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 6 × 40² = 4800 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 40² = 4800 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In series, C_eq = (6×12)/(6+12) = 4 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×12)/(6+12) = 4 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×12)/(6+12) = 4 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×12)/(6+12) = 4 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 26; at x = 2 m, E_x = 12 − 26 = -14 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 26 में x = 2 रखने पर E_x = -14 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 26; at x = 2 m, E_x = 12 − 26 = -14 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 26 में x = 2 रखने पर E_x = -14 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 30 = 120 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 30 = 120 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 30 = 120 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 30 = 120 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(5+7)/2 = 120 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(5+7)/2 = 120 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 120 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×90)/(6) = 30 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×90)/(6) = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×90)/(6) = 30 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×90)/(6) = 30 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 20×10⁻⁶)/0.9 = 200 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 200 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 20×10⁻⁶)/0.9 = 200 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 200 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/5 = 48 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 240/5 = 48 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/5 = 48 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 240/5 = 48 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 333 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 37 = 333 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 333 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 37 = 333 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 400² / 10⁻³ = 320 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 320 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 400² / 10⁻³ = 320 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 320 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (7 mC)( 35 V) = 245 mJ.",
+        "hi": "कार्य W = qΔV = 7 × 35 = 245 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (7 mC)( 35 V) = 245 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 7 × 35 = 245 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 8 × 40² = 6400 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 40² = 6400 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 8 × 40² = 6400 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 40² = 6400 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (12×12)/(12+12) = 6 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×12)/(12+12) = 6 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×12)/(12+12) = 6 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×12)/(12+12) = 6 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 26; at x = 2 m, E_x = 16 − 26 = -10 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 26 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 26; at x = 2 m, E_x = 16 − 26 = -10 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 26 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 30 = 270 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 30 = 270 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 30 = 270 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 30 = 270 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(5+7)/2 = 180 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 180 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 30(5+7)/2 = 180 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 180 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×90)/(12) = 30 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×90)/(12) = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×90)/(12) = 30 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×90)/(12) = 30 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 21×10⁻⁶)/0.9 = 210 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 210 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 21×10⁻⁶)/0.9 = 210 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 210 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/5 = 72 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 360/5 = 72 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/5 = 72 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 360/5 = 72 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let C_eq = x. Adding one section gives x = (4(x + 2)) / (4 + x + 2) ⇒ x² + 2x − 8 = 0 ⇒ x = 2 μF.",
+        "hi": "एक खंड जोड़ने पर x = 4(x + 2)/(4 + x + 2) ⇒ x = 2 μF।"
+      },
+      "steps": {
+        "en": [
+          "Set C_eq = 4 in series with (2 + C_eq).",
+          "Solve quadratic for positive root: C_eq = 2 μF."
+        ],
+        "hi": [
+          "C_eq का पुनरावर्ती समीकरण लिखें।",
+          "धनात्मक मूल C_eq = 2 μF प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Net charge Q_net = 6(20) − 2(10) = 100 μC across total capacitance 8 μF ⇒ V_f = 25/2 V.",
+        "hi": "कुल आवेश Q_net = 100 μC तथा कुल धारिता 8 μF से V_f = 25/2 V।"
+      },
+      "steps": {
+        "en": [
+          "Compute net conserved charge |Q₂ − Q₁|.",
+          "Divide by C₁ + C₂ = 8 μF to get 25/2 V."
+        ],
+        "hi": [
+          "कुल संरक्षित आवेश |Q₂ − Q₁| निकालें।",
+          "V_f = 25/2 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 351 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 39 = 351 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 351 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 39 = 351 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 400² / 10⁻³ = 480 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 480 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 400² / 10⁻³ = 480 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 480 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (2 mC)( 45 V) = 90 mJ.",
+        "hi": "कार्य W = qΔV = 2 × 45 = 90 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (2 mC)( 45 V) = 90 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 2 × 45 = 90 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 10 × 40² = 8000 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 40² = 8000 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 10 × 40² = 8000 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 40² = 8000 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In series, C_eq = (18×12)/(18+12) = 36/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×12)/(18+12) = 36/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×12)/(18+12) = 36/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×12)/(18+12) = 36/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 26; at x = 2 m, E_x = 20 − 26 = -6 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 26 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 26; at x = 2 m, E_x = 20 − 26 = -6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 26 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 30 = 480 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 30 = 480 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 30 = 480 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 30 = 480 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(5+7)/2 = 240 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 240 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(5+7)/2 = 240 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 240 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×90)/(18) = 30 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×90)/(18) = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×90)/(18) = 30 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×90)/(18) = 30 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 22×10⁻⁶)/0.9 = 220 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 220 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 22×10⁻⁶)/0.9 = 220 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 220 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/5 = 96 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 480/5 = 96 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/5 = 96 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 480/5 = 96 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 48 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 48 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 369 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 41 = 369 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 369 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 41 = 369 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 400² / 10⁻³ = 640 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 640 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 400² / 10⁻³ = 640 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 640 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (3 mC)( 45 V) = 135 mJ.",
+        "hi": "कार्य W = qΔV = 3 × 45 = 135 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (3 mC)( 45 V) = 135 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 3 × 45 = 135 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 12 × 40² = 9600 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 40² = 9600 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 12 × 40² = 9600 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 12 × 40² = 9600 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In series, C_eq = (24×12)/(24+12) = 8 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×12)/(24+12) = 8 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×12)/(24+12) = 8 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×12)/(24+12) = 8 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 26; at x = 2 m, E_x = 24 − 26 = -2 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 26 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 26; at x = 2 m, E_x = 24 − 26 = -2 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 26 में x = 2 रखने पर E_x = -2 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 30 = 750 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 30 = 750 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 30 = 750 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 30 = 750 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(5+7)/2 = 300 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 300 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 50(5+7)/2 = 300 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 300 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×90)/(24) = 30 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×90)/(24) = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×90)/(24) = 30 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×90)/(24) = 30 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 23×10⁻⁶)/0.9 = 230 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 230 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 23×10⁻⁶)/0.9 = 230 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 230 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/5 = 120 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 600/5 = 120 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 600/5 = 120 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 600/5 = 120 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 96 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 96 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 387 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 43 = 387 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 387 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 43 = 387 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 400² / 10⁻³ = 800 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 800 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (10×10⁻⁶) × 400² / 10⁻³ = 800 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 800 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work W = qΔV = (4 mC)( 45 V) = 180 mJ.",
+        "hi": "कार्य W = qΔV = 4 × 45 = 180 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (4 mC)( 45 V) = 180 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 4 × 45 = 180 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 4 × 50² = 5000 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 50² = 5000 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 4 × 50² = 5000 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 4 × 50² = 5000 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (6×24)/(6+24) = 24/5 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (6×24)/(6+24) = 24/5 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (6×24)/(6+24) = 24/5 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (6×24)/(6+24) = 24/5 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 6x − 30; at x = 2 m, E_x = 12 − 30 = -18 V/m.",
+        "hi": "E_x = −dV/dx = 6x − 30 में x = 2 रखने पर E_x = -18 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 6x − 30; at x = 2 m, E_x = 12 − 30 = -18 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 6x − 30 में x = 2 रखने पर E_x = -18 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 35 = 140 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 35 = 140 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 2r, charge Q = 8q, so V_big = N^(2/3) V_small = 4 × 35 = 140 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 4 × 35 = 140 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(6+8)/2 = 70 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 70 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 10(6+8)/2 = 70 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 70 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×105)/(6) = 35 V.",
+        "hi": "आवेश संरक्षण से V_c = (2×105)/(6) = 35 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (2×105)/(6) = 35 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (2×105)/(6) = 35 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 24×10⁻⁶)/0.9 = 240 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 240 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 24×10⁻⁶)/0.9 = 240 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 240 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/6 = 20 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 120/6 = 20 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 120/6 = 20 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 120/6 = 20 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 144 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 144 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 405 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 45 = 405 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 405 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 45 = 405 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 500² / 10⁻³ = 250 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 250 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (2×10⁻⁶) × 500² / 10⁻³ = 250 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 250 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (5 mC)( 45 V) = 225 mJ.",
+        "hi": "कार्य W = qΔV = 5 × 45 = 225 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (5 mC)( 45 V) = 225 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 5 × 45 = 225 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q267": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 6 × 50² = 7500 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 50² = 7500 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 6 × 50² = 7500 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 6 × 50² = 7500 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In series, C_eq = (12×24)/(12+24) = 8 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (12×24)/(12+24) = 8 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (12×24)/(12+24) = 8 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (12×24)/(12+24) = 8 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_x = −dV/dx = 8x − 30; at x = 2 m, E_x = 16 − 30 = -14 V/m.",
+        "hi": "E_x = −dV/dx = 8x − 30 में x = 2 रखने पर E_x = -14 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 8x − 30; at x = 2 m, E_x = 16 − 30 = -14 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 8x − 30 में x = 2 रखने पर E_x = -14 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 35 = 315 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 35 = 315 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 3r, charge Q = 27q, so V_big = N^(2/3) V_small = 9 × 35 = 315 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 9 × 35 = 315 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(6+8)/2 = 140 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 140 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 20(6+8)/2 = 140 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 140 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×105)/(12) = 35 V.",
+        "hi": "आवेश संरक्षण से V_c = (4×105)/(12) = 35 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (4×105)/(12) = 35 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (4×105)/(12) = 35 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 25×10⁻⁶)/0.9 = 250 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 250 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 25×10⁻⁶)/0.9 = 250 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 250 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/6 = 40 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 240/6 = 40 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 240/6 = 40 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 240/6 = 40 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 192 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 192 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 423 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 47 = 423 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 423 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 47 = 423 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 500² / 10⁻³ = 500 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 500 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (4×10⁻⁶) × 500² / 10⁻³ = 500 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 500 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work W = qΔV = (6 mC)( 45 V) = 270 mJ.",
+        "hi": "कार्य W = qΔV = 6 × 45 = 270 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (6 mC)( 45 V) = 270 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 6 × 45 = 270 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 8 × 50² = 10000 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 50² = 10000 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 8 × 50² = 10000 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 8 × 50² = 10000 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In series, C_eq = (18×24)/(18+24) = 72/7 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (18×24)/(18+24) = 72/7 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (18×24)/(18+24) = 72/7 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (18×24)/(18+24) = 72/7 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 10x − 30; at x = 2 m, E_x = 20 − 30 = -10 V/m.",
+        "hi": "E_x = −dV/dx = 10x − 30 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 10x − 30; at x = 2 m, E_x = 20 − 30 = -10 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 10x − 30 में x = 2 रखने पर E_x = -10 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 35 = 560 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 35 = 560 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 4r, charge Q = 64q, so V_big = N^(2/3) V_small = 16 × 35 = 560 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 16 × 35 = 560 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×105)/(18) = 35 V.",
+        "hi": "आवेश संरक्षण से V_c = (6×105)/(18) = 35 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (6×105)/(18) = 35 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (6×105)/(18) = 35 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 26×10⁻⁶)/0.9 = 260 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 260 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 26×10⁻⁶)/0.9 = 260 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 260 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/6 = 60 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 360/6 = 60 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 360/6 = 60 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 360/6 = 60 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 240 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 240 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 441 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 49 = 441 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 441 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 49 = 441 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 500² / 10⁻³ = 750 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 750 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (6×10⁻⁶) × 500² / 10⁻³ = 750 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 750 N।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work W = qΔV = (7 mC)( 45 V) = 315 mJ.",
+        "hi": "कार्य W = qΔV = 7 × 45 = 315 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Work W = qΔV = (7 mC)( 45 V) = 315 mJ."
+        ],
+        "hi": [
+          "कार्य W = qΔV = 7 × 45 = 315 mJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Stored energy U = ½CV² = 0.5 × 10 × 50² = 12500 μJ.",
+        "hi": "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 50² = 12500 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Stored energy U = ½CV² = 0.5 × 10 × 50² = 12500 μJ."
+        ],
+        "hi": [
+          "संचित ऊर्जा U = ½CV² = 0.5 × 10 × 50² = 12500 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In series, C_eq = (24×24)/(24+24) = 12 μF.",
+        "hi": "श्रेणीक्रम में तुल्य धारिता C_eq = (24×24)/(24+24) = 12 μF।"
+      },
+      "steps": {
+        "en": [
+          "In series, C_eq = (24×24)/(24+24) = 12 μF."
+        ],
+        "hi": [
+          "श्रेणीक्रम में तुल्य धारिता C_eq = (24×24)/(24+24) = 12 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_x = −dV/dx = 12x − 30; at x = 2 m, E_x = 24 − 30 = -6 V/m.",
+        "hi": "E_x = −dV/dx = 12x − 30 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "E_x = −dV/dx = 12x − 30; at x = 2 m, E_x = 24 − 30 = -6 V/m."
+        ],
+        "hi": [
+          "E_x = −dV/dx = 12x − 30 में x = 2 रखने पर E_x = -6 V/m मिलता है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 35 = 875 V.",
+        "hi": "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 35 = 875 V।"
+      },
+      "steps": {
+        "en": [
+          "Volume conservation gives R = 5r, charge Q = 125q, so V_big = N^(2/3) V_small = 25 × 35 = 875 V."
+        ],
+        "hi": [
+          "आयतन व आवेश संरक्षण से V_big = N^(2/3) V_small = 25 × 35 = 875 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(6+8)/2 = 280 μF.",
+        "hi": "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 280 μF।"
+      },
+      "steps": {
+        "en": [
+          "The halves act in parallel: C = K₁(C₀/2) + K₂(C₀/2) = 40(6+8)/2 = 280 μF."
+        ],
+        "hi": [
+          "समानांतर संयोजन में C = C₀(K₁+K₂)/2 = 280 μF।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×105)/(24) = 35 V.",
+        "hi": "आवेश संरक्षण से V_c = (8×105)/(24) = 35 V।"
+      },
+      "steps": {
+        "en": [
+          "By charge conservation, V_c = C₁V₁/(C₁+C₂) = (8×105)/(24) = 35 V."
+        ],
+        "hi": [
+          "आवेश संरक्षण से V_c = (8×105)/(24) = 35 V।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 27×10⁻⁶)/0.9 = 270 kV.",
+        "hi": "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 270 kV।"
+      },
+      "steps": {
+        "en": [
+          "All charge elements are at distance r = 0.9 m, so V = kQ/r = (9×10⁹ × 27×10⁻⁶)/0.9 = 270 kV."
+        ],
+        "hi": [
+          "संपूर्ण आवेश r = 0.9 m पर होने से V = kQ/r = 270 kV।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/6 = 80 μJ.",
+        "hi": "आवेश Q नियत रहने से U = U₀/K = 480/6 = 80 μJ।"
+      },
+      "steps": {
+        "en": [
+          "With charge Q constant, U = Q²/(2KC₀) = U₀/K = 480/6 = 80 μJ."
+        ],
+        "hi": [
+          "आवेश Q नियत रहने से U = U₀/K = 480/6 = 80 μJ।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF.",
+        "hi": "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since C = ε₀A/d, doubling A and halving d multiplies C by 4, giving 288 pF."
+        ],
+        "hi": [
+          "C = ε₀A/d से क्षेत्रफल दोगुना और दूरी आधी करने पर धारिता 4 गुना = 288 pF हो जाती है।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 459 J/m³.",
+        "hi": "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 51 = 459 J/m³।"
+      },
+      "steps": {
+        "en": [
+          "Energy density u = ½ε₀E² ∝ E², so tripling E increases u by 3² = 9× to 459 J/m³."
+        ],
+        "hi": [
+          "ऊर्जा घनत्व u ∝ E² होने से क्षेत्र तिगुना करने पर u = 9 × 51 = 459 J/m³।"
+        ]
+      }
+    },
+    "physics-electrostatic-potential-and-capacitance_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 500² / 10⁻³ = 1000 N.",
+        "hi": "पट्टिकाओं के बीच बल F = ½CV²/d = 1000 N।"
+      },
+      "steps": {
+        "en": [
+          "Force F = ½QE = ½CV²/d = 0.5 × (8×10⁻⁶) × 500² / 10⁻³ = 1000 N."
+        ],
+        "hi": [
+          "पट्टिकाओं के बीच बल F = ½CV²/d = 1000 N।"
+        ]
+      }
+    }
+  }
+};
+})(window);

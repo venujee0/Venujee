@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-atoms"]={"questions": [{"id": "physics-atoms_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "75.63 m", "hi": "75.63 m"}, {"en": "151.26 m", "hi": "151.26 m"}, {"en": "37.81 m", "hi": "37.81 m"}, {"en": "302.5 m", "hi": "302.5 m"}]}, {"id": "physics-atoms_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "201.95 N", "hi": "201.95 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "213.95 N", "hi": "213.95 N"}]}, {"id": "physics-atoms_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}]}, {"id": "physics-atoms_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 914 K and 368 K. Its maximum efficiency is:", "hi": "[JEE Main] 914 K व 368 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.74%", "hi": "59.74%"}, {"en": "72.24%", "hi": "72.24%"}, {"en": "44.8%", "hi": "44.8%"}, {"en": "40.26%", "hi": "40.26%"}]}, {"id": "physics-atoms_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.17", "hi": "7.17"}, {"en": "14.33", "hi": "14.33"}, {"en": "29.33", "hi": "29.33"}, {"en": "28.66", "hi": "28.66"}]}, {"id": "physics-atoms_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (343 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 343 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "387.05 Hz", "hi": "387.05 Hz"}, {"en": "343 Hz", "hi": "343 Hz"}, {"en": "369.05 Hz", "hi": "369.05 Hz"}, {"en": "320.38 Hz", "hi": "320.38 Hz"}]}, {"id": "physics-atoms_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.962 m/s²", "hi": "0.962 m/s²"}, {"en": "1.924 m/s²", "hi": "1.924 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}]}, {"id": "physics-atoms_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^6 B^2 / C^4 with % errors 3.3%, 0.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 0.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.2%", "hi": "24.2%"}, {"en": "25.6%", "hi": "25.6%"}, {"en": "22.6%", "hi": "22.6%"}, {"en": "4.6%", "hi": "4.6%"}]}, {"id": "physics-atoms_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "717.3 m", "hi": "717.3 m"}, {"en": "179.32 m", "hi": "179.32 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "358.65 m", "hi": "358.65 m"}]}, {"id": "physics-atoms_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.65 N", "hi": "37.65 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "49.65 N", "hi": "49.65 N"}]}, {"id": "physics-atoms_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "1050.0 kg·m²", "hi": "1050.0 kg·m²"}, {"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}, {"en": "875.0 kg·m²", "hi": "875.0 kg·m²"}]}, {"id": "physics-atoms_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 580 K and 330 K. Its maximum efficiency is:", "hi": "[JEE Main] 580 K व 330 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.1%", "hi": "43.1%"}, {"en": "56.9%", "hi": "56.9%"}, {"en": "32.33%", "hi": "32.33%"}, {"en": "55.6%", "hi": "55.6%"}]}, {"id": "physics-atoms_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "146.99", "hi": "146.99"}, {"en": "308.97", "hi": "308.97"}, {"en": "293.97", "hi": "293.97"}, {"en": "587.94", "hi": "587.94"}]}, {"id": "physics-atoms_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (808 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 808 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "808 Hz", "hi": "808 Hz"}, {"en": "921.88 Hz", "hi": "921.88 Hz"}, {"en": "939.88 Hz", "hi": "939.88 Hz"}, {"en": "719.16 Hz", "hi": "719.16 Hz"}]}, {"id": "physics-atoms_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.307 m/s²", "hi": "0.307 m/s²"}, {"en": "0.614 m/s²", "hi": "0.614 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-atoms_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^4 / C^3 with % errors 3.1%, 0.9%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.1%, 0.9%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.3%", "hi": "25.3%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "16.7%", "hi": "16.7%"}, {"en": "23.9%", "hi": "23.9%"}]}, {"id": "physics-atoms_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "141.91 m", "hi": "141.91 m"}, {"en": "152.1 m", "hi": "152.1 m"}, {"en": "283.82 m", "hi": "283.82 m"}, {"en": "70.95 m", "hi": "70.95 m"}]}, {"id": "physics-atoms_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "169.58 N", "hi": "169.58 N"}, {"en": "181.58 N", "hi": "181.58 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "240 N", "hi": "240 N"}]}, {"id": "physics-atoms_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}]}, {"id": "physics-atoms_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 801 K and 380 K. Its maximum efficiency is:", "hi": "[JEE Main] 801 K व 380 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.06%", "hi": "65.06%"}, {"en": "39.42%", "hi": "39.42%"}, {"en": "52.56%", "hi": "52.56%"}, {"en": "47.44%", "hi": "47.44%"}]}, {"id": "physics-atoms_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.25", "hi": "25.25"}, {"en": "65.51", "hi": "65.51"}, {"en": "50.51", "hi": "50.51"}, {"en": "101.02", "hi": "101.02"}]}, {"id": "physics-atoms_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (685 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 685 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "895.77 Hz", "hi": "895.77 Hz"}, {"en": "685 Hz", "hi": "685 Hz"}, {"en": "913.77 Hz", "hi": "913.77 Hz"}, {"en": "554.52 Hz", "hi": "554.52 Hz"}]}, {"id": "physics-atoms_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-atoms_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^1 B^4 / C^3 with % errors 0.7%, 3.2%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 3.2%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.7%", "hi": "16.7%"}, {"en": "10.3%", "hi": "10.3%"}, {"en": "15.3%", "hi": "15.3%"}, {"en": "4.5%", "hi": "4.5%"}]}, {"id": "physics-atoms_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "42.05 m", "hi": "42.05 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "42.05 m (alt 1)", "hi": "42.05 m (alt 1)"}, {"en": "21.02 m", "hi": "21.02 m"}]}, {"id": "physics-atoms_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "188.0 N", "hi": "188.0 N"}, {"en": "176.0 N", "hi": "176.0 N"}]}, {"id": "physics-atoms_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "1125.0 kg·m²", "hi": "1125.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "1350.0 kg·m²", "hi": "1350.0 kg·m²"}]}, {"id": "physics-atoms_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1092 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 1092 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.07%", "hi": "48.07%"}, {"en": "76.6%", "hi": "76.6%"}, {"en": "35.9%", "hi": "35.9%"}, {"en": "64.1%", "hi": "64.1%"}]}, {"id": "physics-atoms_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.01", "hi": "12.01"}, {"en": "24.02", "hi": "24.02"}, {"en": "27.01", "hi": "27.01"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "physics-atoms_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (773 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 773 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1014.75 Hz", "hi": "1014.75 Hz"}, {"en": "1032.75 Hz", "hi": "1032.75 Hz"}, {"en": "773 Hz", "hi": "773 Hz"}, {"en": "624.28 Hz", "hi": "624.28 Hz"}]}, {"id": "physics-atoms_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.762 m/s²", "hi": "1.762 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "0.881 m/s²", "hi": "0.881 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-atoms_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^2 / C^2 with % errors 2.4%, 2.8%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 2.8%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.0%", "hi": "18.0%"}, {"en": "19.4%", "hi": "19.4%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "6.8%", "hi": "6.8%"}]}, {"id": "physics-atoms_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "40.62 m", "hi": "40.62 m"}, {"en": "162.46 m", "hi": "162.46 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "81.23 m", "hi": "81.23 m"}]}, {"id": "physics-atoms_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "193.85 N", "hi": "193.85 N"}, {"en": "205.85 N", "hi": "205.85 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-atoms_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}]}, {"id": "physics-atoms_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1199 K and 337 K. Its maximum efficiency is:", "hi": "[JEE Main] 1199 K व 337 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.92%", "hi": "53.92%"}, {"en": "84.39%", "hi": "84.39%"}, {"en": "71.89%", "hi": "71.89%"}, {"en": "28.11%", "hi": "28.11%"}]}, {"id": "physics-atoms_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.13", "hi": "16.13"}, {"en": "8.06", "hi": "8.06"}, {"en": "31.13", "hi": "31.13"}, {"en": "32.26", "hi": "32.26"}]}, {"id": "physics-atoms_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (888 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 888 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "800.85 Hz", "hi": "800.85 Hz"}, {"en": "1014.44 Hz", "hi": "1014.44 Hz"}, {"en": "996.44 Hz", "hi": "996.44 Hz"}, {"en": "888 Hz", "hi": "888 Hz"}]}, {"id": "physics-atoms_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-atoms_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^4 / C^1 with % errors 1.1%, 2.6%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.1%, 2.6%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "15.9%", "hi": "15.9%"}, {"en": "17.3%", "hi": "17.3%"}]}, {"id": "physics-atoms_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "136.04 m", "hi": "136.04 m"}, {"en": "68.02 m", "hi": "68.02 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "34.01 m", "hi": "34.01 m"}]}, {"id": "physics-atoms_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "171.6 N", "hi": "171.6 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "183.6 N", "hi": "183.6 N"}]}, {"id": "physics-atoms_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-atoms_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1040 K and 285 K. Its maximum efficiency is:", "hi": "[JEE Main] 1040 K व 285 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.4%", "hi": "27.4%"}, {"en": "54.45%", "hi": "54.45%"}, {"en": "72.6%", "hi": "72.6%"}, {"en": "85.1%", "hi": "85.1%"}]}, {"id": "physics-atoms_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.55", "hi": "5.55"}, {"en": "22.22", "hi": "22.22"}, {"en": "26.11", "hi": "26.11"}, {"en": "11.11", "hi": "11.11"}]}, {"id": "physics-atoms_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (366 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 366 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "472.16 Hz", "hi": "472.16 Hz"}, {"en": "454.16 Hz", "hi": "454.16 Hz"}, {"en": "306.5 Hz", "hi": "306.5 Hz"}, {"en": "366 Hz", "hi": "366 Hz"}]}, {"id": "physics-atoms_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-atoms_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^1 / C^4 with % errors 0.3%, 0.8%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 0.8%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.3%", "hi": "4.3%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "2.0%", "hi": "2.0%"}]}, {"id": "physics-atoms_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "280.9 m", "hi": "280.9 m"}, {"en": "37.64 m", "hi": "37.64 m"}, {"en": "18.82 m", "hi": "18.82 m"}, {"en": "9.41 m", "hi": "9.41 m"}]}, {"id": "physics-atoms_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "101.58 N", "hi": "101.58 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "89.58 N", "hi": "89.58 N"}]}, {"id": "physics-atoms_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "46.0 kg·m²", "hi": "46.0 kg·m²"}, {"en": "115.0 kg·m²", "hi": "115.0 kg·m²"}, {"en": "23.0 kg·m²", "hi": "23.0 kg·m²"}, {"en": "138.0 kg·m²", "hi": "138.0 kg·m²"}]}, {"id": "physics-atoms_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1037 K and 220 K. Its maximum efficiency is:", "hi": "[JEE Main] 1037 K व 220 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.22%", "hi": "21.22%"}, {"en": "91.28%", "hi": "91.28%"}, {"en": "78.78%", "hi": "78.78%"}, {"en": "59.09%", "hi": "59.09%"}]}, {"id": "physics-atoms_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.13", "hi": "11.13"}, {"en": "22.26", "hi": "22.26"}, {"en": "5.57", "hi": "5.57"}, {"en": "26.13", "hi": "26.13"}]}, {"id": "physics-atoms_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (704 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 704 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "879.01 Hz", "hi": "879.01 Hz"}, {"en": "861.01 Hz", "hi": "861.01 Hz"}, {"en": "595.42 Hz", "hi": "595.42 Hz"}, {"en": "704 Hz", "hi": "704 Hz"}]}, {"id": "physics-atoms_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.724 m/s²", "hi": "1.724 m/s²"}, {"en": "3.448 m/s²", "hi": "3.448 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}]}, {"id": "physics-atoms_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^4 B^4 / C^1 with % errors 0.4%, 1.5%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.4%, 1.5%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.0%", "hi": "8.0%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "9.4%", "hi": "9.4%"}]}, {"id": "physics-atoms_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "33.08 m", "hi": "33.08 m"}, {"en": "66.16 m", "hi": "66.16 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "16.54 m", "hi": "16.54 m"}]}, {"id": "physics-atoms_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 9 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "136.22 N", "hi": "136.22 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "148.22 N", "hi": "148.22 N"}]}, {"id": "physics-atoms_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2065.5 kg·m²", "hi": "2065.5 kg·m²"}, {"en": "688.5 kg·m²", "hi": "688.5 kg·m²"}, {"en": "1721.25 kg·m²", "hi": "1721.25 kg·m²"}, {"en": "344.25 kg·m²", "hi": "344.25 kg·m²"}]}, {"id": "physics-atoms_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 924 K and 253 K. Its maximum efficiency is:", "hi": "[JEE Main] 924 K व 253 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.12%", "hi": "85.12%"}, {"en": "27.38%", "hi": "27.38%"}, {"en": "72.62%", "hi": "72.62%"}, {"en": "54.47%", "hi": "54.47%"}]}, {"id": "physics-atoms_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "88.38", "hi": "88.38"}, {"en": "59.19", "hi": "59.19"}, {"en": "22.09", "hi": "22.09"}, {"en": "44.19", "hi": "44.19"}]}, {"id": "physics-atoms_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (661 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 661 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "848.08 Hz", "hi": "848.08 Hz"}, {"en": "541.54 Hz", "hi": "541.54 Hz"}, {"en": "661 Hz", "hi": "661 Hz"}, {"en": "866.08 Hz", "hi": "866.08 Hz"}]}, {"id": "physics-atoms_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "2.072 m/s²", "hi": "2.072 m/s²"}]}, {"id": "physics-atoms_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^5 / C^2 with % errors 2.6%, 0.7%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 0.7%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "15.5%", "hi": "15.5%"}, {"en": "14.1%", "hi": "14.1%"}]}, {"id": "physics-atoms_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.44 m", "hi": "8.44 m"}, {"en": "16.88 m", "hi": "16.88 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "33.76 m", "hi": "33.76 m"}]}, {"id": "physics-atoms_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "125 N", "hi": "125 N"}, {"en": "67.2 N", "hi": "67.2 N"}, {"en": "79.2 N", "hi": "79.2 N"}]}, {"id": "physics-atoms_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "1250.0 kg·m²", "hi": "1250.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}]}, {"id": "physics-atoms_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 728 K and 283 K. Its maximum efficiency is:", "hi": "[JEE Main] 728 K व 283 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "73.63%", "hi": "73.63%"}, {"en": "38.87%", "hi": "38.87%"}, {"en": "45.85%", "hi": "45.85%"}, {"en": "61.13%", "hi": "61.13%"}]}, {"id": "physics-atoms_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.37", "hi": "15.37"}, {"en": "30.74", "hi": "30.74"}, {"en": "30.37", "hi": "30.37"}, {"en": "7.68", "hi": "7.68"}]}, {"id": "physics-atoms_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (312 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 312 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "251.37 Hz", "hi": "251.37 Hz"}, {"en": "411.16 Hz", "hi": "411.16 Hz"}, {"en": "429.16 Hz", "hi": "429.16 Hz"}, {"en": "312 Hz", "hi": "312 Hz"}]}, {"id": "physics-atoms_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}]}, {"id": "physics-atoms_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^4 / C^3 with % errors 2.4%, 3.3%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 3.3%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.7%", "hi": "2.7%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "29.1%", "hi": "29.1%"}, {"en": "30.5%", "hi": "30.5%"}]}, {"id": "physics-atoms_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.22 m", "hi": "5.22 m"}, {"en": "2.61 m", "hi": "2.61 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "10.44 m", "hi": "10.44 m"}]}, {"id": "physics-atoms_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "223.76 N", "hi": "223.76 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "211.76 N", "hi": "211.76 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-atoms_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}]}, {"id": "physics-atoms_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1146 K and 309 K. Its maximum efficiency is:", "hi": "[JEE Main] 1146 K व 309 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.78%", "hi": "54.78%"}, {"en": "73.04%", "hi": "73.04%"}, {"en": "85.54%", "hi": "85.54%"}, {"en": "26.96%", "hi": "26.96%"}]}, {"id": "physics-atoms_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.87", "hi": "36.87"}, {"en": "43.74", "hi": "43.74"}, {"en": "21.87", "hi": "21.87"}, {"en": "10.94", "hi": "10.94"}]}, {"id": "physics-atoms_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (631 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 631 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "515.72 Hz", "hi": "515.72 Hz"}, {"en": "812.65 Hz", "hi": "812.65 Hz"}, {"en": "631 Hz", "hi": "631 Hz"}, {"en": "830.65 Hz", "hi": "830.65 Hz"}]}, {"id": "physics-atoms_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-atoms_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^5 / C^4 with % errors 0.8%, 3.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.8%, 3.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.5%", "hi": "4.5%"}, {"en": "23.5%", "hi": "23.5%"}, {"en": "22.1%", "hi": "22.1%"}, {"en": "10.9%", "hi": "10.9%"}]}, {"id": "physics-atoms_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.75 m", "hi": "16.75 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "33.5 m", "hi": "33.5 m"}, {"en": "8.38 m", "hi": "8.38 m"}]}, {"id": "physics-atoms_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "157.58 N", "hi": "157.58 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "169.58 N", "hi": "169.58 N"}]}, {"id": "physics-atoms_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}]}, {"id": "physics-atoms_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1130 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 1130 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.62%", "hi": "54.62%"}, {"en": "72.83%", "hi": "72.83%"}, {"en": "27.17%", "hi": "27.17%"}, {"en": "85.33%", "hi": "85.33%"}]}, {"id": "physics-atoms_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.62", "hi": "8.62"}, {"en": "17.25", "hi": "17.25"}, {"en": "34.5", "hi": "34.5"}, {"en": "32.25", "hi": "32.25"}]}, {"id": "physics-atoms_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (766 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 766 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "826.82 Hz", "hi": "826.82 Hz"}, {"en": "808.82 Hz", "hi": "808.82 Hz"}, {"en": "766 Hz", "hi": "766 Hz"}, {"en": "727.49 Hz", "hi": "727.49 Hz"}]}, {"id": "physics-atoms_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-atoms_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^3 / C^4 with % errors 1.3%, 0.6%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.3%, 0.6%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.0%", "hi": "5.0%"}, {"en": "17.1%", "hi": "17.1%"}, {"en": "20.7%", "hi": "20.7%"}, {"en": "22.1%", "hi": "22.1%"}]}, {"id": "physics-atoms_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.19 m", "hi": "4.19 m"}, {"en": "2.1 m", "hi": "2.1 m"}, {"en": "8.38 m", "hi": "8.38 m"}, {"en": "62.5 m", "hi": "62.5 m"}]}, {"id": "physics-atoms_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "155 N", "hi": "155 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "96.77 N", "hi": "96.77 N"}, {"en": "108.77 N", "hi": "108.77 N"}]}, {"id": "physics-atoms_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1391.5 kg·m²", "hi": "1391.5 kg·m²"}, {"en": "695.75 kg·m²", "hi": "695.75 kg·m²"}, {"en": "3478.75 kg·m²", "hi": "3478.75 kg·m²"}, {"en": "4174.5 kg·m²", "hi": "4174.5 kg·m²"}]}, {"id": "physics-atoms_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 707 K and 207 K. Its maximum efficiency is:", "hi": "[JEE Main] 707 K व 207 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.72%", "hi": "70.72%"}, {"en": "53.04%", "hi": "53.04%"}, {"en": "29.28%", "hi": "29.28%"}, {"en": "83.22%", "hi": "83.22%"}]}, {"id": "physics-atoms_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.58", "hi": "22.58"}, {"en": "5.64", "hi": "5.64"}, {"en": "11.29", "hi": "11.29"}, {"en": "26.29", "hi": "26.29"}]}, {"id": "physics-atoms_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (385 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 385 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "385 Hz", "hi": "385 Hz"}, {"en": "329.72 Hz", "hi": "329.72 Hz"}, {"en": "462.54 Hz", "hi": "462.54 Hz"}, {"en": "480.54 Hz", "hi": "480.54 Hz"}]}, {"id": "physics-atoms_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.258 m/s²", "hi": "1.258 m/s²"}, {"en": "0.629 m/s²", "hi": "0.629 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}]}, {"id": "physics-atoms_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^1 / C^2 with % errors 1.8%, 1.1%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.1%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.5%", "hi": "9.5%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "11.7%", "hi": "11.7%"}, {"en": "13.1%", "hi": "13.1%"}]}, {"id": "physics-atoms_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.06 m", "hi": "12.06 m"}, {"en": "3.02 m", "hi": "3.02 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "6.03 m", "hi": "6.03 m"}]}, {"id": "physics-atoms_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "258.32 N", "hi": "258.32 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "246.32 N", "hi": "246.32 N"}]}, {"id": "physics-atoms_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}]}, {"id": "physics-atoms_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1032 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 1032 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.23%", "hi": "47.23%"}, {"en": "75.48%", "hi": "75.48%"}, {"en": "37.02%", "hi": "37.02%"}, {"en": "62.98%", "hi": "62.98%"}]}, {"id": "physics-atoms_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.99", "hi": "11.99"}, {"en": "23.98", "hi": "23.98"}, {"en": "38.98", "hi": "38.98"}, {"en": "47.96", "hi": "47.96"}]}, {"id": "physics-atoms_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (370 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 370 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "342.78 Hz", "hi": "342.78 Hz"}, {"en": "419.92 Hz", "hi": "419.92 Hz"}, {"en": "401.92 Hz", "hi": "401.92 Hz"}, {"en": "370 Hz", "hi": "370 Hz"}]}, {"id": "physics-atoms_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "3.03 m/s²", "hi": "3.03 m/s²"}, {"en": "1.515 m/s²", "hi": "1.515 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-atoms_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^4 B^1 / C^2 with % errors 2.1%, 1.3%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.1%, 1.3%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-atoms_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "80.0 m", "hi": "80.0 m"}, {"en": "80.0 m (alt 1)", "hi": "80.0 m (alt 1)"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "40.0 m", "hi": "40.0 m"}]}, {"id": "physics-atoms_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "36.92 N", "hi": "36.92 N"}, {"en": "48.92 N", "hi": "48.92 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-atoms_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}, {"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}, {"en": "2187.0 kg·m²", "hi": "2187.0 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}]}, {"id": "physics-atoms_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 640 K and 232 K. Its maximum efficiency is:", "hi": "[JEE Main] 640 K व 232 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.81%", "hi": "47.81%"}, {"en": "63.75%", "hi": "63.75%"}, {"en": "36.25%", "hi": "36.25%"}, {"en": "76.25%", "hi": "76.25%"}]}, {"id": "physics-atoms_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 59 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 59 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.95", "hi": "50.95"}, {"en": "17.98", "hi": "17.98"}, {"en": "71.9", "hi": "71.9"}, {"en": "35.95", "hi": "35.95"}]}, {"id": "physics-atoms_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (939 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 939 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1061.33 Hz", "hi": "1061.33 Hz"}, {"en": "1043.33 Hz", "hi": "1043.33 Hz"}, {"en": "939 Hz", "hi": "939 Hz"}, {"en": "853.64 Hz", "hi": "853.64 Hz"}]}, {"id": "physics-atoms_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.259 m/s²", "hi": "2.259 m/s²"}, {"en": "4.518 m/s²", "hi": "4.518 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-atoms_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^2 / C^2 with % errors 1.2%, 1.0%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 1.0%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-atoms_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.6 m", "hi": "67.6 m"}, {"en": "63.07 m", "hi": "63.07 m"}, {"en": "31.54 m", "hi": "31.54 m"}, {"en": "126.14 m", "hi": "126.14 m"}]}, {"id": "physics-atoms_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205.71 N", "hi": "205.71 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "217.71 N", "hi": "217.71 N"}]}, {"id": "physics-atoms_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}]}, {"id": "physics-atoms_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 540 K and 362 K. Its maximum efficiency is:", "hi": "[JEE Main] 540 K व 362 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.96%", "hi": "32.96%"}, {"en": "67.04%", "hi": "67.04%"}, {"en": "24.72%", "hi": "24.72%"}, {"en": "45.46%", "hi": "45.46%"}]}, {"id": "physics-atoms_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.8", "hi": "35.8"}, {"en": "10.4", "hi": "10.4"}, {"en": "20.8", "hi": "20.8"}, {"en": "41.6", "hi": "41.6"}]}, {"id": "physics-atoms_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (830 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 830 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "691.67 Hz", "hi": "691.67 Hz"}, {"en": "1055.5 Hz", "hi": "1055.5 Hz"}, {"en": "1037.5 Hz", "hi": "1037.5 Hz"}, {"en": "830 Hz", "hi": "830 Hz"}]}, {"id": "physics-atoms_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}]}, {"id": "physics-atoms_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^6 B^5 / C^1 with % errors 3.0%, 2.9%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^6 B^5 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 2.9%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "34.2%", "hi": "34.2%"}, {"en": "7.6%", "hi": "7.6%"}, {"en": "35.6%", "hi": "35.6%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-atoms_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "202.5 m", "hi": "202.5 m"}, {"en": "75.94 m", "hi": "75.94 m"}, {"en": "303.76 m", "hi": "303.76 m"}, {"en": "151.88 m", "hi": "151.88 m"}]}, {"id": "physics-atoms_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185.26 N", "hi": "185.26 N"}, {"en": "197.26 N", "hi": "197.26 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-atoms_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}]}, {"id": "physics-atoms_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1153 K and 204 K. Its maximum efficiency is:", "hi": "[JEE Main] 1153 K व 204 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.73%", "hi": "61.73%"}, {"en": "94.81%", "hi": "94.81%"}, {"en": "82.31%", "hi": "82.31%"}, {"en": "17.69%", "hi": "17.69%"}]}, {"id": "physics-atoms_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 80 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 80 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.25", "hi": "21.25"}, {"en": "12.5", "hi": "12.5"}, {"en": "3.12", "hi": "3.12"}, {"en": "6.25", "hi": "6.25"}]}, {"id": "physics-atoms_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (274 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 274 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "274 Hz", "hi": "274 Hz"}, {"en": "321.45 Hz", "hi": "321.45 Hz"}, {"en": "303.45 Hz", "hi": "303.45 Hz"}, {"en": "249.76 Hz", "hi": "249.76 Hz"}]}, {"id": "physics-atoms_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.204 m/s²", "hi": "2.204 m/s²"}, {"en": "1.102 m/s²", "hi": "1.102 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-atoms_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^4 / C^3 with % errors 0.6%, 2.1%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 2.1%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "0.0%", "hi": "0.0%"}, {"en": "16.8%", "hi": "16.8%"}, {"en": "18.2%", "hi": "18.2%"}]}, {"id": "physics-atoms_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "291.6 m", "hi": "291.6 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "145.8 m", "hi": "145.8 m"}, {"en": "145.8 m (alt 1)", "hi": "145.8 m (alt 1)"}]}, {"id": "physics-atoms_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "178.38 N", "hi": "178.38 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "190.38 N", "hi": "190.38 N"}]}, {"id": "physics-atoms_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}, {"en": "2100.0 kg·m²", "hi": "2100.0 kg·m²"}, {"en": "700.0 kg·m²", "hi": "700.0 kg·m²"}, {"en": "1750.0 kg·m²", "hi": "1750.0 kg·m²"}]}, {"id": "physics-atoms_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 841 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 841 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.39%", "hi": "53.39%"}, {"en": "46.61%", "hi": "46.61%"}, {"en": "40.04%", "hi": "40.04%"}, {"en": "65.89%", "hi": "65.89%"}]}, {"id": "physics-atoms_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.94", "hi": "7.94"}, {"en": "1.99", "hi": "1.99"}, {"en": "18.97", "hi": "18.97"}, {"en": "3.97", "hi": "3.97"}]}, {"id": "physics-atoms_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (943 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 943 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "974.53 Hz", "hi": "974.53 Hz"}, {"en": "943 Hz", "hi": "943 Hz"}, {"en": "913.45 Hz", "hi": "913.45 Hz"}, {"en": "992.53 Hz", "hi": "992.53 Hz"}]}, {"id": "physics-atoms_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^4 B^3 / C^2 with % errors 3.2%, 3.1%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 3.1%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.1%", "hi": "28.1%"}, {"en": "26.7%", "hi": "26.7%"}, {"en": "8.1%", "hi": "8.1%"}, {"en": "8.6%", "hi": "8.6%"}]}, {"id": "physics-atoms_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "3.87 m", "hi": "3.87 m"}, {"en": "7.74 m", "hi": "7.74 m"}, {"en": "15.48 m", "hi": "15.48 m"}, {"en": "115.6 m", "hi": "115.6 m"}]}, {"id": "physics-atoms_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "36.19 N", "hi": "36.19 N"}, {"en": "48.19 N", "hi": "48.19 N"}, {"en": "105 N", "hi": "105 N"}]}, {"id": "physics-atoms_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "594.0 kg·m²", "hi": "594.0 kg·m²"}, {"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "495.0 kg·m²", "hi": "495.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}]}, {"id": "physics-atoms_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 801 K and 352 K. Its maximum efficiency is:", "hi": "[JEE Main] 801 K व 352 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.95%", "hi": "43.95%"}, {"en": "68.55%", "hi": "68.55%"}, {"en": "42.04%", "hi": "42.04%"}, {"en": "56.05%", "hi": "56.05%"}]}, {"id": "physics-atoms_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.32", "hi": "26.32"}, {"en": "41.32", "hi": "41.32"}, {"en": "13.16", "hi": "13.16"}, {"en": "52.64", "hi": "52.64"}]}, {"id": "physics-atoms_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (658 Hz) approaches a stationary listener at 28 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 658 Hz ध्वनि स्रोत 28 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "658 Hz", "hi": "658 Hz"}, {"en": "717.05 Hz", "hi": "717.05 Hz"}, {"en": "607.93 Hz", "hi": "607.93 Hz"}, {"en": "735.05 Hz", "hi": "735.05 Hz"}]}, {"id": "physics-atoms_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.33 m/s²", "hi": "4.33 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.33 m/s² (alt 1)", "hi": "4.33 m/s² (alt 1)"}, {"en": "8.0 m/s²", "hi": "8.0 m/s²"}]}, {"id": "physics-atoms_Q143", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^2 / C^2 with % errors 1.5%, 2.8%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^2 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 2.8%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.5%", "hi": "16.5%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-atoms_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "41.98 m", "hi": "41.98 m"}, {"en": "167.94 m", "hi": "167.94 m"}, {"en": "83.97 m", "hi": "83.97 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-atoms_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "88.89 N", "hi": "88.89 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "100.89 N", "hi": "100.89 N"}]}, {"id": "physics-atoms_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "182.25 kg·m²", "hi": "182.25 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "911.25 kg·m²", "hi": "911.25 kg·m²"}, {"en": "1093.5 kg·m²", "hi": "1093.5 kg·m²"}]}, {"id": "physics-atoms_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 767 K and 246 K. Its maximum efficiency is:", "hi": "[JEE Main] 767 K व 246 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.43%", "hi": "80.43%"}, {"en": "50.95%", "hi": "50.95%"}, {"en": "32.07%", "hi": "32.07%"}, {"en": "67.93%", "hi": "67.93%"}]}, {"id": "physics-atoms_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "48.33", "hi": "48.33"}, {"en": "33.33", "hi": "33.33"}, {"en": "66.66", "hi": "66.66"}, {"en": "16.66", "hi": "16.66"}]}, {"id": "physics-atoms_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (504 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 504 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.54 Hz", "hi": "454.54 Hz"}, {"en": "583.54 Hz", "hi": "583.54 Hz"}, {"en": "504 Hz", "hi": "504 Hz"}, {"en": "565.54 Hz", "hi": "565.54 Hz"}]}, {"id": "physics-atoms_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-atoms_Q151", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^2 / C^2 with % errors 2.0%, 2.5%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.0%, 2.5%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.4%", "hi": "12.4%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-atoms_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "474.66 m", "hi": "474.66 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "118.67 m", "hi": "118.67 m"}, {"en": "237.33 m", "hi": "237.33 m"}]}, {"id": "physics-atoms_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "220.64 N", "hi": "220.64 N"}, {"en": "208.64 N", "hi": "208.64 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-atoms_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-atoms_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1115 K and 258 K. Its maximum efficiency is:", "hi": "[JEE Main] 1115 K व 258 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.64%", "hi": "57.64%"}, {"en": "76.86%", "hi": "76.86%"}, {"en": "89.36%", "hi": "89.36%"}, {"en": "23.14%", "hi": "23.14%"}]}, {"id": "physics-atoms_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.97", "hi": "5.97"}, {"en": "23.9", "hi": "23.9"}, {"en": "11.95", "hi": "11.95"}, {"en": "26.95", "hi": "26.95"}]}, {"id": "physics-atoms_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (944 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 944 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "833.66 Hz", "hi": "833.66 Hz"}, {"en": "1106.0 Hz", "hi": "1106.0 Hz"}, {"en": "944 Hz", "hi": "944 Hz"}, {"en": "1088.0 Hz", "hi": "1088.0 Hz"}]}, {"id": "physics-atoms_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.353 m/s²", "hi": "2.353 m/s²"}, {"en": "1.331 m/s²", "hi": "1.331 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.662 m/s²", "hi": "2.662 m/s²"}]}, {"id": "physics-atoms_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^6 B^4 / C^1 with % errors 1.7%, 0.4%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.7%, 0.4%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "14.6%", "hi": "14.6%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-atoms_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "45.06 m", "hi": "45.06 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "11.27 m", "hi": "11.27 m"}, {"en": "22.53 m", "hi": "22.53 m"}]}, {"id": "physics-atoms_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "174.34 N", "hi": "174.34 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "186.34 N", "hi": "186.34 N"}]}, {"id": "physics-atoms_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}, {"en": "490.0 kg·m²", "hi": "490.0 kg·m²"}, {"en": "1225.0 kg·m²", "hi": "1225.0 kg·m²"}, {"en": "1470.0 kg·m²", "hi": "1470.0 kg·m²"}]}, {"id": "physics-atoms_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 647 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 647 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.25%", "hi": "75.25%"}, {"en": "37.25%", "hi": "37.25%"}, {"en": "62.75%", "hi": "62.75%"}, {"en": "47.06%", "hi": "47.06%"}]}, {"id": "physics-atoms_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.55", "hi": "25.55"}, {"en": "21.1", "hi": "21.1"}, {"en": "5.28", "hi": "5.28"}, {"en": "10.55", "hi": "10.55"}]}, {"id": "physics-atoms_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (478 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 478 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "478 Hz", "hi": "478 Hz"}, {"en": "515.0 Hz", "hi": "515.0 Hz"}, {"en": "497.0 Hz", "hi": "497.0 Hz"}, {"en": "460.4 Hz", "hi": "460.4 Hz"}]}, {"id": "physics-atoms_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "1.582 m/s²", "hi": "1.582 m/s²"}, {"en": "3.164 m/s²", "hi": "3.164 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-atoms_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^6 B^2 / C^4 with % errors 2.7%, 0.7%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 0.7%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.4%", "hi": "23.4%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "22.0%", "hi": "22.0%"}, {"en": "4.5%", "hi": "4.5%"}]}, {"id": "physics-atoms_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "444.04 m", "hi": "444.04 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "222.02 m", "hi": "222.02 m"}, {"en": "111.01 m", "hi": "111.01 m"}]}, {"id": "physics-atoms_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "206.78 N", "hi": "206.78 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "194.78 N", "hi": "194.78 N"}]}, {"id": "physics-atoms_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-atoms_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1044 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 1044 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.02%", "hi": "36.02%"}, {"en": "47.98%", "hi": "47.98%"}, {"en": "63.98%", "hi": "63.98%"}, {"en": "76.48%", "hi": "76.48%"}]}, {"id": "physics-atoms_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "68.96", "hi": "68.96"}, {"en": "17.24", "hi": "17.24"}, {"en": "34.48", "hi": "34.48"}, {"en": "49.48", "hi": "49.48"}]}, {"id": "physics-atoms_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (405 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 405 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "487.97 Hz", "hi": "487.97 Hz"}, {"en": "355.81 Hz", "hi": "355.81 Hz"}, {"en": "469.97 Hz", "hi": "469.97 Hz"}, {"en": "405 Hz", "hi": "405 Hz"}]}, {"id": "physics-atoms_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.99 m/s²", "hi": "0.99 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.495 m/s²", "hi": "0.495 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-atoms_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^4 / C^3 with % errors 1.6%, 3.3%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.6%, 3.3%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.2%", "hi": "2.2%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "25.6%", "hi": "25.6%"}]}, {"id": "physics-atoms_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.67 m", "hi": "4.67 m"}, {"en": "9.33 m", "hi": "9.33 m"}, {"en": "10.0 m", "hi": "10.0 m"}, {"en": "18.66 m", "hi": "18.66 m"}]}, {"id": "physics-atoms_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "204.86 N", "hi": "204.86 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "192.86 N", "hi": "192.86 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-atoms_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}]}, {"id": "physics-atoms_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 818 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 818 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "72.0%", "hi": "72.0%"}, {"en": "84.5%", "hi": "84.5%"}, {"en": "54.0%", "hi": "54.0%"}, {"en": "28.0%", "hi": "28.0%"}]}, {"id": "physics-atoms_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.03", "hi": "3.03"}, {"en": "21.06", "hi": "21.06"}, {"en": "6.06", "hi": "6.06"}, {"en": "12.12", "hi": "12.12"}]}, {"id": "physics-atoms_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (946 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 946 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1146.56 Hz", "hi": "1146.56 Hz"}, {"en": "814.28 Hz", "hi": "814.28 Hz"}, {"en": "1128.56 Hz", "hi": "1128.56 Hz"}, {"en": "946 Hz", "hi": "946 Hz"}]}, {"id": "physics-atoms_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.738 m/s²", "hi": "4.738 m/s²"}, {"en": "2.369 m/s²", "hi": "2.369 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-atoms_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^2 / C^4 with % errors 0.4%, 2.0%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.4%, 2.0%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "18.2%", "hi": "18.2%"}, {"en": "16.8%", "hi": "16.8%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-atoms_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "252.3 m", "hi": "252.3 m"}, {"en": "126.15 m", "hi": "126.15 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "504.6 m", "hi": "504.6 m"}]}, {"id": "physics-atoms_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "144.17 N", "hi": "144.17 N"}, {"en": "132.17 N", "hi": "132.17 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-atoms_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}]}, {"id": "physics-atoms_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1165 K and 406 K. Its maximum efficiency is:", "hi": "[JEE Main] 1165 K व 406 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.86%", "hi": "48.86%"}, {"en": "77.65%", "hi": "77.65%"}, {"en": "34.85%", "hi": "34.85%"}, {"en": "65.15%", "hi": "65.15%"}]}, {"id": "physics-atoms_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "94.86", "hi": "94.86"}, {"en": "159.72", "hi": "159.72"}, {"en": "39.93", "hi": "39.93"}, {"en": "79.86", "hi": "79.86"}]}, {"id": "physics-atoms_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (875 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 875 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1074.01 Hz", "hi": "1074.01 Hz"}, {"en": "875 Hz", "hi": "875 Hz"}, {"en": "1092.01 Hz", "hi": "1092.01 Hz"}, {"en": "738.21 Hz", "hi": "738.21 Hz"}]}, {"id": "physics-atoms_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}]}, {"id": "physics-atoms_Q191", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^5 / C^2 with % errors 1.8%, 1.7%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.7%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.9%", "hi": "20.9%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "22.3%", "hi": "22.3%"}, {"en": "3.9%", "hi": "3.9%"}]}, {"id": "physics-atoms_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.34 m", "hi": "4.34 m"}, {"en": "1.08 m", "hi": "1.08 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "2.17 m", "hi": "2.17 m"}]}, {"id": "physics-atoms_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.18 N", "hi": "183.18 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "195.18 N", "hi": "195.18 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-atoms_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "5400.0 kg·m²", "hi": "5400.0 kg·m²"}, {"en": "4500.0 kg·m²", "hi": "4500.0 kg·m²"}]}, {"id": "physics-atoms_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 982 K and 206 K. Its maximum efficiency is:", "hi": "[JEE Main] 982 K व 206 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.02%", "hi": "79.02%"}, {"en": "59.27%", "hi": "59.27%"}, {"en": "91.52%", "hi": "91.52%"}, {"en": "20.98%", "hi": "20.98%"}]}, {"id": "physics-atoms_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.62", "hi": "22.62"}, {"en": "5.66", "hi": "5.66"}, {"en": "26.31", "hi": "26.31"}, {"en": "11.31", "hi": "11.31"}]}, {"id": "physics-atoms_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (422 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 422 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "485.36 Hz", "hi": "485.36 Hz"}, {"en": "422 Hz", "hi": "422 Hz"}, {"en": "384.66 Hz", "hi": "384.66 Hz"}, {"en": "467.36 Hz", "hi": "467.36 Hz"}]}, {"id": "physics-atoms_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}]}, {"id": "physics-atoms_Q199", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^6 B^4 / C^2 with % errors 2.7%, 3.2%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 3.2%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.2%", "hi": "7.2%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "33.0%", "hi": "33.0%"}, {"en": "31.6%", "hi": "31.6%"}]}, {"id": "physics-atoms_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.39 m", "hi": "5.39 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "10.78 m", "hi": "10.78 m"}, {"en": "21.56 m", "hi": "21.56 m"}]}, {"id": "physics-atoms_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "171.5 N", "hi": "171.5 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "159.5 N", "hi": "159.5 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-atoms_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "35.0 kg·m²", "hi": "35.0 kg·m²"}, {"en": "42.0 kg·m²", "hi": "42.0 kg·m²"}, {"en": "7.0 kg·m²", "hi": "7.0 kg·m²"}, {"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}]}, {"id": "physics-atoms_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 763 K and 310 K. Its maximum efficiency is:", "hi": "[JEE Main] 763 K व 310 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.87%", "hi": "71.87%"}, {"en": "40.63%", "hi": "40.63%"}, {"en": "59.37%", "hi": "59.37%"}, {"en": "44.53%", "hi": "44.53%"}]}, {"id": "physics-atoms_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.52", "hi": "40.52"}, {"en": "51.04", "hi": "51.04"}, {"en": "25.52", "hi": "25.52"}, {"en": "12.76", "hi": "12.76"}]}, {"id": "physics-atoms_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (332 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 332 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "352.75 Hz", "hi": "352.75 Hz"}, {"en": "370.75 Hz", "hi": "370.75 Hz"}, {"en": "313.56 Hz", "hi": "313.56 Hz"}, {"en": "332 Hz", "hi": "332 Hz"}]}, {"id": "physics-atoms_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}]}, {"id": "physics-atoms_Q207", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^4 B^4 / C^3 with % errors 1.0%, 2.1%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.0%, 2.1%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "21.1%", "hi": "21.1%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "22.5%", "hi": "22.5%"}]}, {"id": "physics-atoms_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "83.74 m", "hi": "83.74 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "20.93 m", "hi": "20.93 m"}, {"en": "41.87 m", "hi": "41.87 m"}]}, {"id": "physics-atoms_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "295 N", "hi": "295 N"}, {"en": "235.73 N", "hi": "235.73 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "223.73 N", "hi": "223.73 N"}]}, {"id": "physics-atoms_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "208.25 kg·m²", "hi": "208.25 kg·m²"}, {"en": "1249.5 kg·m²", "hi": "1249.5 kg·m²"}, {"en": "416.5 kg·m²", "hi": "416.5 kg·m²"}, {"en": "1041.25 kg·m²", "hi": "1041.25 kg·m²"}]}, {"id": "physics-atoms_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 675 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 675 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.59%", "hi": "40.59%"}, {"en": "44.56%", "hi": "44.56%"}, {"en": "59.41%", "hi": "59.41%"}, {"en": "71.91%", "hi": "71.91%"}]}, {"id": "physics-atoms_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 8 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 8 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.8", "hi": "9.8"}, {"en": "39.22", "hi": "39.22"}, {"en": "34.61", "hi": "34.61"}, {"en": "19.61", "hi": "19.61"}]}, {"id": "physics-atoms_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (451 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 451 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "512.65 Hz", "hi": "512.65 Hz"}, {"en": "494.65 Hz", "hi": "494.65 Hz"}, {"en": "414.43 Hz", "hi": "414.43 Hz"}, {"en": "451 Hz", "hi": "451 Hz"}]}, {"id": "physics-atoms_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-atoms_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^4 / C^4 with % errors 2.8%, 3.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 3.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.8%", "hi": "24.8%"}, {"en": "7.6%", "hi": "7.6%"}, {"en": "26.2%", "hi": "26.2%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-atoms_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "47.1 m", "hi": "47.1 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "188.4 m", "hi": "188.4 m"}, {"en": "94.2 m", "hi": "94.2 m"}]}, {"id": "physics-atoms_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "260 N", "hi": "260 N"}, {"en": "185.46 N", "hi": "185.46 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "173.46 N", "hi": "173.46 N"}]}, {"id": "physics-atoms_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 843 K and 319 K. Its maximum efficiency is:", "hi": "[JEE Main] 843 K व 319 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.66%", "hi": "74.66%"}, {"en": "46.62%", "hi": "46.62%"}, {"en": "62.16%", "hi": "62.16%"}, {"en": "37.84%", "hi": "37.84%"}]}, {"id": "physics-atoms_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "86.6", "hi": "86.6"}, {"en": "101.6", "hi": "101.6"}, {"en": "43.3", "hi": "43.3"}, {"en": "173.2", "hi": "173.2"}]}, {"id": "physics-atoms_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (303 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 303 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "361.47 Hz", "hi": "361.47 Hz"}, {"en": "260.81 Hz", "hi": "260.81 Hz"}, {"en": "379.47 Hz", "hi": "379.47 Hz"}, {"en": "303 Hz", "hi": "303 Hz"}]}, {"id": "physics-atoms_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.608 m/s²", "hi": "2.608 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.304 m/s²", "hi": "1.304 m/s²"}]}, {"id": "physics-atoms_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^1 B^1 / C^1 with % errors 2.8%, 2.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.8%, 2.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "8.6% (alt 1)", "hi": "8.6% (alt 1)"}]}, {"id": "physics-atoms_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "189.39 N", "hi": "189.39 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "177.39 N", "hi": "177.39 N"}]}, {"id": "physics-atoms_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}]}, {"id": "physics-atoms_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 503 K and 330 K. Its maximum efficiency is:", "hi": "[JEE Main] 503 K व 330 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.79%", "hi": "25.79%"}, {"en": "34.39%", "hi": "34.39%"}, {"en": "65.61%", "hi": "65.61%"}, {"en": "46.89%", "hi": "46.89%"}]}, {"id": "physics-atoms_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "129.06", "hi": "129.06"}, {"en": "32.27", "hi": "32.27"}, {"en": "64.53", "hi": "64.53"}, {"en": "79.53", "hi": "79.53"}]}, {"id": "physics-atoms_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (765 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 765 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1038.0 Hz", "hi": "1038.0 Hz"}, {"en": "765 Hz", "hi": "765 Hz"}, {"en": "1020.0 Hz", "hi": "1020.0 Hz"}, {"en": "612.0 Hz", "hi": "612.0 Hz"}]}, {"id": "physics-atoms_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.693 m/s²", "hi": "0.693 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.386 m/s²", "hi": "1.386 m/s²"}]}, {"id": "physics-atoms_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^1 B^2 / C^2 with % errors 0.4%, 1.9%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 1.9%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.8%", "hi": "0.8%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "6.8%", "hi": "6.8%"}]}, {"id": "physics-atoms_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "504.58 m", "hi": "504.58 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "126.14 m", "hi": "126.14 m"}, {"en": "252.29 m", "hi": "252.29 m"}]}, {"id": "physics-atoms_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "257.14 N", "hi": "257.14 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "269.14 N", "hi": "269.14 N"}, {"en": "315 N", "hi": "315 N"}]}, {"id": "physics-atoms_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "2700.0 kg·m²", "hi": "2700.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-atoms_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1128 K and 305 K. Its maximum efficiency is:", "hi": "[JEE Main] 1128 K व 305 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.72%", "hi": "54.72%"}, {"en": "27.04%", "hi": "27.04%"}, {"en": "72.96%", "hi": "72.96%"}, {"en": "85.46%", "hi": "85.46%"}]}, {"id": "physics-atoms_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.04", "hi": "15.04"}, {"en": "30.08", "hi": "30.08"}, {"en": "7.52", "hi": "7.52"}, {"en": "30.04", "hi": "30.04"}]}, {"id": "physics-atoms_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (394 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 394 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "461.58 Hz", "hi": "461.58 Hz"}, {"en": "354.39 Hz", "hi": "354.39 Hz"}, {"en": "394 Hz", "hi": "394 Hz"}, {"en": "443.58 Hz", "hi": "443.58 Hz"}]}, {"id": "physics-atoms_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.304 m/s²", "hi": "0.304 m/s²"}, {"en": "0.608 m/s²", "hi": "0.608 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}]}, {"id": "physics-atoms_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^4 B^2 / C^4 with % errors 2.8%, 2.9%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 2.9%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.8%", "hi": "27.8%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "29.2%", "hi": "29.2%"}, {"en": "8.4%", "hi": "8.4%"}]}, {"id": "physics-atoms_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "230.4 m", "hi": "230.4 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "115.2 m", "hi": "115.2 m"}, {"en": "115.2 m (alt 1)", "hi": "115.2 m (alt 1)"}]}, {"id": "physics-atoms_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "122.35 N", "hi": "122.35 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "134.35 N", "hi": "134.35 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-atoms_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}, {"en": "1815.0 kg·m²", "hi": "1815.0 kg·m²"}, {"en": "605.0 kg·m²", "hi": "605.0 kg·m²"}, {"en": "1512.5 kg·m²", "hi": "1512.5 kg·m²"}]}, {"id": "physics-atoms_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1094 K and 402 K. Its maximum efficiency is:", "hi": "[JEE Main] 1094 K व 402 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.75%", "hi": "75.75%"}, {"en": "47.44%", "hi": "47.44%"}, {"en": "63.25%", "hi": "63.25%"}, {"en": "36.75%", "hi": "36.75%"}]}, {"id": "physics-atoms_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 80 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 80 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.68", "hi": "17.68"}, {"en": "8.84", "hi": "8.84"}, {"en": "4.42", "hi": "4.42"}, {"en": "23.84", "hi": "23.84"}]}, {"id": "physics-atoms_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (457 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 457 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "563.19 Hz", "hi": "563.19 Hz"}, {"en": "393.37 Hz", "hi": "393.37 Hz"}, {"en": "457 Hz", "hi": "457 Hz"}, {"en": "545.19 Hz", "hi": "545.19 Hz"}]}, {"id": "physics-atoms_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^1 B^4 / C^3 with % errors 0.9%, 0.6%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.9%, 0.6%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.6%", "hi": "2.6%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "8.0%", "hi": "8.0%"}]}, {"id": "physics-atoms_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "121.34 m", "hi": "121.34 m"}, {"en": "485.36 m", "hi": "485.36 m"}, {"en": "242.68 m", "hi": "242.68 m"}]}, {"id": "physics-atoms_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "84.2 N", "hi": "84.2 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "72.2 N", "hi": "72.2 N"}]}, {"id": "physics-atoms_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "60.5 kg·m²", "hi": "60.5 kg·m²"}, {"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}, {"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}, {"en": "121.0 kg·m²", "hi": "121.0 kg·m²"}]}, {"id": "physics-atoms_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1060 K and 348 K. Its maximum efficiency is:", "hi": "[JEE Main] 1060 K व 348 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.38%", "hi": "50.38%"}, {"en": "67.17%", "hi": "67.17%"}, {"en": "79.67%", "hi": "79.67%"}, {"en": "32.83%", "hi": "32.83%"}]}, {"id": "physics-atoms_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.03", "hi": "12.03"}, {"en": "24.06", "hi": "24.06"}, {"en": "27.03", "hi": "27.03"}, {"en": "6.01", "hi": "6.01"}]}, {"id": "physics-atoms_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (592 Hz) approaches a stationary listener at 28 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 592 Hz ध्वनि स्रोत 28 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "592 Hz", "hi": "592 Hz"}, {"en": "546.96 Hz", "hi": "546.96 Hz"}, {"en": "663.13 Hz", "hi": "663.13 Hz"}, {"en": "645.13 Hz", "hi": "645.13 Hz"}]}, {"id": "physics-atoms_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-atoms_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^5 / C^3 with % errors 0.6%, 1.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 1.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.0%", "hi": "5.0%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "17.8%", "hi": "17.8%"}, {"en": "19.2%", "hi": "19.2%"}]}, {"id": "physics-atoms_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.23 m", "hi": "4.23 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "8.46 m", "hi": "8.46 m"}, {"en": "2.12 m", "hi": "2.12 m"}]}, {"id": "physics-atoms_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "145 N", "hi": "145 N"}, {"en": "82.76 N", "hi": "82.76 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "94.76 N", "hi": "94.76 N"}]}, {"id": "physics-atoms_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}]}, {"id": "physics-atoms_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1192 K and 336 K. Its maximum efficiency is:", "hi": "[JEE Main] 1192 K व 336 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.19%", "hi": "28.19%"}, {"en": "71.81%", "hi": "71.81%"}, {"en": "84.31%", "hi": "84.31%"}, {"en": "53.86%", "hi": "53.86%"}]}, {"id": "physics-atoms_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 8 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 8 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "79.06", "hi": "79.06"}, {"en": "19.77", "hi": "19.77"}, {"en": "39.53", "hi": "39.53"}, {"en": "54.53", "hi": "54.53"}]}, {"id": "physics-atoms_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (629 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 629 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "629 Hz", "hi": "629 Hz"}, {"en": "696.61 Hz", "hi": "696.61 Hz"}, {"en": "573.35 Hz", "hi": "573.35 Hz"}, {"en": "714.61 Hz", "hi": "714.61 Hz"}]}, {"id": "physics-atoms_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-atoms_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^3 / C^4 with % errors 1.7%, 0.5%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 0.5%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.5%", "hi": "3.5%"}, {"en": "10.1%", "hi": "10.1%"}, {"en": "11.5%", "hi": "11.5%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-atoms_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "384.4 m", "hi": "384.4 m"}, {"en": "69.61 m", "hi": "69.61 m"}, {"en": "139.22 m", "hi": "139.22 m"}, {"en": "278.44 m", "hi": "278.44 m"}]}, {"id": "physics-atoms_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "92.77 N", "hi": "92.77 N"}, {"en": "80.77 N", "hi": "80.77 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-atoms_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-atoms_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1110 K and 243 K. Its maximum efficiency is:", "hi": "[JEE Main] 1110 K व 243 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.11%", "hi": "78.11%"}, {"en": "58.58%", "hi": "58.58%"}, {"en": "21.89%", "hi": "21.89%"}, {"en": "90.61%", "hi": "90.61%"}]}, {"id": "physics-atoms_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.87", "hi": "5.87"}, {"en": "26.74", "hi": "26.74"}, {"en": "23.48", "hi": "23.48"}, {"en": "11.74", "hi": "11.74"}]}, {"id": "physics-atoms_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (668 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 668 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "648.91 Hz", "hi": "648.91 Hz"}, {"en": "688.24 Hz", "hi": "688.24 Hz"}, {"en": "706.24 Hz", "hi": "706.24 Hz"}, {"en": "668 Hz", "hi": "668 Hz"}]}, {"id": "physics-atoms_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.306 m/s²", "hi": "1.306 m/s²"}, {"en": "0.653 m/s²", "hi": "0.653 m/s²"}]}, {"id": "physics-atoms_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^2 B^3 / C^4 with % errors 1.4%, 1.9%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.4%, 1.9%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "21.1%", "hi": "21.1%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "19.7%", "hi": "19.7%"}]}, {"id": "physics-atoms_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "93.0 m", "hi": "93.0 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "23.25 m", "hi": "23.25 m"}, {"en": "46.5 m", "hi": "46.5 m"}]}, {"id": "physics-atoms_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "97.29 N", "hi": "97.29 N"}, {"en": "85.29 N", "hi": "85.29 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-atoms_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}, {"en": "2592.0 kg·m²", "hi": "2592.0 kg·m²"}, {"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-atoms_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 862 K and 231 K. Its maximum efficiency is:", "hi": "[JEE Main] 862 K व 231 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.7%", "hi": "85.7%"}, {"en": "73.2%", "hi": "73.2%"}, {"en": "26.8%", "hi": "26.8%"}, {"en": "54.9%", "hi": "54.9%"}]}, {"id": "physics-atoms_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "82.68", "hi": "82.68"}, {"en": "41.34", "hi": "41.34"}, {"en": "20.67", "hi": "20.67"}, {"en": "56.34", "hi": "56.34"}]}, {"id": "physics-atoms_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (745 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 745 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "711.52 Hz", "hi": "711.52 Hz"}, {"en": "781.79 Hz", "hi": "781.79 Hz"}, {"en": "745 Hz", "hi": "745 Hz"}, {"en": "799.79 Hz", "hi": "799.79 Hz"}]}, {"id": "physics-atoms_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.642 m/s²", "hi": "0.642 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "1.284 m/s²", "hi": "1.284 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-atoms_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^3 / C^4 with % errors 1.2%, 1.2%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 1.2%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.4%", "hi": "18.4%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "11.2%", "hi": "11.2%"}, {"en": "19.8%", "hi": "19.8%"}]}, {"id": "physics-atoms_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.8 m", "hi": "57.8 m"}, {"en": "57.8 m (alt 1)", "hi": "57.8 m (alt 1)"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "28.9 m", "hi": "28.9 m"}]}, {"id": "physics-atoms_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "225.0 N", "hi": "225.0 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "237.0 N", "hi": "237.0 N"}]}, {"id": "physics-atoms_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}]}, {"id": "physics-atoms_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 592 K and 405 K. Its maximum efficiency is:", "hi": "[JEE Main] 592 K व 405 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.41%", "hi": "68.41%"}, {"en": "23.69%", "hi": "23.69%"}, {"en": "31.59%", "hi": "31.59%"}, {"en": "44.09%", "hi": "44.09%"}]}, {"id": "physics-atoms_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "23.4", "hi": "23.4"}, {"en": "26.7", "hi": "26.7"}, {"en": "5.85", "hi": "5.85"}]}, {"id": "physics-atoms_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (843 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 843 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "700.78 Hz", "hi": "700.78 Hz"}, {"en": "843 Hz", "hi": "843 Hz"}, {"en": "1075.64 Hz", "hi": "1075.64 Hz"}, {"en": "1057.64 Hz", "hi": "1057.64 Hz"}]}, {"id": "physics-atoms_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.404 m/s²", "hi": "1.404 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.808 m/s²", "hi": "2.808 m/s²"}]}, {"id": "physics-atoms_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^4 / C^4 with % errors 1.5%, 0.9%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.5%, 0.9%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "19.7%", "hi": "19.7%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "21.1%", "hi": "21.1%"}]}, {"id": "physics-atoms_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "22.05 m", "hi": "22.05 m"}, {"en": "88.2 m", "hi": "88.2 m"}]}, {"id": "physics-atoms_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "67.81 N", "hi": "67.81 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "55.81 N", "hi": "55.81 N"}]}, {"id": "physics-atoms_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}]}, {"id": "physics-atoms_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1088 K and 230 K. Its maximum efficiency is:", "hi": "[JEE Main] 1088 K व 230 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.14%", "hi": "59.14%"}, {"en": "91.36%", "hi": "91.36%"}, {"en": "78.86%", "hi": "78.86%"}, {"en": "21.14%", "hi": "21.14%"}]}, {"id": "physics-atoms_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.75", "hi": "19.75"}, {"en": "79.02", "hi": "79.02"}, {"en": "54.51", "hi": "54.51"}, {"en": "39.51", "hi": "39.51"}]}, {"id": "physics-atoms_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (851 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 851 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1093.61 Hz", "hi": "1093.61 Hz"}, {"en": "851 Hz", "hi": "851 Hz"}, {"en": "703.99 Hz", "hi": "703.99 Hz"}, {"en": "1075.61 Hz", "hi": "1075.61 Hz"}]}, {"id": "physics-atoms_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-atoms_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^5 B^5 / C^2 with % errors 1.7%, 1.4%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 1.4%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "21.5%", "hi": "21.5%"}]}, {"id": "physics-atoms_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.16 m", "hi": "129.16 m"}, {"en": "258.32 m", "hi": "258.32 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "64.58 m", "hi": "64.58 m"}]}, {"id": "physics-atoms_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "88.64 N", "hi": "88.64 N"}, {"en": "100.64 N", "hi": "100.64 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-atoms_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "17.0 kg·m²", "hi": "17.0 kg·m²"}, {"en": "85.0 kg·m²", "hi": "85.0 kg·m²"}, {"en": "102.0 kg·m²", "hi": "102.0 kg·m²"}, {"en": "34.0 kg·m²", "hi": "34.0 kg·m²"}]}, {"id": "physics-atoms_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 928 K and 323 K. Its maximum efficiency is:", "hi": "[JEE Main] 928 K व 323 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.81%", "hi": "34.81%"}, {"en": "77.69%", "hi": "77.69%"}, {"en": "65.19%", "hi": "65.19%"}, {"en": "48.89%", "hi": "48.89%"}]}, {"id": "physics-atoms_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.26", "hi": "32.26"}, {"en": "31.13", "hi": "31.13"}, {"en": "8.06", "hi": "8.06"}, {"en": "16.13", "hi": "16.13"}]}, {"id": "physics-atoms_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (371 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 371 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "331.08 Hz", "hi": "331.08 Hz"}, {"en": "421.87 Hz", "hi": "421.87 Hz"}, {"en": "371 Hz", "hi": "371 Hz"}, {"en": "439.87 Hz", "hi": "439.87 Hz"}]}, {"id": "physics-atoms_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.358 m/s²", "hi": "3.358 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}]}, {"id": "physics-atoms_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Atoms: if Z = A^3 B^2 / C^2 with % errors 2.6%, 0.9%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] परमाणु: यदि Z = A^3 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 0.9%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.2%", "hi": "10.2%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "15.2%", "hi": "15.2%"}, {"en": "13.8%", "hi": "13.8%"}]}], "answerKeys": {"physics-atoms_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 55 cos60°, R = v_top²/g = 75.63 m.", "hi": "R = (u cos60°)²/g = 75.63 m।"}, "steps": {"en": ["At peak, v = 55 cos60°.", "R = v²/10 = 75.63 m."], "hi": ["शीर्ष पर v = 55 cos60°।", "R = 75.63 m।"]}}, "physics-atoms_Q002": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 201.95 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 201.95 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 201.95 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 201.95 N।"]}}, "physics-atoms_Q003": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-atoms_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 368/914)×100% = 59.74%.", "hi": "η = (1 − 368/914)×100% = 59.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.74%।"]}}, "physics-atoms_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 14.33.", "hi": "Q = (1/R)√(L/C) = 14.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.33।"]}}, "physics-atoms_Q006": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 369.05 Hz.", "hi": "f′ = 369.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 369.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 369.05 Hz।"]}}, "physics-atoms_Q007": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.962 m/s².", "hi": "a_w = 0.962 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.962 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.962 m/s²।"]}}, "physics-atoms_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(3.3%) + 2(0.4%) + 4(0.9%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.3)+2(0.4)+4(0.9).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-atoms_Q009": {"correctOption": 3, "explanation": {"en": "v_top = 62 cos15°, R = v_top²/g = 358.65 m.", "hi": "R = (u cos15°)²/g = 358.65 m।"}, "steps": {"en": ["At peak, v = 62 cos15°.", "R = v²/10 = 358.65 m."], "hi": ["शीर्ष पर v = 62 cos15°।", "R = 358.65 m।"]}}, "physics-atoms_Q010": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.65 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.65 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.65 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.65 N।"]}}, "physics-atoms_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 875.0 kg·m².", "hi": "I = 1.25 MR² = 875.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 875.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 875.0 kg·m²।"]}}, "physics-atoms_Q012": {"correctOption": 0, "explanation": {"en": "η = (1 − 330/580)×100% = 43.1%.", "hi": "η = (1 − 330/580)×100% = 43.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.1%।"]}}, "physics-atoms_Q013": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 293.97.", "hi": "Q = (1/R)√(L/C) = 293.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 293.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 293.97।"]}}, "physics-atoms_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 921.88 Hz.", "hi": "f′ = 921.88 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 921.88 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 921.88 Hz।"]}}, "physics-atoms_Q015": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.307 m/s².", "hi": "a_w = 0.307 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.307 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.307 m/s²।"]}}, "physics-atoms_Q016": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.1%) + 4(0.9%) + 3(1.6%) = 23.9%.", "hi": "ΔZ/Z = 23.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.1)+4(0.9)+3(1.6).", "Total = 23.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.9%।"]}}, "physics-atoms_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 39 cos15°, R = v_top²/g = 141.91 m.", "hi": "R = (u cos15°)²/g = 141.91 m।"}, "steps": {"en": ["At peak, v = 39 cos15°.", "R = v²/10 = 141.91 m."], "hi": ["शीर्ष पर v = 39 cos15°।", "R = 141.91 m।"]}}, "physics-atoms_Q018": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.58 N।"]}}, "physics-atoms_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 202.5 kg·m².", "hi": "I = 1.25 MR² = 202.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 202.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 202.5 kg·m²।"]}}, "physics-atoms_Q020": {"correctOption": 2, "explanation": {"en": "η = (1 − 380/801)×100% = 52.56%.", "hi": "η = (1 − 380/801)×100% = 52.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.56%।"]}}, "physics-atoms_Q021": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 50.51.", "hi": "Q = (1/R)√(L/C) = 50.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.51।"]}}, "physics-atoms_Q022": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 895.77 Hz.", "hi": "f′ = 895.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 895.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 895.77 Hz।"]}}, "physics-atoms_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-atoms_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(0.7%) + 4(3.2%) + 3(0.6%) = 15.3%.", "hi": "ΔZ/Z = 15.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.7)+4(3.2)+3(0.6).", "Total = 15.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.3%।"]}}, "physics-atoms_Q025": {"correctOption": 0, "explanation": {"en": "v_top = 29 cos45°, R = v_top²/g = 42.05 m.", "hi": "R = (u cos45°)²/g = 42.05 m।"}, "steps": {"en": ["At peak, v = 29 cos45°.", "R = v²/10 = 42.05 m."], "hi": ["शीर्ष पर v = 29 cos45°।", "R = 42.05 m।"]}}, "physics-atoms_Q026": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.0 N।"]}}, "physics-atoms_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1125.0 kg·m².", "hi": "I = 1.25 MR² = 1125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1125.0 kg·m²।"]}}, "physics-atoms_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 392/1092)×100% = 64.1%.", "hi": "η = (1 − 392/1092)×100% = 64.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.1%।"]}}, "physics-atoms_Q029": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.01.", "hi": "Q = (1/R)√(L/C) = 12.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.01।"]}}, "physics-atoms_Q030": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1014.75 Hz.", "hi": "f′ = 1014.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1014.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1014.75 Hz।"]}}, "physics-atoms_Q031": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.881 m/s².", "hi": "a_w = 0.881 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.881 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.881 m/s²।"]}}, "physics-atoms_Q032": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 2(2.8%) + 2(2.6%) = 18.0%.", "hi": "ΔZ/Z = 18.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+2(2.8)+2(2.6).", "Total = 18.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.0%।"]}}, "physics-atoms_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 57 cos60°, R = v_top²/g = 81.23 m.", "hi": "R = (u cos60°)²/g = 81.23 m।"}, "steps": {"en": ["At peak, v = 57 cos60°.", "R = v²/10 = 81.23 m."], "hi": ["शीर्ष पर v = 57 cos60°।", "R = 81.23 m।"]}}, "physics-atoms_Q034": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 193.85 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 193.85 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 193.85 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 193.85 N।"]}}, "physics-atoms_Q035": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 12.5 kg·m².", "hi": "I = 1.25 MR² = 12.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 12.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 12.5 kg·m²।"]}}, "physics-atoms_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 337/1199)×100% = 71.89%.", "hi": "η = (1 − 337/1199)×100% = 71.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.89%।"]}}, "physics-atoms_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.13.", "hi": "Q = (1/R)√(L/C) = 16.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.13।"]}}, "physics-atoms_Q038": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 996.44 Hz.", "hi": "f′ = 996.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 996.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 996.44 Hz।"]}}, "physics-atoms_Q039": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-atoms_Q040": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.1%) + 4(2.6%) + 1(2.2%) = 15.9%.", "hi": "ΔZ/Z = 15.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.1)+4(2.6)+1(2.2).", "Total = 15.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.9%।"]}}, "physics-atoms_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 27 cos15°, R = v_top²/g = 68.02 m.", "hi": "R = (u cos15°)²/g = 68.02 m।"}, "steps": {"en": ["At peak, v = 27 cos15°.", "R = v²/10 = 68.02 m."], "hi": ["शीर्ष पर v = 27 cos15°।", "R = 68.02 m।"]}}, "physics-atoms_Q042": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.6 N।"]}}, "physics-atoms_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-atoms_Q044": {"correctOption": 2, "explanation": {"en": "η = (1 − 285/1040)×100% = 72.6%.", "hi": "η = (1 − 285/1040)×100% = 72.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.6%।"]}}, "physics-atoms_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.11.", "hi": "Q = (1/R)√(L/C) = 11.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.11।"]}}, "physics-atoms_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 454.16 Hz.", "hi": "f′ = 454.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 454.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 454.16 Hz।"]}}, "physics-atoms_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-atoms_Q048": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.3%) + 1(0.8%) + 4(0.9%) = 5.9%.", "hi": "ΔZ/Z = 5.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.3)+1(0.8)+4(0.9).", "Total = 5.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.9%।"]}}, "physics-atoms_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 53 cos75°, R = v_top²/g = 18.82 m.", "hi": "R = (u cos75°)²/g = 18.82 m।"}, "steps": {"en": ["At peak, v = 53 cos75°.", "R = v²/10 = 18.82 m."], "hi": ["शीर्ष पर v = 53 cos75°।", "R = 18.82 m।"]}}, "physics-atoms_Q050": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 89.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 89.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 89.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 89.58 N।"]}}, "physics-atoms_Q051": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 115.0 kg·m².", "hi": "I = 1.25 MR² = 115.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 115.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 115.0 kg·m²।"]}}, "physics-atoms_Q052": {"correctOption": 2, "explanation": {"en": "η = (1 − 220/1037)×100% = 78.78%.", "hi": "η = (1 − 220/1037)×100% = 78.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.78%।"]}}, "physics-atoms_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 11.13.", "hi": "Q = (1/R)√(L/C) = 11.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.13।"]}}, "physics-atoms_Q054": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 861.01 Hz.", "hi": "f′ = 861.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 861.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 861.01 Hz।"]}}, "physics-atoms_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.724 m/s².", "hi": "a_w = 1.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.724 m/s²।"]}}, "physics-atoms_Q056": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 4(1.5%) + 1(0.4%) = 8.0%.", "hi": "ΔZ/Z = 8.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+4(1.5)+1(0.4).", "Total = 8.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.0%।"]}}, "physics-atoms_Q057": {"correctOption": 0, "explanation": {"en": "v_top = 21 cos30°, R = v_top²/g = 33.08 m.", "hi": "R = (u cos30°)²/g = 33.08 m।"}, "steps": {"en": ["At peak, v = 21 cos30°.", "R = v²/10 = 33.08 m."], "hi": ["शीर्ष पर v = 21 cos30°।", "R = 33.08 m।"]}}, "physics-atoms_Q058": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 136.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 136.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 136.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 136.22 N।"]}}, "physics-atoms_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1721.25 kg·m².", "hi": "I = 1.25 MR² = 1721.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1721.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1721.25 kg·m²।"]}}, "physics-atoms_Q060": {"correctOption": 2, "explanation": {"en": "η = (1 − 253/924)×100% = 72.62%.", "hi": "η = (1 − 253/924)×100% = 72.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.62%।"]}}, "physics-atoms_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 44.19.", "hi": "Q = (1/R)√(L/C) = 44.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.19।"]}}, "physics-atoms_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 848.08 Hz.", "hi": "f′ = 848.08 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 848.08 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 848.08 Hz।"]}}, "physics-atoms_Q063": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-atoms_Q064": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.6%) + 5(0.7%) + 2(1.4%) = 14.1%.", "hi": "ΔZ/Z = 14.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.6)+5(0.7)+2(1.4).", "Total = 14.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.1%।"]}}, "physics-atoms_Q065": {"correctOption": 1, "explanation": {"en": "v_top = 15 cos30°, R = v_top²/g = 16.88 m.", "hi": "R = (u cos30°)²/g = 16.88 m।"}, "steps": {"en": ["At peak, v = 15 cos30°.", "R = v²/10 = 16.88 m."], "hi": ["शीर्ष पर v = 15 cos30°।", "R = 16.88 m।"]}}, "physics-atoms_Q066": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 67.2 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 67.2 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 67.2 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 67.2 N।"]}}, "physics-atoms_Q067": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1250.0 kg·m².", "hi": "I = 1.25 MR² = 1250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1250.0 kg·m²।"]}}, "physics-atoms_Q068": {"correctOption": 3, "explanation": {"en": "η = (1 − 283/728)×100% = 61.13%.", "hi": "η = (1 − 283/728)×100% = 61.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.13%।"]}}, "physics-atoms_Q069": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.37.", "hi": "Q = (1/R)√(L/C) = 15.37।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.37."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.37।"]}}, "physics-atoms_Q070": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 411.16 Hz.", "hi": "f′ = 411.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 411.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 411.16 Hz।"]}}, "physics-atoms_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-atoms_Q072": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 4(3.3%) + 3(1.3%) = 29.1%.", "hi": "ΔZ/Z = 29.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+4(3.3)+3(1.3).", "Total = 29.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.1%।"]}}, "physics-atoms_Q073": {"correctOption": 0, "explanation": {"en": "v_top = 12 cos53°, R = v_top²/g = 5.22 m.", "hi": "R = (u cos53°)²/g = 5.22 m।"}, "steps": {"en": ["At peak, v = 12 cos53°.", "R = v²/10 = 5.22 m."], "hi": ["शीर्ष पर v = 12 cos53°।", "R = 5.22 m।"]}}, "physics-atoms_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.76 N।"]}}, "physics-atoms_Q075": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-atoms_Q076": {"correctOption": 1, "explanation": {"en": "η = (1 − 309/1146)×100% = 73.04%.", "hi": "η = (1 − 309/1146)×100% = 73.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.04%।"]}}, "physics-atoms_Q077": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 21.87.", "hi": "Q = (1/R)√(L/C) = 21.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.87।"]}}, "physics-atoms_Q078": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 812.65 Hz.", "hi": "f′ = 812.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 812.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 812.65 Hz।"]}}, "physics-atoms_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.111 m/s².", "hi": "a_w = 1.111 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.111 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.111 m/s²।"]}}, "physics-atoms_Q080": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.8%) + 5(3.3%) + 4(0.4%) = 22.1%.", "hi": "ΔZ/Z = 22.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.8)+5(3.3)+4(0.4).", "Total = 22.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.1%।"]}}, "physics-atoms_Q081": {"correctOption": 0, "explanation": {"en": "v_top = 50 cos75°, R = v_top²/g = 16.75 m.", "hi": "R = (u cos75°)²/g = 16.75 m।"}, "steps": {"en": ["At peak, v = 50 cos75°.", "R = v²/10 = 16.75 m."], "hi": ["शीर्ष पर v = 50 cos75°।", "R = 16.75 m।"]}}, "physics-atoms_Q082": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-atoms_Q083": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-atoms_Q084": {"correctOption": 1, "explanation": {"en": "η = (1 − 307/1130)×100% = 72.83%.", "hi": "η = (1 − 307/1130)×100% = 72.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.83%।"]}}, "physics-atoms_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 17.25.", "hi": "Q = (1/R)√(L/C) = 17.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.25।"]}}, "physics-atoms_Q086": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 808.82 Hz.", "hi": "f′ = 808.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 808.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 808.82 Hz।"]}}, "physics-atoms_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-atoms_Q088": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.3%) + 3(0.6%) + 4(3.1%) = 20.7%.", "hi": "ΔZ/Z = 20.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.3)+3(0.6)+4(3.1).", "Total = 20.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.7%।"]}}, "physics-atoms_Q089": {"correctOption": 0, "explanation": {"en": "v_top = 25 cos75°, R = v_top²/g = 4.19 m.", "hi": "R = (u cos75°)²/g = 4.19 m।"}, "steps": {"en": ["At peak, v = 25 cos75°.", "R = v²/10 = 4.19 m."], "hi": ["शीर्ष पर v = 25 cos75°।", "R = 4.19 m।"]}}, "physics-atoms_Q090": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 96.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 96.77 N।"]}}, "physics-atoms_Q091": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3478.75 kg·m².", "hi": "I = 1.25 MR² = 3478.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3478.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3478.75 kg·m²।"]}}, "physics-atoms_Q092": {"correctOption": 0, "explanation": {"en": "η = (1 − 207/707)×100% = 70.72%.", "hi": "η = (1 − 207/707)×100% = 70.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.72%।"]}}, "physics-atoms_Q093": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.29.", "hi": "Q = (1/R)√(L/C) = 11.29।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.29."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.29।"]}}, "physics-atoms_Q094": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 462.54 Hz.", "hi": "f′ = 462.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 462.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 462.54 Hz।"]}}, "physics-atoms_Q095": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.629 m/s².", "hi": "a_w = 0.629 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.629 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.629 m/s²।"]}}, "physics-atoms_Q096": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.8%) + 1(1.1%) + 2(2.6%) = 11.7%.", "hi": "ΔZ/Z = 11.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.8)+1(1.1)+2(2.6).", "Total = 11.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.7%।"]}}, "physics-atoms_Q097": {"correctOption": 3, "explanation": {"en": "v_top = 30 cos75°, R = v_top²/g = 6.03 m.", "hi": "R = (u cos75°)²/g = 6.03 m।"}, "steps": {"en": ["At peak, v = 30 cos75°.", "R = v²/10 = 6.03 m."], "hi": ["शीर्ष पर v = 30 cos75°।", "R = 6.03 m।"]}}, "physics-atoms_Q098": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.32 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.32 N।"]}}, "physics-atoms_Q099": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1500.0 kg·m².", "hi": "I = 1.25 MR² = 1500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1500.0 kg·m²।"]}}, "physics-atoms_Q100": {"correctOption": 3, "explanation": {"en": "η = (1 − 382/1032)×100% = 62.98%.", "hi": "η = (1 − 382/1032)×100% = 62.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.98%।"]}}, "physics-atoms_Q101": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.98.", "hi": "Q = (1/R)√(L/C) = 23.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.98।"]}}, "physics-atoms_Q102": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 401.92 Hz.", "hi": "f′ = 401.92 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 401.92 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 401.92 Hz।"]}}, "physics-atoms_Q103": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.515 m/s².", "hi": "a_w = 1.515 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.515 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.515 m/s²।"]}}, "physics-atoms_Q104": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(2.1%) + 1(1.3%) + 2(0.6%) = 10.9%.", "hi": "ΔZ/Z = 10.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.1)+1(1.3)+2(0.6).", "Total = 10.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.9%।"]}}, "physics-atoms_Q105": {"correctOption": 0, "explanation": {"en": "v_top = 40 cos45°, R = v_top²/g = 80.0 m.", "hi": "R = (u cos45°)²/g = 80.0 m।"}, "steps": {"en": ["At peak, v = 40 cos45°.", "R = v²/10 = 80.0 m."], "hi": ["शीर्ष पर v = 40 cos45°।", "R = 80.0 m।"]}}, "physics-atoms_Q106": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.92 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.92 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.92 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.92 N।"]}}, "physics-atoms_Q107": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1822.5 kg·m².", "hi": "I = 1.25 MR² = 1822.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1822.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1822.5 kg·m²।"]}}, "physics-atoms_Q108": {"correctOption": 1, "explanation": {"en": "η = (1 − 232/640)×100% = 63.75%.", "hi": "η = (1 − 232/640)×100% = 63.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.75%।"]}}, "physics-atoms_Q109": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 35.95.", "hi": "Q = (1/R)√(L/C) = 35.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.95।"]}}, "physics-atoms_Q110": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1043.33 Hz.", "hi": "f′ = 1043.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1043.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1043.33 Hz।"]}}, "physics-atoms_Q111": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.259 m/s².", "hi": "a_w = 2.259 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.259 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.259 m/s²।"]}}, "physics-atoms_Q112": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 2(1.0%) + 2(1.1%) = 6.6%.", "hi": "ΔZ/Z = 6.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+2(1.0)+2(1.1).", "Total = 6.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.6%।"]}}, "physics-atoms_Q113": {"correctOption": 1, "explanation": {"en": "v_top = 26 cos15°, R = v_top²/g = 63.07 m.", "hi": "R = (u cos15°)²/g = 63.07 m।"}, "steps": {"en": ["At peak, v = 26 cos15°.", "R = v²/10 = 63.07 m."], "hi": ["शीर्ष पर v = 26 cos15°।", "R = 63.07 m।"]}}, "physics-atoms_Q114": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 205.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 205.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 205.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 205.71 N।"]}}, "physics-atoms_Q115": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 375.0 kg·m².", "hi": "I = 1.25 MR² = 375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 375.0 kg·m²।"]}}, "physics-atoms_Q116": {"correctOption": 0, "explanation": {"en": "η = (1 − 362/540)×100% = 32.96%.", "hi": "η = (1 − 362/540)×100% = 32.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.96%।"]}}, "physics-atoms_Q117": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 20.8.", "hi": "Q = (1/R)√(L/C) = 20.8।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.8."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.8।"]}}, "physics-atoms_Q118": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1037.5 Hz.", "hi": "f′ = 1037.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1037.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1037.5 Hz।"]}}, "physics-atoms_Q119": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-atoms_Q120": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(3.0%) + 5(2.9%) + 1(1.7%) = 34.2%.", "hi": "ΔZ/Z = 34.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.0)+5(2.9)+1(1.7).", "Total = 34.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.2%।"]}}, "physics-atoms_Q121": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos30°, R = v_top²/g = 151.88 m.", "hi": "R = (u cos30°)²/g = 151.88 m।"}, "steps": {"en": ["At peak, v = 45 cos30°.", "R = v²/10 = 151.88 m."], "hi": ["शीर्ष पर v = 45 cos30°।", "R = 151.88 m।"]}}, "physics-atoms_Q122": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.26 N।"]}}, "physics-atoms_Q123": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 625.0 kg·m².", "hi": "I = 1.25 MR² = 625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 625.0 kg·m²।"]}}, "physics-atoms_Q124": {"correctOption": 2, "explanation": {"en": "η = (1 − 204/1153)×100% = 82.31%.", "hi": "η = (1 − 204/1153)×100% = 82.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 82.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 82.31%।"]}}, "physics-atoms_Q125": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.25.", "hi": "Q = (1/R)√(L/C) = 6.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.25।"]}}, "physics-atoms_Q126": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 303.45 Hz.", "hi": "f′ = 303.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 303.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 303.45 Hz।"]}}, "physics-atoms_Q127": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.102 m/s².", "hi": "a_w = 1.102 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.102 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.102 m/s²।"]}}, "physics-atoms_Q128": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.6%) + 4(2.1%) + 3(2.4%) = 16.8%.", "hi": "ΔZ/Z = 16.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.6)+4(2.1)+3(2.4).", "Total = 16.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.8%।"]}}, "physics-atoms_Q129": {"correctOption": 2, "explanation": {"en": "v_top = 54 cos45°, R = v_top²/g = 145.8 m.", "hi": "R = (u cos45°)²/g = 145.8 m।"}, "steps": {"en": ["At peak, v = 54 cos45°.", "R = v²/10 = 145.8 m."], "hi": ["शीर्ष पर v = 54 cos45°।", "R = 145.8 m।"]}}, "physics-atoms_Q130": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 178.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 178.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 178.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 178.38 N।"]}}, "physics-atoms_Q131": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1750.0 kg·m².", "hi": "I = 1.25 MR² = 1750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1750.0 kg·m²।"]}}, "physics-atoms_Q132": {"correctOption": 0, "explanation": {"en": "η = (1 − 392/841)×100% = 53.39%.", "hi": "η = (1 − 392/841)×100% = 53.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.39%।"]}}, "physics-atoms_Q133": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 3.97.", "hi": "Q = (1/R)√(L/C) = 3.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.97।"]}}, "physics-atoms_Q134": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 974.53 Hz.", "hi": "f′ = 974.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 974.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 974.53 Hz।"]}}, "physics-atoms_Q135": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 3(3.1%) + 2(2.3%) = 26.7%.", "hi": "ΔZ/Z = 26.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+3(3.1)+2(2.3).", "Total = 26.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.7%।"]}}, "physics-atoms_Q136": {"correctOption": 1, "explanation": {"en": "v_top = 34 cos75°, R = v_top²/g = 7.74 m.", "hi": "R = (u cos75°)²/g = 7.74 m।"}, "steps": {"en": ["At peak, v = 34 cos75°.", "R = v²/10 = 7.74 m."], "hi": ["शीर्ष पर v = 34 cos75°।", "R = 7.74 m।"]}}, "physics-atoms_Q137": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.19 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.19 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.19 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.19 N।"]}}, "physics-atoms_Q138": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 495.0 kg·m².", "hi": "I = 1.25 MR² = 495.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 495.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 495.0 kg·m²।"]}}, "physics-atoms_Q139": {"correctOption": 3, "explanation": {"en": "η = (1 − 352/801)×100% = 56.05%.", "hi": "η = (1 − 352/801)×100% = 56.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.05%।"]}}, "physics-atoms_Q140": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 26.32.", "hi": "Q = (1/R)√(L/C) = 26.32।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.32."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.32।"]}}, "physics-atoms_Q141": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 717.05 Hz.", "hi": "f′ = 717.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 717.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 717.05 Hz।"]}}, "physics-atoms_Q142": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.33 m/s².", "hi": "a_w = 4.33 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.33 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.33 m/s²।"]}}, "physics-atoms_Q143": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 2(2.8%) + 2(3.2%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+2(2.8)+2(3.2).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-atoms_Q144": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos15°, R = v_top²/g = 83.97 m.", "hi": "R = (u cos15°)²/g = 83.97 m।"}, "steps": {"en": ["At peak, v = 30 cos15°.", "R = v²/10 = 83.97 m."], "hi": ["शीर्ष पर v = 30 cos15°।", "R = 83.97 m।"]}}, "physics-atoms_Q145": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.89 N।"]}}, "physics-atoms_Q146": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 911.25 kg·m².", "hi": "I = 1.25 MR² = 911.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 911.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 911.25 kg·m²।"]}}, "physics-atoms_Q147": {"correctOption": 3, "explanation": {"en": "η = (1 − 246/767)×100% = 67.93%.", "hi": "η = (1 − 246/767)×100% = 67.93%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.93%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.93%।"]}}, "physics-atoms_Q148": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 33.33.", "hi": "Q = (1/R)√(L/C) = 33.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.33।"]}}, "physics-atoms_Q149": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 565.54 Hz.", "hi": "f′ = 565.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 565.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 565.54 Hz।"]}}, "physics-atoms_Q150": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-atoms_Q151": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.0%) + 2(2.5%) + 2(1.0%) = 11.0%.", "hi": "ΔZ/Z = 11.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.0)+2(2.5)+2(1.0).", "Total = 11.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.0%।"]}}, "physics-atoms_Q152": {"correctOption": 3, "explanation": {"en": "v_top = 61 cos37°, R = v_top²/g = 237.33 m.", "hi": "R = (u cos37°)²/g = 237.33 m।"}, "steps": {"en": ["At peak, v = 61 cos37°.", "R = v²/10 = 237.33 m."], "hi": ["शीर्ष पर v = 61 cos37°।", "R = 237.33 m।"]}}, "physics-atoms_Q153": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.64 N।"]}}, "physics-atoms_Q154": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-atoms_Q155": {"correctOption": 1, "explanation": {"en": "η = (1 − 258/1115)×100% = 76.86%.", "hi": "η = (1 − 258/1115)×100% = 76.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.86%।"]}}, "physics-atoms_Q156": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.95.", "hi": "Q = (1/R)√(L/C) = 11.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.95।"]}}, "physics-atoms_Q157": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1088.0 Hz.", "hi": "f′ = 1088.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1088.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1088.0 Hz।"]}}, "physics-atoms_Q158": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.331 m/s².", "hi": "a_w = 1.331 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.331 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.331 m/s²।"]}}, "physics-atoms_Q159": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.7%) + 4(0.4%) + 1(2.8%) = 14.6%.", "hi": "ΔZ/Z = 14.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.7)+4(0.4)+1(2.8).", "Total = 14.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.6%।"]}}, "physics-atoms_Q160": {"correctOption": 3, "explanation": {"en": "v_top = 58 cos75°, R = v_top²/g = 22.53 m.", "hi": "R = (u cos75°)²/g = 22.53 m।"}, "steps": {"en": ["At peak, v = 58 cos75°.", "R = v²/10 = 22.53 m."], "hi": ["शीर्ष पर v = 58 cos75°।", "R = 22.53 m।"]}}, "physics-atoms_Q161": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 174.34 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 174.34 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 174.34 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 174.34 N।"]}}, "physics-atoms_Q162": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1225.0 kg·m².", "hi": "I = 1.25 MR² = 1225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1225.0 kg·m²।"]}}, "physics-atoms_Q163": {"correctOption": 2, "explanation": {"en": "η = (1 − 241/647)×100% = 62.75%.", "hi": "η = (1 − 241/647)×100% = 62.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.75%।"]}}, "physics-atoms_Q164": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.55.", "hi": "Q = (1/R)√(L/C) = 10.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.55।"]}}, "physics-atoms_Q165": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 497.0 Hz.", "hi": "f′ = 497.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 497.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 497.0 Hz।"]}}, "physics-atoms_Q166": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.582 m/s².", "hi": "a_w = 1.582 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.582 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.582 m/s²।"]}}, "physics-atoms_Q167": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(2.7%) + 2(0.7%) + 4(1.1%) = 22.0%.", "hi": "ΔZ/Z = 22.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.7)+2(0.7)+4(1.1).", "Total = 22.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.0%।"]}}, "physics-atoms_Q168": {"correctOption": 2, "explanation": {"en": "v_top = 59 cos37°, R = v_top²/g = 222.02 m.", "hi": "R = (u cos37°)²/g = 222.02 m।"}, "steps": {"en": ["At peak, v = 59 cos37°.", "R = v²/10 = 222.02 m."], "hi": ["शीर्ष पर v = 59 cos37°।", "R = 222.02 m।"]}}, "physics-atoms_Q169": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 194.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 194.78 N।"]}}, "physics-atoms_Q170": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 450.0 kg·m².", "hi": "I = 1.25 MR² = 450.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 450.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 450.0 kg·m²।"]}}, "physics-atoms_Q171": {"correctOption": 2, "explanation": {"en": "η = (1 − 376/1044)×100% = 63.98%.", "hi": "η = (1 − 376/1044)×100% = 63.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.98%।"]}}, "physics-atoms_Q172": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 34.48.", "hi": "Q = (1/R)√(L/C) = 34.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 34.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 34.48।"]}}, "physics-atoms_Q173": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 469.97 Hz.", "hi": "f′ = 469.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 469.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 469.97 Hz।"]}}, "physics-atoms_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.495 m/s².", "hi": "a_w = 0.495 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.495 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.495 m/s²।"]}}, "physics-atoms_Q175": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 4(3.3%) + 3(1.0%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+4(3.3)+3(1.0).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-atoms_Q176": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos15°, R = v_top²/g = 9.33 m.", "hi": "R = (u cos15°)²/g = 9.33 m।"}, "steps": {"en": ["At peak, v = 10 cos15°.", "R = v²/10 = 9.33 m."], "hi": ["शीर्ष पर v = 10 cos15°।", "R = 9.33 m।"]}}, "physics-atoms_Q177": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 192.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 192.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 192.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 192.86 N।"]}}, "physics-atoms_Q178": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1800.0 kg·m².", "hi": "I = 1.25 MR² = 1800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1800.0 kg·m²।"]}}, "physics-atoms_Q179": {"correctOption": 0, "explanation": {"en": "η = (1 − 229/818)×100% = 72.0%.", "hi": "η = (1 − 229/818)×100% = 72.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.0%।"]}}, "physics-atoms_Q180": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 6.06.", "hi": "Q = (1/R)√(L/C) = 6.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.06।"]}}, "physics-atoms_Q181": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1128.56 Hz.", "hi": "f′ = 1128.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1128.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1128.56 Hz।"]}}, "physics-atoms_Q182": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.369 m/s².", "hi": "a_w = 2.369 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.369 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.369 m/s²।"]}}, "physics-atoms_Q183": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.4%) + 2(2.0%) + 4(3.0%) = 16.8%.", "hi": "ΔZ/Z = 16.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.4)+2(2.0)+4(3.0).", "Total = 16.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.8%।"]}}, "physics-atoms_Q184": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos30°, R = v_top²/g = 252.3 m.", "hi": "R = (u cos30°)²/g = 252.3 m।"}, "steps": {"en": ["At peak, v = 58 cos30°.", "R = v²/10 = 252.3 m."], "hi": ["शीर्ष पर v = 58 cos30°।", "R = 252.3 m।"]}}, "physics-atoms_Q185": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 132.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 132.17 N।"]}}, "physics-atoms_Q186": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-atoms_Q187": {"correctOption": 3, "explanation": {"en": "η = (1 − 406/1165)×100% = 65.15%.", "hi": "η = (1 − 406/1165)×100% = 65.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.15%।"]}}, "physics-atoms_Q188": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 79.86.", "hi": "Q = (1/R)√(L/C) = 79.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 79.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 79.86।"]}}, "physics-atoms_Q189": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1074.01 Hz.", "hi": "f′ = 1074.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1074.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1074.01 Hz।"]}}, "physics-atoms_Q190": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-atoms_Q191": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.8%) + 5(1.7%) + 2(1.7%) = 20.9%.", "hi": "ΔZ/Z = 20.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.8)+5(1.7)+2(1.7).", "Total = 20.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.9%।"]}}, "physics-atoms_Q192": {"correctOption": 3, "explanation": {"en": "v_top = 18 cos75°, R = v_top²/g = 2.17 m.", "hi": "R = (u cos75°)²/g = 2.17 m।"}, "steps": {"en": ["At peak, v = 18 cos75°.", "R = v²/10 = 2.17 m."], "hi": ["शीर्ष पर v = 18 cos75°।", "R = 2.17 m।"]}}, "physics-atoms_Q193": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.18 N।"]}}, "physics-atoms_Q194": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4500.0 kg·m².", "hi": "I = 1.25 MR² = 4500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4500.0 kg·m²।"]}}, "physics-atoms_Q195": {"correctOption": 0, "explanation": {"en": "η = (1 − 206/982)×100% = 79.02%.", "hi": "η = (1 − 206/982)×100% = 79.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.02%।"]}}, "physics-atoms_Q196": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.31.", "hi": "Q = (1/R)√(L/C) = 11.31।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.31."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.31।"]}}, "physics-atoms_Q197": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 467.36 Hz.", "hi": "f′ = 467.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 467.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 467.36 Hz।"]}}, "physics-atoms_Q198": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-atoms_Q199": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.7%) + 4(3.2%) + 2(1.3%) = 31.6%.", "hi": "ΔZ/Z = 31.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.7)+4(3.2)+2(1.3).", "Total = 31.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.6%।"]}}, "physics-atoms_Q200": {"correctOption": 2, "explanation": {"en": "v_top = 13 cos37°, R = v_top²/g = 10.78 m.", "hi": "R = (u cos37°)²/g = 10.78 m।"}, "steps": {"en": ["At peak, v = 13 cos37°.", "R = v²/10 = 10.78 m."], "hi": ["शीर्ष पर v = 13 cos37°।", "R = 10.78 m।"]}}, "physics-atoms_Q201": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 159.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 159.5 N।"]}}, "physics-atoms_Q202": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 35.0 kg·m².", "hi": "I = 1.25 MR² = 35.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 35.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 35.0 kg·m²।"]}}, "physics-atoms_Q203": {"correctOption": 2, "explanation": {"en": "η = (1 − 310/763)×100% = 59.37%.", "hi": "η = (1 − 310/763)×100% = 59.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.37%।"]}}, "physics-atoms_Q204": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 25.52.", "hi": "Q = (1/R)√(L/C) = 25.52।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.52."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.52।"]}}, "physics-atoms_Q205": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 352.75 Hz.", "hi": "f′ = 352.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 352.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 352.75 Hz।"]}}, "physics-atoms_Q206": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-atoms_Q207": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.0%) + 4(2.1%) + 3(2.9%) = 21.1%.", "hi": "ΔZ/Z = 21.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.0)+4(2.1)+3(2.9).", "Total = 21.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.1%।"]}}, "physics-atoms_Q208": {"correctOption": 3, "explanation": {"en": "v_top = 34 cos53°, R = v_top²/g = 41.87 m.", "hi": "R = (u cos53°)²/g = 41.87 m।"}, "steps": {"en": ["At peak, v = 34 cos53°.", "R = v²/10 = 41.87 m."], "hi": ["शीर्ष पर v = 34 cos53°।", "R = 41.87 m।"]}}, "physics-atoms_Q209": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.73 N।"]}}, "physics-atoms_Q210": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1041.25 kg·m².", "hi": "I = 1.25 MR² = 1041.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1041.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1041.25 kg·m²।"]}}, "physics-atoms_Q211": {"correctOption": 2, "explanation": {"en": "η = (1 − 274/675)×100% = 59.41%.", "hi": "η = (1 − 274/675)×100% = 59.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.41%।"]}}, "physics-atoms_Q212": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 19.61.", "hi": "Q = (1/R)√(L/C) = 19.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.61।"]}}, "physics-atoms_Q213": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 494.65 Hz.", "hi": "f′ = 494.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 494.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 494.65 Hz।"]}}, "physics-atoms_Q214": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-atoms_Q215": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.8%) + 4(3.4%) + 4(1.4%) = 24.8%.", "hi": "ΔZ/Z = 24.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.8)+4(3.4)+4(1.4).", "Total = 24.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.8%।"]}}, "physics-atoms_Q216": {"correctOption": 3, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-atoms_Q217": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.46 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.46 N।"]}}, "physics-atoms_Q218": {"correctOption": 2, "explanation": {"en": "η = (1 − 319/843)×100% = 62.16%.", "hi": "η = (1 − 319/843)×100% = 62.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.16%।"]}}, "physics-atoms_Q219": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 86.6.", "hi": "Q = (1/R)√(L/C) = 86.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 86.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 86.6।"]}}, "physics-atoms_Q220": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 361.47 Hz.", "hi": "f′ = 361.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 361.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 361.47 Hz।"]}}, "physics-atoms_Q221": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.304 m/s².", "hi": "a_w = 1.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.304 m/s²।"]}}, "physics-atoms_Q222": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 1(2.6%) + 1(3.2%) = 8.6%.", "hi": "ΔZ/Z = 8.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+1(2.6)+1(3.2).", "Total = 8.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.6%।"]}}, "physics-atoms_Q223": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.39 N।"]}}, "physics-atoms_Q224": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 93.75 kg·m².", "hi": "I = 1.25 MR² = 93.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 93.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 93.75 kg·m²।"]}}, "physics-atoms_Q225": {"correctOption": 1, "explanation": {"en": "η = (1 − 330/503)×100% = 34.39%.", "hi": "η = (1 − 330/503)×100% = 34.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 34.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 34.39%।"]}}, "physics-atoms_Q226": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 64.53.", "hi": "Q = (1/R)√(L/C) = 64.53।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 64.53."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 64.53।"]}}, "physics-atoms_Q227": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1020.0 Hz.", "hi": "f′ = 1020.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1020.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1020.0 Hz।"]}}, "physics-atoms_Q228": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.693 m/s².", "hi": "a_w = 0.693 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.693 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.693 m/s²।"]}}, "physics-atoms_Q229": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.4%) + 2(1.9%) + 2(1.3%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.4)+2(1.9)+2(1.3).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-atoms_Q230": {"correctOption": 3, "explanation": {"en": "v_top = 52 cos15°, R = v_top²/g = 252.29 m.", "hi": "R = (u cos15°)²/g = 252.29 m।"}, "steps": {"en": ["At peak, v = 52 cos15°.", "R = v²/10 = 252.29 m."], "hi": ["शीर्ष पर v = 52 cos15°।", "R = 252.29 m।"]}}, "physics-atoms_Q231": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 257.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 257.14 N।"]}}, "physics-atoms_Q232": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2250.0 kg·m².", "hi": "I = 1.25 MR² = 2250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2250.0 kg·m²।"]}}, "physics-atoms_Q233": {"correctOption": 2, "explanation": {"en": "η = (1 − 305/1128)×100% = 72.96%.", "hi": "η = (1 − 305/1128)×100% = 72.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.96%।"]}}, "physics-atoms_Q234": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.04.", "hi": "Q = (1/R)√(L/C) = 15.04।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.04."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.04।"]}}, "physics-atoms_Q235": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 443.58 Hz.", "hi": "f′ = 443.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 443.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 443.58 Hz।"]}}, "physics-atoms_Q236": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.304 m/s².", "hi": "a_w = 0.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.304 m/s²।"]}}, "physics-atoms_Q237": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 2(2.9%) + 4(2.7%) = 27.8%.", "hi": "ΔZ/Z = 27.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+2(2.9)+4(2.7).", "Total = 27.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.8%।"]}}, "physics-atoms_Q238": {"correctOption": 2, "explanation": {"en": "v_top = 48 cos45°, R = v_top²/g = 115.2 m.", "hi": "R = (u cos45°)²/g = 115.2 m।"}, "steps": {"en": ["At peak, v = 48 cos45°.", "R = v²/10 = 115.2 m."], "hi": ["शीर्ष पर v = 48 cos45°।", "R = 115.2 m।"]}}, "physics-atoms_Q239": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 122.35 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 122.35 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 122.35 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 122.35 N।"]}}, "physics-atoms_Q240": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1512.5 kg·m².", "hi": "I = 1.25 MR² = 1512.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1512.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1512.5 kg·m²।"]}}, "physics-atoms_Q241": {"correctOption": 2, "explanation": {"en": "η = (1 − 402/1094)×100% = 63.25%.", "hi": "η = (1 − 402/1094)×100% = 63.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.25%।"]}}, "physics-atoms_Q242": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.84.", "hi": "Q = (1/R)√(L/C) = 8.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.84।"]}}, "physics-atoms_Q243": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 545.19 Hz.", "hi": "f′ = 545.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 545.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 545.19 Hz।"]}}, "physics-atoms_Q244": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(0.9%) + 4(0.6%) + 3(1.1%) = 6.6%.", "hi": "ΔZ/Z = 6.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.9)+4(0.6)+3(1.1).", "Total = 6.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.6%।"]}}, "physics-atoms_Q245": {"correctOption": 3, "explanation": {"en": "v_top = 51 cos15°, R = v_top²/g = 242.68 m.", "hi": "R = (u cos15°)²/g = 242.68 m।"}, "steps": {"en": ["At peak, v = 51 cos15°.", "R = v²/10 = 242.68 m."], "hi": ["शीर्ष पर v = 51 cos15°।", "R = 242.68 m।"]}}, "physics-atoms_Q246": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.2 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.2 N।"]}}, "physics-atoms_Q247": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 302.5 kg·m².", "hi": "I = 1.25 MR² = 302.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 302.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 302.5 kg·m²।"]}}, "physics-atoms_Q248": {"correctOption": 1, "explanation": {"en": "η = (1 − 348/1060)×100% = 67.17%.", "hi": "η = (1 − 348/1060)×100% = 67.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.17%।"]}}, "physics-atoms_Q249": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.03.", "hi": "Q = (1/R)√(L/C) = 12.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.03।"]}}, "physics-atoms_Q250": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 645.13 Hz.", "hi": "f′ = 645.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 645.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 645.13 Hz।"]}}, "physics-atoms_Q251": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-atoms_Q252": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.6%) + 5(1.4%) + 3(3.0%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.6)+5(1.4)+3(3.0).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-atoms_Q253": {"correctOption": 0, "explanation": {"en": "v_top = 13 cos60°, R = v_top²/g = 4.23 m.", "hi": "R = (u cos60°)²/g = 4.23 m।"}, "steps": {"en": ["At peak, v = 13 cos60°.", "R = v²/10 = 4.23 m."], "hi": ["शीर्ष पर v = 13 cos60°।", "R = 4.23 m।"]}}, "physics-atoms_Q254": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 82.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 82.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 82.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 82.76 N।"]}}, "physics-atoms_Q255": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-atoms_Q256": {"correctOption": 1, "explanation": {"en": "η = (1 − 336/1192)×100% = 71.81%.", "hi": "η = (1 − 336/1192)×100% = 71.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.81%।"]}}, "physics-atoms_Q257": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 39.53.", "hi": "Q = (1/R)√(L/C) = 39.53।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.53."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.53।"]}}, "physics-atoms_Q258": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 696.61 Hz.", "hi": "f′ = 696.61 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 696.61 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 696.61 Hz।"]}}, "physics-atoms_Q259": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-atoms_Q260": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 3(0.5%) + 4(1.3%) = 10.1%.", "hi": "ΔZ/Z = 10.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+3(0.5)+4(1.3).", "Total = 10.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.1%।"]}}, "physics-atoms_Q261": {"correctOption": 2, "explanation": {"en": "v_top = 62 cos53°, R = v_top²/g = 139.22 m.", "hi": "R = (u cos53°)²/g = 139.22 m।"}, "steps": {"en": ["At peak, v = 62 cos53°.", "R = v²/10 = 139.22 m."], "hi": ["शीर्ष पर v = 62 cos53°।", "R = 139.22 m।"]}}, "physics-atoms_Q262": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 80.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 80.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 80.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 80.77 N।"]}}, "physics-atoms_Q263": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-atoms_Q264": {"correctOption": 0, "explanation": {"en": "η = (1 − 243/1110)×100% = 78.11%.", "hi": "η = (1 − 243/1110)×100% = 78.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.11%।"]}}, "physics-atoms_Q265": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.74.", "hi": "Q = (1/R)√(L/C) = 11.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.74।"]}}, "physics-atoms_Q266": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 688.24 Hz.", "hi": "f′ = 688.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 688.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 688.24 Hz।"]}}, "physics-atoms_Q267": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.653 m/s².", "hi": "a_w = 0.653 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.653 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.653 m/s²।"]}}, "physics-atoms_Q268": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.4%) + 3(1.9%) + 4(2.8%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.4)+3(1.9)+4(2.8).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-atoms_Q269": {"correctOption": 3, "explanation": {"en": "v_top = 27 cos37°, R = v_top²/g = 46.5 m.", "hi": "R = (u cos37°)²/g = 46.5 m।"}, "steps": {"en": ["At peak, v = 27 cos37°.", "R = v²/10 = 46.5 m."], "hi": ["शीर्ष पर v = 27 cos37°।", "R = 46.5 m।"]}}, "physics-atoms_Q270": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 85.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 85.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 85.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 85.29 N।"]}}, "physics-atoms_Q271": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2160.0 kg·m².", "hi": "I = 1.25 MR² = 2160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2160.0 kg·m²।"]}}, "physics-atoms_Q272": {"correctOption": 1, "explanation": {"en": "η = (1 − 231/862)×100% = 73.2%.", "hi": "η = (1 − 231/862)×100% = 73.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.2%।"]}}, "physics-atoms_Q273": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 41.34.", "hi": "Q = (1/R)√(L/C) = 41.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 41.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 41.34।"]}}, "physics-atoms_Q274": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 781.79 Hz.", "hi": "f′ = 781.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 781.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 781.79 Hz।"]}}, "physics-atoms_Q275": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.642 m/s².", "hi": "a_w = 0.642 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.642 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.642 m/s²।"]}}, "physics-atoms_Q276": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.2%) + 3(1.2%) + 4(2.2%) = 18.4%.", "hi": "ΔZ/Z = 18.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.2)+3(1.2)+4(2.2).", "Total = 18.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.4%।"]}}, "physics-atoms_Q277": {"correctOption": 0, "explanation": {"en": "v_top = 34 cos45°, R = v_top²/g = 57.8 m.", "hi": "R = (u cos45°)²/g = 57.8 m।"}, "steps": {"en": ["At peak, v = 34 cos45°.", "R = v²/10 = 57.8 m."], "hi": ["शीर्ष पर v = 34 cos45°।", "R = 57.8 m।"]}}, "physics-atoms_Q278": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 225.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 225.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 225.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 225.0 N।"]}}, "physics-atoms_Q279": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-atoms_Q280": {"correctOption": 2, "explanation": {"en": "η = (1 − 405/592)×100% = 31.59%.", "hi": "η = (1 − 405/592)×100% = 31.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 31.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 31.59%।"]}}, "physics-atoms_Q281": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 11.7.", "hi": "Q = (1/R)√(L/C) = 11.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.7।"]}}, "physics-atoms_Q282": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1057.64 Hz.", "hi": "f′ = 1057.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1057.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1057.64 Hz।"]}}, "physics-atoms_Q283": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.404 m/s².", "hi": "a_w = 1.404 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.404 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.404 m/s²।"]}}, "physics-atoms_Q284": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 4(0.9%) + 4(2.9%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+4(0.9)+4(2.9).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-atoms_Q285": {"correctOption": 0, "explanation": {"en": "v_top = 42 cos60°, R = v_top²/g = 44.1 m.", "hi": "R = (u cos60°)²/g = 44.1 m।"}, "steps": {"en": ["At peak, v = 42 cos60°.", "R = v²/10 = 44.1 m."], "hi": ["शीर्ष पर v = 42 cos60°।", "R = 44.1 m।"]}}, "physics-atoms_Q286": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.81 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.81 N।"]}}, "physics-atoms_Q287": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 607.5 kg·m².", "hi": "I = 1.25 MR² = 607.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 607.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 607.5 kg·m²।"]}}, "physics-atoms_Q288": {"correctOption": 2, "explanation": {"en": "η = (1 − 230/1088)×100% = 78.86%.", "hi": "η = (1 − 230/1088)×100% = 78.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.86%।"]}}, "physics-atoms_Q289": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 39.51.", "hi": "Q = (1/R)√(L/C) = 39.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.51।"]}}, "physics-atoms_Q290": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1075.61 Hz.", "hi": "f′ = 1075.61 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1075.61 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1075.61 Hz।"]}}, "physics-atoms_Q291": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-atoms_Q292": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 5(1.4%) + 2(2.3%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+5(1.4)+2(2.3).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-atoms_Q293": {"correctOption": 0, "explanation": {"en": "v_top = 45 cos37°, R = v_top²/g = 129.16 m.", "hi": "R = (u cos37°)²/g = 129.16 m।"}, "steps": {"en": ["At peak, v = 45 cos37°.", "R = v²/10 = 129.16 m."], "hi": ["शीर्ष पर v = 45 cos37°।", "R = 129.16 m।"]}}, "physics-atoms_Q294": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.64 N।"]}}, "physics-atoms_Q295": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 85.0 kg·m².", "hi": "I = 1.25 MR² = 85.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 85.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 85.0 kg·m²।"]}}, "physics-atoms_Q296": {"correctOption": 2, "explanation": {"en": "η = (1 − 323/928)×100% = 65.19%.", "hi": "η = (1 − 323/928)×100% = 65.19%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.19%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.19%।"]}}, "physics-atoms_Q297": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 16.13.", "hi": "Q = (1/R)√(L/C) = 16.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.13।"]}}, "physics-atoms_Q298": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 421.87 Hz.", "hi": "f′ = 421.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 421.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 421.87 Hz।"]}}, "physics-atoms_Q299": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-atoms_Q300": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.6%) + 2(0.9%) + 2(2.1%) = 13.8%.", "hi": "ΔZ/Z = 13.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.6)+2(0.9)+2(2.1).", "Total = 13.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.8%।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-atoms"] = {
+  "questions": [
+    {
+      "id": "physics-atoms_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Calculate the total energy of the electron in the n = 1 state of a He⁺ ion (using E₁(H) = −13.6 eV).",
+        "hi": "He⁺ आयन की n = 1 अवस्था में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV का उपयोग करें)।"
+      },
+      "options": [
+        {
+          "en": "-13.6 eV",
+          "hi": "-13.6 eV"
+        },
+        {
+          "en": "-54.4 eV",
+          "hi": "-54.4 eV"
+        },
+        {
+          "en": "-27.2 eV",
+          "hi": "-27.2 eV"
+        },
+        {
+          "en": "54.4 eV",
+          "hi": "54.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A sample of hydrogen atoms is excited to the n = 4 energy level. What is the maximum number of distinct spectral emission lines observed as the atoms de-excite to the ground state?",
+        "hi": "हाइड्रोजन परमाणुओं के एक नमूने को n = 4 ऊर्जा स्तर तक उत्तेजित किया जाता है। मूल अवस्था में लौटते समय अधिकतम कितनी भिन्न उत्सर्जन स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q003",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber neon absorbs a 18 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष neon में मूल अवस्था का H आयन 18 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "18 eV",
+          "hi": "18 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q004",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell neon, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल neon में H आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q005",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment argon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग argon में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q006",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system neon, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय neon में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q007",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment neon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग neon में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q008",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom neon, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु neon में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q009",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample neon, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना neon में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q010",
+      "difficulty": "Easy",
+      "topic": "Atomic Physics",
+      "subtopic": "Bohr Model & Rutherford Scattering",
+      "question": {
+        "en": "In Bohr's model of the hydrogen atom, how does the angular momentum of the electron in the n-th stationary orbit depend on n?",
+        "hi": "बोर के हाइड्रोजन परमाणु मॉडल में n-वीं स्थायी कक्षा में इलेक्ट्रॉन का कोणीय संवेग n पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "L ∝ n²",
+          "hi": "L ∝ n²"
+        },
+        {
+          "en": "L ∝ 1/n",
+          "hi": "L ∝ 1/n"
+        },
+        {
+          "en": "L is independent of n",
+          "hi": "L, n से स्वतंत्र होता है"
+        },
+        {
+          "en": "L = n h / (2π), directly proportional to n",
+          "hi": "L = n h / (2π), n के अनुक्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q011",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample xenon, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना xenon में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q012",
+      "difficulty": "Easy",
+      "topic": "Atomic Physics",
+      "subtopic": "Bohr Model & Rutherford Scattering",
+      "question": {
+        "en": "Which spectral series of the hydrogen atom lies completely in the ultraviolet (UV) region?",
+        "hi": "हाइड्रोजन परमाणु की कौन-सी स्पेक्ट्रमी श्रेणी पूर्णतः पराबैंगनी (UV) क्षेत्र में स्थित होती है?"
+      },
+      "options": [
+        {
+          "en": "Balmer series",
+          "hi": "बामर श्रेणी"
+        },
+        {
+          "en": "Paschen series",
+          "hi": "पाश्चन श्रेणी"
+        },
+        {
+          "en": "Brackett series",
+          "hi": "ब्रैकेट श्रेणी"
+        },
+        {
+          "en": "Lyman series",
+          "hi": "लाइमन श्रेणी"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q013",
+      "difficulty": "Easy",
+      "topic": "Atomic Physics",
+      "subtopic": "Bohr Model & Rutherford Scattering",
+      "question": {
+        "en": "In Rutherford's alpha-particle scattering experiment, most alpha particles pass straight through the gold foil undeflected because:",
+        "hi": "रदरफोर्ड के अल्फा-कण प्रकीर्णन प्रयोग में अधिकांश अल्फा कण सोने की पन्नी से बिना विचलित हुए सीधे निकल जाते हैं, क्योंकि:"
+      },
+      "options": [
+        {
+          "en": "Most of the space inside an atom is empty",
+          "hi": "परमाणु के भीतर का अधिकांश स्थान रिक्त होता है"
+        },
+        {
+          "en": "Alpha particles are electrically neutral",
+          "hi": "अल्फा कण विद्युत उदासीन होते हैं"
+        },
+        {
+          "en": "Electrons repel alpha particles forward",
+          "hi": "इलेक्ट्रॉन अल्फा कणों को आगे धकेलते हैं"
+        },
+        {
+          "en": "Gold nuclei are negatively charged",
+          "hi": "सोने के नाभिक ऋणावेशित होते हैं"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q014",
+      "difficulty": "Easy",
+      "topic": "Atomic Physics",
+      "subtopic": "Bohr Model & Rutherford Scattering",
+      "question": {
+        "en": "According to Bohr's model, what is the ratio of kinetic energy K to total energy E of an electron in a stationary orbit?",
+        "hi": "बोर मॉडल के अनुसार किसी स्थायी कक्षा में इलेक्ट्रॉन की गतिज ऊर्जा K तथा कुल ऊर्जा E का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−2",
+          "hi": "−2"
+        },
+        {
+          "en": "−1/2",
+          "hi": "−1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q015",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample alpha, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना alpha में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q016",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell alpha, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल alpha में H आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q017",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system alpha, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय alpha में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q018",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom alpha, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु alpha में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q019",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber alpha absorbs a 18 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष alpha में मूल अवस्था का H आयन 18 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "18 eV",
+          "hi": "18 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment alpha, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग alpha में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q021",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample beta, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना beta में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q022",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell beta, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल beta में He⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q023",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system beta, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय beta में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q024",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom beta, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु beta में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q025",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber beta absorbs a 60.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष beta में मूल अवस्था का He⁺ आयन 60.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "60.8 eV",
+          "hi": "60.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q026",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment beta, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग beta में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q027",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample gamma, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना gamma में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q028",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell gamma, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल gamma में Li²⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q029",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system gamma, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय gamma में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q030",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom gamma, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु gamma में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q031",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber gamma absorbs a 130.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष gamma में मूल अवस्था का Li²⁺ आयन 130.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "130.8 eV",
+          "hi": "130.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment gamma, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग gamma में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q033",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample delta, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना delta में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q034",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell delta, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल delta में H आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "0.85 eV",
+          "hi": "0.85 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        },
+        {
+          "en": "-0.85 eV",
+          "hi": "-0.85 eV"
+        },
+        {
+          "en": "-0.42 eV",
+          "hi": "-0.42 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q035",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system delta, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय delta में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q036",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom delta, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु delta में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q037",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber delta absorbs a 24 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष delta में मूल अवस्था का H आयन 24 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "24 eV",
+          "hi": "24 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q038",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment delta, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग delta में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q039",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample epsilon, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना epsilon में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q040",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell epsilon, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल epsilon में He⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "54.40 eV",
+          "hi": "54.40 eV"
+        },
+        {
+          "en": "-108.80 eV",
+          "hi": "-108.80 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-54.40 eV",
+          "hi": "-54.40 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q041",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system epsilon, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय epsilon में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q042",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom epsilon, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु epsilon में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q043",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber epsilon absorbs a 66.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष epsilon में मूल अवस्था का He⁺ आयन 66.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "66.8 eV",
+          "hi": "66.8 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment epsilon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग epsilon में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q045",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample zeta, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना zeta में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q046",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell zeta, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल zeta में Li²⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "30.60 eV",
+          "hi": "30.60 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-30.60 eV",
+          "hi": "-30.60 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q047",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system zeta, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय zeta में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q048",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom zeta, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु zeta में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q049",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber zeta absorbs a 126.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष zeta में मूल अवस्था का Li²⁺ आयन 126.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "126.8 eV",
+          "hi": "126.8 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q050",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment zeta, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग zeta में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q051",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample eta, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना eta में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q052",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell eta, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल eta में H आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "1.51 eV",
+          "hi": "1.51 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        },
+        {
+          "en": "-1.51 eV",
+          "hi": "-1.51 eV"
+        },
+        {
+          "en": "-0.76 eV",
+          "hi": "-0.76 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q053",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system eta, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय eta में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q054",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom eta, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु eta में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q055",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber eta absorbs a 20 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष eta में मूल अवस्था का H आयन 20 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "20 eV",
+          "hi": "20 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment eta, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग eta में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q057",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample theta, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना theta में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q058",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell theta, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल theta में He⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q059",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system theta, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय theta में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q060",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom theta, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु theta में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q061",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber theta absorbs a 62.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष theta में मूल अवस्था का He⁺ आयन 62.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "62.8 eV",
+          "hi": "62.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q062",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment theta, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग theta में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q063",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample iota, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना iota में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q064",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell iota, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल iota में Li²⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "122.40 eV",
+          "hi": "122.40 eV"
+        },
+        {
+          "en": "-244.80 eV",
+          "hi": "-244.80 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-122.40 eV",
+          "hi": "-122.40 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q065",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system iota, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय iota में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q066",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom iota, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु iota में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q067",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber iota absorbs a 132.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष iota में मूल अवस्था का Li²⁺ आयन 132.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "132.8 eV",
+          "hi": "132.8 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment iota, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग iota में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q069",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample kappa, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना kappa में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q070",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell kappa, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल kappa में H आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q071",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system kappa, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय kappa में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q072",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom kappa, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु kappa में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q073",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber kappa absorbs a 26 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष kappa में मूल अवस्था का H आयन 26 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "26 eV",
+          "hi": "26 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q074",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment kappa, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग kappa में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q075",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample lambda, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना lambda में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For a hydrogen atom, find the ratio of the shortest wavelength (series limit) in Lyman to Balmer series.",
+        "hi": "हाइड्रोजन परमाणु के लिए लाइमन और बामर श्रेणी की न्यूनतम तरंगदैर्घ्यों का अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "27/5",
+          "hi": "27/5"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An α-particle of kinetic energy 7.2 MeV heads directly toward a stationary nucleus of atomic number Z = 50 (take e²/(4πε₀) = 1.44 MeV·fm). Find the distance of closest approach in fm.",
+        "hi": "7.2 MeV गतिज ऊर्जा वाला एक α-कण परमाणु क्रमांक Z = 50 के स्थिर नाभिक की ओर सीधे बढ़ता है (e²/(4πε₀) = 1.44 MeV·fm लें)। निकटतम पहुँच की दूरी (fm में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 fm",
+          "hi": "20 fm"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q078",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For a hydrogen atom, find the ratio of the longest wavelength (first line) in Lyman to Balmer series.",
+        "hi": "हाइड्रोजन परमाणु के लिए लाइमन और बामर श्रेणी की अधिकतम तरंगदैर्घ्यों का अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/5",
+          "hi": "27/5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "5/27",
+          "hi": "5/27"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q079",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell xenon, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल xenon में He⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "6.04 eV",
+          "hi": "6.04 eV"
+        },
+        {
+          "en": "-12.09 eV",
+          "hi": "-12.09 eV"
+        },
+        {
+          "en": "-6.04 eV",
+          "hi": "-6.04 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q080",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell lambda, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल lambda में He⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-6.04 eV",
+          "hi": "-6.04 eV"
+        },
+        {
+          "en": "6.04 eV",
+          "hi": "6.04 eV"
+        },
+        {
+          "en": "-12.09 eV",
+          "hi": "-12.09 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q081",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system xenon, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय xenon में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q082",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system lambda, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय lambda में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q083",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom lambda, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु lambda में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q084",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber lambda absorbs a 58.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष lambda में मूल अवस्था का He⁺ आयन 58.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "58.8 eV",
+          "hi": "58.8 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q085",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment lambda, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग lambda में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q086",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample mu, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना mu में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q087",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell mu, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल mu में Li²⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "7.65 eV",
+          "hi": "7.65 eV"
+        },
+        {
+          "en": "-7.65 eV",
+          "hi": "-7.65 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-3.83 eV",
+          "hi": "-3.83 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q088",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system mu, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय mu में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q089",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom mu, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु mu में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q090",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber mu absorbs a 128.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष mu में मूल अवस्था का Li²⁺ आयन 128.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "128.8 eV",
+          "hi": "128.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q091",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment mu, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग mu में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q092",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample nu, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना nu में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q093",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell nu, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल nu में H आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q094",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system nu, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय nu में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q095",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom nu, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु nu में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q096",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber nu absorbs a 22 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष nu में मूल अवस्था का H आयन 22 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "22 eV",
+          "hi": "22 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q097",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment nu, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग nu में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q098",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample xi, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना xi में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q099",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell xi, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल xi में He⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q100",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system xi, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय xi में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q101",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom xi, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु xi में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q102",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber xi absorbs a 64.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष xi में मूल अवस्था का He⁺ आयन 64.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "64.8 eV",
+          "hi": "64.8 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q103",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment xi, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग xi में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q104",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample omicron, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना omicron में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q105",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell omicron, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल omicron में Li²⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q106",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system omicron, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय omicron में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q107",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom omicron, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु omicron में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q108",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber omicron absorbs a 134.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष omicron में मूल अवस्था का Li²⁺ आयन 134.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "134.8 eV",
+          "hi": "134.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q109",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment omicron, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग omicron में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q110",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample rho, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना rho में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q111",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell rho, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल rho में H आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "0.85 eV",
+          "hi": "0.85 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        },
+        {
+          "en": "-0.42 eV",
+          "hi": "-0.42 eV"
+        },
+        {
+          "en": "-0.85 eV",
+          "hi": "-0.85 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q112",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system rho, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय rho में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q113",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom rho, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु rho में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q114",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber rho absorbs a 18 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष rho में मूल अवस्था का H आयन 18 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "18 eV",
+          "hi": "18 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q115",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment rho, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग rho में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q116",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample sigma, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना sigma में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q117",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell sigma, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल sigma में He⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "54.40 eV",
+          "hi": "54.40 eV"
+        },
+        {
+          "en": "-54.40 eV",
+          "hi": "-54.40 eV"
+        },
+        {
+          "en": "-108.80 eV",
+          "hi": "-108.80 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q118",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system sigma, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय sigma में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q119",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom sigma, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु sigma में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q120",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber sigma absorbs a 60.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष sigma में मूल अवस्था का He⁺ आयन 60.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "60.8 eV",
+          "hi": "60.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q121",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment sigma, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग sigma में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q122",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample tau, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना tau में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q123",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell tau, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल tau में Li²⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-30.60 eV",
+          "hi": "-30.60 eV"
+        },
+        {
+          "en": "30.60 eV",
+          "hi": "30.60 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q124",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system tau, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय tau में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q125",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom tau, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु tau में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q126",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber tau absorbs a 130.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष tau में मूल अवस्था का Li²⁺ आयन 130.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "130.8 eV",
+          "hi": "130.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q127",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment tau, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग tau में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q128",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample upsilon, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना upsilon में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q129",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell upsilon, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल upsilon में H आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-1.51 eV",
+          "hi": "-1.51 eV"
+        },
+        {
+          "en": "1.51 eV",
+          "hi": "1.51 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        },
+        {
+          "en": "-0.76 eV",
+          "hi": "-0.76 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q130",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system upsilon, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय upsilon में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q131",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom upsilon, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु upsilon में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q132",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber upsilon absorbs a 24 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष upsilon में मूल अवस्था का H आयन 24 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "24 eV",
+          "hi": "24 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q133",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment upsilon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग upsilon में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q134",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample phi, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना phi में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q135",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell phi, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल phi में He⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q136",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system phi, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय phi में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q137",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom phi, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु phi में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q138",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber phi absorbs a 66.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष phi में मूल अवस्था का He⁺ आयन 66.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "66.8 eV",
+          "hi": "66.8 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment phi, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग phi में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q140",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample chi, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना chi में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q141",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell chi, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल chi में Li²⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "122.40 eV",
+          "hi": "122.40 eV"
+        },
+        {
+          "en": "-244.80 eV",
+          "hi": "-244.80 eV"
+        },
+        {
+          "en": "-122.40 eV",
+          "hi": "-122.40 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q142",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system chi, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय chi में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q143",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom chi, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु chi में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q144",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber chi absorbs a 126.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष chi में मूल अवस्था का Li²⁺ आयन 126.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "126.8 eV",
+          "hi": "126.8 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q145",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment chi, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग chi में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q146",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample psi, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना psi में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q147",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell psi, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल psi में H आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q148",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system psi, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय psi में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q149",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom psi, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु psi में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q150",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber psi absorbs a 20 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष psi में मूल अवस्था का H आयन 20 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "20 eV",
+          "hi": "20 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Positronium is a bound state of an electron and a positron (equal mass m_e, opposite charges ±e). Find its ground-state binding energy (in eV) relative to −13.6 eV for hydrogen.",
+        "hi": "पॉजिट्रोनियम एक इलेक्ट्रॉन और पॉजिट्रॉन (समान द्रव्यमान m_e) का बद्ध निकाय है। हाइड्रोजन (−13.6 eV) के सापेक्ष इसकी मूल अवस्था ऊर्जा (eV में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3.4 eV",
+          "hi": "-3.4 eV"
+        },
+        {
+          "en": "-13.6 eV",
+          "hi": "-13.6 eV"
+        },
+        {
+          "en": "-27.2 eV",
+          "hi": "-27.2 eV"
+        },
+        {
+          "en": "-6.8 eV",
+          "hi": "-6.8 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "An X-ray tube operates at an accelerating potential of 20 kV (hc = 12.4 keV·Å). Find the shortest wavelength λ_min of the continuous X-rays emitted.",
+        "hi": "एक X-किरण नलिका 20 kV के त्वरक विभव पर कार्य करती है (hc = 12.4 keV·Å)। उत्सर्जित सतत X-किरणों की न्यूनतम तरंगदैर्घ्य λ_min ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.24",
+          "hi": "1.24"
+        },
+        {
+          "en": "0.31",
+          "hi": "0.31"
+        },
+        {
+          "en": "6.2",
+          "hi": "6.2"
+        },
+        {
+          "en": "0.62 Å",
+          "hi": "0.62 Å"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In positronium (bound e⁻ and e⁺), find the separation between the two particles in the ground state in terms of the Bohr radius a₀.",
+        "hi": "पॉजिट्रोनियम (e⁻ और e⁺ का बद्ध निकाय) की मूल अवस्था में दोनों कणों के बीच की दूरी बोर त्रिज्या a₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 a₀",
+          "hi": "4 a₀"
+        },
+        {
+          "en": "a₀",
+          "hi": "a₀"
+        },
+        {
+          "en": "2 a₀",
+          "hi": "2 a₀"
+        },
+        {
+          "en": "a₀/2",
+          "hi": "a₀/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q154",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom xenon, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु xenon में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q155",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment psi, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग psi में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q156",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber xenon absorbs a 60.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष xenon में मूल अवस्था का He⁺ आयन 60.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "60.8 eV",
+          "hi": "60.8 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q157",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample omega, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना omega में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q158",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment xenon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग xenon में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q159",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell omega, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल omega में He⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "6.04 eV",
+          "hi": "6.04 eV"
+        },
+        {
+          "en": "-12.09 eV",
+          "hi": "-12.09 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        },
+        {
+          "en": "-6.04 eV",
+          "hi": "-6.04 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q160",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system omega, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय omega में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q161",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom omega, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु omega में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q162",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber omega absorbs a 62.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष omega में मूल अवस्था का He⁺ आयन 62.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "62.8 eV",
+          "hi": "62.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q163",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment omega, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग omega में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q164",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample auric, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना auric में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q165",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell auric, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल auric में Li²⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "7.65 eV",
+          "hi": "7.65 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-3.83 eV",
+          "hi": "-3.83 eV"
+        },
+        {
+          "en": "-7.65 eV",
+          "hi": "-7.65 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q166",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system auric, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय auric में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q167",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom auric, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु auric में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q168",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber auric absorbs a 132.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष auric में मूल अवस्था का Li²⁺ आयन 132.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "132.8 eV",
+          "hi": "132.8 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q169",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment auric, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग auric में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q170",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample ferric, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना ferric में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q171",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell ferric, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल ferric में H आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q172",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system ferric, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय ferric में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q173",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom ferric, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु ferric में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q174",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber ferric absorbs a 26 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष ferric में मूल अवस्था का H आयन 26 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "26 eV",
+          "hi": "26 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q175",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment ferric, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग ferric में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q176",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample cupric, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना cupric में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q177",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell cupric, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल cupric में He⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q178",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system cupric, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय cupric में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q179",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom cupric, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु cupric में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q180",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber cupric absorbs a 58.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष cupric में मूल अवस्था का He⁺ आयन 58.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "58.8 eV",
+          "hi": "58.8 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q181",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment cupric, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग cupric में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q182",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample zinc, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना zinc में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q183",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell zinc, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल zinc में Li²⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q184",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system zinc, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय zinc में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q185",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom zinc, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु zinc में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q186",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber zinc absorbs a 128.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष zinc में मूल अवस्था का Li²⁺ आयन 128.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "128.8 eV",
+          "hi": "128.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q187",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment zinc, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग zinc में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q188",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample quartz, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना quartz में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q189",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell quartz, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल quartz में H आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "0.85 eV",
+          "hi": "0.85 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        },
+        {
+          "en": "-0.42 eV",
+          "hi": "-0.42 eV"
+        },
+        {
+          "en": "-0.85 eV",
+          "hi": "-0.85 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q190",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system quartz, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय quartz में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q191",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom quartz, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु quartz में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q192",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber quartz absorbs a 22 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष quartz में मूल अवस्था का H आयन 22 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "22 eV",
+          "hi": "22 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q193",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment quartz, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग quartz में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q194",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample silicon, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना silicon में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q195",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell silicon, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल silicon में He⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "54.40 eV",
+          "hi": "54.40 eV"
+        },
+        {
+          "en": "-108.80 eV",
+          "hi": "-108.80 eV"
+        },
+        {
+          "en": "-54.40 eV",
+          "hi": "-54.40 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q196",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system silicon, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय silicon में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q197",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom silicon, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु silicon में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q198",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber silicon absorbs a 64.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष silicon में मूल अवस्था का He⁺ आयन 64.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "64.8 eV",
+          "hi": "64.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q199",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment silicon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग silicon में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q200",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample germanium, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना germanium में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q201",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell germanium, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल germanium में Li²⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "30.60 eV",
+          "hi": "30.60 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-30.60 eV",
+          "hi": "-30.60 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q202",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system germanium, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय germanium में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q203",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom germanium, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु germanium में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q204",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber germanium absorbs a 134.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष germanium में मूल अवस्था का Li²⁺ आयन 134.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "134.8 eV",
+          "hi": "134.8 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment germanium, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग germanium में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q206",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample cobalt, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना cobalt में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q207",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell cobalt, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल cobalt में H आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "1.51 eV",
+          "hi": "1.51 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        },
+        {
+          "en": "-1.51 eV",
+          "hi": "-1.51 eV"
+        },
+        {
+          "en": "-0.76 eV",
+          "hi": "-0.76 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q208",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system cobalt, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय cobalt में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q209",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom cobalt, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु cobalt में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q210",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber cobalt absorbs a 18 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष cobalt में मूल अवस्था का H आयन 18 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "18 eV",
+          "hi": "18 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment cobalt, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग cobalt में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q212",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample nickel, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना nickel में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q213",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell nickel, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल nickel में He⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q214",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system nickel, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय nickel में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q215",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom nickel, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु nickel में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q216",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber nickel absorbs a 60.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष nickel में मूल अवस्था का He⁺ आयन 60.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "60.8 eV",
+          "hi": "60.8 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q217",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment nickel, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग nickel में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q218",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample titanium, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना titanium में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q219",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell titanium, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल titanium में Li²⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "122.40 eV",
+          "hi": "122.40 eV"
+        },
+        {
+          "en": "-122.40 eV",
+          "hi": "-122.40 eV"
+        },
+        {
+          "en": "-244.80 eV",
+          "hi": "-244.80 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q220",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system titanium, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय titanium में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q221",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom titanium, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु titanium में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q222",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber titanium absorbs a 130.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष titanium में मूल अवस्था का Li²⁺ आयन 130.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "130.8 eV",
+          "hi": "130.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q223",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment titanium, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग titanium में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q224",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample tungsten, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना tungsten में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q225",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell tungsten, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल tungsten में H आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A free atom of rest mass energy Mc² = 1 GeV (10⁹ eV) initially at rest makes a downward transition of ΔE = 10 eV, emitting a photon. Calculate the recoil kinetic energy of the atom in neV (10⁻⁹ eV).",
+        "hi": "ओलंपियाड स्तर: Mc² = 1 GeV (10⁹ eV) विराम द्रव्यमान ऊर्जा वाला एक मुक्त परमाणु विराम से ΔE = 10 eV का संक्रमण कर फोटॉन उत्सर्जित करता है। परमाणु की प्रतिक्षेप गतिज ऊर्जा (neV = 10⁻⁹ eV में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 neV",
+          "hi": "50 neV"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: In the Bohr model of the hydrogen atom, find the ratio B_n / B₁ of the magnetic field produced at the nucleus by the orbiting electron in the n = 2 state to that in the ground state (n = 1).",
+        "hi": "ओलंपियाड स्तर: हाइड्रोजन परमाणु के बोर मॉडल में, n = 2 अवस्था में इलेक्ट्रॉन की कक्षीय गति के कारण नाभिक पर उत्पन्न चुंबकीय क्षेत्र B_n और मूल अवस्था (n = 1) में चुंबकीय क्षेत्र B₁ का अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/32",
+          "hi": "1/32"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q228",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample krypton, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना krypton में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q229",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system krypton, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय krypton में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q230",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell krypton, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल krypton में Li²⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-7.65 eV",
+          "hi": "-7.65 eV"
+        },
+        {
+          "en": "7.65 eV",
+          "hi": "7.65 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-3.83 eV",
+          "hi": "-3.83 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q231",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom krypton, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु krypton में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q232",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system tungsten, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय tungsten में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q233",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom tungsten, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु tungsten में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q234",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber tungsten absorbs a 24 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष tungsten में मूल अवस्था का H आयन 24 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "24 eV",
+          "hi": "24 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment tungsten, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग tungsten में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q236",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample platinum, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना platinum में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q237",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell platinum, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल platinum में He⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "6.04 eV",
+          "hi": "6.04 eV"
+        },
+        {
+          "en": "-12.09 eV",
+          "hi": "-12.09 eV"
+        },
+        {
+          "en": "-6.04 eV",
+          "hi": "-6.04 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q238",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system platinum, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय platinum में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q239",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom platinum, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु platinum में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q240",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber platinum absorbs a 66.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष platinum में मूल अवस्था का He⁺ आयन 66.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "66.8 eV",
+          "hi": "66.8 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q241",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment platinum, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग platinum में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q242",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample silver, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना silver में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q243",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell silver, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल silver में Li²⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "7.65 eV",
+          "hi": "7.65 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        },
+        {
+          "en": "-7.65 eV",
+          "hi": "-7.65 eV"
+        },
+        {
+          "en": "-3.83 eV",
+          "hi": "-3.83 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q244",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system silver, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय silver में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q245",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom silver, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु silver में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q246",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber silver absorbs a 126.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष silver में मूल अवस्था का Li²⁺ आयन 126.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "126.8 eV",
+          "hi": "126.8 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q247",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment silver, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग silver में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q248",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample bronze, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना bronze में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q249",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell bronze, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल bronze में H आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q250",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system bronze, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय bronze में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q251",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom bronze, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु bronze में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q252",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber bronze absorbs a 20 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष bronze में मूल अवस्था का H आयन 20 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "20 eV",
+          "hi": "20 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment bronze, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग bronze में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q254",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample brass, hydrogen atoms are excited to the n = 8 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना brass में हाइड्रोजन परमाणु n = 8 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q255",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell brass, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल brass में He⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q256",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system brass, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय brass में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q257",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom brass, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु brass में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q258",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber brass absorbs a 62.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष brass में मूल अवस्था का He⁺ आयन 62.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "62.8 eV",
+          "hi": "62.8 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment brass, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग brass में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q260",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample invar, hydrogen atoms are excited to the n = 9 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना invar में हाइड्रोजन परमाणु n = 9 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q261",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell invar, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल invar में Li²⁺ आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "13.60 eV",
+          "hi": "13.60 eV"
+        },
+        {
+          "en": "-13.60 eV",
+          "hi": "-13.60 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q262",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system invar, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय invar में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q263",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom invar, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु invar में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q264",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber invar absorbs a 132.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष invar में मूल अवस्था का Li²⁺ आयन 132.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "132.8 eV",
+          "hi": "132.8 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment invar, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग invar में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q266",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample steel, hydrogen atoms are excited to the n = 10 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना steel में हाइड्रोजन परमाणु n = 10 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q267",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell steel, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल steel में H आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "0.85 eV",
+          "hi": "0.85 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        },
+        {
+          "en": "-0.42 eV",
+          "hi": "-0.42 eV"
+        },
+        {
+          "en": "-0.85 eV",
+          "hi": "-0.85 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q268",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system steel, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय steel में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q269",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom steel, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु steel में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q270",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber steel absorbs a 26 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष steel में मूल अवस्था का H आयन 26 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "26 eV",
+          "hi": "26 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q271",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment steel, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग steel में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q272",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample carbon, hydrogen atoms are excited to the n = 3 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना carbon में हाइड्रोजन परमाणु n = 3 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q273",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell carbon, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल carbon में He⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "54.40 eV",
+          "hi": "54.40 eV"
+        },
+        {
+          "en": "-54.40 eV",
+          "hi": "-54.40 eV"
+        },
+        {
+          "en": "-108.80 eV",
+          "hi": "-108.80 eV"
+        },
+        {
+          "en": "-27.20 eV",
+          "hi": "-27.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q274",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system carbon, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय carbon में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q275",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom carbon, an electron orbits in the n = 2 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु carbon में इलेक्ट्रॉन n = 2 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q276",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber carbon absorbs a 58.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष carbon में मूल अवस्था का He⁺ आयन 58.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        },
+        {
+          "en": "4.4 eV",
+          "hi": "4.4 eV"
+        },
+        {
+          "en": "58.8 eV",
+          "hi": "58.8 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment carbon, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 2?",
+        "hi": "[Pro Max] प्रयोग carbon में H आयन के लिए n = 1 तथा n = 2 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q278",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample graphite, hydrogen atoms are excited to the n = 4 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना graphite में हाइड्रोजन परमाणु n = 4 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q279",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell graphite, calculate the total energy of the electron in the n = 2 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल graphite में Li²⁺ आयन की n = 2 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-30.60 eV",
+          "hi": "-30.60 eV"
+        },
+        {
+          "en": "30.60 eV",
+          "hi": "30.60 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-15.30 eV",
+          "hi": "-15.30 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q280",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system graphite, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय graphite में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q281",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom graphite, an electron orbits in the n = 3 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु graphite में इलेक्ट्रॉन n = 3 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q282",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber graphite absorbs a 128.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष graphite में मूल अवस्था का Li²⁺ आयन 128.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "128.8 eV",
+          "hi": "128.8 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "6.4 eV",
+          "hi": "6.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q283",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment graphite, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 3?",
+        "hi": "[Pro Max] प्रयोग graphite में He⁺ आयन के लिए n = 1 तथा n = 3 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q284",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample diamond, hydrogen atoms are excited to the n = 5 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना diamond में हाइड्रोजन परमाणु n = 5 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q285",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion H in spectroscopic cell diamond, calculate the total energy of the electron in the n = 3 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल diamond में H आयन की n = 3 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "-1.51 eV",
+          "hi": "-1.51 eV"
+        },
+        {
+          "en": "1.51 eV",
+          "hi": "1.51 eV"
+        },
+        {
+          "en": "-3.02 eV",
+          "hi": "-3.02 eV"
+        },
+        {
+          "en": "-0.76 eV",
+          "hi": "-0.76 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q286",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system diamond, find the ratio of the n = 2 Bohr radius of H to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय diamond में H की n = 2 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q287",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom diamond, an electron orbits in the n = 4 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु diamond में इलेक्ट्रॉन n = 4 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q288",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state H ion in chamber diamond absorbs a 22 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष diamond में मूल अवस्था का H आयन 22 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        },
+        {
+          "en": "22 eV",
+          "hi": "22 eV"
+        },
+        {
+          "en": "8.4 eV",
+          "hi": "8.4 eV"
+        },
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion H in experiment diamond, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 4?",
+        "hi": "[Pro Max] प्रयोग diamond में H आयन के लिए n = 1 तथा n = 4 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q290",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample boron, hydrogen atoms are excited to the n = 6 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना boron में हाइड्रोजन परमाणु n = 6 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q291",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion He⁺ in spectroscopic cell boron, calculate the total energy of the electron in the n = 4 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल boron में He⁺ आयन की n = 4 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "3.40 eV",
+          "hi": "3.40 eV"
+        },
+        {
+          "en": "-6.80 eV",
+          "hi": "-6.80 eV"
+        },
+        {
+          "en": "-1.70 eV",
+          "hi": "-1.70 eV"
+        },
+        {
+          "en": "-3.40 eV",
+          "hi": "-3.40 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q292",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system boron, find the ratio of the n = 3 Bohr radius of He⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय boron में He⁺ की n = 3 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q293",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom boron, an electron orbits in the n = 5 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु boron में इलेक्ट्रॉन n = 5 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q294",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state He⁺ ion in chamber boron absorbs a 64.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष boron में मूल अवस्था का He⁺ आयन 64.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "64.8 eV",
+          "hi": "64.8 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "10.4 eV",
+          "hi": "10.4 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Bohr Model",
+      "subtopic": "Orbital Frequency Scaling",
+      "question": {
+        "en": "[Pro Max] For hydrogen-like ion He⁺ in experiment boron, what is the ratio of the electron's orbital revolution frequency in n = 1 to that in n = 5?",
+        "hi": "[Pro Max] प्रयोग boron में He⁺ आयन के लिए n = 1 तथा n = 5 कक्षाओं में इलेक्ट्रॉन की परिक्रमण आवृत्तियों का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q296",
+      "difficulty": "Easy",
+      "topic": "Atomic Spectra",
+      "subtopic": "Emission Line Counting",
+      "question": {
+        "en": "In sample argon, hydrogen atoms are excited to the n = 7 energy level. How many distinct spectral lines are possible during de-excitation to the ground state?",
+        "hi": "नमूना argon में हाइड्रोजन परमाणु n = 7 ऊर्जा स्तर तक उत्तेजित हैं। मूल अवस्था तक संक्रमण में अधिकतम कितनी भिन्न स्पेक्ट्रमी रेखाएँ प्राप्त हो सकती हैं?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q297",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Hydrogen-Like Ion Energy",
+      "question": {
+        "en": "For ion Li²⁺ in spectroscopic cell argon, calculate the total energy of the electron in the n = 1 Bohr orbit (E₁(H) = −13.6 eV).",
+        "hi": "स्पेक्ट्रोस्कोपी सेल argon में Li²⁺ आयन की n = 1 बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ज्ञात कीजिए (E₁(H) = −13.6 eV)।"
+      },
+      "options": [
+        {
+          "en": "122.40 eV",
+          "hi": "122.40 eV"
+        },
+        {
+          "en": "-244.80 eV",
+          "hi": "-244.80 eV"
+        },
+        {
+          "en": "-61.20 eV",
+          "hi": "-61.20 eV"
+        },
+        {
+          "en": "-122.40 eV",
+          "hi": "-122.40 eV"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q298",
+      "difficulty": "Medium",
+      "topic": "Bohr Model",
+      "subtopic": "Orbit Radius Scaling",
+      "question": {
+        "en": "In atomic system argon, find the ratio of the n = 4 Bohr radius of Li²⁺ to the first Bohr radius of Hydrogen.",
+        "hi": "परमाण्विक निकाय argon में Li²⁺ की n = 4 बोर त्रिज्या का हाइड्रोजन की प्रथम बोर त्रिज्या से अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q299",
+      "difficulty": "Hard",
+      "topic": "Quantum Atomic Model",
+      "subtopic": "de Broglie Standing Waves",
+      "question": {
+        "en": "In atom argon, an electron orbits in the n = 6 Bohr state. How many complete de Broglie wavelengths fit along the circumference of this orbit?",
+        "hi": "परमाणु argon में इलेक्ट्रॉन n = 6 बोर अवस्था में परिक्रमा करता है। इस कक्षा की परिधि में कितनी पूर्ण डी-ब्रॉग्ली तरंगदैर्ध्य समाहित होती हैं?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-atoms_Q300",
+      "difficulty": "Hard",
+      "topic": "Photoionization",
+      "subtopic": "Atomic Ionization Kinetic Energy",
+      "question": {
+        "en": "A ground-state Li²⁺ ion in chamber argon absorbs a 134.8 eV photon. What is the kinetic energy of the ejected electron?",
+        "hi": "कक्ष argon में मूल अवस्था का Li²⁺ आयन 134.8 eV ऊर्जा का फोटॉन अवशोषित करता है। उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12.4 eV",
+          "hi": "12.4 eV"
+        },
+        {
+          "en": "14.4 eV",
+          "hi": "14.4 eV"
+        },
+        {
+          "en": "134.8 eV",
+          "hi": "134.8 eV"
+        },
+        {
+          "en": "16.4 eV",
+          "hi": "16.4 eV"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-atoms_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z²/n² = −13.6 × 2²/1² = -54.40 eV.",
+        "hi": "ऊर्जा E_n = −13.6 Z²/n² = -54.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "Apply Bohr energy formula E_n = −13.6 Z²/n² eV.",
+          "E = -54.40 eV."
+        ],
+        "hi": [
+          "बोर ऊर्जा सूत्र E_n = −13.6 Z²/n² eV लागू करें।",
+          "E = -54.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible downward transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Use N = n(n − 1)/2.",
+          "N = 6."
+        ],
+        "hi": [
+          "N = n(n − 1)/2 का उपयोग करें।",
+          "N = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Bohr's quantization condition states L = mvr = nh/(2π).",
+        "hi": "बोर के क्वांटीकरण नियम से L = nh/(2π)।"
+      },
+      "steps": {
+        "en": [
+          "Bohr's quantization condition states L = mvr = nh/(2π)."
+        ],
+        "hi": [
+          "बोर के क्वांटीकरण नियम से L = nh/(2π)।"
+        ]
+      }
+    },
+    "physics-atoms_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Transitions ending at n₁ = 1 (Lyman series) have photon energies ≥ 10.2 eV (λ ≤ 121.6 nm, UV).",
+        "hi": "n₁ = 1 पर समाप्त होने वाली लाइमन श्रेणी की ऊर्जा ≥ 10.2 eV (UV) होती है।"
+      },
+      "steps": {
+        "en": [
+          "Transitions ending at n₁ = 1 (Lyman series) have photon energies ≥ 10.2 eV (λ ≤ 121.6 nm, UV)."
+        ],
+        "hi": [
+          "n₁ = 1 पर समाप्त होने वाली लाइमन श्रेणी की ऊर्जा ≥ 10.2 eV (UV) होती है।"
+        ]
+      }
+    },
+    "physics-atoms_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The positively charged nucleus occupies a tiny fraction (~10⁻¹⁵ m) of the atomic radius (~10⁻¹⁰ m).",
+        "hi": "धनावेशित नाभिक परमाणु के आकार की तुलना में अत्यंत सूक्ष्म आयतन घेरता है।"
+      },
+      "steps": {
+        "en": [
+          "The positively charged nucleus occupies a tiny fraction (~10⁻¹⁵ m) of the atomic radius (~10⁻¹⁰ m)."
+        ],
+        "hi": [
+          "धनावेशित नाभिक परमाणु के आकार की तुलना में अत्यंत सूक्ष्म आयतन घेरता है।"
+        ]
+      }
+    },
+    "physics-atoms_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In a Coulomb orbit, K = −E and U = 2E, so K / E = −1.",
+        "hi": "कूलॉम कक्षा में K = −E तथा U = 2E होता है, अतः K / E = −1।"
+      },
+      "steps": {
+        "en": [
+          "In a Coulomb orbit, K = −E and U = 2E, so K / E = −1."
+        ],
+        "hi": [
+          "कूलॉम कक्षा में K = −E तथा U = 2E होता है, अतः K / E = −1।"
+        ]
+      }
+    },
+    "physics-atoms_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -0.85 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -0.85 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -54.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -54.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -30.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -30.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -1.51 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -1.51 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -122.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -122.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q075": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1/λ_L,min = R(1 − 0) = R and 1/λ_B,min = R(1/4 − 0) = R/4 ⇒ λ_L,min / λ_B,min = 1/4.",
+        "hi": "1/λ_L,min = R(1 − 0) = R तथा 1/λ_B,min = R(1/4 − 0) = R/4 ⇒ λ_L,min / λ_B,min = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Apply Rydberg formula 1/λ = R(1/n₁² − 1/n₂²).",
+          "1/λ_L,min = R(1 − 0) = R and 1/λ_B,min = R(1/4 − 0) = R/4 ⇒ λ_L,min / λ_B,min = 1/4."
+        ],
+        "hi": [
+          "रिडबर्ग सूत्र 1/λ = R(1/n₁² − 1/n₂²) लागू करें।",
+          "1/λ_L,min = R(1 − 0) = R and 1/λ_B,min = R(1/4 − 0) = R/4 ⇒ λ_L,min / λ_B,min = 1/4."
+        ]
+      }
+    },
+    "physics-atoms_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "K = (2Ze²)/(4πε₀ r_min) ⇒ r_min = 2(50)(1.44)/7.2 = 20 fm.",
+        "hi": "निकटतम दूरी पर K = 2Ze²/(4πε₀ r_min) ⇒ r_min = 20 fm।"
+      },
+      "steps": {
+        "en": [
+          "Equate initial KE to electrostatic PE at turning point.",
+          "r_min = 20 fm."
+        ],
+        "hi": [
+          "प्रारंभिक गतिज ऊर्जा को स्थिरवैद्युत स्थितिज ऊर्जा के बराबर करें।",
+          "r_min = 20 fm।"
+        ]
+      }
+    },
+    "physics-atoms_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1/λ_L,max = 3R/4 and 1/λ_B,max = R(1/4 − 1/9) = 5R/36 ⇒ λ_L,max / λ_B,max = (5/36)/(3/4) = 5/27.",
+        "hi": "1/λ_L,max = 3R/4 तथा 1/λ_B,max = R(1/4 − 1/9) = 5R/36 ⇒ λ_L,max / λ_B,max = (5/36)/(3/4) = 5/27।"
+      },
+      "steps": {
+        "en": [
+          "Apply Rydberg formula 1/λ = R(1/n₁² − 1/n₂²).",
+          "1/λ_L,max = 3R/4 and 1/λ_B,max = R(1/4 − 1/9) = 5R/36 ⇒ λ_L,max / λ_B,max = (5/36)/(3/4) = 5/27."
+        ],
+        "hi": [
+          "रिडबर्ग सूत्र 1/λ = R(1/n₁² − 1/n₂²) लागू करें।",
+          "1/λ_L,max = 3R/4 and 1/λ_B,max = R(1/4 − 1/9) = 5R/36 ⇒ λ_L,max / λ_B,max = (5/36)/(3/4) = 5/27."
+        ]
+      }
+    },
+    "physics-atoms_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -6.04 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -6.04 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -6.04 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -6.04 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -7.65 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -7.65 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -0.85 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -0.85 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -54.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -54.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -30.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -30.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -1.51 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -1.51 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -122.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -122.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reduced mass μ = m_e/2 ⇒ E₁ ∝ μ is halved: −13.6 / 2 = −6.8 eV.",
+        "hi": "समानीत द्रव्यमान μ = m_e/2 ⇒ E₁ ∝ μ आधा हो जाता है: −13.6 / 2 = −6.8 eV।"
+      },
+      "steps": {
+        "en": [
+          "Compute reduced mass μ = m_e/2.",
+          "Reduced mass μ = m_e/2 ⇒ E₁ ∝ μ is halved: −13.6 / 2 = −6.8 eV."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m_e/2 निकालें।",
+          "Reduced mass μ = m_e/2 ⇒ E₁ ∝ μ is halved: −13.6 / 2 = −6.8 eV."
+        ]
+      }
+    },
+    "physics-atoms_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "λ_min = hc / (eV) = 12.4 / 20 = 0.620 Å.",
+        "hi": "न्यूनतम तरंगदैर्घ्य λ_min = 12.4 / 20 = 0.620 Å।"
+      },
+      "steps": {
+        "en": [
+          "Equate max photon energy hc/λ_min to eV.",
+          "λ_min = 0.620 Å."
+        ],
+        "hi": [
+          "hc/λ_min = eV रखें।",
+          "λ_min = 0.620 Å।"
+        ]
+      }
+    },
+    "physics-atoms_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m_e/2 ⇒ Bohr radius a_pos ∝ 1/μ = 2 a₀.",
+        "hi": "समानीत द्रव्यमान μ = m_e/2 ⇒ बोहर त्रिज्या a_pos ∝ 1/μ = 2 a₀।"
+      },
+      "steps": {
+        "en": [
+          "Compute reduced mass μ = m_e/2.",
+          "Reduced mass μ = m_e/2 ⇒ Bohr radius a_pos ∝ 1/μ = 2 a₀."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m_e/2 निकालें।",
+          "Reduced mass μ = m_e/2 ⇒ Bohr radius a_pos ∝ 1/μ = 2 a₀."
+        ]
+      }
+    },
+    "physics-atoms_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -6.04 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -6.04 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -7.65 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -7.65 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -0.85 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -0.85 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -54.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -54.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -30.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -30.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -1.51 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -1.51 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 18 − 13.6 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 18 − 13.6 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 60.8 − 54.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 60.8 − 54.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -122.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -122.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 130.8 − 122.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 130.8 − 122.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 2² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Momentum conservation gives p_atom = p_photon ≈ ΔE/c. Thus K_recoil = p²/(2M) = (ΔE)²/(2Mc²) = 10²/(2×10⁹) eV = 50 neV.",
+        "hi": "संवेग संरक्षण से K_recoil = (ΔE)²/(2Mc²) = 50 neV।"
+      },
+      "steps": {
+        "en": [
+          "Conserve momentum: p_atom = ΔE/c.",
+          "K_recoil = (ΔE)²/(2Mc²) = 50 neV."
+        ],
+        "hi": [
+          "संवेग संरक्षित करें: p_atom = ΔE/c।",
+          "K_recoil = 50 neV।"
+        ]
+      }
+    },
+    "physics-atoms_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀I/(2r) where I = e/T ∝ 1/n³ and r ∝ n², so B_n ∝ 1/n⁵ ⇒ B_2/B₁ = 1/2⁵ = 1/32.",
+        "hi": "B = μ₀I/(2r) में I ∝ 1/n³ और r ∝ n² होने से B_n ∝ 1/n⁵ ⇒ B_2/B₁ = 1/32।"
+      },
+      "steps": {
+        "en": [
+          "Scale I = ev/(2πr) ∝ 1/n³ and r ∝ n².",
+          "B_n ∝ I/r ∝ n⁻⁵ ⇒ 1/32."
+        ],
+        "hi": [
+          "I ∝ 1/n³ और r ∝ n² का उपयोग करें।",
+          "B_n/B₁ = 1/32।"
+        ]
+      }
+    },
+    "physics-atoms_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -7.65 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -7.65 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 24 − 13.6 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 24 − 13.6 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -6.04 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 3² = -6.04 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -6.04 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 66.8 − 54.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 66.8 − 54.4 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -7.65 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 4² = -7.65 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -7.65 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 126.8 − 122.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 126.8 − 122.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 1² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 20 − 13.6 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 20 − 13.6 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 8×7/2 = 28."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 28।"
+        ]
+      }
+    },
+    "physics-atoms_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 2² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 62.8 − 54.4 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 62.8 − 54.4 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 9×8/2 = 36."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 36।"
+        ]
+      }
+    },
+    "physics-atoms_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -13.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 3² = -13.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -13.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 132.8 − 122.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 132.8 − 122.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 10×9/2 = 45."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 45।"
+        ]
+      }
+    },
+    "physics-atoms_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -0.85 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 4² = -0.85 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -0.85 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 26 − 13.6 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 26 − 13.6 = 12.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 3×2/2 = 3."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 3।"
+        ]
+      }
+    },
+    "physics-atoms_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -54.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 1² = -54.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -54.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 2 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 2 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 58.8 − 54.4 = 4.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 58.8 − 54.4 = 4.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_2 = 2³ = 8."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_2 = 2³ = 8।"
+        ]
+      }
+    },
+    "physics-atoms_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 4×3/2 = 6."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 6।"
+        ]
+      }
+    },
+    "physics-atoms_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -30.60 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 2² = -30.60 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -30.60 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 3 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 3 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 128.8 − 122.4 = 6.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 128.8 − 122.4 = 6.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_3 = 3³ = 27."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_3 = 3³ = 27।"
+        ]
+      }
+    },
+    "physics-atoms_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 5×4/2 = 10."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 10।"
+        ]
+      }
+    },
+    "physics-atoms_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -1.51 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 1² / 3² = -1.51 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -1.51 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 2² / 1 = 4."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 2² / 1 = 4।"
+        ]
+      }
+    },
+    "physics-atoms_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 4 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 4 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV.",
+        "hi": "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 13.6 eV. KE = hν − IE = 22 − 13.6 = 8.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 13.6 eV है। गतिज ऊर्जा = 22 − 13.6 = 8.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_4 = 4³ = 64."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_4 = 4³ = 64।"
+        ]
+      }
+    },
+    "physics-atoms_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 6×5/2 = 15."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 15।"
+        ]
+      }
+    },
+    "physics-atoms_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -3.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 2² / 4² = -3.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -3.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "physics-atoms_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 5 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 5 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV.",
+        "hi": "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 54.4 eV. KE = hν − IE = 64.8 − 54.4 = 10.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 54.4 eV है। गतिज ऊर्जा = 64.8 − 54.4 = 10.4 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125.",
+        "hi": "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+      },
+      "steps": {
+        "en": [
+          "Since v ∝ Z/n and r ∝ n²/Z, time period T = 2πr/v ∝ n³/Z², so frequency f ∝ Z²/n³. Thus f₁/f_5 = 5³ = 125."
+        ],
+        "hi": [
+          "आवृत्ति f ∝ Z²/n³ से f₁/f_5 = 5³ = 125।"
+        ]
+      }
+    },
+    "physics-atoms_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21.",
+        "hi": "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Number of possible transitions = n(n − 1)/2 = 7×6/2 = 21."
+        ],
+        "hi": [
+          "संभावित संक्रमणों की संख्या = n(n − 1)/2 = 21।"
+        ]
+      }
+    },
+    "physics-atoms_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV.",
+        "hi": "E_n = −13.6 Z² / n² = -122.40 eV।"
+      },
+      "steps": {
+        "en": [
+          "E_n = −13.6 Z² / n² = −13.6 × 3² / 1² = -122.40 eV."
+        ],
+        "hi": [
+          "E_n = −13.6 Z² / n² = -122.40 eV।"
+        ]
+      }
+    },
+    "physics-atoms_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3.",
+        "hi": "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Since Bohr radius scales as r_n = a₀ n² / Z, the ratio is 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "r_n = a₀ n² / Z से अनुपात = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "physics-atoms_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ.",
+        "hi": "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+      },
+      "steps": {
+        "en": [
+          "By Bohr-de Broglie quantization, 2πr_n = n λ = 6 λ."
+        ],
+        "hi": [
+          "बोर-डी ब्रॉग्ली क्वांटीकरण से 2πr_n = n λ = 6 λ।"
+        ]
+      }
+    },
+    "physics-atoms_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV.",
+        "hi": "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+      },
+      "steps": {
+        "en": [
+          "Ionization energy is 122.4 eV. KE = hν − IE = 134.8 − 122.4 = 12.4 eV."
+        ],
+        "hi": [
+          "आयनन ऊर्जा 122.4 eV है। गतिज ऊर्जा = 134.8 − 122.4 = 12.4 eV।"
+        ]
+      }
+    }
+  }
+};
+})(window);

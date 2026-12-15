@@ -164,7 +164,7 @@
       trickHi: 'परिकेंद्र O व अंतःकेंद्र I के बीच दूरी: OI² = R(R − 2r), जिससे R ≥ 2r तुरंत सिद्ध होता है!',
       trapEn: 'Applying Ptolemy’s equality AC·BD = AB·CD + BC·DA to a non-cyclic quadrilateral (equality holds ONLY when cyclic)!',
       trapHi: 'अचक्रीय चतुर्भुज में भी टॉलेमी की समानता लगा देना—समानता केवल चक्रीय चतुर्भुज में ही होती है!',
-      qEn: '[IOQM / INMO] In cyclic quadrilateral ABCD, AB = 3, BC = 4, CD = 5, DA = 6, and diagonal AC = 7? Wait: if AB = 3, BC = 4, CD = 6, DA = 5 with ∠B = 90°, find diagonal BD using Ptolemy’s Theorem.',
+      qEn: '[IOQM / INMO] In cyclic quadrilateral ABCD with AB = 3, BC = 4, CD = 6, DA = 5, and ∠B = 90°, find diagonal BD using Ptolemy’s Theorem.',
       qHi: '[IOQM / INMO] चक्रीय चतुर्भुज ABCD में AB = 3, BC = 4, CD = 6, DA = 5 तथा ∠B = 90° है। टॉलेमी प्रमेय से विकर्ण BD की लंबाई ज्ञात करें।',
       sEn: 'Since ∠B = 90°, AC = √(3² + 4²) = 5 (diameter!). By Ptolemy: AC · BD = AB · CD + BC · DA ⇒ 5 · BD = 3(6) + 4(5) = 18 + 20 = 38 ⇒ BD = 38/5 = 7.6.',
       sHi: '∠B = 90° ⇒ AC = √(3² + 4²) = 5। टॉलेमी प्रमेय से 5 · BD = 3×6 + 4×5 = 38 ⇒ BD = 7.6।'
@@ -177,6 +177,7 @@
   }
 
   function upgradeSection(sec) {
+    if (sec && sec.body && /data-part-complete="1"/.test(sec.body.en || '')) return sec;
     if (!sec || !sec.h) return sec;
     var enH = sec.h.en || '', hiH = sec.h.hi || enH;
     if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
@@ -213,7 +214,8 @@
       return out;
     }
 
-    return { h: sec.h, dg: sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    var secDg = /Wavy Curve/i.test(enH) ? 'i2d_wavy_curve_2d' : (/Modulus & Logarithm/i.test(enH) ? 'i2d_mod_log_2d' : (sec.dg || null));
+    return { h: sec.h, dg: secDg, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var targetIds = [

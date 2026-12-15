@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-sequences-series"]={"questions": [{"id": "maths-sequences-series_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + -8i)| ≤ 2, maximum value of |z − (-1 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -8i)| ≤ 2 हो, तो |z − (-1 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "18.04", "hi": "18.04"}, {"en": "11.04", "hi": "11.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "15.04", "hi": "15.04"}]}, {"id": "maths-sequences-series_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^86 is divided by prime 17:", "hi": "[ओलंपियाड] 16^86 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "10.5", "hi": "10.5"}, {"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}]}, {"id": "maths-sequences-series_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}]}, {"id": "maths-sequences-series_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "31", "hi": "31"}, {"en": "840", "hi": "840"}, {"en": "35", "hi": "35"}]}, {"id": "maths-sequences-series_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 7i)| ≤ 5, maximum value of |z − (-5 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 7i)| ≤ 5 हो, तो |z − (-5 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "26.1", "hi": "26.1"}, {"en": "21.1", "hi": "21.1"}, {"en": "16.1", "hi": "16.1"}, {"en": "29.1", "hi": "29.1"}]}, {"id": "maths-sequences-series_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^135 is divided by prime 7:", "hi": "[ओलंपियाड] 3^135 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "2304.0", "hi": "2304.0"}]}, {"id": "maths-sequences-series_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}]}, {"id": "maths-sequences-series_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "560", "hi": "560"}, {"en": "3360", "hi": "3360"}, {"en": "557", "hi": "557"}, {"en": "576", "hi": "576"}]}, {"id": "maths-sequences-series_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + 12i)| ≤ 6, maximum value of |z − (7 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 12i)| ≤ 6 हो, तो |z − (7 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "26.0", "hi": "26.0"}, {"en": "29.0", "hi": "29.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-sequences-series_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^380 is divided by prime 19:", "hi": "[ओलंपियाड] 5^380 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "6859", "hi": "6859"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "9.5", "hi": "9.5"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-sequences-series_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}]}, {"id": "maths-sequences-series_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "8008", "hi": "8008"}, {"en": "5765760", "hi": "5765760"}]}, {"id": "maths-sequences-series_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 3i)| ≤ 5, maximum value of |z − (10 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 3i)| ≤ 5 हो, तो |z − (10 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "28.62", "hi": "28.62"}, {"en": "20.62", "hi": "20.62"}, {"en": "15.62", "hi": "15.62"}, {"en": "25.62", "hi": "25.62"}]}, {"id": "maths-sequences-series_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^531 is divided by prime 19:", "hi": "[ओलंपियाड] 5^531 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "62.5", "hi": "62.5"}, {"en": "125", "hi": "125"}, {"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "maths-sequences-series_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}]}, {"id": "maths-sequences-series_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8568", "hi": "8568"}, {"en": "8586", "hi": "8586"}, {"en": "1028160", "hi": "1028160"}, {"en": "8563", "hi": "8563"}]}, {"id": "maths-sequences-series_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 2, maximum value of |z − (10 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 2 हो, तो |z − (10 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "2.83", "hi": "2.83"}, {"en": "7.83", "hi": "7.83"}, {"en": "0.83", "hi": "0.83"}, {"en": "4.83", "hi": "4.83"}]}, {"id": "maths-sequences-series_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^494 is divided by prime 11:", "hi": "[ओलंपियाड] 3^494 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "2197", "hi": "2197"}, {"en": "366.17", "hi": "366.17"}]}, {"id": "maths-sequences-series_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}]}, {"id": "maths-sequences-series_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "1663200", "hi": "1663200"}, {"en": "323", "hi": "323"}, {"en": "330", "hi": "330"}]}, {"id": "maths-sequences-series_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 0i)| ≤ 2, maximum value of |z − (2 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 0i)| ≤ 2 हो, तो |z − (2 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "12.04", "hi": "12.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "10.04", "hi": "10.04"}, {"en": "14.04", "hi": "14.04"}]}, {"id": "maths-sequences-series_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 11^499 is divided by prime 19:", "hi": "[ओलंपियाड] 11^499 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-sequences-series_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "8", "hi": "8"}, {"en": "1.0", "hi": "1.0"}, {"en": "1.33", "hi": "1.33"}]}, {"id": "maths-sequences-series_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}]}, {"id": "maths-sequences-series_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151200", "hi": "151200"}, {"en": "220", "hi": "220"}, {"en": "210", "hi": "210"}, {"en": "204", "hi": "204"}]}, {"id": "maths-sequences-series_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + 12i)| ≤ 6, maximum value of |z − (2 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 12i)| ≤ 6 हो, तो |z − (2 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "25.28", "hi": "25.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "10.28", "hi": "10.28"}, {"en": "22.28", "hi": "22.28"}]}, {"id": "maths-sequences-series_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^435 is divided by prime 11:", "hi": "[ओलंपियाड] 8^435 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}]}, {"id": "maths-sequences-series_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "1728", "hi": "1728"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-sequences-series_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}]}, {"id": "maths-sequences-series_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "113", "hi": "113"}, {"en": "120", "hi": "120"}, {"en": "604800", "hi": "604800"}]}, {"id": "maths-sequences-series_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-12 + -7i)| ≤ 2, maximum value of |z − (5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -7i)| ≤ 2 हो, तो |z − (5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "15.46", "hi": "15.46"}, {"en": "22.46", "hi": "22.46"}, {"en": "19.46", "hi": "19.46"}, {"en": "17.46", "hi": "17.46"}]}, {"id": "maths-sequences-series_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^283 is divided by prime 5:", "hi": "[ओलंपियाड] 3^283 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}]}, {"id": "maths-sequences-series_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "361", "hi": "361"}, {"en": "364", "hi": "364"}, {"en": "2184", "hi": "2184"}, {"en": "378", "hi": "378"}]}, {"id": "maths-sequences-series_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + 0i)| ≤ 4, maximum value of |z − (-10 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 0i)| ≤ 4 हो, तो |z − (-10 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "8.6", "hi": "8.6"}, {"en": "12.6", "hi": "12.6"}, {"en": "15.6", "hi": "15.6"}, {"en": "4.6", "hi": "4.6"}]}, {"id": "maths-sequences-series_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^217 is divided by prime 5:", "hi": "[ओलंपियाड] 3^217 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "7812.5", "hi": "7812.5"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "15625", "hi": "15625"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-sequences-series_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}]}, {"id": "maths-sequences-series_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19", "hi": "19"}, {"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}, {"en": "42", "hi": "42"}]}, {"id": "maths-sequences-series_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 4i)| ≤ 3, maximum value of |z − (3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 4i)| ≤ 3 हो, तो |z − (3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-sequences-series_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^378 is divided by prime 17:", "hi": "[ओलंपियाड] 4^378 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "4913", "hi": "4913"}, {"en": "8.5", "hi": "8.5"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "818.83", "hi": "818.83"}]}, {"id": "maths-sequences-series_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}]}, {"id": "maths-sequences-series_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "84", "hi": "84"}, {"en": "60480", "hi": "60480"}, {"en": "93", "hi": "93"}, {"en": "78", "hi": "78"}]}, {"id": "maths-sequences-series_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + -10i)| ≤ 4, maximum value of |z − (4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -10i)| ≤ 4 हो, तो |z − (4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.88", "hi": "16.88"}, {"en": "24.88", "hi": "24.88"}, {"en": "20.88", "hi": "20.88"}, {"en": "27.88", "hi": "27.88"}]}, {"id": "maths-sequences-series_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^344 is divided by prime 7:", "hi": "[ओलंपियाड] 5^344 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sequences-series_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}]}, {"id": "maths-sequences-series_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "299", "hi": "299"}, {"en": "1716", "hi": "1716"}, {"en": "283", "hi": "283"}, {"en": "286", "hi": "286"}]}, {"id": "maths-sequences-series_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -1i)| ≤ 4, maximum value of |z − (-7 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -1i)| ≤ 4 हो, तो |z − (-7 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "21.87", "hi": "21.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "10.87", "hi": "10.87"}, {"en": "14.87", "hi": "14.87"}]}, {"id": "maths-sequences-series_Q066", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^817 is divided by prime 17:", "hi": "[ओलंपियाड] 4^817 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "64", "hi": "64"}, {"en": "32.0", "hi": "32.0"}, {"en": "10.67", "hi": "10.67"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-sequences-series_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}]}, {"id": "maths-sequences-series_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5020", "hi": "5020"}, {"en": "5005", "hi": "5005"}, {"en": "3603600", "hi": "3603600"}, {"en": "4999", "hi": "4999"}]}, {"id": "maths-sequences-series_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 12i)| ≤ 6, maximum value of |z − (3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 12i)| ≤ 6 हो, तो |z − (3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "3.17", "hi": "3.17"}, {"en": "11.83", "hi": "11.83"}, {"en": "8.83", "hi": "8.83"}, {"en": "2.83", "hi": "2.83"}]}, {"id": "maths-sequences-series_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^962 is divided by prime 13:", "hi": "[ओलंपियाड] 3^962 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sequences-series_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "1774.67", "hi": "1774.67"}]}, {"id": "maths-sequences-series_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}]}, {"id": "maths-sequences-series_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11433", "hi": "11433"}, {"en": "11440", "hi": "11440"}, {"en": "57657600", "hi": "57657600"}, {"en": "11456", "hi": "11456"}]}, {"id": "maths-sequences-series_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -3i)| ≤ 2, maximum value of |z − (-8 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -3i)| ≤ 2 हो, तो |z − (-8 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "12.04", "hi": "12.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "14.04", "hi": "14.04"}, {"en": "10.04", "hi": "10.04"}]}, {"id": "maths-sequences-series_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1027 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1027 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}]}, {"id": "maths-sequences-series_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "972.0", "hi": "972.0"}]}, {"id": "maths-sequences-series_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-sequences-series_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "936", "hi": "936"}, {"en": "924", "hi": "924"}, {"en": "665280", "hi": "665280"}, {"en": "918", "hi": "918"}]}, {"id": "maths-sequences-series_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 7i)| ≤ 1, maximum value of |z − (1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 7i)| ≤ 1 हो, तो |z − (1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-sequences-series_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^485 is divided by prime 13:", "hi": "[ओलंपियाड] 2^485 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}, {"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}]}, {"id": "maths-sequences-series_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}]}, {"id": "maths-sequences-series_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "182", "hi": "182"}, {"en": "89", "hi": "89"}, {"en": "105", "hi": "105"}, {"en": "91", "hi": "91"}]}, {"id": "maths-sequences-series_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -11i)| ≤ 5, maximum value of |z − (-1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -11i)| ≤ 5 हो, तो |z − (-1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-sequences-series_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^82 is divided by prime 5:", "hi": "[ओलंपियाड] 4^82 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "1687.5", "hi": "1687.5"}, {"en": "562.5", "hi": "562.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "3375", "hi": "3375"}]}, {"id": "maths-sequences-series_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1816", "hi": "1816"}, {"en": "1820", "hi": "1820"}, {"en": "43680", "hi": "43680"}, {"en": "1836", "hi": "1836"}]}, {"id": "maths-sequences-series_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -2i)| ≤ 6, maximum value of |z − (-8 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -2i)| ≤ 6 हो, तो |z − (-8 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "19.6", "hi": "19.6"}, {"en": "7.6", "hi": "7.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "22.6", "hi": "22.6"}]}, {"id": "maths-sequences-series_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^106 is divided by prime 11:", "hi": "[ओलंपियाड] 6^106 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "729", "hi": "729"}, {"en": "4.5", "hi": "4.5"}, {"en": "121.5", "hi": "121.5"}, {"en": "364.5", "hi": "364.5"}]}, {"id": "maths-sequences-series_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}]}, {"id": "maths-sequences-series_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3024", "hi": "3024"}, {"en": "122", "hi": "122"}, {"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}]}, {"id": "maths-sequences-series_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -12i)| ≤ 4, maximum value of |z − (1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -12i)| ≤ 4 हो, तो |z − (1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "31.04", "hi": "31.04"}, {"en": "28.04", "hi": "28.04"}, {"en": "24.04", "hi": "24.04"}, {"en": "20.04", "hi": "20.04"}]}, {"id": "maths-sequences-series_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^756 is divided by prime 11:", "hi": "[ओलंपियाड] 8^756 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-sequences-series_Q103", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "495", "hi": "495"}, {"en": "507", "hi": "507"}, {"en": "491", "hi": "491"}, {"en": "11880", "hi": "11880"}]}, {"id": "maths-sequences-series_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 10i)| ≤ 1, maximum value of |z − (4 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 10i)| ≤ 1 हो, तो |z − (4 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "20.93", "hi": "20.93"}, {"en": "21.93", "hi": "21.93"}, {"en": "25.93", "hi": "25.93"}, {"en": "22.93", "hi": "22.93"}]}, {"id": "maths-sequences-series_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^77 is divided by prime 7:", "hi": "[ओलंपियाड] 5^77 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "57.17", "hi": "57.17"}, {"en": "343", "hi": "343"}, {"en": "171.5", "hi": "171.5"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "maths-sequences-series_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "103", "hi": "103"}, {"en": "120", "hi": "120"}, {"en": "210", "hi": "210"}]}, {"id": "maths-sequences-series_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 4i)| ≤ 4, maximum value of |z − (2 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 4i)| ≤ 4 हो, तो |z − (2 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "20.89", "hi": "20.89"}, {"en": "9.89", "hi": "9.89"}, {"en": "13.89", "hi": "13.89"}, {"en": "17.89", "hi": "17.89"}]}, {"id": "maths-sequences-series_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^931 is divided by prime 17:", "hi": "[ओलंपियाड] 3^931 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-sequences-series_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-sequences-series_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "16", "hi": "16"}, {"en": "21", "hi": "21"}, {"en": "2520", "hi": "2520"}]}, {"id": "maths-sequences-series_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 9i)| ≤ 1, maximum value of |z − (2 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 9i)| ≤ 1 हो, तो |z − (2 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "17.04", "hi": "17.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "14.04", "hi": "14.04"}, {"en": "12.04", "hi": "12.04"}]}, {"id": "maths-sequences-series_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^291 is divided by prime 13:", "hi": "[ओलंपियाड] 2^291 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sequences-series_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}]}, {"id": "maths-sequences-series_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5040", "hi": "5040"}, {"en": "1", "hi": "1"}, {"en": "7", "hi": "7"}, {"en": "14", "hi": "14"}]}, {"id": "maths-sequences-series_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 1i)| ≤ 4, maximum value of |z − (-4 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 1i)| ≤ 4 हो, तो |z − (-4 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "10.76", "hi": "10.76"}, {"en": "14.76", "hi": "14.76"}, {"en": "21.76", "hi": "21.76"}, {"en": "18.76", "hi": "18.76"}]}, {"id": "maths-sequences-series_Q120", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^262 is divided by prime 7:", "hi": "[ओलंपियाड] 4^262 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sequences-series_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -6i)| ≤ 1, maximum value of |z − (-12 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -6i)| ≤ 1 हो, तो |z − (-12 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "25.02", "hi": "25.02"}, {"en": "24.02", "hi": "24.02"}, {"en": "28.02", "hi": "28.02"}, {"en": "23.02", "hi": "23.02"}]}, {"id": "maths-sequences-series_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^95 is divided by prime 11:", "hi": "[ओलंपियाड] 2^95 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19448", "hi": "19448"}, {"en": "98017920", "hi": "98017920"}, {"en": "19441", "hi": "19441"}, {"en": "19465", "hi": "19465"}]}, {"id": "maths-sequences-series_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -8i)| ≤ 5, maximum value of |z − (-4 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -8i)| ≤ 5 हो, तो |z − (-4 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "19.04", "hi": "19.04"}, {"en": "9.04", "hi": "9.04"}, {"en": "22.04", "hi": "22.04"}, {"en": "14.04", "hi": "14.04"}]}, {"id": "maths-sequences-series_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^919 is divided by prime 13:", "hi": "[ओलंपियाड] 7^919 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sequences-series_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "110", "hi": "110"}, {"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}, {"en": "53", "hi": "53"}]}, {"id": "maths-sequences-series_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 5i)| ≤ 4, maximum value of |z − (-5 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 5i)| ≤ 4 हो, तो |z − (-5 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "18.87", "hi": "18.87"}, {"en": "25.87", "hi": "25.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "14.87", "hi": "14.87"}]}, {"id": "maths-sequences-series_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1448 is divided by prime 19:", "hi": "[ओलंपियाड] 8^1448 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-sequences-series_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "697", "hi": "697"}, {"en": "4080", "hi": "4080"}, {"en": "680", "hi": "680"}, {"en": "677", "hi": "677"}]}, {"id": "maths-sequences-series_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 8i)| ≤ 1, maximum value of |z − (-9 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 8i)| ≤ 1 हो, तो |z − (-9 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-sequences-series_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^284 is divided by prime 7:", "hi": "[ओलंपियाड] 4^284 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}]}, {"id": "maths-sequences-series_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "720", "hi": "720"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 1i)| ≤ 3, maximum value of |z − (5 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 1i)| ≤ 3 हो, तो |z − (5 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "14.4", "hi": "14.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "17.4", "hi": "17.4"}]}, {"id": "maths-sequences-series_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^214 is divided by prime 7:", "hi": "[ओलंपियाड] 3^214 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3003", "hi": "3003"}, {"en": "2162160", "hi": "2162160"}, {"en": "3017", "hi": "3017"}, {"en": "2997", "hi": "2997"}]}, {"id": "maths-sequences-series_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 4i)| ≤ 1, maximum value of |z − (-12 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 4i)| ≤ 1 हो, तो |z − (-12 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.02", "hi": "22.02"}, {"en": "27.02", "hi": "27.02"}, {"en": "24.02", "hi": "24.02"}, {"en": "23.02", "hi": "23.02"}]}, {"id": "maths-sequences-series_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^477 is divided by prime 19:", "hi": "[ओलंपियाड] 13^477 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "18", "hi": "18"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}]}, {"id": "maths-sequences-series_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "43", "hi": "43"}, {"en": "90", "hi": "90"}, {"en": "45", "hi": "45"}, {"en": "55", "hi": "55"}]}, {"id": "maths-sequences-series_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -11i)| ≤ 5, maximum value of |z − (11 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -11i)| ≤ 5 हो, तो |z − (11 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "23.68", "hi": "23.68"}, {"en": "18.68", "hi": "18.68"}, {"en": "26.68", "hi": "26.68"}, {"en": "13.68", "hi": "13.68"}]}, {"id": "maths-sequences-series_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^472 is divided by prime 17:", "hi": "[ओलंपियाड] 16^472 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}, {"en": "1331", "hi": "1331"}]}, {"id": "maths-sequences-series_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "34", "hi": "34"}, {"en": "45", "hi": "45"}, {"en": "36", "hi": "36"}, {"en": "72", "hi": "72"}]}, {"id": "maths-sequences-series_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 8i)| ≤ 2, maximum value of |z − (-10 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 8i)| ≤ 2 हो, तो |z − (-10 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "15.13", "hi": "15.13"}, {"en": "17.13", "hi": "17.13"}, {"en": "13.13", "hi": "13.13"}, {"en": "20.13", "hi": "20.13"}]}, {"id": "maths-sequences-series_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^35 is divided by prime 7:", "hi": "[ओलंपियाड] 2^35 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 3i)| ≤ 1, maximum value of |z − (9 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 3i)| ≤ 1 हो, तो |z − (9 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "14.3", "hi": "14.3"}, {"en": "19.3", "hi": "19.3"}, {"en": "16.3", "hi": "16.3"}]}, {"id": "maths-sequences-series_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^260 is divided by prime 7:", "hi": "[ओलंपियाड] 6^260 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 8i)| ≤ 1, maximum value of |z − (-9 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 8i)| ≤ 1 हो, तो |z − (-9 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "20.02", "hi": "20.02"}, {"en": "19.02", "hi": "19.02"}, {"en": "24.02", "hi": "24.02"}, {"en": "21.02", "hi": "21.02"}]}, {"id": "maths-sequences-series_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^487 is divided by prime 17:", "hi": "[ओलंपियाड] 9^487 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31817", "hi": "31817"}, {"en": "31842", "hi": "31842"}, {"en": "160392960", "hi": "160392960"}, {"en": "31824", "hi": "31824"}]}, {"id": "maths-sequences-series_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 3i)| ≤ 3, maximum value of |z − (-6 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 3i)| ≤ 3 हो, तो |z − (-6 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "8.25", "hi": "8.25"}, {"en": "11.25", "hi": "11.25"}, {"en": "14.25", "hi": "14.25"}, {"en": "5.25", "hi": "5.25"}]}, {"id": "maths-sequences-series_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^149 is divided by prime 19:", "hi": "[ओलंपियाड] 3^149 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-sequences-series_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "36.0", "hi": "36.0"}, {"en": "216", "hi": "216"}, {"en": "108.0", "hi": "108.0"}]}, {"id": "maths-sequences-series_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}]}, {"id": "maths-sequences-series_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 11i)| ≤ 3, maximum value of |z − (-2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 11i)| ≤ 3 हो, तो |z − (-2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "23.02", "hi": "23.02"}, {"en": "29.02", "hi": "29.02"}, {"en": "26.02", "hi": "26.02"}, {"en": "20.02", "hi": "20.02"}]}, {"id": "maths-sequences-series_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^437 is divided by prime 7:", "hi": "[ओलंपियाड] 5^437 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}]}, {"id": "maths-sequences-series_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30240", "hi": "30240"}, {"en": "252", "hi": "252"}, {"en": "262", "hi": "262"}, {"en": "247", "hi": "247"}]}, {"id": "maths-sequences-series_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -4i)| ≤ 4, maximum value of |z − (-5 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -4i)| ≤ 4 हो, तो |z − (-5 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "16.22", "hi": "16.22"}, {"en": "5.22", "hi": "5.22"}, {"en": "13.22", "hi": "13.22"}, {"en": "9.22", "hi": "9.22"}]}, {"id": "maths-sequences-series_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^163 is divided by prime 13:", "hi": "[ओलंपियाड] 10^163 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}]}, {"id": "maths-sequences-series_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 3i)| ≤ 2, maximum value of |z − (11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 3i)| ≤ 2 हो, तो |z − (11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "7.1", "hi": "7.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "10.1", "hi": "10.1"}, {"en": "3.1", "hi": "3.1"}]}, {"id": "maths-sequences-series_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^865 is divided by prime 19:", "hi": "[ओलंपियाड] 10^865 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}]}, {"id": "maths-sequences-series_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}]}, {"id": "maths-sequences-series_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1300", "hi": "1300"}, {"en": "1282", "hi": "1282"}, {"en": "154440", "hi": "154440"}, {"en": "1287", "hi": "1287"}]}, {"id": "maths-sequences-series_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 9i)| ≤ 1, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 9i)| ≤ 1 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "17.6", "hi": "17.6"}, {"en": "14.6", "hi": "14.6"}, {"en": "12.6", "hi": "12.6"}, {"en": "13.6", "hi": "13.6"}]}, {"id": "maths-sequences-series_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^159 is divided by prime 5:", "hi": "[ओलंपियाड] 2^159 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "816", "hi": "816"}, {"en": "813", "hi": "813"}, {"en": "834", "hi": "834"}, {"en": "4896", "hi": "4896"}]}, {"id": "maths-sequences-series_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 4i)| ≤ 1, maximum value of |z − (4 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 4i)| ≤ 1 हो, तो |z − (4 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "12.93", "hi": "12.93"}, {"en": "14.93", "hi": "14.93"}, {"en": "17.93", "hi": "17.93"}, {"en": "13.93", "hi": "13.93"}]}, {"id": "maths-sequences-series_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^400 is divided by prime 7:", "hi": "[ओलंपियाड] 4^400 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "117", "hi": "117"}, {"en": "120", "hi": "120"}, {"en": "130", "hi": "130"}, {"en": "720", "hi": "720"}]}, {"id": "maths-sequences-series_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -11i)| ≤ 2, maximum value of |z − (0 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -11i)| ≤ 2 हो, तो |z − (0 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "23.02", "hi": "23.02"}, {"en": "28.02", "hi": "28.02"}, {"en": "21.02", "hi": "21.02"}, {"en": "25.02", "hi": "25.02"}]}, {"id": "maths-sequences-series_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^841 is divided by prime 17:", "hi": "[ओलंपियाड] 10^841 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sequences-series_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "1333.33", "hi": "1333.33"}, {"en": "10.0", "hi": "10.0"}, {"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}]}, {"id": "maths-sequences-series_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -3i)| ≤ 1, maximum value of |z − (2 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -3i)| ≤ 1 हो, तो |z − (2 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "13.65", "hi": "13.65"}, {"en": "11.65", "hi": "11.65"}, {"en": "12.65", "hi": "12.65"}, {"en": "16.65", "hi": "16.65"}]}, {"id": "maths-sequences-series_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^409 is divided by prime 7:", "hi": "[ओलंपियाड] 5^409 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}]}, {"id": "maths-sequences-series_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "40320", "hi": "40320"}, {"en": "1", "hi": "1"}, {"en": "8", "hi": "8"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sequences-series_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -2i)| ≤ 4, maximum value of |z − (-11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -2i)| ≤ 4 हो, तो |z − (-11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "7.4", "hi": "7.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "15.4", "hi": "15.4"}, {"en": "18.4", "hi": "18.4"}]}, {"id": "maths-sequences-series_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^355 is divided by prime 13:", "hi": "[ओलंपियाड] 4^355 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}]}, {"id": "maths-sequences-series_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1710", "hi": "1710"}, {"en": "1235520", "hi": "1235520"}, {"en": "1729", "hi": "1729"}]}, {"id": "maths-sequences-series_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -1i)| ≤ 2, maximum value of |z − (9 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -1i)| ≤ 2 हो, तो |z − (9 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.47", "hi": "22.47"}, {"en": "20.47", "hi": "20.47"}, {"en": "24.47", "hi": "24.47"}, {"en": "27.47", "hi": "27.47"}]}, {"id": "maths-sequences-series_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1025 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1025 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sequences-series_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 2i)| ≤ 2, maximum value of |z − (7 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 2i)| ≤ 2 हो, तो |z − (7 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "15.0", "hi": "15.0"}]}, {"id": "maths-sequences-series_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^183 is divided by prime 13:", "hi": "[ओलंपियाड] 12^183 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sequences-series_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "56", "hi": "56"}, {"en": "26", "hi": "26"}, {"en": "28", "hi": "28"}, {"en": "36", "hi": "36"}]}, {"id": "maths-sequences-series_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -4i)| ≤ 4, maximum value of |z − (10 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -4i)| ≤ 4 हो, तो |z − (10 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "22.23", "hi": "22.23"}, {"en": "11.23", "hi": "11.23"}, {"en": "19.23", "hi": "19.23"}, {"en": "15.23", "hi": "15.23"}]}, {"id": "maths-sequences-series_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^566 is divided by prime 11:", "hi": "[ओलंपियाड] 3^566 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}]}, {"id": "maths-sequences-series_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 4, maximum value of |z − (-9 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 4 हो, तो |z − (-9 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "14.25", "hi": "14.25"}, {"en": "25.25", "hi": "25.25"}, {"en": "18.25", "hi": "18.25"}, {"en": "22.25", "hi": "22.25"}]}, {"id": "maths-sequences-series_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^33 is divided by prime 7:", "hi": "[ओलंपियाड] 3^33 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sequences-series_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "11.5", "hi": "11.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-sequences-series_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "997", "hi": "997"}, {"en": "1001", "hi": "1001"}, {"en": "1015", "hi": "1015"}, {"en": "24024", "hi": "24024"}]}, {"id": "maths-sequences-series_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 5i)| ≤ 6, maximum value of |z − (10 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 5i)| ≤ 6 हो, तो |z − (10 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "12.37", "hi": "12.37"}, {"en": "18.37", "hi": "18.37"}, {"en": "6.37", "hi": "6.37"}, {"en": "21.37", "hi": "21.37"}]}, {"id": "maths-sequences-series_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^1256 is divided by prime 17:", "hi": "[ओलंपियाड] 11^1256 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sequences-series_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}]}, {"id": "maths-sequences-series_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -9i)| ≤ 5, maximum value of |z − (7 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -9i)| ≤ 5 हो, तो |z − (7 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "33.81", "hi": "33.81"}, {"en": "30.81", "hi": "30.81"}, {"en": "20.81", "hi": "20.81"}, {"en": "25.81", "hi": "25.81"}]}, {"id": "maths-sequences-series_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^401 is divided by prime 11:", "hi": "[ओलंपियाड] 10^401 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "470", "hi": "470"}, {"en": "452", "hi": "452"}, {"en": "2730", "hi": "2730"}, {"en": "455", "hi": "455"}]}, {"id": "maths-sequences-series_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 4, maximum value of |z − (-2 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 4 हो, तो |z − (-2 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "23.42", "hi": "23.42"}, {"en": "26.42", "hi": "26.42"}, {"en": "15.42", "hi": "15.42"}, {"en": "19.42", "hi": "19.42"}]}, {"id": "maths-sequences-series_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^285 is divided by prime 5:", "hi": "[ओलंपियाड] 4^285 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "4.5", "hi": "4.5"}, {"en": "1.5", "hi": "1.5"}, {"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}]}, {"id": "maths-sequences-series_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -1i)| ≤ 6, maximum value of |z − (3 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -1i)| ≤ 6 हो, तो |z − (3 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "10.24", "hi": "10.24"}, {"en": "13.24", "hi": "13.24"}, {"en": "4.24", "hi": "4.24"}]}, {"id": "maths-sequences-series_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^471 is divided by prime 7:", "hi": "[ओलंपियाड] 4^471 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 10i)| ≤ 6, maximum value of |z − (-7 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 10i)| ≤ 6 हो, तो |z − (-7 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "20.52", "hi": "20.52"}, {"en": "14.52", "hi": "14.52"}, {"en": "26.52", "hi": "26.52"}, {"en": "29.52", "hi": "29.52"}]}, {"id": "maths-sequences-series_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^1219 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1219 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}]}, {"id": "maths-sequences-series_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 5i)| ≤ 6, maximum value of |z − (-1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 5i)| ≤ 6 हो, तो |z − (-1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "2.06", "hi": "2.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "8.06", "hi": "8.06"}]}, {"id": "maths-sequences-series_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^290 is divided by prime 5:", "hi": "[ओलंपियाड] 3^290 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}]}, {"id": "maths-sequences-series_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}, {"en": "3446", "hi": "3446"}]}, {"id": "maths-sequences-series_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 3i)| ≤ 3, maximum value of |z − (7 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 3i)| ≤ 3 हो, तो |z − (7 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "8.25", "hi": "8.25"}, {"en": "11.25", "hi": "11.25"}, {"en": "5.25", "hi": "5.25"}, {"en": "14.25", "hi": "14.25"}]}, {"id": "maths-sequences-series_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^441 is divided by prime 13:", "hi": "[ओलंपियाड] 2^441 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sequences-series_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 8i)| ≤ 5, maximum value of |z − (-11 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 8i)| ≤ 5 हो, तो |z − (-11 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "27.42", "hi": "27.42"}, {"en": "24.42", "hi": "24.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "19.42", "hi": "19.42"}]}, {"id": "maths-sequences-series_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^466 is divided by prime 13:", "hi": "[ओलंपियाड] 11^466 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sequences-series_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6183", "hi": "6183"}, {"en": "6205", "hi": "6205"}, {"en": "742560", "hi": "742560"}, {"en": "6188", "hi": "6188"}]}, {"id": "maths-sequences-series_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 4i)| ≤ 5, maximum value of |z − (-10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 4i)| ≤ 5 हो, तो |z − (-10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "8.54", "hi": "8.54"}, {"en": "13.54", "hi": "13.54"}, {"en": "16.54", "hi": "16.54"}, {"en": "3.54", "hi": "3.54"}]}, {"id": "maths-sequences-series_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^319 is divided by prime 7:", "hi": "[ओलंपियाड] 5^319 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}, {"en": "32", "hi": "32"}]}, {"id": "maths-sequences-series_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -11i)| ≤ 4, maximum value of |z − (0 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -11i)| ≤ 4 हो, तो |z − (0 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "24.0", "hi": "24.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-sequences-series_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^861 is divided by prime 19:", "hi": "[ओलंपियाड] 3^861 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}]}, {"id": "maths-sequences-series_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + 8i)| ≤ 4, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 8i)| ≤ 4 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-sequences-series_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^290 is divided by prime 19:", "hi": "[ओलंपियाड] 14^290 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sequences-series_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -2i)| ≤ 1, maximum value of |z − (1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -2i)| ≤ 1 हो, तो |z − (1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.65", "hi": "12.65"}, {"en": "11.65", "hi": "11.65"}, {"en": "16.65", "hi": "16.65"}, {"en": "13.65", "hi": "13.65"}]}, {"id": "maths-sequences-series_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^207 is divided by prime 7:", "hi": "[ओलंपियाड] 2^207 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -4i)| ≤ 6, maximum value of |z − (6 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -4i)| ≤ 6 हो, तो |z − (6 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-sequences-series_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^397 is divided by prime 17:", "hi": "[ओलंपियाड] 12^397 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sequences-series_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-sequences-series_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -12i)| ≤ 4, maximum value of |z − (-8 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -12i)| ≤ 4 हो, तो |z − (-8 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-sequences-series_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^341 is divided by prime 11:", "hi": "[ओलंपियाड] 7^341 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sequences-series_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}]}, {"id": "maths-sequences-series_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "28", "hi": "28"}, {"en": "22", "hi": "22"}, {"en": "20160", "hi": "20160"}]}, {"id": "maths-sequences-series_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -6i)| ≤ 1, maximum value of |z − (11 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -6i)| ≤ 1 हो, तो |z − (11 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "24.19", "hi": "24.19"}, {"en": "27.19", "hi": "27.19"}, {"en": "23.19", "hi": "23.19"}, {"en": "22.19", "hi": "22.19"}]}, {"id": "maths-sequences-series_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^103 is divided by prime 5:", "hi": "[ओलंपियाड] 2^103 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -12i)| ≤ 1, maximum value of |z − (-1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -12i)| ≤ 1 हो, तो |z − (-1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "18.32", "hi": "18.32"}, {"en": "14.32", "hi": "14.32"}, {"en": "13.32", "hi": "13.32"}, {"en": "15.32", "hi": "15.32"}]}, {"id": "maths-sequences-series_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^105 is divided by prime 5:", "hi": "[ओलंपियाड] 4^105 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -12i)| ≤ 4, maximum value of |z − (9 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -12i)| ≤ 4 हो, तो |z − (9 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "12.49", "hi": "12.49"}, {"en": "20.49", "hi": "20.49"}, {"en": "16.49", "hi": "16.49"}, {"en": "23.49", "hi": "23.49"}]}, {"id": "maths-sequences-series_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^1039 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1039 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sequences-series_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18582", "hi": "18582"}, {"en": "18564", "hi": "18564"}, {"en": "18558", "hi": "18558"}, {"en": "13366080", "hi": "13366080"}]}, {"id": "maths-sequences-series_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -11i)| ≤ 5, maximum value of |z − (-6 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -11i)| ≤ 5 हो, तो |z − (-6 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "12.12", "hi": "12.12"}, {"en": "9.12", "hi": "9.12"}, {"en": "0.88", "hi": "0.88"}, {"en": "4.12", "hi": "4.12"}]}, {"id": "maths-sequences-series_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^169 is divided by prime 17:", "hi": "[ओलंपियाड] 3^169 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-sequences-series_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}]}, {"id": "maths-sequences-series_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17160", "hi": "17160"}, {"en": "728", "hi": "728"}, {"en": "711", "hi": "711"}, {"en": "715", "hi": "715"}]}, {"id": "maths-sequences-series_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -12i)| ≤ 3, maximum value of |z − (-8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -12i)| ≤ 3 हो, तो |z − (-8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "27.0", "hi": "27.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "18.0", "hi": "18.0"}]}, {"id": "maths-sequences-series_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^61 is divided by prime 5:", "hi": "[ओलंपियाड] 3^61 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sequences-series_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 9i)| ≤ 2, maximum value of |z − (-4 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 9i)| ≤ 2 हो, तो |z − (-4 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "8.63", "hi": "8.63"}, {"en": "12.63", "hi": "12.63"}, {"en": "15.63", "hi": "15.63"}, {"en": "10.63", "hi": "10.63"}]}, {"id": "maths-sequences-series_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^383 is divided by prime 19:", "hi": "[ओलंपियाड] 9^383 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sequences-series_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}]}, {"id": "maths-sequences-series_Q278", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sequences-series_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -1i)| ≤ 3, maximum value of |z − (8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -1i)| ≤ 3 हो, तो |z − (8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "27.4", "hi": "27.4"}, {"en": "18.4", "hi": "18.4"}, {"en": "24.4", "hi": "24.4"}, {"en": "21.4", "hi": "21.4"}]}, {"id": "maths-sequences-series_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^787 is divided by prime 13:", "hi": "[ओलंपियाड] 12^787 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sequences-series_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sequences-series_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8648640", "hi": "8648640"}, {"en": "1709", "hi": "1709"}, {"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}]}, {"id": "maths-sequences-series_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -10i)| ≤ 1, maximum value of |z − (-5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -10i)| ≤ 1 हो, तो |z − (-5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "13.9", "hi": "13.9"}, {"en": "8.9", "hi": "8.9"}, {"en": "10.9", "hi": "10.9"}, {"en": "9.9", "hi": "9.9"}]}, {"id": "maths-sequences-series_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^258 is divided by prime 5:", "hi": "[ओलंपियाड] 4^258 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sequences-series_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}]}, {"id": "maths-sequences-series_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 10i)| ≤ 4, maximum value of |z − (8 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 10i)| ≤ 4 हो, तो |z − (8 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "3.07", "hi": "3.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "11.07", "hi": "11.07"}, {"en": "14.07", "hi": "14.07"}]}, {"id": "maths-sequences-series_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^187 is divided by prime 11:", "hi": "[ओलंपियाड] 3^187 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sequences-series_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}]}, {"id": "maths-sequences-series_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "360", "hi": "360"}, {"en": "11", "hi": "11"}, {"en": "21", "hi": "21"}]}, {"id": "maths-sequences-series_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -8i)| ≤ 1, maximum value of |z − (-3 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -8i)| ≤ 1 हो, तो |z − (-3 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "18.03", "hi": "18.03"}, {"en": "16.03", "hi": "16.03"}, {"en": "17.03", "hi": "17.03"}, {"en": "21.03", "hi": "21.03"}]}, {"id": "maths-sequences-series_Q292", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^272 is divided by prime 7:", "hi": "[ओलंपियाड] 5^272 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sequences-series_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sequences-series_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "29", "hi": "29"}, {"en": "36", "hi": "36"}, {"en": "181440", "hi": "181440"}]}, {"id": "maths-sequences-series_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + 10i)| ≤ 6, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 10i)| ≤ 6 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "16.47", "hi": "16.47"}, {"en": "31.47", "hi": "31.47"}, {"en": "28.47", "hi": "28.47"}, {"en": "22.47", "hi": "22.47"}]}, {"id": "maths-sequences-series_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^760 is divided by prime 19:", "hi": "[ओलंपियाड] 5^760 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "17", "hi": "17"}]}, {"id": "maths-sequences-series_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "220", "hi": "220"}, {"en": "206", "hi": "206"}, {"en": "210", "hi": "210"}, {"en": "5040", "hi": "5040"}]}, {"id": "maths-sequences-series_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + -11i)| ≤ 1, maximum value of |z − (-12 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -11i)| ≤ 1 हो, तो |z − (-12 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "21.25", "hi": "21.25"}, {"en": "24.25", "hi": "24.25"}, {"en": "20.25", "hi": "20.25"}, {"en": "19.25", "hi": "19.25"}]}, {"id": "maths-sequences-series_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^911 is divided by prime 19:", "hi": "[ओलंपियाड] 2^911 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sequences-series_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}]}], "answerKeys": {"maths-sequences-series_Q001": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.04 + 2 = 15.04.", "hi": "अधिकतम = 13.04 + 2 = 15.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.04।"]}}, "maths-sequences-series_Q002": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^86 ≡ 16^6 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^86 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q003": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-sequences-series_Q004": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-sequences-series_Q005": {"correctOption": 0, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q006": {"correctOption": 3, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-sequences-series_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.1 + 5 = 26.1.", "hi": "अधिकतम = 21.1 + 5 = 26.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.1।"]}}, "maths-sequences-series_Q008": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^135 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^135 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q009": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-sequences-series_Q010": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-sequences-series_Q011": {"correctOption": 1, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q012": {"correctOption": 0, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-sequences-series_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.0 + 6 = 26.0.", "hi": "अधिकतम = 20.0 + 6 = 26.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.0।"]}}, "maths-sequences-series_Q014": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^380 ≡ 5^2 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 5^380 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q015": {"correctOption": 1, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-sequences-series_Q016": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-sequences-series_Q017": {"correctOption": 3, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q018": {"correctOption": 2, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-sequences-series_Q019": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.62 + 5 = 25.62.", "hi": "अधिकतम = 20.62 + 5 = 25.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.62।"]}}, "maths-sequences-series_Q020": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^531 ≡ 5^9 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 5^531 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q021": {"correctOption": 0, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-sequences-series_Q022": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-sequences-series_Q023": {"correctOption": 0, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q024": {"correctOption": 0, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-sequences-series_Q025": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.83 + 2 = 4.83.", "hi": "अधिकतम = 2.83 + 2 = 4.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.83।"]}}, "maths-sequences-series_Q026": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^494 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^494 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q027": {"correctOption": 1, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-sequences-series_Q028": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-sequences-series_Q029": {"correctOption": 2, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q030": {"correctOption": 3, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-sequences-series_Q031": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.04 + 2 = 14.04.", "hi": "अधिकतम = 12.04 + 2 = 14.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.04।"]}}, "maths-sequences-series_Q032": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^499 ≡ 11^13 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 11^499 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-sequences-series_Q033": {"correctOption": 0, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-sequences-series_Q034": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-sequences-series_Q035": {"correctOption": 1, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q036": {"correctOption": 2, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-sequences-series_Q037": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.28 + 6 = 22.28.", "hi": "अधिकतम = 16.28 + 6 = 22.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.28।"]}}, "maths-sequences-series_Q038": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^435 ≡ 8^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 8^435 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q039": {"correctOption": 0, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-sequences-series_Q040": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-sequences-series_Q041": {"correctOption": 2, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q042": {"correctOption": 2, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-sequences-series_Q043": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 2 = 19.46.", "hi": "अधिकतम = 17.46 + 2 = 19.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.46।"]}}, "maths-sequences-series_Q044": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^283 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^283 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sequences-series_Q045": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-sequences-series_Q046": {"correctOption": 2, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q047": {"correctOption": 1, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-sequences-series_Q048": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.6 + 4 = 12.6.", "hi": "अधिकतम = 8.6 + 4 = 12.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.6।"]}}, "maths-sequences-series_Q049": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^217 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^217 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q050": {"correctOption": 0, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-sequences-series_Q051": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-sequences-series_Q052": {"correctOption": 2, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q053": {"correctOption": 2, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-sequences-series_Q054": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.0 + 3 = 11.0.", "hi": "अधिकतम = 8.0 + 3 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-sequences-series_Q055": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^378 ≡ 4^10 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 4^378 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sequences-series_Q056": {"correctOption": 2, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-sequences-series_Q057": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-sequences-series_Q058": {"correctOption": 0, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q059": {"correctOption": 0, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-sequences-series_Q060": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.88 + 4 = 24.88.", "hi": "अधिकतम = 20.88 + 4 = 24.88।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.88."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.88।"]}}, "maths-sequences-series_Q061": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^344 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^344 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q062": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-sequences-series_Q063": {"correctOption": 0, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q064": {"correctOption": 3, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-sequences-series_Q065": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.87 + 4 = 18.87.", "hi": "अधिकतम = 14.87 + 4 = 18.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.87।"]}}, "maths-sequences-series_Q066": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^817 ≡ 4^1 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 4^817 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q067": {"correctOption": 1, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-sequences-series_Q068": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-sequences-series_Q069": {"correctOption": 1, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q070": {"correctOption": 1, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-sequences-series_Q071": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.83 + 6 = 8.83.", "hi": "अधिकतम = 2.83 + 6 = 8.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.83।"]}}, "maths-sequences-series_Q072": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^962 ≡ 3^2 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^962 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sequences-series_Q073": {"correctOption": 1, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-sequences-series_Q074": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-sequences-series_Q075": {"correctOption": 3, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q076": {"correctOption": 1, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-sequences-series_Q077": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.04 + 2 = 14.04.", "hi": "अधिकतम = 12.04 + 2 = 14.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.04।"]}}, "maths-sequences-series_Q078": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1027 ≡ 9^3 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 9^1027 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sequences-series_Q079": {"correctOption": 2, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-sequences-series_Q080": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-sequences-series_Q081": {"correctOption": 3, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q082": {"correctOption": 1, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-sequences-series_Q083": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.0 + 1 = 11.0.", "hi": "अधिकतम = 10.0 + 1 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-sequences-series_Q084": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^485 ≡ 2^5 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 2^485 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q085": {"correctOption": 3, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-sequences-series_Q086": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-sequences-series_Q087": {"correctOption": 1, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q088": {"correctOption": 3, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-sequences-series_Q089": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 1.0 + 5 = 6.0.", "hi": "अधिकतम = 1.0 + 5 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-sequences-series_Q090": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^82 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^82 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q091": {"correctOption": 0, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-sequences-series_Q092": {"correctOption": 3, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q093": {"correctOption": 1, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-sequences-series_Q094": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.6 + 6 = 19.6.", "hi": "अधिकतम = 13.6 + 6 = 19.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.6।"]}}, "maths-sequences-series_Q095": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^106 ≡ 6^6 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 6^106 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sequences-series_Q096": {"correctOption": 3, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-sequences-series_Q097": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-sequences-series_Q098": {"correctOption": 1, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q099": {"correctOption": 3, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-sequences-series_Q100": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.04 + 4 = 28.04.", "hi": "अधिकतम = 24.04 + 4 = 28.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.04।"]}}, "maths-sequences-series_Q101": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^756 ≡ 8^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 8^756 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q102": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-sequences-series_Q103": {"correctOption": 0, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-sequences-series_Q104": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.93 + 1 = 22.93.", "hi": "अधिकतम = 21.93 + 1 = 22.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.93।"]}}, "maths-sequences-series_Q105": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^77 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^77 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q106": {"correctOption": 2, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-sequences-series_Q107": {"correctOption": 1, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q108": {"correctOption": 0, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-sequences-series_Q109": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.89 + 4 = 17.89.", "hi": "अधिकतम = 13.89 + 4 = 17.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.89।"]}}, "maths-sequences-series_Q110": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^931 ≡ 3^3 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 3^931 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q111": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-sequences-series_Q112": {"correctOption": 1, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q113": {"correctOption": 2, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-sequences-series_Q114": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.04 + 1 = 14.04.", "hi": "अधिकतम = 13.04 + 1 = 14.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.04।"]}}, "maths-sequences-series_Q115": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^291 ≡ 2^3 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 2^291 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sequences-series_Q116": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-sequences-series_Q117": {"correctOption": 0, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q118": {"correctOption": 2, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-sequences-series_Q119": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.76 + 4 = 18.76.", "hi": "अधिकतम = 14.76 + 4 = 18.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.76।"]}}, "maths-sequences-series_Q120": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^262 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^262 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q121": {"correctOption": 2, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q122": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.02 + 1 = 25.02.", "hi": "अधिकतम = 24.02 + 1 = 25.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.02।"]}}, "maths-sequences-series_Q123": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^95 ≡ 2^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 2^95 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q124": {"correctOption": 1, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q125": {"correctOption": 0, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-sequences-series_Q126": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.04 + 5 = 19.04.", "hi": "अधिकतम = 14.04 + 5 = 19.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.04।"]}}, "maths-sequences-series_Q127": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^919 ≡ 7^7 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 7^919 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q128": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q129": {"correctOption": 2, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-sequences-series_Q130": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.87 + 4 = 22.87.", "hi": "अधिकतम = 18.87 + 4 = 22.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.87।"]}}, "maths-sequences-series_Q131": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^1448 ≡ 8^8 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 8^1448 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-sequences-series_Q132": {"correctOption": 2, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-sequences-series_Q133": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.0 + 1 = 6.0.", "hi": "अधिकतम = 5.0 + 1 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-sequences-series_Q134": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^284 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^284 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sequences-series_Q135": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-sequences-series_Q136": {"correctOption": 3, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q137": {"correctOption": 3, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-sequences-series_Q138": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.4 + 3 = 14.4.", "hi": "अधिकतम = 11.4 + 3 = 14.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.4।"]}}, "maths-sequences-series_Q139": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^214 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^214 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q140": {"correctOption": 2, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q141": {"correctOption": 0, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-sequences-series_Q142": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 23.02 + 1 = 24.02.", "hi": "अधिकतम = 23.02 + 1 = 24.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.02।"]}}, "maths-sequences-series_Q143": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^477 ≡ 13^9 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 13^477 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-sequences-series_Q144": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-sequences-series_Q145": {"correctOption": 2, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-sequences-series_Q146": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.68 + 5 = 23.68.", "hi": "अधिकतम = 18.68 + 5 = 23.68।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.68."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.68।"]}}, "maths-sequences-series_Q147": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^472 ≡ 16^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^472 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q148": {"correctOption": 2, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-sequences-series_Q149": {"correctOption": 1, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q150": {"correctOption": 2, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-sequences-series_Q151": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.13 + 2 = 17.13.", "hi": "अधिकतम = 15.13 + 2 = 17.13।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.13."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.13।"]}}, "maths-sequences-series_Q152": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^35 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^35 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q153": {"correctOption": 0, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q154": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.3 + 1 = 16.3.", "hi": "अधिकतम = 15.3 + 1 = 16.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.3।"]}}, "maths-sequences-series_Q155": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^260 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^260 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q156": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.02 + 1 = 21.02.", "hi": "अधिकतम = 20.02 + 1 = 21.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.02।"]}}, "maths-sequences-series_Q157": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^487 ≡ 9^7 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 9^487 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sequences-series_Q158": {"correctOption": 0, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q159": {"correctOption": 3, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-sequences-series_Q160": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.25 + 3 = 11.25.", "hi": "अधिकतम = 8.25 + 3 = 11.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.25।"]}}, "maths-sequences-series_Q161": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^149 ≡ 3^5 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 3^149 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sequences-series_Q162": {"correctOption": 3, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-sequences-series_Q163": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-sequences-series_Q164": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 23.02 + 3 = 26.02.", "hi": "अधिकतम = 23.02 + 3 = 26.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.02।"]}}, "maths-sequences-series_Q165": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^437 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^437 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q166": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-sequences-series_Q167": {"correctOption": 2, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q168": {"correctOption": 1, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-sequences-series_Q169": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.22 + 4 = 13.22.", "hi": "अधिकतम = 9.22 + 4 = 13.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.22।"]}}, "maths-sequences-series_Q170": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^163 ≡ 10^7 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 10^163 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q171": {"correctOption": 2, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q172": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.1 + 2 = 7.1.", "hi": "अधिकतम = 5.1 + 2 = 7.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.1।"]}}, "maths-sequences-series_Q173": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^865 ≡ 10^1 ≡ 10 (mod 19).", "hi": "फर्मा प्रमेय से 10^865 ≡ 10 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q174": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-sequences-series_Q175": {"correctOption": 3, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q176": {"correctOption": 3, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-sequences-series_Q177": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.6 + 1 = 14.6.", "hi": "अधिकतम = 13.6 + 1 = 14.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.6।"]}}, "maths-sequences-series_Q178": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^159 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^159 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q179": {"correctOption": 0, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-sequences-series_Q180": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.93 + 1 = 14.93.", "hi": "अधिकतम = 13.93 + 1 = 14.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.93।"]}}, "maths-sequences-series_Q181": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^400 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^400 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q182": {"correctOption": 1, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q183": {"correctOption": 1, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-sequences-series_Q184": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.02 + 2 = 25.02.", "hi": "अधिकतम = 23.02 + 2 = 25.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.02।"]}}, "maths-sequences-series_Q185": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^841 ≡ 10^9 ≡ 7 (mod 17).", "hi": "फर्मा प्रमेय से 10^841 ≡ 7 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-sequences-series_Q186": {"correctOption": 3, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-sequences-series_Q187": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.65 + 1 = 13.65.", "hi": "अधिकतम = 12.65 + 1 = 13.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.65।"]}}, "maths-sequences-series_Q188": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^409 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^409 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sequences-series_Q189": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-sequences-series_Q190": {"correctOption": 1, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q191": {"correctOption": 2, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-sequences-series_Q192": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 4 = 15.4.", "hi": "अधिकतम = 11.4 + 4 = 15.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.4।"]}}, "maths-sequences-series_Q193": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^355 ≡ 4^7 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^355 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q194": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-sequences-series_Q195": {"correctOption": 0, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q196": {"correctOption": 0, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-sequences-series_Q197": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.47 + 2 = 24.47.", "hi": "अधिकतम = 22.47 + 2 = 24.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.47।"]}}, "maths-sequences-series_Q198": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1025 ≡ 8^1 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 8^1025 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sequences-series_Q199": {"correctOption": 0, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q200": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.0 + 2 = 12.0.", "hi": "अधिकतम = 10.0 + 2 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-sequences-series_Q201": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^183 ≡ 12^3 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^183 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-sequences-series_Q202": {"correctOption": 1, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q203": {"correctOption": 2, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-sequences-series_Q204": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.23 + 4 = 19.23.", "hi": "अधिकतम = 15.23 + 4 = 19.23।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.23."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.23।"]}}, "maths-sequences-series_Q205": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^566 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^566 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q206": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-sequences-series_Q207": {"correctOption": 2, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q208": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.25 + 4 = 22.25.", "hi": "अधिकतम = 18.25 + 4 = 22.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.25।"]}}, "maths-sequences-series_Q209": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^33 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^33 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q210": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-sequences-series_Q211": {"correctOption": 1, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-sequences-series_Q212": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.37 + 6 = 18.37.", "hi": "अधिकतम = 12.37 + 6 = 18.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.37।"]}}, "maths-sequences-series_Q213": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^1256 ≡ 11^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 11^1256 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sequences-series_Q214": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-sequences-series_Q215": {"correctOption": 2, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q216": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 25.81 + 5 = 30.81.", "hi": "अधिकतम = 25.81 + 5 = 30.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.81।"]}}, "maths-sequences-series_Q217": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^401 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^401 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q218": {"correctOption": 3, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-sequences-series_Q219": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 4 = 23.42.", "hi": "अधिकतम = 19.42 + 4 = 23.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.42।"]}}, "maths-sequences-series_Q220": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^285 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^285 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q221": {"correctOption": 3, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-sequences-series_Q222": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 6 = 10.24.", "hi": "अधिकतम = 4.24 + 6 = 10.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.24।"]}}, "maths-sequences-series_Q223": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^471 ≡ 4^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 4^471 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q224": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.52 + 6 = 26.52.", "hi": "अधिकतम = 20.52 + 6 = 26.52।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.52."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.52।"]}}, "maths-sequences-series_Q225": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1219 ≡ 18^13 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 18^1219 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-sequences-series_Q226": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-sequences-series_Q227": {"correctOption": 0, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q228": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-sequences-series_Q229": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^290 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^290 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q230": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-sequences-series_Q231": {"correctOption": 2, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-sequences-series_Q232": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.25 + 3 = 11.25.", "hi": "अधिकतम = 8.25 + 3 = 11.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.25।"]}}, "maths-sequences-series_Q233": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^441 ≡ 2^9 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 2^441 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sequences-series_Q234": {"correctOption": 1, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q235": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.42 + 5 = 24.42.", "hi": "अधिकतम = 19.42 + 5 = 24.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.42।"]}}, "maths-sequences-series_Q236": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^466 ≡ 11^10 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 11^466 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sequences-series_Q237": {"correctOption": 2, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sequences-series_Q238": {"correctOption": 3, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-sequences-series_Q239": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.54 + 5 = 13.54.", "hi": "अधिकतम = 8.54 + 5 = 13.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.54।"]}}, "maths-sequences-series_Q240": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^319 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^319 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sequences-series_Q241": {"correctOption": 0, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q242": {"correctOption": 2, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-sequences-series_Q243": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.0 + 4 = 21.0.", "hi": "अधिकतम = 17.0 + 4 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-sequences-series_Q244": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^861 ≡ 3^15 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 3^861 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-sequences-series_Q245": {"correctOption": 0, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q246": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.0 + 4 = 16.0.", "hi": "अधिकतम = 12.0 + 4 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-sequences-series_Q247": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^290 ≡ 14^2 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 14^290 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sequences-series_Q248": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.65 + 1 = 13.65.", "hi": "अधिकतम = 12.65 + 1 = 13.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.65।"]}}, "maths-sequences-series_Q249": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^207 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^207 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q250": {"correctOption": 2, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q251": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.0 + 6 = 11.0.", "hi": "अधिकतम = 5.0 + 6 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-sequences-series_Q252": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^397 ≡ 12^13 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 12^397 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-sequences-series_Q253": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-sequences-series_Q254": {"correctOption": 2, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q255": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.0 + 4 = 9.0.", "hi": "अधिकतम = 5.0 + 4 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-sequences-series_Q256": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^341 ≡ 7^1 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 7^341 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-sequences-series_Q257": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-sequences-series_Q258": {"correctOption": 1, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-sequences-series_Q259": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.19 + 1 = 24.19.", "hi": "अधिकतम = 23.19 + 1 = 24.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.19।"]}}, "maths-sequences-series_Q260": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^103 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^103 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q261": {"correctOption": 1, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q262": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.32 + 1 = 15.32.", "hi": "अधिकतम = 14.32 + 1 = 15.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.32।"]}}, "maths-sequences-series_Q263": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^105 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^105 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q264": {"correctOption": 3, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q265": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.49 + 4 = 20.49.", "hi": "अधिकतम = 16.49 + 4 = 20.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.49।"]}}, "maths-sequences-series_Q266": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1039 ≡ 8^15 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 8^1039 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sequences-series_Q267": {"correctOption": 2, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sequences-series_Q268": {"correctOption": 1, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-sequences-series_Q269": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.12 + 5 = 9.12.", "hi": "अधिकतम = 4.12 + 5 = 9.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.12।"]}}, "maths-sequences-series_Q270": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^169 ≡ 3^9 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 3^169 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-sequences-series_Q271": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-sequences-series_Q272": {"correctOption": 3, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-sequences-series_Q273": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.0 + 3 = 24.0.", "hi": "अधिकतम = 21.0 + 3 = 24.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.0।"]}}, "maths-sequences-series_Q274": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^61 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^61 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sequences-series_Q275": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.63 + 2 = 12.63.", "hi": "अधिकतम = 10.63 + 2 = 12.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.63।"]}}, "maths-sequences-series_Q276": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^383 ≡ 9^5 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 9^383 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sequences-series_Q277": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-sequences-series_Q278": {"correctOption": 2, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q279": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.4 + 3 = 24.4.", "hi": "अधिकतम = 21.4 + 3 = 24.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.4।"]}}, "maths-sequences-series_Q280": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^787 ≡ 12^7 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^787 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-sequences-series_Q281": {"correctOption": 0, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sequences-series_Q282": {"correctOption": 2, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-sequences-series_Q283": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.9 + 1 = 10.9.", "hi": "अधिकतम = 9.9 + 1 = 10.9।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.9."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.9।"]}}, "maths-sequences-series_Q284": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^258 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^258 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sequences-series_Q285": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-sequences-series_Q286": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 4 = 11.07.", "hi": "अधिकतम = 7.07 + 4 = 11.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.07।"]}}, "maths-sequences-series_Q287": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^187 ≡ 3^7 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 3^187 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sequences-series_Q288": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-sequences-series_Q289": {"correctOption": 3, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q290": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-sequences-series_Q291": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.03 + 1 = 18.03.", "hi": "अधिकतम = 17.03 + 1 = 18.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.03।"]}}, "maths-sequences-series_Q292": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^272 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^272 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sequences-series_Q293": {"correctOption": 3, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sequences-series_Q294": {"correctOption": 2, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-sequences-series_Q295": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.47 + 6 = 28.47.", "hi": "अधिकतम = 22.47 + 6 = 28.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.47।"]}}, "maths-sequences-series_Q296": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^760 ≡ 5^4 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 5^760 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-sequences-series_Q297": {"correctOption": 2, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-sequences-series_Q298": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.25 + 1 = 21.25.", "hi": "अधिकतम = 20.25 + 1 = 21.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.25।"]}}, "maths-sequences-series_Q299": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^911 ≡ 2^11 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 2^911 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sequences-series_Q300": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-sequences-series"] = {
+  "questions": [
+    {
+      "id": "maths-sequences-series_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In an arithmetic progression, the 3th term is 5 and the 5th term is 3. Find the sum of the first 8 terms.",
+        "hi": "एक समांतर श्रेणी का 3वाँ पद 5 और 5वाँ पद 3 है। इसके प्रथम 8 पदों का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the sum to infinity of the geometric progression: 3, 3/2, 3/4, ...",
+        "hi": "गुणोत्तर श्रेणी 3, 3/2, 3/4, ... का अनंत तक योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q003",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "AP Linearity",
+      "question": {
+        "en": "If the nth term of a sequence is T_n = an + b (where a, b are constants), what type of sequence is it?",
+        "hi": "यदि किसी अनुक्रम का n-वाँ पद T_n = an + b (जहाँ a, b अचर हैं) है, तो यह किस प्रकार का अनुक्रम है?"
+      },
+      "options": [
+        {
+          "en": "Arithmetic Progression with common difference a",
+          "hi": "सार्वअंतर a वाली समांतर श्रेणी (AP)"
+        },
+        {
+          "en": "Geometric Progression with ratio a",
+          "hi": "सार्वअनुपात a वाली गुणोत्तर श्रेणी"
+        },
+        {
+          "en": "Harmonic Progression",
+          "hi": "हरात्मक श्रेणी"
+        },
+        {
+          "en": "Fibonacci sequence",
+          "hi": "फिबोनाची अनुक्रम"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q004",
+      "difficulty": "Easy",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Equality Condition",
+      "question": {
+        "en": "For positive real numbers a and b, when does the Arithmetic Mean equal the Geometric Mean (AM = GM)?",
+        "hi": "धनात्मक वास्तविक संख्याओं a और b के लिए समांतर माध्य (AM) और गुणोत्तर माध्य (GM) कब बराबर होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Whenever a + b = 1",
+          "hi": "जब भी a + b = 1 हो"
+        },
+        {
+          "en": "Whenever ab = 1",
+          "hi": "जब भी ab = 1 हो"
+        },
+        {
+          "en": "For all distinct positive a, b",
+          "hi": "सभी भिन्न धनात्मक a, b के लिए"
+        },
+        {
+          "en": "If and only if a = b",
+          "hi": "यदि और केवल यदि a = b"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q005",
+      "difficulty": "Medium",
+      "topic": "Infinite GP",
+      "subtopic": "Convergence Domain",
+      "question": {
+        "en": "For what values of common ratio r does the infinite geometric series a + ar + ar² + ... (a ≠ 0) converge?",
+        "hi": "सार्वअनुपात r के किन मानों के लिए अनंत गुणोत्तर श्रेणी a + ar + ar² + ... (a ≠ 0) अभिसारी होती है?"
+      },
+      "options": [
+        {
+          "en": "|r| ≤ 1",
+          "hi": "|r| ≤ 1"
+        },
+        {
+          "en": "r > 1",
+          "hi": "r > 1"
+        },
+        {
+          "en": "|r| < 1 (i.e., −1 < r < 1)",
+          "hi": "|r| < 1 (अर्थात −1 < r < 1)"
+        },
+        {
+          "en": "r > 0 only",
+          "hi": "केवल r > 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q006",
+      "difficulty": "Medium",
+      "topic": "AM, GM, HM",
+      "subtopic": "Mean Inequality & Relation",
+      "question": {
+        "en": "For any two distinct positive numbers, how are their AM (A), GM (G), and HM (H) related?",
+        "hi": "किन्हीं दो भिन्न धनात्मक संख्याओं के समांतर माध्य (A), गुणोत्तर माध्य (G) और हरात्मक माध्य (H) में क्या संबंध होता है?"
+      },
+      "options": [
+        {
+          "en": "A² = GH and H > G > A",
+          "hi": "A² = GH तथा H > G > A"
+        },
+        {
+          "en": "G = (A+H)/2 and A < G < H",
+          "hi": "G = (A+H)/2 तथा A < G < H"
+        },
+        {
+          "en": "G² = AH and A > G > H",
+          "hi": "G² = AH तथा A > G > H"
+        },
+        {
+          "en": "H² = AG and A > H > G",
+          "hi": "H² = AG तथा A > H > G"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q007",
+      "difficulty": "Hard",
+      "topic": "Sum of Squares",
+      "subtopic": "Quadratic Sum Formula",
+      "question": {
+        "en": "Which closed-form expression equals ∑_{k=1}^n k²?",
+        "hi": "निम्नलिखित में से कौन सा सूत्र ∑_{k=1}^n k² के बराबर है?"
+      },
+      "options": [
+        {
+          "en": "n²(n + 1)² / 4",
+          "hi": "n²(n + 1)² / 4"
+        },
+        {
+          "en": "n(n + 1) / 2",
+          "hi": "n(n + 1) / 2"
+        },
+        {
+          "en": "n(n + 1)(2n + 1) / 6",
+          "hi": "n(n + 1)(2n + 1) / 6"
+        },
+        {
+          "en": "n(n + 1)(n + 2) / 6",
+          "hi": "n(n + 1)(n + 2) / 6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Harmonic Progression",
+      "subtopic": "Reciprocal AP Property",
+      "question": {
+        "en": "If a, b, c are in Harmonic Progression (HP), then a/(b+c), b/(c+a), c/(a+b) are in:",
+        "hi": "यदि a, b, c हरात्मक श्रेणी (HP) में हैं, तो a/(b+c), b/(c+a), c/(a+b) किस श्रेणी में होंगे?"
+      },
+      "options": [
+        {
+          "en": "Arithmetic Progression (AP)",
+          "hi": "समांतर श्रेणी (AP) में"
+        },
+        {
+          "en": "Harmonic Progression (HP)",
+          "hi": "हरात्मक श्रेणी (HP) में"
+        },
+        {
+          "en": "Geometric Progression (GP)",
+          "hi": "गुणोत्तर श्रेणी (GP) में"
+        },
+        {
+          "en": "Neither AP, GP, nor HP",
+          "hi": "न AP, न GP, न HP में"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q009",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 10th term of an AP with first term 3 and common difference 2 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में प्रथम पद 3 और सार्वअंतर 2 वाली समांतर श्रेणी का 10-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q010",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 10 terms of the AP starting at 2 with common difference 3 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में प्रथम पद 2 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 10 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "155",
+          "hi": "155"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        },
+        {
+          "en": "310",
+          "hi": "310"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q011",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 6 and common ratio 1/2 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में प्रथम पद 6 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q012",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in an algebraic exercise, find the minimum possible value of 2x + 8/x.",
+        "hi": "एक बीजगणितीय अभ्यास में धनात्मक वास्तविक संख्या x के लिए 2x + 8/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q013",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{9} 1 / [k(k + 1)] in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में श्रेणी ∑_{k=1}^{9} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "10/11",
+          "hi": "10/11"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q014",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in an algebraic exercise have product 8. What is the middle term?",
+        "hi": "एक बीजगणितीय अभ्यास में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 8 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q015",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 11 positive odd integers in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में प्रथम 11 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "123",
+          "hi": "123"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q016",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 4³ in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में 1³ + 2³ + ... + 4³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q017",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 3n in an algebraic exercise, find its 5th term.",
+        "hi": "एक बीजगणितीय अभ्यास में यदि किसी AP के n पदों का योग S_n = 2n² + 3n है, तो इसका 5-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q018",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 4 and 12 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में 4 और 12 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q019",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में अनंत श्रेणी 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q020",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 3 arithmetic means are inserted between 4 and 12 in an algebraic exercise, find the 2nd arithmetic mean.",
+        "hi": "एक बीजगणितीय अभ्यास में यदि 4 और 12 के बीच 3 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q021",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 13th term of an AP with first term 4 and common difference 2 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में प्रथम पद 4 और सार्वअंतर 2 वाली समांतर श्रेणी का 13-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q022",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 12 terms of the AP starting at 2 with common difference 4 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में प्रथम पद 2 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 12 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300",
+          "hi": "300"
+        },
+        {
+          "en": "276",
+          "hi": "276"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        },
+        {
+          "en": "576",
+          "hi": "576"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q023",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 9 and common ratio 1/2 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में प्रथम पद 9 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q024",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a coordinate geometry problem, find the minimum possible value of 3x + 12/x.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में धनात्मक वास्तविक संख्या x के लिए 3x + 12/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q025",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{12} 1 / [k(k + 1)] for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में श्रेणी ∑_{k=1}^{12} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/14",
+          "hi": "13/14"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q026",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a coordinate geometry problem have product 8. What is the middle term?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 8 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q027",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 13 positive odd integers for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में प्रथम 13 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "182",
+          "hi": "182"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "171",
+          "hi": "171"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q028",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 5³ for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में 1³ + 2³ + ... + 5³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "450",
+          "hi": "450"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q029",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 3n for a coordinate geometry problem, find its 6th term.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि किसी AP के n पदों का योग S_n = 3n² + 3n है, तो इसका 6-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q030",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 6 and 18 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में 6 और 18 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q031",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में अनंत श्रेणी 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q032",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 4 arithmetic means are inserted between 5 and 15 for a coordinate geometry problem, find the 2nd arithmetic mean.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में यदि 5 और 15 के बीच 4 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q033",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 16th term of an AP with first term 5 and common difference 2 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान प्रथम पद 5 और सार्वअंतर 2 वाली समांतर श्रेणी का 16-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q034",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 14 terms of the AP starting at 2 with common difference 5 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान प्रथम पद 2 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 14 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "497",
+          "hi": "497"
+        },
+        {
+          "en": "483",
+          "hi": "483"
+        },
+        {
+          "en": "469",
+          "hi": "469"
+        },
+        {
+          "en": "966",
+          "hi": "966"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q035",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 12 and common ratio 1/2 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान प्रथम पद 12 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q036",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x during an analytical derivation, find the minimum possible value of 4x + 16/x.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान धनात्मक वास्तविक संख्या x के लिए 4x + 16/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q037",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{15} 1 / [k(k + 1)] during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान श्रेणी ∑_{k=1}^{15} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/17",
+          "hi": "16/17"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "15/16",
+          "hi": "15/16"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q038",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP during an analytical derivation have product 8. What is the middle term?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 8 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q039",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 15 positive odd integers during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान प्रथम 15 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "224",
+          "hi": "224"
+        },
+        {
+          "en": "227",
+          "hi": "227"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q040",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 6³ during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान 1³ + 2³ + ... + 6³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "477",
+          "hi": "477"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q041",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 3n during an analytical derivation, find its 7th term.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि किसी AP के n पदों का योग S_n = 4n² + 3n है, तो इसका 7-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "217",
+          "hi": "217"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q042",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 8 and 24 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान 8 और 24 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q043",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान अनंत श्रेणी 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "25/9",
+          "hi": "25/9"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q044",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 5 arithmetic means are inserted between 6 and 18 during an analytical derivation, find the 2nd arithmetic mean.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान यदि 6 और 18 के बीच 5 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q045",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 19th term of an AP with first term 6 and common difference 2 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में प्रथम पद 6 और सार्वअंतर 2 वाली समांतर श्रेणी का 19-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q046",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 16 terms of the AP starting at 2 with common difference 6 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में प्रथम पद 2 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 16 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "768",
+          "hi": "768"
+        },
+        {
+          "en": "736",
+          "hi": "736"
+        },
+        {
+          "en": "752",
+          "hi": "752"
+        },
+        {
+          "en": "1504",
+          "hi": "1504"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q047",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 15 and common ratio 1/2 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में प्रथम पद 15 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q048",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in a standard JEE practice problem, find the minimum possible value of 5x + 20/x.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में धनात्मक वास्तविक संख्या x के लिए 5x + 20/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q049",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{18} 1 / [k(k + 1)] in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में श्रेणी ∑_{k=1}^{18} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/19",
+          "hi": "18/19"
+        },
+        {
+          "en": "19/20",
+          "hi": "19/20"
+        },
+        {
+          "en": "1/19",
+          "hi": "1/19"
+        },
+        {
+          "en": "17/18",
+          "hi": "17/18"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q050",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in a standard JEE practice problem have product 8. What is the middle term?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 8 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q051",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 17 positive odd integers in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में प्रथम 17 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "306",
+          "hi": "306"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        },
+        {
+          "en": "291",
+          "hi": "291"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q052",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 7³ in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में 1³ + 2³ + ... + 7³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "833",
+          "hi": "833"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "784",
+          "hi": "784"
+        },
+        {
+          "en": "1568",
+          "hi": "1568"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q053",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 3n in a standard JEE practice problem, find its 8th term.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि किसी AP के n पदों का योग S_n = 5n² + 3n है, तो इसका 8-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "344",
+          "hi": "344"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q054",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 10 and 30 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में 10 और 30 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q055",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में अनंत श्रेणी 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "41/16",
+          "hi": "41/16"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "25/16",
+          "hi": "25/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q056",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 6 arithmetic means are inserted between 7 and 21 in a standard JEE practice problem, find the 2nd arithmetic mean.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में यदि 7 और 21 के बीच 6 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q057",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 22th term of an AP with first term 7 and common difference 2 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में प्रथम पद 7 और सार्वअंतर 2 वाली समांतर श्रेणी का 22-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q058",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 18 terms of the AP starting at 2 with common difference 3 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में प्रथम पद 2 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 18 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "495",
+          "hi": "495"
+        },
+        {
+          "en": "513",
+          "hi": "513"
+        },
+        {
+          "en": "477",
+          "hi": "477"
+        },
+        {
+          "en": "990",
+          "hi": "990"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q059",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 18 and common ratio 1/2 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में प्रथम पद 18 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q060",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x within a discrete mathematical model, find the minimum possible value of 6x + 24/x.",
+        "hi": "एक विविक्त गणितीय मॉडल में धनात्मक वास्तविक संख्या x के लिए 6x + 24/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q061",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{21} 1 / [k(k + 1)] within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में श्रेणी ∑_{k=1}^{21} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22/23",
+          "hi": "22/23"
+        },
+        {
+          "en": "21/22",
+          "hi": "21/22"
+        },
+        {
+          "en": "1/22",
+          "hi": "1/22"
+        },
+        {
+          "en": "20/21",
+          "hi": "20/21"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q062",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP within a discrete mathematical model have product 27. What is the middle term?",
+        "hi": "एक विविक्त गणितीय मॉडल में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 27 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q063",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 19 positive odd integers within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में प्रथम 19 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "380",
+          "hi": "380"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "363",
+          "hi": "363"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q064",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 8³ within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में 1³ + 2³ + ... + 8³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1296",
+          "hi": "1296"
+        },
+        {
+          "en": "1360",
+          "hi": "1360"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "2592",
+          "hi": "2592"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q065",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 4n within a discrete mathematical model, find its 9th term.",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि किसी AP के n पदों का योग S_n = 2n² + 4n है, तो इसका 9-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q066",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 12 and 36 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में 12 और 36 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q067",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में अनंत श्रेणी 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "36/25",
+          "hi": "36/25"
+        },
+        {
+          "en": "61/25",
+          "hi": "61/25"
+        },
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q068",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 7 arithmetic means are inserted between 4 and 20 within a discrete mathematical model, find the 2nd arithmetic mean.",
+        "hi": "एक विविक्त गणितीय मॉडल में यदि 4 और 20 के बीच 7 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q069",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 25th term of an AP with first term 8 and common difference 2 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में प्रथम पद 8 और सार्वअंतर 2 वाली समांतर श्रेणी का 25-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q070",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 10 terms of the AP starting at 3 with common difference 4 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में प्रथम पद 3 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 10 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220",
+          "hi": "220"
+        },
+        {
+          "en": "210",
+          "hi": "210"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "420",
+          "hi": "420"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q071",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 21 and common ratio 1/2 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में प्रथम पद 21 और सार्वअनुपात 1/2 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q072",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a competitive exam test item, find the minimum possible value of 4x + 16/x.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में धनात्मक वास्तविक संख्या x के लिए 4x + 16/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q073",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{24} 1 / [k(k + 1)] for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में श्रेणी ∑_{k=1}^{24} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/26",
+          "hi": "25/26"
+        },
+        {
+          "en": "1/25",
+          "hi": "1/25"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "23/24",
+          "hi": "23/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q074",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a competitive exam test item have product 27. What is the middle term?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 27 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q075",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 21 positive odd integers for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में प्रथम 21 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "462",
+          "hi": "462"
+        },
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "440",
+          "hi": "440"
+        },
+        {
+          "en": "443",
+          "hi": "443"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate the infinite arithmetico-geometric series: 1 + 2/3 + 3/9 + 4/27 + ...",
+        "hi": "अनंत समांतर-गुणोत्तर श्रेणी 1 + 2/3 + 3/9 + 4/27 + ... का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the exact sum of the telescoping series ∑_{k=1}^{8} 1 / [k(k + 1)(k + 2)].",
+        "hi": "श्रेणी ∑_{k=1}^{8} 1 / [k(k + 1)(k + 2)] का सटीक योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "22/45",
+          "hi": "22/45"
+        },
+        {
+          "en": "11/45",
+          "hi": "11/45"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q078",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 9³ for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में 1³ + 2³ + ... + 9³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2106",
+          "hi": "2106"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "4050",
+          "hi": "4050"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q079",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 4n for a competitive exam test item, find its 5th term.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि किसी AP के n पदों का योग S_n = 3n² + 4n है, तो इसका 5-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q080",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 4 and 12 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में 4 और 12 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q081",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में अनंत श्रेणी 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "85/36",
+          "hi": "85/36"
+        },
+        {
+          "en": "49/36",
+          "hi": "49/36"
+        },
+        {
+          "en": "49/6",
+          "hi": "49/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q082",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 3 arithmetic means are inserted between 5 and 17 for a competitive exam test item, find the 2nd arithmetic mean.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में यदि 5 और 17 के बीच 3 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q083",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 10th term of an AP with first term 9 and common difference 2 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में प्रथम पद 9 और सार्वअंतर 2 वाली समांतर श्रेणी का 10-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q084",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 12 terms of the AP starting at 3 with common difference 5 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में प्रथम पद 3 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 12 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "378",
+          "hi": "378"
+        },
+        {
+          "en": "366",
+          "hi": "366"
+        },
+        {
+          "en": "354",
+          "hi": "354"
+        },
+        {
+          "en": "732",
+          "hi": "732"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q085",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 6 and common ratio 1/3 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में प्रथम पद 6 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q086",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in a geometric vector configuration, find the minimum possible value of 6x + 24/x.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में धनात्मक वास्तविक संख्या x के लिए 6x + 24/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q087",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{27} 1 / [k(k + 1)] in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में श्रेणी ∑_{k=1}^{27} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28/29",
+          "hi": "28/29"
+        },
+        {
+          "en": "1/28",
+          "hi": "1/28"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "27/28",
+          "hi": "27/28"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q088",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in a geometric vector configuration have product 27. What is the middle term?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 27 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q089",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 23 positive odd integers in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में प्रथम 23 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "552",
+          "hi": "552"
+        },
+        {
+          "en": "529",
+          "hi": "529"
+        },
+        {
+          "en": "528",
+          "hi": "528"
+        },
+        {
+          "en": "531",
+          "hi": "531"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q090",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 10³ in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में 1³ + 2³ + ... + 10³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3125",
+          "hi": "3125"
+        },
+        {
+          "en": "3025",
+          "hi": "3025"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "6050",
+          "hi": "6050"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q091",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 4n in a geometric vector configuration, find its 6th term.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि किसी AP के n पदों का योग S_n = 4n² + 4n है, तो इसका 6-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q092",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 6 and 18 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में 6 और 18 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q093",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में अनंत श्रेणी 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q094",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 4 arithmetic means are inserted between 6 and 21 in a geometric vector configuration, find the 2nd arithmetic mean.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में यदि 6 और 21 के बीच 4 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q095",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 13th term of an AP with first term 3 and common difference 4 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान प्रथम पद 3 और सार्वअंतर 4 वाली समांतर श्रेणी का 13-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q096",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 14 terms of the AP starting at 3 with common difference 6 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान प्रथम पद 3 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 14 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "588",
+          "hi": "588"
+        },
+        {
+          "en": "602",
+          "hi": "602"
+        },
+        {
+          "en": "574",
+          "hi": "574"
+        },
+        {
+          "en": "1176",
+          "hi": "1176"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q097",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 9 and common ratio 1/3 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान प्रथम पद 9 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q098",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x during a calculus boundary analysis, find the minimum possible value of 8x + 32/x.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान धनात्मक वास्तविक संख्या x के लिए 8x + 32/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q099",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{30} 1 / [k(k + 1)] during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान श्रेणी ∑_{k=1}^{30} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31/32",
+          "hi": "31/32"
+        },
+        {
+          "en": "30/31",
+          "hi": "30/31"
+        },
+        {
+          "en": "1/31",
+          "hi": "1/31"
+        },
+        {
+          "en": "29/30",
+          "hi": "29/30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q100",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP during a calculus boundary analysis have product 27. What is the middle term?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 27 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q101",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 25 positive odd integers during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान प्रथम 25 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "650",
+          "hi": "650"
+        },
+        {
+          "en": "624",
+          "hi": "624"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "627",
+          "hi": "627"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q102",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 4³ during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान 1³ + 2³ + ... + 4³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q103",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 4n during a calculus boundary analysis, find its 7th term.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि किसी AP के n पदों का योग S_n = 5n² + 4n है, तो इसका 7-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "273",
+          "hi": "273"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q104",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 8 and 24 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान 8 और 24 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q105",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान अनंत श्रेणी 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q106",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 5 arithmetic means are inserted between 7 and 25 during a calculus boundary analysis, find the 2nd arithmetic mean.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान यदि 7 और 25 के बीच 5 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q107",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 16th term of an AP with first term 4 and common difference 4 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में प्रथम पद 4 और सार्वअंतर 4 वाली समांतर श्रेणी का 16-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q108",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 16 terms of the AP starting at 3 with common difference 3 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में प्रथम पद 3 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 16 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "408",
+          "hi": "408"
+        },
+        {
+          "en": "424",
+          "hi": "424"
+        },
+        {
+          "en": "392",
+          "hi": "392"
+        },
+        {
+          "en": "816",
+          "hi": "816"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q109",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 12 and common ratio 1/3 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में प्रथम पद 12 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q110",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in a combinatorics counting task, find the minimum possible value of 10x + 40/x.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में धनात्मक वास्तविक संख्या x के लिए 10x + 40/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q111",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{33} 1 / [k(k + 1)] in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में श्रेणी ∑_{k=1}^{33} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34/35",
+          "hi": "34/35"
+        },
+        {
+          "en": "1/34",
+          "hi": "1/34"
+        },
+        {
+          "en": "33/34",
+          "hi": "33/34"
+        },
+        {
+          "en": "32/33",
+          "hi": "32/33"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q112",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in a combinatorics counting task have product 64. What is the middle term?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 64 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q113",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 27 positive odd integers in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में प्रथम 27 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "756",
+          "hi": "756"
+        },
+        {
+          "en": "728",
+          "hi": "728"
+        },
+        {
+          "en": "731",
+          "hi": "731"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q114",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 5³ in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में 1³ + 2³ + ... + 5³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "450",
+          "hi": "450"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q115",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 5n in a combinatorics counting task, find its 8th term.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि किसी AP के n पदों का योग S_n = 2n² + 5n है, तो इसका 8-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q116",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 10 and 30 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में 10 और 30 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q117",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में अनंत श्रेणी 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "25/9",
+          "hi": "25/9"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q118",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 6 arithmetic means are inserted between 4 and 25 in a combinatorics counting task, find the 2nd arithmetic mean.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में यदि 4 और 25 के बीच 6 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q119",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 19th term of an AP with first term 5 and common difference 4 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए प्रथम पद 5 और सार्वअंतर 4 वाली समांतर श्रेणी का 19-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q120",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 18 terms of the AP starting at 3 with common difference 4 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए प्रथम पद 3 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 18 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "684",
+          "hi": "684"
+        },
+        {
+          "en": "666",
+          "hi": "666"
+        },
+        {
+          "en": "648",
+          "hi": "648"
+        },
+        {
+          "en": "1332",
+          "hi": "1332"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q121",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 15 and common ratio 1/3 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए प्रथम पद 15 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45/4",
+          "hi": "45/4"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "47/2",
+          "hi": "47/2"
+        },
+        {
+          "en": "45/2",
+          "hi": "45/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q122",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a probability experiment, find the minimum possible value of 12x + 48/x.",
+        "hi": "एक प्रायिकता प्रयोग के लिए धनात्मक वास्तविक संख्या x के लिए 12x + 48/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q123",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{36} 1 / [k(k + 1)] for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए श्रेणी ∑_{k=1}^{36} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37/38",
+          "hi": "37/38"
+        },
+        {
+          "en": "1/37",
+          "hi": "1/37"
+        },
+        {
+          "en": "35/36",
+          "hi": "35/36"
+        },
+        {
+          "en": "36/37",
+          "hi": "36/37"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q124",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a probability experiment have product 64. What is the middle term?",
+        "hi": "एक प्रायिकता प्रयोग के लिए गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 64 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q125",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 29 positive odd integers for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए प्रथम 29 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "870",
+          "hi": "870"
+        },
+        {
+          "en": "841",
+          "hi": "841"
+        },
+        {
+          "en": "840",
+          "hi": "840"
+        },
+        {
+          "en": "843",
+          "hi": "843"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q126",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 6³ for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए 1³ + 2³ + ... + 6³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "477",
+          "hi": "477"
+        },
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q127",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 5n for a probability experiment, find its 9th term.",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि किसी AP के n पदों का योग S_n = 3n² + 5n है, तो इसका 9-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q128",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 12 and 36 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए 12 और 36 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q129",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए अनंत श्रेणी 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/16",
+          "hi": "25/16"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "41/16",
+          "hi": "41/16"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q130",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 7 arithmetic means are inserted between 5 and 29 for a probability experiment, find the 2nd arithmetic mean.",
+        "hi": "एक प्रायिकता प्रयोग के लिए यदि 5 और 29 के बीच 7 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q131",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 22th term of an AP with first term 6 and common difference 4 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में प्रथम पद 6 और सार्वअंतर 4 वाली समांतर श्रेणी का 22-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q132",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 10 terms of the AP starting at 4 with common difference 5 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में प्रथम पद 4 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 10 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "275",
+          "hi": "275"
+        },
+        {
+          "en": "255",
+          "hi": "255"
+        },
+        {
+          "en": "530",
+          "hi": "530"
+        },
+        {
+          "en": "265",
+          "hi": "265"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q133",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 18 and common ratio 1/3 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में प्रथम पद 18 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q134",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in an Olympiad warm-up question, find the minimum possible value of 6x + 24/x.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में धनात्मक वास्तविक संख्या x के लिए 6x + 24/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q135",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{39} 1 / [k(k + 1)] in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में श्रेणी ∑_{k=1}^{39} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40/41",
+          "hi": "40/41"
+        },
+        {
+          "en": "1/40",
+          "hi": "1/40"
+        },
+        {
+          "en": "39/40",
+          "hi": "39/40"
+        },
+        {
+          "en": "38/39",
+          "hi": "38/39"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q136",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in an Olympiad warm-up question have product 64. What is the middle term?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 64 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q137",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 31 positive odd integers in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में प्रथम 31 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "992",
+          "hi": "992"
+        },
+        {
+          "en": "960",
+          "hi": "960"
+        },
+        {
+          "en": "963",
+          "hi": "963"
+        },
+        {
+          "en": "961",
+          "hi": "961"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q138",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 7³ in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में 1³ + 2³ + ... + 7³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "833",
+          "hi": "833"
+        },
+        {
+          "en": "784",
+          "hi": "784"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "1568",
+          "hi": "1568"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q139",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 5n in an Olympiad warm-up question, find its 5th term.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि किसी AP के n पदों का योग S_n = 4n² + 5n है, तो इसका 5-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q140",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 4 and 12 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में 4 और 12 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q141",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में अनंत श्रेणी 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/25",
+          "hi": "36/25"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "61/25",
+          "hi": "61/25"
+        },
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q142",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 3 arithmetic means are inserted between 6 and 22 in an Olympiad warm-up question, find the 2nd arithmetic mean.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में यदि 6 और 22 के बीच 3 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q143",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 25th term of an AP with first term 7 and common difference 4 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में प्रथम पद 7 और सार्वअंतर 4 वाली समांतर श्रेणी का 25-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "107",
+          "hi": "107"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "206",
+          "hi": "206"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q144",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 12 terms of the AP starting at 4 with common difference 6 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में प्रथम पद 4 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 12 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "456",
+          "hi": "456"
+        },
+        {
+          "en": "444",
+          "hi": "444"
+        },
+        {
+          "en": "432",
+          "hi": "432"
+        },
+        {
+          "en": "888",
+          "hi": "888"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q145",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 21 and common ratio 1/3 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में प्रथम पद 21 और सार्वअनुपात 1/3 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63/4",
+          "hi": "63/4"
+        },
+        {
+          "en": "63/2",
+          "hi": "63/2"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "65/2",
+          "hi": "65/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q146",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x within a linear transformation study, find the minimum possible value of 9x + 36/x.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में धनात्मक वास्तविक संख्या x के लिए 9x + 36/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q147",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{42} 1 / [k(k + 1)] within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में श्रेणी ∑_{k=1}^{42} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43/44",
+          "hi": "43/44"
+        },
+        {
+          "en": "42/43",
+          "hi": "42/43"
+        },
+        {
+          "en": "1/43",
+          "hi": "1/43"
+        },
+        {
+          "en": "41/42",
+          "hi": "41/42"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q148",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP within a linear transformation study have product 64. What is the middle term?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 64 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q149",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 33 positive odd integers within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में प्रथम 33 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1122",
+          "hi": "1122"
+        },
+        {
+          "en": "1088",
+          "hi": "1088"
+        },
+        {
+          "en": "1091",
+          "hi": "1091"
+        },
+        {
+          "en": "1089",
+          "hi": "1089"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q150",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 8³ within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में 1³ + 2³ + ... + 8³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1296",
+          "hi": "1296"
+        },
+        {
+          "en": "1360",
+          "hi": "1360"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "2592",
+          "hi": "2592"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "For two positive numbers a and b, the arithmetic mean is 8 and the geometric mean is 6. Find their harmonic mean.",
+        "hi": "दो धनात्मक संख्याओं a और b का समांतर माध्य 8 और गुणोत्तर माध्य 6 है। उनका हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the sum of the first 8 terms of the series: 1 + (1 + 2) + (1 + 2 + 3) + ... + (1 + 2 + ... + 8).",
+        "hi": "श्रेणी 1 + (1 + 2) + (1 + 2 + 3) + ... के प्रथम 8 पदों का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "204",
+          "hi": "204"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q153",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 5n within a linear transformation study, find its 6th term.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि किसी AP के n पदों का योग S_n = 5n² + 5n है, तो इसका 6-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "210",
+          "hi": "210"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q154",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 6 and 18 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में 6 और 18 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q155",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में अनंत श्रेणी 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "49/36",
+          "hi": "49/36"
+        },
+        {
+          "en": "85/36",
+          "hi": "85/36"
+        },
+        {
+          "en": "49/6",
+          "hi": "49/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q156",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 4 arithmetic means are inserted between 7 and 27 within a linear transformation study, find the 2nd arithmetic mean.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में यदि 7 और 27 के बीच 4 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q157",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 10th term of an AP with first term 8 and common difference 4 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए प्रथम पद 8 और सार्वअंतर 4 वाली समांतर श्रेणी का 10-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q158",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 14 terms of the AP starting at 4 with common difference 3 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए प्रथम पद 4 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 14 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "315",
+          "hi": "315"
+        },
+        {
+          "en": "329",
+          "hi": "329"
+        },
+        {
+          "en": "658",
+          "hi": "658"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q159",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 6 and common ratio 1/4 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए प्रथम पद 6 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/5",
+          "hi": "24/5"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q160",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a real-valued function domain, find the minimum possible value of 12x + 48/x.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए धनात्मक वास्तविक संख्या x के लिए 12x + 48/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q161",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{45} 1 / [k(k + 1)] for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए श्रेणी ∑_{k=1}^{45} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45/46",
+          "hi": "45/46"
+        },
+        {
+          "en": "46/47",
+          "hi": "46/47"
+        },
+        {
+          "en": "1/46",
+          "hi": "1/46"
+        },
+        {
+          "en": "44/45",
+          "hi": "44/45"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q162",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a real-valued function domain have product 125. What is the middle term?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 125 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q163",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 35 positive odd integers for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए प्रथम 35 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1260",
+          "hi": "1260"
+        },
+        {
+          "en": "1224",
+          "hi": "1224"
+        },
+        {
+          "en": "1227",
+          "hi": "1227"
+        },
+        {
+          "en": "1225",
+          "hi": "1225"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q164",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 9³ for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए 1³ + 2³ + ... + 9³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2106",
+          "hi": "2106"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "4050",
+          "hi": "4050"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q165",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 6n for a real-valued function domain, find its 7th term.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि किसी AP के n पदों का योग S_n = 2n² + 6n है, तो इसका 7-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q166",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 8 and 24 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए 8 और 24 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q167",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए अनंत श्रेणी 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q168",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 5 arithmetic means are inserted between 4 and 28 for a real-valued function domain, find the 2nd arithmetic mean.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए यदि 4 और 28 के बीच 5 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q169",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 13th term of an AP with first term 9 and common difference 4 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान प्रथम पद 9 और सार्वअंतर 4 वाली समांतर श्रेणी का 13-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q170",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 16 terms of the AP starting at 4 with common difference 4 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान प्रथम पद 4 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 16 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "560",
+          "hi": "560"
+        },
+        {
+          "en": "528",
+          "hi": "528"
+        },
+        {
+          "en": "544",
+          "hi": "544"
+        },
+        {
+          "en": "1088",
+          "hi": "1088"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q171",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 9 and common ratio 1/4 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान प्रथम पद 9 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q172",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x during a sequence convergence check, find the minimum possible value of 15x + 60/x.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान धनात्मक वास्तविक संख्या x के लिए 15x + 60/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q173",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{48} 1 / [k(k + 1)] during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान श्रेणी ∑_{k=1}^{48} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49/50",
+          "hi": "49/50"
+        },
+        {
+          "en": "48/49",
+          "hi": "48/49"
+        },
+        {
+          "en": "1/49",
+          "hi": "1/49"
+        },
+        {
+          "en": "47/48",
+          "hi": "47/48"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q174",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP during a sequence convergence check have product 125. What is the middle term?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 125 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q175",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 37 positive odd integers during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान प्रथम 37 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1369",
+          "hi": "1369"
+        },
+        {
+          "en": "1406",
+          "hi": "1406"
+        },
+        {
+          "en": "1368",
+          "hi": "1368"
+        },
+        {
+          "en": "1371",
+          "hi": "1371"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q176",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 10³ during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान 1³ + 2³ + ... + 10³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3125",
+          "hi": "3125"
+        },
+        {
+          "en": "3025",
+          "hi": "3025"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "6050",
+          "hi": "6050"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q177",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 6n during a sequence convergence check, find its 8th term.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि किसी AP के n पदों का योग S_n = 3n² + 6n है, तो इसका 8-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q178",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 10 and 30 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान 10 और 30 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q179",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान अनंत श्रेणी 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q180",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 6 arithmetic means are inserted between 5 and 33 during a sequence convergence check, find the 2nd arithmetic mean.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान यदि 5 और 33 के बीच 6 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q181",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 16th term of an AP with first term 3 and common difference 6 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में प्रथम पद 3 और सार्वअंतर 6 वाली समांतर श्रेणी का 16-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q182",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 18 terms of the AP starting at 4 with common difference 5 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में प्रथम पद 4 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 18 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "855",
+          "hi": "855"
+        },
+        {
+          "en": "837",
+          "hi": "837"
+        },
+        {
+          "en": "819",
+          "hi": "819"
+        },
+        {
+          "en": "1674",
+          "hi": "1674"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q183",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 12 and common ratio 1/4 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में प्रथम पद 12 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5",
+          "hi": "48/5"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q184",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in a planar locus investigation, find the minimum possible value of 18x + 72/x.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में धनात्मक वास्तविक संख्या x के लिए 18x + 72/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q185",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{51} 1 / [k(k + 1)] in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में श्रेणी ∑_{k=1}^{51} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51/52",
+          "hi": "51/52"
+        },
+        {
+          "en": "52/53",
+          "hi": "52/53"
+        },
+        {
+          "en": "1/52",
+          "hi": "1/52"
+        },
+        {
+          "en": "50/51",
+          "hi": "50/51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q186",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in a planar locus investigation have product 125. What is the middle term?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 125 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q187",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 39 positive odd integers in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में प्रथम 39 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1560",
+          "hi": "1560"
+        },
+        {
+          "en": "1520",
+          "hi": "1520"
+        },
+        {
+          "en": "1523",
+          "hi": "1523"
+        },
+        {
+          "en": "1521",
+          "hi": "1521"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q188",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 4³ in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में 1³ + 2³ + ... + 4³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q189",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 6n in a planar locus investigation, find its 9th term.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि किसी AP के n पदों का योग S_n = 4n² + 6n है, तो इसका 9-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "378",
+          "hi": "378"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q190",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 12 and 36 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में 12 और 36 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q191",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में अनंत श्रेणी 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "25/9",
+          "hi": "25/9"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q192",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 7 arithmetic means are inserted between 6 and 38 in a planar locus investigation, find the 2nd arithmetic mean.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में यदि 6 और 38 के बीच 7 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q193",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 19th term of an AP with first term 4 and common difference 6 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए प्रथम पद 4 और सार्वअंतर 6 वाली समांतर श्रेणी का 19-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        },
+        {
+          "en": "224",
+          "hi": "224"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q194",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 10 terms of the AP starting at 5 with common difference 6 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए प्रथम पद 5 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 10 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "330",
+          "hi": "330"
+        },
+        {
+          "en": "310",
+          "hi": "310"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "640",
+          "hi": "640"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q195",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 15 and common ratio 1/4 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए प्रथम पद 15 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q196",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for an initial-value differential system, find the minimum possible value of 8x + 32/x.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए धनात्मक वास्तविक संख्या x के लिए 8x + 32/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q197",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{54} 1 / [k(k + 1)] for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए श्रेणी ∑_{k=1}^{54} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55/56",
+          "hi": "55/56"
+        },
+        {
+          "en": "1/55",
+          "hi": "1/55"
+        },
+        {
+          "en": "54/55",
+          "hi": "54/55"
+        },
+        {
+          "en": "53/54",
+          "hi": "53/54"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q198",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for an initial-value differential system have product 125. What is the middle term?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 125 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q199",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 41 positive odd integers for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए प्रथम 41 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1722",
+          "hi": "1722"
+        },
+        {
+          "en": "1681",
+          "hi": "1681"
+        },
+        {
+          "en": "1680",
+          "hi": "1680"
+        },
+        {
+          "en": "1683",
+          "hi": "1683"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q200",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 5³ for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए 1³ + 2³ + ... + 5³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "450",
+          "hi": "450"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q201",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 6n for an initial-value differential system, find its 5th term.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि किसी AP के n पदों का योग S_n = 5n² + 6n है, तो इसका 5-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "155",
+          "hi": "155"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q202",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 4 and 12 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए 4 और 12 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q203",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए अनंत श्रेणी 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/16",
+          "hi": "25/16"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "41/16",
+          "hi": "41/16"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q204",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 3 arithmetic means are inserted between 7 and 27 for an initial-value differential system, find the 2nd arithmetic mean.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए यदि 7 और 27 के बीच 3 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q205",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 22th term of an AP with first term 5 and common difference 6 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में प्रथम पद 5 और सार्वअंतर 6 वाली समांतर श्रेणी का 22-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "131",
+          "hi": "131"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "262",
+          "hi": "262"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q206",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 12 terms of the AP starting at 5 with common difference 3 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में प्रथम पद 5 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 12 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "270",
+          "hi": "270"
+        },
+        {
+          "en": "258",
+          "hi": "258"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        },
+        {
+          "en": "516",
+          "hi": "516"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q207",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 18 and common ratio 1/4 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में प्रथम पद 18 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72/5",
+          "hi": "72/5"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q208",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x within a symmetric algebraic identity, find the minimum possible value of 12x + 48/x.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में धनात्मक वास्तविक संख्या x के लिए 12x + 48/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q209",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{57} 1 / [k(k + 1)] within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में श्रेणी ∑_{k=1}^{57} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58/59",
+          "hi": "58/59"
+        },
+        {
+          "en": "57/58",
+          "hi": "57/58"
+        },
+        {
+          "en": "1/58",
+          "hi": "1/58"
+        },
+        {
+          "en": "56/57",
+          "hi": "56/57"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q210",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP within a symmetric algebraic identity have product 216. What is the middle term?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 216 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q211",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 43 positive odd integers within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में प्रथम 43 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "1849",
+          "hi": "1849"
+        },
+        {
+          "en": "1892",
+          "hi": "1892"
+        },
+        {
+          "en": "1848",
+          "hi": "1848"
+        },
+        {
+          "en": "1851",
+          "hi": "1851"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q212",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 6³ within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में 1³ + 2³ + ... + 6³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "477",
+          "hi": "477"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q213",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 7n within a symmetric algebraic identity, find its 6th term.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि किसी AP के n पदों का योग S_n = 2n² + 7n है, तो इसका 6-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q214",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 6 and 18 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में 6 और 18 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q215",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में अनंत श्रेणी 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "61/25",
+          "hi": "61/25"
+        },
+        {
+          "en": "36/25",
+          "hi": "36/25"
+        },
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q216",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 4 arithmetic means are inserted between 4 and 29 within a symmetric algebraic identity, find the 2nd arithmetic mean.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में यदि 4 और 29 के बीच 4 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q217",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 25th term of an AP with first term 6 and common difference 6 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान प्रथम पद 6 और सार्वअंतर 6 वाली समांतर श्रेणी का 25-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q218",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 14 terms of the AP starting at 5 with common difference 4 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान प्रथम पद 5 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 14 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "448",
+          "hi": "448"
+        },
+        {
+          "en": "420",
+          "hi": "420"
+        },
+        {
+          "en": "868",
+          "hi": "868"
+        },
+        {
+          "en": "434",
+          "hi": "434"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q219",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 21 and common ratio 1/4 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान प्रथम पद 21 और सार्वअनुपात 1/4 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84/5",
+          "hi": "84/5"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q220",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x during a quantitative reasoning drill, find the minimum possible value of 16x + 64/x.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान धनात्मक वास्तविक संख्या x के लिए 16x + 64/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q221",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{60} 1 / [k(k + 1)] during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान श्रेणी ∑_{k=1}^{60} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61/62",
+          "hi": "61/62"
+        },
+        {
+          "en": "60/61",
+          "hi": "60/61"
+        },
+        {
+          "en": "1/61",
+          "hi": "1/61"
+        },
+        {
+          "en": "59/60",
+          "hi": "59/60"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q222",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP during a quantitative reasoning drill have product 216. What is the middle term?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 216 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q223",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 45 positive odd integers during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान प्रथम 45 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "2070",
+          "hi": "2070"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        },
+        {
+          "en": "2024",
+          "hi": "2024"
+        },
+        {
+          "en": "2027",
+          "hi": "2027"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q224",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 7³ during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान 1³ + 2³ + ... + 7³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "784",
+          "hi": "784"
+        },
+        {
+          "en": "833",
+          "hi": "833"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "1568",
+          "hi": "1568"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q225",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 7n during a quantitative reasoning drill, find its 7th term.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि किसी AP के n पदों का योग S_n = 3n² + 7n है, तो इसका 7-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Infinite product): Evaluate ∏_{k=0}^∞ (1 + (1/3)^{2^k}) = (1 + 1/3)(1 + 1/3²)(1 + 1/3⁴)... ",
+        "hi": "ओलंपियाड स्तर (अनंत गुणनफल): ∏_{k=0}^∞ (1 + (1/3)^{2^k}) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Telescoping inverse trig series): Simplify ∑_{k=1}^{5} arctan(1 / (k² + k + 1)).",
+        "hi": "ओलंपियाड स्तर: श्रेणी ∑_{k=1}^{5} arctan(1 / (k² + k + 1)) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "arctan(5/6)",
+          "hi": "arctan(5/6)"
+        },
+        {
+          "en": "arctan(6/7)",
+          "hi": "arctan(6/7)"
+        },
+        {
+          "en": "arctan(1/6)",
+          "hi": "arctan(1/6)"
+        },
+        {
+          "en": "arctan(5/7)",
+          "hi": "arctan(5/7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q228",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 8 and 24 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान 8 और 24 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q229",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान अनंत श्रेणी 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "85/36",
+          "hi": "85/36"
+        },
+        {
+          "en": "49/36",
+          "hi": "49/36"
+        },
+        {
+          "en": "49/6",
+          "hi": "49/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q230",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 5 arithmetic means are inserted between 5 and 35 during a quantitative reasoning drill, find the 2nd arithmetic mean.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान यदि 5 और 35 के बीच 5 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q231",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 10th term of an AP with first term 7 and common difference 6 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में प्रथम पद 7 और सार्वअंतर 6 वाली समांतर श्रेणी का 10-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "122",
+          "hi": "122"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q232",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 16 terms of the AP starting at 5 with common difference 5 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में प्रथम पद 5 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 16 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "680",
+          "hi": "680"
+        },
+        {
+          "en": "696",
+          "hi": "696"
+        },
+        {
+          "en": "664",
+          "hi": "664"
+        },
+        {
+          "en": "1360",
+          "hi": "1360"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q233",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 6 and common ratio 1/5 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में प्रथम पद 6 और सार्वअनुपात 1/5 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q234",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in an Euclidean plane construction, find the minimum possible value of 20x + 80/x.",
+        "hi": "एक यूक्लिडीय समतल रचना में धनात्मक वास्तविक संख्या x के लिए 20x + 80/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q235",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{63} 1 / [k(k + 1)] in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में श्रेणी ∑_{k=1}^{63} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64/65",
+          "hi": "64/65"
+        },
+        {
+          "en": "1/64",
+          "hi": "1/64"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "63/64",
+          "hi": "63/64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q236",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in an Euclidean plane construction have product 216. What is the middle term?",
+        "hi": "एक यूक्लिडीय समतल रचना में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 216 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q237",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 47 positive odd integers in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में प्रथम 47 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "2256",
+          "hi": "2256"
+        },
+        {
+          "en": "2208",
+          "hi": "2208"
+        },
+        {
+          "en": "2211",
+          "hi": "2211"
+        },
+        {
+          "en": "2209",
+          "hi": "2209"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q238",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 8³ in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में 1³ + 2³ + ... + 8³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1360",
+          "hi": "1360"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "1296",
+          "hi": "1296"
+        },
+        {
+          "en": "2592",
+          "hi": "2592"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q239",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 7n in an Euclidean plane construction, find its 8th term.",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि किसी AP के n पदों का योग S_n = 4n² + 7n है, तो इसका 8-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "312",
+          "hi": "312"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q240",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 10 and 30 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में 10 और 30 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q241",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में अनंत श्रेणी 1 + 2(1/2) + 3(1/2)² + 4(1/2)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q242",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 6 arithmetic means are inserted between 6 and 41 in an Euclidean plane construction, find the 2nd arithmetic mean.",
+        "hi": "एक यूक्लिडीय समतल रचना में यदि 6 और 41 के बीच 6 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q243",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 13th term of an AP with first term 8 and common difference 6 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में प्रथम पद 8 और सार्वअंतर 6 वाली समांतर श्रेणी का 13-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q244",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 18 terms of the AP starting at 5 with common difference 6 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में प्रथम पद 5 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 18 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1026",
+          "hi": "1026"
+        },
+        {
+          "en": "990",
+          "hi": "990"
+        },
+        {
+          "en": "1008",
+          "hi": "1008"
+        },
+        {
+          "en": "2016",
+          "hi": "2016"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q245",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 9 and common ratio 1/5 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में प्रथम पद 9 और सार्वअनुपात 1/5 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "45/4",
+          "hi": "45/4"
+        },
+        {
+          "en": "49/4",
+          "hi": "49/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q246",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a stochastic trial evaluation, find the minimum possible value of 24x + 96/x.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में धनात्मक वास्तविक संख्या x के लिए 24x + 96/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q247",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{66} 1 / [k(k + 1)] for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में श्रेणी ∑_{k=1}^{66} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66/67",
+          "hi": "66/67"
+        },
+        {
+          "en": "67/68",
+          "hi": "67/68"
+        },
+        {
+          "en": "1/67",
+          "hi": "1/67"
+        },
+        {
+          "en": "65/66",
+          "hi": "65/66"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q248",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a stochastic trial evaluation have product 216. What is the middle term?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 216 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q249",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 49 positive odd integers for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में प्रथम 49 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "2401",
+          "hi": "2401"
+        },
+        {
+          "en": "2450",
+          "hi": "2450"
+        },
+        {
+          "en": "2400",
+          "hi": "2400"
+        },
+        {
+          "en": "2403",
+          "hi": "2403"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q250",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 9³ for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में 1³ + 2³ + ... + 9³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2106",
+          "hi": "2106"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "4050",
+          "hi": "4050"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q251",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 7n for a stochastic trial evaluation, find its 9th term.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि किसी AP के n पदों का योग S_n = 5n² + 7n है, तो इसका 9-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "468",
+          "hi": "468"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q252",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 12 and 36 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में 12 और 36 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q253",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में अनंत श्रेणी 1 + 2(1/3) + 3(1/3)² + 4(1/3)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q254",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 7 arithmetic means are inserted between 7 and 47 for a stochastic trial evaluation, find the 2nd arithmetic mean.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में यदि 7 और 47 के बीच 7 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q255",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 16th term of an AP with first term 9 and common difference 6 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में प्रथम पद 9 और सार्वअंतर 6 वाली समांतर श्रेणी का 16-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q256",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 10 terms of the AP starting at 6 with common difference 3 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में प्रथम पद 6 तथा सार्वअंतर 3 वाली समांतर श्रेणी के प्रथम 10 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "205",
+          "hi": "205"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        },
+        {
+          "en": "195",
+          "hi": "195"
+        },
+        {
+          "en": "390",
+          "hi": "390"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q257",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 12 and common ratio 1/5 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में प्रथम पद 12 और सार्वअनुपात 1/5 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q258",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x within a finite series summation, find the minimum possible value of 10x + 40/x.",
+        "hi": "एक परिमित श्रेणी योगफल में धनात्मक वास्तविक संख्या x के लिए 10x + 40/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q259",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{69} 1 / [k(k + 1)] within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में श्रेणी ∑_{k=1}^{69} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69/70",
+          "hi": "69/70"
+        },
+        {
+          "en": "70/71",
+          "hi": "70/71"
+        },
+        {
+          "en": "1/70",
+          "hi": "1/70"
+        },
+        {
+          "en": "68/69",
+          "hi": "68/69"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q260",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP within a finite series summation have product 343. What is the middle term?",
+        "hi": "एक परिमित श्रेणी योगफल में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 343 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q261",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 51 positive odd integers within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में प्रथम 51 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "2652",
+          "hi": "2652"
+        },
+        {
+          "en": "2600",
+          "hi": "2600"
+        },
+        {
+          "en": "2603",
+          "hi": "2603"
+        },
+        {
+          "en": "2601",
+          "hi": "2601"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q262",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 10³ within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में 1³ + 2³ + ... + 10³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3125",
+          "hi": "3125"
+        },
+        {
+          "en": "3025",
+          "hi": "3025"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "6050",
+          "hi": "6050"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q263",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 2n² + 8n within a finite series summation, find its 5th term.",
+        "hi": "एक परिमित श्रेणी योगफल में यदि किसी AP के n पदों का योग S_n = 2n² + 8n है, तो इसका 5-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q264",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 4 and 12 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में 4 और 12 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q265",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में अनंत श्रेणी 1 + 2(1/4) + 3(1/4)² + 4(1/4)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "25/9",
+          "hi": "25/9"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q266",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 3 arithmetic means are inserted between 4 and 28 within a finite series summation, find the 2nd arithmetic mean.",
+        "hi": "एक परिमित श्रेणी योगफल में यदि 4 और 28 के बीच 3 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q267",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 19th term of an AP with first term 3 and common difference 8 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान प्रथम पद 3 और सार्वअंतर 8 वाली समांतर श्रेणी का 19-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "155",
+          "hi": "155"
+        },
+        {
+          "en": "139",
+          "hi": "139"
+        },
+        {
+          "en": "294",
+          "hi": "294"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q268",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 12 terms of the AP starting at 6 with common difference 4 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान प्रथम पद 6 तथा सार्वअंतर 4 वाली समांतर श्रेणी के प्रथम 12 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "348",
+          "hi": "348"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "672",
+          "hi": "672"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q269",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 15 and common ratio 1/5 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान प्रथम पद 15 और सार्वअनुपात 1/5 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "75/4",
+          "hi": "75/4"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "79/4",
+          "hi": "79/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q270",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x during an optimization problem, find the minimum possible value of 15x + 60/x.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान धनात्मक वास्तविक संख्या x के लिए 15x + 60/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q271",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{72} 1 / [k(k + 1)] during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान श्रेणी ∑_{k=1}^{72} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "73/74",
+          "hi": "73/74"
+        },
+        {
+          "en": "1/73",
+          "hi": "1/73"
+        },
+        {
+          "en": "71/72",
+          "hi": "71/72"
+        },
+        {
+          "en": "72/73",
+          "hi": "72/73"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q272",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP during an optimization problem have product 343. What is the middle term?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 343 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q273",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 53 positive odd integers during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान प्रथम 53 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "2862",
+          "hi": "2862"
+        },
+        {
+          "en": "2809",
+          "hi": "2809"
+        },
+        {
+          "en": "2808",
+          "hi": "2808"
+        },
+        {
+          "en": "2811",
+          "hi": "2811"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q274",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 4³ during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान 1³ + 2³ + ... + 4³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q275",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 3n² + 8n during an optimization problem, find its 6th term.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि किसी AP के n पदों का योग S_n = 3n² + 8n है, तो इसका 6-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q276",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 6 and 18 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान 6 और 18 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q277",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान अनंत श्रेणी 1 + 2(1/5) + 3(1/5)² + 4(1/5)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "25/16",
+          "hi": "25/16"
+        },
+        {
+          "en": "41/16",
+          "hi": "41/16"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q278",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 4 arithmetic means are inserted between 5 and 35 during an optimization problem, find the 2nd arithmetic mean.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान यदि 5 और 35 के बीच 4 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q279",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 22th term of an AP with first term 4 and common difference 8 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में प्रथम पद 4 और सार्वअंतर 8 वाली समांतर श्रेणी का 22-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "172",
+          "hi": "172"
+        },
+        {
+          "en": "164",
+          "hi": "164"
+        },
+        {
+          "en": "344",
+          "hi": "344"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q280",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 14 terms of the AP starting at 6 with common difference 5 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में प्रथम पद 6 तथा सार्वअंतर 5 वाली समांतर श्रेणी के प्रथम 14 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "553",
+          "hi": "553"
+        },
+        {
+          "en": "539",
+          "hi": "539"
+        },
+        {
+          "en": "525",
+          "hi": "525"
+        },
+        {
+          "en": "1078",
+          "hi": "1078"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q281",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x in a vector space projection, find the minimum possible value of 20x + 80/x.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में धनात्मक वास्तविक संख्या x के लिए 20x + 80/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q282",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{75} 1 / [k(k + 1)] in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में श्रेणी ∑_{k=1}^{75} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75/76",
+          "hi": "75/76"
+        },
+        {
+          "en": "76/77",
+          "hi": "76/77"
+        },
+        {
+          "en": "1/76",
+          "hi": "1/76"
+        },
+        {
+          "en": "74/75",
+          "hi": "74/75"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q283",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP in a vector space projection have product 343. What is the middle term?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 343 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q284",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 55 positive odd integers in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में प्रथम 55 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "3080",
+          "hi": "3080"
+        },
+        {
+          "en": "3024",
+          "hi": "3024"
+        },
+        {
+          "en": "3027",
+          "hi": "3027"
+        },
+        {
+          "en": "3025",
+          "hi": "3025"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q285",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 5³ in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में 1³ + 2³ + ... + 5³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "450",
+          "hi": "450"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q286",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 4n² + 8n in a vector space projection, find its 7th term.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि किसी AP के n पदों का योग S_n = 4n² + 8n है, तो इसका 7-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q287",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 8 and 24 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में 8 और 24 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q288",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में अनंत श्रेणी 1 + 2(1/6) + 3(1/6)² + 4(1/6)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "61/25",
+          "hi": "61/25"
+        },
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        },
+        {
+          "en": "36/25",
+          "hi": "36/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q289",
+      "difficulty": "Medium",
+      "topic": "Arithmetic Means",
+      "subtopic": "Inserted Arithmetic Means",
+      "question": {
+        "en": "If 5 arithmetic means are inserted between 6 and 42 in a vector space projection, find the 2nd arithmetic mean.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में यदि 6 और 42 के बीच 5 समांतर माध्य रखे जाते हैं, तो दूसरा समांतर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q290",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "nth Term of AP",
+      "question": {
+        "en": "Find the 25th term of an AP with first term 5 and common difference 8 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए प्रथम पद 5 और सार्वअंतर 8 वाली समांतर श्रेणी का 25-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "205",
+          "hi": "205"
+        },
+        {
+          "en": "197",
+          "hi": "197"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "394",
+          "hi": "394"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q291",
+      "difficulty": "Easy",
+      "topic": "Arithmetic Progression",
+      "subtopic": "Sum of n Terms",
+      "question": {
+        "en": "Compute the sum of the first 16 terms of the AP starting at 6 with common difference 6 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए प्रथम पद 6 तथा सार्वअंतर 6 वाली समांतर श्रेणी के प्रथम 16 पदों का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "816",
+          "hi": "816"
+        },
+        {
+          "en": "832",
+          "hi": "832"
+        },
+        {
+          "en": "800",
+          "hi": "800"
+        },
+        {
+          "en": "1632",
+          "hi": "1632"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q292",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Infinite GP Sum",
+      "question": {
+        "en": "Evaluate the infinite geometric series with first term 21 and common ratio 1/5 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए प्रथम पद 21 और सार्वअनुपात 1/5 वाली अनंत गुणोत्तर श्रेणी का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35/2",
+          "hi": "35/2"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "109/4",
+          "hi": "109/4"
+        },
+        {
+          "en": "105/4",
+          "hi": "105/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q293",
+      "difficulty": "Medium",
+      "topic": "AM-GM Inequality",
+      "subtopic": "Minimum Sum Value",
+      "question": {
+        "en": "For positive real x for a differential family curve, find the minimum possible value of 25x + 100/x.",
+        "hi": "एक अवकल वक्र कुल के लिए धनात्मक वास्तविक संख्या x के लिए 25x + 100/x का न्यूनतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q294",
+      "difficulty": "Hard",
+      "topic": "Special Series",
+      "subtopic": "Telescoping Partial Fractions",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{78} 1 / [k(k + 1)] for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए श्रेणी ∑_{k=1}^{78} 1 / [k(k + 1)] का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "79/80",
+          "hi": "79/80"
+        },
+        {
+          "en": "1/79",
+          "hi": "1/79"
+        },
+        {
+          "en": "78/79",
+          "hi": "78/79"
+        },
+        {
+          "en": "77/78",
+          "hi": "77/78"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q295",
+      "difficulty": "Medium",
+      "topic": "Geometric Progression",
+      "subtopic": "Middle Term from Product",
+      "question": {
+        "en": "Three numbers in GP for a differential family curve have product 343. What is the middle term?",
+        "hi": "एक अवकल वक्र कुल के लिए गुणोत्तर श्रेणी में तीन संख्याओं का गुणनफल 343 है। मध्य पद क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q296",
+      "difficulty": "Easy",
+      "topic": "Special Series",
+      "subtopic": "Sum of Odd Integers",
+      "question": {
+        "en": "What is the sum of the first 57 positive odd integers for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए प्रथम 57 धनात्मक विषम पूर्णांकों का योगफल कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "3306",
+          "hi": "3306"
+        },
+        {
+          "en": "3248",
+          "hi": "3248"
+        },
+        {
+          "en": "3249",
+          "hi": "3249"
+        },
+        {
+          "en": "3251",
+          "hi": "3251"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q297",
+      "difficulty": "Medium",
+      "topic": "Special Series",
+      "subtopic": "Sum of Cubes",
+      "question": {
+        "en": "Compute 1³ + 2³ + ... + 6³ for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए 1³ + 2³ + ... + 6³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "477",
+          "hi": "477"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q298",
+      "difficulty": "Hard",
+      "topic": "AP Partial Sums",
+      "subtopic": "Recovering nth Term from S_n",
+      "question": {
+        "en": "If the sum of n terms of an AP is S_n = 5n² + 8n for a differential family curve, find its 8th term.",
+        "hi": "एक अवकल वक्र कुल के लिए यदि किसी AP के n पदों का योग S_n = 5n² + 8n है, तो इसका 8-वाँ पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q299",
+      "difficulty": "Easy",
+      "topic": "Harmonic Progression",
+      "subtopic": "Harmonic Mean",
+      "question": {
+        "en": "Calculate the harmonic mean of 10 and 30 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए 10 और 30 का हरात्मक माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sequences-series_Q300",
+      "difficulty": "Pro Max",
+      "topic": "AGP Series",
+      "subtopic": "Infinite AGP Sum",
+      "question": {
+        "en": "Evaluate the infinite AGP 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए अनंत श्रेणी 1 + 2(1/7) + 3(1/7)² + 4(1/7)³ + ... का योगफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "85/36",
+          "hi": "85/36"
+        },
+        {
+          "en": "49/6",
+          "hi": "49/6"
+        },
+        {
+          "en": "49/36",
+          "hi": "49/36"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-sequences-series_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (3−5)/(5−3) = −1, and first term a = 3+5−1 = 7. Sum S_{8} = (8)/2 [2(7) − (7)] = 28.",
+        "hi": "सार्व अंतर d = −1 और प्रथम पद a = 7 है। प्रथम 8 पदों का योग = 28।"
+      },
+      "steps": {
+        "en": [
+          "Find d = −1 and a = p + q − 1.",
+          "S_{p+q} = (p+q)(p+q−1)/2 = 28."
+        ],
+        "hi": [
+          "d = −1 और a निकालें।",
+          "योग = 28।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here a = 3 and r = 1/2. S_∞ = a/(1 − r) = 3/(1 − 1/2) = 6.",
+        "hi": "यहाँ a = 3, r = 1/2। S_∞ = a/(1−r) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Identify a = 3, r = 1/2.",
+          "S_∞ = 6."
+        ],
+        "hi": [
+          "a और r पहचानें।",
+          "S_∞ = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T_{n+1} − T_n = a is constant for all n, the sequence is an AP with common difference a.",
+        "hi": "सभी n के लिए T_{n+1} − T_n = a नियत रहने से यह सार्वअंतर a वाली समांतर श्रेणी है।"
+      },
+      "steps": {
+        "en": [
+          "Since T_{n+1} − T_n = a is constant for all n, the sequence is an AP with common difference a."
+        ],
+        "hi": [
+          "सभी n के लिए T_{n+1} − T_n = a नियत रहने से यह सार्वअंतर a वाली समांतर श्रेणी है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "AM − GM = (√a − √b)²/2 ≥ 0, which equals zero if and only if a = b.",
+        "hi": "AM − GM = (√a − √b)²/2 = 0 तभी होता है जब a = b हो।"
+      },
+      "steps": {
+        "en": [
+          "AM − GM = (√a − √b)²/2 ≥ 0, which equals zero if and only if a = b."
+        ],
+        "hi": [
+          "AM − GM = (√a − √b)²/2 = 0 तभी होता है जब a = b हो।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "As n → ∞, r^n → 0 if and only if |r| < 1, yielding finite sum a/(1 − r).",
+        "hi": "n → ∞ पर r^n → 0 केवल तब होता है जब |r| < 1 हो, जिससे योगफल a/(1 − r) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "As n → ∞, r^n → 0 if and only if |r| < 1, yielding finite sum a/(1 − r)."
+        ],
+        "hi": [
+          "n → ∞ पर r^n → 0 केवल तब होता है जब |r| < 1 हो, जिससे योगफल a/(1 − r) मिलता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For distinct positive numbers a, b, G = √(ab), A = (a+b)/2, H = 2ab/(a+b), satisfying G² = AH and A > G > H.",
+        "hi": "भिन्न धनात्मक संख्याओं के लिए G² = AH और A > G > H सदैव सत्य है।"
+      },
+      "steps": {
+        "en": [
+          "For distinct positive numbers a, b, G = √(ab), A = (a+b)/2, H = 2ab/(a+b), satisfying G² = AH and A > G > H."
+        ],
+        "hi": [
+          "भिन्न धनात्मक संख्याओं के लिए G² = AH और A > G > H सदैव सत्य है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Standard identity: sum of squares of first n natural numbers is n(n+1)(2n+1)/6.",
+        "hi": "प्रथम n प्राकृत संख्याओं के वर्गों का योग n(n+1)(2n+1)/6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Standard identity: sum of squares of first n natural numbers is n(n+1)(2n+1)/6."
+        ],
+        "hi": [
+          "प्रथम n प्राकृत संख्याओं के वर्गों का योग n(n+1)(2n+1)/6 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1/a, 1/b, 1/c are in AP ⇒ (a+b+c)/a, (a+b+c)/b, (a+b+c)/c are in AP ⇒ (b+c)/a, (c+a)/b, (a+b)/c are in AP, so their reciprocals are in HP.",
+        "hi": "1/a, 1/b, 1/c AP में हैं ⇒ (b+c)/a, (c+a)/b, (a+b)/c AP में होंगे, अतः उनके व्युत्क्रम HP में हैं।"
+      },
+      "steps": {
+        "en": [
+          "1/a, 1/b, 1/c are in AP ⇒ (a+b+c)/a, (a+b+c)/b, (a+b+c)/c are in AP ⇒ (b+c)/a, (c+a)/b, (a+b)/c are in AP, so their reciprocals are in HP."
+        ],
+        "hi": [
+          "1/a, 1/b, 1/c AP में हैं ⇒ (b+c)/a, (c+a)/b, (a+b)/c AP में होंगे, अतः उनके व्युत्क्रम HP में हैं।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q009": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_10 = a + (n−1)d = 3 + (10−1)(2) = 21.",
+        "hi": "T_10 = 3 + (10−1)(2) = 21।"
+      },
+      "steps": {
+        "en": [
+          "T_10 = a + (n−1)d = 3 + (10−1)(2) = 21."
+        ],
+        "hi": [
+          "T_10 = 3 + (10−1)(2) = 21।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_10 = (10/2)[2(2) + (10−1)(3)] = 155.",
+        "hi": "S_10 = (10/2)[2(2) + (10−1)(3)] = 155।"
+      },
+      "steps": {
+        "en": [
+          "S_10 = (10/2)[2(2) + (10−1)(3)] = 155."
+        ],
+        "hi": [
+          "S_10 = (10/2)[2(2) + (10−1)(3)] = 155।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 6/(1 − 1/2) = 12.",
+        "hi": "चूँकि |r| < 1, S_∞ = 6/(1 − 1/2) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 6/(1 − 1/2) = 12."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 6/(1 − 1/2) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 2x + 8/x ≥ 2√(2·8) = 2(4) = 8.",
+        "hi": "AM ≥ GM से 2x + 8/x ≥ 2√(2·8) = 8।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 2x + 8/x ≥ 2√(2·8) = 2(4) = 8."
+        ],
+        "hi": [
+          "AM ≥ GM से 2x + 8/x ≥ 2√(2·8) = 8।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/10 = 9/10.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/10 = 9/10 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/10 = 9/10."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/10 = 9/10 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (21) equals n² = 11² = 121.",
+        "hi": "प्रथम 11 विषम संख्याओं का योग n² = 11² = 121 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (21) equals n² = 11² = 121."
+        ],
+        "hi": [
+          "प्रथम 11 विषम संख्याओं का योग n² = 11² = 121 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100.",
+        "hi": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (1); at k = 5, T_5 = 21.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (1) में k = 5 रखने पर T_5 = 21।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (1); at k = 5, T_5 = 21."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (1) में k = 5 रखने पर T_5 = 21।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4.",
+        "hi": "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (12−4)/(3+1) = 2, so A₂ = 4 + 2(2) = 8.",
+        "hi": "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 4 + 2(2) = 8 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (12−4)/(3+1) = 2, so A₂ = 4 + 2(2) = 8."
+        ],
+        "hi": [
+          "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 4 + 2(2) = 8 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_13 = a + (n−1)d = 4 + (13−1)(2) = 28.",
+        "hi": "T_13 = 4 + (13−1)(2) = 28।"
+      },
+      "steps": {
+        "en": [
+          "T_13 = a + (n−1)d = 4 + (13−1)(2) = 28."
+        ],
+        "hi": [
+          "T_13 = 4 + (13−1)(2) = 28।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_12 = (12/2)[2(2) + (12−1)(4)] = 288.",
+        "hi": "S_12 = (12/2)[2(2) + (12−1)(4)] = 288।"
+      },
+      "steps": {
+        "en": [
+          "S_12 = (12/2)[2(2) + (12−1)(4)] = 288."
+        ],
+        "hi": [
+          "S_12 = (12/2)[2(2) + (12−1)(4)] = 288।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 9/(1 − 1/2) = 18.",
+        "hi": "चूँकि |r| < 1, S_∞ = 9/(1 − 1/2) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 9/(1 − 1/2) = 18."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 9/(1 − 1/2) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 3x + 12/x ≥ 2√(3·12) = 2(6) = 12.",
+        "hi": "AM ≥ GM से 3x + 12/x ≥ 2√(3·12) = 12।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 3x + 12/x ≥ 2√(3·12) = 2(6) = 12."
+        ],
+        "hi": [
+          "AM ≥ GM से 3x + 12/x ≥ 2√(3·12) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/13 = 12/13.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/13 = 12/13 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/13 = 12/13."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/13 = 12/13 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (25) equals n² = 13² = 169.",
+        "hi": "प्रथम 13 विषम संख्याओं का योग n² = 13² = 169 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (25) equals n² = 13² = 169."
+        ],
+        "hi": [
+          "प्रथम 13 विषम संख्याओं का योग n² = 13² = 169 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225.",
+        "hi": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (0); at k = 6, T_6 = 36.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (0) में k = 6 रखने पर T_6 = 36।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (0); at k = 6, T_6 = 36."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (0) में k = 6 रखने पर T_6 = 36।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4.",
+        "hi": "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q032": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (15−5)/(4+1) = 2, so A₂ = 5 + 2(2) = 9.",
+        "hi": "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 5 + 2(2) = 9 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (15−5)/(4+1) = 2, so A₂ = 5 + 2(2) = 9."
+        ],
+        "hi": [
+          "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 5 + 2(2) = 9 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_16 = a + (n−1)d = 5 + (16−1)(2) = 35.",
+        "hi": "T_16 = 5 + (16−1)(2) = 35।"
+      },
+      "steps": {
+        "en": [
+          "T_16 = a + (n−1)d = 5 + (16−1)(2) = 35."
+        ],
+        "hi": [
+          "T_16 = 5 + (16−1)(2) = 35।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_14 = (14/2)[2(2) + (14−1)(5)] = 483.",
+        "hi": "S_14 = (14/2)[2(2) + (14−1)(5)] = 483।"
+      },
+      "steps": {
+        "en": [
+          "S_14 = (14/2)[2(2) + (14−1)(5)] = 483."
+        ],
+        "hi": [
+          "S_14 = (14/2)[2(2) + (14−1)(5)] = 483।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 12/(1 − 1/2) = 24.",
+        "hi": "चूँकि |r| < 1, S_∞ = 12/(1 − 1/2) = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 12/(1 − 1/2) = 24."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 12/(1 − 1/2) = 24।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 4x + 16/x ≥ 2√(4·16) = 2(8) = 16.",
+        "hi": "AM ≥ GM से 4x + 16/x ≥ 2√(4·16) = 16।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 4x + 16/x ≥ 2√(4·16) = 2(8) = 16."
+        ],
+        "hi": [
+          "AM ≥ GM से 4x + 16/x ≥ 2√(4·16) = 16।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/16 = 15/16.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/16 = 15/16 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/16 = 15/16."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/16 = 15/16 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (29) equals n² = 15² = 225.",
+        "hi": "प्रथम 15 विषम संख्याओं का योग n² = 15² = 225 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (29) equals n² = 15² = 225."
+        ],
+        "hi": [
+          "प्रथम 15 विषम संख्याओं का योग n² = 15² = 225 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441.",
+        "hi": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (-1); at k = 7, T_7 = 55.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (-1) में k = 7 रखने पर T_7 = 55।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (-1); at k = 7, T_7 = 55."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (-1) में k = 7 रखने पर T_7 = 55।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9.",
+        "hi": "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Common difference d = (18−6)/(5+1) = 2, so A₂ = 6 + 2(2) = 10.",
+        "hi": "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 6 + 2(2) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (18−6)/(5+1) = 2, so A₂ = 6 + 2(2) = 10."
+        ],
+        "hi": [
+          "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 6 + 2(2) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_19 = a + (n−1)d = 6 + (19−1)(2) = 42.",
+        "hi": "T_19 = 6 + (19−1)(2) = 42।"
+      },
+      "steps": {
+        "en": [
+          "T_19 = a + (n−1)d = 6 + (19−1)(2) = 42."
+        ],
+        "hi": [
+          "T_19 = 6 + (19−1)(2) = 42।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_16 = (16/2)[2(2) + (16−1)(6)] = 752.",
+        "hi": "S_16 = (16/2)[2(2) + (16−1)(6)] = 752।"
+      },
+      "steps": {
+        "en": [
+          "S_16 = (16/2)[2(2) + (16−1)(6)] = 752."
+        ],
+        "hi": [
+          "S_16 = (16/2)[2(2) + (16−1)(6)] = 752।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 15/(1 − 1/2) = 30.",
+        "hi": "चूँकि |r| < 1, S_∞ = 15/(1 − 1/2) = 30।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 15/(1 − 1/2) = 30."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 15/(1 − 1/2) = 30।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By AM ≥ GM, 5x + 20/x ≥ 2√(5·20) = 2(10) = 20.",
+        "hi": "AM ≥ GM से 5x + 20/x ≥ 2√(5·20) = 20।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 5x + 20/x ≥ 2√(5·20) = 2(10) = 20."
+        ],
+        "hi": [
+          "AM ≥ GM से 5x + 20/x ≥ 2√(5·20) = 20।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/19 = 18/19.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/19 = 18/19 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/19 = 18/19."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/19 = 18/19 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 8, hence middle term a = 2."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 8 ⇒ मध्य पद a = 2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (33) equals n² = 17² = 289.",
+        "hi": "प्रथम 17 विषम संख्याओं का योग n² = 17² = 289 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (33) equals n² = 17² = 289."
+        ],
+        "hi": [
+          "प्रथम 17 विषम संख्याओं का योग n² = 17² = 289 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784.",
+        "hi": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (-2); at k = 8, T_8 = 78.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (-2) में k = 8 रखने पर T_8 = 78।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (-2); at k = 8, T_8 = 78."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (-2) में k = 8 रखने पर T_8 = 78।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16.",
+        "hi": "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common difference d = (21−7)/(6+1) = 2, so A₂ = 7 + 2(2) = 11.",
+        "hi": "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 7 + 2(2) = 11 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (21−7)/(6+1) = 2, so A₂ = 7 + 2(2) = 11."
+        ],
+        "hi": [
+          "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 7 + 2(2) = 11 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_22 = a + (n−1)d = 7 + (22−1)(2) = 49.",
+        "hi": "T_22 = 7 + (22−1)(2) = 49।"
+      },
+      "steps": {
+        "en": [
+          "T_22 = a + (n−1)d = 7 + (22−1)(2) = 49."
+        ],
+        "hi": [
+          "T_22 = 7 + (22−1)(2) = 49।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_18 = (18/2)[2(2) + (18−1)(3)] = 495.",
+        "hi": "S_18 = (18/2)[2(2) + (18−1)(3)] = 495।"
+      },
+      "steps": {
+        "en": [
+          "S_18 = (18/2)[2(2) + (18−1)(3)] = 495."
+        ],
+        "hi": [
+          "S_18 = (18/2)[2(2) + (18−1)(3)] = 495।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 18/(1 − 1/2) = 36.",
+        "hi": "चूँकि |r| < 1, S_∞ = 18/(1 − 1/2) = 36।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 18/(1 − 1/2) = 36."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 18/(1 − 1/2) = 36।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24.",
+        "hi": "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24."
+        ],
+        "hi": [
+          "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/22 = 21/22.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/22 = 21/22 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/22 = 21/22."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/22 = 21/22 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (37) equals n² = 19² = 361.",
+        "hi": "प्रथम 19 विषम संख्याओं का योग n² = 19² = 361 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (37) equals n² = 19² = 361."
+        ],
+        "hi": [
+          "प्रथम 19 विषम संख्याओं का योग n² = 19² = 361 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296.",
+        "hi": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (2); at k = 9, T_9 = 38.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (2) में k = 9 रखने पर T_9 = 38।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (2); at k = 9, T_9 = 38."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (2) में k = 9 रखने पर T_9 = 38।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25.",
+        "hi": "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common difference d = (20−4)/(7+1) = 2, so A₂ = 4 + 2(2) = 8.",
+        "hi": "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 4 + 2(2) = 8 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (20−4)/(7+1) = 2, so A₂ = 4 + 2(2) = 8."
+        ],
+        "hi": [
+          "सार्वअंतर d = 2 होने से दूसरा माध्य A₂ = 4 + 2(2) = 8 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_25 = a + (n−1)d = 8 + (25−1)(2) = 56.",
+        "hi": "T_25 = 8 + (25−1)(2) = 56।"
+      },
+      "steps": {
+        "en": [
+          "T_25 = a + (n−1)d = 8 + (25−1)(2) = 56."
+        ],
+        "hi": [
+          "T_25 = 8 + (25−1)(2) = 56।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_10 = (10/2)[2(3) + (10−1)(4)] = 210.",
+        "hi": "S_10 = (10/2)[2(3) + (10−1)(4)] = 210।"
+      },
+      "steps": {
+        "en": [
+          "S_10 = (10/2)[2(3) + (10−1)(4)] = 210."
+        ],
+        "hi": [
+          "S_10 = (10/2)[2(3) + (10−1)(4)] = 210।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 21/(1 − 1/2) = 42.",
+        "hi": "चूँकि |r| < 1, S_∞ = 21/(1 − 1/2) = 42।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/2 < 1, S_∞ = a/(1−r) = 21/(1 − 1/2) = 42."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 21/(1 − 1/2) = 42।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 4x + 16/x ≥ 2√(4·16) = 2(8) = 16.",
+        "hi": "AM ≥ GM से 4x + 16/x ≥ 2√(4·16) = 16।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 4x + 16/x ≥ 2√(4·16) = 2(8) = 16."
+        ],
+        "hi": [
+          "AM ≥ GM से 4x + 16/x ≥ 2√(4·16) = 16।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/25 = 24/25.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/25 = 24/25 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/25 = 24/25."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/25 = 24/25 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q075": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (41) equals n² = 21² = 441.",
+        "hi": "प्रथम 21 विषम संख्याओं का योग n² = 21² = 441 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (41) equals n² = 21² = 441."
+        ],
+        "hi": [
+          "प्रथम 21 विषम संख्याओं का योग n² = 21² = 441 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since ∑_{k=1}^∞ k x^{k−1} = 1/(1 − x)² for |x| < 1, setting x = 1/3 gives (1 − 1/3)⁻² = 9/4.",
+        "hi": "सूत्र ∑ k x^{k−1} = 1/(1−x)² में x = 1/3 रखने पर मान 9/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute S − xS to reduce to a standard GP.",
+          "S = 1/(1 − 1/3)² = 9/4."
+        ],
+        "hi": [
+          "S − xS निकालकर GP में बदलें।",
+          "योग = 9/4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Split 1/[k(k+1)(k+2)] = (1/2)[1/(k(k+1)) − 1/((k+1)(k+2))]. Telescoping gives 1/4 − 1/[2(9)(10)] = 11/45.",
+        "hi": "आंशिक भिन्न द्वारा दूरबीन योग (Telescoping) करने पर मान 11/45 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Write general term as (1/2)[1/(k(k+1)) − 1/((k+1)(k+2))].",
+          "Telescope from 1 to 8 ⇒ 11/45."
+        ],
+        "hi": [
+          "पद को दो भिन्नों के अंतर में तोड़ें।",
+          "योग = 11/45।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (1); at k = 5, T_5 = 31.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (1) में k = 5 रखने पर T_5 = 31।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (1); at k = 5, T_5 = 31."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (1) में k = 5 रखने पर T_5 = 31।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36.",
+        "hi": "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Common difference d = (17−5)/(3+1) = 3, so A₂ = 5 + 2(3) = 11.",
+        "hi": "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 5 + 2(3) = 11 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (17−5)/(3+1) = 3, so A₂ = 5 + 2(3) = 11."
+        ],
+        "hi": [
+          "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 5 + 2(3) = 11 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_10 = a + (n−1)d = 9 + (10−1)(2) = 27.",
+        "hi": "T_10 = 9 + (10−1)(2) = 27।"
+      },
+      "steps": {
+        "en": [
+          "T_10 = a + (n−1)d = 9 + (10−1)(2) = 27."
+        ],
+        "hi": [
+          "T_10 = 9 + (10−1)(2) = 27।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_12 = (12/2)[2(3) + (12−1)(5)] = 366.",
+        "hi": "S_12 = (12/2)[2(3) + (12−1)(5)] = 366।"
+      },
+      "steps": {
+        "en": [
+          "S_12 = (12/2)[2(3) + (12−1)(5)] = 366."
+        ],
+        "hi": [
+          "S_12 = (12/2)[2(3) + (12−1)(5)] = 366।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 6/(1 − 1/3) = 9.",
+        "hi": "चूँकि |r| < 1, S_∞ = 6/(1 − 1/3) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 6/(1 − 1/3) = 9."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 6/(1 − 1/3) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24.",
+        "hi": "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24."
+        ],
+        "hi": [
+          "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/28 = 27/28.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/28 = 27/28 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/28 = 27/28."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/28 = 27/28 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (45) equals n² = 23² = 529.",
+        "hi": "प्रथम 23 विषम संख्याओं का योग n² = 23² = 529 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (45) equals n² = 23² = 529."
+        ],
+        "hi": [
+          "प्रथम 23 विषम संख्याओं का योग n² = 23² = 529 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (0); at k = 6, T_6 = 48.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (0) में k = 6 रखने पर T_6 = 48।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (0); at k = 6, T_6 = 48."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (0) में k = 6 रखने पर T_6 = 48।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4.",
+        "hi": "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (21−6)/(4+1) = 3, so A₂ = 6 + 2(3) = 12.",
+        "hi": "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 6 + 2(3) = 12 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (21−6)/(4+1) = 3, so A₂ = 6 + 2(3) = 12."
+        ],
+        "hi": [
+          "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 6 + 2(3) = 12 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_13 = a + (n−1)d = 3 + (13−1)(4) = 51.",
+        "hi": "T_13 = 3 + (13−1)(4) = 51।"
+      },
+      "steps": {
+        "en": [
+          "T_13 = a + (n−1)d = 3 + (13−1)(4) = 51."
+        ],
+        "hi": [
+          "T_13 = 3 + (13−1)(4) = 51।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_14 = (14/2)[2(3) + (14−1)(6)] = 588.",
+        "hi": "S_14 = (14/2)[2(3) + (14−1)(6)] = 588।"
+      },
+      "steps": {
+        "en": [
+          "S_14 = (14/2)[2(3) + (14−1)(6)] = 588."
+        ],
+        "hi": [
+          "S_14 = (14/2)[2(3) + (14−1)(6)] = 588।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 9/(1 − 1/3) = 27/2.",
+        "hi": "चूँकि |r| < 1, S_∞ = 9/(1 − 1/3) = 27/2।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 9/(1 − 1/3) = 27/2."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 9/(1 − 1/3) = 27/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 8x + 32/x ≥ 2√(8·32) = 2(16) = 32.",
+        "hi": "AM ≥ GM से 8x + 32/x ≥ 2√(8·32) = 32।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 8x + 32/x ≥ 2√(8·32) = 2(16) = 32."
+        ],
+        "hi": [
+          "AM ≥ GM से 8x + 32/x ≥ 2√(8·32) = 32।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/31 = 30/31.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/31 = 30/31 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/31 = 30/31."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/31 = 30/31 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 27, hence middle term a = 3."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 27 ⇒ मध्य पद a = 3।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (49) equals n² = 25² = 625.",
+        "hi": "प्रथम 25 विषम संख्याओं का योग n² = 25² = 625 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (49) equals n² = 25² = 625."
+        ],
+        "hi": [
+          "प्रथम 25 विषम संख्याओं का योग n² = 25² = 625 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100.",
+        "hi": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (-1); at k = 7, T_7 = 69.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (-1) में k = 7 रखने पर T_7 = 69।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (-1); at k = 7, T_7 = 69."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (-1) में k = 7 रखने पर T_7 = 69।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4.",
+        "hi": "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Common difference d = (25−7)/(5+1) = 3, so A₂ = 7 + 2(3) = 13.",
+        "hi": "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 7 + 2(3) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (25−7)/(5+1) = 3, so A₂ = 7 + 2(3) = 13."
+        ],
+        "hi": [
+          "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 7 + 2(3) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_16 = a + (n−1)d = 4 + (16−1)(4) = 64.",
+        "hi": "T_16 = 4 + (16−1)(4) = 64।"
+      },
+      "steps": {
+        "en": [
+          "T_16 = a + (n−1)d = 4 + (16−1)(4) = 64."
+        ],
+        "hi": [
+          "T_16 = 4 + (16−1)(4) = 64।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_16 = (16/2)[2(3) + (16−1)(3)] = 408.",
+        "hi": "S_16 = (16/2)[2(3) + (16−1)(3)] = 408।"
+      },
+      "steps": {
+        "en": [
+          "S_16 = (16/2)[2(3) + (16−1)(3)] = 408."
+        ],
+        "hi": [
+          "S_16 = (16/2)[2(3) + (16−1)(3)] = 408।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 12/(1 − 1/3) = 18.",
+        "hi": "चूँकि |r| < 1, S_∞ = 12/(1 − 1/3) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 12/(1 − 1/3) = 18."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 12/(1 − 1/3) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 10x + 40/x ≥ 2√(10·40) = 2(20) = 40.",
+        "hi": "AM ≥ GM से 10x + 40/x ≥ 2√(10·40) = 40।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 10x + 40/x ≥ 2√(10·40) = 2(20) = 40."
+        ],
+        "hi": [
+          "AM ≥ GM से 10x + 40/x ≥ 2√(10·40) = 40।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/34 = 33/34.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/34 = 33/34 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/34 = 33/34."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/34 = 33/34 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (53) equals n² = 27² = 729.",
+        "hi": "प्रथम 27 विषम संख्याओं का योग n² = 27² = 729 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (53) equals n² = 27² = 729."
+        ],
+        "hi": [
+          "प्रथम 27 विषम संख्याओं का योग n² = 27² = 729 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225.",
+        "hi": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (3); at k = 8, T_8 = 35.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (3) में k = 8 रखने पर T_8 = 35।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (3); at k = 8, T_8 = 35."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (3) में k = 8 रखने पर T_8 = 35।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9.",
+        "hi": "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common difference d = (25−4)/(6+1) = 3, so A₂ = 4 + 2(3) = 10.",
+        "hi": "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 4 + 2(3) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (25−4)/(6+1) = 3, so A₂ = 4 + 2(3) = 10."
+        ],
+        "hi": [
+          "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 4 + 2(3) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_19 = a + (n−1)d = 5 + (19−1)(4) = 77.",
+        "hi": "T_19 = 5 + (19−1)(4) = 77।"
+      },
+      "steps": {
+        "en": [
+          "T_19 = a + (n−1)d = 5 + (19−1)(4) = 77."
+        ],
+        "hi": [
+          "T_19 = 5 + (19−1)(4) = 77।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_18 = (18/2)[2(3) + (18−1)(4)] = 666.",
+        "hi": "S_18 = (18/2)[2(3) + (18−1)(4)] = 666।"
+      },
+      "steps": {
+        "en": [
+          "S_18 = (18/2)[2(3) + (18−1)(4)] = 666."
+        ],
+        "hi": [
+          "S_18 = (18/2)[2(3) + (18−1)(4)] = 666।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 15/(1 − 1/3) = 45/2.",
+        "hi": "चूँकि |r| < 1, S_∞ = 15/(1 − 1/3) = 45/2।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 15/(1 − 1/3) = 45/2."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 15/(1 − 1/3) = 45/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48.",
+        "hi": "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48."
+        ],
+        "hi": [
+          "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/37 = 36/37.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/37 = 36/37 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/37 = 36/37."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/37 = 36/37 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (57) equals n² = 29² = 841.",
+        "hi": "प्रथम 29 विषम संख्याओं का योग n² = 29² = 841 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (57) equals n² = 29² = 841."
+        ],
+        "hi": [
+          "प्रथम 29 विषम संख्याओं का योग n² = 29² = 841 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441.",
+        "hi": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (2); at k = 9, T_9 = 56.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (2) में k = 9 रखने पर T_9 = 56।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (2); at k = 9, T_9 = 56."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (2) में k = 9 रखने पर T_9 = 56।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16.",
+        "hi": "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (29−5)/(7+1) = 3, so A₂ = 5 + 2(3) = 11.",
+        "hi": "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 5 + 2(3) = 11 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (29−5)/(7+1) = 3, so A₂ = 5 + 2(3) = 11."
+        ],
+        "hi": [
+          "सार्वअंतर d = 3 होने से दूसरा माध्य A₂ = 5 + 2(3) = 11 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_22 = a + (n−1)d = 6 + (22−1)(4) = 90.",
+        "hi": "T_22 = 6 + (22−1)(4) = 90।"
+      },
+      "steps": {
+        "en": [
+          "T_22 = a + (n−1)d = 6 + (22−1)(4) = 90."
+        ],
+        "hi": [
+          "T_22 = 6 + (22−1)(4) = 90।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S_10 = (10/2)[2(4) + (10−1)(5)] = 265.",
+        "hi": "S_10 = (10/2)[2(4) + (10−1)(5)] = 265।"
+      },
+      "steps": {
+        "en": [
+          "S_10 = (10/2)[2(4) + (10−1)(5)] = 265."
+        ],
+        "hi": [
+          "S_10 = (10/2)[2(4) + (10−1)(5)] = 265।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 18/(1 − 1/3) = 27.",
+        "hi": "चूँकि |r| < 1, S_∞ = 18/(1 − 1/3) = 27।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 18/(1 − 1/3) = 27."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 18/(1 − 1/3) = 27।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24.",
+        "hi": "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 6x + 24/x ≥ 2√(6·24) = 2(12) = 24."
+        ],
+        "hi": [
+          "AM ≥ GM से 6x + 24/x ≥ 2√(6·24) = 24।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/40 = 39/40.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/40 = 39/40 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/40 = 39/40."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/40 = 39/40 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (61) equals n² = 31² = 961.",
+        "hi": "प्रथम 31 विषम संख्याओं का योग n² = 31² = 961 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (61) equals n² = 31² = 961."
+        ],
+        "hi": [
+          "प्रथम 31 विषम संख्याओं का योग n² = 31² = 961 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784.",
+        "hi": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (1); at k = 5, T_5 = 41.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (1) में k = 5 रखने पर T_5 = 41।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (1); at k = 5, T_5 = 41."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (1) में k = 5 रखने पर T_5 = 41।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25.",
+        "hi": "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (22−6)/(3+1) = 4, so A₂ = 6 + 2(4) = 14.",
+        "hi": "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 6 + 2(4) = 14 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (22−6)/(3+1) = 4, so A₂ = 6 + 2(4) = 14."
+        ],
+        "hi": [
+          "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 6 + 2(4) = 14 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_25 = a + (n−1)d = 7 + (25−1)(4) = 103.",
+        "hi": "T_25 = 7 + (25−1)(4) = 103।"
+      },
+      "steps": {
+        "en": [
+          "T_25 = a + (n−1)d = 7 + (25−1)(4) = 103."
+        ],
+        "hi": [
+          "T_25 = 7 + (25−1)(4) = 103।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_12 = (12/2)[2(4) + (12−1)(6)] = 444.",
+        "hi": "S_12 = (12/2)[2(4) + (12−1)(6)] = 444।"
+      },
+      "steps": {
+        "en": [
+          "S_12 = (12/2)[2(4) + (12−1)(6)] = 444."
+        ],
+        "hi": [
+          "S_12 = (12/2)[2(4) + (12−1)(6)] = 444।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q145": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 21/(1 − 1/3) = 63/2.",
+        "hi": "चूँकि |r| < 1, S_∞ = 21/(1 − 1/3) = 63/2।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/3 < 1, S_∞ = a/(1−r) = 21/(1 − 1/3) = 63/2."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 21/(1 − 1/3) = 63/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 9x + 36/x ≥ 2√(9·36) = 2(18) = 36.",
+        "hi": "AM ≥ GM से 9x + 36/x ≥ 2√(9·36) = 36।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 9x + 36/x ≥ 2√(9·36) = 2(18) = 36."
+        ],
+        "hi": [
+          "AM ≥ GM से 9x + 36/x ≥ 2√(9·36) = 36।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/43 = 42/43.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/43 = 42/43 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/43 = 42/43."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/43 = 42/43 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 64, hence middle term a = 4."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 64 ⇒ मध्य पद a = 4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (65) equals n² = 33² = 1089.",
+        "hi": "प्रथम 33 विषम संख्याओं का योग n² = 33² = 1089 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (65) equals n² = 33² = 1089."
+        ],
+        "hi": [
+          "प्रथम 33 विषम संख्याओं का योग n² = 33² = 1089 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296.",
+        "hi": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since G² = A · H for two positive numbers, H = G²/A = 6²/8 = 9/2.",
+        "hi": "दो संख्याओं के लिए G² = A · H होता है, अतः H = 6²/8 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "Use G² = A × H.",
+          "H = 36/8 = 9/2."
+        ],
+        "hi": [
+          "G² = A × H का उपयोग करें।",
+          "H = 9/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The k-th term is T_k = k(k+1)/2. Summing from k = 1 to 8 gives 8(8+1)(8+2)/6 = 120.",
+        "hi": "k-वाँ पद T_k = k(k+1)/2 है। योग = 8(8+1)(8+2)/6 = 120।"
+      },
+      "steps": {
+        "en": [
+          "Write T_k = (k² + k)/2.",
+          "Sum ∑T_k = 8(9)(10)/6 = 120."
+        ],
+        "hi": [
+          "T_k = k(k+1)/2 लिखें।",
+          "योग = 120।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (0); at k = 6, T_6 = 60.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (0) में k = 6 रखने पर T_6 = 60।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (0); at k = 6, T_6 = 60."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (0) में k = 6 रखने पर T_6 = 60।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36.",
+        "hi": "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (27−7)/(4+1) = 4, so A₂ = 7 + 2(4) = 15.",
+        "hi": "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 7 + 2(4) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (27−7)/(4+1) = 4, so A₂ = 7 + 2(4) = 15."
+        ],
+        "hi": [
+          "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 7 + 2(4) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_10 = a + (n−1)d = 8 + (10−1)(4) = 44.",
+        "hi": "T_10 = 8 + (10−1)(4) = 44।"
+      },
+      "steps": {
+        "en": [
+          "T_10 = a + (n−1)d = 8 + (10−1)(4) = 44."
+        ],
+        "hi": [
+          "T_10 = 8 + (10−1)(4) = 44।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_14 = (14/2)[2(4) + (14−1)(3)] = 329.",
+        "hi": "S_14 = (14/2)[2(4) + (14−1)(3)] = 329।"
+      },
+      "steps": {
+        "en": [
+          "S_14 = (14/2)[2(4) + (14−1)(3)] = 329."
+        ],
+        "hi": [
+          "S_14 = (14/2)[2(4) + (14−1)(3)] = 329।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 6/(1 − 1/4) = 8.",
+        "hi": "चूँकि |r| < 1, S_∞ = 6/(1 − 1/4) = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 6/(1 − 1/4) = 8."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 6/(1 − 1/4) = 8।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48.",
+        "hi": "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48."
+        ],
+        "hi": [
+          "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/46 = 45/46.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/46 = 45/46 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/46 = 45/46."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/46 = 45/46 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (69) equals n² = 35² = 1225.",
+        "hi": "प्रथम 35 विषम संख्याओं का योग n² = 35² = 1225 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (69) equals n² = 35² = 1225."
+        ],
+        "hi": [
+          "प्रथम 35 विषम संख्याओं का योग n² = 35² = 1225 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (4); at k = 7, T_7 = 32.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (4) में k = 7 रखने पर T_7 = 32।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (4); at k = 7, T_7 = 32."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (4) में k = 7 रखने पर T_7 = 32।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4.",
+        "hi": "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Common difference d = (28−4)/(5+1) = 4, so A₂ = 4 + 2(4) = 12.",
+        "hi": "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 4 + 2(4) = 12 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (28−4)/(5+1) = 4, so A₂ = 4 + 2(4) = 12."
+        ],
+        "hi": [
+          "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 4 + 2(4) = 12 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_13 = a + (n−1)d = 9 + (13−1)(4) = 57.",
+        "hi": "T_13 = 9 + (13−1)(4) = 57।"
+      },
+      "steps": {
+        "en": [
+          "T_13 = a + (n−1)d = 9 + (13−1)(4) = 57."
+        ],
+        "hi": [
+          "T_13 = 9 + (13−1)(4) = 57।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_16 = (16/2)[2(4) + (16−1)(4)] = 544.",
+        "hi": "S_16 = (16/2)[2(4) + (16−1)(4)] = 544।"
+      },
+      "steps": {
+        "en": [
+          "S_16 = (16/2)[2(4) + (16−1)(4)] = 544."
+        ],
+        "hi": [
+          "S_16 = (16/2)[2(4) + (16−1)(4)] = 544।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 9/(1 − 1/4) = 12.",
+        "hi": "चूँकि |r| < 1, S_∞ = 9/(1 − 1/4) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 9/(1 − 1/4) = 12."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 9/(1 − 1/4) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 15x + 60/x ≥ 2√(15·60) = 2(30) = 60.",
+        "hi": "AM ≥ GM से 15x + 60/x ≥ 2√(15·60) = 60।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 15x + 60/x ≥ 2√(15·60) = 2(30) = 60."
+        ],
+        "hi": [
+          "AM ≥ GM से 15x + 60/x ≥ 2√(15·60) = 60।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/49 = 48/49.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/49 = 48/49 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/49 = 48/49."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/49 = 48/49 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (73) equals n² = 37² = 1369.",
+        "hi": "प्रथम 37 विषम संख्याओं का योग n² = 37² = 1369 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (73) equals n² = 37² = 1369."
+        ],
+        "hi": [
+          "प्रथम 37 विषम संख्याओं का योग n² = 37² = 1369 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (3); at k = 8, T_8 = 51.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (3) में k = 8 रखने पर T_8 = 51।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (3); at k = 8, T_8 = 51."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (3) में k = 8 रखने पर T_8 = 51।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4.",
+        "hi": "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (33−5)/(6+1) = 4, so A₂ = 5 + 2(4) = 13.",
+        "hi": "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 5 + 2(4) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (33−5)/(6+1) = 4, so A₂ = 5 + 2(4) = 13."
+        ],
+        "hi": [
+          "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 5 + 2(4) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_16 = a + (n−1)d = 3 + (16−1)(6) = 93.",
+        "hi": "T_16 = 3 + (16−1)(6) = 93।"
+      },
+      "steps": {
+        "en": [
+          "T_16 = a + (n−1)d = 3 + (16−1)(6) = 93."
+        ],
+        "hi": [
+          "T_16 = 3 + (16−1)(6) = 93।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_18 = (18/2)[2(4) + (18−1)(5)] = 837.",
+        "hi": "S_18 = (18/2)[2(4) + (18−1)(5)] = 837।"
+      },
+      "steps": {
+        "en": [
+          "S_18 = (18/2)[2(4) + (18−1)(5)] = 837."
+        ],
+        "hi": [
+          "S_18 = (18/2)[2(4) + (18−1)(5)] = 837।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 12/(1 − 1/4) = 16.",
+        "hi": "चूँकि |r| < 1, S_∞ = 12/(1 − 1/4) = 16।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 12/(1 − 1/4) = 16."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 12/(1 − 1/4) = 16।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 18x + 72/x ≥ 2√(18·72) = 2(36) = 72.",
+        "hi": "AM ≥ GM से 18x + 72/x ≥ 2√(18·72) = 72।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 18x + 72/x ≥ 2√(18·72) = 2(36) = 72."
+        ],
+        "hi": [
+          "AM ≥ GM से 18x + 72/x ≥ 2√(18·72) = 72।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/52 = 51/52.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/52 = 51/52 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/52 = 51/52."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/52 = 51/52 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (77) equals n² = 39² = 1521.",
+        "hi": "प्रथम 39 विषम संख्याओं का योग n² = 39² = 1521 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (77) equals n² = 39² = 1521."
+        ],
+        "hi": [
+          "प्रथम 39 विषम संख्याओं का योग n² = 39² = 1521 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100.",
+        "hi": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (2); at k = 9, T_9 = 74.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (2) में k = 9 रखने पर T_9 = 74।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (2); at k = 9, T_9 = 74."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (2) में k = 9 रखने पर T_9 = 74।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9.",
+        "hi": "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (38−6)/(7+1) = 4, so A₂ = 6 + 2(4) = 14.",
+        "hi": "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 6 + 2(4) = 14 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (38−6)/(7+1) = 4, so A₂ = 6 + 2(4) = 14."
+        ],
+        "hi": [
+          "सार्वअंतर d = 4 होने से दूसरा माध्य A₂ = 6 + 2(4) = 14 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_19 = a + (n−1)d = 4 + (19−1)(6) = 112.",
+        "hi": "T_19 = 4 + (19−1)(6) = 112।"
+      },
+      "steps": {
+        "en": [
+          "T_19 = a + (n−1)d = 4 + (19−1)(6) = 112."
+        ],
+        "hi": [
+          "T_19 = 4 + (19−1)(6) = 112।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_10 = (10/2)[2(5) + (10−1)(6)] = 320.",
+        "hi": "S_10 = (10/2)[2(5) + (10−1)(6)] = 320।"
+      },
+      "steps": {
+        "en": [
+          "S_10 = (10/2)[2(5) + (10−1)(6)] = 320."
+        ],
+        "hi": [
+          "S_10 = (10/2)[2(5) + (10−1)(6)] = 320।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 15/(1 − 1/4) = 20.",
+        "hi": "चूँकि |r| < 1, S_∞ = 15/(1 − 1/4) = 20।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 15/(1 − 1/4) = 20."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 15/(1 − 1/4) = 20।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 8x + 32/x ≥ 2√(8·32) = 2(16) = 32.",
+        "hi": "AM ≥ GM से 8x + 32/x ≥ 2√(8·32) = 32।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 8x + 32/x ≥ 2√(8·32) = 2(16) = 32."
+        ],
+        "hi": [
+          "AM ≥ GM से 8x + 32/x ≥ 2√(8·32) = 32।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/55 = 54/55.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/55 = 54/55 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/55 = 54/55."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/55 = 54/55 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 125, hence middle term a = 5."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 125 ⇒ मध्य पद a = 5।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (81) equals n² = 41² = 1681.",
+        "hi": "प्रथम 41 विषम संख्याओं का योग n² = 41² = 1681 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (81) equals n² = 41² = 1681."
+        ],
+        "hi": [
+          "प्रथम 41 विषम संख्याओं का योग n² = 41² = 1681 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225.",
+        "hi": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (1); at k = 5, T_5 = 51.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (1) में k = 5 रखने पर T_5 = 51।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (1); at k = 5, T_5 = 51."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (1) में k = 5 रखने पर T_5 = 51।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16.",
+        "hi": "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common difference d = (27−7)/(3+1) = 5, so A₂ = 7 + 2(5) = 17.",
+        "hi": "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 7 + 2(5) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (27−7)/(3+1) = 5, so A₂ = 7 + 2(5) = 17."
+        ],
+        "hi": [
+          "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 7 + 2(5) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_22 = a + (n−1)d = 5 + (22−1)(6) = 131.",
+        "hi": "T_22 = 5 + (22−1)(6) = 131।"
+      },
+      "steps": {
+        "en": [
+          "T_22 = a + (n−1)d = 5 + (22−1)(6) = 131."
+        ],
+        "hi": [
+          "T_22 = 5 + (22−1)(6) = 131।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_12 = (12/2)[2(5) + (12−1)(3)] = 258.",
+        "hi": "S_12 = (12/2)[2(5) + (12−1)(3)] = 258।"
+      },
+      "steps": {
+        "en": [
+          "S_12 = (12/2)[2(5) + (12−1)(3)] = 258."
+        ],
+        "hi": [
+          "S_12 = (12/2)[2(5) + (12−1)(3)] = 258।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 18/(1 − 1/4) = 24.",
+        "hi": "चूँकि |r| < 1, S_∞ = 18/(1 − 1/4) = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 18/(1 − 1/4) = 24."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 18/(1 − 1/4) = 24।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48.",
+        "hi": "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 12x + 48/x ≥ 2√(12·48) = 2(24) = 48."
+        ],
+        "hi": [
+          "AM ≥ GM से 12x + 48/x ≥ 2√(12·48) = 48।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/58 = 57/58.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/58 = 57/58 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/58 = 57/58."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/58 = 57/58 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (85) equals n² = 43² = 1849.",
+        "hi": "प्रथम 43 विषम संख्याओं का योग n² = 43² = 1849 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (85) equals n² = 43² = 1849."
+        ],
+        "hi": [
+          "प्रथम 43 विषम संख्याओं का योग n² = 43² = 1849 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441.",
+        "hi": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (5); at k = 6, T_6 = 29.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (5) में k = 6 रखने पर T_6 = 29।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (5); at k = 6, T_6 = 29."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (5) में k = 6 रखने पर T_6 = 29।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25.",
+        "hi": "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (29−4)/(4+1) = 5, so A₂ = 4 + 2(5) = 14.",
+        "hi": "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 4 + 2(5) = 14 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (29−4)/(4+1) = 5, so A₂ = 4 + 2(5) = 14."
+        ],
+        "hi": [
+          "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 4 + 2(5) = 14 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_25 = a + (n−1)d = 6 + (25−1)(6) = 150.",
+        "hi": "T_25 = 6 + (25−1)(6) = 150।"
+      },
+      "steps": {
+        "en": [
+          "T_25 = a + (n−1)d = 6 + (25−1)(6) = 150."
+        ],
+        "hi": [
+          "T_25 = 6 + (25−1)(6) = 150।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S_14 = (14/2)[2(5) + (14−1)(4)] = 434.",
+        "hi": "S_14 = (14/2)[2(5) + (14−1)(4)] = 434।"
+      },
+      "steps": {
+        "en": [
+          "S_14 = (14/2)[2(5) + (14−1)(4)] = 434."
+        ],
+        "hi": [
+          "S_14 = (14/2)[2(5) + (14−1)(4)] = 434।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 21/(1 − 1/4) = 28.",
+        "hi": "चूँकि |r| < 1, S_∞ = 21/(1 − 1/4) = 28।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/4 < 1, S_∞ = a/(1−r) = 21/(1 − 1/4) = 28."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 21/(1 − 1/4) = 28।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By AM ≥ GM, 16x + 64/x ≥ 2√(16·64) = 2(32) = 64.",
+        "hi": "AM ≥ GM से 16x + 64/x ≥ 2√(16·64) = 64।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 16x + 64/x ≥ 2√(16·64) = 2(32) = 64."
+        ],
+        "hi": [
+          "AM ≥ GM से 16x + 64/x ≥ 2√(16·64) = 64।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/61 = 60/61.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/61 = 60/61 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/61 = 60/61."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/61 = 60/61 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (89) equals n² = 45² = 2025.",
+        "hi": "प्रथम 45 विषम संख्याओं का योग n² = 45² = 2025 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (89) equals n² = 45² = 2025."
+        ],
+        "hi": [
+          "प्रथम 45 विषम संख्याओं का योग n² = 45² = 2025 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784.",
+        "hi": "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [7(8)/2]² = 784।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (4); at k = 7, T_7 = 46.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (4) में k = 7 रखने पर T_7 = 46।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (4); at k = 7, T_7 = 46."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (4) में k = 7 रखने पर T_7 = 46।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiply by (1 − 1/3); the product telescopes via (a−b)(a+b) = a²−b² to 1 − (1/3)^{2^∞} → 1, so P = 1/(1 − 1/3) = 3/2.",
+        "hi": "(1 − 1/3) से गुणा करने पर (a−b)(a+b) = a²−b² द्वारा गुणनफल 1 की ओर अग्रसर होता है, अतः P = 3/2।"
+      },
+      "steps": {
+        "en": [
+          "Multiply P by (1 − 1/3) to telescope.",
+          "P = 1/(1 − 1/3) = 3/2."
+        ],
+        "hi": [
+          "(1 − 1/3) से गुणा करें।",
+          "मान = 3/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since 1/(1 + k(k+1)) gives arctan(k+1) − arctan(k), the sum telescopes to arctan(6) − arctan(1) = arctan(5/(7)).",
+        "hi": "arctan(k+1) − arctan(k) में तोड़कर योग करने पर मान arctan(6) − arctan(1) = arctan(5/7) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Rewrite arctan(1/(1+k(k+1))) = arctan(k+1) − arctan(k).",
+          "Telescope to arctan(6) − π/4 = arctan(5/7)."
+        ],
+        "hi": [
+          "arctan(k+1) − arctan(k) रूप में लिखें।",
+          "उत्तर: arctan(5/7)।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36.",
+        "hi": "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (35−5)/(5+1) = 5, so A₂ = 5 + 2(5) = 15.",
+        "hi": "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 5 + 2(5) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (35−5)/(5+1) = 5, so A₂ = 5 + 2(5) = 15."
+        ],
+        "hi": [
+          "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 5 + 2(5) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_10 = a + (n−1)d = 7 + (10−1)(6) = 61.",
+        "hi": "T_10 = 7 + (10−1)(6) = 61।"
+      },
+      "steps": {
+        "en": [
+          "T_10 = a + (n−1)d = 7 + (10−1)(6) = 61."
+        ],
+        "hi": [
+          "T_10 = 7 + (10−1)(6) = 61।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_16 = (16/2)[2(5) + (16−1)(5)] = 680.",
+        "hi": "S_16 = (16/2)[2(5) + (16−1)(5)] = 680।"
+      },
+      "steps": {
+        "en": [
+          "S_16 = (16/2)[2(5) + (16−1)(5)] = 680."
+        ],
+        "hi": [
+          "S_16 = (16/2)[2(5) + (16−1)(5)] = 680।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 6/(1 − 1/5) = 15/2.",
+        "hi": "चूँकि |r| < 1, S_∞ = 6/(1 − 1/5) = 15/2।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 6/(1 − 1/5) = 15/2."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 6/(1 − 1/5) = 15/2।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By AM ≥ GM, 20x + 80/x ≥ 2√(20·80) = 2(40) = 80.",
+        "hi": "AM ≥ GM से 20x + 80/x ≥ 2√(20·80) = 80।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 20x + 80/x ≥ 2√(20·80) = 2(40) = 80."
+        ],
+        "hi": [
+          "AM ≥ GM से 20x + 80/x ≥ 2√(20·80) = 80।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/64 = 63/64.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/64 = 63/64 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/64 = 63/64."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/64 = 63/64 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (93) equals n² = 47² = 2209.",
+        "hi": "प्रथम 47 विषम संख्याओं का योग n² = 47² = 2209 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (93) equals n² = 47² = 2209."
+        ],
+        "hi": [
+          "प्रथम 47 विषम संख्याओं का योग n² = 47² = 2209 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296.",
+        "hi": "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [8(9)/2]² = 1296।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (3); at k = 8, T_8 = 67.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (3) में k = 8 रखने पर T_8 = 67।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (3); at k = 8, T_8 = 67."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (3) में k = 8 रखने पर T_8 = 67।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4.",
+        "hi": "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/2 gives S = 1/(1−1/2)² = 4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/2 रखने पर योगफल 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (41−6)/(6+1) = 5, so A₂ = 6 + 2(5) = 16.",
+        "hi": "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 6 + 2(5) = 16 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (41−6)/(6+1) = 5, so A₂ = 6 + 2(5) = 16."
+        ],
+        "hi": [
+          "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 6 + 2(5) = 16 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_13 = a + (n−1)d = 8 + (13−1)(6) = 80.",
+        "hi": "T_13 = 8 + (13−1)(6) = 80।"
+      },
+      "steps": {
+        "en": [
+          "T_13 = a + (n−1)d = 8 + (13−1)(6) = 80."
+        ],
+        "hi": [
+          "T_13 = 8 + (13−1)(6) = 80।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_18 = (18/2)[2(5) + (18−1)(6)] = 1008.",
+        "hi": "S_18 = (18/2)[2(5) + (18−1)(6)] = 1008।"
+      },
+      "steps": {
+        "en": [
+          "S_18 = (18/2)[2(5) + (18−1)(6)] = 1008."
+        ],
+        "hi": [
+          "S_18 = (18/2)[2(5) + (18−1)(6)] = 1008।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 9/(1 − 1/5) = 45/4.",
+        "hi": "चूँकि |r| < 1, S_∞ = 9/(1 − 1/5) = 45/4।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 9/(1 − 1/5) = 45/4."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 9/(1 − 1/5) = 45/4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 24x + 96/x ≥ 2√(24·96) = 2(48) = 96.",
+        "hi": "AM ≥ GM से 24x + 96/x ≥ 2√(24·96) = 96।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 24x + 96/x ≥ 2√(24·96) = 2(48) = 96."
+        ],
+        "hi": [
+          "AM ≥ GM से 24x + 96/x ≥ 2√(24·96) = 96।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/67 = 66/67.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/67 = 66/67 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/67 = 66/67."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/67 = 66/67 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 216, hence middle term a = 6."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 216 ⇒ मध्य पद a = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (97) equals n² = 49² = 2401.",
+        "hi": "प्रथम 49 विषम संख्याओं का योग n² = 49² = 2401 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (97) equals n² = 49² = 2401."
+        ],
+        "hi": [
+          "प्रथम 49 विषम संख्याओं का योग n² = 49² = 2401 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [9(10)/2]² = 2025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (2); at k = 9, T_9 = 92.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (2) में k = 9 रखने पर T_9 = 92।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (2); at k = 9, T_9 = 92."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (2) में k = 9 रखने पर T_9 = 92।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(12)(36)/(48) = 18."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 18।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4.",
+        "hi": "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/3 gives S = 1/(1−1/3)² = 9/4."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/3 रखने पर योगफल 9/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (47−7)/(7+1) = 5, so A₂ = 7 + 2(5) = 17.",
+        "hi": "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 7 + 2(5) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (47−7)/(7+1) = 5, so A₂ = 7 + 2(5) = 17."
+        ],
+        "hi": [
+          "सार्वअंतर d = 5 होने से दूसरा माध्य A₂ = 7 + 2(5) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_16 = a + (n−1)d = 9 + (16−1)(6) = 99.",
+        "hi": "T_16 = 9 + (16−1)(6) = 99।"
+      },
+      "steps": {
+        "en": [
+          "T_16 = a + (n−1)d = 9 + (16−1)(6) = 99."
+        ],
+        "hi": [
+          "T_16 = 9 + (16−1)(6) = 99।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_10 = (10/2)[2(6) + (10−1)(3)] = 195.",
+        "hi": "S_10 = (10/2)[2(6) + (10−1)(3)] = 195।"
+      },
+      "steps": {
+        "en": [
+          "S_10 = (10/2)[2(6) + (10−1)(3)] = 195."
+        ],
+        "hi": [
+          "S_10 = (10/2)[2(6) + (10−1)(3)] = 195।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 12/(1 − 1/5) = 15.",
+        "hi": "चूँकि |r| < 1, S_∞ = 12/(1 − 1/5) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 12/(1 − 1/5) = 15."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 12/(1 − 1/5) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q258": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By AM ≥ GM, 10x + 40/x ≥ 2√(10·40) = 2(20) = 40.",
+        "hi": "AM ≥ GM से 10x + 40/x ≥ 2√(10·40) = 40।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 10x + 40/x ≥ 2√(10·40) = 2(20) = 40."
+        ],
+        "hi": [
+          "AM ≥ GM से 10x + 40/x ≥ 2√(10·40) = 40।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/70 = 69/70.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/70 = 69/70 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/70 = 69/70."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/70 = 69/70 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (101) equals n² = 51² = 2601.",
+        "hi": "प्रथम 51 विषम संख्याओं का योग n² = 51² = 2601 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (101) equals n² = 51² = 2601."
+        ],
+        "hi": [
+          "प्रथम 51 विषम संख्याओं का योग n² = 51² = 2601 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025.",
+        "hi": "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [10(11)/2]² = 3025।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 4k + (6); at k = 5, T_5 = 26.",
+        "hi": "T_k = S_k − S_{k−1} = 4k + (6) में k = 5 रखने पर T_5 = 26।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 4k + (6); at k = 5, T_5 = 26."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 4k + (6) में k = 5 रखने पर T_5 = 26।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(4)(12)/(16) = 6."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 6।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9.",
+        "hi": "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/4 gives S = 1/(1−1/4)² = 16/9."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/4 रखने पर योगफल 16/9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Common difference d = (28−4)/(3+1) = 6, so A₂ = 4 + 2(6) = 16.",
+        "hi": "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 4 + 2(6) = 16 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (28−4)/(3+1) = 6, so A₂ = 4 + 2(6) = 16."
+        ],
+        "hi": [
+          "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 4 + 2(6) = 16 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q267": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T_19 = a + (n−1)d = 3 + (19−1)(8) = 147.",
+        "hi": "T_19 = 3 + (19−1)(8) = 147।"
+      },
+      "steps": {
+        "en": [
+          "T_19 = a + (n−1)d = 3 + (19−1)(8) = 147."
+        ],
+        "hi": [
+          "T_19 = 3 + (19−1)(8) = 147।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S_12 = (12/2)[2(6) + (12−1)(4)] = 336.",
+        "hi": "S_12 = (12/2)[2(6) + (12−1)(4)] = 336।"
+      },
+      "steps": {
+        "en": [
+          "S_12 = (12/2)[2(6) + (12−1)(4)] = 336."
+        ],
+        "hi": [
+          "S_12 = (12/2)[2(6) + (12−1)(4)] = 336।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 15/(1 − 1/5) = 75/4.",
+        "hi": "चूँकि |r| < 1, S_∞ = 15/(1 − 1/5) = 75/4।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 15/(1 − 1/5) = 75/4."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 15/(1 − 1/5) = 75/4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 15x + 60/x ≥ 2√(15·60) = 2(30) = 60.",
+        "hi": "AM ≥ GM से 15x + 60/x ≥ 2√(15·60) = 60।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 15x + 60/x ≥ 2√(15·60) = 2(30) = 60."
+        ],
+        "hi": [
+          "AM ≥ GM से 15x + 60/x ≥ 2√(15·60) = 60।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/73 = 72/73.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/73 = 72/73 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/73 = 72/73."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/73 = 72/73 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (105) equals n² = 53² = 2809.",
+        "hi": "प्रथम 53 विषम संख्याओं का योग n² = 53² = 2809 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (105) equals n² = 53² = 2809."
+        ],
+        "hi": [
+          "प्रथम 53 विषम संख्याओं का योग n² = 53² = 2809 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100.",
+        "hi": "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [4(5)/2]² = 100।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 6k + (5); at k = 6, T_6 = 41.",
+        "hi": "T_k = S_k − S_{k−1} = 6k + (5) में k = 6 रखने पर T_6 = 41।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 6k + (5); at k = 6, T_6 = 41."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 6k + (5) में k = 6 रखने पर T_6 = 41।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(6)(18)/(24) = 9."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 9।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16.",
+        "hi": "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/5 gives S = 1/(1−1/5)² = 25/16."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/5 रखने पर योगफल 25/16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common difference d = (35−5)/(4+1) = 6, so A₂ = 5 + 2(6) = 17.",
+        "hi": "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 5 + 2(6) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (35−5)/(4+1) = 6, so A₂ = 5 + 2(6) = 17."
+        ],
+        "hi": [
+          "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 5 + 2(6) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T_22 = a + (n−1)d = 4 + (22−1)(8) = 172.",
+        "hi": "T_22 = 4 + (22−1)(8) = 172।"
+      },
+      "steps": {
+        "en": [
+          "T_22 = a + (n−1)d = 4 + (22−1)(8) = 172."
+        ],
+        "hi": [
+          "T_22 = 4 + (22−1)(8) = 172।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S_14 = (14/2)[2(6) + (14−1)(5)] = 539.",
+        "hi": "S_14 = (14/2)[2(6) + (14−1)(5)] = 539।"
+      },
+      "steps": {
+        "en": [
+          "S_14 = (14/2)[2(6) + (14−1)(5)] = 539."
+        ],
+        "hi": [
+          "S_14 = (14/2)[2(6) + (14−1)(5)] = 539।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By AM ≥ GM, 20x + 80/x ≥ 2√(20·80) = 2(40) = 80.",
+        "hi": "AM ≥ GM से 20x + 80/x ≥ 2√(20·80) = 80।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 20x + 80/x ≥ 2√(20·80) = 2(40) = 80."
+        ],
+        "hi": [
+          "AM ≥ GM से 20x + 80/x ≥ 2√(20·80) = 80।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/76 = 75/76.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/76 = 75/76 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/76 = 75/76."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/76 = 75/76 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (109) equals n² = 55² = 3025.",
+        "hi": "प्रथम 55 विषम संख्याओं का योग n² = 55² = 3025 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (109) equals n² = 55² = 3025."
+        ],
+        "hi": [
+          "प्रथम 55 विषम संख्याओं का योग n² = 55² = 3025 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225.",
+        "hi": "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [5(6)/2]² = 225।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 8k + (4); at k = 7, T_7 = 60.",
+        "hi": "T_k = S_k − S_{k−1} = 8k + (4) में k = 7 रखने पर T_7 = 60।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 8k + (4); at k = 7, T_7 = 60."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 8k + (4) में k = 7 रखने पर T_7 = 60।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(8)(24)/(32) = 12."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 12।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25.",
+        "hi": "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/6 gives S = 1/(1−1/6)² = 36/25."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/6 रखने पर योगफल 36/25 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common difference d = (42−6)/(5+1) = 6, so A₂ = 6 + 2(6) = 18.",
+        "hi": "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 6 + 2(6) = 18 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Common difference d = (42−6)/(5+1) = 6, so A₂ = 6 + 2(6) = 18."
+        ],
+        "hi": [
+          "सार्वअंतर d = 6 होने से दूसरा माध्य A₂ = 6 + 2(6) = 18 होगा।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T_25 = a + (n−1)d = 5 + (25−1)(8) = 197.",
+        "hi": "T_25 = 5 + (25−1)(8) = 197।"
+      },
+      "steps": {
+        "en": [
+          "T_25 = a + (n−1)d = 5 + (25−1)(8) = 197."
+        ],
+        "hi": [
+          "T_25 = 5 + (25−1)(8) = 197।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_16 = (16/2)[2(6) + (16−1)(6)] = 816.",
+        "hi": "S_16 = (16/2)[2(6) + (16−1)(6)] = 816।"
+      },
+      "steps": {
+        "en": [
+          "S_16 = (16/2)[2(6) + (16−1)(6)] = 816."
+        ],
+        "hi": [
+          "S_16 = (16/2)[2(6) + (16−1)(6)] = 816।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 21/(1 − 1/5) = 105/4.",
+        "hi": "चूँकि |r| < 1, S_∞ = 21/(1 − 1/5) = 105/4।"
+      },
+      "steps": {
+        "en": [
+          "Since |r| = 1/5 < 1, S_∞ = a/(1−r) = 21/(1 − 1/5) = 105/4."
+        ],
+        "hi": [
+          "चूँकि |r| < 1, S_∞ = 21/(1 − 1/5) = 105/4।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By AM ≥ GM, 25x + 100/x ≥ 2√(25·100) = 2(50) = 100.",
+        "hi": "AM ≥ GM से 25x + 100/x ≥ 2√(25·100) = 100।"
+      },
+      "steps": {
+        "en": [
+          "By AM ≥ GM, 25x + 100/x ≥ 2√(25·100) = 2(50) = 100."
+        ],
+        "hi": [
+          "AM ≥ GM से 25x + 100/x ≥ 2√(25·100) = 100।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/79 = 78/79.",
+        "hi": "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/79 = 78/79 तक संकुचित हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/[k(k+1)] = 1/k − 1/(k+1), the sum telescopes to 1 − 1/79 = 78/79."
+        ],
+        "hi": [
+          "आंशिक भिन्न 1/k − 1/(k+1) से श्रेणी 1 − 1/79 = 78/79 तक संकुचित हो जाती है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7.",
+        "hi": "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+      },
+      "steps": {
+        "en": [
+          "Writing the terms as a/r, a, ar gives a³ = 343, hence middle term a = 7."
+        ],
+        "hi": [
+          "पदों को a/r, a, ar मानने पर a³ = 343 ⇒ मध्य पद a = 7।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The sum 1 + 3 + 5 + ... + (113) equals n² = 57² = 3249.",
+        "hi": "प्रथम 57 विषम संख्याओं का योग n² = 57² = 3249 होता है।"
+      },
+      "steps": {
+        "en": [
+          "The sum 1 + 3 + 5 + ... + (113) equals n² = 57² = 3249."
+        ],
+        "hi": [
+          "प्रथम 57 विषम संख्याओं का योग n² = 57² = 3249 होता है।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441.",
+        "hi": "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+      },
+      "steps": {
+        "en": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441."
+        ],
+        "hi": [
+          "∑k³ = [n(n+1)/2]² = [6(7)/2]² = 441।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T_k = S_k − S_{k−1} = 10k + (3); at k = 8, T_8 = 83.",
+        "hi": "T_k = S_k − S_{k−1} = 10k + (3) में k = 8 रखने पर T_8 = 83।"
+      },
+      "steps": {
+        "en": [
+          "T_k = S_k − S_{k−1} = 10k + (3); at k = 8, T_8 = 83."
+        ],
+        "hi": [
+          "T_k = S_k − S_{k−1} = 10k + (3) में k = 8 रखने पर T_8 = 83।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15.",
+        "hi": "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Harmonic mean H = 2ab/(a+b) = 2(10)(30)/(40) = 15."
+        ],
+        "hi": [
+          "हरात्मक माध्य H = 2ab/(a+b) = 15।"
+        ]
+      }
+    },
+    "maths-sequences-series_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36.",
+        "hi": "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using S = a/(1−r) + dr/(1−r)² with a=1, d=1, r=1/7 gives S = 1/(1−1/7)² = 49/36."
+        ],
+        "hi": [
+          "S = 1/(1−r)² में r = 1/7 रखने पर योगफल 49/36 प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};
+})(window);

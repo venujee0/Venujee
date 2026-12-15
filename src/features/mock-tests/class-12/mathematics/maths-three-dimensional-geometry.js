@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-three-dimensional-geometry"]={"questions": [{"id": "maths-three-dimensional-geometry_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (7 + -8i)| ≤ 5, maximum value of |z − (12 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -8i)| ≤ 5 हो, तो |z − (12 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "0.0", "hi": "0.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-three-dimensional-geometry_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^325 is divided by prime 11:", "hi": "[ओलंपियाड] 9^325 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-three-dimensional-geometry_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6450", "hi": "6450"}, {"en": "32432400", "hi": "32432400"}, {"en": "6428", "hi": "6428"}, {"en": "6435", "hi": "6435"}]}, {"id": "maths-three-dimensional-geometry_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + 9i)| ≤ 4, maximum value of |z − (12 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 9i)| ≤ 4 हो, तो |z − (12 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "22.13", "hi": "22.13"}, {"en": "19.13", "hi": "19.13"}, {"en": "11.13", "hi": "11.13"}, {"en": "15.13", "hi": "15.13"}]}, {"id": "maths-three-dimensional-geometry_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^241 is divided by prime 5:", "hi": "[ओलंपियाड] 4^241 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "12167", "hi": "12167"}, {"en": "11.5", "hi": "11.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "6083.5", "hi": "6083.5"}]}, {"id": "maths-three-dimensional-geometry_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "364", "hi": "364"}, {"en": "378", "hi": "378"}, {"en": "361", "hi": "361"}, {"en": "2184", "hi": "2184"}]}, {"id": "maths-three-dimensional-geometry_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + -11i)| ≤ 4, maximum value of |z − (1 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -11i)| ≤ 4 हो, तो |z − (1 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "10.2", "hi": "10.2"}, {"en": "6.2", "hi": "6.2"}, {"en": "17.2", "hi": "17.2"}, {"en": "14.2", "hi": "14.2"}]}, {"id": "maths-three-dimensional-geometry_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 14^842 is divided by prime 17:", "hi": "[ओलंपियाड] 14^842 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-three-dimensional-geometry_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "1728", "hi": "1728"}]}, {"id": "maths-three-dimensional-geometry_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}]}, {"id": "maths-three-dimensional-geometry_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "272", "hi": "272"}, {"en": "136", "hi": "136"}, {"en": "134", "hi": "134"}]}, {"id": "maths-three-dimensional-geometry_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -4i)| ≤ 6, maximum value of |z − (-9 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -4i)| ≤ 6 हो, तो |z − (-9 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "22.34", "hi": "22.34"}, {"en": "13.34", "hi": "13.34"}, {"en": "7.34", "hi": "7.34"}, {"en": "19.34", "hi": "19.34"}]}, {"id": "maths-three-dimensional-geometry_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^34 is divided by prime 5:", "hi": "[ओलंपियाड] 4^34 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "13824", "hi": "13824"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "6912.0", "hi": "6912.0"}]}, {"id": "maths-three-dimensional-geometry_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "210", "hi": "210"}, {"en": "120", "hi": "120"}, {"en": "103", "hi": "103"}]}, {"id": "maths-three-dimensional-geometry_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + -8i)| ≤ 5, maximum value of |z − (-9 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -8i)| ≤ 5 हो, तो |z − (-9 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "15.44", "hi": "15.44"}, {"en": "5.44", "hi": "5.44"}, {"en": "18.44", "hi": "18.44"}, {"en": "10.44", "hi": "10.44"}]}, {"id": "maths-three-dimensional-geometry_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^765 is divided by prime 11:", "hi": "[ओलंपियाड] 7^765 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}]}, {"id": "maths-three-dimensional-geometry_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "330", "hi": "330"}, {"en": "7920", "hi": "7920"}, {"en": "326", "hi": "326"}]}, {"id": "maths-three-dimensional-geometry_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 5, maximum value of |z − (-9 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 5 हो, तो |z − (-9 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "21.93", "hi": "21.93"}, {"en": "26.93", "hi": "26.93"}, {"en": "29.93", "hi": "29.93"}, {"en": "16.93", "hi": "16.93"}]}, {"id": "maths-three-dimensional-geometry_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^352 is divided by prime 7:", "hi": "[ओलंपियाड] 5^352 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-three-dimensional-geometry_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "286", "hi": "286"}, {"en": "299", "hi": "299"}, {"en": "283", "hi": "283"}]}, {"id": "maths-three-dimensional-geometry_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 3i)| ≤ 1, maximum value of |z − (-10 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 3i)| ≤ 1 हो, तो |z − (-10 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "29.81", "hi": "29.81"}, {"en": "25.81", "hi": "25.81"}, {"en": "24.81", "hi": "24.81"}, {"en": "26.81", "hi": "26.81"}]}, {"id": "maths-three-dimensional-geometry_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^374 is divided by prime 11:", "hi": "[ओलंपियाड] 5^374 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}]}, {"id": "maths-three-dimensional-geometry_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "457.33", "hi": "457.33"}, {"en": "7.0", "hi": "7.0"}, {"en": "1372.0", "hi": "1372.0"}]}, {"id": "maths-three-dimensional-geometry_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}]}, {"id": "maths-three-dimensional-geometry_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "14", "hi": "14"}, {"en": "5040", "hi": "5040"}, {"en": "1", "hi": "1"}, {"en": "7", "hi": "7"}]}, {"id": "maths-three-dimensional-geometry_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + 8i)| ≤ 3, maximum value of |z − (8 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 8i)| ≤ 3 हो, तो |z − (8 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "10.6", "hi": "10.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "16.6", "hi": "16.6"}, {"en": "19.6", "hi": "19.6"}]}, {"id": "maths-three-dimensional-geometry_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^797 is divided by prime 13:", "hi": "[ओलंपियाड] 3^797 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-three-dimensional-geometry_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "4.5", "hi": "4.5"}, {"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "121.5", "hi": "121.5"}]}, {"id": "maths-three-dimensional-geometry_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "16", "hi": "16"}, {"en": "2520", "hi": "2520"}, {"en": "21", "hi": "21"}]}, {"id": "maths-three-dimensional-geometry_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 5i)| ≤ 1, maximum value of |z − (-2 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 5i)| ≤ 1 हो, तो |z − (-2 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "16.04", "hi": "16.04"}, {"en": "11.04", "hi": "11.04"}, {"en": "12.04", "hi": "12.04"}, {"en": "13.04", "hi": "13.04"}]}, {"id": "maths-three-dimensional-geometry_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^190 is divided by prime 17:", "hi": "[ओलंपियाड] 2^190 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}, {"en": "13", "hi": "13"}]}, {"id": "maths-three-dimensional-geometry_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "85.33", "hi": "85.33"}, {"en": "512", "hi": "512"}, {"en": "256.0", "hi": "256.0"}]}, {"id": "maths-three-dimensional-geometry_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "840", "hi": "840"}, {"en": "35", "hi": "35"}, {"en": "31", "hi": "31"}, {"en": "42", "hi": "42"}]}, {"id": "maths-three-dimensional-geometry_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 4i)| ≤ 3, maximum value of |z − (10 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 4i)| ≤ 3 हो, तो |z − (10 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "9.16", "hi": "9.16"}, {"en": "0.16", "hi": "0.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "6.16", "hi": "6.16"}]}, {"id": "maths-three-dimensional-geometry_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 11^554 is divided by prime 19:", "hi": "[ओलंपियाड] 11^554 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-three-dimensional-geometry_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "728", "hi": "728"}, {"en": "715", "hi": "715"}, {"en": "711", "hi": "711"}, {"en": "17160", "hi": "17160"}]}, {"id": "maths-three-dimensional-geometry_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 2i)| ≤ 4, maximum value of |z − (1 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 2i)| ≤ 4 हो, तो |z − (1 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "7.61", "hi": "7.61"}, {"en": "10.61", "hi": "10.61"}, {"en": "3.61", "hi": "3.61"}, {"en": "0.39", "hi": "0.39"}]}, {"id": "maths-three-dimensional-geometry_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^391 is divided by prime 11:", "hi": "[ओलंपियाड] 6^391 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-three-dimensional-geometry_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "20.83", "hi": "20.83"}, {"en": "2.5", "hi": "2.5"}, {"en": "62.5", "hi": "62.5"}, {"en": "125", "hi": "125"}]}, {"id": "maths-three-dimensional-geometry_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q060", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-three-dimensional-geometry_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}, {"en": "785", "hi": "785"}, {"en": "3991680", "hi": "3991680"}]}, {"id": "maths-three-dimensional-geometry_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -11i)| ≤ 2, maximum value of |z − (-8 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -11i)| ≤ 2 हो, तो |z − (-8 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-three-dimensional-geometry_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^257 is divided by prime 7:", "hi": "[ओलंपियाड] 6^257 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-three-dimensional-geometry_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "132", "hi": "132"}, {"en": "64", "hi": "64"}]}, {"id": "maths-three-dimensional-geometry_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 4i)| ≤ 3, maximum value of |z − (12 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 4i)| ≤ 3 हो, तो |z − (12 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "27.08", "hi": "27.08"}, {"en": "24.08", "hi": "24.08"}, {"en": "30.08", "hi": "30.08"}, {"en": "21.08", "hi": "21.08"}]}, {"id": "maths-three-dimensional-geometry_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^779 is divided by prime 11:", "hi": "[ओलंपियाड] 4^779 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "10648", "hi": "10648"}]}, {"id": "maths-three-dimensional-geometry_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-three-dimensional-geometry_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -12i)| ≤ 1, maximum value of |z − (7 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -12i)| ≤ 1 हो, तो |z − (7 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "26.47", "hi": "26.47"}, {"en": "21.47", "hi": "21.47"}, {"en": "22.47", "hi": "22.47"}, {"en": "23.47", "hi": "23.47"}]}, {"id": "maths-three-dimensional-geometry_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^829 is divided by prime 17:", "hi": "[ओलंपियाड] 2^829 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}]}, {"id": "maths-three-dimensional-geometry_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "34", "hi": "34"}, {"en": "36", "hi": "36"}, {"en": "45", "hi": "45"}, {"en": "72", "hi": "72"}]}, {"id": "maths-three-dimensional-geometry_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 6i)| ≤ 3, maximum value of |z − (6 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 6i)| ≤ 3 हो, तो |z − (6 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "10.24", "hi": "10.24"}, {"en": "7.24", "hi": "7.24"}, {"en": "4.24", "hi": "4.24"}, {"en": "1.24", "hi": "1.24"}]}, {"id": "maths-three-dimensional-geometry_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^523 is divided by prime 13:", "hi": "[ओलंपियाड] 11^523 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q079", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "89", "hi": "89"}, {"en": "91", "hi": "91"}, {"en": "182", "hi": "182"}, {"en": "105", "hi": "105"}]}, {"id": "maths-three-dimensional-geometry_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -8i)| ≤ 2, maximum value of |z − (-5 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -8i)| ≤ 2 हो, तो |z − (-5 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "19.8", "hi": "19.8"}, {"en": "15.8", "hi": "15.8"}, {"en": "22.8", "hi": "22.8"}, {"en": "17.8", "hi": "17.8"}]}, {"id": "maths-three-dimensional-geometry_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^133 is divided by prime 7:", "hi": "[ओलंपियाड] 3^133 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}, {"en": "36.0", "hi": "36.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-three-dimensional-geometry_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "232", "hi": "232"}, {"en": "217", "hi": "217"}, {"en": "220", "hi": "220"}, {"en": "1320", "hi": "1320"}]}, {"id": "maths-three-dimensional-geometry_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 12i)| ≤ 1, maximum value of |z − (9 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 12i)| ≤ 1 हो, तो |z − (9 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "29.32", "hi": "29.32"}, {"en": "27.32", "hi": "27.32"}, {"en": "32.32", "hi": "32.32"}, {"en": "28.32", "hi": "28.32"}]}, {"id": "maths-three-dimensional-geometry_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^92 is divided by prime 7:", "hi": "[ओलंपियाड] 3^92 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "32.0", "hi": "32.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-three-dimensional-geometry_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q088", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "60480", "hi": "60480"}, {"en": "84", "hi": "84"}, {"en": "93", "hi": "93"}]}, {"id": "maths-three-dimensional-geometry_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 8i)| ≤ 1, maximum value of |z − (-10 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 8i)| ≤ 1 हो, तो |z − (-10 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "7.32", "hi": "7.32"}, {"en": "6.32", "hi": "6.32"}, {"en": "5.32", "hi": "5.32"}, {"en": "10.32", "hi": "10.32"}]}, {"id": "maths-three-dimensional-geometry_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1064 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1064 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "3.5", "hi": "3.5"}, {"en": "171.5", "hi": "171.5"}, {"en": "57.17", "hi": "57.17"}, {"en": "343", "hi": "343"}]}, {"id": "maths-three-dimensional-geometry_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 0i)| ≤ 2, maximum value of |z − (7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 0i)| ≤ 2 हो, तो |z − (7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "14.12", "hi": "14.12"}, {"en": "18.12", "hi": "18.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "21.12", "hi": "21.12"}]}, {"id": "maths-three-dimensional-geometry_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^1081 is divided by prime 19:", "hi": "[ओलंपियाड] 2^1081 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "90", "hi": "90"}, {"en": "43", "hi": "43"}, {"en": "55", "hi": "55"}, {"en": "45", "hi": "45"}]}, {"id": "maths-three-dimensional-geometry_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 2i)| ≤ 2, maximum value of |z − (-11 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 2i)| ≤ 2 हो, तो |z − (-11 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "15.81", "hi": "15.81"}, {"en": "13.81", "hi": "13.81"}, {"en": "20.81", "hi": "20.81"}, {"en": "17.81", "hi": "17.81"}]}, {"id": "maths-three-dimensional-geometry_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^448 is divided by prime 7:", "hi": "[ओलंपियाड] 4^448 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}]}, {"id": "maths-three-dimensional-geometry_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8648640", "hi": "8648640"}, {"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}, {"en": "1709", "hi": "1709"}]}, {"id": "maths-three-dimensional-geometry_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 6i)| ≤ 4, maximum value of |z − (-9 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 6i)| ≤ 4 हो, तो |z − (-9 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "8.81", "hi": "8.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "16.81", "hi": "16.81"}, {"en": "19.81", "hi": "19.81"}]}, {"id": "maths-three-dimensional-geometry_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^194 is divided by prime 5:", "hi": "[ओलंपियाड] 2^194 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "8", "hi": "8"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-three-dimensional-geometry_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 4, maximum value of |z − (-10 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 4 हो, तो |z − (-10 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "19.04", "hi": "19.04"}, {"en": "16.04", "hi": "16.04"}, {"en": "8.04", "hi": "8.04"}, {"en": "12.04", "hi": "12.04"}]}, {"id": "maths-three-dimensional-geometry_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^251 is divided by prime 7:", "hi": "[ओलंपियाड] 3^251 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-three-dimensional-geometry_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151", "hi": "151"}, {"en": "153", "hi": "153"}, {"en": "171", "hi": "171"}, {"en": "306", "hi": "306"}]}, {"id": "maths-three-dimensional-geometry_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -8i)| ≤ 6, maximum value of |z − (12 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -8i)| ≤ 6 हो, तो |z − (12 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "22.64", "hi": "22.64"}, {"en": "16.64", "hi": "16.64"}, {"en": "25.64", "hi": "25.64"}, {"en": "10.64", "hi": "10.64"}]}, {"id": "maths-three-dimensional-geometry_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^407 is divided by prime 11:", "hi": "[ओलंपियाड] 5^407 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "21", "hi": "21"}, {"en": "28", "hi": "28"}, {"en": "19", "hi": "19"}]}, {"id": "maths-three-dimensional-geometry_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -10i)| ≤ 6, maximum value of |z − (10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -10i)| ≤ 6 हो, तो |z − (10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-three-dimensional-geometry_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^701 is divided by prime 13:", "hi": "[ओलंपियाड] 9^701 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}]}, {"id": "maths-three-dimensional-geometry_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "240", "hi": "240"}, {"en": "118", "hi": "118"}, {"en": "136", "hi": "136"}, {"en": "120", "hi": "120"}]}, {"id": "maths-three-dimensional-geometry_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -11i)| ≤ 6, maximum value of |z − (8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -11i)| ≤ 6 हो, तो |z − (8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "23.77", "hi": "23.77"}, {"en": "17.77", "hi": "17.77"}, {"en": "32.77", "hi": "32.77"}, {"en": "29.77", "hi": "29.77"}]}, {"id": "maths-three-dimensional-geometry_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^989 is divided by prime 17:", "hi": "[ओलंपियाड] 2^989 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}]}, {"id": "maths-three-dimensional-geometry_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3056", "hi": "3056"}, {"en": "73440", "hi": "73440"}, {"en": "3060", "hi": "3060"}, {"en": "3078", "hi": "3078"}]}, {"id": "maths-three-dimensional-geometry_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 9i)| ≤ 2, maximum value of |z − (5 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 9i)| ≤ 2 हो, तो |z − (5 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "30.24", "hi": "30.24"}, {"en": "23.24", "hi": "23.24"}, {"en": "25.24", "hi": "25.24"}, {"en": "27.24", "hi": "27.24"}]}, {"id": "maths-three-dimensional-geometry_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1122 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1122 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}]}, {"id": "maths-three-dimensional-geometry_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "126", "hi": "126"}, {"en": "15120", "hi": "15120"}, {"en": "135", "hi": "135"}, {"en": "121", "hi": "121"}]}, {"id": "maths-three-dimensional-geometry_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -6i)| ≤ 6, maximum value of |z − (5 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -6i)| ≤ 6 हो, तो |z − (5 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "17.66", "hi": "17.66"}, {"en": "20.66", "hi": "20.66"}, {"en": "5.66", "hi": "5.66"}, {"en": "11.66", "hi": "11.66"}]}, {"id": "maths-three-dimensional-geometry_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^726 is divided by prime 11:", "hi": "[ओलंपियाड] 5^726 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (0, 19)", "hi": "76, (0, 19)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}, {"en": "53", "hi": "53"}, {"en": "110", "hi": "110"}]}, {"id": "maths-three-dimensional-geometry_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 0i)| ≤ 3, maximum value of |z − (-3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 0i)| ≤ 3 हो, तो |z − (-3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "4.12", "hi": "4.12"}, {"en": "1.12", "hi": "1.12"}, {"en": "7.12", "hi": "7.12"}, {"en": "10.12", "hi": "10.12"}]}, {"id": "maths-three-dimensional-geometry_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^178 is divided by prime 7:", "hi": "[ओलंपियाड] 3^178 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}]}, {"id": "maths-three-dimensional-geometry_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}, {"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}]}, {"id": "maths-three-dimensional-geometry_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 9i)| ≤ 1, maximum value of |z − (-2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 9i)| ≤ 1 हो, तो |z − (-2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "14.6", "hi": "14.6"}, {"en": "17.6", "hi": "17.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "12.6", "hi": "12.6"}]}, {"id": "maths-three-dimensional-geometry_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^987 is divided by prime 19:", "hi": "[ओलंपियाड] 8^987 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -11i)| ≤ 4, maximum value of |z − (-1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -11i)| ≤ 4 हो, तो |z − (-1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "5.41", "hi": "5.41"}, {"en": "1.41", "hi": "1.41"}, {"en": "8.41", "hi": "8.41"}, {"en": "2.59", "hi": "2.59"}]}, {"id": "maths-three-dimensional-geometry_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^86 is divided by prime 5:", "hi": "[ओलंपियाड] 3^86 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}]}, {"id": "maths-three-dimensional-geometry_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "40320", "hi": "40320"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 8i)| ≤ 5, maximum value of |z − (4 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 8i)| ≤ 5 हो, तो |z − (4 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "8.04", "hi": "8.04"}, {"en": "18.04", "hi": "18.04"}, {"en": "21.04", "hi": "21.04"}, {"en": "13.04", "hi": "13.04"}]}, {"id": "maths-three-dimensional-geometry_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^543 is divided by prime 17:", "hi": "[ओलंपियाड] 4^543 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-three-dimensional-geometry_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "2604.17", "hi": "2604.17"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-three-dimensional-geometry_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "154440", "hi": "154440"}, {"en": "1282", "hi": "1282"}, {"en": "1300", "hi": "1300"}, {"en": "1287", "hi": "1287"}]}, {"id": "maths-three-dimensional-geometry_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -6i)| ≤ 6, maximum value of |z − (-6 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -6i)| ≤ 6 हो, तो |z − (-6 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "19.0", "hi": "19.0"}]}, {"id": "maths-three-dimensional-geometry_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^394 is divided by prime 7:", "hi": "[ओलंपियाड] 2^394 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "792", "hi": "792"}, {"en": "95040", "hi": "95040"}, {"en": "787", "hi": "787"}, {"en": "804", "hi": "804"}]}, {"id": "maths-three-dimensional-geometry_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -3i)| ≤ 4, maximum value of |z − (6 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -3i)| ≤ 4 हो, तो |z − (6 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "8.47", "hi": "8.47"}, {"en": "0.47", "hi": "0.47"}, {"en": "11.47", "hi": "11.47"}, {"en": "4.47", "hi": "4.47"}]}, {"id": "maths-three-dimensional-geometry_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^337 is divided by prime 7:", "hi": "[ओलंपियाड] 2^337 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "6859", "hi": "6859"}, {"en": "1143.17", "hi": "1143.17"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "maths-three-dimensional-geometry_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "176", "hi": "176"}, {"en": "165", "hi": "165"}, {"en": "162", "hi": "162"}, {"en": "990", "hi": "990"}]}, {"id": "maths-three-dimensional-geometry_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -3i)| ≤ 2, maximum value of |z − (-2 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -3i)| ≤ 2 हो, तो |z − (-2 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "15.03", "hi": "15.03"}, {"en": "13.03", "hi": "13.03"}, {"en": "20.03", "hi": "20.03"}, {"en": "17.03", "hi": "17.03"}]}, {"id": "maths-three-dimensional-geometry_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^388 is divided by prime 17:", "hi": "[ओलंपियाड] 10^388 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57120", "hi": "57120"}, {"en": "2397", "hi": "2397"}, {"en": "2376", "hi": "2376"}, {"en": "2380", "hi": "2380"}]}, {"id": "maths-three-dimensional-geometry_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 10i)| ≤ 4, maximum value of |z − (4 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 10i)| ≤ 4 हो, तो |z − (4 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-three-dimensional-geometry_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^543 is divided by prime 11:", "hi": "[ओलंपियाड] 7^543 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-three-dimensional-geometry_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "26", "hi": "26"}, {"en": "120", "hi": "120"}]}, {"id": "maths-three-dimensional-geometry_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 11i)| ≤ 5, maximum value of |z − (-11 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 11i)| ≤ 5 हो, तो |z − (-11 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "22.0", "hi": "22.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-three-dimensional-geometry_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^57 is divided by prime 7:", "hi": "[ओलंपियाड] 6^57 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8568", "hi": "8568"}, {"en": "8586", "hi": "8586"}, {"en": "8563", "hi": "8563"}, {"en": "1028160", "hi": "1028160"}]}, {"id": "maths-three-dimensional-geometry_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 2i)| ≤ 4, maximum value of |z − (-4 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 2i)| ≤ 4 हो, तो |z − (-4 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "20.28", "hi": "20.28"}, {"en": "23.28", "hi": "23.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "12.28", "hi": "12.28"}]}, {"id": "maths-three-dimensional-geometry_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^148 is divided by prime 7:", "hi": "[ओलंपियाड] 5^148 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "818.83", "hi": "818.83"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "4913", "hi": "4913"}, {"en": "8.5", "hi": "8.5"}]}, {"id": "maths-three-dimensional-geometry_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-three-dimensional-geometry_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "330", "hi": "330"}, {"en": "341", "hi": "341"}, {"en": "323", "hi": "323"}, {"en": "1663200", "hi": "1663200"}]}, {"id": "maths-three-dimensional-geometry_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -7i)| ≤ 6, maximum value of |z − (4 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -7i)| ≤ 6 हो, तो |z − (4 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "21.03", "hi": "21.03"}, {"en": "24.03", "hi": "24.03"}, {"en": "15.03", "hi": "15.03"}, {"en": "9.03", "hi": "9.03"}]}, {"id": "maths-three-dimensional-geometry_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^273 is divided by prime 13:", "hi": "[ओलंपियाड] 5^273 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "2197", "hi": "2197"}, {"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-three-dimensional-geometry_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18564", "hi": "18564"}, {"en": "13366080", "hi": "13366080"}, {"en": "18582", "hi": "18582"}, {"en": "18558", "hi": "18558"}]}, {"id": "maths-three-dimensional-geometry_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 12i)| ≤ 1, maximum value of |z − (-10 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 12i)| ≤ 1 हो, तो |z − (-10 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "24.71", "hi": "24.71"}, {"en": "22.71", "hi": "22.71"}, {"en": "27.71", "hi": "27.71"}, {"en": "23.71", "hi": "23.71"}]}, {"id": "maths-three-dimensional-geometry_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^897 is divided by prime 13:", "hi": "[ओलंपियाड] 11^897 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-three-dimensional-geometry_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 1i)| ≤ 6, maximum value of |z − (6 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 1i)| ≤ 6 हो, तो |z − (6 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "22.89", "hi": "22.89"}, {"en": "7.89", "hi": "7.89"}, {"en": "19.89", "hi": "19.89"}, {"en": "13.89", "hi": "13.89"}]}, {"id": "maths-three-dimensional-geometry_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 18^1004 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1004 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 2i)| ≤ 3, maximum value of |z − (-3 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 2i)| ≤ 3 हो, तो |z − (-3 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "13.82", "hi": "13.82"}, {"en": "10.82", "hi": "10.82"}, {"en": "7.82", "hi": "7.82"}, {"en": "16.82", "hi": "16.82"}]}, {"id": "maths-three-dimensional-geometry_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^157 is divided by prime 5:", "hi": "[ओलंपियाड] 4^157 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-three-dimensional-geometry_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}]}, {"id": "maths-three-dimensional-geometry_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "113", "hi": "113"}, {"en": "120", "hi": "120"}, {"en": "604800", "hi": "604800"}]}, {"id": "maths-three-dimensional-geometry_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 12i)| ≤ 4, maximum value of |z − (-3 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 12i)| ≤ 4 हो, तो |z − (-3 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "21.56", "hi": "21.56"}, {"en": "18.56", "hi": "18.56"}, {"en": "14.56", "hi": "14.56"}, {"en": "10.56", "hi": "10.56"}]}, {"id": "maths-three-dimensional-geometry_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^159 is divided by prime 7:", "hi": "[ओलंपियाड] 2^159 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}, {"en": "64", "hi": "64"}, {"en": "336", "hi": "336"}]}, {"id": "maths-three-dimensional-geometry_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 8i)| ≤ 2, maximum value of |z − (-8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 8i)| ≤ 2 हो, तो |z − (-8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "6.06", "hi": "6.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "10.06", "hi": "10.06"}, {"en": "13.06", "hi": "13.06"}]}, {"id": "maths-three-dimensional-geometry_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^139 is divided by prime 11:", "hi": "[ओलंपियाड] 6^139 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "491", "hi": "491"}, {"en": "11880", "hi": "11880"}, {"en": "495", "hi": "495"}, {"en": "507", "hi": "507"}]}, {"id": "maths-three-dimensional-geometry_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -8i)| ≤ 3, maximum value of |z − (9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -8i)| ≤ 3 हो, तो |z − (9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "4.47", "hi": "4.47"}, {"en": "10.47", "hi": "10.47"}, {"en": "1.47", "hi": "1.47"}, {"en": "7.47", "hi": "7.47"}]}, {"id": "maths-three-dimensional-geometry_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^778 is divided by prime 11:", "hi": "[ओलंपियाड] 7^778 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "3375", "hi": "3375"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "562.5", "hi": "562.5"}]}, {"id": "maths-three-dimensional-geometry_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 7i)| ≤ 3, maximum value of |z − (10 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 7i)| ≤ 3 हो, तो |z − (10 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "26.52", "hi": "26.52"}, {"en": "20.52", "hi": "20.52"}, {"en": "23.52", "hi": "23.52"}, {"en": "17.52", "hi": "17.52"}]}, {"id": "maths-three-dimensional-geometry_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^101 is divided by prime 11:", "hi": "[ओलंपियाड] 7^101 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-three-dimensional-geometry_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 12i)| ≤ 1, maximum value of |z − (5 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 12i)| ≤ 1 हो, तो |z − (5 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "7.4", "hi": "7.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "maths-three-dimensional-geometry_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^668 is divided by prime 19:", "hi": "[ओलंपियाड] 7^668 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-three-dimensional-geometry_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + -12i)| ≤ 3, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -12i)| ≤ 3 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "32.41", "hi": "32.41"}, {"en": "29.41", "hi": "29.41"}, {"en": "26.41", "hi": "26.41"}, {"en": "35.41", "hi": "35.41"}]}, {"id": "maths-three-dimensional-geometry_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^341 is divided by prime 11:", "hi": "[ओलंपियाड] 2^341 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4896", "hi": "4896"}, {"en": "813", "hi": "813"}, {"en": "816", "hi": "816"}, {"en": "834", "hi": "834"}]}, {"id": "maths-three-dimensional-geometry_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -4i)| ≤ 6, maximum value of |z − (-7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -4i)| ≤ 6 हो, तो |z − (-7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "9.0 (alt 1)", "hi": "9.0 (alt 1)"}, {"en": "3.0", "hi": "3.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-three-dimensional-geometry_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^71 is divided by prime 5:", "hi": "[ओलंपियाड] 4^71 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 3i)| ≤ 4, maximum value of |z − (-12 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 3i)| ≤ 4 हो, तो |z − (-12 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "23.12", "hi": "23.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "12.12", "hi": "12.12"}, {"en": "20.12", "hi": "20.12"}]}, {"id": "maths-three-dimensional-geometry_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^258 is divided by prime 13:", "hi": "[ओलंपियाड] 11^258 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 0i)| ≤ 2, maximum value of |z − (3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 0i)| ≤ 2 हो, तो |z − (3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "4.47", "hi": "4.47"}, {"en": "9.47", "hi": "9.47"}, {"en": "6.47", "hi": "6.47"}, {"en": "2.47", "hi": "2.47"}]}, {"id": "maths-three-dimensional-geometry_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^365 is divided by prime 7:", "hi": "[ओलंपियाड] 5^365 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -7i)| ≤ 6, maximum value of |z − (-10 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -7i)| ≤ 6 हो, तो |z − (-10 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "19.31", "hi": "19.31"}, {"en": "25.31", "hi": "25.31"}, {"en": "28.31", "hi": "28.31"}, {"en": "13.31", "hi": "13.31"}]}, {"id": "maths-three-dimensional-geometry_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^577 is divided by prime 11:", "hi": "[ओलंपियाड] 8^577 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "10.5", "hi": "10.5"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}]}, {"id": "maths-three-dimensional-geometry_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "918", "hi": "918"}, {"en": "924", "hi": "924"}, {"en": "936", "hi": "936"}, {"en": "665280", "hi": "665280"}]}, {"id": "maths-three-dimensional-geometry_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 7i)| ≤ 1, maximum value of |z − (4 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 7i)| ≤ 1 हो, तो |z − (4 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "7.07", "hi": "7.07"}, {"en": "11.07", "hi": "11.07"}, {"en": "8.07", "hi": "8.07"}, {"en": "6.07", "hi": "6.07"}]}, {"id": "maths-three-dimensional-geometry_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^374 is divided by prime 11:", "hi": "[ओलंपियाड] 3^374 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -5i)| ≤ 2, maximum value of |z − (8 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -5i)| ≤ 2 हो, तो |z − (8 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "10.53", "hi": "10.53"}, {"en": "17.53", "hi": "17.53"}, {"en": "14.53", "hi": "14.53"}, {"en": "12.53", "hi": "12.53"}]}, {"id": "maths-three-dimensional-geometry_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^189 is divided by prime 5:", "hi": "[ओलंपियाड] 2^189 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "135", "hi": "135"}, {"en": "122", "hi": "122"}, {"en": "126", "hi": "126"}, {"en": "3024", "hi": "3024"}]}, {"id": "maths-three-dimensional-geometry_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 6, maximum value of |z − (11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 6 हो, तो |z − (11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "maths-three-dimensional-geometry_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^103 is divided by prime 5:", "hi": "[ओलंपियाड] 2^103 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 6i)| ≤ 3, maximum value of |z − (1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 6i)| ≤ 3 हो, तो |z − (1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "4.81", "hi": "4.81"}, {"en": "13.81", "hi": "13.81"}, {"en": "7.81", "hi": "7.81"}, {"en": "10.81", "hi": "10.81"}]}, {"id": "maths-three-dimensional-geometry_Q246", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^419 is divided by prime 17:", "hi": "[ओलंपियाड] 5^419 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "130", "hi": "130"}, {"en": "720", "hi": "720"}, {"en": "117", "hi": "117"}]}, {"id": "maths-three-dimensional-geometry_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 4i)| ≤ 4, maximum value of |z − (-3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 4i)| ≤ 4 हो, तो |z − (-3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "18.31", "hi": "18.31"}, {"en": "15.31", "hi": "15.31"}, {"en": "11.31", "hi": "11.31"}, {"en": "7.31", "hi": "7.31"}]}, {"id": "maths-three-dimensional-geometry_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^51 is divided by prime 7:", "hi": "[ओलंपियाड] 2^51 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3003", "hi": "3003"}, {"en": "2998", "hi": "2998"}, {"en": "360360", "hi": "360360"}, {"en": "3018", "hi": "3018"}]}, {"id": "maths-three-dimensional-geometry_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 3i)| ≤ 3, maximum value of |z − (11 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 3i)| ≤ 3 हो, तो |z − (11 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "22.83", "hi": "22.83"}, {"en": "25.83", "hi": "25.83"}, {"en": "19.83", "hi": "19.83"}, {"en": "28.83", "hi": "28.83"}]}, {"id": "maths-three-dimensional-geometry_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^1115 is divided by prime 19:", "hi": "[ओलंपियाड] 14^1115 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "17", "hi": "17"}, {"en": "15", "hi": "15"}, {"en": "18", "hi": "18"}]}, {"id": "maths-three-dimensional-geometry_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1015", "hi": "1015"}, {"en": "24024", "hi": "24024"}, {"en": "1001", "hi": "1001"}, {"en": "997", "hi": "997"}]}, {"id": "maths-three-dimensional-geometry_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -9i)| ≤ 6, maximum value of |z − (8 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -9i)| ≤ 6 हो, तो |z − (8 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "22.49", "hi": "22.49"}, {"en": "10.49", "hi": "10.49"}, {"en": "25.49", "hi": "25.49"}, {"en": "16.49", "hi": "16.49"}]}, {"id": "maths-three-dimensional-geometry_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^502 is divided by prime 11:", "hi": "[ओलंपियाड] 2^502 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-three-dimensional-geometry_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1361", "hi": "1361"}, {"en": "1380", "hi": "1380"}, {"en": "32760", "hi": "32760"}, {"en": "1365", "hi": "1365"}]}, {"id": "maths-three-dimensional-geometry_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 11i)| ≤ 5, maximum value of |z − (-8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 11i)| ≤ 5 हो, तो |z − (-8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "26.21", "hi": "26.21"}, {"en": "16.21", "hi": "16.21"}, {"en": "21.21", "hi": "21.21"}, {"en": "29.21", "hi": "29.21"}]}, {"id": "maths-three-dimensional-geometry_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^1015 is divided by prime 17:", "hi": "[ओलंपियाड] 12^1015 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}]}, {"id": "maths-three-dimensional-geometry_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 2i)| ≤ 4, maximum value of |z − (-3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 2i)| ≤ 4 हो, तो |z − (-3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "23.4", "hi": "23.4"}, {"en": "20.4", "hi": "20.4"}, {"en": "12.4", "hi": "12.4"}, {"en": "16.4", "hi": "16.4"}]}, {"id": "maths-three-dimensional-geometry_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^399 is divided by prime 7:", "hi": "[ओलंपियाड] 3^399 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 9i)| ≤ 3, maximum value of |z − (-3 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 9i)| ≤ 3 हो, तो |z − (-3 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "20.46", "hi": "20.46"}, {"en": "14.46", "hi": "14.46"}, {"en": "23.46", "hi": "23.46"}, {"en": "17.46", "hi": "17.46"}]}, {"id": "maths-three-dimensional-geometry_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^559 is divided by prime 13:", "hi": "[ओलंपियाड] 2^559 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}]}, {"id": "maths-three-dimensional-geometry_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -1i)| ≤ 3, maximum value of |z − (12 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -1i)| ≤ 3 हो, तो |z − (12 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "11.06", "hi": "11.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "5.06", "hi": "5.06"}]}, {"id": "maths-three-dimensional-geometry_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^175 is divided by prime 11:", "hi": "[ओलंपियाड] 5^175 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + -4i)| ≤ 6, maximum value of |z − (5 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -4i)| ≤ 6 हो, तो |z − (5 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "12.87", "hi": "12.87"}, {"en": "24.87", "hi": "24.87"}, {"en": "27.87", "hi": "27.87"}, {"en": "18.87", "hi": "18.87"}]}, {"id": "maths-three-dimensional-geometry_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^433 is divided by prime 7:", "hi": "[ओलंपियाड] 3^433 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}]}, {"id": "maths-three-dimensional-geometry_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 5i)| ≤ 6, maximum value of |z − (-1 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 5i)| ≤ 6 हो, तो |z − (-1 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "12.37", "hi": "12.37"}, {"en": "21.37", "hi": "21.37"}, {"en": "6.37", "hi": "6.37"}, {"en": "18.37", "hi": "18.37"}]}, {"id": "maths-three-dimensional-geometry_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^838 is divided by prime 13:", "hi": "[ओलंपियाड] 2^838 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}]}, {"id": "maths-three-dimensional-geometry_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}]}, {"id": "maths-three-dimensional-geometry_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 1i)| ≤ 3, maximum value of |z − (-11 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 1i)| ≤ 3 हो, तो |z − (-11 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "22.03", "hi": "22.03"}, {"en": "16.03", "hi": "16.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "19.03", "hi": "19.03"}]}, {"id": "maths-three-dimensional-geometry_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^51 is divided by prime 5:", "hi": "[ओलंपियाड] 4^51 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12370", "hi": "12370"}, {"en": "12393", "hi": "12393"}, {"en": "12376", "hi": "12376"}, {"en": "8910720", "hi": "8910720"}]}, {"id": "maths-three-dimensional-geometry_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -6i)| ≤ 1, maximum value of |z − (-3 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -6i)| ≤ 1 हो, तो |z − (-3 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "18.49", "hi": "18.49"}, {"en": "21.49", "hi": "21.49"}, {"en": "16.49", "hi": "16.49"}, {"en": "17.49", "hi": "17.49"}]}, {"id": "maths-three-dimensional-geometry_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^675 is divided by prime 11:", "hi": "[ओलंपियाड] 3^675 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-three-dimensional-geometry_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-three-dimensional-geometry_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 11i)| ≤ 1, maximum value of |z − (0 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 11i)| ≤ 1 हो, तो |z − (0 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-three-dimensional-geometry_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^83 is divided by prime 11:", "hi": "[ओलंपियाड] 9^83 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 11i)| ≤ 2, maximum value of |z − (-3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 11i)| ≤ 2 हो, तो |z − (-3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "13.52", "hi": "13.52"}, {"en": "15.52", "hi": "15.52"}, {"en": "17.52", "hi": "17.52"}, {"en": "20.52", "hi": "20.52"}]}, {"id": "maths-three-dimensional-geometry_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^765 is divided by prime 13:", "hi": "[ओलंपियाड] 9^765 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 7i)| ≤ 3, maximum value of |z − (7 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 7i)| ≤ 3 हो, तो |z − (7 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "20.12", "hi": "20.12"}, {"en": "26.12", "hi": "26.12"}, {"en": "17.12", "hi": "17.12"}, {"en": "23.12", "hi": "23.12"}]}, {"id": "maths-three-dimensional-geometry_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^340 is divided by prime 13:", "hi": "[ओलंपियाड] 2^340 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-three-dimensional-geometry_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -2i)| ≤ 3, maximum value of |z − (-1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -2i)| ≤ 3 हो, तो |z − (-1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-three-dimensional-geometry_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^919 is divided by prime 17:", "hi": "[ओलंपियाड] 4^919 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}]}, {"id": "maths-three-dimensional-geometry_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 5i)| ≤ 2, maximum value of |z − (8 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 5i)| ≤ 2 हो, तो |z − (8 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "13.81", "hi": "13.81"}, {"en": "15.81", "hi": "15.81"}, {"en": "17.81", "hi": "17.81"}, {"en": "20.81", "hi": "20.81"}]}, {"id": "maths-three-dimensional-geometry_Q292", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^137 is divided by prime 5:", "hi": "[ओलंपियाड] 4^137 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-three-dimensional-geometry_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-three-dimensional-geometry_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 11i)| ≤ 2, maximum value of |z − (7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 11i)| ≤ 2 हो, तो |z − (7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.4", "hi": "22.4"}, {"en": "20.4", "hi": "20.4"}, {"en": "18.4", "hi": "18.4"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "maths-three-dimensional-geometry_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^697 is divided by prime 19:", "hi": "[ओलंपियाड] 16^697 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-three-dimensional-geometry_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-three-dimensional-geometry_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 4i)| ≤ 4, maximum value of |z − (10 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 4i)| ≤ 4 हो, तो |z − (10 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-three-dimensional-geometry_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^1026 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1026 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-three-dimensional-geometry_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}]}, {"id": "maths-three-dimensional-geometry_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "84", "hi": "84"}, {"en": "81", "hi": "81"}, {"en": "504", "hi": "504"}, {"en": "93", "hi": "93"}]}], "answerKeys": {"maths-three-dimensional-geometry_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.0 + 5 = 10.0.", "hi": "अधिकतम = 5.0 + 5 = 10.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.0।"]}}, "maths-three-dimensional-geometry_Q002": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^325 ≡ 9^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 9^325 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q003": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-three-dimensional-geometry_Q004": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-three-dimensional-geometry_Q005": {"correctOption": 1, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q006": {"correctOption": 3, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-three-dimensional-geometry_Q007": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.13 + 4 = 19.13.", "hi": "अधिकतम = 15.13 + 4 = 19.13।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.13."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.13।"]}}, "maths-three-dimensional-geometry_Q008": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^241 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^241 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q009": {"correctOption": 3, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-three-dimensional-geometry_Q010": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-three-dimensional-geometry_Q011": {"correctOption": 1, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q012": {"correctOption": 0, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-three-dimensional-geometry_Q013": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.2 + 4 = 14.2.", "hi": "अधिकतम = 10.2 + 4 = 14.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.2।"]}}, "maths-three-dimensional-geometry_Q014": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^842 ≡ 14^10 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 14^842 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-three-dimensional-geometry_Q015": {"correctOption": 0, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-three-dimensional-geometry_Q016": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-three-dimensional-geometry_Q017": {"correctOption": 1, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q018": {"correctOption": 2, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-three-dimensional-geometry_Q019": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.34 + 6 = 19.34.", "hi": "अधिकतम = 13.34 + 6 = 19.34।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.34."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.34।"]}}, "maths-three-dimensional-geometry_Q020": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^34 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^34 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q021": {"correctOption": 3, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-three-dimensional-geometry_Q022": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-three-dimensional-geometry_Q023": {"correctOption": 1, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q024": {"correctOption": 0, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-three-dimensional-geometry_Q025": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.44 + 5 = 15.44.", "hi": "अधिकतम = 10.44 + 5 = 15.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.44।"]}}, "maths-three-dimensional-geometry_Q026": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^765 ≡ 7^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 7^765 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-three-dimensional-geometry_Q027": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-three-dimensional-geometry_Q028": {"correctOption": 3, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q029": {"correctOption": 1, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-three-dimensional-geometry_Q030": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.93 + 5 = 26.93.", "hi": "अधिकतम = 21.93 + 5 = 26.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.93।"]}}, "maths-three-dimensional-geometry_Q031": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^352 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^352 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q032": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-three-dimensional-geometry_Q033": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-three-dimensional-geometry_Q034": {"correctOption": 3, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q035": {"correctOption": 1, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-three-dimensional-geometry_Q036": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 25.81 + 1 = 26.81.", "hi": "अधिकतम = 25.81 + 1 = 26.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.81।"]}}, "maths-three-dimensional-geometry_Q037": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^374 ≡ 5^4 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 5^374 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-three-dimensional-geometry_Q038": {"correctOption": 3, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-three-dimensional-geometry_Q039": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-three-dimensional-geometry_Q040": {"correctOption": 1, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q041": {"correctOption": 3, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-three-dimensional-geometry_Q042": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.6 + 3 = 16.6.", "hi": "अधिकतम = 13.6 + 3 = 16.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.6।"]}}, "maths-three-dimensional-geometry_Q043": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^797 ≡ 3^5 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^797 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-three-dimensional-geometry_Q044": {"correctOption": 2, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-three-dimensional-geometry_Q045": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-three-dimensional-geometry_Q046": {"correctOption": 3, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-three-dimensional-geometry_Q047": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.04 + 1 = 13.04.", "hi": "अधिकतम = 12.04 + 1 = 13.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.04।"]}}, "maths-three-dimensional-geometry_Q048": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^190 ≡ 2^14 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 2^190 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-three-dimensional-geometry_Q049": {"correctOption": 3, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-three-dimensional-geometry_Q050": {"correctOption": 1, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-three-dimensional-geometry_Q051": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.16 + 3 = 6.16.", "hi": "अधिकतम = 3.16 + 3 = 6.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.16।"]}}, "maths-three-dimensional-geometry_Q052": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^554 ≡ 11^14 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 11^554 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-three-dimensional-geometry_Q053": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-three-dimensional-geometry_Q054": {"correctOption": 1, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q055": {"correctOption": 1, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-three-dimensional-geometry_Q056": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.61 + 4 = 7.61.", "hi": "अधिकतम = 3.61 + 4 = 7.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.61।"]}}, "maths-three-dimensional-geometry_Q057": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^391 ≡ 6^1 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 6^391 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-three-dimensional-geometry_Q058": {"correctOption": 2, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-three-dimensional-geometry_Q059": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-three-dimensional-geometry_Q060": {"correctOption": 0, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q061": {"correctOption": 1, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-three-dimensional-geometry_Q062": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.0 + 2 = 5.0.", "hi": "अधिकतम = 3.0 + 2 = 5.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.0।"]}}, "maths-three-dimensional-geometry_Q063": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^257 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^257 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-three-dimensional-geometry_Q064": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-three-dimensional-geometry_Q065": {"correctOption": 0, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-three-dimensional-geometry_Q066": {"correctOption": 0, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-three-dimensional-geometry_Q067": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.08 + 3 = 27.08.", "hi": "अधिकतम = 24.08 + 3 = 27.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.08।"]}}, "maths-three-dimensional-geometry_Q068": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^779 ≡ 4^9 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^779 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q069": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-three-dimensional-geometry_Q070": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-three-dimensional-geometry_Q071": {"correctOption": 3, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q072": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 22.47 + 1 = 23.47.", "hi": "अधिकतम = 22.47 + 1 = 23.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.47।"]}}, "maths-three-dimensional-geometry_Q073": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^829 ≡ 2^13 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 2^829 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-three-dimensional-geometry_Q074": {"correctOption": 1, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q075": {"correctOption": 1, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-three-dimensional-geometry_Q076": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 3 = 7.24.", "hi": "अधिकतम = 4.24 + 3 = 7.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.24।"]}}, "maths-three-dimensional-geometry_Q077": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^523 ≡ 11^7 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 11^523 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q078": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-three-dimensional-geometry_Q079": {"correctOption": 1, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-three-dimensional-geometry_Q080": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.8 + 2 = 19.8.", "hi": "अधिकतम = 17.8 + 2 = 19.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.8।"]}}, "maths-three-dimensional-geometry_Q081": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^133 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^133 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q082": {"correctOption": 0, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-three-dimensional-geometry_Q083": {"correctOption": 2, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-three-dimensional-geometry_Q084": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 28.32 + 1 = 29.32.", "hi": "अधिकतम = 28.32 + 1 = 29.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.32।"]}}, "maths-three-dimensional-geometry_Q085": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^92 ≡ 3^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 3^92 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q086": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-three-dimensional-geometry_Q087": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-three-dimensional-geometry_Q088": {"correctOption": 3, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q089": {"correctOption": 2, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-three-dimensional-geometry_Q090": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.32 + 1 = 7.32.", "hi": "अधिकतम = 6.32 + 1 = 7.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.32।"]}}, "maths-three-dimensional-geometry_Q091": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1064 ≡ 9^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 9^1064 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q092": {"correctOption": 1, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-three-dimensional-geometry_Q093": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.12 + 2 = 18.12.", "hi": "अधिकतम = 16.12 + 2 = 18.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.12।"]}}, "maths-three-dimensional-geometry_Q094": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^1081 ≡ 2^1 ≡ 2 (mod 19).", "hi": "फर्मा प्रमेय से 2^1081 ≡ 2 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q095": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-three-dimensional-geometry_Q096": {"correctOption": 2, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q097": {"correctOption": 3, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-three-dimensional-geometry_Q098": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.81 + 2 = 17.81.", "hi": "अधिकतम = 15.81 + 2 = 17.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.81।"]}}, "maths-three-dimensional-geometry_Q099": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^448 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^448 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q100": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-three-dimensional-geometry_Q101": {"correctOption": 2, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q102": {"correctOption": 1, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-three-dimensional-geometry_Q103": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.81 + 4 = 16.81.", "hi": "अधिकतम = 12.81 + 4 = 16.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.81।"]}}, "maths-three-dimensional-geometry_Q104": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^194 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^194 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q105": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-three-dimensional-geometry_Q106": {"correctOption": 2, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q107": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.04 + 4 = 16.04.", "hi": "अधिकतम = 12.04 + 4 = 16.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.04।"]}}, "maths-three-dimensional-geometry_Q108": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^251 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^251 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-three-dimensional-geometry_Q109": {"correctOption": 0, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q110": {"correctOption": 1, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-three-dimensional-geometry_Q111": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.64 + 6 = 22.64.", "hi": "अधिकतम = 16.64 + 6 = 22.64।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.64."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.64।"]}}, "maths-three-dimensional-geometry_Q112": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^407 ≡ 5^7 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^407 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q113": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-three-dimensional-geometry_Q114": {"correctOption": 1, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q115": {"correctOption": 1, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-three-dimensional-geometry_Q116": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.0 + 6 = 16.0.", "hi": "अधिकतम = 10.0 + 6 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-three-dimensional-geometry_Q117": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^701 ≡ 9^5 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^701 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q118": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-three-dimensional-geometry_Q119": {"correctOption": 1, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q120": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-three-dimensional-geometry_Q121": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.77 + 6 = 29.77.", "hi": "अधिकतम = 23.77 + 6 = 29.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.77।"]}}, "maths-three-dimensional-geometry_Q122": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^989 ≡ 2^13 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 2^989 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-three-dimensional-geometry_Q123": {"correctOption": 0, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q124": {"correctOption": 2, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-three-dimensional-geometry_Q125": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 25.24 + 2 = 27.24.", "hi": "अधिकतम = 25.24 + 2 = 27.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.24।"]}}, "maths-three-dimensional-geometry_Q126": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1122 ≡ 8^2 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 8^1122 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-three-dimensional-geometry_Q127": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-three-dimensional-geometry_Q128": {"correctOption": 3, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q129": {"correctOption": 0, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-three-dimensional-geometry_Q130": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.66 + 6 = 17.66.", "hi": "अधिकतम = 11.66 + 6 = 17.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.66।"]}}, "maths-three-dimensional-geometry_Q131": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^726 ≡ 5^6 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 5^726 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-three-dimensional-geometry_Q132": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-three-dimensional-geometry_Q133": {"correctOption": 3, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q134": {"correctOption": 1, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-three-dimensional-geometry_Q135": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.12 + 3 = 7.12.", "hi": "अधिकतम = 4.12 + 3 = 7.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.12।"]}}, "maths-three-dimensional-geometry_Q136": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^178 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^178 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q137": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-three-dimensional-geometry_Q138": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-three-dimensional-geometry_Q139": {"correctOption": 3, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q140": {"correctOption": 1, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-three-dimensional-geometry_Q141": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.6 + 1 = 14.6.", "hi": "अधिकतम = 13.6 + 1 = 14.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.6।"]}}, "maths-three-dimensional-geometry_Q142": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^987 ≡ 8^15 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 8^987 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-three-dimensional-geometry_Q143": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-three-dimensional-geometry_Q144": {"correctOption": 1, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q145": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 1.41 + 4 = 5.41.", "hi": "अधिकतम = 1.41 + 4 = 5.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.41।"]}}, "maths-three-dimensional-geometry_Q146": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^86 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^86 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q147": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-three-dimensional-geometry_Q148": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q149": {"correctOption": 3, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-three-dimensional-geometry_Q150": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.04 + 5 = 18.04.", "hi": "अधिकतम = 13.04 + 5 = 18.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.04।"]}}, "maths-three-dimensional-geometry_Q151": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^543 ≡ 4^15 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 4^543 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-three-dimensional-geometry_Q152": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-three-dimensional-geometry_Q153": {"correctOption": 0, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q154": {"correctOption": 3, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-three-dimensional-geometry_Q155": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.0 + 6 = 16.0.", "hi": "अधिकतम = 10.0 + 6 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-three-dimensional-geometry_Q156": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^394 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^394 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q157": {"correctOption": 3, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q158": {"correctOption": 0, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-three-dimensional-geometry_Q159": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.47 + 4 = 8.47.", "hi": "अधिकतम = 4.47 + 4 = 8.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.47।"]}}, "maths-three-dimensional-geometry_Q160": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^337 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^337 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q161": {"correctOption": 2, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-three-dimensional-geometry_Q162": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-three-dimensional-geometry_Q163": {"correctOption": 3, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q164": {"correctOption": 1, "explanation": {"en": "C(11, 3) = 165.", "hi": "C(11, 3) = 165।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,3) = 165."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 165।"]}}, "maths-three-dimensional-geometry_Q165": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.03 + 2 = 17.03.", "hi": "अधिकतम = 15.03 + 2 = 17.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.03।"]}}, "maths-three-dimensional-geometry_Q166": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^388 ≡ 10^4 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 10^388 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q167": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-three-dimensional-geometry_Q168": {"correctOption": 3, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-three-dimensional-geometry_Q169": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 4 = 18.0.", "hi": "अधिकतम = 14.0 + 4 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-three-dimensional-geometry_Q170": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^543 ≡ 7^3 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 7^543 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q171": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-three-dimensional-geometry_Q172": {"correctOption": 0, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-three-dimensional-geometry_Q173": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 5 = 19.0.", "hi": "अधिकतम = 14.0 + 5 = 19.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.0।"]}}, "maths-three-dimensional-geometry_Q174": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^57 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^57 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-three-dimensional-geometry_Q175": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-three-dimensional-geometry_Q176": {"correctOption": 0, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-three-dimensional-geometry_Q177": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.28 + 4 = 20.28.", "hi": "अधिकतम = 16.28 + 4 = 20.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.28।"]}}, "maths-three-dimensional-geometry_Q178": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^148 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^148 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q179": {"correctOption": 1, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-three-dimensional-geometry_Q180": {"correctOption": 1, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-three-dimensional-geometry_Q181": {"correctOption": 0, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-three-dimensional-geometry_Q182": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.03 + 6 = 21.03.", "hi": "अधिकतम = 15.03 + 6 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-three-dimensional-geometry_Q183": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^273 ≡ 5^9 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 5^273 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-three-dimensional-geometry_Q184": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-three-dimensional-geometry_Q185": {"correctOption": 0, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q186": {"correctOption": 0, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-three-dimensional-geometry_Q187": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.71 + 1 = 24.71.", "hi": "अधिकतम = 23.71 + 1 = 24.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.71।"]}}, "maths-three-dimensional-geometry_Q188": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^897 ≡ 11^9 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 11^897 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-three-dimensional-geometry_Q189": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-three-dimensional-geometry_Q190": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-three-dimensional-geometry_Q191": {"correctOption": 1, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q192": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.89 + 6 = 19.89.", "hi": "अधिकतम = 13.89 + 6 = 19.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.89।"]}}, "maths-three-dimensional-geometry_Q193": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1004 ≡ 18^14 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^1004 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q194": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.82 + 3 = 13.82.", "hi": "अधिकतम = 10.82 + 3 = 13.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.82।"]}}, "maths-three-dimensional-geometry_Q195": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^157 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^157 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q196": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-three-dimensional-geometry_Q197": {"correctOption": 3, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q198": {"correctOption": 2, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-three-dimensional-geometry_Q199": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.56 + 4 = 18.56.", "hi": "अधिकतम = 14.56 + 4 = 18.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.56।"]}}, "maths-three-dimensional-geometry_Q200": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^159 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^159 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q201": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-three-dimensional-geometry_Q202": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q203": {"correctOption": 1, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-three-dimensional-geometry_Q204": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 2 = 10.06.", "hi": "अधिकतम = 8.06 + 2 = 10.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.06।"]}}, "maths-three-dimensional-geometry_Q205": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^139 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^139 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q206": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-three-dimensional-geometry_Q207": {"correctOption": 3, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q208": {"correctOption": 2, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-three-dimensional-geometry_Q209": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.47 + 3 = 7.47.", "hi": "अधिकतम = 4.47 + 3 = 7.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.47।"]}}, "maths-three-dimensional-geometry_Q210": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^778 ≡ 7^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 7^778 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-three-dimensional-geometry_Q211": {"correctOption": 2, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-three-dimensional-geometry_Q212": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.52 + 3 = 23.52.", "hi": "अधिकतम = 20.52 + 3 = 23.52।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.52."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.52।"]}}, "maths-three-dimensional-geometry_Q213": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^101 ≡ 7^1 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 7^101 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-three-dimensional-geometry_Q214": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.4 + 1 = 7.4.", "hi": "अधिकतम = 6.4 + 1 = 7.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.4।"]}}, "maths-three-dimensional-geometry_Q215": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^668 ≡ 7^2 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 7^668 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-three-dimensional-geometry_Q216": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q217": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 29.41 + 3 = 32.41.", "hi": "अधिकतम = 29.41 + 3 = 32.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 32.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 32.41।"]}}, "maths-three-dimensional-geometry_Q218": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^341 ≡ 2^1 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 2^341 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q219": {"correctOption": 0, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q220": {"correctOption": 2, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-three-dimensional-geometry_Q221": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.0 + 6 = 9.0.", "hi": "अधिकतम = 3.0 + 6 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-three-dimensional-geometry_Q222": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^71 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^71 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q223": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.12 + 4 = 20.12.", "hi": "अधिकतम = 16.12 + 4 = 20.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.12।"]}}, "maths-three-dimensional-geometry_Q224": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^258 ≡ 11^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 11^258 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-three-dimensional-geometry_Q225": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-three-dimensional-geometry_Q226": {"correctOption": 2, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q227": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.47 + 2 = 6.47.", "hi": "अधिकतम = 4.47 + 2 = 6.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.47।"]}}, "maths-three-dimensional-geometry_Q228": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^365 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^365 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q229": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-three-dimensional-geometry_Q230": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.31 + 6 = 25.31.", "hi": "अधिकतम = 19.31 + 6 = 25.31।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.31."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.31।"]}}, "maths-three-dimensional-geometry_Q231": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^577 ≡ 8^7 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 8^577 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q232": {"correctOption": 1, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-three-dimensional-geometry_Q233": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-three-dimensional-geometry_Q234": {"correctOption": 1, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-three-dimensional-geometry_Q235": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 1 = 8.07.", "hi": "अधिकतम = 7.07 + 1 = 8.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.07।"]}}, "maths-three-dimensional-geometry_Q236": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^374 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^374 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q237": {"correctOption": 3, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q238": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.53 + 2 = 14.53.", "hi": "अधिकतम = 12.53 + 2 = 14.53।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.53."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.53।"]}}, "maths-three-dimensional-geometry_Q239": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^189 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^189 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-three-dimensional-geometry_Q240": {"correctOption": 0, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q241": {"correctOption": 2, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-three-dimensional-geometry_Q242": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.0 + 6 = 20.0.", "hi": "अधिकतम = 14.0 + 6 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-three-dimensional-geometry_Q243": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^103 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^103 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q244": {"correctOption": 2, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q245": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.81 + 3 = 10.81.", "hi": "अधिकतम = 7.81 + 3 = 10.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.81।"]}}, "maths-three-dimensional-geometry_Q246": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^419 ≡ 5^3 ≡ 6 (mod 17).", "hi": "फर्मा प्रमेय से 5^419 ≡ 6 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-three-dimensional-geometry_Q247": {"correctOption": 0, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-three-dimensional-geometry_Q248": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.31 + 4 = 15.31.", "hi": "अधिकतम = 11.31 + 4 = 15.31।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.31."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.31।"]}}, "maths-three-dimensional-geometry_Q249": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^51 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^51 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q250": {"correctOption": 2, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q251": {"correctOption": 0, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-three-dimensional-geometry_Q252": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.83 + 3 = 25.83.", "hi": "अधिकतम = 22.83 + 3 = 25.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.83।"]}}, "maths-three-dimensional-geometry_Q253": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^1115 ≡ 14^17 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 14^1115 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-three-dimensional-geometry_Q254": {"correctOption": 2, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-three-dimensional-geometry_Q255": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.49 + 6 = 22.49.", "hi": "अधिकतम = 16.49 + 6 = 22.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.49।"]}}, "maths-three-dimensional-geometry_Q256": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^502 ≡ 2^2 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 2^502 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q257": {"correctOption": 1, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-three-dimensional-geometry_Q258": {"correctOption": 3, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-three-dimensional-geometry_Q259": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.21 + 5 = 26.21.", "hi": "अधिकतम = 21.21 + 5 = 26.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.21।"]}}, "maths-three-dimensional-geometry_Q260": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^1015 ≡ 12^7 ≡ 7 (mod 17).", "hi": "फर्मा प्रमेय से 12^1015 ≡ 7 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-three-dimensional-geometry_Q261": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-three-dimensional-geometry_Q262": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.4 + 4 = 20.4.", "hi": "अधिकतम = 16.4 + 4 = 20.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.4।"]}}, "maths-three-dimensional-geometry_Q263": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^399 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^399 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-three-dimensional-geometry_Q264": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.46 + 3 = 20.46.", "hi": "अधिकतम = 17.46 + 3 = 20.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.46।"]}}, "maths-three-dimensional-geometry_Q265": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^559 ≡ 2^7 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 2^559 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-three-dimensional-geometry_Q266": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.06 + 3 = 11.06.", "hi": "अधिकतम = 8.06 + 3 = 11.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.06।"]}}, "maths-three-dimensional-geometry_Q267": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^175 ≡ 5^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 5^175 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q268": {"correctOption": 1, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q269": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.87 + 6 = 24.87.", "hi": "अधिकतम = 18.87 + 6 = 24.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.87।"]}}, "maths-three-dimensional-geometry_Q270": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^433 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^433 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q271": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-three-dimensional-geometry_Q272": {"correctOption": 1, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q273": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.37 + 6 = 18.37.", "hi": "अधिकतम = 12.37 + 6 = 18.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.37।"]}}, "maths-three-dimensional-geometry_Q274": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^838 ≡ 2^10 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 2^838 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-three-dimensional-geometry_Q275": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-three-dimensional-geometry_Q276": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.03 + 3 = 22.03.", "hi": "अधिकतम = 19.03 + 3 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-three-dimensional-geometry_Q277": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^51 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^51 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q278": {"correctOption": 2, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-three-dimensional-geometry_Q279": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.49 + 1 = 18.49.", "hi": "अधिकतम = 17.49 + 1 = 18.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.49।"]}}, "maths-three-dimensional-geometry_Q280": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^675 ≡ 3^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 3^675 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q281": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-three-dimensional-geometry_Q282": {"correctOption": 3, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-three-dimensional-geometry_Q283": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.0 + 1 = 13.0.", "hi": "अधिकतम = 12.0 + 1 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-three-dimensional-geometry_Q284": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^83 ≡ 9^3 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 9^83 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q285": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.52 + 2 = 17.52.", "hi": "अधिकतम = 15.52 + 2 = 17.52।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.52."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.52।"]}}, "maths-three-dimensional-geometry_Q286": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^765 ≡ 9^9 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 9^765 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-three-dimensional-geometry_Q287": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.12 + 3 = 23.12.", "hi": "अधिकतम = 20.12 + 3 = 23.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.12।"]}}, "maths-three-dimensional-geometry_Q288": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^340 ≡ 2^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 2^340 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-three-dimensional-geometry_Q289": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.0 + 3 = 8.0.", "hi": "अधिकतम = 5.0 + 3 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-three-dimensional-geometry_Q290": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^919 ≡ 4^7 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 4^919 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-three-dimensional-geometry_Q291": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.81 + 2 = 17.81.", "hi": "अधिकतम = 15.81 + 2 = 17.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.81।"]}}, "maths-three-dimensional-geometry_Q292": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^137 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^137 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-three-dimensional-geometry_Q293": {"correctOption": 0, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-three-dimensional-geometry_Q294": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.4 + 2 = 22.4.", "hi": "अधिकतम = 20.4 + 2 = 22.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.4।"]}}, "maths-three-dimensional-geometry_Q295": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^697 ≡ 16^13 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 16^697 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-three-dimensional-geometry_Q296": {"correctOption": 3, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-three-dimensional-geometry_Q297": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 4 = 18.0.", "hi": "अधिकतम = 14.0 + 4 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-three-dimensional-geometry_Q298": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1026 ≡ 9^2 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 9^1026 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-three-dimensional-geometry_Q299": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-three-dimensional-geometry_Q300": {"correctOption": 0, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["maths-three-dimensional-geometry"] = {
+  "questions": [
+    {
+      "id": "maths-three-dimensional-geometry_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the perpendicular distance from the point (1, 1, 1) to the plane 2x − 2y + z + 2 = 0.",
+        "hi": "बिंदु (1, 1, 1) की समतल 2x − 2y + z + 2 = 0 से लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the angle between a line with direction ratios (1, 1, 0) and a plane with normal vector (1, 0, 1).",
+        "hi": "दिक-अनुपात (1, 1, 0) वाली रेखा और अभिलंब सदिश (1, 0, 1) वाले समतल के बीच का कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "0°",
+          "hi": "0°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q003",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "Fundamental Identity",
+      "question": {
+        "en": "If a line in ℝ³ makes angles α, β, γ with the positive x, y, z axes, what identity do its direction cosines l = cos α, m = cos β, n = cos γ satisfy?",
+        "hi": "यदि ℝ³ में एक रेखा धनात्मक x, y, z अक्षों से α, β, γ कोण बनाती है, तो इसकी दिक्-कोज्याएँ l, m, n किस सर्वसमिका को संतुष्ट करती हैं?"
+      },
+      "options": [
+        {
+          "en": "l² + m² + n² = 1",
+          "hi": "l² + m² + n² = 1"
+        },
+        {
+          "en": "l + m + n = 1",
+          "hi": "l + m + n = 1"
+        },
+        {
+          "en": "l² + m² + n² = 3",
+          "hi": "l² + m² + n² = 3"
+        },
+        {
+          "en": "l m n = 1",
+          "hi": "l m n = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q004",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Ratio",
+      "question": {
+        "en": "Two distinct planes a₁x + b₁y + c₁z + d₁ = 0 and a₂x + b₂y + c₂z + d₂ = 0 are parallel if and only if:",
+        "hi": "दो भिन्न समतल a₁x + b₁y + c₁z + d₁ = 0 और a₂x + b₂y + c₂z + d₂ = 0 समानांतर होते हैं यदि और केवल यदि:"
+      },
+      "options": [
+        {
+          "en": "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+          "hi": "a₁a₂ + b₁b₂ + c₁c₂ = 0"
+        },
+        {
+          "en": "a₁/a₂ = b₁/b₂ = c₁/c₂ = d₁/d₂",
+          "hi": "a₁/a₂ = b₁/b₂ = c₁/c₂ = d₁/d₂"
+        },
+        {
+          "en": "a₁/a₂ = b₁/b₂ = c₁/c₂ ≠ d₁/d₂",
+          "hi": "a₁/a₂ = b₁/b₂ = c₁/c₂ ≠ d₁/d₂"
+        },
+        {
+          "en": "a₁ + a₂ = b₁ + b₂",
+          "hi": "a₁ + a₂ = b₁ + b₂"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q005",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Skew Lines Criterion",
+      "question": {
+        "en": "Two lines r = a₁ + λb₁ and r = a₂ + μb₂ in ℝ³ with non-parallel direction vectors (b₁ × b₂ ≠ 0) are skew if and only if:",
+        "hi": "असमानांतर दिशा सदिशों वाली दो रेखाएँ r = a₁ + λb₁ और r = a₂ + μb₂ विषमतलीय (skew) होती हैं यदि और केवल यदि:"
+      },
+      "options": [
+        {
+          "en": "(a₂ − a₁) · (b₁ × b₂) = 0",
+          "hi": "(a₂ − a₁) · (b₁ × b₂) = 0"
+        },
+        {
+          "en": "b₁ · b₂ = 0",
+          "hi": "b₁ · b₂ = 0"
+        },
+        {
+          "en": "(a₂ − a₁) · (b₁ × b₂) ≠ 0",
+          "hi": "(a₂ − a₁) · (b₁ × b₂) ≠ 0"
+        },
+        {
+          "en": "a₁ · a₂ = 0",
+          "hi": "a₁ · a₂ = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q006",
+      "difficulty": "Medium",
+      "topic": "Angle Between Line and Plane",
+      "subtopic": "Sine Formula",
+      "question": {
+        "en": "If a line has direction vector b and a plane has normal vector n, how is the acute angle φ between the line and the plane determined?",
+        "hi": "यदि रेखा का दिशा सदिश b और समतल का अभिलंब सदिश n हो, तो रेखा और समतल के बीच न्यून कोण φ कैसे ज्ञात किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "cos φ = |b · n| / (|b| |n|)",
+          "hi": "cos φ = |b · n| / (|b| |n|)"
+        },
+        {
+          "en": "tan φ = |b · n| / (|b| |n|)",
+          "hi": "tan φ = |b · n| / (|b| |n|)"
+        },
+        {
+          "en": "sin φ = |b · n| / (|b| |n|)",
+          "hi": "sin φ = |b · n| / (|b| |n|)"
+        },
+        {
+          "en": "sin φ = |b × n| / (|b| |n|)",
+          "hi": "sin φ = |b × n| / (|b| |n|)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q007",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Intercept Form of Plane",
+      "question": {
+        "en": "A plane makes non-zero intercepts a, b, c on the x, y, z axes respectively. What is its equation?",
+        "hi": "एक समतल क्रमशः x, y, z अक्षों पर अशून्य अंतःखंड a, b, c काटता है। इसका समीकरण क्या है?"
+      },
+      "options": [
+        {
+          "en": "ax + by + cz = 1",
+          "hi": "ax + द्वारा + cz = 1"
+        },
+        {
+          "en": "x/a + y/b + z/c = 3",
+          "hi": "x/a + y/b + z/c = 3"
+        },
+        {
+          "en": "x/a − y/b + z/c = 0",
+          "hi": "x/a − y/b + z/c = 0"
+        },
+        {
+          "en": "x/a + y/b + z/c = 1",
+          "hi": "x/a + y/b + z/c = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Line-Sphere / Reflection",
+      "subtopic": "Perpendicular Plane Condition",
+      "question": {
+        "en": "When is the line (x − x₁)/l = (y − y₁)/m = (z − z₁)/n completely parallel to (or lying in) the plane ax + by + cz + d = 0?",
+        "hi": "रेखा (x − x₁)/l = (y − y₁)/m = (z − z₁)/n समतल ax + by + cz + d = 0 के समानांतर (या उसमें स्थित) कब होती है?"
+      },
+      "options": [
+        {
+          "en": "a/l = b/m = c/n",
+          "hi": "a/l = b/m = c/n"
+        },
+        {
+          "en": "a l + b m + c n = 0",
+          "hi": "a l + b m + c n = 0"
+        },
+        {
+          "en": "a l + b m + c n = 1",
+          "hi": "a l + b m + c n = 1"
+        },
+        {
+          "en": "a x₁ + b y₁ + c z₁ = 0 only",
+          "hi": "केवल a x₁ + b y₁ + c z₁ = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q009",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 4, 4) in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में दिक्-अनुपात (2, 4, 4) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/7, 4/7, 4/7)",
+          "hi": "(2/7, 4/7, 4/7)"
+        },
+        {
+          "en": "(2/10, 4/10, 4/10)",
+          "hi": "(2/10, 4/10, 4/10)"
+        },
+        {
+          "en": "(2/6, 4/6, 4/6)",
+          "hi": "(2/6, 4/6, 4/6)"
+        },
+        {
+          "en": "(4/6, 2/6, 4/6)",
+          "hi": "(4/6, 2/6, 4/6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q010",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 3, 2) to the plane 2x + 3y + 6z + 3 = 0 for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए बिंदु (2, 3, 2) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q011",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 4 and 1x + 4y + 8z = 22 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में समानांतर समतलों 1x + 4y + 8z = 4 और 1x + 4y + 8z = 22 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q012",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q013",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 3, 1) and is normal to n = 2î + 2ĵ + 4k̂ in a 3D spatial geometry model. In 2x + 2y + 4z = D, find D.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में एक समतल (2, 3, 1) से गुजरता है और n = 2î + 2ĵ + 4k̂ के लंबवत है। समीकरण 2x + 2y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q014",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 30) and (3, 3, −1) are mutually perpendicular during a limit evaluation exercise, determine p.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान यदि दिक्-अनुपात (p, 3, 30) और (3, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q015",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/4 + z/6 = 1 for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए निर्देशांक समतलों और समतल x/3 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 27 in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 27 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3, 6)",
+          "hi": "(6, 3, 6)"
+        },
+        {
+          "en": "(3, 6, 6)",
+          "hi": "(3, 6, 6)"
+        },
+        {
+          "en": "(4, 7, 7)",
+          "hi": "(4, 7, 7)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q017",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 12, 18) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर दिक्-अनुपात (4, 12, 18) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/23, 12/23, 18/23)",
+          "hi": "(4/23, 12/23, 18/23)"
+        },
+        {
+          "en": "(4/34, 12/34, 18/34)",
+          "hi": "(4/34, 12/34, 18/34)"
+        },
+        {
+          "en": "(12/22, 4/22, 18/22)",
+          "hi": "(12/22, 4/22, 18/22)"
+        },
+        {
+          "en": "(4/22, 12/22, 18/22)",
+          "hi": "(4/22, 12/22, 18/22)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q018",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 3, 2) to the plane 2x + 3y + 6z + 6 = 0 in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में बिंदु (1, 3, 2) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        },
+        {
+          "en": "58/7",
+          "hi": "58/7"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q019",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 2 and 2x + 3y + 6z = 16 for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए समानांतर समतलों 2x + 3y + 6z = 2 और 2x + 3y + 6z = 16 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q020",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q021",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 3, 1) and is normal to n = 2î + 2ĵ + 3k̂ in a vector-line intersection task. In 2x + 2y + 3z = D, find D.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में एक समतल (1, 3, 1) से गुजरता है और n = 2î + 2ĵ + 3k̂ के लंबवत है। समीकरण 2x + 2y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q022",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 15) and (2, 3, −1) are mutually perpendicular with a smooth polynomial curve, determine p.",
+        "hi": "एक चिकने बहुपद वक्र के साथ यदि दिक्-अनुपात (p, 3, 15) और (2, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q023",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/4 + z/6 = 1 for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए निर्देशांक समतलों और समतल x/6 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "144 cubic units",
+          "hi": "144 त्रिघात मात्रक"
+        },
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "28 cubic units",
+          "hi": "28 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 45 in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 45 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(10, 5, 10)",
+          "hi": "(10, 5, 10)"
+        },
+        {
+          "en": "(5, 10, 10)",
+          "hi": "(5, 10, 10)"
+        },
+        {
+          "en": "(6, 11, 11)",
+          "hi": "(6, 11, 11)"
+        },
+        {
+          "en": "(15, 15, 15)",
+          "hi": "(15, 15, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q025",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 6, 12) during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान दिक्-अनुपात (4, 6, 12) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/14, 6/14, 12/14)",
+          "hi": "(4/14, 6/14, 12/14)"
+        },
+        {
+          "en": "(4/15, 6/15, 12/15)",
+          "hi": "(4/15, 6/15, 12/15)"
+        },
+        {
+          "en": "(4/22, 6/22, 12/22)",
+          "hi": "(4/22, 6/22, 12/22)"
+        },
+        {
+          "en": "(6/14, 4/14, 12/14)",
+          "hi": "(6/14, 4/14, 12/14)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q026",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 3, 2) to the plane 2x + 3y + 6z + 4 = 0 in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में बिंदु (3, 3, 2) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "31/7",
+          "hi": "31/7"
+        },
+        {
+          "en": "62/7",
+          "hi": "62/7"
+        },
+        {
+          "en": "38/7",
+          "hi": "38/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q027",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 5 and 1x + 2y + 2z = 11 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए समानांतर समतलों 1x + 2y + 2z = 5 और 1x + 2y + 2z = 11 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q028",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q029",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 3, 1) and is normal to n = 2î + 2ĵ + 5k̂ within a standard Cartesian frame. In 2x + 2y + 5z = D, find D.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर एक समतल (3, 3, 1) से गुजरता है और n = 2î + 2ĵ + 5k̂ के लंबवत है। समीकरण 2x + 2y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q030",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 14) and (1, 3, −1) are mutually perpendicular during a second-derivative test, determine p.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान यदि दिक्-अनुपात (p, 3, 14) और (1, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q031",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/4 + z/6 = 1 in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में निर्देशांक समतलों और समतल x/4 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 cubic units",
+          "hi": "96 त्रिघात मात्रक"
+        },
+        {
+          "en": "32 cubic units",
+          "hi": "32 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 63 for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 63 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(14, 7, 14)",
+          "hi": "(14, 7, 14)"
+        },
+        {
+          "en": "(7, 14, 14)",
+          "hi": "(7, 14, 14)"
+        },
+        {
+          "en": "(8, 15, 15)",
+          "hi": "(8, 15, 15)"
+        },
+        {
+          "en": "(21, 21, 21)",
+          "hi": "(21, 21, 21)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q033",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (8, 8, 14) in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में दिक्-अनुपात (8, 8, 14) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8/19, 8/19, 14/19)",
+          "hi": "(8/19, 8/19, 14/19)"
+        },
+        {
+          "en": "(8/18, 8/18, 14/18)",
+          "hi": "(8/18, 8/18, 14/18)"
+        },
+        {
+          "en": "(8/30, 8/30, 14/30)",
+          "hi": "(8/30, 8/30, 14/30)"
+        },
+        {
+          "en": "(8/36, 8/36, 14/36)",
+          "hi": "(8/36, 8/36, 14/36)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q034",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 3, 2) to the plane 2x + 3y + 6z + 2 = 0 during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान बिंदु (2, 3, 2) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "27/7",
+          "hi": "27/7"
+        },
+        {
+          "en": "54/7",
+          "hi": "54/7"
+        },
+        {
+          "en": "34/7",
+          "hi": "34/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q035",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 3 and 1x + 4y + 8z = 21 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में समानांतर समतलों 1x + 4y + 8z = 3 और 1x + 4y + 8z = 21 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q036",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q037",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 3, 1) and is normal to n = 2î + 2ĵ + 4k̂ in a tangent-slope computation. In 2x + 2y + 4z = D, find D.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में एक समतल (2, 3, 1) से गुजरता है और n = 2î + 2ĵ + 4k̂ के लंबवत है। समीकरण 2x + 2y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q038",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 30) and (3, 3, −1) are mutually perpendicular during an equivalence-class count, determine p.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान यदि दिक्-अनुपात (p, 3, 30) और (3, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q039",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/4 + z/6 = 1 in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में निर्देशांक समतलों और समतल x/2 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 cubic units",
+          "hi": "8 त्रिघात मात्रक"
+        },
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q040",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 27 for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 27 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3, 6)",
+          "hi": "(6, 3, 6)"
+        },
+        {
+          "en": "(4, 7, 7)",
+          "hi": "(4, 7, 7)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        },
+        {
+          "en": "(3, 6, 6)",
+          "hi": "(3, 6, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q041",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 8, 16) in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में दिक्-अनुपात (2, 8, 16) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/18, 8/18, 16/18)",
+          "hi": "(2/18, 8/18, 16/18)"
+        },
+        {
+          "en": "(2/19, 8/19, 16/19)",
+          "hi": "(2/19, 8/19, 16/19)"
+        },
+        {
+          "en": "(2/26, 8/26, 16/26)",
+          "hi": "(2/26, 8/26, 16/26)"
+        },
+        {
+          "en": "(8/18, 2/18, 16/18)",
+          "hi": "(8/18, 2/18, 16/18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q042",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 3, 2) to the plane 2x + 3y + 6z + 5 = 0 during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान बिंदु (1, 3, 2) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q043",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 6 and 2x + 3y + 6z = 20 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में समानांतर समतलों 2x + 3y + 6z = 6 और 2x + 3y + 6z = 20 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q044",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q045",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 3, 1) and is normal to n = 2î + 2ĵ + 3k̂ in a hyperbolic-asymptote check. In 2x + 2y + 3z = D, find D.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में एक समतल (1, 3, 1) से गुजरता है और n = 2î + 2ĵ + 3k̂ के लंबवत है। समीकरण 2x + 2y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q046",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 15) and (2, 3, −1) are mutually perpendicular during a differentiability corner test, determine p.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान यदि दिक्-अनुपात (p, 3, 15) और (2, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q047",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/4 + z/6 = 1 in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में निर्देशांक समतलों और समतल x/5 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 cubic units",
+          "hi": "120 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q048",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 45 for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 45 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(10, 5, 10)",
+          "hi": "(10, 5, 10)"
+        },
+        {
+          "en": "(6, 11, 11)",
+          "hi": "(6, 11, 11)"
+        },
+        {
+          "en": "(5, 10, 10)",
+          "hi": "(5, 10, 10)"
+        },
+        {
+          "en": "(15, 15, 15)",
+          "hi": "(15, 15, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q049",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 4, 4) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में दिक्-अनुपात (2, 4, 4) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/7, 4/7, 4/7)",
+          "hi": "(2/7, 4/7, 4/7)"
+        },
+        {
+          "en": "(2/6, 4/6, 4/6)",
+          "hi": "(2/6, 4/6, 4/6)"
+        },
+        {
+          "en": "(2/10, 4/10, 4/10)",
+          "hi": "(2/10, 4/10, 4/10)"
+        },
+        {
+          "en": "(4/6, 2/6, 4/6)",
+          "hi": "(4/6, 2/6, 4/6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q050",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 3, 2) to the plane 2x + 3y + 6z + 3 = 0 during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान बिंदु (3, 3, 2) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30/7",
+          "hi": "30/7"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60/7",
+          "hi": "60/7"
+        },
+        {
+          "en": "37/7",
+          "hi": "37/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q051",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 4 and 1x + 2y + 2z = 10 in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में समानांतर समतलों 1x + 2y + 2z = 4 और 1x + 2y + 2z = 10 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q052",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q053",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 3, 1) and is normal to n = 2î + 2ĵ + 5k̂ in a concavity inflection check. In 2x + 2y + 5z = D, find D.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में एक समतल (3, 3, 1) से गुजरता है और n = 2î + 2ĵ + 5k̂ के लंबवत है। समीकरण 2x + 2y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q054",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 14) and (1, 3, −1) are mutually perpendicular during a symmetric-relation audit, determine p.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान यदि दिक्-अनुपात (p, 3, 14) और (1, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q055",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/4 + z/6 = 1 in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में निर्देशांक समतलों और समतल x/3 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 72 in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 72 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 16, 16)",
+          "hi": "(8, 16, 16)"
+        },
+        {
+          "en": "(16, 8, 16)",
+          "hi": "(16, 8, 16)"
+        },
+        {
+          "en": "(9, 17, 17)",
+          "hi": "(9, 17, 17)"
+        },
+        {
+          "en": "(24, 24, 24)",
+          "hi": "(24, 24, 24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q057",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (6, 18, 27) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए दिक्-अनुपात (6, 18, 27) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6/33, 18/33, 27/33)",
+          "hi": "(6/33, 18/33, 27/33)"
+        },
+        {
+          "en": "(6/34, 18/34, 27/34)",
+          "hi": "(6/34, 18/34, 27/34)"
+        },
+        {
+          "en": "(6/51, 18/51, 27/51)",
+          "hi": "(6/51, 18/51, 27/51)"
+        },
+        {
+          "en": "(18/33, 6/33, 27/33)",
+          "hi": "(18/33, 6/33, 27/33)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q058",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 4, 1) to the plane 2x + 3y + 6z + 6 = 0 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में बिंदु (2, 4, 1) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q059",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 2 and 1x + 4y + 8z = 29 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर समानांतर समतलों 1x + 4y + 8z = 2 और 1x + 4y + 8z = 29 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q060",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q061",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 4, 1) and is normal to n = 2î + 3ĵ + 4k̂ during a limit evaluation exercise. In 2x + 3y + 4z = D, find D.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान एक समतल (2, 4, 1) से गुजरता है और n = 2î + 3ĵ + 4k̂ के लंबवत है। समीकरण 2x + 3y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q062",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 33) and (3, 4, −1) are mutually perpendicular for a JEE Main calculus set, determine p.",
+        "hi": "एक JEE Main कलन सेट के लिए यदि दिक्-अनुपात (p, 3, 33) और (3, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q063",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/5 + z/6 = 1 in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में निर्देशांक समतलों और समतल x/6 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 cubic units",
+          "hi": "180 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "60 cubic units",
+          "hi": "60 त्रिघात मात्रक"
+        },
+        {
+          "en": "34 cubic units",
+          "hi": "34 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q064",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q065",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (6, 9, 18) in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में दिक्-अनुपात (6, 9, 18) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6/22, 9/22, 18/22)",
+          "hi": "(6/22, 9/22, 18/22)"
+        },
+        {
+          "en": "(6/33, 9/33, 18/33)",
+          "hi": "(6/33, 9/33, 18/33)"
+        },
+        {
+          "en": "(9/21, 6/21, 18/21)",
+          "hi": "(9/21, 6/21, 18/21)"
+        },
+        {
+          "en": "(6/21, 9/21, 18/21)",
+          "hi": "(6/21, 9/21, 18/21)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q066",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 4, 1) to the plane 2x + 3y + 6z + 4 = 0 for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए बिंदु (1, 4, 1) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "24/7",
+          "hi": "24/7"
+        },
+        {
+          "en": "48/7",
+          "hi": "48/7"
+        },
+        {
+          "en": "31/7",
+          "hi": "31/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q067",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 5 and 2x + 3y + 6z = 26 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान समानांतर समतलों 2x + 3y + 6z = 5 और 2x + 3y + 6z = 26 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q068",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q069",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 4, 1) and is normal to n = 2î + 3ĵ + 3k̂ with a smooth polynomial curve. In 2x + 3y + 3z = D, find D.",
+        "hi": "एक चिकने बहुपद वक्र के साथ एक समतल (1, 4, 1) से गुजरता है और n = 2î + 3ĵ + 3k̂ के लंबवत है। समीकरण 2x + 3y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q070",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 18) and (2, 4, −1) are mutually perpendicular for a monotonicity sign check, determine p.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए यदि दिक्-अनुपात (p, 3, 18) और (2, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q071",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/5 + z/6 = 1 in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में निर्देशांक समतलों और समतल x/4 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 cubic units",
+          "hi": "120 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q072",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q073",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (12, 12, 21) in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में दिक्-अनुपात (12, 12, 21) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12/27, 12/27, 21/27)",
+          "hi": "(12/27, 12/27, 21/27)"
+        },
+        {
+          "en": "(12/28, 12/28, 21/28)",
+          "hi": "(12/28, 12/28, 21/28)"
+        },
+        {
+          "en": "(12/45, 12/45, 21/45)",
+          "hi": "(12/45, 12/45, 21/45)"
+        },
+        {
+          "en": "(12/54, 12/54, 21/54)",
+          "hi": "(12/54, 12/54, 21/54)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q074",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 4, 1) to the plane 2x + 3y + 6z + 2 = 0 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए बिंदु (3, 4, 1) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "52/7",
+          "hi": "52/7"
+        },
+        {
+          "en": "26/7",
+          "hi": "26/7"
+        },
+        {
+          "en": "33/7",
+          "hi": "33/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q075",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 3 and 1x + 2y + 2z = 12 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में समानांतर समतलों 1x + 2y + 2z = 3 और 1x + 2y + 2z = 12 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the shortest distance between the skew lines L₁: r = (i + 2j + 3k) + t(i − j) and L₂: r = (i + 2j + 5k) + s(i + j).",
+        "hi": "विषमतलीय रेखाओं L₁: r = (i + 2j + 3k) + t(i − j) और L₂: r = (i + 2j + 5k) + s(i + j) के बीच की न्यूनतम दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the equation of the plane passing through the line of intersection of x + y + z = 1 and 2x + 3y + 4z = 5, and also passing through the point (1, 1, 1).",
+        "hi": "समतलों x + y + z = 1 और 2x + 3y + 4z = 5 की प्रतिच्छेदन रेखा तथा बिंदु (1, 1, 1) से गुजरने वाले समतल का समीकरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x + y + 2z − 4 = 0",
+          "hi": "x + y + 2z − 4 = 0"
+        },
+        {
+          "en": "y + 2z − 3 = 0",
+          "hi": "y + 2z − 3 = 0"
+        },
+        {
+          "en": "2x + y + z − 4 = 0",
+          "hi": "2x + y + z − 4 = 0"
+        },
+        {
+          "en": "y − 2z + 1 = 0",
+          "hi": "y − 2z + 1 = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q078",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q079",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 4, 1) and is normal to n = 2î + 3ĵ + 5k̂ during a second-derivative test. In 2x + 3y + 5z = D, find D.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान एक समतल (3, 4, 1) से गुजरता है और n = 2î + 3ĵ + 5k̂ के लंबवत है। समीकरण 2x + 3y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q080",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 17) and (1, 4, −1) are mutually perpendicular in a parametric curve investigation, determine p.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में यदि दिक्-अनुपात (p, 3, 17) और (1, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q081",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/5 + z/6 = 1 for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए निर्देशांक समतलों और समतल x/2 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 cubic units",
+          "hi": "60 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        },
+        {
+          "en": "14 cubic units",
+          "hi": "14 त्रिघात मात्रक"
+        },
+        {
+          "en": "10 cubic units",
+          "hi": "10 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 72 in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 72 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(16, 8, 16)",
+          "hi": "(16, 8, 16)"
+        },
+        {
+          "en": "(8, 16, 16)",
+          "hi": "(8, 16, 16)"
+        },
+        {
+          "en": "(9, 17, 17)",
+          "hi": "(9, 17, 17)"
+        },
+        {
+          "en": "(24, 24, 24)",
+          "hi": "(24, 24, 24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q083",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (3, 12, 24) during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान दिक्-अनुपात (3, 12, 24) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3/28, 12/28, 24/28)",
+          "hi": "(3/28, 12/28, 24/28)"
+        },
+        {
+          "en": "(3/39, 12/39, 24/39)",
+          "hi": "(3/39, 12/39, 24/39)"
+        },
+        {
+          "en": "(3/27, 12/27, 24/27)",
+          "hi": "(3/27, 12/27, 24/27)"
+        },
+        {
+          "en": "(12/27, 3/27, 24/27)",
+          "hi": "(12/27, 3/27, 24/27)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q084",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 4, 1) to the plane 2x + 3y + 6z + 5 = 0 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में बिंदु (2, 4, 1) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "27/7",
+          "hi": "27/7"
+        },
+        {
+          "en": "54/7",
+          "hi": "54/7"
+        },
+        {
+          "en": "34/7",
+          "hi": "34/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q085",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 6 and 1x + 4y + 8z = 33 for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए समानांतर समतलों 1x + 4y + 8z = 6 और 1x + 4y + 8z = 33 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q086",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q087",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 4, 1) and is normal to n = 2î + 3ĵ + 4k̂ during an equivalence-class count. In 2x + 3y + 4z = D, find D.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान एक समतल (2, 4, 1) से गुजरता है और n = 2î + 3ĵ + 4k̂ के लंबवत है। समीकरण 2x + 3y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q088",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 33) and (3, 4, −1) are mutually perpendicular in a L'Hopital indeterminacy check, determine p.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में यदि दिक्-अनुपात (p, 3, 33) और (3, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q089",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/5 + z/6 = 1 for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए निर्देशांक समतलों और समतल x/5 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 cubic units",
+          "hi": "25 त्रिघात मात्रक"
+        },
+        {
+          "en": "150 cubic units",
+          "hi": "150 त्रिघात मात्रक"
+        },
+        {
+          "en": "50 cubic units",
+          "hi": "50 त्रिघात मात्रक"
+        },
+        {
+          "en": "29 cubic units",
+          "hi": "29 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q090",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        },
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q091",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (3, 6, 6) during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान दिक्-अनुपात (3, 6, 6) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3/9, 6/9, 6/9)",
+          "hi": "(3/9, 6/9, 6/9)"
+        },
+        {
+          "en": "(3/10, 6/10, 6/10)",
+          "hi": "(3/10, 6/10, 6/10)"
+        },
+        {
+          "en": "(3/15, 6/15, 6/15)",
+          "hi": "(3/15, 6/15, 6/15)"
+        },
+        {
+          "en": "(6/9, 3/9, 6/9)",
+          "hi": "(6/9, 3/9, 6/9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q092",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 4, 1) to the plane 2x + 3y + 6z + 3 = 0 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में बिंदु (1, 4, 1) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "23/7",
+          "hi": "23/7"
+        },
+        {
+          "en": "46/7",
+          "hi": "46/7"
+        },
+        {
+          "en": "30/7",
+          "hi": "30/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q093",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 4 and 2x + 3y + 6z = 25 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए समानांतर समतलों 2x + 3y + 6z = 4 और 2x + 3y + 6z = 25 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q094",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 4, 1) and is normal to n = 2î + 3ĵ + 3k̂ during a differentiability corner test. In 2x + 3y + 3z = D, find D.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान एक समतल (1, 4, 1) से गुजरता है और n = 2î + 3ĵ + 3k̂ के लंबवत है। समीकरण 2x + 3y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q095",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 18) and (2, 4, −1) are mutually perpendicular in a foot-of-perpendicular problem, determine p.",
+        "hi": "एक लंब-पाद प्रश्न में यदि दिक्-अनुपात (p, 3, 18) और (2, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q096",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/5 + z/6 = 1 for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए निर्देशांक समतलों और समतल x/3 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 cubic units",
+          "hi": "90 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "19 cubic units",
+          "hi": "19 त्रिघात मात्रक"
+        },
+        {
+          "en": "15 cubic units",
+          "hi": "15 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q097",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q098",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (6, 18, 27) during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान दिक्-अनुपात (6, 18, 27) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6/33, 18/33, 27/33)",
+          "hi": "(6/33, 18/33, 27/33)"
+        },
+        {
+          "en": "(6/34, 18/34, 27/34)",
+          "hi": "(6/34, 18/34, 27/34)"
+        },
+        {
+          "en": "(6/51, 18/51, 27/51)",
+          "hi": "(6/51, 18/51, 27/51)"
+        },
+        {
+          "en": "(18/33, 6/33, 27/33)",
+          "hi": "(18/33, 6/33, 27/33)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q099",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 2 and 1x + 2y + 2z = 11 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए समानांतर समतलों 1x + 2y + 2z = 2 और 1x + 2y + 2z = 11 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q100",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 4, 1) and is normal to n = 2î + 3ĵ + 5k̂ during a symmetric-relation audit. In 2x + 3y + 5z = D, find D.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान एक समतल (3, 4, 1) से गुजरता है और n = 2î + 3ĵ + 5k̂ के लंबवत है। समीकरण 2x + 3y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q101",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 17) and (1, 4, −1) are mutually perpendicular in a standard NCERT mathematics drill, determine p.",
+        "hi": "एक मानक NCERT गणित अभ्यास में यदि दिक्-अनुपात (p, 3, 17) और (1, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q102",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/6 + z/6 = 1 in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में निर्देशांक समतलों और समतल x/6 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 cubic units",
+          "hi": "216 त्रिघात मात्रक"
+        },
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q103",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q104",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 3, 6) in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में दिक्-अनुपात (2, 3, 6) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/7, 3/7, 6/7)",
+          "hi": "(2/7, 3/7, 6/7)"
+        },
+        {
+          "en": "(2/8, 3/8, 6/8)",
+          "hi": "(2/8, 3/8, 6/8)"
+        },
+        {
+          "en": "(2/11, 3/11, 6/11)",
+          "hi": "(2/11, 3/11, 6/11)"
+        },
+        {
+          "en": "(3/7, 2/7, 6/7)",
+          "hi": "(3/7, 2/7, 6/7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q105",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 2, 2) to the plane 2x + 3y + 6z + 4 = 0 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर बिंदु (2, 2, 2) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "52/7",
+          "hi": "52/7"
+        },
+        {
+          "en": "26/7",
+          "hi": "26/7"
+        },
+        {
+          "en": "33/7",
+          "hi": "33/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q106",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 5 and 1x + 4y + 8z = 41 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में समानांतर समतलों 1x + 4y + 8z = 5 और 1x + 4y + 8z = 41 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q107",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q108",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 2, 1) and is normal to n = 2î + 4ĵ + 4k̂ for a JEE Main calculus set. In 2x + 4y + 4z = D, find D.",
+        "hi": "एक JEE Main कलन सेट के लिए एक समतल (2, 2, 1) से गुजरता है और n = 2î + 4ĵ + 4k̂ के लंबवत है। समीकरण 2x + 4y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q109",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 27) and (3, 2, −1) are mutually perpendicular in a differential curve analysis, determine p.",
+        "hi": "एक अवकल वक्र विश्लेषण में यदि दिक्-अनुपात (p, 3, 27) और (3, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q110",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/6 + z/6 = 1 across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर निर्देशांक समतलों और समतल x/4 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 cubic units",
+          "hi": "144 त्रिघात मात्रक"
+        },
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "28 cubic units",
+          "hi": "28 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q111",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 18 in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 18 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4, 4)",
+          "hi": "(2, 4, 4)"
+        },
+        {
+          "en": "(4, 2, 4)",
+          "hi": "(4, 2, 4)"
+        },
+        {
+          "en": "(3, 5, 5)",
+          "hi": "(3, 5, 5)"
+        },
+        {
+          "en": "(6, 6, 6)",
+          "hi": "(6, 6, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q112",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 4, 7) for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए दिक्-अनुपात (4, 4, 7) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/10, 4/10, 7/10)",
+          "hi": "(4/10, 4/10, 7/10)"
+        },
+        {
+          "en": "(4/15, 4/15, 7/15)",
+          "hi": "(4/15, 4/15, 7/15)"
+        },
+        {
+          "en": "(4/18, 4/18, 7/18)",
+          "hi": "(4/18, 4/18, 7/18)"
+        },
+        {
+          "en": "(4/9, 4/9, 7/9)",
+          "hi": "(4/9, 4/9, 7/9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q113",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 2, 2) to the plane 2x + 3y + 6z + 2 = 0 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान बिंदु (1, 2, 2) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "44/7",
+          "hi": "44/7"
+        },
+        {
+          "en": "22/7",
+          "hi": "22/7"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q114",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 3 and 2x + 3y + 6z = 31 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में समानांतर समतलों 2x + 3y + 6z = 3 और 2x + 3y + 6z = 31 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q115",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q116",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 2, 1) and is normal to n = 2î + 4ĵ + 3k̂ for a monotonicity sign check. In 2x + 4y + 3z = D, find D.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए एक समतल (1, 2, 1) से गुजरता है और n = 2î + 4ĵ + 3k̂ के लंबवत है। समीकरण 2x + 4y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q117",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 12) and (2, 2, −1) are mutually perpendicular in a discrete-set relation problem, determine p.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में यदि दिक्-अनुपात (p, 3, 12) और (2, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q118",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/6 + z/6 = 1 during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान निर्देशांक समतलों और समतल x/2 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q120",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (1, 4, 8) for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए दिक्-अनुपात (1, 4, 8) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/9, 4/9, 8/9)",
+          "hi": "(1/9, 4/9, 8/9)"
+        },
+        {
+          "en": "(1/10, 4/10, 8/10)",
+          "hi": "(1/10, 4/10, 8/10)"
+        },
+        {
+          "en": "(1/13, 4/13, 8/13)",
+          "hi": "(1/13, 4/13, 8/13)"
+        },
+        {
+          "en": "(4/9, 1/9, 8/9)",
+          "hi": "(4/9, 1/9, 8/9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q121",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 2, 2) to the plane 2x + 3y + 6z + 5 = 0 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में बिंदु (3, 2, 2) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "58/7",
+          "hi": "58/7"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q122",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 6 and 1x + 2y + 2z = 18 within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर समानांतर समतलों 1x + 2y + 2z = 6 और 1x + 2y + 2z = 18 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q123",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 2, 1) and is normal to n = 2î + 4ĵ + 5k̂ in a parametric curve investigation. In 2x + 4y + 5z = D, find D.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में एक समतल (3, 2, 1) से गुजरता है और n = 2î + 4ĵ + 5k̂ के लंबवत है। समीकरण 2x + 4y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q124",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 11) and (1, 2, −1) are mutually perpendicular for a plane-distance computation, determine p.",
+        "hi": "एक समतल-दूरी गणना के लिए यदि दिक्-अनुपात (p, 3, 11) और (1, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q125",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/6 + z/6 = 1 in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में निर्देशांक समतलों और समतल x/5 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 cubic units",
+          "hi": "180 त्रिघात मात्रक"
+        },
+        {
+          "en": "60 cubic units",
+          "hi": "60 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "34 cubic units",
+          "hi": "34 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q126",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        },
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q127",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (1, 2, 2) in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में दिक्-अनुपात (1, 2, 2) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/4, 2/4, 2/4)",
+          "hi": "(1/4, 2/4, 2/4)"
+        },
+        {
+          "en": "(1/5, 2/5, 2/5)",
+          "hi": "(1/5, 2/5, 2/5)"
+        },
+        {
+          "en": "(2/3, 1/3, 2/3)",
+          "hi": "(2/3, 1/3, 2/3)"
+        },
+        {
+          "en": "(1/3, 2/3, 2/3)",
+          "hi": "(1/3, 2/3, 2/3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q128",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 2, 2) to the plane 2x + 3y + 6z + 3 = 0 for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए बिंदु (2, 2, 2) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "25/7",
+          "hi": "25/7"
+        },
+        {
+          "en": "50/7",
+          "hi": "50/7"
+        },
+        {
+          "en": "32/7",
+          "hi": "32/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q129",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 4 and 1x + 4y + 8z = 40 in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में समानांतर समतलों 1x + 4y + 8z = 4 और 1x + 4y + 8z = 40 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q130",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q131",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 2, 1) and is normal to n = 2î + 4ĵ + 4k̂ in a L'Hopital indeterminacy check. In 2x + 4y + 4z = D, find D.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में एक समतल (2, 2, 1) से गुजरता है और n = 2î + 4ĵ + 4k̂ के लंबवत है। समीकरण 2x + 4y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q132",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 27) and (3, 2, −1) are mutually perpendicular for a direction-cosine identity, determine p.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए यदि दिक्-अनुपात (p, 3, 27) और (3, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q133",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/6 + z/6 = 1 in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में निर्देशांक समतलों और समतल x/3 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 cubic units",
+          "hi": "108 त्रिघात मात्रक"
+        },
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "18 cubic units",
+          "hi": "18 त्रिघात मात्रक"
+        },
+        {
+          "en": "22 cubic units",
+          "hi": "22 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 18 during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 18 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2, 4)",
+          "hi": "(4, 2, 4)"
+        },
+        {
+          "en": "(2, 4, 4)",
+          "hi": "(2, 4, 4)"
+        },
+        {
+          "en": "(3, 5, 5)",
+          "hi": "(3, 5, 5)"
+        },
+        {
+          "en": "(6, 6, 6)",
+          "hi": "(6, 6, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q135",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 6, 9) in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में दिक्-अनुपात (2, 6, 9) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/12, 6/12, 9/12)",
+          "hi": "(2/12, 6/12, 9/12)"
+        },
+        {
+          "en": "(2/11, 6/11, 9/11)",
+          "hi": "(2/11, 6/11, 9/11)"
+        },
+        {
+          "en": "(2/17, 6/17, 9/17)",
+          "hi": "(2/17, 6/17, 9/17)"
+        },
+        {
+          "en": "(6/11, 2/11, 9/11)",
+          "hi": "(6/11, 2/11, 9/11)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q136",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 2, 2) to the plane 2x + 3y + 6z + 6 = 0 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए बिंदु (1, 2, 2) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26/7",
+          "hi": "26/7"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "52/7",
+          "hi": "52/7"
+        },
+        {
+          "en": "33/7",
+          "hi": "33/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q137",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 2 and 2x + 3y + 6z = 30 in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में समानांतर समतलों 2x + 3y + 6z = 2 और 2x + 3y + 6z = 30 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q138",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 2, 1) and is normal to n = 2î + 4ĵ + 3k̂ in a foot-of-perpendicular problem. In 2x + 4y + 3z = D, find D.",
+        "hi": "एक लंब-पाद प्रश्न में एक समतल (1, 2, 1) से गुजरता है और n = 2î + 4ĵ + 3k̂ के लंबवत है। समीकरण 2x + 4y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q139",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 12) and (2, 2, −1) are mutually perpendicular for an ellipse-focus calculation, determine p.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए यदि दिक्-अनुपात (p, 3, 12) और (2, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q140",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/6 + z/6 = 1 in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में निर्देशांक समतलों और समतल x/6 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "216 cubic units",
+          "hi": "216 त्रिघात मात्रक"
+        },
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q142",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 2, 2) to the plane 2x + 3y + 6z + 4 = 0 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए बिंदु (3, 2, 2) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q143",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 5 and 1x + 2y + 2z = 17 in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में समानांतर समतलों 1x + 2y + 2z = 5 और 1x + 2y + 2z = 17 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q144",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q145",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 2, 1) and is normal to n = 2î + 4ĵ + 5k̂ in a standard NCERT mathematics drill. In 2x + 4y + 5z = D, find D.",
+        "hi": "एक मानक NCERT गणित अभ्यास में एक समतल (3, 2, 1) से गुजरता है और n = 2î + 4ĵ + 5k̂ के लंबवत है। समीकरण 2x + 4y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q146",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 63 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 63 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(14, 7, 14)",
+          "hi": "(14, 7, 14)"
+        },
+        {
+          "en": "(7, 14, 14)",
+          "hi": "(7, 14, 14)"
+        },
+        {
+          "en": "(8, 15, 15)",
+          "hi": "(8, 15, 15)"
+        },
+        {
+          "en": "(21, 21, 21)",
+          "hi": "(21, 21, 21)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q147",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (8, 8, 14) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर दिक्-अनुपात (8, 8, 14) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8/19, 8/19, 14/19)",
+          "hi": "(8/19, 8/19, 14/19)"
+        },
+        {
+          "en": "(8/18, 8/18, 14/18)",
+          "hi": "(8/18, 8/18, 14/18)"
+        },
+        {
+          "en": "(8/30, 8/30, 14/30)",
+          "hi": "(8/30, 8/30, 14/30)"
+        },
+        {
+          "en": "(8/36, 8/36, 14/36)",
+          "hi": "(8/36, 8/36, 14/36)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q148",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 3, 1) to the plane 2x + 3y + 6z + 2 = 0 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में बिंदु (2, 3, 1) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q149",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 3 and 1x + 4y + 8z = 12 during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान समानांतर समतलों 1x + 4y + 8z = 3 और 1x + 4y + 8z = 12 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q150",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the mirror image of the point (1, 2, 3) in the plane x + y + z = 9.",
+        "hi": "समतल x + y + z = 9 में बिंदु (1, 2, 3) का दर्पण प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 4, 5)",
+          "hi": "(4, 4, 5)"
+        },
+        {
+          "en": "(3, 4, 5)",
+          "hi": "(3, 4, 5)"
+        },
+        {
+          "en": "(2, 3, 4)",
+          "hi": "(2, 3, 4)"
+        },
+        {
+          "en": "(-1, 0, 1)",
+          "hi": "(-1, 0, 1)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A variable plane meets the coordinate axes at A, B, and C such that the centroid of ΔABC is (1, 2, 3). Find the equation of the plane.",
+        "hi": "एक समतल निर्देशांक अक्षों को A, B, C पर इस प्रकार काटता है कि ΔABC का केंद्रक (1, 2, 3) है। समतल का समीकरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x/2 + y/4 + z/6 = 1",
+          "hi": "x/2 + y/4 + z/6 = 1"
+        },
+        {
+          "en": "x/1 + y/2 + z/3 = 1",
+          "hi": "x/1 + y/2 + z/3 = 1"
+        },
+        {
+          "en": "x/1 + y/2 + z/3 = 3",
+          "hi": "x/1 + y/2 + z/3 = 3"
+        },
+        {
+          "en": "x/3 + y/6 + z/9 = 1",
+          "hi": "x/3 + y/6 + z/9 = 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q153",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 3, 1) and is normal to n = 2î + 5ĵ + 4k̂ in a differential curve analysis. In 2x + 5y + 4z = D, find D.",
+        "hi": "एक अवकल वक्र विश्लेषण में एक समतल (2, 3, 1) से गुजरता है और n = 2î + 5ĵ + 4k̂ के लंबवत है। समीकरण 2x + 5y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q154",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 30) and (3, 3, −1) are mutually perpendicular across a restricted real domain, determine p.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर यदि दिक्-अनुपात (p, 3, 30) और (3, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q155",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/3 + z/6 = 1 in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में निर्देशांक समतलों और समतल x/2 + y/3 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "6 cubic units",
+          "hi": "6 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        },
+        {
+          "en": "10 cubic units",
+          "hi": "10 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 27 for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 27 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 6, 6)",
+          "hi": "(3, 6, 6)"
+        },
+        {
+          "en": "(6, 3, 6)",
+          "hi": "(6, 3, 6)"
+        },
+        {
+          "en": "(4, 7, 7)",
+          "hi": "(4, 7, 7)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q157",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 8, 16) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान दिक्-अनुपात (2, 8, 16) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/19, 8/19, 16/19)",
+          "hi": "(2/19, 8/19, 16/19)"
+        },
+        {
+          "en": "(2/18, 8/18, 16/18)",
+          "hi": "(2/18, 8/18, 16/18)"
+        },
+        {
+          "en": "(2/26, 8/26, 16/26)",
+          "hi": "(2/26, 8/26, 16/26)"
+        },
+        {
+          "en": "(8/18, 2/18, 16/18)",
+          "hi": "(8/18, 2/18, 16/18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q158",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 3, 1) to the plane 2x + 3y + 6z + 5 = 0 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में बिंदु (1, 3, 1) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22/7",
+          "hi": "22/7"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "44/7",
+          "hi": "44/7"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q159",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 6 and 2x + 3y + 6z = 13 with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ समानांतर समतलों 2x + 3y + 6z = 6 और 2x + 3y + 6z = 13 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q160",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 3, 1) and is normal to n = 2î + 5ĵ + 3k̂ in a discrete-set relation problem. In 2x + 5y + 3z = D, find D.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में एक समतल (1, 3, 1) से गुजरता है और n = 2î + 5ĵ + 3k̂ के लंबवत है। समीकरण 2x + 5y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q161",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 15) and (2, 3, −1) are mutually perpendicular during an eccentricity calculation, determine p.",
+        "hi": "एक उत्केंद्रता गणना के दौरान यदि दिक्-अनुपात (p, 3, 15) और (2, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q162",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/3 + z/6 = 1 in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में निर्देशांक समतलों और समतल x/5 + y/3 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 cubic units",
+          "hi": "90 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "19 cubic units",
+          "hi": "19 त्रिघात मात्रक"
+        },
+        {
+          "en": "15 cubic units",
+          "hi": "15 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q163",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 45 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 45 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(10, 5, 10)",
+          "hi": "(10, 5, 10)"
+        },
+        {
+          "en": "(5, 10, 10)",
+          "hi": "(5, 10, 10)"
+        },
+        {
+          "en": "(6, 11, 11)",
+          "hi": "(6, 11, 11)"
+        },
+        {
+          "en": "(15, 15, 15)",
+          "hi": "(15, 15, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q164",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 4, 4) in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में दिक्-अनुपात (2, 4, 4) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/7, 4/7, 4/7)",
+          "hi": "(2/7, 4/7, 4/7)"
+        },
+        {
+          "en": "(2/10, 4/10, 4/10)",
+          "hi": "(2/10, 4/10, 4/10)"
+        },
+        {
+          "en": "(2/6, 4/6, 4/6)",
+          "hi": "(2/6, 4/6, 4/6)"
+        },
+        {
+          "en": "(4/6, 2/6, 4/6)",
+          "hi": "(4/6, 2/6, 4/6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q165",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 3, 1) to the plane 2x + 3y + 6z + 3 = 0 within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर बिंदु (3, 3, 1) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "24/7",
+          "hi": "24/7"
+        },
+        {
+          "en": "48/7",
+          "hi": "48/7"
+        },
+        {
+          "en": "31/7",
+          "hi": "31/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q166",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 4 and 1x + 2y + 2z = 7 during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान समानांतर समतलों 1x + 2y + 2z = 4 और 1x + 2y + 2z = 7 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q167",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q168",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 3, 1) and is normal to n = 2î + 5ĵ + 5k̂ for a plane-distance computation. In 2x + 5y + 5z = D, find D.",
+        "hi": "एक समतल-दूरी गणना के लिए एक समतल (3, 3, 1) से गुजरता है और n = 2î + 5ĵ + 5k̂ के लंबवत है। समीकरण 2x + 5y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q169",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 14) and (1, 3, −1) are mutually perpendicular in a Rolle's theorem verification, determine p.",
+        "hi": "एक रोले प्रमेय सत्यापन में यदि दिक्-अनुपात (p, 3, 14) और (1, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q170",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/3 + z/6 = 1 during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान निर्देशांक समतलों और समतल x/3 + y/3 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 cubic units",
+          "hi": "54 त्रिघात मात्रक"
+        },
+        {
+          "en": "18 cubic units",
+          "hi": "18 त्रिघात मात्रक"
+        },
+        {
+          "en": "13 cubic units",
+          "hi": "13 त्रिघात मात्रक"
+        },
+        {
+          "en": "9 cubic units",
+          "hi": "9 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q171",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 63 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 63 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(14, 7, 14)",
+          "hi": "(14, 7, 14)"
+        },
+        {
+          "en": "(8, 15, 15)",
+          "hi": "(8, 15, 15)"
+        },
+        {
+          "en": "(21, 21, 21)",
+          "hi": "(21, 21, 21)"
+        },
+        {
+          "en": "(7, 14, 14)",
+          "hi": "(7, 14, 14)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q172",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 12, 18) for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए दिक्-अनुपात (4, 12, 18) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/22, 12/22, 18/22)",
+          "hi": "(4/22, 12/22, 18/22)"
+        },
+        {
+          "en": "(4/23, 12/23, 18/23)",
+          "hi": "(4/23, 12/23, 18/23)"
+        },
+        {
+          "en": "(4/34, 12/34, 18/34)",
+          "hi": "(4/34, 12/34, 18/34)"
+        },
+        {
+          "en": "(12/22, 4/22, 18/22)",
+          "hi": "(12/22, 4/22, 18/22)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q173",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 3, 1) to the plane 2x + 3y + 6z + 6 = 0 in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में बिंदु (2, 3, 1) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50/7",
+          "hi": "50/7"
+        },
+        {
+          "en": "32/7",
+          "hi": "32/7"
+        },
+        {
+          "en": "25/7",
+          "hi": "25/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q174",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 2 and 1x + 4y + 8z = 11 during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान समानांतर समतलों 1x + 4y + 8z = 2 और 1x + 4y + 8z = 11 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q175",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 3, 1) and is normal to n = 2î + 5ĵ + 4k̂ for a direction-cosine identity. In 2x + 5y + 4z = D, find D.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए एक समतल (2, 3, 1) से गुजरता है और n = 2î + 5ĵ + 4k̂ के लंबवत है। समीकरण 2x + 5y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q176",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/3 + z/6 = 1 during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान निर्देशांक समतलों और समतल x/6 + y/3 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 cubic units",
+          "hi": "108 त्रिघात मात्रक"
+        },
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "18 cubic units",
+          "hi": "18 त्रिघात मात्रक"
+        },
+        {
+          "en": "22 cubic units",
+          "hi": "22 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 27 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 27 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3, 6)",
+          "hi": "(6, 3, 6)"
+        },
+        {
+          "en": "(4, 7, 7)",
+          "hi": "(4, 7, 7)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        },
+        {
+          "en": "(3, 6, 6)",
+          "hi": "(3, 6, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q178",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 6, 12) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए दिक्-अनुपात (4, 6, 12) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/15, 6/15, 12/15)",
+          "hi": "(4/15, 6/15, 12/15)"
+        },
+        {
+          "en": "(4/14, 6/14, 12/14)",
+          "hi": "(4/14, 6/14, 12/14)"
+        },
+        {
+          "en": "(4/22, 6/22, 12/22)",
+          "hi": "(4/22, 6/22, 12/22)"
+        },
+        {
+          "en": "(6/14, 4/14, 12/14)",
+          "hi": "(6/14, 4/14, 12/14)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q179",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 3, 1) to the plane 2x + 3y + 6z + 4 = 0 in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में बिंदु (1, 3, 1) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q180",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 5 and 2x + 3y + 6z = 12 during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान समानांतर समतलों 2x + 3y + 6z = 5 और 2x + 3y + 6z = 12 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q181",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 3, 1) and is normal to n = 2î + 5ĵ + 3k̂ for an ellipse-focus calculation. In 2x + 5y + 3z = D, find D.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए एक समतल (1, 3, 1) से गुजरता है और n = 2î + 5ĵ + 3k̂ के लंबवत है। समीकरण 2x + 5y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q182",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 15) and (2, 3, −1) are mutually perpendicular in a mean-value-theorem check, determine p.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में यदि दिक्-अनुपात (p, 3, 15) और (2, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q183",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/3 + z/6 = 1 during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान निर्देशांक समतलों और समतल x/4 + y/3 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q184",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (8, 8, 14) for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए दिक्-अनुपात (8, 8, 14) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8/19, 8/19, 14/19)",
+          "hi": "(8/19, 8/19, 14/19)"
+        },
+        {
+          "en": "(8/30, 8/30, 14/30)",
+          "hi": "(8/30, 8/30, 14/30)"
+        },
+        {
+          "en": "(8/18, 8/18, 14/18)",
+          "hi": "(8/18, 8/18, 14/18)"
+        },
+        {
+          "en": "(8/36, 8/36, 14/36)",
+          "hi": "(8/36, 8/36, 14/36)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q185",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 3, 1) to the plane 2x + 3y + 6z + 2 = 0 in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में बिंदु (3, 3, 1) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23/7",
+          "hi": "23/7"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "46/7",
+          "hi": "46/7"
+        },
+        {
+          "en": "30/7",
+          "hi": "30/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q186",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 3 and 1x + 2y + 2z = 6 during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान समानांतर समतलों 1x + 2y + 2z = 3 और 1x + 2y + 2z = 6 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q187",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q188",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 4, 1) and is normal to n = 2î + 1ĵ + 5k̂ in a real-analysis problem. In 2x + 1y + 5z = D, find D.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में एक समतल (3, 4, 1) से गुजरता है और n = 2î + 1ĵ + 5k̂ के लंबवत है। समीकरण 2x + 1y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q189",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 17) and (1, 4, −1) are mutually perpendicular for a coordinate-plane locus, determine p.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए यदि दिक्-अनुपात (p, 3, 17) और (1, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q190",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/4 + z/6 = 1 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में निर्देशांक समतलों और समतल x/2 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "8 cubic units",
+          "hi": "8 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q191",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 72 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 72 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 16, 16)",
+          "hi": "(8, 16, 16)"
+        },
+        {
+          "en": "(16, 8, 16)",
+          "hi": "(16, 8, 16)"
+        },
+        {
+          "en": "(9, 17, 17)",
+          "hi": "(9, 17, 17)"
+        },
+        {
+          "en": "(24, 24, 24)",
+          "hi": "(24, 24, 24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q192",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (3, 12, 24) in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में दिक्-अनुपात (3, 12, 24) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3/28, 12/28, 24/28)",
+          "hi": "(3/28, 12/28, 24/28)"
+        },
+        {
+          "en": "(3/39, 12/39, 24/39)",
+          "hi": "(3/39, 12/39, 24/39)"
+        },
+        {
+          "en": "(12/27, 3/27, 24/27)",
+          "hi": "(12/27, 3/27, 24/27)"
+        },
+        {
+          "en": "(3/27, 12/27, 24/27)",
+          "hi": "(3/27, 12/27, 24/27)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q193",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 4, 2) to the plane 2x + 3y + 6z + 5 = 0 during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान बिंदु (2, 4, 2) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33/7",
+          "hi": "33/7"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "66/7",
+          "hi": "66/7"
+        },
+        {
+          "en": "40/7",
+          "hi": "40/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q194",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 6 and 1x + 4y + 8z = 24 for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए समानांतर समतलों 1x + 4y + 8z = 6 और 1x + 4y + 8z = 24 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q195",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 4, 1) and is normal to n = 2î + 1ĵ + 4k̂ across a restricted real domain. In 2x + 1y + 4z = D, find D.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर एक समतल (2, 4, 1) से गुजरता है और n = 2î + 1ĵ + 4k̂ के लंबवत है। समीकरण 2x + 1y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q196",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 33) and (3, 4, −1) are mutually perpendicular in a conic-section tangent check, determine p.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में यदि दिक्-अनुपात (p, 3, 33) और (3, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q197",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/4 + z/6 = 1 for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए निर्देशांक समतलों और समतल x/5 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 cubic units",
+          "hi": "120 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q198",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q199",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (3, 6, 6) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में दिक्-अनुपात (3, 6, 6) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3/9, 6/9, 6/9)",
+          "hi": "(3/9, 6/9, 6/9)"
+        },
+        {
+          "en": "(3/10, 6/10, 6/10)",
+          "hi": "(3/10, 6/10, 6/10)"
+        },
+        {
+          "en": "(3/15, 6/15, 6/15)",
+          "hi": "(3/15, 6/15, 6/15)"
+        },
+        {
+          "en": "(6/9, 3/9, 6/9)",
+          "hi": "(6/9, 3/9, 6/9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q200",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 4, 2) to the plane 2x + 3y + 6z + 3 = 0 with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ बिंदु (1, 4, 2) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "58/7",
+          "hi": "58/7"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q201",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 4 and 2x + 3y + 6z = 18 for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए समानांतर समतलों 2x + 3y + 6z = 4 और 2x + 3y + 6z = 18 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q202",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q203",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 4, 1) and is normal to n = 2î + 1ĵ + 3k̂ during an eccentricity calculation. In 2x + 1y + 3z = D, find D.",
+        "hi": "एक उत्केंद्रता गणना के दौरान एक समतल (1, 4, 1) से गुजरता है और n = 2î + 1ĵ + 3k̂ के लंबवत है। समीकरण 2x + 1y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q204",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 18) and (2, 4, −1) are mutually perpendicular in a normal-line geometry problem, determine p.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में यदि दिक्-अनुपात (p, 3, 18) और (2, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q205",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/4 + z/6 = 1 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए निर्देशांक समतलों और समतल x/3 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "12 cubic units",
+          "hi": "12 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q206",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q207",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (6, 18, 27) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर दिक्-अनुपात (6, 18, 27) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6/34, 18/34, 27/34)",
+          "hi": "(6/34, 18/34, 27/34)"
+        },
+        {
+          "en": "(6/51, 18/51, 27/51)",
+          "hi": "(6/51, 18/51, 27/51)"
+        },
+        {
+          "en": "(6/33, 18/33, 27/33)",
+          "hi": "(6/33, 18/33, 27/33)"
+        },
+        {
+          "en": "(18/33, 6/33, 27/33)",
+          "hi": "(18/33, 6/33, 27/33)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q208",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 4, 2) to the plane 2x + 3y + 6z + 6 = 0 during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान बिंदु (3, 4, 2) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72/7",
+          "hi": "72/7"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        },
+        {
+          "en": "43/7",
+          "hi": "43/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q209",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 2 and 1x + 2y + 2z = 8 in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में समानांतर समतलों 1x + 2y + 2z = 2 और 1x + 2y + 2z = 8 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q210",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 4, 1) and is normal to n = 2î + 1ĵ + 5k̂ in a Rolle's theorem verification. In 2x + 1y + 5z = D, find D.",
+        "hi": "एक रोले प्रमेय सत्यापन में एक समतल (3, 4, 1) से गुजरता है और n = 2î + 1ĵ + 5k̂ के लंबवत है। समीकरण 2x + 1y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q211",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 17) and (1, 4, −1) are mutually perpendicular during a focal-chord analysis, determine p.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान यदि दिक्-अनुपात (p, 3, 17) और (1, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q212",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/4 + z/6 = 1 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में निर्देशांक समतलों और समतल x/6 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 cubic units",
+          "hi": "144 त्रिघात मात्रक"
+        },
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "28 cubic units",
+          "hi": "28 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 72 for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 72 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(16, 8, 16)",
+          "hi": "(16, 8, 16)"
+        },
+        {
+          "en": "(9, 17, 17)",
+          "hi": "(9, 17, 17)"
+        },
+        {
+          "en": "(24, 24, 24)",
+          "hi": "(24, 24, 24)"
+        },
+        {
+          "en": "(8, 16, 16)",
+          "hi": "(8, 16, 16)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q214",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (6, 9, 18) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में दिक्-अनुपात (6, 9, 18) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6/21, 9/21, 18/21)",
+          "hi": "(6/21, 9/21, 18/21)"
+        },
+        {
+          "en": "(6/22, 9/22, 18/22)",
+          "hi": "(6/22, 9/22, 18/22)"
+        },
+        {
+          "en": "(6/33, 9/33, 18/33)",
+          "hi": "(6/33, 9/33, 18/33)"
+        },
+        {
+          "en": "(9/21, 6/21, 18/21)",
+          "hi": "(9/21, 6/21, 18/21)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q215",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 4, 2) to the plane 2x + 3y + 6z + 4 = 0 during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान बिंदु (2, 4, 2) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64/7",
+          "hi": "64/7"
+        },
+        {
+          "en": "32/7",
+          "hi": "32/7"
+        },
+        {
+          "en": "39/7",
+          "hi": "39/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q216",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 5 and 1x + 4y + 8z = 23 in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में समानांतर समतलों 1x + 4y + 8z = 5 और 1x + 4y + 8z = 23 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q217",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        },
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q218",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 4, 1) and is normal to n = 2î + 1ĵ + 4k̂ in a local-extremum problem. In 2x + 1y + 4z = D, find D.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में एक समतल (2, 4, 1) से गुजरता है और n = 2î + 1ĵ + 4k̂ के लंबवत है। समीकरण 2x + 1y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q219",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 33) and (3, 4, −1) are mutually perpendicular during a parabolic-vertex study, determine p.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान यदि दिक्-अनुपात (p, 3, 33) और (3, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q220",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/4 + z/6 = 1 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में निर्देशांक समतलों और समतल x/4 + y/4 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 cubic units",
+          "hi": "16 त्रिघात मात्रक"
+        },
+        {
+          "en": "96 cubic units",
+          "hi": "96 त्रिघात मात्रक"
+        },
+        {
+          "en": "32 cubic units",
+          "hi": "32 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q221",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q222",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (12, 12, 21) in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में दिक्-अनुपात (12, 12, 21) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12/28, 12/28, 21/28)",
+          "hi": "(12/28, 12/28, 21/28)"
+        },
+        {
+          "en": "(12/45, 12/45, 21/45)",
+          "hi": "(12/45, 12/45, 21/45)"
+        },
+        {
+          "en": "(12/27, 12/27, 21/27)",
+          "hi": "(12/27, 12/27, 21/27)"
+        },
+        {
+          "en": "(12/54, 12/54, 21/54)",
+          "hi": "(12/54, 12/54, 21/54)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q223",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 4, 2) to the plane 2x + 3y + 6z + 2 = 0 during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान बिंदु (1, 4, 2) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q224",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 3 and 2x + 3y + 6z = 17 in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में समानांतर समतलों 2x + 3y + 6z = 3 और 2x + 3y + 6z = 17 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q225",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 4, 8) for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए दिक्-अनुपात (4, 4, 7) और (1, 4, 8) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "613/567",
+          "hi": "613/567"
+        },
+        {
+          "en": "76/81",
+          "hi": "76/81"
+        },
+        {
+          "en": "5/81",
+          "hi": "5/81"
+        },
+        {
+          "en": "38/81",
+          "hi": "38/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (3D Optimization): A plane with positive intercepts a, b, c on the coordinate axes passes through the fixed point (1, 2, 3). Find the minimum possible volume of the tetrahedron OABC.",
+        "hi": "ओलंपियाड स्तर (3D इष्टतमीकरण): निर्देशांक अक्षों पर धनात्मक अंतःखंड a, b, c काटने वाला एक समतल स्थिर बिंदु (1, 2, 3) से गुजरता है। चतुष्फलक OABC का न्यूनतम संभव आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (3D Polyhedra): What is the cosine of the dihedral angle between any two faces of a regular tetrahedron?",
+        "hi": "ओलंपियाड स्तर: एक समचतुष्फलक के किन्हीं दो फलकों के बीच के द्वितल कोण (Dihedral angle) की कोज्या (cos θ) क्या होती है?"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/√3",
+          "hi": "1/√3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q228",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 4, 1) and is normal to n = 2î + 1ĵ + 3k̂ in a mean-value-theorem check. In 2x + 1y + 3z = D, find D.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में एक समतल (1, 4, 1) से गुजरता है और n = 2î + 1ĵ + 3k̂ के लंबवत है। समीकरण 2x + 1y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q229",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 18) and (2, 4, −1) are mutually perpendicular during a domain-range evaluation, determine p.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान यदि दिक्-अनुपात (p, 3, 18) और (2, 4, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        },
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q231",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (3, 12, 24) in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में दिक्-अनुपात (3, 12, 24) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3/28, 12/28, 24/28)",
+          "hi": "(3/28, 12/28, 24/28)"
+        },
+        {
+          "en": "(3/39, 12/39, 24/39)",
+          "hi": "(3/39, 12/39, 24/39)"
+        },
+        {
+          "en": "(12/27, 3/27, 24/27)",
+          "hi": "(12/27, 3/27, 24/27)"
+        },
+        {
+          "en": "(3/27, 12/27, 24/27)",
+          "hi": "(3/27, 12/27, 24/27)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q232",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 4, 2) to the plane 2x + 3y + 6z + 5 = 0 during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान बिंदु (3, 4, 2) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q233",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 6 and 1x + 2y + 2z = 12 in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में समानांतर समतलों 1x + 2y + 2z = 6 और 1x + 2y + 2z = 12 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q234",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 2, 1) and is normal to n = 2î + 2ĵ + 5k̂ for a coordinate-plane locus. In 2x + 2y + 5z = D, find D.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए एक समतल (3, 2, 1) से गुजरता है और n = 2î + 2ĵ + 5k̂ के लंबवत है। समीकरण 2x + 2y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q235",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 11) and (1, 2, −1) are mutually perpendicular in a calculus optimization drill, determine p.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में यदि दिक्-अनुपात (p, 3, 11) और (1, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q236",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/5 + z/6 = 1 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर निर्देशांक समतलों और समतल x/5 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 cubic units",
+          "hi": "150 त्रिघात मात्रक"
+        },
+        {
+          "en": "25 cubic units",
+          "hi": "25 त्रिघात मात्रक"
+        },
+        {
+          "en": "50 cubic units",
+          "hi": "50 त्रिघात मात्रक"
+        },
+        {
+          "en": "29 cubic units",
+          "hi": "29 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q237",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q238",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (1, 2, 2) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान दिक्-अनुपात (1, 2, 2) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/3, 2/3, 2/3)",
+          "hi": "(1/3, 2/3, 2/3)"
+        },
+        {
+          "en": "(1/4, 2/4, 2/4)",
+          "hi": "(1/4, 2/4, 2/4)"
+        },
+        {
+          "en": "(1/5, 2/5, 2/5)",
+          "hi": "(1/5, 2/5, 2/5)"
+        },
+        {
+          "en": "(2/3, 1/3, 2/3)",
+          "hi": "(2/3, 1/3, 2/3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q239",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 2, 1) to the plane 2x + 3y + 6z + 3 = 0 for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए बिंदु (2, 2, 1) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/7",
+          "hi": "19/7"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "38/7",
+          "hi": "38/7"
+        },
+        {
+          "en": "26/7",
+          "hi": "26/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q240",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 4 and 1x + 4y + 8z = 31 in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में समानांतर समतलों 1x + 4y + 8z = 4 और 1x + 4y + 8z = 31 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q241",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q242",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 2, 1) and is normal to n = 2î + 2ĵ + 4k̂ in a conic-section tangent check. In 2x + 2y + 4z = D, find D.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में एक समतल (2, 2, 1) से गुजरता है और n = 2î + 2ĵ + 4k̂ के लंबवत है। समीकरण 2x + 2y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q243",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 27) and (3, 2, −1) are mutually perpendicular for an Olympiad algebra question, determine p.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए यदि दिक्-अनुपात (p, 3, 27) और (3, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q244",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/5 + z/6 = 1 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान निर्देशांक समतलों और समतल x/3 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 cubic units",
+          "hi": "90 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "19 cubic units",
+          "hi": "19 त्रिघात मात्रक"
+        },
+        {
+          "en": "15 cubic units",
+          "hi": "15 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 18 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 18 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2, 4)",
+          "hi": "(4, 2, 4)"
+        },
+        {
+          "en": "(3, 5, 5)",
+          "hi": "(3, 5, 5)"
+        },
+        {
+          "en": "(6, 6, 6)",
+          "hi": "(6, 6, 6)"
+        },
+        {
+          "en": "(2, 4, 4)",
+          "hi": "(2, 4, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q246",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 6, 9) with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ दिक्-अनुपात (2, 6, 9) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/12, 6/12, 9/12)",
+          "hi": "(2/12, 6/12, 9/12)"
+        },
+        {
+          "en": "(2/17, 6/17, 9/17)",
+          "hi": "(2/17, 6/17, 9/17)"
+        },
+        {
+          "en": "(2/11, 6/11, 9/11)",
+          "hi": "(2/11, 6/11, 9/11)"
+        },
+        {
+          "en": "(6/11, 2/11, 9/11)",
+          "hi": "(6/11, 2/11, 9/11)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q247",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 2, 1) to the plane 2x + 3y + 6z + 6 = 0 for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए बिंदु (1, 2, 1) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40/7",
+          "hi": "40/7"
+        },
+        {
+          "en": "27/7",
+          "hi": "27/7"
+        },
+        {
+          "en": "20/7",
+          "hi": "20/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q248",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 2 and 2x + 3y + 6z = 23 in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में समानांतर समतलों 2x + 3y + 6z = 2 और 2x + 3y + 6z = 23 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q249",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 2, 1) and is normal to n = 2î + 2ĵ + 3k̂ in a normal-line geometry problem. In 2x + 2y + 3z = D, find D.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में एक समतल (1, 2, 1) से गुजरता है और n = 2î + 2ĵ + 3k̂ के लंबवत है। समीकरण 2x + 2y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q250",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 12) and (2, 2, −1) are mutually perpendicular for a bijective function check, determine p.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए यदि दिक्-अनुपात (p, 3, 12) और (2, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q251",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/5 + z/6 = 1 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में निर्देशांक समतलों और समतल x/6 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 cubic units",
+          "hi": "180 त्रिघात मात्रक"
+        },
+        {
+          "en": "60 cubic units",
+          "hi": "60 त्रिघात मात्रक"
+        },
+        {
+          "en": "30 cubic units",
+          "hi": "30 त्रिघात मात्रक"
+        },
+        {
+          "en": "34 cubic units",
+          "hi": "34 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q252",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q253",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (2, 3, 6) during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान दिक्-अनुपात (2, 3, 6) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2/7, 3/7, 6/7)",
+          "hi": "(2/7, 3/7, 6/7)"
+        },
+        {
+          "en": "(2/8, 3/8, 6/8)",
+          "hi": "(2/8, 3/8, 6/8)"
+        },
+        {
+          "en": "(2/11, 3/11, 6/11)",
+          "hi": "(2/11, 3/11, 6/11)"
+        },
+        {
+          "en": "(3/7, 2/7, 6/7)",
+          "hi": "(3/7, 2/7, 6/7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q254",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 2, 1) to the plane 2x + 3y + 6z + 4 = 0 in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में बिंदु (3, 2, 1) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "44/7",
+          "hi": "44/7"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        },
+        {
+          "en": "22/7",
+          "hi": "22/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q255",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 5 and 1x + 2y + 2z = 14 for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए समानांतर समतलों 1x + 2y + 2z = 5 और 1x + 2y + 2z = 14 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q256",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q257",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 2, 1) and is normal to n = 2î + 2ĵ + 5k̂ during a focal-chord analysis. In 2x + 2y + 5z = D, find D.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान एक समतल (3, 2, 1) से गुजरता है और n = 2î + 2ĵ + 5k̂ के लंबवत है। समीकरण 2x + 2y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q258",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 11) and (1, 2, −1) are mutually perpendicular in an inverse-mapping exercise, determine p.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में यदि दिक्-अनुपात (p, 3, 11) और (1, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q259",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/5 + z/6 = 1 for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए निर्देशांक समतलों और समतल x/4 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 cubic units",
+          "hi": "120 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 54 in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 54 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 6, 12)",
+          "hi": "(12, 6, 12)"
+        },
+        {
+          "en": "(7, 13, 13)",
+          "hi": "(7, 13, 13)"
+        },
+        {
+          "en": "(18, 18, 18)",
+          "hi": "(18, 18, 18)"
+        },
+        {
+          "en": "(6, 12, 12)",
+          "hi": "(6, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q261",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 4, 7) during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान दिक्-अनुपात (4, 4, 7) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/10, 4/10, 7/10)",
+          "hi": "(4/10, 4/10, 7/10)"
+        },
+        {
+          "en": "(4/9, 4/9, 7/9)",
+          "hi": "(4/9, 4/9, 7/9)"
+        },
+        {
+          "en": "(4/15, 4/15, 7/15)",
+          "hi": "(4/15, 4/15, 7/15)"
+        },
+        {
+          "en": "(4/18, 4/18, 7/18)",
+          "hi": "(4/18, 4/18, 7/18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q262",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 2, 1) to the plane 2x + 3y + 6z + 2 = 0 in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में बिंदु (2, 2, 1) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/7",
+          "hi": "18/7"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        },
+        {
+          "en": "25/7",
+          "hi": "25/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q263",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 3 and 1x + 4y + 8z = 30 for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए समानांतर समतलों 1x + 4y + 8z = 3 और 1x + 4y + 8z = 30 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q264",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 2, 1) and is normal to n = 2î + 2ĵ + 4k̂ during a parabolic-vertex study. In 2x + 2y + 4z = D, find D.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान एक समतल (2, 2, 1) से गुजरता है और n = 2î + 2ĵ + 4k̂ के लंबवत है। समीकरण 2x + 2y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q265",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 27) and (3, 2, −1) are mutually perpendicular in an implicit differentiation task, determine p.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में यदि दिक्-अनुपात (p, 3, 27) और (3, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q266",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/2 + y/5 + z/6 = 1 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए निर्देशांक समतलों और समतल x/2 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 cubic units",
+          "hi": "60 त्रिघात मात्रक"
+        },
+        {
+          "en": "20 cubic units",
+          "hi": "20 त्रिघात मात्रक"
+        },
+        {
+          "en": "10 cubic units",
+          "hi": "10 त्रिघात मात्रक"
+        },
+        {
+          "en": "14 cubic units",
+          "hi": "14 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q267",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 18 in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 18 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2, 4)",
+          "hi": "(4, 2, 4)"
+        },
+        {
+          "en": "(2, 4, 4)",
+          "hi": "(2, 4, 4)"
+        },
+        {
+          "en": "(3, 5, 5)",
+          "hi": "(3, 5, 5)"
+        },
+        {
+          "en": "(6, 6, 6)",
+          "hi": "(6, 6, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q268",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (1, 4, 8) during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान दिक्-अनुपात (1, 4, 8) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/9, 4/9, 8/9)",
+          "hi": "(1/9, 4/9, 8/9)"
+        },
+        {
+          "en": "(1/10, 4/10, 8/10)",
+          "hi": "(1/10, 4/10, 8/10)"
+        },
+        {
+          "en": "(1/13, 4/13, 8/13)",
+          "hi": "(1/13, 4/13, 8/13)"
+        },
+        {
+          "en": "(4/9, 1/9, 8/9)",
+          "hi": "(4/9, 1/9, 8/9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q269",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 2, 1) to the plane 2x + 3y + 6z + 5 = 0 in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में बिंदु (1, 2, 1) से समतल 2x + 3y + 6z + 5 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/7",
+          "hi": "19/7"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "38/7",
+          "hi": "38/7"
+        },
+        {
+          "en": "26/7",
+          "hi": "26/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q270",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 6 and 2x + 3y + 6z = 27 for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए समानांतर समतलों 2x + 3y + 6z = 6 और 2x + 3y + 6z = 27 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q271",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (1, 2, 2) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में दिक्-अनुपात (4, 4, 7) और (1, 2, 2) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "209/189",
+          "hi": "209/189"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        {
+          "en": "26/27",
+          "hi": "26/27"
+        },
+        {
+          "en": "13/27",
+          "hi": "13/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q272",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 2, 1) and is normal to n = 2î + 2ĵ + 3k̂ during a domain-range evaluation. In 2x + 2y + 3z = D, find D.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान एक समतल (1, 2, 1) से गुजरता है और n = 2î + 2ĵ + 3k̂ के लंबवत है। समीकरण 2x + 2y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q273",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 12) and (2, 2, −1) are mutually perpendicular in a normal-vector plane problem, determine p.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में यदि दिक्-अनुपात (p, 3, 12) और (2, 2, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q274",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/5 + y/5 + z/6 = 1 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए निर्देशांक समतलों और समतल x/5 + y/5 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 cubic units",
+          "hi": "25 त्रिघात मात्रक"
+        },
+        {
+          "en": "150 cubic units",
+          "hi": "150 त्रिघात मात्रक"
+        },
+        {
+          "en": "50 cubic units",
+          "hi": "50 त्रिघात मात्रक"
+        },
+        {
+          "en": "29 cubic units",
+          "hi": "29 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 36 in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 36 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8, 8)",
+          "hi": "(4, 8, 8)"
+        },
+        {
+          "en": "(8, 4, 8)",
+          "hi": "(8, 4, 8)"
+        },
+        {
+          "en": "(5, 9, 9)",
+          "hi": "(5, 9, 9)"
+        },
+        {
+          "en": "(12, 12, 12)",
+          "hi": "(12, 12, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q276",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (1, 2, 2) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान दिक्-अनुपात (1, 2, 2) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/4, 2/4, 2/4)",
+          "hi": "(1/4, 2/4, 2/4)"
+        },
+        {
+          "en": "(1/5, 2/5, 2/5)",
+          "hi": "(1/5, 2/5, 2/5)"
+        },
+        {
+          "en": "(2/3, 1/3, 2/3)",
+          "hi": "(2/3, 1/3, 2/3)"
+        },
+        {
+          "en": "(1/3, 2/3, 2/3)",
+          "hi": "(1/3, 2/3, 2/3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q277",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 2, 1) to the plane 2x + 3y + 6z + 3 = 0 in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में बिंदु (3, 2, 1) से समतल 2x + 3y + 6z + 3 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q278",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 2y + 2z = 4 and 1x + 2y + 2z = 16 in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में समानांतर समतलों 1x + 2y + 2z = 4 और 1x + 2y + 2z = 16 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q279",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        },
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q280",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (3, 3, 1) and is normal to n = 2î + 3ĵ + 5k̂ in a calculus optimization drill. In 2x + 3y + 5z = D, find D.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में एक समतल (3, 3, 1) से गुजरता है और n = 2î + 3ĵ + 5k̂ के लंबवत है। समीकरण 2x + 3y + 5z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q281",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 14) and (1, 3, −1) are mutually perpendicular within an algebraic mapping study, determine p.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर यदि दिक्-अनुपात (p, 3, 14) और (1, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q282",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/3 + y/6 + z/6 = 1 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में निर्देशांक समतलों और समतल x/3 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 cubic units",
+          "hi": "108 त्रिघात मात्रक"
+        },
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "18 cubic units",
+          "hi": "18 त्रिघात मात्रक"
+        },
+        {
+          "en": "22 cubic units",
+          "hi": "22 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q283",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 63 during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 63 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(7, 14, 14)",
+          "hi": "(7, 14, 14)"
+        },
+        {
+          "en": "(14, 7, 14)",
+          "hi": "(14, 7, 14)"
+        },
+        {
+          "en": "(8, 15, 15)",
+          "hi": "(8, 15, 15)"
+        },
+        {
+          "en": "(21, 21, 21)",
+          "hi": "(21, 21, 21)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q284",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 12, 18) for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए दिक्-अनुपात (4, 12, 18) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/23, 12/23, 18/23)",
+          "hi": "(4/23, 12/23, 18/23)"
+        },
+        {
+          "en": "(4/34, 12/34, 18/34)",
+          "hi": "(4/34, 12/34, 18/34)"
+        },
+        {
+          "en": "(4/22, 12/22, 18/22)",
+          "hi": "(4/22, 12/22, 18/22)"
+        },
+        {
+          "en": "(12/22, 4/22, 18/22)",
+          "hi": "(12/22, 4/22, 18/22)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q285",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (2, 3, 2) to the plane 2x + 3y + 6z + 6 = 0 in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में बिंदु (2, 3, 2) से समतल 2x + 3y + 6z + 6 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31/7",
+          "hi": "31/7"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "62/7",
+          "hi": "62/7"
+        },
+        {
+          "en": "38/7",
+          "hi": "38/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q286",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 1x + 4y + 8z = 2 and 1x + 4y + 8z = 38 across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर समानांतर समतलों 1x + 4y + 8z = 2 और 1x + 4y + 8z = 38 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q287",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Angle Between Lines",
+      "question": {
+        "en": "Find cos θ for the acute angle θ between two lines having direction ratios (4, 4, 7) and (2, 3, 6) in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में दिक्-अनुपात (4, 4, 7) और (2, 3, 6) वाली दो रेखाओं के बीच न्यून कोण θ के लिए cos θ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71/63",
+          "hi": "71/63"
+        },
+        {
+          "en": "1/63",
+          "hi": "1/63"
+        },
+        {
+          "en": "31/63",
+          "hi": "31/63"
+        },
+        {
+          "en": "62/63",
+          "hi": "62/63"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q288",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (2, 3, 1) and is normal to n = 2î + 3ĵ + 4k̂ for an Olympiad algebra question. In 2x + 3y + 4z = D, find D.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए एक समतल (2, 3, 1) से गुजरता है और n = 2î + 3ĵ + 4k̂ के लंबवत है। समीकरण 2x + 3y + 4z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q289",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 30) and (3, 3, −1) are mutually perpendicular during a continuity boundary test, determine p.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान यदि दिक्-अनुपात (p, 3, 30) और (3, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q290",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/6 + y/6 + z/6 = 1 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में निर्देशांक समतलों और समतल x/6 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 cubic units",
+          "hi": "216 त्रिघात मात्रक"
+        },
+        {
+          "en": "72 cubic units",
+          "hi": "72 त्रिघात मात्रक"
+        },
+        {
+          "en": "36 cubic units",
+          "hi": "36 त्रिघात मात्रक"
+        },
+        {
+          "en": "40 cubic units",
+          "hi": "40 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q291",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 27 with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 27 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3, 6)",
+          "hi": "(6, 3, 6)"
+        },
+        {
+          "en": "(3, 6, 6)",
+          "hi": "(3, 6, 6)"
+        },
+        {
+          "en": "(4, 7, 7)",
+          "hi": "(4, 7, 7)"
+        },
+        {
+          "en": "(9, 9, 9)",
+          "hi": "(9, 9, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q292",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (4, 6, 12) for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए दिक्-अनुपात (4, 6, 12) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4/15, 6/15, 12/15)",
+          "hi": "(4/15, 6/15, 12/15)"
+        },
+        {
+          "en": "(4/22, 6/22, 12/22)",
+          "hi": "(4/22, 6/22, 12/22)"
+        },
+        {
+          "en": "(4/14, 6/14, 12/14)",
+          "hi": "(4/14, 6/14, 12/14)"
+        },
+        {
+          "en": "(6/14, 4/14, 12/14)",
+          "hi": "(6/14, 4/14, 12/14)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q293",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (1, 3, 2) to the plane 2x + 3y + 6z + 4 = 0 in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में बिंदु (1, 3, 2) से समतल 2x + 3y + 6z + 4 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/7",
+          "hi": "27/7"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54/7",
+          "hi": "54/7"
+        },
+        {
+          "en": "34/7",
+          "hi": "34/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q294",
+      "difficulty": "Medium",
+      "topic": "Planes",
+      "subtopic": "Parallel Planes Distance",
+      "question": {
+        "en": "Find the distance between the parallel planes 2x + 3y + 6z = 5 and 2x + 3y + 6z = 33 during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान समानांतर समतलों 2x + 3y + 6z = 5 और 2x + 3y + 6z = 33 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q295",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-Normal Plane Equation",
+      "question": {
+        "en": "A plane passes through (1, 3, 1) and is normal to n = 2î + 3ĵ + 3k̂ for a bijective function check. In 2x + 3y + 3z = D, find D.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए एक समतल (1, 3, 1) से गुजरता है और n = 2î + 3ĵ + 3k̂ के लंबवत है। समीकरण 2x + 3y + 3z = D में D ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q296",
+      "difficulty": "Medium",
+      "topic": "Lines in 3D",
+      "subtopic": "Orthogonal DR Parameter",
+      "question": {
+        "en": "If lines with direction ratios (p, 3, 15) and (2, 3, −1) are mutually perpendicular in a rate-of-change application, determine p.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में यदि दिक्-अनुपात (p, 3, 15) और (2, 3, −1) वाली रेखाएँ परस्पर लंबवत हैं, तो p का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q297",
+      "difficulty": "Hard",
+      "topic": "Planes",
+      "subtopic": "Tetrahedron Volume",
+      "question": {
+        "en": "Find the volume of the tetrahedron bounded by the coordinate planes and the plane x/4 + y/6 + z/6 = 1 within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर निर्देशांक समतलों और समतल x/4 + y/6 + z/6 = 1 से घिरे चतुष्फलक का आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 cubic units",
+          "hi": "144 त्रिघात मात्रक"
+        },
+        {
+          "en": "48 cubic units",
+          "hi": "48 त्रिघात मात्रक"
+        },
+        {
+          "en": "24 cubic units",
+          "hi": "24 त्रिघात मात्रक"
+        },
+        {
+          "en": "28 cubic units",
+          "hi": "28 त्रिघात मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q298",
+      "difficulty": "Pro Max",
+      "topic": "Planes",
+      "subtopic": "Foot of Perpendicular",
+      "question": {
+        "en": "Find the foot of the perpendicular dropped from the origin (0, 0, 0) onto the plane x + 2y + 2z = 45 during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान मूल बिंदु (0, 0, 0) से समतल x + 2y + 2z = 45 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 10, 10)",
+          "hi": "(5, 10, 10)"
+        },
+        {
+          "en": "(10, 5, 10)",
+          "hi": "(10, 5, 10)"
+        },
+        {
+          "en": "(6, 11, 11)",
+          "hi": "(6, 11, 11)"
+        },
+        {
+          "en": "(15, 15, 15)",
+          "hi": "(15, 15, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q299",
+      "difficulty": "Easy",
+      "topic": "Direction Cosines",
+      "subtopic": "DR to DC Normalization",
+      "question": {
+        "en": "Find the direction cosines of a line with direction ratios (8, 8, 14) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में दिक्-अनुपात (8, 8, 14) वाली रेखा की दिक्-कोज्याएँ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8/19, 8/19, 14/19)",
+          "hi": "(8/19, 8/19, 14/19)"
+        },
+        {
+          "en": "(8/30, 8/30, 14/30)",
+          "hi": "(8/30, 8/30, 14/30)"
+        },
+        {
+          "en": "(8/18, 8/18, 14/18)",
+          "hi": "(8/18, 8/18, 14/18)"
+        },
+        {
+          "en": "(8/36, 8/36, 14/36)",
+          "hi": "(8/36, 8/36, 14/36)"
+        }
+      ]
+    },
+    {
+      "id": "maths-three-dimensional-geometry_Q300",
+      "difficulty": "Easy",
+      "topic": "Planes",
+      "subtopic": "Point-to-Plane Distance",
+      "question": {
+        "en": "Calculate the perpendicular distance from point (3, 3, 2) to the plane 2x + 3y + 6z + 2 = 0 for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए बिंदु (3, 3, 2) से समतल 2x + 3y + 6z + 2 = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "58/7",
+          "hi": "58/7"
+        },
+        {
+          "en": "36/7",
+          "hi": "36/7"
+        },
+        {
+          "en": "29/7",
+          "hi": "29/7"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-three-dimensional-geometry_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) − 2(1) + 1 + 2| / √(2² + (−2)² + 1²) = 3/3 = 1.",
+        "hi": "दूरी d = |2 − 2 + 1 + 2| / 3 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Use point-to-plane distance formula.",
+          "d = 3/3 = 1."
+        ],
+        "hi": [
+          "बिंदु-समतल दूरी सूत्र लागू करें।",
+          "दूरी = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using sin θ = |b · n| / (|b| |n|) gives θ = 30°.",
+        "hi": "sin θ = |b · n| / (|b| |n|) से कोण θ = 30° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute sin θ = |b · n|/(|b||n|).",
+          "θ = 30°."
+        ],
+        "hi": [
+          "sin θ सूत्र लागू करें।",
+          "कोण = 30°।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Because (l, m, n) is a unit vector along the line, its Euclidean norm squared is l² + m² + n² = 1.",
+        "hi": "(l, m, n) रेखा की दिशा में इकाई सदिश है, अतः l² + m² + n² = 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Because (l, m, n) is a unit vector along the line, its Euclidean norm squared is l² + m² + n² = 1."
+        ],
+        "hi": [
+          "(l, m, n) रेखा की दिशा में इकाई सदिश है, अतः l² + m² + n² = 1 होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Parallel distinct planes share proportional normal vectors (a, b, c) with non-proportional constant terms.",
+        "hi": "समानांतर भिन्न समतलों के अभिलंब सदिश आनुपातिक होते हैं परंतु अचर पद उसी अनुपात में नहीं होते।"
+      },
+      "steps": {
+        "en": [
+          "Parallel distinct planes share proportional normal vectors (a, b, c) with non-proportional constant terms."
+        ],
+        "hi": [
+          "समानांतर भिन्न समतलों के अभिलंब सदिश आनुपातिक होते हैं परंतु अचर पद उसी अनुपात में नहीं होते।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Non-zero scalar triple product means the shortest distance |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂| > 0, so the lines are non-coplanar.",
+        "hi": "अशून्य अदिश त्रिक गुणनफल का अर्थ है कि रेखाओं के बीच न्यूनतम दूरी शून्य से अधिक है और वे असमतलीय हैं।"
+      },
+      "steps": {
+        "en": [
+          "Non-zero scalar triple product means the shortest distance |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂| > 0, so the lines are non-coplanar."
+        ],
+        "hi": [
+          "अशून्य अदिश त्रिक गुणनफल का अर्थ है कि रेखाओं के बीच न्यूनतम दूरी शून्य से अधिक है और वे असमतलीय हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The angle θ between b and n satisfies cos θ = |b·n|/(|b||n|), and φ = 90° − θ gives sin φ = cos θ.",
+        "hi": "रेखा व समतल के बीच कोण φ = 90° − θ होने से sin φ = |b · n| / (|b| |n|) होता है।"
+      },
+      "steps": {
+        "en": [
+          "The angle θ between b and n satisfies cos θ = |b·n|/(|b||n|), and φ = 90° − θ gives sin φ = cos θ."
+        ],
+        "hi": [
+          "रेखा व समतल के बीच कोण φ = 90° − θ होने से sin φ = |b · n| / (|b| |n|) होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting (a, 0, 0), (0, b, 0), and (0, 0, c) satisfies x/a + y/b + z/c = 1 uniquely.",
+        "hi": "बिंदुओं (a,0,0), (0,b,0), (0,0,c) से गुजरने वाले समतल का समीकरण x/a + y/b + z/c = 1 है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting (a, 0, 0), (0, b, 0), and (0, 0, c) satisfies x/a + y/b + z/c = 1 uniquely."
+        ],
+        "hi": [
+          "बिंदुओं (a,0,0), (0,b,0), (0,0,c) से गुजरने वाले समतल का समीकरण x/a + y/b + z/c = 1 है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A line parallel to a plane is perpendicular to the plane's normal vector (a, b, c), so their dot product a l + b m + c n = 0.",
+        "hi": "समतल के समानांतर रेखा समतल के अभिलंब के लंबवत होती है, अतः a l + b m + c n = 0 होता है।"
+      },
+      "steps": {
+        "en": [
+          "A line parallel to a plane is perpendicular to the plane's normal vector (a, b, c), so their dot product a l + b m + c n = 0."
+        ],
+        "hi": [
+          "समतल के समानांतर रेखा समतल के अभिलंब के लंबवत होती है, अतः a l + b m + c n = 0 होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6).",
+        "hi": "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(2) + 3(3) + 6(2) + 3| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(3) + 6(2) + 3| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q011": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |22 − 4| / √(1²+4²+8²) = 18/9 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |22 − 4|/9 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |22 − 4| / √(1²+4²+8²) = 18/9 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |22 − 4|/9 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 2(3) + 4(1) = 14.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(3) + 4(1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 2(3) + 4(1) = 14."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(3) + 4(1) = 14।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22).",
+        "hi": "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(1) + 3(3) + 6(2) + 6| / √(2²+3²+6²) = 29/7 = 29/7.",
+        "hi": "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(3) + 6(2) + 6| / √(2²+3²+6²) = 29/7 = 29/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |16 − 2| / √(2²+3²+6²) = 14/7 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |16 − 2|/7 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |16 − 2| / √(2²+3²+6²) = 14/7 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |16 − 2|/7 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 2(3) + 3(1) = 11.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(3) + 3(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 2(3) + 3(1) = 11."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(3) + 3(1) = 11।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(4)(6) = 24 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(4)(6) = 24 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q025": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14).",
+        "hi": "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(3) + 3(3) + 6(2) + 4| / √(2²+3²+6²) = 31/7 = 31/7.",
+        "hi": "दूरी सूत्र से d = 31/7 = 31/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(3) + 6(2) + 4| / √(2²+3²+6²) = 31/7 = 31/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 31/7 = 31/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |11 − 5| / √(1²+2²+2²) = 6/3 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |11 − 5|/3 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |11 − 5| / √(1²+2²+2²) = 6/3 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |11 − 5|/3 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 2(3) + 5(1) = 17.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(3) + 5(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 2(3) + 5(1) = 17."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(3) + 5(1) = 17।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(4)(6) = 16 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 16 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(4)(6) = 16 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 16 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18).",
+        "hi": "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18)."
+        ],
+        "hi": [
+          "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(2) + 3(3) + 6(2) + 2| / √(2²+3²+6²) = 27/7 = 27/7.",
+        "hi": "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(3) + 6(2) + 2| / √(2²+3²+6²) = 27/7 = 27/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |21 − 3| / √(1²+4²+8²) = 18/9 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |21 − 3|/9 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |21 − 3| / √(1²+4²+8²) = 18/9 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |21 − 3|/9 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 2(3) + 4(1) = 14.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(3) + 4(1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 2(3) + 4(1) = 14."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(3) + 4(1) = 14।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(4)(6) = 8 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 8 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(4)(6) = 8 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 8 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(2² + 8² + 16²) = 18; dividing each DR by 18 gives (2/18, 8/18, 16/18).",
+        "hi": "परिमाण √(2² + 8² + 16²) = 18 से भाग देने पर दिक्-कोज्याएँ (2/18, 8/18, 16/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 8² + 16²) = 18; dividing each DR by 18 gives (2/18, 8/18, 16/18)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 8² + 16²) = 18 से भाग देने पर दिक्-कोज्याएँ (2/18, 8/18, 16/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) + 3(3) + 6(2) + 5| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(3) + 6(2) + 5| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |20 − 6| / √(2²+3²+6²) = 14/7 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |20 − 6|/7 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |20 − 6| / √(2²+3²+6²) = 14/7 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |20 − 6|/7 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 2(3) + 3(1) = 11.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(3) + 3(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 2(3) + 3(1) = 11."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(3) + 3(1) = 11।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(4)(6) = 20 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(4)(6) = 20 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6).",
+        "hi": "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(3) + 3(3) + 6(2) + 3| / √(2²+3²+6²) = 30/7 = 30/7.",
+        "hi": "दूरी सूत्र से d = 30/7 = 30/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(3) + 6(2) + 3| / √(2²+3²+6²) = 30/7 = 30/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 30/7 = 30/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |10 − 4| / √(1²+2²+2²) = 6/3 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |10 − 4|/3 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |10 − 4| / √(1²+2²+2²) = 6/3 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |10 − 4|/3 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 2(3) + 5(1) = 17.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(3) + 5(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 2(3) + 5(1) = 17."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(3) + 5(1) = 17।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33).",
+        "hi": "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33)."
+        ],
+        "hi": [
+          "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(2) + 3(4) + 6(1) + 6| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(4) + 6(1) + 6| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |29 − 2| / √(1²+4²+8²) = 27/9 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |29 − 2|/9 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |29 − 2| / √(1²+4²+8²) = 27/9 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |29 − 2|/9 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 3(4) + 4(1) = 20.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(4) + 4(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 3(4) + 4(1) = 20."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(4) + 4(1) = 20।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(5)(6) = 30 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(5)(6) = 30 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(6² + 9² + 18²) = 21; dividing each DR by 21 gives (6/21, 9/21, 18/21).",
+        "hi": "परिमाण √(6² + 9² + 18²) = 21 से भाग देने पर दिक्-कोज्याएँ (6/21, 9/21, 18/21) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(6² + 9² + 18²) = 21; dividing each DR by 21 gives (6/21, 9/21, 18/21)."
+        ],
+        "hi": [
+          "परिमाण √(6² + 9² + 18²) = 21 से भाग देने पर दिक्-कोज्याएँ (6/21, 9/21, 18/21) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(1) + 3(4) + 6(1) + 4| / √(2²+3²+6²) = 24/7 = 24/7.",
+        "hi": "दूरी सूत्र से d = 24/7 = 24/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(4) + 6(1) + 4| / √(2²+3²+6²) = 24/7 = 24/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 24/7 = 24/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |26 − 5| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |26 − 5|/7 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |26 − 5| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |26 − 5|/7 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 3(4) + 3(1) = 17.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(4) + 3(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 3(4) + 3(1) = 17."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(4) + 3(1) = 17।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(5)(6) = 20 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(5)(6) = 20 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(12² + 12² + 21²) = 27; dividing each DR by 27 gives (12/27, 12/27, 21/27).",
+        "hi": "परिमाण √(12² + 12² + 21²) = 27 से भाग देने पर दिक्-कोज्याएँ (12/27, 12/27, 21/27) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(12² + 12² + 21²) = 27; dividing each DR by 27 gives (12/27, 12/27, 21/27)."
+        ],
+        "hi": [
+          "परिमाण √(12² + 12² + 21²) = 27 से भाग देने पर दिक्-कोज्याएँ (12/27, 12/27, 21/27) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(3) + 3(4) + 6(1) + 2| / √(2²+3²+6²) = 26/7 = 26/7.",
+        "hi": "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(4) + 6(1) + 2| / √(2²+3²+6²) = 26/7 = 26/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |12 − 3| / √(1²+2²+2²) = 9/3 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |12 − 3|/3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |12 − 3| / √(1²+2²+2²) = 9/3 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |12 − 3|/3 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a₂ − a₁ = 2k, b₁ × b₂ = (1,−1,0) × (1,1,0) = 2k. Shortest distance = |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂| = 4/2 = 2.",
+        "hi": "a₂ − a₁ = 2k और b₁ × b₂ = 2k ⇒ न्यूनतम दूरी = 2।"
+      },
+      "steps": {
+        "en": [
+          "Compute b₁ × b₂ = 2k and a₂ − a₁ = {k}k.",
+          "SD = 2."
+        ],
+        "hi": [
+          "b₁ × b₂ और a₂ − a₁ निकालें।",
+          "न्यूनतम दूरी = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Plane is (x+y+z−1) + λ(2x+3y+4z−5) = 0. Substituting (1,1,1) gives 2 + 4λ = 0 ⇒ λ = −1/2, giving y + 2z − 3 = 0.",
+        "hi": "समतल कुल P₁ + λP₂ = 0 में (1,1,1) रखने पर λ = −1/2 ⇒ y + 2z − 3 = 0।"
+      },
+      "steps": {
+        "en": [
+          "Write P₁ + λP₂ = 0.",
+          "Substitute (1, 1, 1) to find λ = −1/2 ⇒ y + 2z − 3 = 0."
+        ],
+        "hi": [
+          "P₁ + λP₂ = 0 में (1,1,1) रखें।",
+          "समीकरण: y + 2z − 3 = 0।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q078": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 3(4) + 5(1) = 23.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(4) + 5(1) = 23।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 3(4) + 5(1) = 23."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(4) + 5(1) = 23।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(5)(6) = 10 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 10 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(5)(6) = 10 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 10 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27).",
+        "hi": "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27)."
+        ],
+        "hi": [
+          "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(2) + 3(4) + 6(1) + 5| / √(2²+3²+6²) = 27/7 = 27/7.",
+        "hi": "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(4) + 6(1) + 5| / √(2²+3²+6²) = 27/7 = 27/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |33 − 6| / √(1²+4²+8²) = 27/9 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |33 − 6|/9 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |33 − 6| / √(1²+4²+8²) = 27/9 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |33 − 6|/9 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 3(4) + 4(1) = 20.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(4) + 4(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 3(4) + 4(1) = 20."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(4) + 4(1) = 20।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(3² + 6² + 6²) = 9; dividing each DR by 9 gives (3/9, 6/9, 6/9).",
+        "hi": "परिमाण √(3² + 6² + 6²) = 9 से भाग देने पर दिक्-कोज्याएँ (3/9, 6/9, 6/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(3² + 6² + 6²) = 9; dividing each DR by 9 gives (3/9, 6/9, 6/9)."
+        ],
+        "hi": [
+          "परिमाण √(3² + 6² + 6²) = 9 से भाग देने पर दिक्-कोज्याएँ (3/9, 6/9, 6/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(1) + 3(4) + 6(1) + 3| / √(2²+3²+6²) = 23/7 = 23/7.",
+        "hi": "दूरी सूत्र से d = 23/7 = 23/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(4) + 6(1) + 3| / √(2²+3²+6²) = 23/7 = 23/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 23/7 = 23/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |25 − 4| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |25 − 4|/7 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |25 − 4| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |25 − 4|/7 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 3(4) + 3(1) = 17.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(4) + 3(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 3(4) + 3(1) = 17."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(4) + 3(1) = 17।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(5)(6) = 15 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(5)(6) = 15 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33).",
+        "hi": "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33)."
+        ],
+        "hi": [
+          "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |11 − 2| / √(1²+2²+2²) = 9/3 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |11 − 2|/3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |11 − 2| / √(1²+2²+2²) = 9/3 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |11 − 2|/3 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 3(4) + 5(1) = 23.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(4) + 5(1) = 23।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 3(4) + 5(1) = 23."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(4) + 5(1) = 23।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(2² + 3² + 6²) = 7; dividing each DR by 7 gives (2/7, 3/7, 6/7).",
+        "hi": "परिमाण √(2² + 3² + 6²) = 7 से भाग देने पर दिक्-कोज्याएँ (2/7, 3/7, 6/7) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 3² + 6²) = 7; dividing each DR by 7 gives (2/7, 3/7, 6/7)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 3² + 6²) = 7 से भाग देने पर दिक्-कोज्याएँ (2/7, 3/7, 6/7) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(2) + 3(2) + 6(2) + 4| / √(2²+3²+6²) = 26/7 = 26/7.",
+        "hi": "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(2) + 6(2) + 4| / √(2²+3²+6²) = 26/7 = 26/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |41 − 5| / √(1²+4²+8²) = 36/9 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |41 − 5|/9 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |41 − 5| / √(1²+4²+8²) = 36/9 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |41 − 5|/9 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 4(2) + 4(1) = 16.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 4(2) + 4(1) = 16।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 4(2) + 4(1) = 16."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 4(2) + 4(1) = 16।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(6)(6) = 24 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(6)(6) = 24 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(4² + 4² + 7²) = 9; dividing each DR by 9 gives (4/9, 4/9, 7/9).",
+        "hi": "परिमाण √(4² + 4² + 7²) = 9 से भाग देने पर दिक्-कोज्याएँ (4/9, 4/9, 7/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 4² + 7²) = 9; dividing each DR by 9 gives (4/9, 4/9, 7/9)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 4² + 7²) = 9 से भाग देने पर दिक्-कोज्याएँ (4/9, 4/9, 7/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(1) + 3(2) + 6(2) + 2| / √(2²+3²+6²) = 22/7 = 22/7.",
+        "hi": "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(2) + 6(2) + 2| / √(2²+3²+6²) = 22/7 = 22/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |31 − 3| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |31 − 3|/7 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |31 − 3| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |31 − 3|/7 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 4(2) + 3(1) = 13.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 4(2) + 3(1) = 13।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 4(2) + 3(1) = 13."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 4(2) + 3(1) = 13।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(6)(6) = 12 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(6)(6) = 12 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(1² + 4² + 8²) = 9; dividing each DR by 9 gives (1/9, 4/9, 8/9).",
+        "hi": "परिमाण √(1² + 4² + 8²) = 9 से भाग देने पर दिक्-कोज्याएँ (1/9, 4/9, 8/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(1² + 4² + 8²) = 9; dividing each DR by 9 gives (1/9, 4/9, 8/9)."
+        ],
+        "hi": [
+          "परिमाण √(1² + 4² + 8²) = 9 से भाग देने पर दिक्-कोज्याएँ (1/9, 4/9, 8/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(3) + 3(2) + 6(2) + 5| / √(2²+3²+6²) = 29/7 = 29/7.",
+        "hi": "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(2) + 6(2) + 5| / √(2²+3²+6²) = 29/7 = 29/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |18 − 6| / √(1²+2²+2²) = 12/3 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |18 − 6|/3 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |18 − 6| / √(1²+2²+2²) = 12/3 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |18 − 6|/3 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 4(2) + 5(1) = 19.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 4(2) + 5(1) = 19।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 4(2) + 5(1) = 19."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 4(2) + 5(1) = 19।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(6)(6) = 30 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(6)(6) = 30 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3).",
+        "hi": "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3)."
+        ],
+        "hi": [
+          "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(2) + 3(2) + 6(2) + 3| / √(2²+3²+6²) = 25/7 = 25/7.",
+        "hi": "दूरी सूत्र से d = 25/7 = 25/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(2) + 6(2) + 3| / √(2²+3²+6²) = 25/7 = 25/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 25/7 = 25/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |40 − 4| / √(1²+4²+8²) = 36/9 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |40 − 4|/9 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |40 − 4| / √(1²+4²+8²) = 36/9 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |40 − 4|/9 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 4(2) + 4(1) = 16.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 4(2) + 4(1) = 16।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 4(2) + 4(1) = 16."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 4(2) + 4(1) = 16।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(6)(6) = 18 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(6)(6) = 18 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(2² + 6² + 9²) = 11; dividing each DR by 11 gives (2/11, 6/11, 9/11).",
+        "hi": "परिमाण √(2² + 6² + 9²) = 11 से भाग देने पर दिक्-कोज्याएँ (2/11, 6/11, 9/11) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 6² + 9²) = 11; dividing each DR by 11 gives (2/11, 6/11, 9/11)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 6² + 9²) = 11 से भाग देने पर दिक्-कोज्याएँ (2/11, 6/11, 9/11) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) + 3(2) + 6(2) + 6| / √(2²+3²+6²) = 26/7 = 26/7.",
+        "hi": "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(2) + 6(2) + 6| / √(2²+3²+6²) = 26/7 = 26/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 26/7 = 26/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |30 − 2| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |30 − 2|/7 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |30 − 2| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |30 − 2|/7 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 4(2) + 3(1) = 13.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 4(2) + 3(1) = 13।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 4(2) + 3(1) = 13."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 4(2) + 3(1) = 13।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(3) + 3(2) + 6(2) + 4| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(2) + 6(2) + 4| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |17 − 5| / √(1²+2²+2²) = 12/3 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |17 − 5|/3 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |17 − 5| / √(1²+2²+2²) = 12/3 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |17 − 5|/3 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 4(2) + 5(1) = 19.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 4(2) + 5(1) = 19।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 4(2) + 5(1) = 19."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 4(2) + 5(1) = 19।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18).",
+        "hi": "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18)."
+        ],
+        "hi": [
+          "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(2) + 3(3) + 6(1) + 2| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(3) + 6(1) + 2| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |12 − 3| / √(1²+4²+8²) = 9/9 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |12 − 3|/9 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |12 − 3| / √(1²+4²+8²) = 9/9 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |12 − 3|/9 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q151": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using (x'−x₀)/1 = (y'−y₀)/1 = (z'−z₀)/1 = −2(x₀+y₀+z₀−9)/3 = 2 gives (3, 4, 5).",
+        "hi": "प्रतिबिंब सूत्र से −2(6−9)/3 = 2 ⇒ प्रतिबिंब = (3, 4, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Apply 3D plane reflection formula.",
+          "Step parameter = 2 ⇒ (3, 4, 5)."
+        ],
+        "hi": [
+          "3D समतल प्रतिबिंब सूत्र लागू करें।",
+          "प्रतिबिंब = (3, 4, 5)।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "If intercepts are α, β, γ, the centroid is (α/3, β/3, γ/3) = (1, 2, 3) ⇒ α = 3, β = 6, γ = 9 ⇒ x/3 + y/6 + z/9 = 1.",
+        "hi": "अंतःखंड α = 3, β = 6, γ = 9 से समतल का समीकरण x/3 + y/6 + z/9 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Write centroid of (α,0,0), (0,β,0), (0,0,γ).",
+          "α = 3a, β = 3b, γ = 3c ⇒ x/3 + y/6 + z/9 = 1."
+        ],
+        "hi": [
+          "केंद्रक से अंतःखंड निकालें।",
+          "समीकरण: x/3 + y/6 + z/9 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 5(3) + 4(1) = 23.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 5(3) + 4(1) = 23।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 5(3) + 4(1) = 23."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 5(3) + 4(1) = 23।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(3)(6) = 6 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 6 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(3)(6) = 6 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 6 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(2² + 8² + 16²) = 18; dividing each DR by 18 gives (2/18, 8/18, 16/18).",
+        "hi": "परिमाण √(2² + 8² + 16²) = 18 से भाग देने पर दिक्-कोज्याएँ (2/18, 8/18, 16/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 8² + 16²) = 18; dividing each DR by 18 gives (2/18, 8/18, 16/18)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 8² + 16²) = 18 से भाग देने पर दिक्-कोज्याएँ (2/18, 8/18, 16/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) + 3(3) + 6(1) + 5| / √(2²+3²+6²) = 22/7 = 22/7.",
+        "hi": "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(3) + 6(1) + 5| / √(2²+3²+6²) = 22/7 = 22/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |13 − 6| / √(2²+3²+6²) = 7/7 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |13 − 6|/7 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |13 − 6| / √(2²+3²+6²) = 7/7 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |13 − 6|/7 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 5(3) + 3(1) = 20.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 5(3) + 3(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 5(3) + 3(1) = 20."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 5(3) + 3(1) = 20।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(3)(6) = 15 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(3)(6) = 15 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6).",
+        "hi": "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 4² + 4²) = 6; dividing each DR by 6 gives (2/6, 4/6, 4/6)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 4² + 4²) = 6 से भाग देने पर दिक्-कोज्याएँ (2/6, 4/6, 4/6) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(3) + 3(3) + 6(1) + 3| / √(2²+3²+6²) = 24/7 = 24/7.",
+        "hi": "दूरी सूत्र से d = 24/7 = 24/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(3) + 6(1) + 3| / √(2²+3²+6²) = 24/7 = 24/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 24/7 = 24/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |7 − 4| / √(1²+2²+2²) = 3/3 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |7 − 4|/3 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |7 − 4| / √(1²+2²+2²) = 3/3 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |7 − 4|/3 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 5(3) + 5(1) = 26.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 5(3) + 5(1) = 26।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 5(3) + 5(1) = 26."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 5(3) + 5(1) = 26।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(3)(6) = 9 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 9 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(3)(6) = 9 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 9 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22).",
+        "hi": "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(2) + 3(3) + 6(1) + 6| / √(2²+3²+6²) = 25/7 = 25/7.",
+        "hi": "दूरी सूत्र से d = 25/7 = 25/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(3) + 6(1) + 6| / √(2²+3²+6²) = 25/7 = 25/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 25/7 = 25/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |11 − 2| / √(1²+4²+8²) = 9/9 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |11 − 2|/9 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |11 − 2| / √(1²+4²+8²) = 9/9 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |11 − 2|/9 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 5(3) + 4(1) = 23.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 5(3) + 4(1) = 23।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 5(3) + 4(1) = 23."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 5(3) + 4(1) = 23।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(3)(6) = 18 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(3)(6) = 18 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14).",
+        "hi": "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(1) + 3(3) + 6(1) + 4| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(3) + 6(1) + 4| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |12 − 5| / √(2²+3²+6²) = 7/7 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |12 − 5|/7 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |12 − 5| / √(2²+3²+6²) = 7/7 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |12 − 5|/7 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 5(3) + 3(1) = 20.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 5(3) + 3(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 5(3) + 3(1) = 20."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 5(3) + 3(1) = 20।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(3)(6) = 12 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(3)(6) = 12 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18).",
+        "hi": "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18)."
+        ],
+        "hi": [
+          "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(3) + 3(3) + 6(1) + 2| / √(2²+3²+6²) = 23/7 = 23/7.",
+        "hi": "दूरी सूत्र से d = 23/7 = 23/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(3) + 6(1) + 2| / √(2²+3²+6²) = 23/7 = 23/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 23/7 = 23/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |6 − 3| / √(1²+2²+2²) = 3/3 = 1.",
+        "hi": "समानांतर समतलों के बीच दूरी = |6 − 3|/3 = 1।"
+      },
+      "steps": {
+        "en": [
+          "d = |6 − 3| / √(1²+2²+2²) = 3/3 = 1."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |6 − 3|/3 = 1।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 1(4) + 5(1) = 15.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 1(4) + 5(1) = 15।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 1(4) + 5(1) = 15."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 1(4) + 5(1) = 15।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(4)(6) = 8 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 8 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(4)(6) = 8 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 8 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27).",
+        "hi": "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27)."
+        ],
+        "hi": [
+          "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(2) + 3(4) + 6(2) + 5| / √(2²+3²+6²) = 33/7 = 33/7.",
+        "hi": "दूरी सूत्र से d = 33/7 = 33/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(4) + 6(2) + 5| / √(2²+3²+6²) = 33/7 = 33/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 33/7 = 33/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |24 − 6| / √(1²+4²+8²) = 18/9 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |24 − 6|/9 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |24 − 6| / √(1²+4²+8²) = 18/9 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |24 − 6|/9 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 1(4) + 4(1) = 12.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 1(4) + 4(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 1(4) + 4(1) = 12."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 1(4) + 4(1) = 12।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(4)(6) = 20 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(4)(6) = 20 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(3² + 6² + 6²) = 9; dividing each DR by 9 gives (3/9, 6/9, 6/9).",
+        "hi": "परिमाण √(3² + 6² + 6²) = 9 से भाग देने पर दिक्-कोज्याएँ (3/9, 6/9, 6/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(3² + 6² + 6²) = 9; dividing each DR by 9 gives (3/9, 6/9, 6/9)."
+        ],
+        "hi": [
+          "परिमाण √(3² + 6² + 6²) = 9 से भाग देने पर दिक्-कोज्याएँ (3/9, 6/9, 6/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(1) + 3(4) + 6(2) + 3| / √(2²+3²+6²) = 29/7 = 29/7.",
+        "hi": "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(4) + 6(2) + 3| / √(2²+3²+6²) = 29/7 = 29/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |18 − 4| / √(2²+3²+6²) = 14/7 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |18 − 4|/7 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |18 − 4| / √(2²+3²+6²) = 14/7 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |18 − 4|/7 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 1(4) + 3(1) = 9.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 1(4) + 3(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 1(4) + 3(1) = 9."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 1(4) + 3(1) = 9।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(4)(6) = 12 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 12 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33).",
+        "hi": "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(6² + 18² + 27²) = 33; dividing each DR by 33 gives (6/33, 18/33, 27/33)."
+        ],
+        "hi": [
+          "परिमाण √(6² + 18² + 27²) = 33 से भाग देने पर दिक्-कोज्याएँ (6/33, 18/33, 27/33) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(3) + 3(4) + 6(2) + 6| / √(2²+3²+6²) = 36/7 = 36/7.",
+        "hi": "दूरी सूत्र से d = 36/7 = 36/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(4) + 6(2) + 6| / √(2²+3²+6²) = 36/7 = 36/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 36/7 = 36/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |8 − 2| / √(1²+2²+2²) = 6/3 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |8 − 2|/3 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |8 − 2| / √(1²+2²+2²) = 6/3 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |8 − 2|/3 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 1(4) + 5(1) = 15.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 1(4) + 5(1) = 15।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 1(4) + 5(1) = 15."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 1(4) + 5(1) = 15।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(4) − 17 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×4 − 17 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(4)(6) = 24 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(4)(6) = 24 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 72 ⇒ t = 8, giving (8, 16, 16)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 72 ⇒ t = 8, अतः लंब पाद (8, 16, 16) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(6² + 9² + 18²) = 21; dividing each DR by 21 gives (6/21, 9/21, 18/21).",
+        "hi": "परिमाण √(6² + 9² + 18²) = 21 से भाग देने पर दिक्-कोज्याएँ (6/21, 9/21, 18/21) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(6² + 9² + 18²) = 21; dividing each DR by 21 gives (6/21, 9/21, 18/21)."
+        ],
+        "hi": [
+          "परिमाण √(6² + 9² + 18²) = 21 से भाग देने पर दिक्-कोज्याएँ (6/21, 9/21, 18/21) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(2) + 3(4) + 6(2) + 4| / √(2²+3²+6²) = 32/7 = 32/7.",
+        "hi": "दूरी सूत्र से d = 32/7 = 32/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(4) + 6(2) + 4| / √(2²+3²+6²) = 32/7 = 32/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 32/7 = 32/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |23 − 5| / √(1²+4²+8²) = 18/9 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |23 − 5|/9 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |23 − 5| / √(1²+4²+8²) = 18/9 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |23 − 5|/9 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 1(4) + 4(1) = 12.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 1(4) + 4(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 1(4) + 4(1) = 12."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 1(4) + 4(1) = 12।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(4) − 33 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×4 − 33 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(4)(6) = 16 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 16 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(4)(6) = 16 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 16 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(12² + 12² + 21²) = 27; dividing each DR by 27 gives (12/27, 12/27, 21/27).",
+        "hi": "परिमाण √(12² + 12² + 21²) = 27 से भाग देने पर दिक्-कोज्याएँ (12/27, 12/27, 21/27) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(12² + 12² + 21²) = 27; dividing each DR by 27 gives (12/27, 12/27, 21/27)."
+        ],
+        "hi": [
+          "परिमाण √(12² + 12² + 21²) = 27 से भाग देने पर दिक्-कोज्याएँ (12/27, 12/27, 21/27) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |2(1) + 3(4) + 6(2) + 2| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(4) + 6(2) + 2| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 28/7 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |17 − 3| / √(2²+3²+6²) = 14/7 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |17 − 3|/7 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |17 − 3| / √(2²+3²+6²) = 14/7 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |17 − 3|/7 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81.",
+        "hi": "cos θ = 76 / (9×9) = 76/81।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 76 / (9×9) = 76/81."
+        ],
+        "hi": [
+          "cos θ = 76 / (9×9) = 76/81।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since 1/a + 2/b + 3/c = 1, AM ≥ GM gives 1/3 ≥ (6/(abc))^(1/3) ⇒ abc ≥ 27(6). Volume V = abc/6 ≥ (9/2)(6) = 27.",
+        "hi": "AM ≥ GM से abc ≥ 27·(6), अतः न्यूनतम आयतन = abc/6 = (9/2)(6) = 27।"
+      },
+      "steps": {
+        "en": [
+          "Apply AM ≥ GM to p/a + q/b + r/c = 1.",
+          "V_min = (9/2)pqr = 27."
+        ],
+        "hi": [
+          "p/a + q/b + r/c = 1 पर AM ≥ GM लागू करें।",
+          "न्यूनतम आयतन = 27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Placing vertices at (0,0,0), (1,1,0), (1,0,1), (0,1,1), two face normals are n₁ = (1,−1,−1) and n₂ = (−1,1,−1) (inward). The dihedral angle θ satisfies cos θ = |n₁·n₂|/(|n₁||n₂|) = 1/3.",
+        "hi": "शीर्षों को (0,0,0), (1,1,0), (1,0,1), (0,1,1) पर रखने पर दो फलकों के अभिलंबों के बीच कोण की कोज्या 1/3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Embed regular tetrahedron in a unit cube.",
+          "Compute dot product of face normals ⇒ cos θ = 1/3."
+        ],
+        "hi": [
+          "इकाई घन में समचतुष्फलक रखकर अभिलंब निकालें।",
+          "cos θ = 1/3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 1(4) + 3(1) = 9.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 1(4) + 3(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 1(4) + 3(1) = 9."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 1(4) + 3(1) = 9।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(4) − 18 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×4 − 18 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27).",
+        "hi": "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(3² + 12² + 24²) = 27; dividing each DR by 27 gives (3/27, 12/27, 24/27)."
+        ],
+        "hi": [
+          "परिमाण √(3² + 12² + 24²) = 27 से भाग देने पर दिक्-कोज्याएँ (3/27, 12/27, 24/27) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |2(3) + 3(4) + 6(2) + 5| / √(2²+3²+6²) = 35/7 = 5.",
+        "hi": "दूरी सूत्र से d = 35/7 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(4) + 6(2) + 5| / √(2²+3²+6²) = 35/7 = 5."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 35/7 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |12 − 6| / √(1²+2²+2²) = 6/3 = 2.",
+        "hi": "समानांतर समतलों के बीच दूरी = |12 − 6|/3 = 2।"
+      },
+      "steps": {
+        "en": [
+          "d = |12 − 6| / √(1²+2²+2²) = 6/3 = 2."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |12 − 6|/3 = 2।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 2(2) + 5(1) = 15.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(2) + 5(1) = 15।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 2(2) + 5(1) = 15."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(2) + 5(1) = 15।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3).",
+        "hi": "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3)."
+        ],
+        "hi": [
+          "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(2) + 3(2) + 6(1) + 3| / √(2²+3²+6²) = 19/7 = 19/7.",
+        "hi": "दूरी सूत्र से d = 19/7 = 19/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(2) + 6(1) + 3| / √(2²+3²+6²) = 19/7 = 19/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 19/7 = 19/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |31 − 4| / √(1²+4²+8²) = 27/9 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |31 − 4|/9 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |31 − 4| / √(1²+4²+8²) = 27/9 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |31 − 4|/9 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 2(2) + 4(1) = 12.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(2) + 4(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 2(2) + 4(1) = 12."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(2) + 4(1) = 12।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(5)(6) = 15 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(5)(6) = 15 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 15 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(2² + 6² + 9²) = 11; dividing each DR by 11 gives (2/11, 6/11, 9/11).",
+        "hi": "परिमाण √(2² + 6² + 9²) = 11 से भाग देने पर दिक्-कोज्याएँ (2/11, 6/11, 9/11) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 6² + 9²) = 11; dividing each DR by 11 gives (2/11, 6/11, 9/11)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 6² + 9²) = 11 से भाग देने पर दिक्-कोज्याएँ (2/11, 6/11, 9/11) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q247": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(1) + 3(2) + 6(1) + 6| / √(2²+3²+6²) = 20/7 = 20/7.",
+        "hi": "दूरी सूत्र से d = 20/7 = 20/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(2) + 6(1) + 6| / √(2²+3²+6²) = 20/7 = 20/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 20/7 = 20/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |23 − 2| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |23 − 2|/7 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |23 − 2| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |23 − 2|/7 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 2(2) + 3(1) = 9.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(2) + 3(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 2(2) + 3(1) = 9."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(2) + 3(1) = 9।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(5)(6) = 30 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(5)(6) = 30 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 30 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(2² + 3² + 6²) = 7; dividing each DR by 7 gives (2/7, 3/7, 6/7).",
+        "hi": "परिमाण √(2² + 3² + 6²) = 7 से भाग देने पर दिक्-कोज्याएँ (2/7, 3/7, 6/7) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(2² + 3² + 6²) = 7; dividing each DR by 7 gives (2/7, 3/7, 6/7)."
+        ],
+        "hi": [
+          "परिमाण √(2² + 3² + 6²) = 7 से भाग देने पर दिक्-कोज्याएँ (2/7, 3/7, 6/7) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(3) + 3(2) + 6(1) + 4| / √(2²+3²+6²) = 22/7 = 22/7.",
+        "hi": "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(2) + 6(1) + 4| / √(2²+3²+6²) = 22/7 = 22/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 22/7 = 22/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |14 − 5| / √(1²+2²+2²) = 9/3 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |14 − 5|/3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |14 − 5| / √(1²+2²+2²) = 9/3 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |14 − 5|/3 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 2(2) + 5(1) = 15.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(2) + 5(1) = 15।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 2(2) + 5(1) = 15."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 2(2) + 5(1) = 15।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(2) − 11 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×2 − 11 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(5)(6) = 20 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(5)(6) = 20 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 20 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 54 ⇒ t = 6, giving (6, 12, 12)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 54 ⇒ t = 6, अतः लंब पाद (6, 12, 12) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnitude = √(4² + 4² + 7²) = 9; dividing each DR by 9 gives (4/9, 4/9, 7/9).",
+        "hi": "परिमाण √(4² + 4² + 7²) = 9 से भाग देने पर दिक्-कोज्याएँ (4/9, 4/9, 7/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 4² + 7²) = 9; dividing each DR by 9 gives (4/9, 4/9, 7/9)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 4² + 7²) = 9 से भाग देने पर दिक्-कोज्याएँ (4/9, 4/9, 7/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(2) + 3(2) + 6(1) + 2| / √(2²+3²+6²) = 18/7 = 18/7.",
+        "hi": "दूरी सूत्र से d = 18/7 = 18/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(2) + 6(1) + 2| / √(2²+3²+6²) = 18/7 = 18/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 18/7 = 18/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |30 − 3| / √(1²+4²+8²) = 27/9 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |30 − 3|/9 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |30 − 3| / √(1²+4²+8²) = 27/9 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |30 − 3|/9 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 2(2) + 4(1) = 12.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(2) + 4(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 2(2) + 4(1) = 12."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 2(2) + 4(1) = 12।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(2) − 27 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×2 − 27 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(5)(6) = 10 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 10 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(2)(5)(6) = 10 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 10 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 18 ⇒ t = 2, giving (2, 4, 4)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 18 ⇒ t = 2, अतः लंब पाद (2, 4, 4) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnitude = √(1² + 4² + 8²) = 9; dividing each DR by 9 gives (1/9, 4/9, 8/9).",
+        "hi": "परिमाण √(1² + 4² + 8²) = 9 से भाग देने पर दिक्-कोज्याएँ (1/9, 4/9, 8/9) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(1² + 4² + 8²) = 9; dividing each DR by 9 gives (1/9, 4/9, 8/9)."
+        ],
+        "hi": [
+          "परिमाण √(1² + 4² + 8²) = 9 से भाग देने पर दिक्-कोज्याएँ (1/9, 4/9, 8/9) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) + 3(2) + 6(1) + 5| / √(2²+3²+6²) = 19/7 = 19/7.",
+        "hi": "दूरी सूत्र से d = 19/7 = 19/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(2) + 6(1) + 5| / √(2²+3²+6²) = 19/7 = 19/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 19/7 = 19/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = |27 − 6| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "समानांतर समतलों के बीच दूरी = |27 − 6|/7 = 3।"
+      },
+      "steps": {
+        "en": [
+          "d = |27 − 6| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |27 − 6|/7 = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27.",
+        "hi": "cos θ = 26 / (9×3) = 26/27।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 26 / (9×3) = 26/27."
+        ],
+        "hi": [
+          "cos θ = 26 / (9×3) = 26/27।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 2(2) + 3(1) = 9.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(2) + 3(1) = 9।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 2(2) + 3(1) = 9."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 2(2) + 3(1) = 9।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(2) − 12 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×2 − 12 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(5)(5)(6) = 25 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 25 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 36 ⇒ t = 4, giving (4, 8, 8)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 36 ⇒ t = 4, अतः लंब पाद (4, 8, 8) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3).",
+        "hi": "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(1² + 2² + 2²) = 3; dividing each DR by 3 gives (1/3, 2/3, 2/3)."
+        ],
+        "hi": [
+          "परिमाण √(1² + 2² + 2²) = 3 से भाग देने पर दिक्-कोज्याएँ (1/3, 2/3, 2/3) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(3) + 3(2) + 6(1) + 3| / √(2²+3²+6²) = 21/7 = 3.",
+        "hi": "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(2) + 6(1) + 3| / √(2²+3²+6²) = 21/7 = 3."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 21/7 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = |16 − 4| / √(1²+2²+2²) = 12/3 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |16 − 4|/3 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |16 − 4| / √(1²+2²+2²) = 12/3 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |16 − 4|/3 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "D = n · r₀ = 2(3) + 3(3) + 5(1) = 20.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(3) + 5(1) = 20।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(3) + 3(3) + 5(1) = 20."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(3) + 3(3) + 5(1) = 20।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5.",
+        "hi": "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(1) + (3)(3) − 14 = 0 ⇒ p = 5."
+        ],
+        "hi": [
+          "लंबवत शर्त p(1) + 3×3 − 14 = 0 से p = 5।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q282": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(6)(6) = 18 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(3)(6)(6) = 18 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 18 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 63 ⇒ t = 7, giving (7, 14, 14)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 63 ⇒ t = 7, अतः लंब पाद (7, 14, 14) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22).",
+        "hi": "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 12² + 18²) = 22; dividing each DR by 22 gives (4/22, 12/22, 18/22)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 12² + 18²) = 22 से भाग देने पर दिक्-कोज्याएँ (4/22, 12/22, 18/22) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(2) + 3(3) + 6(2) + 6| / √(2²+3²+6²) = 31/7 = 31/7.",
+        "hi": "दूरी सूत्र से d = 31/7 = 31/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(2) + 3(3) + 6(2) + 6| / √(2²+3²+6²) = 31/7 = 31/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 31/7 = 31/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |38 − 2| / √(1²+4²+8²) = 36/9 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |38 − 2|/9 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |38 − 2| / √(1²+4²+8²) = 36/9 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |38 − 2|/9 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63.",
+        "hi": "cos θ = 62 / (9×7) = 62/63।"
+      },
+      "steps": {
+        "en": [
+          "cos θ = |b₁·b₂| / (|b₁||b₂|) = 62 / (9×7) = 62/63."
+        ],
+        "hi": [
+          "cos θ = 62 / (9×7) = 62/63।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "D = n · r₀ = 2(2) + 3(3) + 4(1) = 17.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(3) + 4(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(2) + 3(3) + 4(1) = 17."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(2) + 3(3) + 4(1) = 17।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7.",
+        "hi": "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(3) + (3)(3) − 30 = 0 ⇒ p = 7."
+        ],
+        "hi": [
+          "लंबवत शर्त p(3) + 3×3 − 30 = 0 से p = 7।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(6)(6)(6) = 36 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 36 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 27 ⇒ t = 3, giving (3, 6, 6)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 27 ⇒ t = 3, अतः लंब पाद (3, 6, 6) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14).",
+        "hi": "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(4² + 6² + 12²) = 14; dividing each DR by 14 gives (4/14, 6/14, 12/14)."
+        ],
+        "hi": [
+          "परिमाण √(4² + 6² + 12²) = 14 से भाग देने पर दिक्-कोज्याएँ (4/14, 6/14, 12/14) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |2(1) + 3(3) + 6(2) + 4| / √(2²+3²+6²) = 27/7 = 27/7.",
+        "hi": "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(1) + 3(3) + 6(2) + 4| / √(2²+3²+6²) = 27/7 = 27/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 27/7 = 27/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |33 − 5| / √(2²+3²+6²) = 28/7 = 4.",
+        "hi": "समानांतर समतलों के बीच दूरी = |33 − 5|/7 = 4।"
+      },
+      "steps": {
+        "en": [
+          "d = |33 − 5| / √(2²+3²+6²) = 28/7 = 4."
+        ],
+        "hi": [
+          "समानांतर समतलों के बीच दूरी = |33 − 5|/7 = 4।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "D = n · r₀ = 2(1) + 3(3) + 3(1) = 14.",
+        "hi": "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(3) + 3(1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "D = n · r₀ = 2(1) + 3(3) + 3(1) = 14."
+        ],
+        "hi": [
+          "समतल समीकरण में बिंदु रखने पर D = 2(1) + 3(3) + 3(1) = 14।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3.",
+        "hi": "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+      },
+      "steps": {
+        "en": [
+          "Dot product zero: p(2) + (3)(3) − 15 = 0 ⇒ p = 3."
+        ],
+        "hi": [
+          "लंबवत शर्त p(2) + 3×3 − 15 = 0 से p = 3।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(6)(6) = 24 cubic units.",
+        "hi": "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedron volume V = (1/6) a b c = (1/6)(4)(6)(6) = 24 cubic units."
+        ],
+        "hi": [
+          "चतुष्फलक का आयतन V = abc/6 = 24 घन इकाई।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10).",
+        "hi": "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+      },
+      "steps": {
+        "en": [
+          "Foot lies along normal (1, 2, 2): (t, 2t, 2t) on plane ⇒ t + 4t + 4t = 45 ⇒ t = 5, giving (5, 10, 10)."
+        ],
+        "hi": [
+          "अभिलंब दिशा (1, 2, 2) से 9t = 45 ⇒ t = 5, अतः लंब पाद (5, 10, 10) है।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18).",
+        "hi": "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Magnitude = √(8² + 8² + 14²) = 18; dividing each DR by 18 gives (8/18, 8/18, 14/18)."
+        ],
+        "hi": [
+          "परिमाण √(8² + 8² + 14²) = 18 से भाग देने पर दिक्-कोज्याएँ (8/18, 8/18, 14/18) मिलती हैं।"
+        ]
+      }
+    },
+    "maths-three-dimensional-geometry_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = |2(3) + 3(3) + 6(2) + 2| / √(2²+3²+6²) = 29/7 = 29/7.",
+        "hi": "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "d = |2(3) + 3(3) + 6(2) + 2| / √(2²+3²+6²) = 29/7 = 29/7."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = 29/7 = 29/7 प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};

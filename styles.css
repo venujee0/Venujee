@@ -717,3 +717,36 @@ body.vj-pencil-active .page p:hover,body.vj-pencil-active .page li:hover,body.vj
 .ex,.practice-question{background:#f8fafc !important;border:1.5px solid #cbd5e1 !important;border-radius:12px !important;padding:12px 14px !important;margin:10px 0 !important;color:#0f172a !important}
 .ex .exq,.ex .exa,.practice-question p,.practice-question h4,.practice-question details{color:#0f172a !important}
 .practice-question summary{cursor:pointer;font-weight:700;color:#1d4ed8}
+
+
+/* Venu JEE Visual Clarity & HiDPI Polish */
+html, body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+.i2d { margin: 10px 0 14px; }
+.i2d canvas { display: block; width: 100%; height: auto; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06); }
+.i2d [data-frame-bar] button:hover { filter: brightness(0.95); }
+.i2d [data-frame-bar] button:active { transform: translateY(1px); }
+.sec h3, .sec h4 { letter-spacing: -0.01em; color: #0f172a; }
+.fx { font-weight: 500; color: #0f172a; }
+
+/* Enhanced LaTeX & Mobile Math Responsiveness (TASK-002) */
+.vj-vec,.vj-bar,.vj-hat,.vj-dot,.vj-ddot,.vj-tilde{position:relative;display:inline-block;line-height:1.15}
+.vj-vec::before{content:"→";position:absolute;top:-0.62em;left:0;right:0;text-align:center;font-size:0.72em;line-height:1;pointer-events:none}
+.vj-bar{border-top:1.4px solid currentColor;padding-top:0.06em}
+.vj-hat::before{content:"^";position:absolute;top:-0.52em;left:0;right:0;text-align:center;font-size:0.78em;line-height:1;pointer-events:none}
+.vj-dot::before{content:"˙";position:absolute;top:-0.52em;left:0;right:0;text-align:center;font-size:0.85em;line-height:1;pointer-events:none}
+.vj-ddot::before{content:"¨";position:absolute;top:-0.52em;left:0;right:0;text-align:center;font-size:0.85em;line-height:1;pointer-events:none}
+.vj-tilde::before{content:"~";position:absolute;top:-0.55em;left:0;right:0;text-align:center;font-size:0.75em;line-height:1;pointer-events:none}
+.vj-binom{display:inline-flex;align-items:center;vertical-align:middle}
+.vj-binom-fr>span:first-child{border-bottom:0!important}
+.vj-cal{font-family:"Georgia","Times New Roman",serif;font-style:italic}
+.vj-fn{font-style:normal;font-variant-numeric:lining-nums}
+.vj-txt{font-style:normal}
+.vj-root-idx{font-size:0.68em;margin-right:1px;vertical-align:super}
+.vj-math-display{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;text-align:center;margin:8px 0}
+.vj-math-inline{display:inline}
+.katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding:4px 0}
+.sec,.exq,.exa,.frow,.fx,.eq{max-width:100%;box-sizing:border-box}
+@media (max-width:600px){
+  .eq,.fx{font-size:0.92rem;padding:8px 10px}
+  .mtx-wrap{max-width:100%;overflow-x:auto;display:inline-block;vertical-align:middle}
+}

@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-electromagnetic-induction"]={"questions": [{"id": "physics-electromagnetic-induction_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.45 m (alt 1)", "hi": "26.45 m (alt 1)"}, {"en": "13.22 m", "hi": "13.22 m"}, {"en": "26.45 m", "hi": "26.45 m"}, {"en": "52.9 m", "hi": "52.9 m"}]}, {"id": "physics-electromagnetic-induction_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "216.26 N", "hi": "216.26 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "204.26 N", "hi": "204.26 N"}]}, {"id": "physics-electromagnetic-induction_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 697 K and 269 K. Its maximum efficiency is:", "hi": "[JEE Main] 697 K व 269 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.41%", "hi": "61.41%"}, {"en": "73.91%", "hi": "73.91%"}, {"en": "46.06%", "hi": "46.06%"}, {"en": "38.59%", "hi": "38.59%"}]}, {"id": "physics-electromagnetic-induction_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.43", "hi": "29.43"}, {"en": "14.43", "hi": "14.43"}, {"en": "28.86", "hi": "28.86"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "physics-electromagnetic-induction_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (605 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 605 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "605 Hz", "hi": "605 Hz"}, {"en": "771.48 Hz", "hi": "771.48 Hz"}, {"en": "505.41 Hz", "hi": "505.41 Hz"}, {"en": "753.48 Hz", "hi": "753.48 Hz"}]}, {"id": "physics-electromagnetic-induction_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^3 B^5 / C^3 with % errors 2.4%, 2.9%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 2.9%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.8%", "hi": "23.8%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "25.2%", "hi": "25.2%"}]}, {"id": "physics-electromagnetic-induction_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "211.6 m", "hi": "211.6 m"}, {"en": "197.43 m", "hi": "197.43 m"}, {"en": "394.86 m", "hi": "394.86 m"}, {"en": "98.72 m", "hi": "98.72 m"}]}, {"id": "physics-electromagnetic-induction_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195.18 N", "hi": "195.18 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "183.18 N", "hi": "183.18 N"}]}, {"id": "physics-electromagnetic-induction_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2722.5 kg·m²", "hi": "2722.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}, {"en": "1089.0 kg·m²", "hi": "1089.0 kg·m²"}, {"en": "3267.0 kg·m²", "hi": "3267.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1053 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 1053 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.79%", "hi": "47.79%"}, {"en": "36.28%", "hi": "36.28%"}, {"en": "76.22%", "hi": "76.22%"}, {"en": "63.72%", "hi": "63.72%"}]}, {"id": "physics-electromagnetic-induction_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.46", "hi": "15.46"}, {"en": "61.86", "hi": "61.86"}, {"en": "45.93", "hi": "45.93"}, {"en": "30.93", "hi": "30.93"}]}, {"id": "physics-electromagnetic-induction_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (384 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 384 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "526.02 Hz", "hi": "526.02 Hz"}, {"en": "308.65 Hz", "hi": "308.65 Hz"}, {"en": "384 Hz", "hi": "384 Hz"}, {"en": "508.02 Hz", "hi": "508.02 Hz"}]}, {"id": "physics-electromagnetic-induction_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^1 / C^1 with % errors 0.8%, 2.7%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.8%, 2.7%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.9%", "hi": "9.9%"}, {"en": "3.1%", "hi": "3.1%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "6.1%", "hi": "6.1%"}]}, {"id": "physics-electromagnetic-induction_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.1 m", "hi": "12.1 m"}, {"en": "9.08 m", "hi": "9.08 m"}, {"en": "18.16 m", "hi": "18.16 m"}, {"en": "4.54 m", "hi": "4.54 m"}]}, {"id": "physics-electromagnetic-induction_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 14 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "204.89 N", "hi": "204.89 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "192.89 N", "hi": "192.89 N"}]}, {"id": "physics-electromagnetic-induction_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "310.5 kg·m²", "hi": "310.5 kg·m²"}, {"en": "103.5 kg·m²", "hi": "103.5 kg·m²"}, {"en": "51.75 kg·m²", "hi": "51.75 kg·m²"}, {"en": "258.75 kg·m²", "hi": "258.75 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 668 K and 313 K. Its maximum efficiency is:", "hi": "[JEE Main] 668 K व 313 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.86%", "hi": "39.86%"}, {"en": "53.14%", "hi": "53.14%"}, {"en": "65.64%", "hi": "65.64%"}, {"en": "46.86%", "hi": "46.86%"}]}, {"id": "physics-electromagnetic-induction_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.03", "hi": "27.03"}, {"en": "12.03", "hi": "12.03"}, {"en": "6.01", "hi": "6.01"}, {"en": "24.06", "hi": "24.06"}]}, {"id": "physics-electromagnetic-induction_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (859 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 859 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "859 Hz", "hi": "859 Hz"}, {"en": "721.14 Hz", "hi": "721.14 Hz"}, {"en": "1080.04 Hz", "hi": "1080.04 Hz"}, {"en": "1062.04 Hz", "hi": "1062.04 Hz"}]}, {"id": "physics-electromagnetic-induction_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^2 / C^1 with % errors 3.2%, 2.0%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 2.0%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.2%", "hi": "23.2%"}, {"en": "24.6%", "hi": "24.6%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "15.2%", "hi": "15.2%"}]}, {"id": "physics-electromagnetic-induction_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "68.46 m", "hi": "68.46 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "34.23 m", "hi": "34.23 m"}, {"en": "17.11 m", "hi": "17.11 m"}]}, {"id": "physics-electromagnetic-induction_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "249.74 N", "hi": "249.74 N"}, {"en": "237.74 N", "hi": "237.74 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-electromagnetic-induction_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "437.5 kg·m²", "hi": "437.5 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1091 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 1091 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.69%", "hi": "80.69%"}, {"en": "51.14%", "hi": "51.14%"}, {"en": "31.81%", "hi": "31.81%"}, {"en": "68.19%", "hi": "68.19%"}]}, {"id": "physics-electromagnetic-induction_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.4", "hi": "34.4"}, {"en": "17.2", "hi": "17.2"}, {"en": "49.4", "hi": "49.4"}, {"en": "68.8", "hi": "68.8"}]}, {"id": "physics-electromagnetic-induction_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (566 Hz) approaches a stationary listener at 28 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 566 Hz ध्वनि स्रोत 28 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "634.79 Hz", "hi": "634.79 Hz"}, {"en": "522.93 Hz", "hi": "522.93 Hz"}, {"en": "566 Hz", "hi": "566 Hz"}, {"en": "616.79 Hz", "hi": "616.79 Hz"}]}, {"id": "physics-electromagnetic-induction_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.304 m/s²", "hi": "1.304 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.608 m/s²", "hi": "2.608 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^1 / C^1 with % errors 0.2%, 1.8%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.2%, 1.8%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.6%", "hi": "4.6%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "4.4%", "hi": "4.4%"}]}, {"id": "physics-electromagnetic-induction_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "421.36 m", "hi": "421.36 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "105.34 m", "hi": "105.34 m"}, {"en": "210.68 m", "hi": "210.68 m"}]}, {"id": "physics-electromagnetic-induction_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "174.38 N", "hi": "174.38 N"}, {"en": "162.38 N", "hi": "162.38 N"}]}, {"id": "physics-electromagnetic-induction_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "875.0 kg·m²", "hi": "875.0 kg·m²"}, {"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}, {"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "1050.0 kg·m²", "hi": "1050.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 794 K and 378 K. Its maximum efficiency is:", "hi": "[JEE Main] 794 K व 378 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.61%", "hi": "47.61%"}, {"en": "39.29%", "hi": "39.29%"}, {"en": "52.39%", "hi": "52.39%"}, {"en": "64.89%", "hi": "64.89%"}]}, {"id": "physics-electromagnetic-induction_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 8 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 8 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "71.43", "hi": "71.43"}, {"en": "157.86", "hi": "157.86"}, {"en": "285.72", "hi": "285.72"}, {"en": "142.86", "hi": "142.86"}]}, {"id": "physics-electromagnetic-induction_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (795 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 795 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1060.0 Hz", "hi": "1060.0 Hz"}, {"en": "636.0 Hz", "hi": "636.0 Hz"}, {"en": "795 Hz", "hi": "795 Hz"}, {"en": "1078.0 Hz", "hi": "1078.0 Hz"}]}, {"id": "physics-electromagnetic-induction_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^2 / C^3 with % errors 2.4%, 1.3%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 1.3%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.3%", "hi": "17.3%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "18.7%", "hi": "18.7%"}]}, {"id": "physics-electromagnetic-induction_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "24.2 m (alt 1)", "hi": "24.2 m (alt 1)"}, {"en": "24.2 m", "hi": "24.2 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-electromagnetic-induction_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.38 N", "hi": "147.38 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "135.38 N", "hi": "135.38 N"}]}, {"id": "physics-electromagnetic-induction_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "176.0 kg·m²", "hi": "176.0 kg·m²"}, {"en": "528.0 kg·m²", "hi": "528.0 kg·m²"}, {"en": "88.0 kg·m²", "hi": "88.0 kg·m²"}, {"en": "440.0 kg·m²", "hi": "440.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 907 K and 384 K. Its maximum efficiency is:", "hi": "[JEE Main] 907 K व 384 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.34%", "hi": "42.34%"}, {"en": "57.66%", "hi": "57.66%"}, {"en": "43.24%", "hi": "43.24%"}, {"en": "70.16%", "hi": "70.16%"}]}, {"id": "physics-electromagnetic-induction_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "144.34", "hi": "144.34"}, {"en": "87.17", "hi": "87.17"}, {"en": "36.09", "hi": "36.09"}, {"en": "72.17", "hi": "72.17"}]}, {"id": "physics-electromagnetic-induction_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (617 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 617 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "617 Hz", "hi": "617 Hz"}, {"en": "577.91 Hz", "hi": "577.91 Hz"}, {"en": "679.77 Hz", "hi": "679.77 Hz"}, {"en": "661.77 Hz", "hi": "661.77 Hz"}]}, {"id": "physics-electromagnetic-induction_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "5.882 m/s²", "hi": "5.882 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^1 / C^1 with % errors 1.8%, 0.5%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.8%, 0.5%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-electromagnetic-induction_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "121.76 m", "hi": "121.76 m"}, {"en": "30.44 m", "hi": "30.44 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "60.88 m", "hi": "60.88 m"}]}, {"id": "physics-electromagnetic-induction_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "135 N", "hi": "135 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "37.04 N", "hi": "37.04 N"}, {"en": "49.04 N", "hi": "49.04 N"}]}, {"id": "physics-electromagnetic-induction_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}, {"en": "1323.0 kg·m²", "hi": "1323.0 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "441.0 kg·m²", "hi": "441.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1170 K and 224 K. Its maximum efficiency is:", "hi": "[JEE Main] 1170 K व 224 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "19.15%", "hi": "19.15%"}, {"en": "60.64%", "hi": "60.64%"}, {"en": "80.85%", "hi": "80.85%"}, {"en": "93.35%", "hi": "93.35%"}]}, {"id": "physics-electromagnetic-induction_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.57", "hi": "17.57"}, {"en": "8.79", "hi": "8.79"}, {"en": "32.57", "hi": "32.57"}, {"en": "35.14", "hi": "35.14"}]}, {"id": "physics-electromagnetic-induction_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (594 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 594 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "794.77 Hz", "hi": "794.77 Hz"}, {"en": "776.77 Hz", "hi": "776.77 Hz"}, {"en": "480.86 Hz", "hi": "480.86 Hz"}, {"en": "594 Hz", "hi": "594 Hz"}]}, {"id": "physics-electromagnetic-induction_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.624 m/s²", "hi": "2.624 m/s²"}, {"en": "5.248 m/s²", "hi": "5.248 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^4 / C^3 with % errors 1.2%, 1.5%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.2%, 1.5%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.5%", "hi": "4.5%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-electromagnetic-induction_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "296.7 m", "hi": "296.7 m"}, {"en": "74.17 m", "hi": "74.17 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "148.35 m", "hi": "148.35 m"}]}, {"id": "physics-electromagnetic-induction_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "66.38 N", "hi": "66.38 N"}, {"en": "54.38 N", "hi": "54.38 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-electromagnetic-induction_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1728.0 kg·m²", "hi": "1728.0 kg·m²"}, {"en": "5184.0 kg·m²", "hi": "5184.0 kg·m²"}, {"en": "4320.0 kg·m²", "hi": "4320.0 kg·m²"}, {"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 705 K and 206 K. Its maximum efficiency is:", "hi": "[JEE Main] 705 K व 206 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.22%", "hi": "29.22%"}, {"en": "83.28%", "hi": "83.28%"}, {"en": "53.09%", "hi": "53.09%"}, {"en": "70.78%", "hi": "70.78%"}]}, {"id": "physics-electromagnetic-induction_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.73", "hi": "29.73"}, {"en": "14.73", "hi": "14.73"}, {"en": "7.37", "hi": "7.37"}, {"en": "29.46", "hi": "29.46"}]}, {"id": "physics-electromagnetic-induction_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (286 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 286 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "286 Hz", "hi": "286 Hz"}, {"en": "361.6 Hz", "hi": "361.6 Hz"}, {"en": "343.6 Hz", "hi": "343.6 Hz"}, {"en": "244.94 Hz", "hi": "244.94 Hz"}]}, {"id": "physics-electromagnetic-induction_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "0.806 m/s²", "hi": "0.806 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.403 m/s²", "hi": "0.403 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^3 B^3 / C^4 with % errors 2.3%, 2.8%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^3 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.3%, 2.8%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-electromagnetic-induction_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "72.2 m (alt 1)", "hi": "72.2 m (alt 1)"}, {"en": "72.2 m", "hi": "72.2 m"}]}, {"id": "physics-electromagnetic-induction_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "244.96 N", "hi": "244.96 N"}, {"en": "232.96 N", "hi": "232.96 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-electromagnetic-induction_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 658 K and 251 K. Its maximum efficiency is:", "hi": "[JEE Main] 658 K व 251 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.39%", "hi": "46.39%"}, {"en": "61.85%", "hi": "61.85%"}, {"en": "74.35%", "hi": "74.35%"}, {"en": "38.15%", "hi": "38.15%"}]}, {"id": "physics-electromagnetic-induction_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 77 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 77 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.24", "hi": "11.24"}, {"en": "22.49", "hi": "22.49"}, {"en": "37.49", "hi": "37.49"}, {"en": "44.98", "hi": "44.98"}]}, {"id": "physics-electromagnetic-induction_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (756 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 756 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "929.49 Hz", "hi": "929.49 Hz"}, {"en": "756 Hz", "hi": "756 Hz"}, {"en": "911.49 Hz", "hi": "911.49 Hz"}, {"en": "645.83 Hz", "hi": "645.83 Hz"}]}, {"id": "physics-electromagnetic-induction_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.908 m/s²", "hi": "2.908 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.454 m/s²", "hi": "1.454 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^1 / C^4 with % errors 1.7%, 1.5%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 1.5%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.6%", "hi": "21.6%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "23.0%", "hi": "23.0%"}]}, {"id": "physics-electromagnetic-induction_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.2 m", "hi": "7.2 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "28.8 m", "hi": "28.8 m"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-electromagnetic-induction_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "258.77 N", "hi": "258.77 N"}, {"en": "246.77 N", "hi": "246.77 N"}, {"en": "310 N", "hi": "310 N"}]}, {"id": "physics-electromagnetic-induction_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "73.5 kg·m²", "hi": "73.5 kg·m²"}, {"en": "36.75 kg·m²", "hi": "36.75 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "183.75 kg·m²", "hi": "183.75 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1090 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 1090 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.59%", "hi": "64.59%"}, {"en": "35.41%", "hi": "35.41%"}, {"en": "77.09%", "hi": "77.09%"}, {"en": "48.44%", "hi": "48.44%"}]}, {"id": "physics-electromagnetic-induction_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 50 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 50 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.36", "hi": "9.36"}, {"en": "37.42", "hi": "37.42"}, {"en": "33.71", "hi": "33.71"}, {"en": "18.71", "hi": "18.71"}]}, {"id": "physics-electromagnetic-induction_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (684 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 684 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "753.95 Hz", "hi": "753.95 Hz"}, {"en": "735.95 Hz", "hi": "735.95 Hz"}, {"en": "638.9 Hz", "hi": "638.9 Hz"}, {"en": "684 Hz", "hi": "684 Hz"}]}, {"id": "physics-electromagnetic-induction_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.435 m/s²", "hi": "0.435 m/s²"}, {"en": "0.87 m/s²", "hi": "0.87 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^3 / C^3 with % errors 3.5%, 1.0%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.5%, 1.0%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.5%", "hi": "28.5%"}, {"en": "27.1%", "hi": "27.1%"}, {"en": "21.1%", "hi": "21.1%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-electromagnetic-induction_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.14 m", "hi": "26.14 m"}, {"en": "6.54 m", "hi": "6.54 m"}, {"en": "13.07 m", "hi": "13.07 m"}, {"en": "36.1 m", "hi": "36.1 m"}]}, {"id": "physics-electromagnetic-induction_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "83.33 N", "hi": "83.33 N"}, {"en": "95.33 N", "hi": "95.33 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-electromagnetic-induction_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "11.25 kg·m²", "hi": "11.25 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 819 K and 297 K. Its maximum efficiency is:", "hi": "[JEE Main] 819 K व 297 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.74%", "hi": "63.74%"}, {"en": "36.26%", "hi": "36.26%"}, {"en": "47.8%", "hi": "47.8%"}, {"en": "76.24%", "hi": "76.24%"}]}, {"id": "physics-electromagnetic-induction_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "72.05", "hi": "72.05"}, {"en": "144.09", "hi": "144.09"}, {"en": "159.09", "hi": "159.09"}, {"en": "288.18", "hi": "288.18"}]}, {"id": "physics-electromagnetic-induction_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (261 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 261 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "261 Hz", "hi": "261 Hz"}, {"en": "219.11 Hz", "hi": "219.11 Hz"}, {"en": "340.69 Hz", "hi": "340.69 Hz"}, {"en": "322.69 Hz", "hi": "322.69 Hz"}]}, {"id": "physics-electromagnetic-induction_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.598 m/s²", "hi": "1.598 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "0.799 m/s²", "hi": "0.799 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^3 / C^2 with % errors 3.5%, 0.8%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^3 / C^2 में % त्रुटियाँ क्रमशः 3.5%, 0.8%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "10.2%", "hi": "10.2%"}, {"en": "15.0%", "hi": "15.0%"}]}, {"id": "physics-electromagnetic-induction_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "302.5 m", "hi": "302.5 m"}, {"en": "37.81 m", "hi": "37.81 m"}, {"en": "75.63 m", "hi": "75.63 m"}, {"en": "151.26 m", "hi": "151.26 m"}]}, {"id": "physics-electromagnetic-induction_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "132.17 N", "hi": "132.17 N"}, {"en": "144.17 N", "hi": "144.17 N"}]}, {"id": "physics-electromagnetic-induction_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "196.0 kg·m²", "hi": "196.0 kg·m²"}, {"en": "980.0 kg·m²", "hi": "980.0 kg·m²"}, {"en": "1176.0 kg·m²", "hi": "1176.0 kg·m²"}, {"en": "392.0 kg·m²", "hi": "392.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 779 K and 259 K. Its maximum efficiency is:", "hi": "[JEE Main] 779 K व 259 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.25%", "hi": "79.25%"}, {"en": "66.75%", "hi": "66.75%"}, {"en": "33.25%", "hi": "33.25%"}, {"en": "50.06%", "hi": "50.06%"}]}, {"id": "physics-electromagnetic-induction_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "38.89", "hi": "38.89"}, {"en": "19.45", "hi": "19.45"}, {"en": "53.89", "hi": "53.89"}, {"en": "77.78", "hi": "77.78"}]}, {"id": "physics-electromagnetic-induction_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (792 Hz) approaches a stationary listener at 43 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 792 Hz ध्वनि स्रोत 43 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "924.67 Hz", "hi": "924.67 Hz"}, {"en": "703.08 Hz", "hi": "703.08 Hz"}, {"en": "792 Hz", "hi": "792 Hz"}, {"en": "906.67 Hz", "hi": "906.67 Hz"}]}, {"id": "physics-electromagnetic-induction_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "11.112 m/s²", "hi": "11.112 m/s²"}, {"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^1 B^2 / C^4 with % errors 2.7%, 3.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^1 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 3.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.9%", "hi": "13.9%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "15.3%", "hi": "15.3%"}, {"en": "0.3%", "hi": "0.3%"}]}, {"id": "physics-electromagnetic-induction_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "53.93 m", "hi": "53.93 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "215.72 m", "hi": "215.72 m"}, {"en": "107.86 m", "hi": "107.86 m"}]}, {"id": "physics-electromagnetic-induction_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "215.64 N", "hi": "215.64 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "203.64 N", "hi": "203.64 N"}]}, {"id": "physics-electromagnetic-induction_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 566 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 566 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.96%", "hi": "49.96%"}, {"en": "37.46%", "hi": "37.46%"}, {"en": "62.54%", "hi": "62.54%"}, {"en": "28.09%", "hi": "28.09%"}]}, {"id": "physics-electromagnetic-induction_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 59 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 59 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.85", "hi": "50.85"}, {"en": "25.43", "hi": "25.43"}, {"en": "101.7", "hi": "101.7"}, {"en": "65.85", "hi": "65.85"}]}, {"id": "physics-electromagnetic-induction_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (510 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 510 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "510 Hz", "hi": "510 Hz"}, {"en": "655.5 Hz", "hi": "655.5 Hz"}, {"en": "425.0 Hz", "hi": "425.0 Hz"}, {"en": "637.5 Hz", "hi": "637.5 Hz"}]}, {"id": "physics-electromagnetic-induction_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^3 / C^1 with % errors 2.5%, 1.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^3 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 1.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "19.9%", "hi": "19.9%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "18.5%", "hi": "18.5%"}]}, {"id": "physics-electromagnetic-induction_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.26 m", "hi": "101.26 m"}, {"en": "50.63 m", "hi": "50.63 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "25.32 m", "hi": "25.32 m"}]}, {"id": "physics-electromagnetic-induction_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "214.17 N", "hi": "214.17 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "202.17 N", "hi": "202.17 N"}]}, {"id": "physics-electromagnetic-induction_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "224.0 kg·m²", "hi": "224.0 kg·m²"}, {"en": "1120.0 kg·m²", "hi": "1120.0 kg·m²"}, {"en": "1344.0 kg·m²", "hi": "1344.0 kg·m²"}, {"en": "448.0 kg·m²", "hi": "448.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 670 K and 224 K. Its maximum efficiency is:", "hi": "[JEE Main] 670 K व 224 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.57%", "hi": "66.57%"}, {"en": "33.43%", "hi": "33.43%"}, {"en": "49.93%", "hi": "49.93%"}, {"en": "79.07%", "hi": "79.07%"}]}, {"id": "physics-electromagnetic-induction_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.55", "hi": "10.55"}, {"en": "42.22", "hi": "42.22"}, {"en": "36.11", "hi": "36.11"}, {"en": "21.11", "hi": "21.11"}]}, {"id": "physics-electromagnetic-induction_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (691 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 691 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "851.23 Hz", "hi": "851.23 Hz"}, {"en": "691 Hz", "hi": "691 Hz"}, {"en": "869.23 Hz", "hi": "869.23 Hz"}, {"en": "581.53 Hz", "hi": "581.53 Hz"}]}, {"id": "physics-electromagnetic-induction_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^3 B^5 / C^1 with % errors 2.0%, 1.0%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 1.0%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.4%", "hi": "14.4%"}, {"en": "3.0%", "hi": "3.0%"}, {"en": "13.0%", "hi": "13.0%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-electromagnetic-induction_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "269.92 m", "hi": "269.92 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "211.6 m", "hi": "211.6 m"}, {"en": "134.96 m", "hi": "134.96 m"}]}, {"id": "physics-electromagnetic-induction_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "213.33 N", "hi": "213.33 N"}, {"en": "225.33 N", "hi": "225.33 N"}]}, {"id": "physics-electromagnetic-induction_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}, {"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}, {"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 802 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 802 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.28%", "hi": "39.28%"}, {"en": "45.54%", "hi": "45.54%"}, {"en": "60.72%", "hi": "60.72%"}, {"en": "73.22%", "hi": "73.22%"}]}, {"id": "physics-electromagnetic-induction_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.67", "hi": "6.67"}, {"en": "3.33", "hi": "3.33"}, {"en": "13.34", "hi": "13.34"}, {"en": "21.67", "hi": "21.67"}]}, {"id": "physics-electromagnetic-induction_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (326 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 326 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "406.91 Hz", "hi": "406.91 Hz"}, {"en": "326 Hz", "hi": "326 Hz"}, {"en": "280.61 Hz", "hi": "280.61 Hz"}, {"en": "388.91 Hz", "hi": "388.91 Hz"}]}, {"id": "physics-electromagnetic-induction_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.586 m/s²", "hi": "2.586 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.293 m/s²", "hi": "1.293 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^6 B^1 / C^4 with % errors 2.5%, 3.5%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.5%, 3.5%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.1%", "hi": "25.1%"}, {"en": "23.7%", "hi": "23.7%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "16.7%", "hi": "16.7%"}]}, {"id": "physics-electromagnetic-induction_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.4 m", "hi": "102.4 m"}, {"en": "204.8 m (alt 1)", "hi": "204.8 m (alt 1)"}, {"en": "204.8 m", "hi": "204.8 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-electromagnetic-induction_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235 N", "hi": "235 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "145.53 N", "hi": "145.53 N"}, {"en": "157.53 N", "hi": "157.53 N"}]}, {"id": "physics-electromagnetic-induction_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2500.0 kg·m²", "hi": "2500.0 kg·m²"}, {"en": "3000.0 kg·m²", "hi": "3000.0 kg·m²"}, {"en": "1000.0 kg·m²", "hi": "1000.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 845 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 845 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.86%", "hi": "46.86%"}, {"en": "53.14%", "hi": "53.14%"}, {"en": "65.64%", "hi": "65.64%"}, {"en": "39.86%", "hi": "39.86%"}]}, {"id": "physics-electromagnetic-induction_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.81", "hi": "37.81"}, {"en": "45.62", "hi": "45.62"}, {"en": "11.4", "hi": "11.4"}, {"en": "22.81", "hi": "22.81"}]}, {"id": "physics-electromagnetic-induction_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (473 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 473 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "593.43 Hz", "hi": "593.43 Hz"}, {"en": "393.2 Hz", "hi": "393.2 Hz"}, {"en": "473 Hz", "hi": "473 Hz"}, {"en": "611.43 Hz", "hi": "611.43 Hz"}]}, {"id": "physics-electromagnetic-induction_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^6 B^2 / C^2 with % errors 2.5%, 1.1%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^6 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 1.1%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.8%", "hi": "19.8%"}, {"en": "15.4%", "hi": "15.4%"}, {"en": "21.2%", "hi": "21.2%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-electromagnetic-induction_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.87 m", "hi": "36.87 m"}, {"en": "147.46 m", "hi": "147.46 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "73.73 m", "hi": "73.73 m"}]}, {"id": "physics-electromagnetic-induction_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "82.59 N", "hi": "82.59 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "70.59 N", "hi": "70.59 N"}]}, {"id": "physics-electromagnetic-induction_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 746 K and 231 K. Its maximum efficiency is:", "hi": "[JEE Main] 746 K व 231 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.97%", "hi": "30.97%"}, {"en": "81.53%", "hi": "81.53%"}, {"en": "69.03%", "hi": "69.03%"}, {"en": "51.77%", "hi": "51.77%"}]}, {"id": "physics-electromagnetic-induction_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.02", "hi": "40.02"}, {"en": "20.01", "hi": "20.01"}, {"en": "10.01", "hi": "10.01"}, {"en": "35.01", "hi": "35.01"}]}, {"id": "physics-electromagnetic-induction_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (503 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 503 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "650.27 Hz", "hi": "650.27 Hz"}, {"en": "410.12 Hz", "hi": "410.12 Hz"}, {"en": "668.27 Hz", "hi": "668.27 Hz"}, {"en": "503 Hz", "hi": "503 Hz"}]}, {"id": "physics-electromagnetic-induction_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q136", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^1 B^4 / C^2 with % errors 0.3%, 2.4%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 2.4%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.5%", "hi": "13.5%"}, {"en": "14.9%", "hi": "14.9%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "4.5%", "hi": "4.5%"}]}, {"id": "physics-electromagnetic-induction_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "180.0 m", "hi": "180.0 m"}, {"en": "45.0 m", "hi": "45.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-electromagnetic-induction_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "162.16 N", "hi": "162.16 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "174.16 N", "hi": "174.16 N"}]}, {"id": "physics-electromagnetic-induction_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 773 K and 246 K. Its maximum efficiency is:", "hi": "[JEE Main] 773 K व 246 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.68%", "hi": "80.68%"}, {"en": "51.14%", "hi": "51.14%"}, {"en": "31.82%", "hi": "31.82%"}, {"en": "68.18%", "hi": "68.18%"}]}, {"id": "physics-electromagnetic-induction_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.36", "hi": "35.36"}, {"en": "8.84", "hi": "8.84"}, {"en": "32.68", "hi": "32.68"}, {"en": "17.68", "hi": "17.68"}]}, {"id": "physics-electromagnetic-induction_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (561 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 561 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "501.95 Hz", "hi": "501.95 Hz"}, {"en": "635.8 Hz", "hi": "635.8 Hz"}, {"en": "561 Hz", "hi": "561 Hz"}, {"en": "653.8 Hz", "hi": "653.8 Hz"}]}, {"id": "physics-electromagnetic-induction_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.693 m/s²", "hi": "0.693 m/s²"}, {"en": "1.386 m/s²", "hi": "1.386 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q144", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^3 B^5 / C^1 with % errors 0.9%, 1.6%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 1.6%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.4%", "hi": "4.4%"}, {"en": "12.6%", "hi": "12.6%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "14.0%", "hi": "14.0%"}]}, {"id": "physics-electromagnetic-induction_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "15.77 m", "hi": "15.77 m"}, {"en": "7.88 m", "hi": "7.88 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "31.54 m", "hi": "31.54 m"}]}, {"id": "physics-electromagnetic-induction_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "49.84 N", "hi": "49.84 N"}, {"en": "37.84 N", "hi": "37.84 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-electromagnetic-induction_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "211.75 kg·m²", "hi": "211.75 kg·m²"}, {"en": "423.5 kg·m²", "hi": "423.5 kg·m²"}, {"en": "1058.75 kg·m²", "hi": "1058.75 kg·m²"}, {"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 982 K and 403 K. Its maximum efficiency is:", "hi": "[JEE Main] 982 K व 403 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.22%", "hi": "44.22%"}, {"en": "58.96%", "hi": "58.96%"}, {"en": "71.46%", "hi": "71.46%"}, {"en": "41.04%", "hi": "41.04%"}]}, {"id": "physics-electromagnetic-induction_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.1", "hi": "25.1"}, {"en": "5.05", "hi": "5.05"}, {"en": "10.1", "hi": "10.1"}, {"en": "20.2", "hi": "20.2"}]}, {"id": "physics-electromagnetic-induction_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (509 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 509 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "431.57 Hz", "hi": "431.57 Hz"}, {"en": "620.29 Hz", "hi": "620.29 Hz"}, {"en": "509 Hz", "hi": "509 Hz"}, {"en": "638.29 Hz", "hi": "638.29 Hz"}]}, {"id": "physics-electromagnetic-induction_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q152", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^1 / C^2 with % errors 2.4%, 1.4%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 1.4%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "18.8%", "hi": "18.8%"}, {"en": "14.6%", "hi": "14.6%"}, {"en": "17.4%", "hi": "17.4%"}]}, {"id": "physics-electromagnetic-induction_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "348.1 m", "hi": "348.1 m"}, {"en": "252.16 m", "hi": "252.16 m"}, {"en": "126.08 m", "hi": "126.08 m"}, {"en": "63.04 m", "hi": "63.04 m"}]}, {"id": "physics-electromagnetic-induction_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "208.64 N", "hi": "208.64 N"}, {"en": "220.64 N", "hi": "220.64 N"}]}, {"id": "physics-electromagnetic-induction_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 565 K and 242 K. Its maximum efficiency is:", "hi": "[JEE Main] 565 K व 242 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.17%", "hi": "57.17%"}, {"en": "42.88%", "hi": "42.88%"}, {"en": "69.67%", "hi": "69.67%"}, {"en": "42.83%", "hi": "42.83%"}]}, {"id": "physics-electromagnetic-induction_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.9", "hi": "3.9"}, {"en": "22.81", "hi": "22.81"}, {"en": "15.62", "hi": "15.62"}, {"en": "7.81", "hi": "7.81"}]}, {"id": "physics-electromagnetic-induction_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (529 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 529 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "660.36 Hz", "hi": "660.36 Hz"}, {"en": "449.65 Hz", "hi": "449.65 Hz"}, {"en": "529 Hz", "hi": "529 Hz"}, {"en": "642.36 Hz", "hi": "642.36 Hz"}]}, {"id": "physics-electromagnetic-induction_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.84 m/s²", "hi": "2.84 m/s²"}, {"en": "1.42 m/s²", "hi": "1.42 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q160", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^4 / C^3 with % errors 0.4%, 2.7%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 2.7%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "0.8%", "hi": "0.8%"}, {"en": "22.2%", "hi": "22.2%"}, {"en": "20.8%", "hi": "20.8%"}]}, {"id": "physics-electromagnetic-induction_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "144.4 m", "hi": "144.4 m"}, {"en": "19.34 m", "hi": "19.34 m"}, {"en": "4.83 m", "hi": "4.83 m"}, {"en": "9.67 m", "hi": "9.67 m"}]}, {"id": "physics-electromagnetic-induction_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "200 N", "hi": "200 N"}, {"en": "150.0 N", "hi": "150.0 N"}, {"en": "162.0 N", "hi": "162.0 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-electromagnetic-induction_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 825 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 825 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.18%", "hi": "42.18%"}, {"en": "43.76%", "hi": "43.76%"}, {"en": "56.24%", "hi": "56.24%"}, {"en": "68.74%", "hi": "68.74%"}]}, {"id": "physics-electromagnetic-induction_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.96", "hi": "32.96"}, {"en": "31.48", "hi": "31.48"}, {"en": "16.48", "hi": "16.48"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "physics-electromagnetic-induction_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (323 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 323 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "414.46 Hz", "hi": "414.46 Hz"}, {"en": "323 Hz", "hi": "323 Hz"}, {"en": "396.46 Hz", "hi": "396.46 Hz"}, {"en": "272.51 Hz", "hi": "272.51 Hz"}]}, {"id": "physics-electromagnetic-induction_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "1.346 m/s²", "hi": "1.346 m/s²"}, {"en": "0.673 m/s²", "hi": "0.673 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q168", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^2 / C^4 with % errors 0.3%, 0.3%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 0.3%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.4%", "hi": "8.4%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "1.9%", "hi": "1.9%"}]}, {"id": "physics-electromagnetic-induction_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "448.04 m", "hi": "448.04 m"}, {"en": "112.01 m", "hi": "112.01 m"}, {"en": "224.02 m", "hi": "224.02 m"}, {"en": "240.1 m", "hi": "240.1 m"}]}, {"id": "physics-electromagnetic-induction_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "290 N", "hi": "290 N"}, {"en": "224.41 N", "hi": "224.41 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "212.41 N", "hi": "212.41 N"}]}, {"id": "physics-electromagnetic-induction_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1650.0 kg·m²", "hi": "1650.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "1375.0 kg·m²", "hi": "1375.0 kg·m²"}, {"en": "275.0 kg·m²", "hi": "275.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 823 K and 265 K. Its maximum efficiency is:", "hi": "[JEE Main] 823 K व 265 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.85%", "hi": "50.85%"}, {"en": "80.3%", "hi": "80.3%"}, {"en": "32.2%", "hi": "32.2%"}, {"en": "67.8%", "hi": "67.8%"}]}, {"id": "physics-electromagnetic-induction_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.81", "hi": "37.81"}, {"en": "11.4", "hi": "11.4"}, {"en": "22.81", "hi": "22.81"}, {"en": "45.62", "hi": "45.62"}]}, {"id": "physics-electromagnetic-induction_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (703 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 703 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "789.03 Hz", "hi": "789.03 Hz"}, {"en": "771.03 Hz", "hi": "771.03 Hz"}, {"en": "646.0 Hz", "hi": "646.0 Hz"}, {"en": "703 Hz", "hi": "703 Hz"}]}, {"id": "physics-electromagnetic-induction_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q176", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^4 / C^3 with % errors 0.6%, 2.2%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 2.2%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.3%", "hi": "4.3%"}, {"en": "15.7%", "hi": "15.7%"}, {"en": "1.9%", "hi": "1.9%"}, {"en": "17.1%", "hi": "17.1%"}]}, {"id": "physics-electromagnetic-induction_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.08 m", "hi": "7.08 m"}, {"en": "28.34 m", "hi": "28.34 m"}, {"en": "14.17 m", "hi": "14.17 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-electromagnetic-induction_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "201.6 N", "hi": "201.6 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "213.6 N", "hi": "213.6 N"}]}, {"id": "physics-electromagnetic-induction_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 697 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 697 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.54%", "hi": "34.54%"}, {"en": "46.05%", "hi": "46.05%"}, {"en": "53.95%", "hi": "53.95%"}, {"en": "58.55%", "hi": "58.55%"}]}, {"id": "physics-electromagnetic-induction_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "66.67", "hi": "66.67"}, {"en": "133.34", "hi": "133.34"}, {"en": "81.67", "hi": "81.67"}, {"en": "33.34", "hi": "33.34"}]}, {"id": "physics-electromagnetic-induction_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (923 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 923 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1039.14 Hz", "hi": "1039.14 Hz"}, {"en": "830.21 Hz", "hi": "830.21 Hz"}, {"en": "1057.14 Hz", "hi": "1057.14 Hz"}, {"en": "923 Hz", "hi": "923 Hz"}]}, {"id": "physics-electromagnetic-induction_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q184", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^5 / C^4 with % errors 1.0%, 2.9%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 2.9%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.1%", "hi": "19.1%"}, {"en": "17.7%", "hi": "17.7%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "11.3%", "hi": "11.3%"}]}, {"id": "physics-electromagnetic-induction_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.36 m", "hi": "67.36 m"}, {"en": "33.68 m", "hi": "33.68 m"}, {"en": "16.84 m", "hi": "16.84 m"}, {"en": "36.1 m", "hi": "36.1 m"}]}, {"id": "physics-electromagnetic-induction_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "215 N", "hi": "215 N"}, {"en": "221.3 N", "hi": "221.3 N"}, {"en": "209.3 N", "hi": "209.3 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-electromagnetic-induction_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "137.5 kg·m²", "hi": "137.5 kg·m²"}, {"en": "68.75 kg·m²", "hi": "68.75 kg·m²"}, {"en": "412.5 kg·m²", "hi": "412.5 kg·m²"}, {"en": "343.75 kg·m²", "hi": "343.75 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 585 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 585 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.97%", "hi": "51.97%"}, {"en": "38.98%", "hi": "38.98%"}, {"en": "64.47%", "hi": "64.47%"}, {"en": "48.03%", "hi": "48.03%"}]}, {"id": "physics-electromagnetic-induction_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.64", "hi": "40.64"}, {"en": "25.64", "hi": "25.64"}, {"en": "12.82", "hi": "12.82"}, {"en": "51.28", "hi": "51.28"}]}, {"id": "physics-electromagnetic-induction_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (586 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 586 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "545.86 Hz", "hi": "545.86 Hz"}, {"en": "632.51 Hz", "hi": "632.51 Hz"}, {"en": "586 Hz", "hi": "586 Hz"}, {"en": "650.51 Hz", "hi": "650.51 Hz"}]}, {"id": "physics-electromagnetic-induction_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.616 m/s²", "hi": "4.616 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q192", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^6 B^4 / C^3 with % errors 2.2%, 0.8%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.2%, 0.8%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.6%", "hi": "22.6%"}, {"en": "14.8%", "hi": "14.8%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "21.2%", "hi": "21.2%"}]}, {"id": "physics-electromagnetic-induction_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "82.3 m", "hi": "82.3 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "41.15 m", "hi": "41.15 m"}, {"en": "20.57 m", "hi": "20.57 m"}]}, {"id": "physics-electromagnetic-induction_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "128.0 N", "hi": "128.0 N"}, {"en": "140.0 N", "hi": "140.0 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-electromagnetic-induction_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "368.0 kg·m²", "hi": "368.0 kg·m²"}, {"en": "736.0 kg·m²", "hi": "736.0 kg·m²"}, {"en": "1840.0 kg·m²", "hi": "1840.0 kg·m²"}, {"en": "2208.0 kg·m²", "hi": "2208.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 910 K and 407 K. Its maximum efficiency is:", "hi": "[JEE Main] 910 K व 407 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.73%", "hi": "44.73%"}, {"en": "67.77%", "hi": "67.77%"}, {"en": "41.45%", "hi": "41.45%"}, {"en": "55.27%", "hi": "55.27%"}]}, {"id": "physics-electromagnetic-induction_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.65", "hi": "17.65"}, {"en": "32.65", "hi": "32.65"}, {"en": "8.82", "hi": "8.82"}, {"en": "35.3", "hi": "35.3"}]}, {"id": "physics-electromagnetic-induction_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (513 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 513 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "513 Hz", "hi": "513 Hz"}, {"en": "599.38 Hz", "hi": "599.38 Hz"}, {"en": "448.38 Hz", "hi": "448.38 Hz"}, {"en": "617.38 Hz", "hi": "617.38 Hz"}]}, {"id": "physics-electromagnetic-induction_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q200", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^6 B^4 / C^4 with % errors 2.7%, 2.3%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^6 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 2.3%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "10.6%", "hi": "10.6%"}, {"en": "30.4%", "hi": "30.4%"}, {"en": "29.0%", "hi": "29.0%"}]}, {"id": "physics-electromagnetic-induction_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.8 m", "hi": "28.8 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "28.8 m (alt 1)", "hi": "28.8 m (alt 1)"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-electromagnetic-induction_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "49.71 N", "hi": "49.71 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "37.71 N", "hi": "37.71 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-electromagnetic-induction_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}, {"en": "918.75 kg·m²", "hi": "918.75 kg·m²"}, {"en": "183.75 kg·m²", "hi": "183.75 kg·m²"}, {"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1015 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 1015 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "88.76%", "hi": "88.76%"}, {"en": "23.74%", "hi": "23.74%"}, {"en": "57.2%", "hi": "57.2%"}, {"en": "76.26%", "hi": "76.26%"}]}, {"id": "physics-electromagnetic-induction_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "3.21", "hi": "3.21"}, {"en": "21.41", "hi": "21.41"}, {"en": "12.82", "hi": "12.82"}]}, {"id": "physics-electromagnetic-induction_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (487 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 487 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.89 Hz", "hi": "454.89 Hz"}, {"en": "487 Hz", "hi": "487 Hz"}, {"en": "523.99 Hz", "hi": "523.99 Hz"}, {"en": "541.99 Hz", "hi": "541.99 Hz"}]}, {"id": "physics-electromagnetic-induction_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}]}, {"id": "physics-electromagnetic-induction_Q208", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^1 B^5 / C^4 with % errors 0.9%, 1.0%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 1.0%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.5%", "hi": "2.5%"}, {"en": "1.7%", "hi": "1.7%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "8.3%", "hi": "8.3%"}]}, {"id": "physics-electromagnetic-induction_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "88.74 m", "hi": "88.74 m"}, {"en": "44.37 m", "hi": "44.37 m"}, {"en": "122.5 m", "hi": "122.5 m"}, {"en": "22.18 m", "hi": "22.18 m"}]}, {"id": "physics-electromagnetic-induction_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "176.21 N", "hi": "176.21 N"}, {"en": "164.21 N", "hi": "164.21 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-electromagnetic-induction_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}, {"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 823 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 823 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.34%", "hi": "70.34%"}, {"en": "43.38%", "hi": "43.38%"}, {"en": "42.16%", "hi": "42.16%"}, {"en": "57.84%", "hi": "57.84%"}]}, {"id": "physics-electromagnetic-induction_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.66", "hi": "41.66"}, {"en": "20.83", "hi": "20.83"}, {"en": "35.83", "hi": "35.83"}, {"en": "10.41", "hi": "10.41"}]}, {"id": "physics-electromagnetic-induction_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (940 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 940 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "940 Hz", "hi": "940 Hz"}, {"en": "1069.32 Hz", "hi": "1069.32 Hz"}, {"en": "850.0 Hz", "hi": "850.0 Hz"}, {"en": "1051.32 Hz", "hi": "1051.32 Hz"}]}, {"id": "physics-electromagnetic-induction_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.608 m/s²", "hi": "0.608 m/s²"}, {"en": "0.304 m/s²", "hi": "0.304 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^5 / C^1 with % errors 3.3%, 3.0%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^5 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 3.0%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.4%", "hi": "24.4%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "25.8%", "hi": "25.8%"}, {"en": "9.1%", "hi": "9.1%"}]}, {"id": "physics-electromagnetic-induction_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "126.08 m", "hi": "126.08 m"}, {"en": "63.04 m", "hi": "63.04 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "252.16 m", "hi": "252.16 m"}]}, {"id": "physics-electromagnetic-induction_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "109.38 N", "hi": "109.38 N"}, {"en": "121.38 N", "hi": "121.38 N"}]}, {"id": "physics-electromagnetic-induction_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.75 kg·m²", "hi": "90.75 kg·m²"}, {"en": "453.75 kg·m²", "hi": "453.75 kg·m²"}, {"en": "181.5 kg·m²", "hi": "181.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 580 K and 253 K. Its maximum efficiency is:", "hi": "[JEE Main] 580 K व 253 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.38%", "hi": "56.38%"}, {"en": "68.88%", "hi": "68.88%"}, {"en": "43.62%", "hi": "43.62%"}, {"en": "42.29%", "hi": "42.29%"}]}, {"id": "physics-electromagnetic-induction_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 8 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 8 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.12", "hi": "24.12"}, {"en": "9.12", "hi": "9.12"}, {"en": "18.24", "hi": "18.24"}, {"en": "4.56", "hi": "4.56"}]}, {"id": "physics-electromagnetic-induction_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (933 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 933 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "933 Hz", "hi": "933 Hz"}, {"en": "1071.69 Hz", "hi": "1071.69 Hz"}, {"en": "1089.69 Hz", "hi": "1089.69 Hz"}, {"en": "826.09 Hz", "hi": "826.09 Hz"}]}, {"id": "physics-electromagnetic-induction_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.496 m/s²", "hi": "4.496 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^4 / C^3 with % errors 2.0%, 0.5%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 0.5%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.9%", "hi": "6.9%"}, {"en": "2.8%", "hi": "2.8%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-electromagnetic-induction_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "78.4 m", "hi": "78.4 m"}, {"en": "313.6 m", "hi": "313.6 m"}, {"en": "156.8 m (alt 1)", "hi": "156.8 m (alt 1)"}, {"en": "156.8 m", "hi": "156.8 m"}]}, {"id": "physics-electromagnetic-induction_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110.3 N", "hi": "110.3 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "122.3 N", "hi": "122.3 N"}]}, {"id": "physics-electromagnetic-induction_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1029 K and 389 K. Its maximum efficiency is:", "hi": "[JEE Main] 1029 K व 389 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.65%", "hi": "46.65%"}, {"en": "74.7%", "hi": "74.7%"}, {"en": "37.8%", "hi": "37.8%"}, {"en": "62.2%", "hi": "62.2%"}]}, {"id": "physics-electromagnetic-induction_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.53", "hi": "17.53"}, {"en": "2.53", "hi": "2.53"}, {"en": "1.26", "hi": "1.26"}, {"en": "5.06", "hi": "5.06"}]}, {"id": "physics-electromagnetic-induction_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (362 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 362 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "404.87 Hz", "hi": "404.87 Hz"}, {"en": "422.87 Hz", "hi": "422.87 Hz"}, {"en": "362 Hz", "hi": "362 Hz"}, {"en": "327.34 Hz", "hi": "327.34 Hz"}]}, {"id": "physics-electromagnetic-induction_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.352 m/s²", "hi": "3.352 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "1.676 m/s²", "hi": "1.676 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^2 / C^4 with % errors 1.7%, 2.2%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 2.2%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.6%", "hi": "10.6%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "19.4%", "hi": "19.4%"}, {"en": "20.8%", "hi": "20.8%"}]}, {"id": "physics-electromagnetic-induction_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "12.06 m", "hi": "12.06 m"}, {"en": "48.24 m", "hi": "48.24 m"}, {"en": "24.12 m", "hi": "24.12 m"}]}, {"id": "physics-electromagnetic-induction_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "280 N", "hi": "280 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "256.29 N", "hi": "256.29 N"}, {"en": "244.29 N", "hi": "244.29 N"}]}, {"id": "physics-electromagnetic-induction_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 575 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 575 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.57%", "hi": "61.57%"}, {"en": "38.43%", "hi": "38.43%"}, {"en": "50.93%", "hi": "50.93%"}, {"en": "28.82%", "hi": "28.82%"}]}, {"id": "physics-electromagnetic-induction_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.26", "hi": "22.26"}, {"en": "11.13", "hi": "11.13"}, {"en": "26.13", "hi": "26.13"}, {"en": "5.57", "hi": "5.57"}]}, {"id": "physics-electromagnetic-induction_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (933 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 933 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1015.55 Hz", "hi": "1015.55 Hz"}, {"en": "997.55 Hz", "hi": "997.55 Hz"}, {"en": "876.3 Hz", "hi": "876.3 Hz"}, {"en": "933 Hz", "hi": "933 Hz"}]}, {"id": "physics-electromagnetic-induction_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.704 m/s²", "hi": "1.704 m/s²"}, {"en": "0.852 m/s²", "hi": "0.852 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^3 / C^3 with % errors 1.2%, 2.5%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.2%, 2.5%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.2%", "hi": "5.2%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "0.6%", "hi": "0.6%"}, {"en": "14.4%", "hi": "14.4%"}]}, {"id": "physics-electromagnetic-induction_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.2 m (alt 1)", "hi": "7.2 m (alt 1)"}, {"en": "7.2 m", "hi": "7.2 m"}, {"en": "3.6 m", "hi": "3.6 m"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-electromagnetic-induction_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "141.18 N", "hi": "141.18 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "153.18 N", "hi": "153.18 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-electromagnetic-induction_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "6.25 kg·m²", "hi": "6.25 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}, {"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 778 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 778 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.51%", "hi": "59.51%"}, {"en": "44.63%", "hi": "44.63%"}, {"en": "40.49%", "hi": "40.49%"}, {"en": "72.01%", "hi": "72.01%"}]}, {"id": "physics-electromagnetic-induction_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "81.64", "hi": "81.64"}, {"en": "55.82", "hi": "55.82"}, {"en": "40.82", "hi": "40.82"}, {"en": "20.41", "hi": "20.41"}]}, {"id": "physics-electromagnetic-induction_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (876 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 876 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "846.14 Hz", "hi": "846.14 Hz"}, {"en": "876 Hz", "hi": "876 Hz"}, {"en": "926.05 Hz", "hi": "926.05 Hz"}, {"en": "908.05 Hz", "hi": "908.05 Hz"}]}, {"id": "physics-electromagnetic-induction_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^4 / C^4 with % errors 1.8%, 1.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 1.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.5%", "hi": "3.5%"}, {"en": "10.4%", "hi": "10.4%"}, {"en": "0.0%", "hi": "0.0%"}, {"en": "11.8%", "hi": "11.8%"}]}, {"id": "physics-electromagnetic-induction_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "129.33 N", "hi": "129.33 N"}, {"en": "117.33 N", "hi": "117.33 N"}]}, {"id": "physics-electromagnetic-induction_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}, {"en": "281.25 kg·m²", "hi": "281.25 kg·m²"}, {"en": "337.5 kg·m²", "hi": "337.5 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 665 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 665 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.26%", "hi": "42.26%"}, {"en": "70.24%", "hi": "70.24%"}, {"en": "43.3%", "hi": "43.3%"}, {"en": "57.74%", "hi": "57.74%"}]}, {"id": "physics-electromagnetic-induction_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "77.5", "hi": "77.5"}, {"en": "125.0", "hi": "125.0"}, {"en": "31.25", "hi": "31.25"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "physics-electromagnetic-induction_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (829 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 829 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "898.81 Hz", "hi": "898.81 Hz"}, {"en": "829 Hz", "hi": "829 Hz"}, {"en": "782.94 Hz", "hi": "782.94 Hz"}, {"en": "880.81 Hz", "hi": "880.81 Hz"}]}, {"id": "physics-electromagnetic-induction_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^1 / C^4 with % errors 1.9%, 0.9%, 3.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 0.9%, 3.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.5%", "hi": "22.5%"}, {"en": "20.7%", "hi": "20.7%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "23.9%", "hi": "23.9%"}]}, {"id": "physics-electromagnetic-induction_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.4 m", "hi": "101.4 m"}, {"en": "25.35 m", "hi": "25.35 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "50.7 m", "hi": "50.7 m"}]}, {"id": "physics-electromagnetic-induction_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "240.85 N", "hi": "240.85 N"}, {"en": "228.85 N", "hi": "228.85 N"}]}, {"id": "physics-electromagnetic-induction_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "2304.0 kg·m²", "hi": "2304.0 kg·m²"}, {"en": "1920.0 kg·m²", "hi": "1920.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1050 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 1050 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.95%", "hi": "66.95%"}, {"en": "33.05%", "hi": "33.05%"}, {"en": "79.45%", "hi": "79.45%"}, {"en": "50.21%", "hi": "50.21%"}]}, {"id": "physics-electromagnetic-induction_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.86", "hi": "34.86"}, {"en": "139.44", "hi": "139.44"}, {"en": "84.72", "hi": "84.72"}, {"en": "69.72", "hi": "69.72"}]}, {"id": "physics-electromagnetic-induction_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (565 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 565 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "565 Hz", "hi": "565 Hz"}, {"en": "753.33 Hz", "hi": "753.33 Hz"}, {"en": "771.33 Hz", "hi": "771.33 Hz"}, {"en": "452.0 Hz", "hi": "452.0 Hz"}]}, {"id": "physics-electromagnetic-induction_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^1 B^1 / C^4 with % errors 0.9%, 2.8%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 2.8%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "11.5%", "hi": "11.5%"}, {"en": "10.1%", "hi": "10.1%"}]}, {"id": "physics-electromagnetic-induction_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.32 m", "hi": "23.32 m"}, {"en": "11.66 m", "hi": "11.66 m"}, {"en": "46.64 m", "hi": "46.64 m"}, {"en": "348.1 m", "hi": "348.1 m"}]}, {"id": "physics-electromagnetic-induction_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "194.4 N", "hi": "194.4 N"}, {"en": "182.4 N", "hi": "182.4 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-electromagnetic-induction_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1579.5 kg·m²", "hi": "1579.5 kg·m²"}, {"en": "1316.25 kg·m²", "hi": "1316.25 kg·m²"}, {"en": "526.5 kg·m²", "hi": "526.5 kg·m²"}, {"en": "263.25 kg·m²", "hi": "263.25 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 979 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 979 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "72.56%", "hi": "72.56%"}, {"en": "45.05%", "hi": "45.05%"}, {"en": "39.94%", "hi": "39.94%"}, {"en": "60.06%", "hi": "60.06%"}]}, {"id": "physics-electromagnetic-induction_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.6", "hi": "22.6"}, {"en": "3.8", "hi": "3.8"}, {"en": "15.2", "hi": "15.2"}, {"en": "7.6", "hi": "7.6"}]}, {"id": "physics-electromagnetic-induction_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (653 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 653 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "723.19 Hz", "hi": "723.19 Hz"}, {"en": "653 Hz", "hi": "653 Hz"}, {"en": "741.19 Hz", "hi": "741.19 Hz"}, {"en": "595.23 Hz", "hi": "595.23 Hz"}]}, {"id": "physics-electromagnetic-induction_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^6 B^4 / C^2 with % errors 1.5%, 1.0%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 1.0%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.6%", "hi": "17.6%"}, {"en": "9.6%", "hi": "9.6%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "4.8%", "hi": "4.8%"}]}, {"id": "physics-electromagnetic-induction_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "671.76 m", "hi": "671.76 m"}, {"en": "335.88 m", "hi": "335.88 m"}, {"en": "167.94 m", "hi": "167.94 m"}, {"en": "360.0 m", "hi": "360.0 m"}]}, {"id": "physics-electromagnetic-induction_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "65.33 N", "hi": "65.33 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "53.33 N", "hi": "53.33 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-electromagnetic-induction_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 806 K and 401 K. Its maximum efficiency is:", "hi": "[JEE Main] 806 K व 401 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.25%", "hi": "50.25%"}, {"en": "62.75%", "hi": "62.75%"}, {"en": "37.69%", "hi": "37.69%"}, {"en": "49.75%", "hi": "49.75%"}]}, {"id": "physics-electromagnetic-induction_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "111.23", "hi": "111.23"}, {"en": "96.23", "hi": "96.23"}, {"en": "192.46", "hi": "192.46"}, {"en": "48.12", "hi": "48.12"}]}, {"id": "physics-electromagnetic-induction_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (722 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 722 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "930.57 Hz", "hi": "930.57 Hz"}, {"en": "912.57 Hz", "hi": "912.57 Hz"}, {"en": "597.27 Hz", "hi": "597.27 Hz"}, {"en": "722 Hz", "hi": "722 Hz"}]}, {"id": "physics-electromagnetic-induction_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^4 B^2 / C^4 with % errors 2.8%, 3.0%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 3.0%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "31.4%", "hi": "31.4%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "18.0%", "hi": "18.0%"}, {"en": "30.0%", "hi": "30.0%"}]}, {"id": "physics-electromagnetic-induction_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "292.59 m", "hi": "292.59 m"}, {"en": "585.18 m", "hi": "585.18 m"}, {"en": "146.29 m", "hi": "146.29 m"}, {"en": "313.6 m", "hi": "313.6 m"}]}, {"id": "physics-electromagnetic-induction_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "210.0 N", "hi": "210.0 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "222.0 N", "hi": "222.0 N"}]}, {"id": "physics-electromagnetic-induction_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 645 K and 266 K. Its maximum efficiency is:", "hi": "[JEE Main] 645 K व 266 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.24%", "hi": "41.24%"}, {"en": "58.76%", "hi": "58.76%"}, {"en": "44.07%", "hi": "44.07%"}, {"en": "71.26%", "hi": "71.26%"}]}, {"id": "physics-electromagnetic-induction_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.68", "hi": "5.68"}, {"en": "22.72", "hi": "22.72"}, {"en": "26.36", "hi": "26.36"}, {"en": "11.36", "hi": "11.36"}]}, {"id": "physics-electromagnetic-induction_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (372 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 372 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "397.74 Hz", "hi": "397.74 Hz"}, {"en": "415.74 Hz", "hi": "415.74 Hz"}, {"en": "372 Hz", "hi": "372 Hz"}, {"en": "349.39 Hz", "hi": "349.39 Hz"}]}, {"id": "physics-electromagnetic-induction_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.853 m/s²", "hi": "0.853 m/s²"}, {"en": "1.706 m/s²", "hi": "1.706 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^5 B^5 / C^4 with % errors 3.4%, 0.9%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 0.9%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.3%", "hi": "6.3%"}, {"en": "30.9%", "hi": "30.9%"}, {"en": "29.5%", "hi": "29.5%"}, {"en": "20.5%", "hi": "20.5%"}]}, {"id": "physics-electromagnetic-induction_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.71 m", "hi": "8.71 m"}, {"en": "34.84 m", "hi": "34.84 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "17.42 m", "hi": "17.42 m"}]}, {"id": "physics-electromagnetic-induction_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "84.56 N", "hi": "84.56 N"}, {"en": "72.56 N", "hi": "72.56 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-electromagnetic-induction_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}, {"en": "1996.5 kg·m²", "hi": "1996.5 kg·m²"}, {"en": "1663.75 kg·m²", "hi": "1663.75 kg·m²"}, {"en": "332.75 kg·m²", "hi": "332.75 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 570 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 570 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.04%", "hi": "34.04%"}, {"en": "25.53%", "hi": "25.53%"}, {"en": "46.54%", "hi": "46.54%"}, {"en": "65.96%", "hi": "65.96%"}]}, {"id": "physics-electromagnetic-induction_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.19", "hi": "10.19"}, {"en": "20.38", "hi": "20.38"}, {"en": "25.19", "hi": "25.19"}, {"en": "5.09", "hi": "5.09"}]}, {"id": "physics-electromagnetic-induction_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (792 Hz) approaches a stationary listener at 14 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 792 Hz ध्वनि स्रोत 14 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "826.01 Hz", "hi": "826.01 Hz"}, {"en": "760.68 Hz", "hi": "760.68 Hz"}, {"en": "844.01 Hz", "hi": "844.01 Hz"}, {"en": "792 Hz", "hi": "792 Hz"}]}, {"id": "physics-electromagnetic-induction_Q292", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}]}, {"id": "physics-electromagnetic-induction_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^2 B^4 / C^4 with % errors 2.4%, 1.4%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 1.4%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.6%", "hi": "15.6%"}, {"en": "17.0%", "hi": "17.0%"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "5.1%", "hi": "5.1%"}]}, {"id": "physics-electromagnetic-induction_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "78.42 m", "hi": "78.42 m"}, {"en": "156.84 m", "hi": "156.84 m"}, {"en": "313.68 m", "hi": "313.68 m"}, {"en": "168.1 m", "hi": "168.1 m"}]}, {"id": "physics-electromagnetic-induction_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "99.18 N", "hi": "99.18 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "87.18 N", "hi": "87.18 N"}]}, {"id": "physics-electromagnetic-induction_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}, {"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}]}, {"id": "physics-electromagnetic-induction_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1033 K and 416 K. Its maximum efficiency is:", "hi": "[JEE Main] 1033 K व 416 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.73%", "hi": "59.73%"}, {"en": "72.23%", "hi": "72.23%"}, {"en": "44.8%", "hi": "44.8%"}, {"en": "40.27%", "hi": "40.27%"}]}, {"id": "physics-electromagnetic-induction_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.71", "hi": "22.71"}, {"en": "15.42", "hi": "15.42"}, {"en": "3.85", "hi": "3.85"}, {"en": "7.71", "hi": "7.71"}]}, {"id": "physics-electromagnetic-induction_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (501 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 501 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "482.55 Hz", "hi": "482.55 Hz"}, {"en": "520.92 Hz", "hi": "520.92 Hz"}, {"en": "501 Hz", "hi": "501 Hz"}, {"en": "538.92 Hz", "hi": "538.92 Hz"}]}, {"id": "physics-electromagnetic-induction_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Electromagnetic Induction: if Z = A^3 B^2 / C^3 with % errors 3.4%, 0.6%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युतचुंबकीय प्रेरण: यदि Z = A^3 B^2 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 0.6%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.2%", "hi": "16.2%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "20.0%", "hi": "20.0%"}]}], "answerKeys": {"physics-electromagnetic-induction_Q001": {"correctOption": 2, "explanation": {"en": "v_top = 23 cos45°, R = v_top²/g = 26.45 m.", "hi": "R = (u cos45°)²/g = 26.45 m।"}, "steps": {"en": ["At peak, v = 23 cos45°.", "R = v²/10 = 26.45 m."], "hi": ["शीर्ष पर v = 23 cos45°।", "R = 26.45 m।"]}}, "physics-electromagnetic-induction_Q002": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 204.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 204.26 N।"]}}, "physics-electromagnetic-induction_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 120.0 kg·m².", "hi": "I = 1.25 MR² = 120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 120.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 269/697)×100% = 61.41%.", "hi": "η = (1 − 269/697)×100% = 61.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.41%।"]}}, "physics-electromagnetic-induction_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 14.43.", "hi": "Q = (1/R)√(L/C) = 14.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.43।"]}}, "physics-electromagnetic-induction_Q006": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 753.48 Hz.", "hi": "f′ = 753.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 753.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 753.48 Hz।"]}}, "physics-electromagnetic-induction_Q007": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-electromagnetic-induction_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 5(2.9%) + 3(0.7%) = 23.8%.", "hi": "ΔZ/Z = 23.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+5(2.9)+3(0.7).", "Total = 23.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.8%।"]}}, "physics-electromagnetic-induction_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 46 cos15°, R = v_top²/g = 197.43 m.", "hi": "R = (u cos15°)²/g = 197.43 m।"}, "steps": {"en": ["At peak, v = 46 cos15°.", "R = v²/10 = 197.43 m."], "hi": ["शीर्ष पर v = 46 cos15°।", "R = 197.43 m।"]}}, "physics-electromagnetic-induction_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.18 N।"]}}, "physics-electromagnetic-induction_Q011": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2722.5 kg·m².", "hi": "I = 1.25 MR² = 2722.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2722.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2722.5 kg·m²।"]}}, "physics-electromagnetic-induction_Q012": {"correctOption": 3, "explanation": {"en": "η = (1 − 382/1053)×100% = 63.72%.", "hi": "η = (1 − 382/1053)×100% = 63.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.72%।"]}}, "physics-electromagnetic-induction_Q013": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 30.93.", "hi": "Q = (1/R)√(L/C) = 30.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.93।"]}}, "physics-electromagnetic-induction_Q014": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 508.02 Hz.", "hi": "f′ = 508.02 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 508.02 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 508.02 Hz।"]}}, "physics-electromagnetic-induction_Q015": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-electromagnetic-induction_Q016": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 1(2.7%) + 1(2.6%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+1(2.7)+1(2.6).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-electromagnetic-induction_Q017": {"correctOption": 1, "explanation": {"en": "v_top = 11 cos30°, R = v_top²/g = 9.08 m.", "hi": "R = (u cos30°)²/g = 9.08 m।"}, "steps": {"en": ["At peak, v = 11 cos30°.", "R = v²/10 = 9.08 m."], "hi": ["शीर्ष पर v = 11 cos30°।", "R = 9.08 m।"]}}, "physics-electromagnetic-induction_Q018": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 192.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 192.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 192.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 192.89 N।"]}}, "physics-electromagnetic-induction_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 258.75 kg·m².", "hi": "I = 1.25 MR² = 258.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 258.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 258.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 313/668)×100% = 53.14%.", "hi": "η = (1 − 313/668)×100% = 53.14%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.14%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.14%।"]}}, "physics-electromagnetic-induction_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.03.", "hi": "Q = (1/R)√(L/C) = 12.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.03।"]}}, "physics-electromagnetic-induction_Q022": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1062.04 Hz.", "hi": "f′ = 1062.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1062.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1062.04 Hz।"]}}, "physics-electromagnetic-induction_Q023": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-electromagnetic-induction_Q024": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.2%) + 2(2.0%) + 1(3.2%) = 23.2%.", "hi": "ΔZ/Z = 23.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.2)+2(2.0)+1(3.2).", "Total = 23.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.2%।"]}}, "physics-electromagnetic-induction_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 37 cos60°, R = v_top²/g = 34.23 m.", "hi": "R = (u cos60°)²/g = 34.23 m।"}, "steps": {"en": ["At peak, v = 37 cos60°.", "R = v²/10 = 34.23 m."], "hi": ["शीर्ष पर v = 37 cos60°।", "R = 34.23 m।"]}}, "physics-electromagnetic-induction_Q026": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 237.74 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 237.74 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 237.74 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 237.74 N।"]}}, "physics-electromagnetic-induction_Q027": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 437.5 kg·m².", "hi": "I = 1.25 MR² = 437.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 437.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 437.5 kg·m²।"]}}, "physics-electromagnetic-induction_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 347/1091)×100% = 68.19%.", "hi": "η = (1 − 347/1091)×100% = 68.19%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.19%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.19%।"]}}, "physics-electromagnetic-induction_Q029": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 34.4.", "hi": "Q = (1/R)√(L/C) = 34.4।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 34.4."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 34.4।"]}}, "physics-electromagnetic-induction_Q030": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 616.79 Hz.", "hi": "f′ = 616.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 616.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 616.79 Hz।"]}}, "physics-electromagnetic-induction_Q031": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.304 m/s².", "hi": "a_w = 1.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.304 m/s²।"]}}, "physics-electromagnetic-induction_Q032": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.2%) + 1(1.8%) + 1(2.4%) = 4.6%.", "hi": "ΔZ/Z = 4.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.2)+1(1.8)+1(2.4).", "Total = 4.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.6%।"]}}, "physics-electromagnetic-induction_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 53 cos30°, R = v_top²/g = 210.68 m.", "hi": "R = (u cos30°)²/g = 210.68 m।"}, "steps": {"en": ["At peak, v = 53 cos30°.", "R = v²/10 = 210.68 m."], "hi": ["शीर्ष पर v = 53 cos30°।", "R = 210.68 m।"]}}, "physics-electromagnetic-induction_Q034": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 162.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 162.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 162.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 162.38 N।"]}}, "physics-electromagnetic-induction_Q035": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 875.0 kg·m².", "hi": "I = 1.25 MR² = 875.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 875.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 875.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 378/794)×100% = 52.39%.", "hi": "η = (1 − 378/794)×100% = 52.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.39%।"]}}, "physics-electromagnetic-induction_Q037": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 142.86.", "hi": "Q = (1/R)√(L/C) = 142.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 142.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 142.86।"]}}, "physics-electromagnetic-induction_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1060.0 Hz.", "hi": "f′ = 1060.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1060.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1060.0 Hz।"]}}, "physics-electromagnetic-induction_Q039": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-electromagnetic-induction_Q040": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 2(1.3%) + 3(0.9%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+2(1.3)+3(0.9).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-electromagnetic-induction_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 22 cos45°, R = v_top²/g = 24.2 m.", "hi": "R = (u cos45°)²/g = 24.2 m।"}, "steps": {"en": ["At peak, v = 22 cos45°.", "R = v²/10 = 24.2 m."], "hi": ["शीर्ष पर v = 22 cos45°।", "R = 24.2 m।"]}}, "physics-electromagnetic-induction_Q042": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 135.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 135.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 135.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 135.38 N।"]}}, "physics-electromagnetic-induction_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 440.0 kg·m².", "hi": "I = 1.25 MR² = 440.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 440.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 440.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q044": {"correctOption": 1, "explanation": {"en": "η = (1 − 384/907)×100% = 57.66%.", "hi": "η = (1 − 384/907)×100% = 57.66%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.66%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.66%।"]}}, "physics-electromagnetic-induction_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 72.17.", "hi": "Q = (1/R)√(L/C) = 72.17।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 72.17."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 72.17।"]}}, "physics-electromagnetic-induction_Q046": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 661.77 Hz.", "hi": "f′ = 661.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 661.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 661.77 Hz।"]}}, "physics-electromagnetic-induction_Q047": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.941 m/s².", "hi": "a_w = 2.941 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.941 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.941 m/s²।"]}}, "physics-electromagnetic-induction_Q048": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.8%) + 1(0.5%) + 1(2.9%) = 7.0%.", "hi": "ΔZ/Z = 7.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.8)+1(0.5)+1(2.9).", "Total = 7.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.0%।"]}}, "physics-electromagnetic-induction_Q049": {"correctOption": 3, "explanation": {"en": "v_top = 41 cos53°, R = v_top²/g = 60.88 m.", "hi": "R = (u cos53°)²/g = 60.88 m।"}, "steps": {"en": ["At peak, v = 41 cos53°.", "R = v²/10 = 60.88 m."], "hi": ["शीर्ष पर v = 41 cos53°।", "R = 60.88 m।"]}}, "physics-electromagnetic-induction_Q050": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.04 N।"]}}, "physics-electromagnetic-induction_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1102.5 kg·m².", "hi": "I = 1.25 MR² = 1102.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1102.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1102.5 kg·m²।"]}}, "physics-electromagnetic-induction_Q052": {"correctOption": 2, "explanation": {"en": "η = (1 − 224/1170)×100% = 80.85%.", "hi": "η = (1 − 224/1170)×100% = 80.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.85%।"]}}, "physics-electromagnetic-induction_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.57.", "hi": "Q = (1/R)√(L/C) = 17.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.57।"]}}, "physics-electromagnetic-induction_Q054": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 776.77 Hz.", "hi": "f′ = 776.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 776.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 776.77 Hz।"]}}, "physics-electromagnetic-induction_Q055": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.624 m/s².", "hi": "a_w = 2.624 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.624 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.624 m/s²।"]}}, "physics-electromagnetic-induction_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.2%) + 4(1.5%) + 3(1.5%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.2)+4(1.5)+3(1.5).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-electromagnetic-induction_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 64 cos53°, R = v_top²/g = 148.35 m.", "hi": "R = (u cos53°)²/g = 148.35 m।"}, "steps": {"en": ["At peak, v = 64 cos53°.", "R = v²/10 = 148.35 m."], "hi": ["शीर्ष पर v = 64 cos53°।", "R = 148.35 m।"]}}, "physics-electromagnetic-induction_Q058": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.38 N।"]}}, "physics-electromagnetic-induction_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4320.0 kg·m².", "hi": "I = 1.25 MR² = 4320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4320.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q060": {"correctOption": 3, "explanation": {"en": "η = (1 − 206/705)×100% = 70.78%.", "hi": "η = (1 − 206/705)×100% = 70.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.78%।"]}}, "physics-electromagnetic-induction_Q061": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 14.73.", "hi": "Q = (1/R)√(L/C) = 14.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.73।"]}}, "physics-electromagnetic-induction_Q062": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 343.6 Hz.", "hi": "f′ = 343.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 343.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 343.6 Hz।"]}}, "physics-electromagnetic-induction_Q063": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.403 m/s².", "hi": "a_w = 0.403 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.403 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.403 m/s²।"]}}, "physics-electromagnetic-induction_Q064": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 3(2.8%) + 4(0.3%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+3(2.8)+4(0.3).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-electromagnetic-induction_Q065": {"correctOption": 3, "explanation": {"en": "v_top = 38 cos45°, R = v_top²/g = 72.2 m.", "hi": "R = (u cos45°)²/g = 72.2 m।"}, "steps": {"en": ["At peak, v = 38 cos45°.", "R = v²/10 = 72.2 m."], "hi": ["शीर्ष पर v = 38 cos45°।", "R = 72.2 m।"]}}, "physics-electromagnetic-induction_Q066": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 232.96 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 232.96 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 232.96 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 232.96 N।"]}}, "physics-electromagnetic-induction_Q067": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 251/658)×100% = 61.85%.", "hi": "η = (1 − 251/658)×100% = 61.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.85%।"]}}, "physics-electromagnetic-induction_Q069": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 22.49.", "hi": "Q = (1/R)√(L/C) = 22.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.49।"]}}, "physics-electromagnetic-induction_Q070": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 911.49 Hz.", "hi": "f′ = 911.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 911.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 911.49 Hz।"]}}, "physics-electromagnetic-induction_Q071": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.454 m/s².", "hi": "a_w = 1.454 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.454 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.454 m/s²।"]}}, "physics-electromagnetic-induction_Q072": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(1.5%) + 4(2.9%) = 21.6%.", "hi": "ΔZ/Z = 21.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(1.5)+4(2.9).", "Total = 21.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.6%।"]}}, "physics-electromagnetic-induction_Q073": {"correctOption": 1, "explanation": {"en": "v_top = 24 cos60°, R = v_top²/g = 14.4 m.", "hi": "R = (u cos60°)²/g = 14.4 m।"}, "steps": {"en": ["At peak, v = 24 cos60°.", "R = v²/10 = 14.4 m."], "hi": ["शीर्ष पर v = 24 cos60°।", "R = 14.4 m।"]}}, "physics-electromagnetic-induction_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.77 N।"]}}, "physics-electromagnetic-induction_Q075": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 183.75 kg·m².", "hi": "I = 1.25 MR² = 183.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 183.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 183.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q076": {"correctOption": 0, "explanation": {"en": "η = (1 − 386/1090)×100% = 64.59%.", "hi": "η = (1 − 386/1090)×100% = 64.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.59%।"]}}, "physics-electromagnetic-induction_Q077": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.71.", "hi": "Q = (1/R)√(L/C) = 18.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.71।"]}}, "physics-electromagnetic-induction_Q078": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 735.95 Hz.", "hi": "f′ = 735.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 735.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 735.95 Hz।"]}}, "physics-electromagnetic-induction_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.435 m/s².", "hi": "a_w = 0.435 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.435 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.435 m/s²।"]}}, "physics-electromagnetic-induction_Q080": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.5%) + 3(1.0%) + 3(2.2%) = 27.1%.", "hi": "ΔZ/Z = 27.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.5)+3(1.0)+3(2.2).", "Total = 27.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.1%।"]}}, "physics-electromagnetic-induction_Q081": {"correctOption": 2, "explanation": {"en": "v_top = 19 cos53°, R = v_top²/g = 13.07 m.", "hi": "R = (u cos53°)²/g = 13.07 m।"}, "steps": {"en": ["At peak, v = 19 cos53°.", "R = v²/10 = 13.07 m."], "hi": ["शीर्ष पर v = 19 cos53°।", "R = 13.07 m।"]}}, "physics-electromagnetic-induction_Q082": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 83.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 83.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 83.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 83.33 N।"]}}, "physics-electromagnetic-induction_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 56.25 kg·m².", "hi": "I = 1.25 MR² = 56.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 56.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 56.25 kg·m²।"]}}, "physics-electromagnetic-induction_Q084": {"correctOption": 0, "explanation": {"en": "η = (1 − 297/819)×100% = 63.74%.", "hi": "η = (1 − 297/819)×100% = 63.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.74%।"]}}, "physics-electromagnetic-induction_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 144.09.", "hi": "Q = (1/R)√(L/C) = 144.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 144.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 144.09।"]}}, "physics-electromagnetic-induction_Q086": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 322.69 Hz.", "hi": "f′ = 322.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 322.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 322.69 Hz।"]}}, "physics-electromagnetic-induction_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.799 m/s².", "hi": "a_w = 0.799 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.799 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.799 m/s²।"]}}, "physics-electromagnetic-induction_Q088": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.5%) + 3(0.8%) + 2(2.8%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.5)+3(0.8)+2(2.8).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-electromagnetic-induction_Q089": {"correctOption": 2, "explanation": {"en": "v_top = 55 cos60°, R = v_top²/g = 75.63 m.", "hi": "R = (u cos60°)²/g = 75.63 m।"}, "steps": {"en": ["At peak, v = 55 cos60°.", "R = v²/10 = 75.63 m."], "hi": ["शीर्ष पर v = 55 cos60°।", "R = 75.63 m।"]}}, "physics-electromagnetic-induction_Q090": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 132.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 132.17 N।"]}}, "physics-electromagnetic-induction_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 980.0 kg·m².", "hi": "I = 1.25 MR² = 980.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 980.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 980.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 259/779)×100% = 66.75%.", "hi": "η = (1 − 259/779)×100% = 66.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.75%।"]}}, "physics-electromagnetic-induction_Q093": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 38.89.", "hi": "Q = (1/R)√(L/C) = 38.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.89।"]}}, "physics-electromagnetic-induction_Q094": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 906.67 Hz.", "hi": "f′ = 906.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 906.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 906.67 Hz।"]}}, "physics-electromagnetic-induction_Q095": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.556 m/s².", "hi": "a_w = 5.556 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.556 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.556 m/s²।"]}}, "physics-electromagnetic-induction_Q096": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.7%) + 2(3.4%) + 4(1.1%) = 13.9%.", "hi": "ΔZ/Z = 13.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.7)+2(3.4)+4(1.1).", "Total = 13.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.9%।"]}}, "physics-electromagnetic-induction_Q097": {"correctOption": 3, "explanation": {"en": "v_top = 34 cos15°, R = v_top²/g = 107.86 m.", "hi": "R = (u cos15°)²/g = 107.86 m।"}, "steps": {"en": ["At peak, v = 34 cos15°.", "R = v²/10 = 107.86 m."], "hi": ["शीर्ष पर v = 34 cos15°।", "R = 107.86 m।"]}}, "physics-electromagnetic-induction_Q098": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 203.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 203.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 203.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 203.64 N।"]}}, "physics-electromagnetic-induction_Q099": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q100": {"correctOption": 1, "explanation": {"en": "η = (1 − 354/566)×100% = 37.46%.", "hi": "η = (1 − 354/566)×100% = 37.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.46%।"]}}, "physics-electromagnetic-induction_Q101": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 50.85.", "hi": "Q = (1/R)√(L/C) = 50.85।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.85."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.85।"]}}, "physics-electromagnetic-induction_Q102": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 637.5 Hz.", "hi": "f′ = 637.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 637.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 637.5 Hz।"]}}, "physics-electromagnetic-induction_Q103": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-electromagnetic-induction_Q104": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.5%) + 3(1.7%) + 1(3.4%) = 18.5%.", "hi": "ΔZ/Z = 18.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.5)+3(1.7)+1(3.4).", "Total = 18.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.5%।"]}}, "physics-electromagnetic-induction_Q105": {"correctOption": 1, "explanation": {"en": "v_top = 45 cos60°, R = v_top²/g = 50.63 m.", "hi": "R = (u cos60°)²/g = 50.63 m।"}, "steps": {"en": ["At peak, v = 45 cos60°.", "R = v²/10 = 50.63 m."], "hi": ["शीर्ष पर v = 45 cos60°।", "R = 50.63 m।"]}}, "physics-electromagnetic-induction_Q106": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 202.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 202.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 202.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 202.17 N।"]}}, "physics-electromagnetic-induction_Q107": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1120.0 kg·m².", "hi": "I = 1.25 MR² = 1120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1120.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q108": {"correctOption": 0, "explanation": {"en": "η = (1 − 224/670)×100% = 66.57%.", "hi": "η = (1 − 224/670)×100% = 66.57%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.57%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.57%।"]}}, "physics-electromagnetic-induction_Q109": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 21.11.", "hi": "Q = (1/R)√(L/C) = 21.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.11।"]}}, "physics-electromagnetic-induction_Q110": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 851.23 Hz.", "hi": "f′ = 851.23 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 851.23 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 851.23 Hz।"]}}, "physics-electromagnetic-induction_Q111": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-electromagnetic-induction_Q112": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.0%) + 5(1.0%) + 1(2.0%) = 13.0%.", "hi": "ΔZ/Z = 13.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.0)+5(1.0)+1(2.0).", "Total = 13.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.0%।"]}}, "physics-electromagnetic-induction_Q113": {"correctOption": 3, "explanation": {"en": "v_top = 46 cos37°, R = v_top²/g = 134.96 m.", "hi": "R = (u cos37°)²/g = 134.96 m।"}, "steps": {"en": ["At peak, v = 46 cos37°.", "R = v²/10 = 134.96 m."], "hi": ["शीर्ष पर v = 46 cos37°।", "R = 134.96 m।"]}}, "physics-electromagnetic-induction_Q114": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 213.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 213.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 213.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 213.33 N।"]}}, "physics-electromagnetic-induction_Q115": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q116": {"correctOption": 2, "explanation": {"en": "η = (1 − 315/802)×100% = 60.72%.", "hi": "η = (1 − 315/802)×100% = 60.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.72%।"]}}, "physics-electromagnetic-induction_Q117": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.67.", "hi": "Q = (1/R)√(L/C) = 6.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.67।"]}}, "physics-electromagnetic-induction_Q118": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 388.91 Hz.", "hi": "f′ = 388.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 388.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 388.91 Hz।"]}}, "physics-electromagnetic-induction_Q119": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.293 m/s².", "hi": "a_w = 1.293 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.293 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.293 m/s²।"]}}, "physics-electromagnetic-induction_Q120": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.5%) + 1(3.5%) + 4(1.3%) = 23.7%.", "hi": "ΔZ/Z = 23.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.5)+1(3.5)+4(1.3).", "Total = 23.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.7%।"]}}, "physics-electromagnetic-induction_Q121": {"correctOption": 2, "explanation": {"en": "v_top = 64 cos45°, R = v_top²/g = 204.8 m.", "hi": "R = (u cos45°)²/g = 204.8 m।"}, "steps": {"en": ["At peak, v = 64 cos45°.", "R = v²/10 = 204.8 m."], "hi": ["शीर्ष पर v = 64 cos45°।", "R = 204.8 m।"]}}, "physics-electromagnetic-induction_Q122": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 145.53 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 145.53 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 145.53 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 145.53 N।"]}}, "physics-electromagnetic-induction_Q123": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2500.0 kg·m².", "hi": "I = 1.25 MR² = 2500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2500.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q124": {"correctOption": 1, "explanation": {"en": "η = (1 − 396/845)×100% = 53.14%.", "hi": "η = (1 − 396/845)×100% = 53.14%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.14%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.14%।"]}}, "physics-electromagnetic-induction_Q125": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.81.", "hi": "Q = (1/R)√(L/C) = 22.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.81।"]}}, "physics-electromagnetic-induction_Q126": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 593.43 Hz.", "hi": "f′ = 593.43 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 593.43 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 593.43 Hz।"]}}, "physics-electromagnetic-induction_Q127": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-electromagnetic-induction_Q128": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.5%) + 2(1.1%) + 2(1.3%) = 19.8%.", "hi": "ΔZ/Z = 19.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.5)+2(1.1)+2(1.3).", "Total = 19.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.8%।"]}}, "physics-electromagnetic-induction_Q129": {"correctOption": 3, "explanation": {"en": "v_top = 34 cos37°, R = v_top²/g = 73.73 m.", "hi": "R = (u cos37°)²/g = 73.73 m।"}, "steps": {"en": ["At peak, v = 34 cos37°.", "R = v²/10 = 73.73 m."], "hi": ["शीर्ष पर v = 34 cos37°।", "R = 73.73 m।"]}}, "physics-electromagnetic-induction_Q130": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 70.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 70.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 70.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 70.59 N।"]}}, "physics-electromagnetic-induction_Q131": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 450.0 kg·m².", "hi": "I = 1.25 MR² = 450.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 450.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 450.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q132": {"correctOption": 2, "explanation": {"en": "η = (1 − 231/746)×100% = 69.03%.", "hi": "η = (1 − 231/746)×100% = 69.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.03%।"]}}, "physics-electromagnetic-induction_Q133": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.01.", "hi": "Q = (1/R)√(L/C) = 20.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.01।"]}}, "physics-electromagnetic-induction_Q134": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 650.27 Hz.", "hi": "f′ = 650.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 650.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 650.27 Hz।"]}}, "physics-electromagnetic-induction_Q135": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-electromagnetic-induction_Q136": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.3%) + 4(2.4%) + 2(1.8%) = 13.5%.", "hi": "ΔZ/Z = 13.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.3)+4(2.4)+2(1.8).", "Total = 13.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.5%।"]}}, "physics-electromagnetic-induction_Q137": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos60°, R = v_top²/g = 90.0 m.", "hi": "R = (u cos60°)²/g = 90.0 m।"}, "steps": {"en": ["At peak, v = 60 cos60°.", "R = v²/10 = 90.0 m."], "hi": ["शीर्ष पर v = 60 cos60°।", "R = 90.0 m।"]}}, "physics-electromagnetic-induction_Q138": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 162.16 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 162.16 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 162.16 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 162.16 N।"]}}, "physics-electromagnetic-induction_Q139": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q140": {"correctOption": 3, "explanation": {"en": "η = (1 − 246/773)×100% = 68.18%.", "hi": "η = (1 − 246/773)×100% = 68.18%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.18%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.18%।"]}}, "physics-electromagnetic-induction_Q141": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 17.68.", "hi": "Q = (1/R)√(L/C) = 17.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.68।"]}}, "physics-electromagnetic-induction_Q142": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 635.8 Hz.", "hi": "f′ = 635.8 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 635.8 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 635.8 Hz।"]}}, "physics-electromagnetic-induction_Q143": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.693 m/s².", "hi": "a_w = 0.693 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.693 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.693 m/s²।"]}}, "physics-electromagnetic-induction_Q144": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(0.9%) + 5(1.6%) + 1(1.9%) = 12.6%.", "hi": "ΔZ/Z = 12.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.9)+5(1.6)+1(1.9).", "Total = 12.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.6%।"]}}, "physics-electromagnetic-induction_Q145": {"correctOption": 0, "explanation": {"en": "v_top = 13 cos15°, R = v_top²/g = 15.77 m.", "hi": "R = (u cos15°)²/g = 15.77 m।"}, "steps": {"en": ["At peak, v = 13 cos15°.", "R = v²/10 = 15.77 m."], "hi": ["शीर्ष पर v = 13 cos15°।", "R = 15.77 m।"]}}, "physics-electromagnetic-induction_Q146": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.84 N।"]}}, "physics-electromagnetic-induction_Q147": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1058.75 kg·m².", "hi": "I = 1.25 MR² = 1058.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1058.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1058.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q148": {"correctOption": 1, "explanation": {"en": "η = (1 − 403/982)×100% = 58.96%.", "hi": "η = (1 − 403/982)×100% = 58.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.96%।"]}}, "physics-electromagnetic-induction_Q149": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 10.1.", "hi": "Q = (1/R)√(L/C) = 10.1।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.1."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.1।"]}}, "physics-electromagnetic-induction_Q150": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 620.29 Hz.", "hi": "f′ = 620.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 620.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 620.29 Hz।"]}}, "physics-electromagnetic-induction_Q151": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-electromagnetic-induction_Q152": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 1(1.4%) + 2(2.0%) = 17.4%.", "hi": "ΔZ/Z = 17.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+1(1.4)+2(2.0).", "Total = 17.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.4%।"]}}, "physics-electromagnetic-induction_Q153": {"correctOption": 2, "explanation": {"en": "v_top = 59 cos53°, R = v_top²/g = 126.08 m.", "hi": "R = (u cos53°)²/g = 126.08 m।"}, "steps": {"en": ["At peak, v = 59 cos53°.", "R = v²/10 = 126.08 m."], "hi": ["शीर्ष पर v = 59 cos53°।", "R = 126.08 m।"]}}, "physics-electromagnetic-induction_Q154": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.64 N।"]}}, "physics-electromagnetic-induction_Q155": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q156": {"correctOption": 0, "explanation": {"en": "η = (1 − 242/565)×100% = 57.17%.", "hi": "η = (1 − 242/565)×100% = 57.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.17%।"]}}, "physics-electromagnetic-induction_Q157": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.81.", "hi": "Q = (1/R)√(L/C) = 7.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.81।"]}}, "physics-electromagnetic-induction_Q158": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 642.36 Hz.", "hi": "f′ = 642.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 642.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 642.36 Hz।"]}}, "physics-electromagnetic-induction_Q159": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.42 m/s².", "hi": "a_w = 1.42 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.42 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.42 m/s²।"]}}, "physics-electromagnetic-induction_Q160": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 4(2.7%) + 3(2.8%) = 20.8%.", "hi": "ΔZ/Z = 20.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+4(2.7)+3(2.8).", "Total = 20.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.8%।"]}}, "physics-electromagnetic-induction_Q161": {"correctOption": 3, "explanation": {"en": "v_top = 38 cos75°, R = v_top²/g = 9.67 m.", "hi": "R = (u cos75°)²/g = 9.67 m।"}, "steps": {"en": ["At peak, v = 38 cos75°.", "R = v²/10 = 9.67 m."], "hi": ["शीर्ष पर v = 38 cos75°।", "R = 9.67 m।"]}}, "physics-electromagnetic-induction_Q162": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-electromagnetic-induction_Q163": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 15.0 kg·m².", "hi": "I = 1.25 MR² = 15.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 15.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 15.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q164": {"correctOption": 2, "explanation": {"en": "η = (1 − 361/825)×100% = 56.24%.", "hi": "η = (1 − 361/825)×100% = 56.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.24%।"]}}, "physics-electromagnetic-induction_Q165": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 16.48.", "hi": "Q = (1/R)√(L/C) = 16.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.48।"]}}, "physics-electromagnetic-induction_Q166": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 396.46 Hz.", "hi": "f′ = 396.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 396.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 396.46 Hz।"]}}, "physics-electromagnetic-induction_Q167": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.673 m/s².", "hi": "a_w = 0.673 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.673 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.673 m/s²।"]}}, "physics-electromagnetic-induction_Q168": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.3%) + 2(0.3%) + 4(1.3%) = 7.0%.", "hi": "ΔZ/Z = 7.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.3)+2(0.3)+4(1.3).", "Total = 7.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.0%।"]}}, "physics-electromagnetic-induction_Q169": {"correctOption": 2, "explanation": {"en": "v_top = 49 cos15°, R = v_top²/g = 224.02 m.", "hi": "R = (u cos15°)²/g = 224.02 m।"}, "steps": {"en": ["At peak, v = 49 cos15°.", "R = v²/10 = 224.02 m."], "hi": ["शीर्ष पर v = 49 cos15°।", "R = 224.02 m।"]}}, "physics-electromagnetic-induction_Q170": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 212.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 212.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 212.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 212.41 N।"]}}, "physics-electromagnetic-induction_Q171": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1375.0 kg·m².", "hi": "I = 1.25 MR² = 1375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1375.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q172": {"correctOption": 3, "explanation": {"en": "η = (1 − 265/823)×100% = 67.8%.", "hi": "η = (1 − 265/823)×100% = 67.8%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.8%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.8%।"]}}, "physics-electromagnetic-induction_Q173": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.81.", "hi": "Q = (1/R)√(L/C) = 22.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.81।"]}}, "physics-electromagnetic-induction_Q174": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 771.03 Hz.", "hi": "f′ = 771.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 771.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 771.03 Hz।"]}}, "physics-electromagnetic-induction_Q175": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.857 m/s².", "hi": "a_w = 2.857 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.857 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.857 m/s²।"]}}, "physics-electromagnetic-induction_Q176": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(0.6%) + 4(2.2%) + 3(1.5%) = 15.7%.", "hi": "ΔZ/Z = 15.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.6)+4(2.2)+3(1.5).", "Total = 15.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.7%।"]}}, "physics-electromagnetic-induction_Q177": {"correctOption": 2, "explanation": {"en": "v_top = 46 cos75°, R = v_top²/g = 14.17 m.", "hi": "R = (u cos75°)²/g = 14.17 m।"}, "steps": {"en": ["At peak, v = 46 cos75°.", "R = v²/10 = 14.17 m."], "hi": ["शीर्ष पर v = 46 cos75°।", "R = 14.17 m।"]}}, "physics-electromagnetic-induction_Q178": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 201.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 201.6 N।"]}}, "physics-electromagnetic-induction_Q179": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q180": {"correctOption": 1, "explanation": {"en": "η = (1 − 376/697)×100% = 46.05%.", "hi": "η = (1 − 376/697)×100% = 46.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.05%।"]}}, "physics-electromagnetic-induction_Q181": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 66.67.", "hi": "Q = (1/R)√(L/C) = 66.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 66.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 66.67।"]}}, "physics-electromagnetic-induction_Q182": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1039.14 Hz.", "hi": "f′ = 1039.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1039.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1039.14 Hz।"]}}, "physics-electromagnetic-induction_Q183": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-electromagnetic-induction_Q184": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.0%) + 5(2.9%) + 4(0.3%) = 17.7%.", "hi": "ΔZ/Z = 17.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.0)+5(2.9)+4(0.3).", "Total = 17.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.7%।"]}}, "physics-electromagnetic-induction_Q185": {"correctOption": 1, "explanation": {"en": "v_top = 19 cos15°, R = v_top²/g = 33.68 m.", "hi": "R = (u cos15°)²/g = 33.68 m।"}, "steps": {"en": ["At peak, v = 19 cos15°.", "R = v²/10 = 33.68 m."], "hi": ["शीर्ष पर v = 19 cos15°।", "R = 33.68 m।"]}}, "physics-electromagnetic-induction_Q186": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 209.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 209.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 209.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 209.3 N।"]}}, "physics-electromagnetic-induction_Q187": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 343.75 kg·m².", "hi": "I = 1.25 MR² = 343.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 343.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 343.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q188": {"correctOption": 0, "explanation": {"en": "η = (1 − 281/585)×100% = 51.97%.", "hi": "η = (1 − 281/585)×100% = 51.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.97%।"]}}, "physics-electromagnetic-induction_Q189": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.64.", "hi": "Q = (1/R)√(L/C) = 25.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.64।"]}}, "physics-electromagnetic-induction_Q190": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 632.51 Hz.", "hi": "f′ = 632.51 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 632.51 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 632.51 Hz।"]}}, "physics-electromagnetic-induction_Q191": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.308 m/s².", "hi": "a_w = 2.308 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.308 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.308 m/s²।"]}}, "physics-electromagnetic-induction_Q192": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.2%) + 4(0.8%) + 3(1.6%) = 21.2%.", "hi": "ΔZ/Z = 21.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.2)+4(0.8)+3(1.6).", "Total = 21.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.2%।"]}}, "physics-electromagnetic-induction_Q193": {"correctOption": 2, "explanation": {"en": "v_top = 21 cos15°, R = v_top²/g = 41.15 m.", "hi": "R = (u cos15°)²/g = 41.15 m।"}, "steps": {"en": ["At peak, v = 21 cos15°.", "R = v²/10 = 41.15 m."], "hi": ["शीर्ष पर v = 21 cos15°।", "R = 41.15 m।"]}}, "physics-electromagnetic-induction_Q194": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 128.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 128.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 128.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 128.0 N।"]}}, "physics-electromagnetic-induction_Q195": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1840.0 kg·m².", "hi": "I = 1.25 MR² = 1840.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1840.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1840.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q196": {"correctOption": 3, "explanation": {"en": "η = (1 − 407/910)×100% = 55.27%.", "hi": "η = (1 − 407/910)×100% = 55.27%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.27%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.27%।"]}}, "physics-electromagnetic-induction_Q197": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.65.", "hi": "Q = (1/R)√(L/C) = 17.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.65।"]}}, "physics-electromagnetic-induction_Q198": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 599.38 Hz.", "hi": "f′ = 599.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 599.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 599.38 Hz।"]}}, "physics-electromagnetic-induction_Q199": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-electromagnetic-induction_Q200": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.7%) + 4(2.3%) + 4(0.9%) = 29.0%.", "hi": "ΔZ/Z = 29.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.7)+4(2.3)+4(0.9).", "Total = 29.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.0%।"]}}, "physics-electromagnetic-induction_Q201": {"correctOption": 0, "explanation": {"en": "v_top = 24 cos45°, R = v_top²/g = 28.8 m.", "hi": "R = (u cos45°)²/g = 28.8 m।"}, "steps": {"en": ["At peak, v = 24 cos45°.", "R = v²/10 = 28.8 m."], "hi": ["शीर्ष पर v = 24 cos45°।", "R = 28.8 m।"]}}, "physics-electromagnetic-induction_Q202": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.71 N।"]}}, "physics-electromagnetic-induction_Q203": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 918.75 kg·m².", "hi": "I = 1.25 MR² = 918.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 918.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 918.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q204": {"correctOption": 3, "explanation": {"en": "η = (1 − 241/1015)×100% = 76.26%.", "hi": "η = (1 − 241/1015)×100% = 76.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.26%।"]}}, "physics-electromagnetic-induction_Q205": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.41.", "hi": "Q = (1/R)√(L/C) = 6.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.41।"]}}, "physics-electromagnetic-induction_Q206": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 523.99 Hz.", "hi": "f′ = 523.99 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 523.99 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 523.99 Hz।"]}}, "physics-electromagnetic-induction_Q207": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-electromagnetic-induction_Q208": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.9%) + 5(1.0%) + 4(0.6%) = 8.3%.", "hi": "ΔZ/Z = 8.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.9)+5(1.0)+4(0.6).", "Total = 8.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.3%।"]}}, "physics-electromagnetic-induction_Q209": {"correctOption": 1, "explanation": {"en": "v_top = 35 cos53°, R = v_top²/g = 44.37 m.", "hi": "R = (u cos53°)²/g = 44.37 m।"}, "steps": {"en": ["At peak, v = 35 cos53°.", "R = v²/10 = 44.37 m."], "hi": ["शीर्ष पर v = 35 cos53°।", "R = 44.37 m।"]}}, "physics-electromagnetic-induction_Q210": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 164.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 164.21 N।"]}}, "physics-electromagnetic-induction_Q211": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q212": {"correctOption": 3, "explanation": {"en": "η = (1 − 347/823)×100% = 57.84%.", "hi": "η = (1 − 347/823)×100% = 57.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.84%।"]}}, "physics-electromagnetic-induction_Q213": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.83.", "hi": "Q = (1/R)√(L/C) = 20.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.83।"]}}, "physics-electromagnetic-induction_Q214": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1051.32 Hz.", "hi": "f′ = 1051.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1051.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1051.32 Hz।"]}}, "physics-electromagnetic-induction_Q215": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.304 m/s².", "hi": "a_w = 0.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.304 m/s²।"]}}, "physics-electromagnetic-induction_Q216": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 5(3.0%) + 1(2.8%) = 24.4%.", "hi": "ΔZ/Z = 24.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+5(3.0)+1(2.8).", "Total = 24.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.4%।"]}}, "physics-electromagnetic-induction_Q217": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos30°, R = v_top²/g = 126.08 m.", "hi": "R = (u cos30°)²/g = 126.08 m।"}, "steps": {"en": ["At peak, v = 41 cos30°.", "R = v²/10 = 126.08 m."], "hi": ["शीर्ष पर v = 41 cos30°।", "R = 126.08 m।"]}}, "physics-electromagnetic-induction_Q218": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 109.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 109.38 N।"]}}, "physics-electromagnetic-induction_Q219": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 453.75 kg·m².", "hi": "I = 1.25 MR² = 453.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 453.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 453.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q220": {"correctOption": 0, "explanation": {"en": "η = (1 − 253/580)×100% = 56.38%.", "hi": "η = (1 − 253/580)×100% = 56.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.38%।"]}}, "physics-electromagnetic-induction_Q221": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 9.12.", "hi": "Q = (1/R)√(L/C) = 9.12।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.12."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.12।"]}}, "physics-electromagnetic-induction_Q222": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1071.69 Hz.", "hi": "f′ = 1071.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1071.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1071.69 Hz।"]}}, "physics-electromagnetic-induction_Q223": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-electromagnetic-induction_Q224": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.0%) + 4(0.5%) + 3(0.3%) = 6.9%.", "hi": "ΔZ/Z = 6.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.0)+4(0.5)+3(0.3).", "Total = 6.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.9%।"]}}, "physics-electromagnetic-induction_Q225": {"correctOption": 3, "explanation": {"en": "v_top = 56 cos45°, R = v_top²/g = 156.8 m.", "hi": "R = (u cos45°)²/g = 156.8 m।"}, "steps": {"en": ["At peak, v = 56 cos45°.", "R = v²/10 = 156.8 m."], "hi": ["शीर्ष पर v = 56 cos45°।", "R = 156.8 m।"]}}, "physics-electromagnetic-induction_Q226": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 110.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 110.3 N।"]}}, "physics-electromagnetic-induction_Q227": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 250.0 kg·m².", "hi": "I = 1.25 MR² = 250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 250.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q228": {"correctOption": 3, "explanation": {"en": "η = (1 − 389/1029)×100% = 62.2%.", "hi": "η = (1 − 389/1029)×100% = 62.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.2%।"]}}, "physics-electromagnetic-induction_Q229": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 2.53.", "hi": "Q = (1/R)√(L/C) = 2.53।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 2.53."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 2.53।"]}}, "physics-electromagnetic-induction_Q230": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 404.87 Hz.", "hi": "f′ = 404.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 404.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 404.87 Hz।"]}}, "physics-electromagnetic-induction_Q231": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.676 m/s².", "hi": "a_w = 1.676 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.676 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.676 m/s²।"]}}, "physics-electromagnetic-induction_Q232": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 2(2.2%) + 4(2.9%) = 19.4%.", "hi": "ΔZ/Z = 19.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+2(2.2)+4(2.9).", "Total = 19.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.4%।"]}}, "physics-electromagnetic-induction_Q233": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos75°, R = v_top²/g = 24.12 m.", "hi": "R = (u cos75°)²/g = 24.12 m।"}, "steps": {"en": ["At peak, v = 60 cos75°.", "R = v²/10 = 24.12 m."], "hi": ["शीर्ष पर v = 60 cos75°।", "R = 24.12 m।"]}}, "physics-electromagnetic-induction_Q234": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 244.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 244.29 N।"]}}, "physics-electromagnetic-induction_Q235": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q236": {"correctOption": 1, "explanation": {"en": "η = (1 − 354/575)×100% = 38.43%.", "hi": "η = (1 − 354/575)×100% = 38.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.43%।"]}}, "physics-electromagnetic-induction_Q237": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 11.13.", "hi": "Q = (1/R)√(L/C) = 11.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.13।"]}}, "physics-electromagnetic-induction_Q238": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 997.55 Hz.", "hi": "f′ = 997.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 997.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 997.55 Hz।"]}}, "physics-electromagnetic-induction_Q239": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.852 m/s².", "hi": "a_w = 0.852 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.852 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.852 m/s²।"]}}, "physics-electromagnetic-induction_Q240": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 3(2.5%) + 3(1.5%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+3(2.5)+3(1.5).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-electromagnetic-induction_Q241": {"correctOption": 1, "explanation": {"en": "v_top = 12 cos45°, R = v_top²/g = 7.2 m.", "hi": "R = (u cos45°)²/g = 7.2 m।"}, "steps": {"en": ["At peak, v = 12 cos45°.", "R = v²/10 = 7.2 m."], "hi": ["शीर्ष पर v = 12 cos45°।", "R = 7.2 m।"]}}, "physics-electromagnetic-induction_Q242": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 141.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 141.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 141.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 141.18 N।"]}}, "physics-electromagnetic-induction_Q243": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 31.25 kg·m².", "hi": "I = 1.25 MR² = 31.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 31.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 31.25 kg·m²।"]}}, "physics-electromagnetic-induction_Q244": {"correctOption": 0, "explanation": {"en": "η = (1 − 315/778)×100% = 59.51%.", "hi": "η = (1 − 315/778)×100% = 59.51%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.51%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.51%।"]}}, "physics-electromagnetic-induction_Q245": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-electromagnetic-induction_Q246": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 908.05 Hz.", "hi": "f′ = 908.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 908.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 908.05 Hz।"]}}, "physics-electromagnetic-induction_Q247": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-electromagnetic-induction_Q248": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.8%) + 4(1.3%) + 4(0.4%) = 10.4%.", "hi": "ΔZ/Z = 10.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.8)+4(1.3)+4(0.4).", "Total = 10.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.4%।"]}}, "physics-electromagnetic-induction_Q249": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 117.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 117.33 N।"]}}, "physics-electromagnetic-induction_Q250": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 281.25 kg·m².", "hi": "I = 1.25 MR² = 281.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 281.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 281.25 kg·m²।"]}}, "physics-electromagnetic-induction_Q251": {"correctOption": 3, "explanation": {"en": "η = (1 − 281/665)×100% = 57.74%.", "hi": "η = (1 − 281/665)×100% = 57.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.74%।"]}}, "physics-electromagnetic-induction_Q252": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 62.5.", "hi": "Q = (1/R)√(L/C) = 62.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 62.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 62.5।"]}}, "physics-electromagnetic-induction_Q253": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 880.81 Hz.", "hi": "f′ = 880.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 880.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 880.81 Hz।"]}}, "physics-electromagnetic-induction_Q254": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-electromagnetic-induction_Q255": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.9%) + 1(0.9%) + 4(3.5%) = 22.5%.", "hi": "ΔZ/Z = 22.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.9)+1(0.9)+4(3.5).", "Total = 22.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.5%।"]}}, "physics-electromagnetic-induction_Q256": {"correctOption": 3, "explanation": {"en": "v_top = 26 cos30°, R = v_top²/g = 50.7 m.", "hi": "R = (u cos30°)²/g = 50.7 m।"}, "steps": {"en": ["At peak, v = 26 cos30°.", "R = v²/10 = 50.7 m."], "hi": ["शीर्ष पर v = 26 cos30°।", "R = 50.7 m।"]}}, "physics-electromagnetic-induction_Q257": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 228.85 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 228.85 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 228.85 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 228.85 N।"]}}, "physics-electromagnetic-induction_Q258": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1920.0 kg·m².", "hi": "I = 1.25 MR² = 1920.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1920.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1920.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q259": {"correctOption": 0, "explanation": {"en": "η = (1 − 347/1050)×100% = 66.95%.", "hi": "η = (1 − 347/1050)×100% = 66.95%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.95%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.95%।"]}}, "physics-electromagnetic-induction_Q260": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 69.72.", "hi": "Q = (1/R)√(L/C) = 69.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 69.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 69.72।"]}}, "physics-electromagnetic-induction_Q261": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 753.33 Hz.", "hi": "f′ = 753.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 753.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 753.33 Hz।"]}}, "physics-electromagnetic-induction_Q262": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.9%) + 1(2.8%) + 4(1.6%) = 10.1%.", "hi": "ΔZ/Z = 10.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.9)+1(2.8)+4(1.6).", "Total = 10.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.1%।"]}}, "physics-electromagnetic-induction_Q263": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos75°, R = v_top²/g = 23.32 m.", "hi": "R = (u cos75°)²/g = 23.32 m।"}, "steps": {"en": ["At peak, v = 59 cos75°.", "R = v²/10 = 23.32 m."], "hi": ["शीर्ष पर v = 59 cos75°।", "R = 23.32 m।"]}}, "physics-electromagnetic-induction_Q264": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 182.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 182.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 182.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 182.4 N।"]}}, "physics-electromagnetic-induction_Q265": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1316.25 kg·m².", "hi": "I = 1.25 MR² = 1316.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1316.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1316.25 kg·m²।"]}}, "physics-electromagnetic-induction_Q266": {"correctOption": 3, "explanation": {"en": "η = (1 − 391/979)×100% = 60.06%.", "hi": "η = (1 − 391/979)×100% = 60.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.06%।"]}}, "physics-electromagnetic-induction_Q267": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.6.", "hi": "Q = (1/R)√(L/C) = 7.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.6।"]}}, "physics-electromagnetic-induction_Q268": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 723.19 Hz.", "hi": "f′ = 723.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 723.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 723.19 Hz।"]}}, "physics-electromagnetic-induction_Q269": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-electromagnetic-induction_Q270": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.5%) + 4(1.0%) + 2(2.3%) = 17.6%.", "hi": "ΔZ/Z = 17.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.5)+4(1.0)+2(2.3).", "Total = 17.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.6%।"]}}, "physics-electromagnetic-induction_Q271": {"correctOption": 1, "explanation": {"en": "v_top = 60 cos15°, R = v_top²/g = 335.88 m.", "hi": "R = (u cos15°)²/g = 335.88 m।"}, "steps": {"en": ["At peak, v = 60 cos15°.", "R = v²/10 = 335.88 m."], "hi": ["शीर्ष पर v = 60 cos15°।", "R = 335.88 m।"]}}, "physics-electromagnetic-induction_Q272": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.33 N।"]}}, "physics-electromagnetic-induction_Q273": {"correctOption": 0, "explanation": {"en": "η = (1 − 401/806)×100% = 50.25%.", "hi": "η = (1 − 401/806)×100% = 50.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 50.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 50.25%।"]}}, "physics-electromagnetic-induction_Q274": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 96.23.", "hi": "Q = (1/R)√(L/C) = 96.23।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 96.23."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 96.23।"]}}, "physics-electromagnetic-induction_Q275": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 912.57 Hz.", "hi": "f′ = 912.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 912.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 912.57 Hz।"]}}, "physics-electromagnetic-induction_Q276": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-electromagnetic-induction_Q277": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 2(3.0%) + 4(3.2%) = 30.0%.", "hi": "ΔZ/Z = 30.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+2(3.0)+4(3.2).", "Total = 30.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.0%।"]}}, "physics-electromagnetic-induction_Q278": {"correctOption": 0, "explanation": {"en": "v_top = 56 cos15°, R = v_top²/g = 292.59 m.", "hi": "R = (u cos15°)²/g = 292.59 m।"}, "steps": {"en": ["At peak, v = 56 cos15°.", "R = v²/10 = 292.59 m."], "hi": ["शीर्ष पर v = 56 cos15°।", "R = 292.59 m।"]}}, "physics-electromagnetic-induction_Q279": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 210.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 210.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 210.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 210.0 N।"]}}, "physics-electromagnetic-induction_Q280": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 125.0 kg·m².", "hi": "I = 1.25 MR² = 125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 125.0 kg·m²।"]}}, "physics-electromagnetic-induction_Q281": {"correctOption": 1, "explanation": {"en": "η = (1 − 266/645)×100% = 58.76%.", "hi": "η = (1 − 266/645)×100% = 58.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.76%।"]}}, "physics-electromagnetic-induction_Q282": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.36.", "hi": "Q = (1/R)√(L/C) = 11.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.36।"]}}, "physics-electromagnetic-induction_Q283": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 397.74 Hz.", "hi": "f′ = 397.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 397.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 397.74 Hz।"]}}, "physics-electromagnetic-induction_Q284": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.853 m/s².", "hi": "a_w = 0.853 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.853 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.853 m/s²।"]}}, "physics-electromagnetic-induction_Q285": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(3.4%) + 5(0.9%) + 4(2.0%) = 29.5%.", "hi": "ΔZ/Z = 29.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.4)+5(0.9)+4(2.0).", "Total = 29.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.5%।"]}}, "physics-electromagnetic-induction_Q286": {"correctOption": 3, "explanation": {"en": "v_top = 51 cos75°, R = v_top²/g = 17.42 m.", "hi": "R = (u cos75°)²/g = 17.42 m।"}, "steps": {"en": ["At peak, v = 51 cos75°.", "R = v²/10 = 17.42 m."], "hi": ["शीर्ष पर v = 51 cos75°।", "R = 17.42 m।"]}}, "physics-electromagnetic-induction_Q287": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.56 N।"]}}, "physics-electromagnetic-induction_Q288": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1663.75 kg·m².", "hi": "I = 1.25 MR² = 1663.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1663.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1663.75 kg·m²।"]}}, "physics-electromagnetic-induction_Q289": {"correctOption": 0, "explanation": {"en": "η = (1 − 376/570)×100% = 34.04%.", "hi": "η = (1 − 376/570)×100% = 34.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 34.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 34.04%।"]}}, "physics-electromagnetic-induction_Q290": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 10.19.", "hi": "Q = (1/R)√(L/C) = 10.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.19।"]}}, "physics-electromagnetic-induction_Q291": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 826.01 Hz.", "hi": "f′ = 826.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 826.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 826.01 Hz।"]}}, "physics-electromagnetic-induction_Q292": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-electromagnetic-induction_Q293": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.4%) + 4(1.4%) + 4(1.3%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.4)+4(1.4)+4(1.3).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-electromagnetic-induction_Q294": {"correctOption": 1, "explanation": {"en": "v_top = 41 cos15°, R = v_top²/g = 156.84 m.", "hi": "R = (u cos15°)²/g = 156.84 m।"}, "steps": {"en": ["At peak, v = 41 cos15°.", "R = v²/10 = 156.84 m."], "hi": ["शीर्ष पर v = 41 cos15°।", "R = 156.84 m।"]}}, "physics-electromagnetic-induction_Q295": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.18 N।"]}}, "physics-electromagnetic-induction_Q296": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-electromagnetic-induction_Q297": {"correctOption": 0, "explanation": {"en": "η = (1 − 416/1033)×100% = 59.73%.", "hi": "η = (1 − 416/1033)×100% = 59.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.73%।"]}}, "physics-electromagnetic-induction_Q298": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.71.", "hi": "Q = (1/R)√(L/C) = 7.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.71।"]}}, "physics-electromagnetic-induction_Q299": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 520.92 Hz.", "hi": "f′ = 520.92 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 520.92 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 520.92 Hz।"]}}, "physics-electromagnetic-induction_Q300": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(3.4%) + 2(0.6%) + 3(2.4%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.4)+2(0.6)+3(2.4).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-electromagnetic-induction"] = {
+  "questions": [
+    {
+      "id": "physics-electromagnetic-induction_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A 50-turn coil experiences a magnetic flux change of 0.02 Wb per turn in 0.1 s. Find the magnitude of the average induced EMF.",
+        "hi": "50 फेरों वाली एक कुंडली में 0.1 s में प्रति फेरा 0.02 Wb का चुंबकीय फ्लक्स परिवर्तन होता है। प्रेरित औसत विद्युत वाहक बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A conducting rod of length 2 m rotates in a plane perpendicular to a uniform magnetic field B = 0.5 T about one end at angular speed 10 rad/s. Find the EMF induced between its ends.",
+        "hi": "2 m लंबाई की एक चालक छड़ एकसमान चुंबकीय क्षेत्र B = 0.5 T के लंबवत तल में अपने एक सिरे के परितः 10 rad/s के कोणीय वेग से घूमती है। इसके सिरों के बीच प्रेरित विद्युत वाहक बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q003",
+      "difficulty": "Easy",
+      "topic": "Lenz's Law",
+      "subtopic": "Conservation of Energy",
+      "question": {
+        "en": "Lenz's law giving the polarity of induced EMF is a direct consequence of which fundamental conservation law?",
+        "hi": "प्रेरित विद्युत वाहक बल की ध्रुवता बताने वाला लेंज़ का नियम किस मूल संरक्षण सिद्धांत का प्रत्यक्ष परिणाम है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of electric charge",
+          "hi": "आवेश संरक्षण का नियम"
+        },
+        {
+          "en": "Conservation of magnetic flux",
+          "hi": "चुंबकीय फ्लक्स संरक्षण"
+        },
+        {
+          "en": "Conservation of energy",
+          "hi": "ऊर्जा संरक्षण का नियम"
+        },
+        {
+          "en": "Gauss's law of electrostatics",
+          "hi": "स्थिरवैद्युतिकी का गाउस नियम"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q004",
+      "difficulty": "Easy",
+      "topic": "Self Inductance",
+      "subtopic": "Physical Analogy",
+      "question": {
+        "en": "In electrical circuits, self-inductance L plays a role analogous to which mechanical quantity in linear motion?",
+        "hi": "विद्युत परिपथों में स्वप्रेरकत्व L रेखीय गति की किस यांत्रिक राशि के समतुल्य भूमिका निभाता है?"
+      },
+      "options": [
+        {
+          "en": "Spring stiffness",
+          "hi": "स्प्रिंग नियतांक"
+        },
+        {
+          "en": "Mass (inertia)",
+          "hi": "द्रव्यमान (जड़त्व)"
+        },
+        {
+          "en": "Viscous damping coefficient",
+          "hi": "श्यान अवमंदन गुणांक"
+        },
+        {
+          "en": "Mechanical momentum",
+          "hi": "यांत्रिक संवेग"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q005",
+      "difficulty": "Medium",
+      "topic": "Motional EMF",
+      "subtopic": "Closed Loop in Uniform Field",
+      "question": {
+        "en": "A closed conducting loop moves purely translationally at constant velocity v completely inside a uniform magnetic field B. What is the net induced EMF in the loop?",
+        "hi": "एक बंद चालक लूप समरूप चुंबकीय क्षेत्र B के भीतर पूर्णतः समानांतर रूप से नियत वेग v से गति करता है। लूप में कुल प्रेरित EMF कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "B L v",
+          "hi": "B L v"
+        },
+        {
+          "en": "2 B L v",
+          "hi": "2 B L v"
+        },
+        {
+          "en": "B A v",
+          "hi": "B A v"
+        },
+        {
+          "en": "Zero, because magnetic flux through the closed loop remains constant",
+          "hi": "शून्य, क्योंकि बंद लूप से बद्ध चुंबकीय फ्लक्स नियत रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q006",
+      "difficulty": "Medium",
+      "topic": "Eddy Currents",
+      "subtopic": "Laminated Cores",
+      "question": {
+        "en": "Why are transformer and motor iron cores constructed from thin insulated laminations instead of a solid iron block?",
+        "hi": "ट्रांसफार्मर और मोटर के लौह क्रोड को ठोस लोहे के बजाय पतली विद्युत-रोधी पटलित (laminated) पत्तियों से क्यों बनाया जाता है?"
+      },
+      "options": [
+        {
+          "en": "To increase the magnetic permeability of iron",
+          "hi": "लोहे की चुंबकीय पारगम्यता बढ़ाने के लिए"
+        },
+        {
+          "en": "To reduce hysteresis loop area to zero",
+          "hi": "शैथिल्य लूप का क्षेत्रफल शून्य करने के लिए"
+        },
+        {
+          "en": "To increase resistance to eddy-current paths and minimize Joule heating loss",
+          "hi": "भँवर धाराओं के पथ का प्रतिरोध बढ़ाकर जूल तापन ऊष्मा हानि को न्यूनतम करने के लिए"
+        },
+        {
+          "en": "To allow DC current to flow through the core",
+          "hi": "क्रोड से दिष्ट धारा प्रवाहित करने के लिए"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q007",
+      "difficulty": "Hard",
+      "topic": "Mutual Inductance",
+      "subtopic": "Coupling Coefficient Bound",
+      "question": {
+        "en": "Two coils with self-inductances L₁ and L₂ have mutual inductance M. What is the maximum theoretically possible value of M?",
+        "hi": "स्वप्रेरकत्व L₁ और L₂ वाली दो कुंडलियों का अन्योन्य प्रेरकत्व M है। M का अधिकतम सैद्धांतिक मान क्या हो सकता है?"
+      },
+      "options": [
+        {
+          "en": "L₁ + L₂",
+          "hi": "L₁ + L₂"
+        },
+        {
+          "en": "(L₁ + L₂) / 2",
+          "hi": "(L₁ + L₂) / 2"
+        },
+        {
+          "en": "√(L₁ L₂)",
+          "hi": "√(L₁ L₂)"
+        },
+        {
+          "en": "L₁ L₂ / (L₁ + L₂)",
+          "hi": "L₁ L₂ / (L₁ + L₂)"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q008",
+      "difficulty": "Pro Max",
+      "topic": "LR Transients",
+      "subtopic": "Initial Inductor Behavior",
+      "question": {
+        "en": "Immediately after closing a DC switch in an ideal series RL circuit (at t = 0⁺), how does an unenergized inductor behave?",
+        "hi": "एक आदर्श श्रेणी RL परिपथ में DC स्विच बंद करने के तुरंत बाद (t = 0⁺ पर) अनआवेशित प्रेरक किस प्रकार व्यवहार करता है?"
+      },
+      "options": [
+        {
+          "en": "Like a short circuit with maximum current V/R",
+          "hi": "अधिकतम धारा V/R वाले लघुपथ की भाँति"
+        },
+        {
+          "en": "Like a capacitor storing maximum charge",
+          "hi": "अधिकतम आवेश संचित संधारित्र की भाँति"
+        },
+        {
+          "en": "With zero voltage across the inductor",
+          "hi": "प्रेरक के सिरों पर शून्य वोल्टता के साथ"
+        },
+        {
+          "en": "Like an open circuit (zero current, full source voltage across L)",
+          "hi": "खुले परिपथ (open circuit) की भाँति (शून्य धारा, पूर्ण स्रोत वोल्टता L के सिरों पर)"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q009",
+      "difficulty": "Easy",
+      "topic": "Magnetic Flux",
+      "subtopic": "SI Unit of Flux",
+      "question": {
+        "en": "Which combination of SI units is equivalent to one weber (Wb) of magnetic flux?",
+        "hi": "चुंबकीय फ्लक्स का मात्रक एक वेबर (Wb) निम्नलिखित में से किस SI मात्रक संयोजन के समतुल्य है?"
+      },
+      "options": [
+        {
+          "en": "Tesla / meter² (T/m²)",
+          "hi": "टेस्ला / मीटर² (T/m²)"
+        },
+        {
+          "en": "Tesla × meter² (T·m²) or Volt × second (V·s)",
+          "hi": "टेस्ला × मीटर² (T·m²) या वोल्ट × सेकंड (V·s)"
+        },
+        {
+          "en": "Henry / ampere (H/A)",
+          "hi": "हेनरी / ऐम्पियर (H/A)"
+        },
+        {
+          "en": "Volt / second (V/s)",
+          "hi": "वोल्ट / सेकंड (V/s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q010",
+      "difficulty": "Medium",
+      "topic": "AC Generator",
+      "subtopic": "Peak Induced EMF",
+      "question": {
+        "en": "An armature coil of N turns and area A rotates at angular speed ω in a uniform magnetic field B. What is the peak EMF generated?",
+        "hi": "N फेरों और A क्षेत्रफल की आर्मेचर कुंडली समरूप चुंबकीय क्षेत्र B में ω कोणीय चाल से घूमती है। उत्पन्न शिखर EMF क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "N B A / ω",
+          "hi": "N B A / ω"
+        },
+        {
+          "en": "N B A ω",
+          "hi": "N B A ω"
+        },
+        {
+          "en": "N B A ω²",
+          "hi": "N B A ω²"
+        },
+        {
+          "en": "(1/2) N B A ω",
+          "hi": "(1/2) N B A ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q011",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Solenoid Inductance Scaling",
+      "question": {
+        "en": "If the number of turns per unit length n of a long air-core solenoid is doubled while keeping its length and area fixed, how does its self-inductance L change?",
+        "hi": "यदि एक लंबी वायु-क्रोड परिनालिका की लंबाई व क्षेत्रफल नियत रखकर प्रति इकाई लंबाई फेरों की संख्या n दोगुनी कर दी जाए, तो स्वप्रेरकत्व L कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "It doubles (L ∝ n)",
+          "hi": "यह दोगुना हो जाएगा"
+        },
+        {
+          "en": "It becomes 4 times larger (L ∝ n²)",
+          "hi": "यह 4 गुना हो जाएगा (L ∝ n²)"
+        },
+        {
+          "en": "It halves (L ∝ 1/n)",
+          "hi": "यह आधा हो जाएगा"
+        },
+        {
+          "en": "It remains unchanged",
+          "hi": "यह अपरिवर्तित रहेगा"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q012",
+      "difficulty": "Medium",
+      "topic": "Transformers",
+      "subtopic": "Turns Ratio Current",
+      "question": {
+        "en": "In an ideal step-up transformer with turns ratio N_s / N_p = 5, how does the secondary current I_s compare to the primary current I_p?",
+        "hi": "N_s / N_p = 5 फेरे अनुपात वाले एक आदर्श उच्चायी ट्रांसफार्मर में द्वितीयक धारा I_s प्राथमिक धारा I_p से किस प्रकार संबंधित होती है?"
+      },
+      "options": [
+        {
+          "en": "I_s = I_p / 5 (current steps down in the same ratio voltage steps up)",
+          "hi": "I_s = I_p / 5 (जितने अनुपात में वोल्टता बढ़ती है, धारा उसी अनुपात में घटती है)"
+        },
+        {
+          "en": "I_s = 5 I_p",
+          "hi": "I_s = 5 I_p"
+        },
+        {
+          "en": "I_s = I_p",
+          "hi": "I_s = I_p"
+        },
+        {
+          "en": "I_s = 25 I_p",
+          "hi": "I_s = 25 I_p"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q013",
+      "difficulty": "Hard",
+      "topic": "Induced Electric Field",
+      "subtopic": "Non-Conservative Nature",
+      "question": {
+        "en": "Unlike an electrostatic field, the electric field E_ind induced by a time-varying magnetic field is characterized by which property?",
+        "hi": "स्थिरवैद्युत क्षेत्र के विपरीत, समय-परिवर्ती चुंबकीय क्षेत्र द्वारा प्रेरित विद्युत क्षेत्र E_ind की मुख्य विशेषता क्या है?"
+      },
+      "options": [
+        {
+          "en": "It always points radially away from positive charges",
+          "hi": "यह सदैव धनावेशों से त्रिज्यतः बाहर की ओर होता है"
+        },
+        {
+          "en": "Its closed-loop line integral is identically zero",
+          "hi": "इसका बंद-लूप समाकल सदैव शून्य होता है"
+        },
+        {
+          "en": "It can be expressed as −∇V everywhere",
+          "hi": "इसे सर्वत्र −∇V के रूप में लिखा जा सकता है"
+        },
+        {
+          "en": "Its closed-loop line integral ∮ E_ind · dl = −dΦ_B/dt ≠ 0 (non-conservative)",
+          "hi": "इसका बंद-लूप समाकल ∮ E_ind · dl = −dΦ_B/dt ≠ 0 होता है (असंरक्षी)"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q014",
+      "difficulty": "Pro Max",
+      "topic": "Energy Density",
+      "subtopic": "Magnetic Field Energy Density",
+      "question": {
+        "en": "What is the magnetic energy density u_B (energy per unit volume) in a vacuum region with magnetic field magnitude B?",
+        "hi": "निर्वात में B परिमाण वाले चुंबकीय क्षेत्र का चुंबकीय ऊर्जा घनत्व u_B (प्रति इकाई आयतन ऊर्जा) क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "(1/2) μ₀ B²",
+          "hi": "(1/2) μ₀ B²"
+        },
+        {
+          "en": "B² / (2 μ₀)",
+          "hi": "B² / (2 μ₀)"
+        },
+        {
+          "en": "B² / μ₀",
+          "hi": "B² / μ₀"
+        },
+        {
+          "en": "2 μ₀ B²",
+          "hi": "2 μ₀ B²"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q015",
+      "difficulty": "Easy",
+      "topic": "Lenz's Law",
+      "subtopic": "Bar Magnet Entering Solenoid",
+      "question": {
+        "en": "When the North pole of a bar magnet is pushed toward a closed circular conducting loop, which magnetic pole is induced on the face of the loop facing the magnet?",
+        "hi": "जब एक दंड चुंबक का उत्तरी ध्रुव एक बंद चालक लूप की ओर धकेला जाता है, तो चुंबक की ओर वाले लूप के पृष्ठ पर कौन सा ध्रुव प्रेरित होता है?"
+      },
+      "options": [
+        {
+          "en": "South pole (to attract the approaching magnet)",
+          "hi": "दक्षिणी ध्रुव (आते हुए चुंबक को आकर्षित करने के लिए)"
+        },
+        {
+          "en": "No pole is induced until the magnet stops",
+          "hi": "चुंबक के रुकने तक कोई ध्रुव प्रेरित नहीं होता"
+        },
+        {
+          "en": "North pole (to repel the approaching magnet)",
+          "hi": "उत्तरी ध्रुव (आते हुए चुंबक को प्रतिकर्षित करने के लिए)"
+        },
+        {
+          "en": "Alternating North and South poles",
+          "hi": "एकांतर उत्तरी व दक्षिणी ध्रुव"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q016",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s in a kinematics lab apparatus. Calculate the average induced EMF.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q017",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 5 m/s perpendicular to a 0.3 T magnetic field during a ballistic range measurement. Find the motional EMF across its ends.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 0.6 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 5 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.80 V",
+          "hi": "1.80 V"
+        },
+        {
+          "en": "0.45 V",
+          "hi": "0.45 V"
+        },
+        {
+          "en": "0.90 V",
+          "hi": "0.90 V"
+        },
+        {
+          "en": "1.40 V",
+          "hi": "1.40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q018",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 4 A on a frictionless horizontal bench. Calculate the magnetic energy stored in it.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 6 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q019",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 5 A in 0.5 s in an aerospace trajectory simulation. Find the magnitude of self-induced EMF.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5/2 V",
+          "hi": "5/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q020",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 9 Ω undergoes a flux change of 0.3 Wb within a vacuum chamber setup. How much induced charge circulates?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 9 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 C",
+          "hi": "10/3 C"
+        },
+        {
+          "en": "5/3 C",
+          "hi": "5/3 C"
+        },
+        {
+          "en": "5/6 C",
+          "hi": "5/6 C"
+        },
+        {
+          "en": "8/3 C",
+          "hi": "8/3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q021",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s during a rigid-body dynamics trial, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 H",
+          "hi": "28 H"
+        },
+        {
+          "en": "7 H",
+          "hi": "7 H"
+        },
+        {
+          "en": "126 H",
+          "hi": "126 H"
+        },
+        {
+          "en": "14 H",
+          "hi": "14 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q022",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 15 rad/s perpendicular to a 0.3 T magnetic field in a precision calorimetry rig. Find the EMF between its center and rim.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 4 m लंबी धातु की तीली एक सिरे के परितः 0.3 T चुंबकीय क्षेत्र के लंबवत 15 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 V",
+          "hi": "36 V"
+        },
+        {
+          "en": "72 V",
+          "hi": "72 V"
+        },
+        {
+          "en": "18 V",
+          "hi": "18 V"
+        },
+        {
+          "en": "38 V",
+          "hi": "38 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q023",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit across an electromagnetic test bench has inductance 20 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q024",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s on an optical bench alignment. Calculate the average induced EMF.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q025",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 6 m/s perpendicular to a 0.5 T magnetic field in a rotational inertia experiment. Find the motional EMF across its ends.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 0.6 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 6 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.60 V",
+          "hi": "3.60 V"
+        },
+        {
+          "en": "0.90 V",
+          "hi": "0.90 V"
+        },
+        {
+          "en": "2.30 V",
+          "hi": "2.30 V"
+        },
+        {
+          "en": "1.80 V",
+          "hi": "1.80 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q026",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 4 A during a thermodynamic cycle run. Calculate the magnetic energy stored in it.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 10 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 J",
+          "hi": "160 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "86 J",
+          "hi": "86 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q027",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 5 A in 0.5 s inside a Helmholtz coil assembly. Find the magnitude of self-induced EMF.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "7/2 V",
+          "hi": "7/2 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q028",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 7 Ω undergoes a flux change of 0.3 Wb in a Faraday induction demonstration. How much induced charge circulates?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 7 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7 C",
+          "hi": "3/7 C"
+        },
+        {
+          "en": "6/7 C",
+          "hi": "6/7 C"
+        },
+        {
+          "en": "3/14 C",
+          "hi": "3/14 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q029",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s with a thin glass lens system, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 H",
+          "hi": "12 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        },
+        {
+          "en": "54 H",
+          "hi": "54 H"
+        },
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q030",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 15 rad/s perpendicular to a 0.6 T magnetic field under steady-state laboratory conditions. Find the EMF between its center and rim.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 4 m लंबी धातु की तीली एक सिरे के परितः 0.6 T चुंबकीय क्षेत्र के लंबवत 15 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 V",
+          "hi": "144 V"
+        },
+        {
+          "en": "36 V",
+          "hi": "36 V"
+        },
+        {
+          "en": "72 V",
+          "hi": "72 V"
+        },
+        {
+          "en": "74 V",
+          "hi": "74 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q031",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit for an Olympiad physics problem has inductance 40 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "80/3 ms",
+          "hi": "80/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q032",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s in a JEE Main mechanics setup. Calculate the average induced EMF.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q033",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 7 m/s perpendicular to a 0.7 T magnetic field during a high-precision sensor calibration. Find the motional EMF across its ends.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 0.6 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 7 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.88 V",
+          "hi": "5.88 V"
+        },
+        {
+          "en": "1.47 V",
+          "hi": "1.47 V"
+        },
+        {
+          "en": "3.44 V",
+          "hi": "3.44 V"
+        },
+        {
+          "en": "2.94 V",
+          "hi": "2.94 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q034",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 4 A on a low-friction air track. Calculate the magnetic energy stored in it.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 2 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "22 J",
+          "hi": "22 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q035",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 5 A in 0.5 s in an evacuated glass tube. Find the magnitude of self-induced EMF.",
+        "hi": "एक निर्वातित कांच की नली में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "3/2 V",
+          "hi": "3/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q036",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 5 Ω undergoes a flux change of 0.3 Wb across a uniform field region. How much induced charge circulates?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 5 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/5 C",
+          "hi": "9/5 C"
+        },
+        {
+          "en": "18/5 C",
+          "hi": "18/5 C"
+        },
+        {
+          "en": "9/10 C",
+          "hi": "9/10 C"
+        },
+        {
+          "en": "14/5 C",
+          "hi": "14/5 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q037",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s at a standard reference temperature, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक मानक संदर्भ ताप पर प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 H",
+          "hi": "10 H"
+        },
+        {
+          "en": "20 H",
+          "hi": "20 H"
+        },
+        {
+          "en": "5 H",
+          "hi": "5 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q038",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 15 rad/s perpendicular to a 0.4 T magnetic field in a multi-stage experimental setup. Find the EMF between its center and rim.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 4 m लंबी धातु की तीली एक सिरे के परितः 0.4 T चुंबकीय क्षेत्र के लंबवत 15 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 V",
+          "hi": "96 V"
+        },
+        {
+          "en": "24 V",
+          "hi": "24 V"
+        },
+        {
+          "en": "48 V",
+          "hi": "48 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q039",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit for a benchmark theoretical check has inductance 60 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q040",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s within a shielded copper enclosure. Calculate the average induced EMF.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q041",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 8 m/s perpendicular to a 0.3 T magnetic field along a calibrated metric scale. Find the motional EMF across its ends.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 0.6 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 8 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.88 V",
+          "hi": "2.88 V"
+        },
+        {
+          "en": "1.44 V",
+          "hi": "1.44 V"
+        },
+        {
+          "en": "0.72 V",
+          "hi": "0.72 V"
+        },
+        {
+          "en": "1.94 V",
+          "hi": "1.94 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q042",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 4 A in a university physics demonstration. Calculate the magnetic energy stored in it.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 6 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q043",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 5 A in 0.5 s during a controlled laboratory run. Find the magnitude of self-induced EMF.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5/2 V",
+          "hi": "5/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q044",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 8 Ω undergoes a flux change of 0.3 Wb inside an acoustic-isolated bay. How much induced charge circulates?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 8 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/8 C",
+          "hi": "15/8 C"
+        },
+        {
+          "en": "15/4 C",
+          "hi": "15/4 C"
+        },
+        {
+          "en": "15/16 C",
+          "hi": "15/16 C"
+        },
+        {
+          "en": "23/8 C",
+          "hi": "23/8 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q045",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s for a quantitative verification check, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 H",
+          "hi": "28 H"
+        },
+        {
+          "en": "7 H",
+          "hi": "7 H"
+        },
+        {
+          "en": "126 H",
+          "hi": "126 H"
+        },
+        {
+          "en": "14 H",
+          "hi": "14 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q046",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit within a shielded experimental rig has inductance 20 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q047",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s during a textbook benchmark exercise. Calculate the average induced EMF.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q048",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 9 m/s perpendicular to a 0.5 T magnetic field in a diagnostic sensor test. Find the motional EMF across its ends.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 0.6 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.40 V",
+          "hi": "5.40 V"
+        },
+        {
+          "en": "2.70 V",
+          "hi": "2.70 V"
+        },
+        {
+          "en": "1.35 V",
+          "hi": "1.35 V"
+        },
+        {
+          "en": "3.20 V",
+          "hi": "3.20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q049",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 4 A across a calibrated measurement zone. Calculate the magnetic energy stored in it.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 10 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 J",
+          "hi": "160 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "86 J",
+          "hi": "86 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q050",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 5 A in 0.5 s under ambient laboratory conditions. Find the magnitude of self-induced EMF.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "7/2 V",
+          "hi": "7/2 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q051",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 6 Ω undergoes a flux change of 0.3 Wb during a standard NCERT verification. How much induced charge circulates?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 6 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        },
+        {
+          "en": "1/4 C",
+          "hi": "1/4 C"
+        },
+        {
+          "en": "1/2 C",
+          "hi": "1/2 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q052",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s on a rigid steel mounting frame, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 H",
+          "hi": "12 H"
+        },
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        },
+        {
+          "en": "54 H",
+          "hi": "54 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q053",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 15 rad/s perpendicular to a 0.5 T magnetic field inside a temperature-regulated hood. Find the EMF between its center and rim.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 4 m लंबी धातु की तीली एक सिरे के परितः 0.5 T चुंबकीय क्षेत्र के लंबवत 15 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "62 V",
+          "hi": "62 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q054",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit using an automated optical tracker has inductance 40 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "80/3 ms",
+          "hi": "80/3 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q055",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s along a smooth parabolic guideway. Calculate the average induced EMF.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q056",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 10 m/s perpendicular to a 0.7 T magnetic field within an undergraduate mechanics lab. Find the motional EMF across its ends.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 0.6 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 10 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.20 V",
+          "hi": "4.20 V"
+        },
+        {
+          "en": "8.40 V",
+          "hi": "8.40 V"
+        },
+        {
+          "en": "2.10 V",
+          "hi": "2.10 V"
+        },
+        {
+          "en": "4.70 V",
+          "hi": "4.70 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q057",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 4 A during a competitive mock drill. Calculate the magnetic energy stored in it.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 2 H स्वप्रेरकत्व के प्रेरक में 4 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "22 J",
+          "hi": "22 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q058",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 5 A in 0.5 s with a digital strobe timer. Find the magnitude of self-induced EMF.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "3/2 V",
+          "hi": "3/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q059",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 9 Ω undergoes a flux change of 0.3 Wb across a horizontal marble slab. How much induced charge circulates?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 9 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 C",
+          "hi": "2 C"
+        },
+        {
+          "en": "1/2 C",
+          "hi": "1/2 C"
+        },
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        },
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q060",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s in a closed cylindrical vessel, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक बंद बेलनाकार पात्र में प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 H",
+          "hi": "20 H"
+        },
+        {
+          "en": "5 H",
+          "hi": "5 H"
+        },
+        {
+          "en": "10 H",
+          "hi": "10 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q061",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a kinematics lab apparatus has inductance 60 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "15 ms",
+          "hi": "15 ms"
+        },
+        {
+          "en": "15/2 ms",
+          "hi": "15/2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q062",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s during a ballistic range measurement. Calculate the average induced EMF.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q063",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 4 m/s perpendicular to a 0.3 T magnetic field on a frictionless horizontal bench. Find the motional EMF across its ends.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 0.7 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 4 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.84 V",
+          "hi": "0.84 V"
+        },
+        {
+          "en": "1.68 V",
+          "hi": "1.68 V"
+        },
+        {
+          "en": "0.42 V",
+          "hi": "0.42 V"
+        },
+        {
+          "en": "1.34 V",
+          "hi": "1.34 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q064",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 5 A in an aerospace trajectory simulation. Calculate the magnetic energy stored in it.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 6 H स्वप्रेरकत्व के प्रेरक में 5 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 J",
+          "hi": "150 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "75 J",
+          "hi": "75 J"
+        },
+        {
+          "en": "81 J",
+          "hi": "81 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q065",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 6 A in 0.5 s within a vacuum chamber setup. Find the magnitude of self-induced EMF.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q066",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 7 Ω undergoes a flux change of 0.4 Wb during a rigid-body dynamics trial. How much induced charge circulates?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 7 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40/7 C",
+          "hi": "40/7 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        },
+        {
+          "en": "20/7 C",
+          "hi": "20/7 C"
+        },
+        {
+          "en": "27/7 C",
+          "hi": "27/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q067",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s in a precision calorimetry rig, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक सटीक ऊष्मामिति रिग में प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 H",
+          "hi": "21 H"
+        },
+        {
+          "en": "21/4 H",
+          "hi": "21/4 H"
+        },
+        {
+          "en": "168 H",
+          "hi": "168 H"
+        },
+        {
+          "en": "21/2 H",
+          "hi": "21/2 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q068",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.6 T magnetic field across an electromagnetic test bench. Find the EMF between its center and rim.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 4 m लंबी धातु की तीली एक सिरे के परितः 0.6 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 V",
+          "hi": "192 V"
+        },
+        {
+          "en": "48 V",
+          "hi": "48 V"
+        },
+        {
+          "en": "96 V",
+          "hi": "96 V"
+        },
+        {
+          "en": "98 V",
+          "hi": "98 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q069",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit on an optical bench alignment has inductance 20 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        },
+        {
+          "en": "5/2 ms",
+          "hi": "5/2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q070",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s in a rotational inertia experiment. Calculate the average induced EMF.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q071",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 5 m/s perpendicular to a 0.5 T magnetic field during a thermodynamic cycle run. Find the motional EMF across its ends.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 0.7 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 5 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.50 V",
+          "hi": "3.50 V"
+        },
+        {
+          "en": "0.88 V",
+          "hi": "0.88 V"
+        },
+        {
+          "en": "1.75 V",
+          "hi": "1.75 V"
+        },
+        {
+          "en": "2.25 V",
+          "hi": "2.25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q072",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 5 A inside a Helmholtz coil assembly. Calculate the magnetic energy stored in it.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 10 H स्वप्रेरकत्व के प्रेरक में 5 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 J",
+          "hi": "125 J"
+        },
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "131 J",
+          "hi": "131 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q073",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 6 A in 0.5 s in a Faraday induction demonstration. Find the magnitude of self-induced EMF.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84/5 V",
+          "hi": "84/5 V"
+        },
+        {
+          "en": "42/5 V",
+          "hi": "42/5 V"
+        },
+        {
+          "en": "21/5 V",
+          "hi": "21/5 V"
+        },
+        {
+          "en": "52/5 V",
+          "hi": "52/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q074",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 5 Ω undergoes a flux change of 0.4 Wb with a thin glass lens system. How much induced charge circulates?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 5 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/5 C",
+          "hi": "8/5 C"
+        },
+        {
+          "en": "4/5 C",
+          "hi": "4/5 C"
+        },
+        {
+          "en": "2/5 C",
+          "hi": "2/5 C"
+        },
+        {
+          "en": "9/5 C",
+          "hi": "9/5 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q075",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s under steady-state laboratory conditions, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2 H",
+          "hi": "9/2 H"
+        },
+        {
+          "en": "9 H",
+          "hi": "9 H"
+        },
+        {
+          "en": "9/4 H",
+          "hi": "9/4 H"
+        },
+        {
+          "en": "72 H",
+          "hi": "72 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A uniform magnetic field confined to a long cylindrical region of radius 4 cm increases at 2 T/s. Find the magnitude of the induced electric field at a radial distance 8 cm from the axis.",
+        "hi": "4 cm त्रिज्या के एक लंबे बेलनाकार क्षेत्र में सीमित एकसमान चुंबकीय क्षेत्र 2 T/s की दर से बढ़ रहा है। अक्ष से 8 cm की त्रिज्यीय दूरी पर प्रेरित विद्युत क्षेत्र का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/50 V/m",
+          "hi": "1/50 V/m"
+        },
+        {
+          "en": "1/25",
+          "hi": "1/25"
+        },
+        {
+          "en": "1/100",
+          "hi": "1/100"
+        },
+        {
+          "en": "2/25",
+          "hi": "2/25"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two coils have self-inductances L₁ = 4 mH and L₂ = 9 mH with zero flux leakage (coupling coefficient k = 1). Find their mutual inductance M.",
+        "hi": "दो कुंडलियों के स्व-प्रेरकत्व L₁ = 4 mH और L₂ = 9 mH हैं तथा फ्लक्स क्षरण शून्य है (युग्मन गुणांक k = 1)। उनका अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 mH",
+          "hi": "6 mH"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q078",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.4 T magnetic field for an Olympiad physics problem. Find the EMF between its center and rim.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 4 m लंबी धातु की तीली एक सिरे के परितः 0.4 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 V",
+          "hi": "128 V"
+        },
+        {
+          "en": "32 V",
+          "hi": "32 V"
+        },
+        {
+          "en": "64 V",
+          "hi": "64 V"
+        },
+        {
+          "en": "66 V",
+          "hi": "66 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q079",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a JEE Main mechanics setup has inductance 40 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q080",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s during a high-precision sensor calibration. Calculate the average induced EMF.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q081",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 6 m/s perpendicular to a 0.7 T magnetic field on a low-friction air track. Find the motional EMF across its ends.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 0.7 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 6 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.88 V",
+          "hi": "5.88 V"
+        },
+        {
+          "en": "1.47 V",
+          "hi": "1.47 V"
+        },
+        {
+          "en": "2.94 V",
+          "hi": "2.94 V"
+        },
+        {
+          "en": "3.44 V",
+          "hi": "3.44 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q082",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 5 A in an evacuated glass tube. Calculate the magnetic energy stored in it.",
+        "hi": "एक निर्वातित कांच की नली में 2 H स्वप्रेरकत्व के प्रेरक में 5 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "31 J",
+          "hi": "31 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q083",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 6 A in 0.5 s across a uniform field region. Find the magnitude of self-induced EMF.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 V",
+          "hi": "36/5 V"
+        },
+        {
+          "en": "18/5 V",
+          "hi": "18/5 V"
+        },
+        {
+          "en": "9/5 V",
+          "hi": "9/5 V"
+        },
+        {
+          "en": "28/5 V",
+          "hi": "28/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q084",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 8 Ω undergoes a flux change of 0.4 Wb at a standard reference temperature. How much induced charge circulates?",
+        "hi": "एक मानक संदर्भ ताप पर 8 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        },
+        {
+          "en": "3/4 C",
+          "hi": "3/4 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        },
+        {
+          "en": "5/2 C",
+          "hi": "5/2 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q085",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s in a multi-stage experimental setup, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 H",
+          "hi": "15 H"
+        },
+        {
+          "en": "15/2 H",
+          "hi": "15/2 H"
+        },
+        {
+          "en": "15/4 H",
+          "hi": "15/4 H"
+        },
+        {
+          "en": "120 H",
+          "hi": "120 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q086",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s along a calibrated metric scale. Calculate the average induced EMF.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q087",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 7 m/s perpendicular to a 0.3 T magnetic field in a university physics demonstration. Find the motional EMF across its ends.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 0.7 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 7 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.94 V",
+          "hi": "2.94 V"
+        },
+        {
+          "en": "0.73 V",
+          "hi": "0.73 V"
+        },
+        {
+          "en": "1.97 V",
+          "hi": "1.97 V"
+        },
+        {
+          "en": "1.47 V",
+          "hi": "1.47 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q088",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 6 A in 0.5 s inside an acoustic-isolated bay. Find the magnitude of self-induced EMF.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q089",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 6 Ω undergoes a flux change of 0.4 Wb for a quantitative verification check. How much induced charge circulates?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 6 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 C",
+          "hi": "10/3 C"
+        },
+        {
+          "en": "20/3 C",
+          "hi": "20/3 C"
+        },
+        {
+          "en": "5/3 C",
+          "hi": "5/3 C"
+        },
+        {
+          "en": "13/3 C",
+          "hi": "13/3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q090",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a textbook benchmark exercise has inductance 20 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "5/2 ms",
+          "hi": "5/2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q091",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s in a diagnostic sensor test. Calculate the average induced EMF.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q092",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 5 A under ambient laboratory conditions. Calculate the magnetic energy stored in it.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 10 H स्वप्रेरकत्व के प्रेरक में 5 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 J",
+          "hi": "125 J"
+        },
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "131 J",
+          "hi": "131 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q093",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 6 A in 0.5 s during a standard NCERT verification. Find the magnitude of self-induced EMF.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84/5 V",
+          "hi": "84/5 V"
+        },
+        {
+          "en": "42/5 V",
+          "hi": "42/5 V"
+        },
+        {
+          "en": "21/5 V",
+          "hi": "21/5 V"
+        },
+        {
+          "en": "52/5 V",
+          "hi": "52/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q094",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 9 Ω undergoes a flux change of 0.4 Wb on a rigid steel mounting frame. How much induced charge circulates?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 9 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/9 C",
+          "hi": "4/9 C"
+        },
+        {
+          "en": "8/9 C",
+          "hi": "8/9 C"
+        },
+        {
+          "en": "2/9 C",
+          "hi": "2/9 C"
+        },
+        {
+          "en": "13/9 C",
+          "hi": "13/9 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q095",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.3 T magnetic field using an automated optical tracker. Find the EMF between its center and rim.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 4 m लंबी धातु की तीली एक सिरे के परितः 0.3 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 V",
+          "hi": "96 V"
+        },
+        {
+          "en": "24 V",
+          "hi": "24 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "48 V",
+          "hi": "48 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q096",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit along a smooth parabolic guideway has inductance 40 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q097",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s within an undergraduate mechanics lab. Calculate the average induced EMF.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q098",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 9 m/s perpendicular to a 0.7 T magnetic field during a competitive mock drill. Find the motional EMF across its ends.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 0.7 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.82 V",
+          "hi": "8.82 V"
+        },
+        {
+          "en": "2.21 V",
+          "hi": "2.21 V"
+        },
+        {
+          "en": "4.41 V",
+          "hi": "4.41 V"
+        },
+        {
+          "en": "4.91 V",
+          "hi": "4.91 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q099",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 5 A with a digital strobe timer. Calculate the magnetic energy stored in it.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 2 H स्वप्रेरकत्व के प्रेरक में 5 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "31 J",
+          "hi": "31 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q100",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 6 A in 0.5 s across a horizontal marble slab. Find the magnitude of self-induced EMF.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 6 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 V",
+          "hi": "36/5 V"
+        },
+        {
+          "en": "9/5 V",
+          "hi": "9/5 V"
+        },
+        {
+          "en": "18/5 V",
+          "hi": "18/5 V"
+        },
+        {
+          "en": "28/5 V",
+          "hi": "28/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q101",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 7 Ω undergoes a flux change of 0.4 Wb in a closed cylindrical vessel. How much induced charge circulates?",
+        "hi": "एक बंद बेलनाकार पात्र में 7 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12/7 C",
+          "hi": "12/7 C"
+        },
+        {
+          "en": "24/7 C",
+          "hi": "24/7 C"
+        },
+        {
+          "en": "6/7 C",
+          "hi": "6/7 C"
+        },
+        {
+          "en": "19/7 C",
+          "hi": "19/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q102",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s on a friction-compensated track, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 H",
+          "hi": "15 H"
+        },
+        {
+          "en": "15/2 H",
+          "hi": "15/2 H"
+        },
+        {
+          "en": "15/4 H",
+          "hi": "15/4 H"
+        },
+        {
+          "en": "120 H",
+          "hi": "120 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q103",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a ballistic range measurement has inductance 60 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 ms",
+          "hi": "300 ms"
+        },
+        {
+          "en": "24 ms",
+          "hi": "24 ms"
+        },
+        {
+          "en": "6 ms",
+          "hi": "6 ms"
+        },
+        {
+          "en": "12 ms",
+          "hi": "12 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q104",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.8 m moves at 10 m/s perpendicular to a 0.3 T magnetic field in an aerospace trajectory simulation. Find the motional EMF across its ends.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 0.8 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 10 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 V",
+          "hi": "2.40 V"
+        },
+        {
+          "en": "4.80 V",
+          "hi": "4.80 V"
+        },
+        {
+          "en": "1.20 V",
+          "hi": "1.20 V"
+        },
+        {
+          "en": "2.90 V",
+          "hi": "2.90 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q105",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 6 A within a vacuum chamber setup. Calculate the magnetic energy stored in it.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 6 H स्वप्रेरकत्व के प्रेरक में 6 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 J",
+          "hi": "216 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "114 J",
+          "hi": "114 J"
+        },
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q106",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 7 A in 0.5 s during a rigid-body dynamics trial. Find the magnitude of self-induced EMF.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "7/2 V",
+          "hi": "7/2 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q107",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 5 Ω undergoes a flux change of 0.5 Wb in a precision calorimetry rig. How much induced charge circulates?",
+        "hi": "एक सटीक ऊष्मामिति रिग में 5 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 C",
+          "hi": "10 C"
+        },
+        {
+          "en": "5 C",
+          "hi": "5 C"
+        },
+        {
+          "en": "5/2 C",
+          "hi": "5/2 C"
+        },
+        {
+          "en": "6 C",
+          "hi": "6 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q108",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s across an electromagnetic test bench, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 H",
+          "hi": "42/5 H"
+        },
+        {
+          "en": "84/5 H",
+          "hi": "84/5 H"
+        },
+        {
+          "en": "21/5 H",
+          "hi": "21/5 H"
+        },
+        {
+          "en": "210 H",
+          "hi": "210 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q109",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a rotational inertia experiment has inductance 20 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "2 ms",
+          "hi": "2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q110",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.5 Wb in 0.2 s during a thermodynamic cycle run. Calculate the average induced EMF.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.5 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q111",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.8 m moves at 4 m/s perpendicular to a 0.5 T magnetic field inside a Helmholtz coil assembly. Find the motional EMF across its ends.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 0.8 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 4 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.60 V",
+          "hi": "1.60 V"
+        },
+        {
+          "en": "3.20 V",
+          "hi": "3.20 V"
+        },
+        {
+          "en": "0.80 V",
+          "hi": "0.80 V"
+        },
+        {
+          "en": "2.10 V",
+          "hi": "2.10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q112",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 7 A in 0.5 s with a thin glass lens system. Find the magnitude of self-induced EMF.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49/5 V",
+          "hi": "49/5 V"
+        },
+        {
+          "en": "98/5 V",
+          "hi": "98/5 V"
+        },
+        {
+          "en": "49/10 V",
+          "hi": "49/10 V"
+        },
+        {
+          "en": "59/5 V",
+          "hi": "59/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q113",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 8 Ω undergoes a flux change of 0.5 Wb under steady-state laboratory conditions. How much induced charge circulates?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 8 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4 C",
+          "hi": "5/4 C"
+        },
+        {
+          "en": "5/16 C",
+          "hi": "5/16 C"
+        },
+        {
+          "en": "5/8 C",
+          "hi": "5/8 C"
+        },
+        {
+          "en": "13/8 C",
+          "hi": "13/8 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q114",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s for an Olympiad physics problem, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 H",
+          "hi": "36/5 H"
+        },
+        {
+          "en": "9/5 H",
+          "hi": "9/5 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        },
+        {
+          "en": "18/5 H",
+          "hi": "18/5 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q115",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a high-precision sensor calibration has inductance 40 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "16 ms",
+          "hi": "16 ms"
+        },
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q116",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.5 Wb in 0.2 s on a low-friction air track. Calculate the average induced EMF.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.5 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q117",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.8 m moves at 5 m/s perpendicular to a 0.7 T magnetic field in an evacuated glass tube. Find the motional EMF across its ends.",
+        "hi": "एक निर्वातित कांच की नली में 0.8 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 5 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.60 V",
+          "hi": "5.60 V"
+        },
+        {
+          "en": "2.80 V",
+          "hi": "2.80 V"
+        },
+        {
+          "en": "1.40 V",
+          "hi": "1.40 V"
+        },
+        {
+          "en": "3.30 V",
+          "hi": "3.30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q118",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 6 A across a uniform field region. Calculate the magnetic energy stored in it.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 2 H स्वप्रेरकत्व के प्रेरक में 6 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q119",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 7 A in 0.5 s at a standard reference temperature. Find the magnitude of self-induced EMF.",
+        "hi": "एक मानक संदर्भ ताप पर 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 V",
+          "hi": "42/5 V"
+        },
+        {
+          "en": "21/5 V",
+          "hi": "21/5 V"
+        },
+        {
+          "en": "21/10 V",
+          "hi": "21/10 V"
+        },
+        {
+          "en": "31/5 V",
+          "hi": "31/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q120",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 6 Ω undergoes a flux change of 0.5 Wb in a multi-stage experimental setup. How much induced charge circulates?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 6 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 C",
+          "hi": "5 C"
+        },
+        {
+          "en": "5/2 C",
+          "hi": "5/2 C"
+        },
+        {
+          "en": "5/4 C",
+          "hi": "5/4 C"
+        },
+        {
+          "en": "7/2 C",
+          "hi": "7/2 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q121",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 25 rad/s perpendicular to a 0.5 T magnetic field within a shielded copper enclosure. Find the EMF between its center and rim.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 4 m लंबी धातु की तीली एक सिरे के परितः 0.5 T चुंबकीय क्षेत्र के लंबवत 25 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 V",
+          "hi": "200 V"
+        },
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "102 V",
+          "hi": "102 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q122",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit along a calibrated metric scale has inductance 60 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 ms",
+          "hi": "300 ms"
+        },
+        {
+          "en": "24 ms",
+          "hi": "24 ms"
+        },
+        {
+          "en": "12 ms",
+          "hi": "12 ms"
+        },
+        {
+          "en": "6 ms",
+          "hi": "6 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q123",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.5 Wb in 0.2 s in a university physics demonstration. Calculate the average induced EMF.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.5 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q124",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 6 A inside an acoustic-isolated bay. Calculate the magnetic energy stored in it.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 6 H स्वप्रेरकत्व के प्रेरक में 6 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "216 J",
+          "hi": "216 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "114 J",
+          "hi": "114 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q125",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 7 A in 0.5 s for a quantitative verification check. Find the magnitude of self-induced EMF.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "7/2 V",
+          "hi": "7/2 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q126",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 25 rad/s perpendicular to a 0.3 T magnetic field during a textbook benchmark exercise. Find the EMF between its center and rim.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 4 m लंबी धातु की तीली एक सिरे के परितः 0.3 T चुंबकीय क्षेत्र के लंबवत 25 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "62 V",
+          "hi": "62 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q127",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a diagnostic sensor test has inductance 20 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        },
+        {
+          "en": "2 ms",
+          "hi": "2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q128",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.5 Wb in 0.2 s across a calibrated measurement zone. Calculate the average induced EMF.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.5 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q129",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.8 m moves at 7 m/s perpendicular to a 0.5 T magnetic field under ambient laboratory conditions. Find the motional EMF across its ends.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 0.8 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 7 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.60 V",
+          "hi": "5.60 V"
+        },
+        {
+          "en": "1.40 V",
+          "hi": "1.40 V"
+        },
+        {
+          "en": "3.30 V",
+          "hi": "3.30 V"
+        },
+        {
+          "en": "2.80 V",
+          "hi": "2.80 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q130",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 6 A during a standard NCERT verification. Calculate the magnetic energy stored in it.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 10 H स्वप्रेरकत्व के प्रेरक में 6 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 J",
+          "hi": "360 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "186 J",
+          "hi": "186 J"
+        },
+        {
+          "en": "180 J",
+          "hi": "180 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q131",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 7 A in 0.5 s on a rigid steel mounting frame. Find the magnitude of self-induced EMF.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "98/5 V",
+          "hi": "98/5 V"
+        },
+        {
+          "en": "49/10 V",
+          "hi": "49/10 V"
+        },
+        {
+          "en": "59/5 V",
+          "hi": "59/5 V"
+        },
+        {
+          "en": "49/5 V",
+          "hi": "49/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q132",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 7 Ω undergoes a flux change of 0.5 Wb inside a temperature-regulated hood. How much induced charge circulates?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 7 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/7 C",
+          "hi": "5/7 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        },
+        {
+          "en": "5/14 C",
+          "hi": "5/14 C"
+        },
+        {
+          "en": "12/7 C",
+          "hi": "12/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q133",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s using an automated optical tracker, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 H",
+          "hi": "36/5 H"
+        },
+        {
+          "en": "9/5 H",
+          "hi": "9/5 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        },
+        {
+          "en": "18/5 H",
+          "hi": "18/5 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q134",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 25 rad/s perpendicular to a 0.6 T magnetic field along a smooth parabolic guideway. Find the EMF between its center and rim.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 4 m लंबी धातु की तीली एक सिरे के परितः 0.6 T चुंबकीय क्षेत्र के लंबवत 25 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "240 V",
+          "hi": "240 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "122 V",
+          "hi": "122 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q135",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit within an undergraduate mechanics lab has inductance 40 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "16 ms",
+          "hi": "16 ms"
+        },
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q136",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.5 Wb in 0.2 s during a competitive mock drill. Calculate the average induced EMF.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.5 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 V",
+          "hi": "100 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        },
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q137",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.8 m moves at 8 m/s perpendicular to a 0.7 T magnetic field with a digital strobe timer. Find the motional EMF across its ends.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 0.8 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 8 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.96 V",
+          "hi": "8.96 V"
+        },
+        {
+          "en": "4.48 V",
+          "hi": "4.48 V"
+        },
+        {
+          "en": "2.24 V",
+          "hi": "2.24 V"
+        },
+        {
+          "en": "4.98 V",
+          "hi": "4.98 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q138",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 6 A across a horizontal marble slab. Calculate the magnetic energy stored in it.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 2 H स्वप्रेरकत्व के प्रेरक में 6 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q139",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 7 A in 0.5 s in a closed cylindrical vessel. Find the magnitude of self-induced EMF.",
+        "hi": "एक बंद बेलनाकार पात्र में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 7 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42/5 V",
+          "hi": "42/5 V"
+        },
+        {
+          "en": "21/10 V",
+          "hi": "21/10 V"
+        },
+        {
+          "en": "21/5 V",
+          "hi": "21/5 V"
+        },
+        {
+          "en": "31/5 V",
+          "hi": "31/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q140",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 5 Ω undergoes a flux change of 0.5 Wb on a friction-compensated track. How much induced charge circulates?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 5 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 C",
+          "hi": "6 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        },
+        {
+          "en": "4 C",
+          "hi": "4 C"
+        },
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q141",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 6 A/s in a kinematics lab apparatus, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में प्राथमिक कुंडली में धारा 6 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 H",
+          "hi": "10 H"
+        },
+        {
+          "en": "5 H",
+          "hi": "5 H"
+        },
+        {
+          "en": "5/2 H",
+          "hi": "5/2 H"
+        },
+        {
+          "en": "180 H",
+          "hi": "180 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q142",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.6 Wb in 0.2 s in an aerospace trajectory simulation. Calculate the average induced EMF.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.6 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "65 V",
+          "hi": "65 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q143",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.9 m moves at 9 m/s perpendicular to a 0.3 T magnetic field within a vacuum chamber setup. Find the motional EMF across its ends.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 0.9 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.86 V",
+          "hi": "4.86 V"
+        },
+        {
+          "en": "1.22 V",
+          "hi": "1.22 V"
+        },
+        {
+          "en": "2.43 V",
+          "hi": "2.43 V"
+        },
+        {
+          "en": "2.93 V",
+          "hi": "2.93 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q144",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 7 A during a rigid-body dynamics trial. Calculate the magnetic energy stored in it.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 6 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "147 J",
+          "hi": "147 J"
+        },
+        {
+          "en": "294 J",
+          "hi": "294 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        },
+        {
+          "en": "153 J",
+          "hi": "153 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q145",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 8 A in 0.5 s in a precision calorimetry rig. Find the magnitude of self-induced EMF.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 8 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 V",
+          "hi": "16 V"
+        },
+        {
+          "en": "4 V",
+          "hi": "4 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q146",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 8 Ω undergoes a flux change of 0.6 Wb across an electromagnetic test bench. How much induced charge circulates?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 8 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.6 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/2 C",
+          "hi": "15/2 C"
+        },
+        {
+          "en": "15/4 C",
+          "hi": "15/4 C"
+        },
+        {
+          "en": "15/8 C",
+          "hi": "15/8 C"
+        },
+        {
+          "en": "19/4 C",
+          "hi": "19/4 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q147",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a thermodynamic cycle run has inductance 20 mH and resistance 6 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 6 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "5/3 ms",
+          "hi": "5/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q148",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.6 Wb in 0.2 s inside a Helmholtz coil assembly. Calculate the average induced EMF.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.6 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "65 V",
+          "hi": "65 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q149",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 7 A with a thin glass lens system. Calculate the magnetic energy stored in it.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 10 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "490 J",
+          "hi": "490 J"
+        },
+        {
+          "en": "245 J",
+          "hi": "245 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        },
+        {
+          "en": "251 J",
+          "hi": "251 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q150",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 6 Ω undergoes a flux change of 0.6 Wb for an Olympiad physics problem. How much induced charge circulates?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 6 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.6 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        },
+        {
+          "en": "2 C",
+          "hi": "2 C"
+        },
+        {
+          "en": "1/2 C",
+          "hi": "1/2 C"
+        },
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A conducting bar of mass 0.1 kg and length 1 m slides smoothly down parallel rails inclined at 30° connected at the top by a 2 Ω resistor, in a magnetic field B = 1 T perpendicular to the plane of the rails (g = 10 m/s²). Find its terminal velocity.",
+        "hi": "0.1 kg द्रव्यमान और 1 m लंबाई की एक चालक छड़ 30° आनत समानांतर पटरियों पर चिकने ढंग से नीचे फिसलती है, जो शीर्ष पर 2 Ω प्रतिरोध से जुड़ी हैं (पटरियों के तल के लंबवत B = 1 T, g = 10 m/s²)। सीमांत वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a series R-L circuit connected to a DC battery of EMF E, at the instant when the current reaches 1/2 of its steady-state value I₀ = E/R, what is the ratio of the rate of energy storage in the inductor to the rate of Joule heating in the resistor?",
+        "hi": "DC बैटरी से जुड़े श्रेणी R-L परिपथ में जिस क्षण धारा अपने स्थायी मान I₀ = E/R के 1/2 तक पहुँचती है, उस क्षण प्रेरक में ऊर्जा संचय की दर और प्रतिरोध में जूल तापन की दर का अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q153",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 6 A/s in a JEE Main mechanics setup, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में प्राथमिक कुंडली में धारा 6 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        },
+        {
+          "en": "3/2 H",
+          "hi": "3/2 H"
+        },
+        {
+          "en": "108 H",
+          "hi": "108 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q154",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit on a low-friction air track has inductance 40 mH and resistance 6 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 6 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q155",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.6 Wb in 0.2 s in an evacuated glass tube. Calculate the average induced EMF.",
+        "hi": "एक निर्वातित कांच की नली में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.6 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "65 V",
+          "hi": "65 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q156",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.9 m moves at 4 m/s perpendicular to a 0.7 T magnetic field across a uniform field region. Find the motional EMF across its ends.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 0.9 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 4 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.04 V",
+          "hi": "5.04 V"
+        },
+        {
+          "en": "1.26 V",
+          "hi": "1.26 V"
+        },
+        {
+          "en": "3.02 V",
+          "hi": "3.02 V"
+        },
+        {
+          "en": "2.52 V",
+          "hi": "2.52 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q157",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 7 A at a standard reference temperature. Calculate the magnetic energy stored in it.",
+        "hi": "एक मानक संदर्भ ताप पर 2 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "98 J",
+          "hi": "98 J"
+        },
+        {
+          "en": "49 J",
+          "hi": "49 J"
+        },
+        {
+          "en": "14 J",
+          "hi": "14 J"
+        },
+        {
+          "en": "55 J",
+          "hi": "55 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q158",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 8 A in 0.5 s in a multi-stage experimental setup. Find the magnitude of self-induced EMF.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 8 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48/5 V",
+          "hi": "48/5 V"
+        },
+        {
+          "en": "12/5 V",
+          "hi": "12/5 V"
+        },
+        {
+          "en": "24/5 V",
+          "hi": "24/5 V"
+        },
+        {
+          "en": "34/5 V",
+          "hi": "34/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q159",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 6 A/s within a shielded copper enclosure, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर प्राथमिक कुंडली में धारा 6 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 H",
+          "hi": "10 H"
+        },
+        {
+          "en": "5/2 H",
+          "hi": "5/2 H"
+        },
+        {
+          "en": "180 H",
+          "hi": "180 H"
+        },
+        {
+          "en": "5 H",
+          "hi": "5 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q160",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a university physics demonstration has inductance 60 mH and resistance 6 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 6 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 ms",
+          "hi": "360 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q161",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.9 m moves at 5 m/s perpendicular to a 0.3 T magnetic field inside an acoustic-isolated bay. Find the motional EMF across its ends.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 0.9 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 5 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.70 V",
+          "hi": "2.70 V"
+        },
+        {
+          "en": "0.68 V",
+          "hi": "0.68 V"
+        },
+        {
+          "en": "1.85 V",
+          "hi": "1.85 V"
+        },
+        {
+          "en": "1.35 V",
+          "hi": "1.35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q162",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 7 A for a quantitative verification check. Calculate the magnetic energy stored in it.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 6 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "147 J",
+          "hi": "147 J"
+        },
+        {
+          "en": "294 J",
+          "hi": "294 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        },
+        {
+          "en": "153 J",
+          "hi": "153 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q163",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 8 A in 0.5 s on a precision leveled platform. Find the magnitude of self-induced EMF.",
+        "hi": "एक सटीक समतल मंच पर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 8 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 V",
+          "hi": "16 V"
+        },
+        {
+          "en": "4 V",
+          "hi": "4 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q164",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 7 Ω undergoes a flux change of 0.6 Wb within a shielded experimental rig. How much induced charge circulates?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 7 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.6 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60/7 C",
+          "hi": "60/7 C"
+        },
+        {
+          "en": "15/7 C",
+          "hi": "15/7 C"
+        },
+        {
+          "en": "30/7 C",
+          "hi": "30/7 C"
+        },
+        {
+          "en": "37/7 C",
+          "hi": "37/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q165",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 6 A/s during a textbook benchmark exercise, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान प्राथमिक कुंडली में धारा 6 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 H",
+          "hi": "14 H"
+        },
+        {
+          "en": "7/2 H",
+          "hi": "7/2 H"
+        },
+        {
+          "en": "7 H",
+          "hi": "7 H"
+        },
+        {
+          "en": "252 H",
+          "hi": "252 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q166",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit across a calibrated measurement zone has inductance 20 mH and resistance 6 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 6 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "5/3 ms",
+          "hi": "5/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q167",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.6 Wb in 0.2 s under ambient laboratory conditions. Calculate the average induced EMF.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.6 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "65 V",
+          "hi": "65 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q168",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.9 m moves at 6 m/s perpendicular to a 0.5 T magnetic field during a standard NCERT verification. Find the motional EMF across its ends.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 0.9 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 6 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.40 V",
+          "hi": "5.40 V"
+        },
+        {
+          "en": "1.35 V",
+          "hi": "1.35 V"
+        },
+        {
+          "en": "2.70 V",
+          "hi": "2.70 V"
+        },
+        {
+          "en": "3.20 V",
+          "hi": "3.20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q169",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 7 A on a rigid steel mounting frame. Calculate the magnetic energy stored in it.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 10 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "490 J",
+          "hi": "490 J"
+        },
+        {
+          "en": "245 J",
+          "hi": "245 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        },
+        {
+          "en": "251 J",
+          "hi": "251 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q170",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 8 A in 0.5 s inside a temperature-regulated hood. Find the magnitude of self-induced EMF.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 8 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112/5 V",
+          "hi": "112/5 V"
+        },
+        {
+          "en": "28/5 V",
+          "hi": "28/5 V"
+        },
+        {
+          "en": "66/5 V",
+          "hi": "66/5 V"
+        },
+        {
+          "en": "56/5 V",
+          "hi": "56/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q171",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 5 Ω undergoes a flux change of 0.6 Wb using an automated optical tracker. How much induced charge circulates?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 5 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.6 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 C",
+          "hi": "6/5 C"
+        },
+        {
+          "en": "12/5 C",
+          "hi": "12/5 C"
+        },
+        {
+          "en": "3/5 C",
+          "hi": "3/5 C"
+        },
+        {
+          "en": "11/5 C",
+          "hi": "11/5 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q172",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 6 A/s along a smooth parabolic guideway, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश प्राथमिक कुंडली में धारा 6 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        },
+        {
+          "en": "3/2 H",
+          "hi": "3/2 H"
+        },
+        {
+          "en": "108 H",
+          "hi": "108 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q173",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a competitive mock drill has inductance 40 mH and resistance 6 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 6 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q174",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.6 Wb in 0.2 s with a digital strobe timer. Calculate the average induced EMF.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.6 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 V",
+          "hi": "120 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "65 V",
+          "hi": "65 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q175",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 7 A in a closed cylindrical vessel. Calculate the magnetic energy stored in it.",
+        "hi": "एक बंद बेलनाकार पात्र में 2 H स्वप्रेरकत्व के प्रेरक में 7 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "98 J",
+          "hi": "98 J"
+        },
+        {
+          "en": "14 J",
+          "hi": "14 J"
+        },
+        {
+          "en": "55 J",
+          "hi": "55 J"
+        },
+        {
+          "en": "49 J",
+          "hi": "49 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q176",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 8 A in 0.5 s on a friction-compensated track. Find the magnitude of self-induced EMF.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 8 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/5 V",
+          "hi": "24/5 V"
+        },
+        {
+          "en": "48/5 V",
+          "hi": "48/5 V"
+        },
+        {
+          "en": "12/5 V",
+          "hi": "12/5 V"
+        },
+        {
+          "en": "34/5 V",
+          "hi": "34/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q177",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 8 Ω undergoes a flux change of 0.2 Wb in a kinematics lab apparatus. How much induced charge circulates?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 8 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.2 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4 C",
+          "hi": "3/4 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        },
+        {
+          "en": "3/8 C",
+          "hi": "3/8 C"
+        },
+        {
+          "en": "7/4 C",
+          "hi": "7/4 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q178",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 2 A/s during a ballistic range measurement, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान प्राथमिक कुंडली में धारा 2 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 H",
+          "hi": "30 H"
+        },
+        {
+          "en": "15/2 H",
+          "hi": "15/2 H"
+        },
+        {
+          "en": "60 H",
+          "hi": "60 H"
+        },
+        {
+          "en": "15 H",
+          "hi": "15 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q179",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in an aerospace trajectory simulation has inductance 60 mH and resistance 2 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 2 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "15 ms",
+          "hi": "15 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q180",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.7 Wb in 0.2 s within a vacuum chamber setup. Calculate the average induced EMF.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.7 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q181",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 1.0 m moves at 8 m/s perpendicular to a 0.3 T magnetic field during a rigid-body dynamics trial. Find the motional EMF across its ends.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 1.0 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 8 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.80 V",
+          "hi": "4.80 V"
+        },
+        {
+          "en": "1.20 V",
+          "hi": "1.20 V"
+        },
+        {
+          "en": "2.40 V",
+          "hi": "2.40 V"
+        },
+        {
+          "en": "2.90 V",
+          "hi": "2.90 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q182",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 8 A in a precision calorimetry rig. Calculate the magnetic energy stored in it.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 6 H स्वप्रेरकत्व के प्रेरक में 8 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "384 J",
+          "hi": "384 J"
+        },
+        {
+          "en": "192 J",
+          "hi": "192 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "198 J",
+          "hi": "198 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q183",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 9 A in 0.5 s across an electromagnetic test bench. Find the magnitude of self-induced EMF.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 9 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 V",
+          "hi": "18 V"
+        },
+        {
+          "en": "9/2 V",
+          "hi": "9/2 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q184",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 6 Ω undergoes a flux change of 0.2 Wb on an optical bench alignment. How much induced charge circulates?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 6 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.2 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 C",
+          "hi": "5/3 C"
+        },
+        {
+          "en": "10/3 C",
+          "hi": "10/3 C"
+        },
+        {
+          "en": "5/6 C",
+          "hi": "5/6 C"
+        },
+        {
+          "en": "8/3 C",
+          "hi": "8/3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q185",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 2 A/s in a rotational inertia experiment, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में प्राथमिक कुंडली में धारा 2 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 H",
+          "hi": "21 H"
+        },
+        {
+          "en": "42 H",
+          "hi": "42 H"
+        },
+        {
+          "en": "21/2 H",
+          "hi": "21/2 H"
+        },
+        {
+          "en": "84 H",
+          "hi": "84 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q186",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit inside a Helmholtz coil assembly has inductance 20 mH and resistance 2 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 2 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q187",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 1.0 m moves at 9 m/s perpendicular to a 0.5 T magnetic field with a thin glass lens system. Find the motional EMF across its ends.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 1.0 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.00 V",
+          "hi": "9.00 V"
+        },
+        {
+          "en": "4.50 V",
+          "hi": "4.50 V"
+        },
+        {
+          "en": "2.25 V",
+          "hi": "2.25 V"
+        },
+        {
+          "en": "5.00 V",
+          "hi": "5.00 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q188",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 9 A in 0.5 s for an Olympiad physics problem. Find the magnitude of self-induced EMF.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 9 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126/5 V",
+          "hi": "126/5 V"
+        },
+        {
+          "en": "63/5 V",
+          "hi": "63/5 V"
+        },
+        {
+          "en": "63/10 V",
+          "hi": "63/10 V"
+        },
+        {
+          "en": "73/5 V",
+          "hi": "73/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q189",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 9 Ω undergoes a flux change of 0.2 Wb in a JEE Main mechanics setup. How much induced charge circulates?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 9 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.2 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/9 C",
+          "hi": "2/9 C"
+        },
+        {
+          "en": "4/9 C",
+          "hi": "4/9 C"
+        },
+        {
+          "en": "1/9 C",
+          "hi": "1/9 C"
+        },
+        {
+          "en": "11/9 C",
+          "hi": "11/9 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q190",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 2 A/s during a high-precision sensor calibration, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान प्राथमिक कुंडली में धारा 2 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 H",
+          "hi": "9 H"
+        },
+        {
+          "en": "18 H",
+          "hi": "18 H"
+        },
+        {
+          "en": "9/2 H",
+          "hi": "9/2 H"
+        },
+        {
+          "en": "36 H",
+          "hi": "36 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q191",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 35 rad/s perpendicular to a 0.3 T magnetic field on a low-friction air track. Find the EMF between its center and rim.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 4 m लंबी धातु की तीली एक सिरे के परितः 0.3 T चुंबकीय क्षेत्र के लंबवत 35 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168 V",
+          "hi": "168 V"
+        },
+        {
+          "en": "84 V",
+          "hi": "84 V"
+        },
+        {
+          "en": "42 V",
+          "hi": "42 V"
+        },
+        {
+          "en": "86 V",
+          "hi": "86 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q192",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in an evacuated glass tube has inductance 40 mH and resistance 2 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक निर्वातित कांच की नली में एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 2 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q193",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.7 Wb in 0.2 s across a uniform field region. Calculate the average induced EMF.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.7 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q194",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 8 A in a multi-stage experimental setup. Calculate the magnetic energy stored in it.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 2 H स्वप्रेरकत्व के प्रेरक में 8 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 J",
+          "hi": "128 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q195",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 2 A/s along a calibrated metric scale, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश प्राथमिक कुंडली में धारा 2 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 H",
+          "hi": "30 H"
+        },
+        {
+          "en": "15/2 H",
+          "hi": "15/2 H"
+        },
+        {
+          "en": "15 H",
+          "hi": "15 H"
+        },
+        {
+          "en": "60 H",
+          "hi": "60 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q196",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.7 Wb in 0.2 s inside an acoustic-isolated bay. Calculate the average induced EMF.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.7 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q197",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 1.0 m moves at 4 m/s perpendicular to a 0.3 T magnetic field for a quantitative verification check. Find the motional EMF across its ends.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 1.0 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 4 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 V",
+          "hi": "2.40 V"
+        },
+        {
+          "en": "1.20 V",
+          "hi": "1.20 V"
+        },
+        {
+          "en": "0.60 V",
+          "hi": "0.60 V"
+        },
+        {
+          "en": "1.70 V",
+          "hi": "1.70 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q198",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 9 A in 0.5 s within a shielded experimental rig. Find the magnitude of self-induced EMF.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 9 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 V",
+          "hi": "18 V"
+        },
+        {
+          "en": "9/2 V",
+          "hi": "9/2 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q199",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 5 Ω undergoes a flux change of 0.2 Wb during a textbook benchmark exercise. How much induced charge circulates?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 5 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.2 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 C",
+          "hi": "4 C"
+        },
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        },
+        {
+          "en": "2 C",
+          "hi": "2 C"
+        },
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q200",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit under ambient laboratory conditions has inductance 20 mH and resistance 2 Ω. Calculate its inductive time constant τ.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 2 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q201",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.7 Wb in 0.2 s during a standard NCERT verification. Calculate the average induced EMF.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.7 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q202",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 1.0 m moves at 5 m/s perpendicular to a 0.5 T magnetic field on a rigid steel mounting frame. Find the motional EMF across its ends.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 1.0 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 5 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.00 V",
+          "hi": "5.00 V"
+        },
+        {
+          "en": "1.25 V",
+          "hi": "1.25 V"
+        },
+        {
+          "en": "2.50 V",
+          "hi": "2.50 V"
+        },
+        {
+          "en": "3.00 V",
+          "hi": "3.00 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q203",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 8 A inside a temperature-regulated hood. Calculate the magnetic energy stored in it.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 10 H स्वप्रेरकत्व के प्रेरक में 8 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "640 J",
+          "hi": "640 J"
+        },
+        {
+          "en": "320 J",
+          "hi": "320 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "326 J",
+          "hi": "326 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q204",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 9 A in 0.5 s using an automated optical tracker. Find the magnitude of self-induced EMF.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 9 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126/5 V",
+          "hi": "126/5 V"
+        },
+        {
+          "en": "63/5 V",
+          "hi": "63/5 V"
+        },
+        {
+          "en": "63/10 V",
+          "hi": "63/10 V"
+        },
+        {
+          "en": "73/5 V",
+          "hi": "73/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q205",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 8 Ω undergoes a flux change of 0.2 Wb along a smooth parabolic guideway. How much induced charge circulates?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 8 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.2 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 C",
+          "hi": "1/2 C"
+        },
+        {
+          "en": "1/4 C",
+          "hi": "1/4 C"
+        },
+        {
+          "en": "1/8 C",
+          "hi": "1/8 C"
+        },
+        {
+          "en": "5/4 C",
+          "hi": "5/4 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q206",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit with a digital strobe timer has inductance 40 mH and resistance 2 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 2 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q207",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.7 Wb in 0.2 s across a horizontal marble slab. Calculate the average induced EMF.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.7 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 V",
+          "hi": "140 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q208",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 1.0 m moves at 6 m/s perpendicular to a 0.7 T magnetic field in a closed cylindrical vessel. Find the motional EMF across its ends.",
+        "hi": "एक बंद बेलनाकार पात्र में 1.0 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 6 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.20 V",
+          "hi": "4.20 V"
+        },
+        {
+          "en": "8.40 V",
+          "hi": "8.40 V"
+        },
+        {
+          "en": "2.10 V",
+          "hi": "2.10 V"
+        },
+        {
+          "en": "4.70 V",
+          "hi": "4.70 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q209",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 10 A in 0.5 s in a kinematics lab apparatus. Find the magnitude of self-induced EMF.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 10 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q210",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 6 Ω undergoes a flux change of 0.3 Wb during a ballistic range measurement. How much induced charge circulates?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 6 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 C",
+          "hi": "3 C"
+        },
+        {
+          "en": "3/4 C",
+          "hi": "3/4 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        },
+        {
+          "en": "5/2 C",
+          "hi": "5/2 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q211",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit within a vacuum chamber setup has inductance 60 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q212",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s during a rigid-body dynamics trial. Calculate the average induced EMF.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q213",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.5 m moves at 7 m/s perpendicular to a 0.3 T magnetic field in a precision calorimetry rig. Find the motional EMF across its ends.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 0.5 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 7 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.10 V",
+          "hi": "2.10 V"
+        },
+        {
+          "en": "1.05 V",
+          "hi": "1.05 V"
+        },
+        {
+          "en": "0.53 V",
+          "hi": "0.53 V"
+        },
+        {
+          "en": "1.55 V",
+          "hi": "1.55 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q214",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 9 A across an electromagnetic test bench. Calculate the magnetic energy stored in it.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 6 H स्वप्रेरकत्व के प्रेरक में 9 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "486 J",
+          "hi": "486 J"
+        },
+        {
+          "en": "243 J",
+          "hi": "243 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "249 J",
+          "hi": "249 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q215",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 10 A in 0.5 s on an optical bench alignment. Find the magnitude of self-induced EMF.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 10 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q216",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 9 Ω undergoes a flux change of 0.3 Wb in a rotational inertia experiment. How much induced charge circulates?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 9 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 C",
+          "hi": "5/3 C"
+        },
+        {
+          "en": "10/3 C",
+          "hi": "10/3 C"
+        },
+        {
+          "en": "5/6 C",
+          "hi": "5/6 C"
+        },
+        {
+          "en": "8/3 C",
+          "hi": "8/3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q217",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s during a thermodynamic cycle run, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 H",
+          "hi": "28 H"
+        },
+        {
+          "en": "7 H",
+          "hi": "7 H"
+        },
+        {
+          "en": "14 H",
+          "hi": "14 H"
+        },
+        {
+          "en": "126 H",
+          "hi": "126 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q218",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s with a thin glass lens system. Calculate the average induced EMF.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q219",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 9 A for an Olympiad physics problem. Calculate the magnetic energy stored in it.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 10 H स्वप्रेरकत्व के प्रेरक में 9 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "810 J",
+          "hi": "810 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "405 J",
+          "hi": "405 J"
+        },
+        {
+          "en": "411 J",
+          "hi": "411 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q220",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 10 A in 0.5 s in a JEE Main mechanics setup. Find the magnitude of self-induced EMF.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 10 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 V",
+          "hi": "28 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "16 V",
+          "hi": "16 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q221",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 7 Ω undergoes a flux change of 0.3 Wb during a high-precision sensor calibration. How much induced charge circulates?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 7 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7 C",
+          "hi": "3/7 C"
+        },
+        {
+          "en": "6/7 C",
+          "hi": "6/7 C"
+        },
+        {
+          "en": "3/14 C",
+          "hi": "3/14 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q222",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit across a uniform field region has inductance 40 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "80/3 ms",
+          "hi": "80/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q223",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s at a standard reference temperature. Calculate the average induced EMF.",
+        "hi": "एक मानक संदर्भ ताप पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q224",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.5 m moves at 9 m/s perpendicular to a 0.7 T magnetic field in a multi-stage experimental setup. Find the motional EMF across its ends.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 0.5 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.15 V",
+          "hi": "3.15 V"
+        },
+        {
+          "en": "6.30 V",
+          "hi": "6.30 V"
+        },
+        {
+          "en": "1.57 V",
+          "hi": "1.57 V"
+        },
+        {
+          "en": "3.65 V",
+          "hi": "3.65 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q225",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 5 Ω undergoes a flux change of 0.3 Wb along a calibrated metric scale. How much induced charge circulates?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 5 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/5 C",
+          "hi": "18/5 C"
+        },
+        {
+          "en": "9/10 C",
+          "hi": "9/10 C"
+        },
+        {
+          "en": "9/5 C",
+          "hi": "9/5 C"
+        },
+        {
+          "en": "14/5 C",
+          "hi": "14/5 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A 50-turn coil of area 0.2 m² and total resistance 10 Ω is initially perpendicular to a uniform magnetic field B = 0.5 T and is flipped by 180°. Find the total charge circulating through the coil.",
+        "hi": "ओलंपियाड स्तर: 0.2 m² क्षेत्रफल और 10 Ω कुल प्रतिरोध वाली 50 फेरों की कुंडली प्रारंभ में B = 0.5 T चुंबकीय क्षेत्र के लंबवत है और इसे 180° घुमा दिया जाता है। कुंडली से प्रवाहित कुल आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A superconducting ring (zero resistance) of self-inductance 2 mH carrying zero current is moved from a field-free region into a magnetic field where the external flux through it is 4 mWb. Find the induced persistent current.",
+        "hi": "ओलंपियाड स्तर: 2 mH स्व-प्रेरकत्व वाला एक अतिचालक वलय (शून्य प्रतिरोध) प्रारंभ में शून्य धारा के साथ क्षेत्र-मुक्त स्थान से ऐसे चुंबकीय क्षेत्र में लाया जाता है जहाँ इससे गुजरने वाला बाह्य फ्लक्स 4 mWb है। प्रेरित स्थायी धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 A",
+          "hi": "2 A"
+        },
+        {
+          "en": "4 A",
+          "hi": "4 A"
+        },
+        {
+          "en": "1 A",
+          "hi": "1 A"
+        },
+        {
+          "en": "3 A",
+          "hi": "3 A"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q228",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit inside an acoustic-isolated bay has inductance 60 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q229",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s for a quantitative verification check. Calculate the average induced EMF.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q230",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 9 A within a shielded experimental rig. Calculate the magnetic energy stored in it.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 6 H स्वप्रेरकत्व के प्रेरक में 9 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "486 J",
+          "hi": "486 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "249 J",
+          "hi": "249 J"
+        },
+        {
+          "en": "243 J",
+          "hi": "243 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q231",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 10 A in 0.5 s during a textbook benchmark exercise. Find the magnitude of self-induced EMF.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 10 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q232",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 8 Ω undergoes a flux change of 0.3 Wb in a diagnostic sensor test. How much induced charge circulates?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 8 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/4 C",
+          "hi": "15/4 C"
+        },
+        {
+          "en": "15/8 C",
+          "hi": "15/8 C"
+        },
+        {
+          "en": "15/16 C",
+          "hi": "15/16 C"
+        },
+        {
+          "en": "23/8 C",
+          "hi": "23/8 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q233",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s across a calibrated measurement zone, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक अंशांकित मापन क्षेत्र में प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 H",
+          "hi": "28 H"
+        },
+        {
+          "en": "7 H",
+          "hi": "7 H"
+        },
+        {
+          "en": "14 H",
+          "hi": "14 H"
+        },
+        {
+          "en": "126 H",
+          "hi": "126 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q234",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a standard NCERT verification has inductance 20 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        },
+        {
+          "en": "10/3 ms",
+          "hi": "10/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q235",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s on a rigid steel mounting frame. Calculate the average induced EMF.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q236",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.5 m moves at 4 m/s perpendicular to a 0.5 T magnetic field inside a temperature-regulated hood. Find the motional EMF across its ends.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 0.5 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 4 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.00 V",
+          "hi": "2.00 V"
+        },
+        {
+          "en": "0.50 V",
+          "hi": "0.50 V"
+        },
+        {
+          "en": "1.50 V",
+          "hi": "1.50 V"
+        },
+        {
+          "en": "1.00 V",
+          "hi": "1.00 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q237",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 9 A using an automated optical tracker. Calculate the magnetic energy stored in it.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 10 H स्वप्रेरकत्व के प्रेरक में 9 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "810 J",
+          "hi": "810 J"
+        },
+        {
+          "en": "405 J",
+          "hi": "405 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "411 J",
+          "hi": "411 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q238",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 10 A in 0.5 s along a smooth parabolic guideway. Find the magnitude of self-induced EMF.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 10 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 V",
+          "hi": "28 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        },
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "16 V",
+          "hi": "16 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q239",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 6 Ω undergoes a flux change of 0.3 Wb within an undergraduate mechanics lab. How much induced charge circulates?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 6 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.3 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 C",
+          "hi": "1/2 C"
+        },
+        {
+          "en": "1 C",
+          "hi": "1 C"
+        },
+        {
+          "en": "1/4 C",
+          "hi": "1/4 C"
+        },
+        {
+          "en": "3/2 C",
+          "hi": "3/2 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q240",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 3 A/s during a competitive mock drill, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान प्राथमिक कुंडली में धारा 3 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 H",
+          "hi": "12 H"
+        },
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        },
+        {
+          "en": "54 H",
+          "hi": "54 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q241",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 10 rad/s perpendicular to a 0.5 T magnetic field with a digital strobe timer. Find the EMF between its center and rim.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 4 m लंबी धातु की तीली एक सिरे के परितः 0.5 T चुंबकीय क्षेत्र के लंबवत 10 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "42 V",
+          "hi": "42 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q242",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit across a horizontal marble slab has inductance 40 mH and resistance 3 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 3 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "80/3 ms",
+          "hi": "80/3 ms"
+        },
+        {
+          "en": "20/3 ms",
+          "hi": "20/3 ms"
+        },
+        {
+          "en": "40/3 ms",
+          "hi": "40/3 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q243",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.2 Wb in 0.2 s in a closed cylindrical vessel. Calculate the average induced EMF.",
+        "hi": "एक बंद बेलनाकार पात्र में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.2 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "25 V",
+          "hi": "25 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q244",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 10 A in a kinematics lab apparatus. Calculate the magnetic energy stored in it.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 2 H स्वप्रेरकत्व के प्रेरक में 10 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "106 J",
+          "hi": "106 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q245",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 4 A in 0.5 s during a ballistic range measurement. Find the magnitude of self-induced EMF.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/5 V",
+          "hi": "24/5 V"
+        },
+        {
+          "en": "12/5 V",
+          "hi": "12/5 V"
+        },
+        {
+          "en": "6/5 V",
+          "hi": "6/5 V"
+        },
+        {
+          "en": "22/5 V",
+          "hi": "22/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q246",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s in an aerospace trajectory simulation, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/2 H",
+          "hi": "15/2 H"
+        },
+        {
+          "en": "15 H",
+          "hi": "15 H"
+        },
+        {
+          "en": "15/4 H",
+          "hi": "15/4 H"
+        },
+        {
+          "en": "120 H",
+          "hi": "120 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q247",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit during a rigid-body dynamics trial has inductance 60 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "15/2 ms",
+          "hi": "15/2 ms"
+        },
+        {
+          "en": "15 ms",
+          "hi": "15 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q248",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s in a precision calorimetry rig. Calculate the average induced EMF.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q249",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 4 A in 0.5 s in a rotational inertia experiment. Find the magnitude of self-induced EMF.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "2 V",
+          "hi": "2 V"
+        },
+        {
+          "en": "4 V",
+          "hi": "4 V"
+        },
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q250",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 7 Ω undergoes a flux change of 0.4 Wb during a thermodynamic cycle run. How much induced charge circulates?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 7 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40/7 C",
+          "hi": "40/7 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        },
+        {
+          "en": "27/7 C",
+          "hi": "27/7 C"
+        },
+        {
+          "en": "20/7 C",
+          "hi": "20/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q251",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s inside a Helmholtz coil assembly, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21/2 H",
+          "hi": "21/2 H"
+        },
+        {
+          "en": "21 H",
+          "hi": "21 H"
+        },
+        {
+          "en": "21/4 H",
+          "hi": "21/4 H"
+        },
+        {
+          "en": "168 H",
+          "hi": "168 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q252",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit with a thin glass lens system has inductance 20 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        },
+        {
+          "en": "5/2 ms",
+          "hi": "5/2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q253",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 10 A in a JEE Main mechanics setup. Calculate the magnetic energy stored in it.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 10 H स्वप्रेरकत्व के प्रेरक में 10 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "506 J",
+          "hi": "506 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q254",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 4 A in 0.5 s during a high-precision sensor calibration. Find the magnitude of self-induced EMF.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56/5 V",
+          "hi": "56/5 V"
+        },
+        {
+          "en": "14/5 V",
+          "hi": "14/5 V"
+        },
+        {
+          "en": "38/5 V",
+          "hi": "38/5 V"
+        },
+        {
+          "en": "28/5 V",
+          "hi": "28/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q255",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s in an evacuated glass tube, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक निर्वातित कांच की नली में प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 H",
+          "hi": "9 H"
+        },
+        {
+          "en": "9/2 H",
+          "hi": "9/2 H"
+        },
+        {
+          "en": "9/4 H",
+          "hi": "9/4 H"
+        },
+        {
+          "en": "72 H",
+          "hi": "72 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q256",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit at a standard reference temperature has inductance 40 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक मानक संदर्भ ताप पर एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q257",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s in a multi-stage experimental setup. Calculate the average induced EMF.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q258",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 4 A in 0.5 s along a calibrated metric scale. Find the magnitude of self-induced EMF.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/5 V",
+          "hi": "24/5 V"
+        },
+        {
+          "en": "12/5 V",
+          "hi": "12/5 V"
+        },
+        {
+          "en": "6/5 V",
+          "hi": "6/5 V"
+        },
+        {
+          "en": "22/5 V",
+          "hi": "22/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q259",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 10 A during a textbook benchmark exercise. Calculate the magnetic energy stored in it.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 6 H स्वप्रेरकत्व के प्रेरक में 10 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "306 J",
+          "hi": "306 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q260",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 4 A in 0.5 s in a diagnostic sensor test. Find the magnitude of self-induced EMF.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "2 V",
+          "hi": "2 V"
+        },
+        {
+          "en": "4 V",
+          "hi": "4 V"
+        },
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q261",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 6 Ω undergoes a flux change of 0.4 Wb across a calibrated measurement zone. How much induced charge circulates?",
+        "hi": "एक अंशांकित मापन क्षेत्र में 6 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/3 C",
+          "hi": "20/3 C"
+        },
+        {
+          "en": "5/3 C",
+          "hi": "5/3 C"
+        },
+        {
+          "en": "10/3 C",
+          "hi": "10/3 C"
+        },
+        {
+          "en": "13/3 C",
+          "hi": "13/3 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q262",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit on a rigid steel mounting frame has inductance 20 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "5/2 ms",
+          "hi": "5/2 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q263",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.3 Wb in 0.2 s inside a temperature-regulated hood. Calculate the average induced EMF.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.3 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "35 V",
+          "hi": "35 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q264",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.6 m moves at 10 m/s perpendicular to a 0.5 T magnetic field using an automated optical tracker. Find the motional EMF across its ends.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 0.6 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 10 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.00 V",
+          "hi": "3.00 V"
+        },
+        {
+          "en": "6.00 V",
+          "hi": "6.00 V"
+        },
+        {
+          "en": "1.50 V",
+          "hi": "1.50 V"
+        },
+        {
+          "en": "3.50 V",
+          "hi": "3.50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q265",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 10 A along a smooth parabolic guideway. Calculate the magnetic energy stored in it.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 10 H स्वप्रेरकत्व के प्रेरक में 10 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "506 J",
+          "hi": "506 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q266",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 4 A in 0.5 s within an undergraduate mechanics lab. Find the magnitude of self-induced EMF.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 4 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56/5 V",
+          "hi": "56/5 V"
+        },
+        {
+          "en": "14/5 V",
+          "hi": "14/5 V"
+        },
+        {
+          "en": "38/5 V",
+          "hi": "38/5 V"
+        },
+        {
+          "en": "28/5 V",
+          "hi": "28/5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q267",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 9 Ω undergoes a flux change of 0.4 Wb during a competitive mock drill. How much induced charge circulates?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 9 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.4 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/9 C",
+          "hi": "8/9 C"
+        },
+        {
+          "en": "4/9 C",
+          "hi": "4/9 C"
+        },
+        {
+          "en": "2/9 C",
+          "hi": "2/9 C"
+        },
+        {
+          "en": "13/9 C",
+          "hi": "13/9 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q268",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 4 A/s with a digital strobe timer, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ प्राथमिक कुंडली में धारा 4 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2 H",
+          "hi": "9/2 H"
+        },
+        {
+          "en": "9 H",
+          "hi": "9 H"
+        },
+        {
+          "en": "9/4 H",
+          "hi": "9/4 H"
+        },
+        {
+          "en": "72 H",
+          "hi": "72 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q269",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a closed cylindrical vessel has inductance 40 mH and resistance 4 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक बंद बेलनाकार पात्र में एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 4 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "5 ms",
+          "hi": "5 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q270",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 3 A during a ballistic range measurement. Calculate the magnetic energy stored in it.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 2 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q271",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 5 A in 0.5 s on a frictionless horizontal bench. Find the magnitude of self-induced EMF.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "3/2 V",
+          "hi": "3/2 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q272",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 30-turn coil of total resistance 7 Ω undergoes a flux change of 0.5 Wb in an aerospace trajectory simulation. How much induced charge circulates?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 7 Ω कुल प्रतिरोध और 30 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30/7 C",
+          "hi": "30/7 C"
+        },
+        {
+          "en": "15/7 C",
+          "hi": "15/7 C"
+        },
+        {
+          "en": "15/14 C",
+          "hi": "15/14 C"
+        },
+        {
+          "en": "22/7 C",
+          "hi": "22/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q273",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s within a vacuum chamber setup, an EMF of 30 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 30 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 H",
+          "hi": "12 H"
+        },
+        {
+          "en": "3 H",
+          "hi": "3 H"
+        },
+        {
+          "en": "6 H",
+          "hi": "6 H"
+        },
+        {
+          "en": "150 H",
+          "hi": "150 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q274",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.6 T magnetic field during a rigid-body dynamics trial. Find the EMF between its center and rim.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 4 m लंबी धातु की तीली एक सिरे के परितः 0.6 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 V",
+          "hi": "192 V"
+        },
+        {
+          "en": "48 V",
+          "hi": "48 V"
+        },
+        {
+          "en": "98 V",
+          "hi": "98 V"
+        },
+        {
+          "en": "96 V",
+          "hi": "96 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q275",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a precision calorimetry rig has inductance 60 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक श्रेणी RL परिपथ में प्रेरकत्व 60 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 ms",
+          "hi": "300 ms"
+        },
+        {
+          "en": "12 ms",
+          "hi": "12 ms"
+        },
+        {
+          "en": "24 ms",
+          "hi": "24 ms"
+        },
+        {
+          "en": "6 ms",
+          "hi": "6 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q276",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s across an electromagnetic test bench. Calculate the average induced EMF.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q277",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 3 A in a rotational inertia experiment. Calculate the magnetic energy stored in it.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 6 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "33 J",
+          "hi": "33 J"
+        },
+        {
+          "en": "27 J",
+          "hi": "27 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q278",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 50-turn coil of total resistance 5 Ω undergoes a flux change of 0.5 Wb inside a Helmholtz coil assembly. How much induced charge circulates?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 5 Ω कुल प्रतिरोध और 50 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 C",
+          "hi": "10 C"
+        },
+        {
+          "en": "5 C",
+          "hi": "5 C"
+        },
+        {
+          "en": "5/2 C",
+          "hi": "5/2 C"
+        },
+        {
+          "en": "6 C",
+          "hi": "6 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q279",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s in a Faraday induction demonstration, an EMF of 42 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 42 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84/5 H",
+          "hi": "84/5 H"
+        },
+        {
+          "en": "21/5 H",
+          "hi": "21/5 H"
+        },
+        {
+          "en": "210 H",
+          "hi": "210 H"
+        },
+        {
+          "en": "42/5 H",
+          "hi": "42/5 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q280",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.4 T magnetic field with a thin glass lens system. Find the EMF between its center and rim.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 4 m लंबी धातु की तीली एक सिरे के परितः 0.4 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 V",
+          "hi": "128 V"
+        },
+        {
+          "en": "32 V",
+          "hi": "32 V"
+        },
+        {
+          "en": "66 V",
+          "hi": "66 V"
+        },
+        {
+          "en": "64 V",
+          "hi": "64 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q281",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s for an Olympiad physics problem. Calculate the average induced EMF.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q282",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 6 m/s perpendicular to a 0.5 T magnetic field in a JEE Main mechanics setup. Find the motional EMF across its ends.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 0.7 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 6 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.20 V",
+          "hi": "4.20 V"
+        },
+        {
+          "en": "1.05 V",
+          "hi": "1.05 V"
+        },
+        {
+          "en": "2.60 V",
+          "hi": "2.60 V"
+        },
+        {
+          "en": "2.10 V",
+          "hi": "2.10 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q283",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 3 A during a high-precision sensor calibration. Calculate the magnetic energy stored in it.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 10 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "51 J",
+          "hi": "51 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q284",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 8 Ω undergoes a flux change of 0.5 Wb in an evacuated glass tube. How much induced charge circulates?",
+        "hi": "एक निर्वातित कांच की नली में 8 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4 C",
+          "hi": "5/4 C"
+        },
+        {
+          "en": "5/16 C",
+          "hi": "5/16 C"
+        },
+        {
+          "en": "13/8 C",
+          "hi": "13/8 C"
+        },
+        {
+          "en": "5/8 C",
+          "hi": "5/8 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q285",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s across a uniform field region, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 H",
+          "hi": "36/5 H"
+        },
+        {
+          "en": "18/5 H",
+          "hi": "18/5 H"
+        },
+        {
+          "en": "9/5 H",
+          "hi": "9/5 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q286",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit in a multi-stage experimental setup has inductance 40 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक श्रेणी RL परिपथ में प्रेरकत्व 40 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "16 ms",
+          "hi": "16 ms"
+        },
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q287",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 7 m/s perpendicular to a 0.7 T magnetic field within a shielded copper enclosure. Find the motional EMF across its ends.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 0.7 m लंबी धातु की छड़ 0.7 T चुंबकीय क्षेत्र के लंबवत 7 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.86 V",
+          "hi": "6.86 V"
+        },
+        {
+          "en": "1.72 V",
+          "hi": "1.72 V"
+        },
+        {
+          "en": "3.93 V",
+          "hi": "3.93 V"
+        },
+        {
+          "en": "3.43 V",
+          "hi": "3.43 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q288",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 2 H carries a steady current of 3 A along a calibrated metric scale. Calculate the magnetic energy stored in it.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 2 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q289",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.3 H coil drops uniformly by 5 A in 0.5 s in a university physics demonstration. Find the magnitude of self-induced EMF.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 0.3 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "3/2 V",
+          "hi": "3/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q290",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 8 m/s perpendicular to a 0.3 T magnetic field during a textbook benchmark exercise. Find the motional EMF across its ends.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 0.7 m लंबी धातु की छड़ 0.3 T चुंबकीय क्षेत्र के लंबवत 8 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.36 V",
+          "hi": "3.36 V"
+        },
+        {
+          "en": "0.84 V",
+          "hi": "0.84 V"
+        },
+        {
+          "en": "1.68 V",
+          "hi": "1.68 V"
+        },
+        {
+          "en": "2.18 V",
+          "hi": "2.18 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q291",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 6 H carries a steady current of 3 A in a diagnostic sensor test. Calculate the magnetic energy stored in it.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 6 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 J",
+          "hi": "27 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "33 J",
+          "hi": "33 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q292",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.5 H coil drops uniformly by 5 A in 0.5 s across a calibrated measurement zone. Find the magnitude of self-induced EMF.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 0.5 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5/2 V",
+          "hi": "5/2 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q293",
+      "difficulty": "Hard",
+      "topic": "Rotational EMF",
+      "subtopic": "Rotating Rod",
+      "question": {
+        "en": "A 4 m metal spoke rotates about one end at 20 rad/s perpendicular to a 0.3 T magnetic field on a rigid steel mounting frame. Find the EMF between its center and rim.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 4 m लंबी धातु की तीली एक सिरे के परितः 0.3 T चुंबकीय क्षेत्र के लंबवत 20 rad/s से घूम रही है। केंद्र और सिरे के बीच EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 V",
+          "hi": "96 V"
+        },
+        {
+          "en": "48 V",
+          "hi": "48 V"
+        },
+        {
+          "en": "24 V",
+          "hi": "24 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q294",
+      "difficulty": "Pro Max",
+      "topic": "LR Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "A series RL circuit inside a temperature-regulated hood has inductance 20 mH and resistance 5 Ω. Calculate its inductive time constant τ.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक श्रेणी RL परिपथ में प्रेरकत्व 20 mH और प्रतिरोध 5 Ω है। इसका प्रेरणिक समय नियतांक τ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "4 ms",
+          "hi": "4 ms"
+        },
+        {
+          "en": "8 ms",
+          "hi": "8 ms"
+        },
+        {
+          "en": "2 ms",
+          "hi": "2 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q295",
+      "difficulty": "Easy",
+      "topic": "Faraday's Law",
+      "subtopic": "Average Induced EMF",
+      "question": {
+        "en": "A 20-turn coil experiences a magnetic flux change of 0.4 Wb in 0.2 s using an automated optical tracker. Calculate the average induced EMF.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 20 फेरों की कुंडली में 0.2 s में चुंबकीय फ्लक्स परिवर्तन 0.4 Wb होता है। औसत प्रेरित EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "45 V",
+          "hi": "45 V"
+        },
+        {
+          "en": "40 V",
+          "hi": "40 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q296",
+      "difficulty": "Easy",
+      "topic": "Motional EMF",
+      "subtopic": "Moving Rod",
+      "question": {
+        "en": "A metal rod of length 0.7 m moves at 9 m/s perpendicular to a 0.5 T magnetic field along a smooth parabolic guideway. Find the motional EMF across its ends.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 0.7 m लंबी धातु की छड़ 0.5 T चुंबकीय क्षेत्र के लंबवत 9 m/s चाल से गतिमान है। इसके सिरों के बीच गतिक EMF ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.15 V",
+          "hi": "3.15 V"
+        },
+        {
+          "en": "6.30 V",
+          "hi": "6.30 V"
+        },
+        {
+          "en": "1.57 V",
+          "hi": "1.57 V"
+        },
+        {
+          "en": "3.65 V",
+          "hi": "3.65 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q297",
+      "difficulty": "Easy",
+      "topic": "Magnetic Energy",
+      "subtopic": "Inductor Stored Energy",
+      "question": {
+        "en": "An inductor of self-inductance 10 H carries a steady current of 3 A within an undergraduate mechanics lab. Calculate the magnetic energy stored in it.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 10 H स्वप्रेरकत्व के प्रेरक में 3 A की स्थिर धारा प्रवाहित हो रही है। इसमें संचित चुंबकीय ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "51 J",
+          "hi": "51 J"
+        },
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q298",
+      "difficulty": "Medium",
+      "topic": "Self Inductance",
+      "subtopic": "Current Decay EMF",
+      "question": {
+        "en": "Current in a 0.7 H coil drops uniformly by 5 A in 0.5 s during a competitive mock drill. Find the magnitude of self-induced EMF.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 0.7 H की कुंडली में 0.5 s में धारा एकसमान रूप से 5 A घटती है। स्वप्रेरित EMF का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 V",
+          "hi": "14 V"
+        },
+        {
+          "en": "7/2 V",
+          "hi": "7/2 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        },
+        {
+          "en": "7 V",
+          "hi": "7 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q299",
+      "difficulty": "Medium",
+      "topic": "Faraday's Law",
+      "subtopic": "Induced Charge",
+      "question": {
+        "en": "A closed 10-turn coil of total resistance 7 Ω undergoes a flux change of 0.5 Wb with a digital strobe timer. How much induced charge circulates?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 7 Ω कुल प्रतिरोध और 10 फेरों की बंद कुंडली में फ्लक्स परिवर्तन 0.5 Wb होता है। प्रवाहित प्रेरित आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/7 C",
+          "hi": "5/7 C"
+        },
+        {
+          "en": "10/7 C",
+          "hi": "10/7 C"
+        },
+        {
+          "en": "5/14 C",
+          "hi": "5/14 C"
+        },
+        {
+          "en": "12/7 C",
+          "hi": "12/7 C"
+        }
+      ]
+    },
+    {
+      "id": "physics-electromagnetic-induction_Q300",
+      "difficulty": "Medium",
+      "topic": "Mutual Inductance",
+      "subtopic": "Secondary EMF",
+      "question": {
+        "en": "When current in a primary coil changes at 5 A/s across a horizontal marble slab, an EMF of 18 V is induced in the adjacent secondary coil. Find their mutual inductance M.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर प्राथमिक कुंडली में धारा 5 A/s की दर से बदलने पर द्वितीयक कुंडली में 18 V EMF प्रेरित होता है। अन्योन्य प्रेरकत्व M ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36/5 H",
+          "hi": "36/5 H"
+        },
+        {
+          "en": "9/5 H",
+          "hi": "9/5 H"
+        },
+        {
+          "en": "90 H",
+          "hi": "90 H"
+        },
+        {
+          "en": "18/5 H",
+          "hi": "18/5 H"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-electromagnetic-induction_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N|ΔΦ/Δt| = 50 × (0.02/0.1) = 10 V.",
+        "hi": "|ε| = N|ΔΦ/Δt| = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "Apply Faraday's law |ε| = N ΔΦ/Δt.",
+          "|ε| = 10 V."
+        ],
+        "hi": [
+          "फैराडे का नियम लागू करें।",
+          "|ε| = 10 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = ½BωL² = ½(0.5)(10)(2²) = 10 V.",
+        "hi": "प्रेरित EMF ε = ½BωL² = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "Use ε = ½BωL².",
+          "ε = 10 V."
+        ],
+        "hi": [
+          "ε = ½BωL² का उपयोग करें।",
+          "ε = 10 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Induced current always opposes the flux change causing it, requiring mechanical work to sustain the change, which converts into electrical energy.",
+        "hi": "प्रेरित धारा सदैव अपने कारण का विरोध करती है, जिससे यांत्रिक कार्य विद्युत ऊर्जा में रूपांतरित होता है (ऊर्जा संरक्षण)।"
+      },
+      "steps": {
+        "en": [
+          "Induced current always opposes the flux change causing it, requiring mechanical work to sustain the change, which converts into electrical energy."
+        ],
+        "hi": [
+          "प्रेरित धारा सदैव अपने कारण का विरोध करती है, जिससे यांत्रिक कार्य विद्युत ऊर्जा में रूपांतरित होता है (ऊर्जा संरक्षण)।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Just as mass opposes changes in velocity (F = ma), inductance L opposes changes in electric current (ε = −L dI/dt).",
+        "hi": "जिस प्रकार द्रव्यमान वेग परिवर्तन का विरोध करता है, उसी प्रकार प्रेरकत्व L धारा परिवर्तन का विरोध करता है।"
+      },
+      "steps": {
+        "en": [
+          "Just as mass opposes changes in velocity (F = ma), inductance L opposes changes in electric current (ε = −L dI/dt)."
+        ],
+        "hi": [
+          "जिस प्रकार द्रव्यमान वेग परिवर्तन का विरोध करता है, उसी प्रकार प्रेरकत्व L धारा परिवर्तन का विरोध करता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMFs induced in opposite segments of the closed loop cancel each other, matching dΦ/dt = 0.",
+        "hi": "लूप के विपरीत भागों में प्रेरित EMF परस्पर निरस्त हो जाते हैं और dΦ/dt = 0 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMFs induced in opposite segments of the closed loop cancel each other, matching dΦ/dt = 0."
+        ],
+        "hi": [
+          "लूप के विपरीत भागों में प्रेरित EMF परस्पर निरस्त हो जाते हैं और dΦ/dt = 0 होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Thin insulated sheets break up large eddy-current loops, reducing I²R losses substantially.",
+        "hi": "पतली विद्युत-रोधी पत्तियाँ भँवर धारा लूप को सीमित कर प्रतिरोध बढ़ाती हैं, जिससे ऊष्मा हानि घटती है।"
+      },
+      "steps": {
+        "en": [
+          "Thin insulated sheets break up large eddy-current loops, reducing I²R losses substantially."
+        ],
+        "hi": [
+          "पतली विद्युत-रोधी पत्तियाँ भँवर धारा लूप को सीमित कर प्रतिरोध बढ़ाती हैं, जिससे ऊष्मा हानि घटती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M = k√(L₁ L₂) with coupling coefficient 0 ≤ k ≤ 1, the upper bound is √(L₁ L₂) for ideal flux linkage.",
+        "hi": "चूँकि M = k√(L₁ L₂) तथा युग्मन गुणांक k ≤ 1, अतः M का अधिकतम मान √(L₁ L₂) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M = k√(L₁ L₂) with coupling coefficient 0 ≤ k ≤ 1, the upper bound is √(L₁ L₂) for ideal flux linkage."
+        ],
+        "hi": [
+          "चूँकि M = k√(L₁ L₂) तथा युग्मन गुणांक k ≤ 1, अतः M का अधिकतम मान √(L₁ L₂) होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current through an inductor cannot jump instantaneously; at t = 0⁺, I = 0 so I·R = 0 and L(dI/dt) = V_source.",
+        "hi": "प्रेरक में धारा तात्क्षणिक नहीं बदल सकती; t = 0⁺ पर I = 0 होने से वह खुले परिपथ जैसा व्यवहार करता है।"
+      },
+      "steps": {
+        "en": [
+          "Current through an inductor cannot jump instantaneously; at t = 0⁺, I = 0 so I·R = 0 and L(dI/dt) = V_source."
+        ],
+        "hi": [
+          "प्रेरक में धारा तात्क्षणिक नहीं बदल सकती; t = 0⁺ पर I = 0 होने से वह खुले परिपथ जैसा व्यवहार करता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Φ = B·A and |ε| = dΦ/dt, 1 Wb = 1 T·m² = 1 V·s.",
+        "hi": "Φ = B·A तथा |ε| = dΦ/dt से 1 Wb = 1 T·m² = 1 V·s होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since Φ = B·A and |ε| = dΦ/dt, 1 Wb = 1 T·m² = 1 V·s."
+        ],
+        "hi": [
+          "Φ = B·A तथा |ε| = dΦ/dt से 1 Wb = 1 T·m² = 1 V·s होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Flux Φ(t) = N B A cos(ωt) gives ε(t) = −dΦ/dt = N B A ω sin(ωt), so peak EMF ε₀ = N B A ω.",
+        "hi": "फ्लक्स Φ(t) = N B A cos(ωt) का अवकलन करने पर शिखर EMF ε₀ = N B A ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Flux Φ(t) = N B A cos(ωt) gives ε(t) = −dΦ/dt = N B A ω sin(ωt), so peak EMF ε₀ = N B A ω."
+        ],
+        "hi": [
+          "फ्लक्स Φ(t) = N B A cos(ωt) का अवकलन करने पर शिखर EMF ε₀ = N B A ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solenoid, L = μ₀ n² A l; doubling n multiplies L by 2² = 4.",
+        "hi": "परिनालिका के लिए L = μ₀ n² A l होता है; n दोगुना करने पर L चार गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "For a solenoid, L = μ₀ n² A l; doubling n multiplies L by 2² = 4."
+        ],
+        "hi": [
+          "परिनालिका के लिए L = μ₀ n² A l होता है; n दोगुना करने पर L चार गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For an ideal lossless transformer, V_p I_p = V_s I_s, so I_s / I_p = N_p / N_s = 1/5.",
+        "hi": "आदर्श ट्रांसफार्मर में शक्ति संरक्षण V_p I_p = V_s I_s से I_s = I_p / 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For an ideal lossless transformer, V_p I_p = V_s I_s, so I_s / I_p = N_p / N_s = 1/5."
+        ],
+        "hi": [
+          "आदर्श ट्रांसफार्मर में शक्ति संरक्षण V_p I_p = V_s I_s से I_s = I_p / 5 होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time-varying magnetic flux generates closed electric field lines with non-zero circulation, making E_ind non-conservative.",
+        "hi": "समय-परिवर्ती चुंबकीय फ्लक्स बंद विद्युत क्षेत्र रेखाएँ उत्पन्न करता है जिनका परिसंचरण अशून्य (असंरक्षी) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Time-varying magnetic flux generates closed electric field lines with non-zero circulation, making E_ind non-conservative."
+        ],
+        "hi": [
+          "समय-परिवर्ती चुंबकीय फ्लक्स बंद विद्युत क्षेत्र रेखाएँ उत्पन्न करता है जिनका परिसंचरण अशून्य (असंरक्षी) होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From solenoid energy U = (1/2) L I² with L = μ₀ n² A l and B = μ₀ n I, dividing by volume A l yields u_B = B²/(2μ₀).",
+        "hi": "परिनालिका ऊर्जा (1/2)LI² को आयतन Al से भाग देने पर u_B = B²/(2μ₀) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "From solenoid energy U = (1/2) L I² with L = μ₀ n² A l and B = μ₀ n I, dividing by volume A l yields u_B = B²/(2μ₀)."
+        ],
+        "hi": [
+          "परिनालिका ऊर्जा (1/2)LI² को आयतन Al से भाग देने पर u_B = B²/(2μ₀) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Lenz's law, the induced current creates a North face to oppose the approaching North pole.",
+        "hi": "लेंज़ के नियम से प्रेरित धारा आने वाले उत्तरी ध्रुव का विरोध करने हेतु सामने उत्तरी ध्रुव बनाती है।"
+      },
+      "steps": {
+        "en": [
+          "By Lenz's law, the induced current creates a North face to oppose the approaching North pole."
+        ],
+        "hi": [
+          "लेंज़ के नियम से प्रेरित धारा आने वाले उत्तरी ध्रुव का विरोध करने हेतु सामने उत्तरी ध्रुव बनाती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.6)(5) = 0.90 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 0.90 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.6)(5) = 0.90 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 0.90 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 4² = 48 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 48 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 4² = 48 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 48 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.3/9 = 5/3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.3/9 = 5/3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.3) × 15 × 4² = 36 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 36 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.3) × 15 × 4² = 36 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 36 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(6) = 1.80 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.80 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(6) = 1.80 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.80 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 4² = 80 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 80 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 4² = 80 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 80 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.3/7 = 3/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.3/7 = 3/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.6) × 15 × 4² = 72 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 72 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.6) × 15 × 4² = 72 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 72 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q031": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.6)(7) = 2.94 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.94 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.6)(7) = 2.94 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.94 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 4² = 16 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 16 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 4² = 16 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 16 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.3/5 = 9/5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 9/5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.3/5 = 9/5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 9/5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/3 = 10 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 10 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/3 = 10 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 10 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.4) × 15 × 4² = 48 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.4) × 15 × 4² = 48 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.6)(8) = 1.44 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.44 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.6)(8) = 1.44 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.44 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 4² = 48 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 48 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 4² = 48 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 48 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.3/8 = 15/8 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/8 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.3/8 = 15/8 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/8 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(9) = 2.70 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.70 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(9) = 2.70 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 4² = 80 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 80 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 4² = 80 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 80 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.3/6 = 1/2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.3/6 = 1/2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.5) × 15 × 4² = 60 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.5) × 15 × 4² = 60 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.6)(10) = 4.20 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.20 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.6)(10) = 4.20 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 4² = 16 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 16 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 4² = 16 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 16 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.3/9 = 1 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.3/9 = 1 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/3 = 10 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 10 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/3 = 10 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 10 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 4 Ω = 15 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 15 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 4 Ω = 15 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 15 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(4) = 0.84 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 0.84 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(4) = 0.84 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 0.84 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 5² = 75 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 75 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 5² = 75 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 75 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(6/0.5) = 6 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(6/0.5) = 6 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.4/7 = 20/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 20/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.4/7 = 20/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 20/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/4 = 21/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/4 = 21/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.6) × 20 × 4² = 96 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 96 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.6) × 20 × 4² = 96 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 96 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(5) = 1.75 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.75 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(5) = 1.75 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.75 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 5² = 125 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 125 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 5² = 125 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 125 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(6/0.5) = 42/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 42/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(6/0.5) = 42/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 42/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.4/5 = 4/5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.4/5 = 4/5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∮ E·dl = πR²(dB/dt) ⇒ E(2πr) = πR²(dB/dt) ⇒ E = (R²/2r)(dB/dt) = 1/50 V/m.",
+        "hi": "∮ E·dl = πR²(dB/dt) से E = (R²/2r)(dB/dt) = 1/50 V/m।"
+      },
+      "steps": {
+        "en": [
+          "Apply Faraday's law to circular loop of radius r > R.",
+          "E = 1/50 V/m."
+        ],
+        "hi": [
+          "r > R त्रिज्या के वृत्ताकार लूप पर फैराडे नियम लागू करें।",
+          "E = 1/50 V/m।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = k√(L₁L₂) = 1 × √(4×9) = 6 mH.",
+        "hi": "अन्योन्य प्रेरकत्व M = k√(L₁L₂) = 6 mH।"
+      },
+      "steps": {
+        "en": [
+          "Use M = k√(L₁L₂) with k = 1.",
+          "M = 6 mH."
+        ],
+        "hi": [
+          "M = k√(L₁L₂) का उपयोग करें।",
+          "M = 6 mH।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q078": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.4) × 20 × 4² = 64 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 64 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.4) × 20 × 4² = 64 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 64 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(6) = 2.94 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.94 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(6) = 2.94 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.94 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 5² = 25 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 25 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 5² = 25 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 25 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(6/0.5) = 18/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 18/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(6/0.5) = 18/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 18/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.4/8 = 3/2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.4/8 = 3/2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(7) = 1.47 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.47 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(7) = 1.47 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.47 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(6/0.5) = 6 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(6/0.5) = 6 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.4/6 = 10/3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 10/3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.4/6 = 10/3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 10/3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 5² = 125 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 125 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 5² = 125 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 125 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(6/0.5) = 42/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 42/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(6/0.5) = 42/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 42/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.4/9 = 4/9 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/9 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.4/9 = 4/9 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/9 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.3) × 20 × 4² = 48 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.3) × 20 × 4² = 48 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(9) = 4.41 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.41 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(9) = 4.41 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.41 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 5² = 25 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 25 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 5² = 25 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 25 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(6/0.5) = 18/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 18/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(6/0.5) = 18/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 18/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.4/7 = 12/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 12/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.4/7 = 12/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 12/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.8)(10) = 2.40 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.40 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.8)(10) = 2.40 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 6² = 108 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 108 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 6² = 108 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 108 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(7/0.5) = 7 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(7/0.5) = 7 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.5/5 = 5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.5/5 = 5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/5 = 42/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 42/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/5 = 42/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 42/5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.8)(4) = 1.60 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.60 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.8)(4) = 1.60 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(7/0.5) = 49/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 49/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(7/0.5) = 49/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 49/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.5/8 = 5/8 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/8 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.5/8 = 5/8 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/8 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.8)(5) = 2.80 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.80 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.8)(5) = 2.80 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.80 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 6² = 36 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 36 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 6² = 36 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 36 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(7/0.5) = 21/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 21/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(7/0.5) = 21/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 21/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.5/6 = 5/2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.5/6 = 5/2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.5) × 25 × 4² = 100 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 100 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.5) × 25 × 4² = 100 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 100 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 6² = 108 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 108 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 6² = 108 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 108 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(7/0.5) = 7 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(7/0.5) = 7 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.3) × 25 × 4² = 60 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.3) × 25 × 4² = 60 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.8)(7) = 2.80 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.80 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.8)(7) = 2.80 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.80 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 6² = 180 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 180 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 6² = 180 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 180 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(7/0.5) = 49/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 49/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(7/0.5) = 49/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 49/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.5/7 = 5/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.5/7 = 5/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.6) × 25 × 4² = 120 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 120 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.6) × 25 × 4² = 120 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 120 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.5/0.2) = 50 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.8)(8) = 4.48 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.48 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.8)(8) = 4.48 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.48 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 6² = 36 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 36 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 6² = 36 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 36 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(7/0.5) = 21/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 21/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(7/0.5) = 21/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 21/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.5/5 = 3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.5/5 = 3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/6 = 5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/6 = 5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.9)(9) = 2.43 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.43 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.9)(9) = 2.43 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.43 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 7² = 147 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 147 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 7² = 147 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 147 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(8/0.5) = 8 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 8 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(8/0.5) = 8 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 8 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.6/8 = 15/4 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/4 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.6/8 = 15/4 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/4 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 6 Ω = 10/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 6 Ω = 10/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 7² = 245 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 245 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 7² = 245 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 245 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.6/6 = 1 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.6/6 = 1 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At terminal velocity, magnetic braking force B²L²v/R balances mg sin 30° ⇒ v_T = mgR sin 30°/(B²L²) = 1 m/s.",
+        "hi": "सीमांत वेग पर B²L²v/R = mg sin 30° ⇒ v_T = 1 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Set ILB = B²L²v/R = mg sin 30°.",
+          "v_T = 1 m/s."
+        ],
+        "hi": [
+          "चुंबकीय बल B²L²v/R को mg sin 30° के बराबर करें।",
+          "v_T = 1 m/s।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "P_L = I(E − IR) and P_R = I²R ⇒ P_L/P_R = (E − IR)/(IR) = (I₀/I) − 1 = 2 − 1 = 1.",
+        "hi": "P_L/P_R = (E − IR)/(IR) = (I₀/I) − 1 = 2 − 1 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Write L(dI/dt) = E − IR.",
+          "P_L/P_R = (E/IR) − 1 = 2 − 1 = 1."
+        ],
+        "hi": [
+          "L(dI/dt) = E − IR लिखें।",
+          "अनुपात = 1।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/6 = 3 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 3 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/6 = 3 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 3 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 6 Ω = 20/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 6 Ω = 20/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.9)(4) = 2.52 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.52 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.9)(4) = 2.52 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.52 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 7² = 49 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 49 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 7² = 49 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 49 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(8/0.5) = 24/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 24/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(8/0.5) = 24/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 24/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/6 = 5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/6 = 5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 6 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 6 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.9)(5) = 1.35 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.35 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.9)(5) = 1.35 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.35 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 7² = 147 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 147 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 7² = 147 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 147 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(8/0.5) = 8 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 8 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(8/0.5) = 8 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 8 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.6/7 = 30/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 30/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.6/7 = 30/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 30/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/6 = 7 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 7 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/6 = 7 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 7 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 6 Ω = 10/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 6 Ω = 10/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.9)(6) = 2.70 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.70 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.9)(6) = 2.70 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 7² = 245 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 245 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 7² = 245 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 245 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(8/0.5) = 56/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 56/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(8/0.5) = 56/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 56/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.6/5 = 6/5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 6/5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.6/5 = 6/5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 6/5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/6 = 3 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 3 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/6 = 3 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 3 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 6 Ω = 20/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 6 Ω = 20/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.6/0.2) = 60 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 60 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 7² = 49 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 49 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 7² = 49 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 49 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(8/0.5) = 24/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 24/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(8/0.5) = 24/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 24/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.2/8 = 3/4 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/4 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.2/8 = 3/4 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/4 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/2 = 15 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/2 = 15 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 2 Ω = 30 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 30 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 2 Ω = 30 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 30 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(1.0)(8) = 2.40 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.40 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(1.0)(8) = 2.40 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 8² = 192 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 192 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 8² = 192 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 192 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(9/0.5) = 9 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 9 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(9/0.5) = 9 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 9 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.2/6 = 5/3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.2/6 = 5/3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/2 = 21 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/2 = 21 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 2 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 2 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(1.0)(9) = 4.50 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.50 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(1.0)(9) = 4.50 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(9/0.5) = 63/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 63/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(9/0.5) = 63/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 63/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.2/9 = 2/9 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 2/9 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.2/9 = 2/9 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 2/9 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/2 = 9 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/2 = 9 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.3) × 35 × 4² = 84 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 84 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.3) × 35 × 4² = 84 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 84 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 2 Ω = 20 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 2 Ω = 20 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 8² = 64 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 64 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 8² = 64 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 64 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/2 = 15 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/2 = 15 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(1.0)(4) = 1.20 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.20 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(1.0)(4) = 1.20 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(9/0.5) = 9 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 9 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(9/0.5) = 9 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 9 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.2/5 = 2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.2/5 = 2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 2 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 2 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(1.0)(5) = 2.50 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.50 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(1.0)(5) = 2.50 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.50 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 8² = 320 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 320 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 8² = 320 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 320 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(9/0.5) = 63/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 63/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(9/0.5) = 63/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 63/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.2/8 = 1/4 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/4 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.2/8 = 1/4 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/4 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 2 Ω = 20 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 2 Ω = 20 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.7/0.2) = 70 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 70 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(1.0)(6) = 4.20 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.20 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(1.0)(6) = 4.20 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 4.20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(10/0.5) = 6 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(10/0.5) = 6 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 6 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.3/6 = 3/2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.3/6 = 3/2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.5)(7) = 1.05 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.05 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.5)(7) = 1.05 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.05 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 9² = 243 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 243 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 9² = 243 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 243 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(10/0.5) = 10 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(10/0.5) = 10 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 10 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.3/9 = 5/3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.3/9 = 5/3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 9² = 405 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 405 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 9² = 405 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 405 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(10/0.5) = 14 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 14 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(10/0.5) = 14 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 14 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.3/7 = 3/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.3/7 = 3/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 3/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.5)(9) = 3.15 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.15 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.5)(9) = 3.15 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.15 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.3/5 = 9/5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 9/5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.3/5 = 9/5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 9/5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Flipping by 180° reverses flux: |ΔΦ| = 2NBA. Total charge q = |ΔΦ|/R = 2(50)(0.5)(0.2)/10 = 1 C.",
+        "hi": "180° घुमाने पर |ΔΦ| = 2NBA। कुल आवेश q = |ΔΦ|/R = 1 C।"
+      },
+      "steps": {
+        "en": [
+          "Compute |ΔΦ| = 2NBA.",
+          "q = |ΔΦ|/R = 1 C."
+        ],
+        "hi": [
+          "|ΔΦ| = 2NBA निकालें।",
+          "q = 1 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For R = 0, total flux linkage remains constant (zero): Φ_ext − LI = 0 ⇒ I = Φ_ext/L = 4/2 = 2 A.",
+        "hi": "R = 0 के लिए कुल फ्लक्स संरक्षित (शून्य) रहता है: Φ_ext − LI = 0 ⇒ I = 2 A।"
+      },
+      "steps": {
+        "en": [
+          "Conserve total magnetic flux through superconducting loop.",
+          "I = 4/2 = 2 A."
+        ],
+        "hi": [
+          "अतिचालक लूप में कुल चुंबकीय फ्लक्स संरक्षित करें।",
+          "I = 2 A।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 3 Ω = 20 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 9² = 243 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 243 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 9² = 243 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 243 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(10/0.5) = 10 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(10/0.5) = 10 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 10 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.3/8 = 15/8 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/8 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.3/8 = 15/8 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/8 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/3 = 14 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 14 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 3 Ω = 20/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 20/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.5)(4) = 1.00 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.00 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.5)(4) = 1.00 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.00 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 9² = 405 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 405 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 9² = 405 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 405 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(10/0.5) = 14 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 14 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(10/0.5) = 14 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 14 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.3/6 = 1/2 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/2 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.3/6 = 1/2 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 1/2 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/3 = 6 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.5) × 10 × 4² = 40 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.5) × 10 × 4² = 40 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 3 Ω = 40/3 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 40/3 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.2/0.2) = 20 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 20 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 10² = 100 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 100 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 10² = 100 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 100 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(4/0.5) = 12/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 12/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(4/0.5) = 12/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 12/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/4 = 15/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 15/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q247": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 4 Ω = 15 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 15 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 4 Ω = 15 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 15 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(4/0.5) = 4 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 4 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(4/0.5) = 4 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 4 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.4/7 = 20/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 20/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.4/7 = 20/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 20/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/4 = 21/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/4 = 21/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 21/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 10² = 500 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 500 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 10² = 500 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 500 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(4/0.5) = 28/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 28/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(4/0.5) = 28/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 28/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(4/0.5) = 12/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 12/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(4/0.5) = 12/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 12/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 10² = 300 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 300 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 10² = 300 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 300 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(4/0.5) = 4 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 4 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(4/0.5) = 4 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 4 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.4/6 = 10/3 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 10/3 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.4/6 = 10/3 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 10/3 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 4 Ω = 5 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 5 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.3/0.2) = 30 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 30 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(10) = 3.00 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.00 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.6)(10) = 3.00 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.00 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 10² = 500 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 500 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 10² = 500 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 500 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(4/0.5) = 28/5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 28/5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(4/0.5) = 28/5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 28/5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.4/9 = 4/9 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/9 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.4/9 = 4/9 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 4/9 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/4 = 9/2 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 9/2 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 4 Ω = 10 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 10 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 3² = 9 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 9 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 3² = 9 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 9 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 30×0.5/7 = 15/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 30×0.5/7 = 15/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 15/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/5 = 6 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 30/5 = 6 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 6 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.6) × 20 × 4² = 96 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 96 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.6) × 20 × 4² = 96 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 96 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 60 mH / 5 Ω = 12 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 12 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 3² = 27 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 27 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 3² = 27 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 27 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 50×0.5/5 = 5 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 50×0.5/5 = 5 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/5 = 42/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 42/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 42/5 = 42/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 42/5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.4) × 20 × 4² = 64 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 64 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.4) × 20 × 4² = 64 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 64 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(6) = 2.10 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.10 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(6) = 2.10 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 2.10 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 3² = 45 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 45 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 3² = 45 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 45 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.5/8 = 5/8 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/8 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.5/8 = 5/8 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/8 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 40 mH / 5 Ω = 8 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 8 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(7) = 3.43 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.43 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.7)(0.7)(7) = 3.43 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.43 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 3² = 9 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 9 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 2 × 3² = 9 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 9 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.3)(5/0.5) = 3 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 3 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(8) = 1.68 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.68 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.3)(0.7)(8) = 1.68 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 1.68 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 3² = 27 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 27 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 6 × 3² = 27 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 27 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.5)(5/0.5) = 5 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 5 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ε = (1/2) B ω L² = 0.5 × (0.3) × 20 × 4² = 48 V.",
+        "hi": "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+      },
+      "steps": {
+        "en": [
+          "ε = (1/2) B ω L² = 0.5 × (0.3) × 20 × 4² = 48 V."
+        ],
+        "hi": [
+          "घूर्णन करती छड़ में प्रेरित EMF ε = (1/2) B ω L² = 48 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms.",
+        "hi": "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+      },
+      "steps": {
+        "en": [
+          "Inductive RL time constant τ = L / R = 20 mH / 5 Ω = 4 ms."
+        ],
+        "hi": [
+          "RL परिपथ का समय नियतांक τ = L / R = 4 ms होता है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q295": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V.",
+        "hi": "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = N |ΔΦ/Δt| = 20 × (0.4/0.2) = 40 V."
+        ],
+        "hi": [
+          "फैराडे के नियम से औसत प्रेरित EMF |ε| = N |ΔΦ/Δt| = 40 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(9) = 3.15 V.",
+        "hi": "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.15 V।"
+      },
+      "steps": {
+        "en": [
+          "Motional EMF across moving rod ε = B L v = (0.5)(0.7)(9) = 3.15 V."
+        ],
+        "hi": [
+          "गतिमान छड़ के सिरों के बीच गतिक EMF ε = B L v = 3.15 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 3² = 45 J.",
+        "hi": "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 45 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic energy stored in inductor U = (1/2) L I² = 0.5 × 10 × 3² = 45 J."
+        ],
+        "hi": [
+          "प्रेरक में संचित चुंबकीय ऊर्जा U = (1/2) L I² = 45 J होती है।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V.",
+        "hi": "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+      },
+      "steps": {
+        "en": [
+          "|ε| = L |ΔI/Δt| = (0.7)(5/0.5) = 7 V."
+        ],
+        "hi": [
+          "स्वप्रेरण के नियम से प्रेरित EMF |ε| = L |ΔI/Δt| = 7 V।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total induced charge q = N ΔΦ / R = 10×0.5/7 = 5/7 C (independent of time).",
+        "hi": "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/7 C।"
+      },
+      "steps": {
+        "en": [
+          "Total induced charge q = N ΔΦ / R = 10×0.5/7 = 5/7 C (independent of time)."
+        ],
+        "hi": [
+          "बंद परिपथ में कुल प्रेरित आवेश q = N ΔΦ / R = 5/7 C।"
+        ]
+      }
+    },
+    "physics-electromagnetic-induction_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H.",
+        "hi": "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Mutual inductance M = |ε₂| / (dI₁/dt) = 18/5 = 18/5 H."
+        ],
+        "hi": [
+          "अन्योन्य प्रेरकत्व M = |ε₂| / (dI₁/dt) = 18/5 H प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};

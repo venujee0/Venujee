@@ -1,0 +1,107 @@
+(function(){
+'use strict';
+  function _esc2d(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function _reg2d(k,cfg){
+    if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register(k,cfg);
+    if(window.VENU_DG&&typeof window.VENU_DG[k]!=="function"){
+      window.VENU_DG[k]=function(lang){
+        var hi=lang==="hi";
+        var t=_esc2d(hi?(cfg.titleHi||cfg.titleEn):(cfg.titleEn||cfg.titleHi));
+        var f=_esc2d(cfg.formula||"");
+        var b=_esc2d(cfg.badge||"Class 11 · MATHS");
+        return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="'+t+'"><rect width="640" height="240" rx="12" fill="#f8fafc" stroke="#cbd5e1"/><text x="24" y="32" font-size="11" font-weight="700" fill="#2563eb">'+b+'</text><text x="24" y="58" font-size="15" font-weight="700" fill="#0f172a">'+t+'</text><line x1="40" y1="150" x2="600" y2="150" stroke="#64748b" stroke-width="2"/><line x1="320" y1="80" x2="320" y2="210" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M 90 190 Q 320 75 550 185" fill="none" stroke="#2563eb" stroke-width="2.5"/><circle cx="320" cy="132" r="5" fill="#dc2626"/><text x="24" y="222" font-size="12" font-weight="600" fill="#334155">'+f+'</text></svg>';
+      };
+    }
+  }
+
+  _reg2d("dg_maths-conic-sections_s0",{"titleEn":"Conics and eccentricity","titleHi":"शंकु परिच्छेद एवं उत्केन्द्रता","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s1",{"titleEn":"Circle: centre-radius and diameter forms","titleHi":"वृत्त: केंद्र-त्रिज्या एवं व्यास रूप","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s2",{"titleEn":"General circle equation and completing squares","titleHi":"वृत्त का सामान्य समीकरण एवं पूर्ण वर्ग","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s3",{"titleEn":"Parabola: focus, directrix and latus rectum","titleHi":"परवलय: फोकस, नियता एवं नाभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"parabola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1}});
+  _reg2d("dg_maths-conic-sections_s4",{"titleEn":"Translated and vertical parabolas","titleHi":"स्थानांतरित एवं ऊर्ध्वाधर परवलय","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"parabola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1}});
+  _reg2d("dg_maths-conic-sections_s5",{"titleEn":"Ellipse: standard equation and axes","titleHi":"दीर्घवृत्त: मानक समीकरण एवं अक्ष","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s6",{"titleEn":"Ellipse: foci, directrices and latus rectum","titleHi":"दीर्घवृत्त: फोकस, नियताएँ एवं नाभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s7",{"titleEn":"Hyperbola: standard equation and asymptotes","titleHi":"अतिपरवलय: मानक समीकरण एवं अनंतस्पर्शी","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"hyperbola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1.4}});
+  _reg2d("dg_maths-conic-sections_s8",{"titleEn":"Hyperbola: foci, directrices and latus rectum","titleHi":"अतिपरवलय: फोकस, नियताएँ एवं नाभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"hyperbola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1.4}});
+  _reg2d("dg_maths-conic-sections_s9",{"titleEn":"Identify conics from equations and parameters","titleHi":"समीकरण एवं प्राचलों से शंकु परिच्छेद पहचानना","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s10",{"titleEn":"Mixed conic problems and parameter reasoning","titleHi":"मिश्रित शंकु परिच्छेद प्रश्न एवं प्राचल","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s11",{"titleEn":"Intersection of a line and a circle","titleHi":"रेखा एवं वृत्त का प्रतिच्छेद","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s12",{"titleEn":"Parametric points, tangents and normals (JEE Advanced)","titleHi":"प्राचलिक बिंदु, स्पर्शरेखा एवं अभिलंब (JEE Advanced)","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s13",{"titleEn":"Circle: tangent, chord of contact and power of a point","titleHi":"वृत्त: स्पर्शरेखा, स्पर्श-स्पर्श जीवा एवं बिंदु की घात","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s14",{"titleEn":"Radical axis, common chord and coaxal circles","titleHi":"मूलाक्ष, उभयनिष्ठ जीवा एवं सह-अक्षीय वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s15",{"titleEn":"Parabola: focal chords, tangent and normal","titleHi":"परवलय: नाभीय जीवा, स्पर्शरेखा एवं अभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"parabola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1}});
+  _reg2d("dg_maths-conic-sections_s16",{"titleEn":"Ellipse: parametric point, tangent and normal","titleHi":"दीर्घवृत्त: प्राचलिक बिंदु, स्पर्शरेखा एवं अभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s17",{"titleEn":"Hyperbola: tangent, normal and asymptotes","titleHi":"अतिपरवलय: स्पर्शरेखा, अभिलंब एवं अनंतस्पर्शी","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"hyperbola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1.4}});
+  _reg2d("dg_maths-conic-sections_s18",{"titleEn":"Degenerate conics and the general second-degree equation","titleHi":"अपभ्रष्ट शंकु परिच्छेद एवं सामान्य द्वितीय-घात समीकरण","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s19",{"titleEn":"Parametric equation of a circle and its tangent/normal","titleHi":"वृत्त का प्राचलिक समीकरण तथा स्पर्शरेखा/अभिलंब","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s20",{"titleEn":"Intersection of two circles and circle through their common points","titleHi":"दो वृत्तों का प्रतिच्छेद एवं उभयनिष्ठ बिंदुओं से गुजरने वाला वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s21",{"titleEn":"Ellipse auxiliary circle and director circle","titleHi":"दीर्घवृत्त का सहायक वृत्त एवं निर्देशक वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s22",{"titleEn":"Rectangular and conjugate hyperbolas","titleHi":"आयताकार एवं संयुग्मी अतिपरवलय","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"hyperbola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1.4}});
+  _reg2d("dg_maths-conic-sections_s23",{"titleEn":"Pair of tangents and chord of contact for conics","titleHi":"शंकु परिच्छेद की स्पर्शरेखाओं का युग्म एवं स्पर्श-संपर्क जीवा","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s24",{"titleEn":"Pole-polar foundations","titleHi":"ध्रुव एवं ध्रुवीय रेखा की आधारभूत अवधारणा","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s25",{"titleEn":"Reflection properties of conics","titleHi":"शंकु परिच्छेद के परावर्तन गुण","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s26",{"titleEn":"Conic loci and parameter-based problems","titleHi":"शंकु बिंदुपथ एवं प्राचल आधारित प्रश्न","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s27",{"titleEn":"Olympiad conic geometry strategies","titleHi":"ओलंपियाड शंकु ज्यामिति रणनीतियाँ","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s31",{"titleEn":"Degenerate conics","titleHi":"अपसारी शंकु परिच्छेद","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s32",{"titleEn":"Worked example — Ellipse properties","titleHi":"हल किया हुआ उदाहरण — दीर्घवृत्त के गुण","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s33",{"titleEn":"Circle: standard, diameter, general and parametric forms · ISC extension","titleHi":"वृत्त: मानक, व्यास, सामान्य एवं प्राचलिक रूप · ISC विस्तार","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s34",{"titleEn":"Focus–directrix definition and focal property · ISC extension","titleHi":"फोकस–नियता परिभाषा एवं नाभीय गुण · ISC विस्तार","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s35",{"titleEn":"Conjugate diameters of an ellipse","titleHi":"दीर्घवृत्त के संयुग्मी व्यास","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s36",{"titleEn":"Director circle and auxiliary circle","titleHi":"निदेशक वृत्त एवं सहायक वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s37",{"titleEn":"Director circle of an ellipse","titleHi":"दीर्घवृत्त का निदेशक वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s38",{"titleEn":"Circle through three non-collinear points","titleHi":"तीन असरेखीय बिंदुओं से गुजरने वाला वृत्त","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s39",{"titleEn":"Position of a point relative to a circle","titleHi":"वृत्त के सापेक्ष बिंदु की स्थिति","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"ellipse","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":0.65}});
+  _reg2d("dg_maths-conic-sections_s40",{"titleEn":"Parabola intersections and locus problems","titleHi":"परवलय के प्रतिच्छेद एवं बिंदुपथ के प्रश्न","badge":"Class 11 · MATHS","formula":"","kind":"conic_section","variant":"parabola","p1":{"label":"Semi-axis a","min":1.5,"max":5,"step":0.5,"val":3},"p2":{"label":"e","min":0.2,"max":1.8,"step":0.05,"val":1}});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="maths-conic-sections";});
+  if(ch&&ch.sections&&ch.sections[0]&&typeof (window.VENU_DG||{})[ch.sections[0].dg]!=="function")ch.sections[0].dg="dg_maths-conic-sections_s0";
+  if(ch&&ch.sections&&ch.sections[1]&&typeof (window.VENU_DG||{})[ch.sections[1].dg]!=="function")ch.sections[1].dg="dg_maths-conic-sections_s1";
+  if(ch&&ch.sections&&ch.sections[2]&&typeof (window.VENU_DG||{})[ch.sections[2].dg]!=="function")ch.sections[2].dg="dg_maths-conic-sections_s2";
+  if(ch&&ch.sections&&ch.sections[3]&&typeof (window.VENU_DG||{})[ch.sections[3].dg]!=="function")ch.sections[3].dg="dg_maths-conic-sections_s3";
+  if(ch&&ch.sections&&ch.sections[4]&&typeof (window.VENU_DG||{})[ch.sections[4].dg]!=="function")ch.sections[4].dg="dg_maths-conic-sections_s4";
+  if(ch&&ch.sections&&ch.sections[5]&&typeof (window.VENU_DG||{})[ch.sections[5].dg]!=="function")ch.sections[5].dg="dg_maths-conic-sections_s5";
+  if(ch&&ch.sections&&ch.sections[6]&&typeof (window.VENU_DG||{})[ch.sections[6].dg]!=="function")ch.sections[6].dg="dg_maths-conic-sections_s6";
+  if(ch&&ch.sections&&ch.sections[7]&&typeof (window.VENU_DG||{})[ch.sections[7].dg]!=="function")ch.sections[7].dg="dg_maths-conic-sections_s7";
+  if(ch&&ch.sections&&ch.sections[8]&&typeof (window.VENU_DG||{})[ch.sections[8].dg]!=="function")ch.sections[8].dg="dg_maths-conic-sections_s8";
+  if(ch&&ch.sections&&ch.sections[9]&&typeof (window.VENU_DG||{})[ch.sections[9].dg]!=="function")ch.sections[9].dg="dg_maths-conic-sections_s9";
+  if(ch&&ch.sections&&ch.sections[10]&&typeof (window.VENU_DG||{})[ch.sections[10].dg]!=="function")ch.sections[10].dg="dg_maths-conic-sections_s10";
+  if(ch&&ch.sections&&ch.sections[11]&&typeof (window.VENU_DG||{})[ch.sections[11].dg]!=="function")ch.sections[11].dg="dg_maths-conic-sections_s11";
+  if(ch&&ch.sections&&ch.sections[12]&&typeof (window.VENU_DG||{})[ch.sections[12].dg]!=="function")ch.sections[12].dg="dg_maths-conic-sections_s12";
+  if(ch&&ch.sections&&ch.sections[13]&&typeof (window.VENU_DG||{})[ch.sections[13].dg]!=="function")ch.sections[13].dg="dg_maths-conic-sections_s13";
+  if(ch&&ch.sections&&ch.sections[14]&&typeof (window.VENU_DG||{})[ch.sections[14].dg]!=="function")ch.sections[14].dg="dg_maths-conic-sections_s14";
+  if(ch&&ch.sections&&ch.sections[15]&&typeof (window.VENU_DG||{})[ch.sections[15].dg]!=="function")ch.sections[15].dg="dg_maths-conic-sections_s15";
+  if(ch&&ch.sections&&ch.sections[16]&&typeof (window.VENU_DG||{})[ch.sections[16].dg]!=="function")ch.sections[16].dg="dg_maths-conic-sections_s16";
+  if(ch&&ch.sections&&ch.sections[17]&&typeof (window.VENU_DG||{})[ch.sections[17].dg]!=="function")ch.sections[17].dg="dg_maths-conic-sections_s17";
+  if(ch&&ch.sections&&ch.sections[18]&&typeof (window.VENU_DG||{})[ch.sections[18].dg]!=="function")ch.sections[18].dg="dg_maths-conic-sections_s18";
+  if(ch&&ch.sections&&ch.sections[19]&&typeof (window.VENU_DG||{})[ch.sections[19].dg]!=="function")ch.sections[19].dg="dg_maths-conic-sections_s19";
+  if(ch&&ch.sections&&ch.sections[20]&&typeof (window.VENU_DG||{})[ch.sections[20].dg]!=="function")ch.sections[20].dg="dg_maths-conic-sections_s20";
+  if(ch&&ch.sections&&ch.sections[21]&&typeof (window.VENU_DG||{})[ch.sections[21].dg]!=="function")ch.sections[21].dg="dg_maths-conic-sections_s21";
+  if(ch&&ch.sections&&ch.sections[22]&&typeof (window.VENU_DG||{})[ch.sections[22].dg]!=="function")ch.sections[22].dg="dg_maths-conic-sections_s22";
+  if(ch&&ch.sections&&ch.sections[23]&&typeof (window.VENU_DG||{})[ch.sections[23].dg]!=="function")ch.sections[23].dg="dg_maths-conic-sections_s23";
+  if(ch&&ch.sections&&ch.sections[24]&&typeof (window.VENU_DG||{})[ch.sections[24].dg]!=="function")ch.sections[24].dg="dg_maths-conic-sections_s24";
+  if(ch&&ch.sections&&ch.sections[25]&&typeof (window.VENU_DG||{})[ch.sections[25].dg]!=="function")ch.sections[25].dg="dg_maths-conic-sections_s25";
+  if(ch&&ch.sections&&ch.sections[26]&&typeof (window.VENU_DG||{})[ch.sections[26].dg]!=="function")ch.sections[26].dg="dg_maths-conic-sections_s26";
+  if(ch&&ch.sections&&ch.sections[27]&&typeof (window.VENU_DG||{})[ch.sections[27].dg]!=="function")ch.sections[27].dg="dg_maths-conic-sections_s27";
+  if(ch&&ch.sections&&ch.sections[31]&&typeof (window.VENU_DG||{})[ch.sections[31].dg]!=="function")ch.sections[31].dg="dg_maths-conic-sections_s31";
+  if(ch&&ch.sections&&ch.sections[32]&&typeof (window.VENU_DG||{})[ch.sections[32].dg]!=="function")ch.sections[32].dg="dg_maths-conic-sections_s32";
+  if(ch&&ch.sections&&ch.sections[33]&&typeof (window.VENU_DG||{})[ch.sections[33].dg]!=="function")ch.sections[33].dg="dg_maths-conic-sections_s33";
+  if(ch&&ch.sections&&ch.sections[34]&&typeof (window.VENU_DG||{})[ch.sections[34].dg]!=="function")ch.sections[34].dg="dg_maths-conic-sections_s34";
+  if(ch&&ch.sections&&ch.sections[35]&&typeof (window.VENU_DG||{})[ch.sections[35].dg]!=="function")ch.sections[35].dg="dg_maths-conic-sections_s35";
+  if(ch&&ch.sections&&ch.sections[36]&&typeof (window.VENU_DG||{})[ch.sections[36].dg]!=="function")ch.sections[36].dg="dg_maths-conic-sections_s36";
+  if(ch&&ch.sections&&ch.sections[37]&&typeof (window.VENU_DG||{})[ch.sections[37].dg]!=="function")ch.sections[37].dg="dg_maths-conic-sections_s37";
+  if(ch&&ch.sections&&ch.sections[38]&&typeof (window.VENU_DG||{})[ch.sections[38].dg]!=="function")ch.sections[38].dg="dg_maths-conic-sections_s38";
+  if(ch&&ch.sections&&ch.sections[39]&&typeof (window.VENU_DG||{})[ch.sections[39].dg]!=="function")ch.sections[39].dg="dg_maths-conic-sections_s39";
+  if(ch&&ch.sections&&ch.sections[40]&&typeof (window.VENU_DG||{})[ch.sections[40].dg]!=="function")ch.sections[40].dg="dg_maths-conic-sections_s40";
+
+  if(ch&&ch.sections&&window.VENU_DG){
+    [
+      [/10\.20 Parametric equation of a circle/i,"circle_parametric"],
+      [/10\.21 Intersection of two circles/i,"circle_circle_intersections"],
+      [/^Circle through three non-collinear points$/,"circle_three_points"],
+      [/^Position of a point relative to a circle$/,"circle_point_position"],
+      [/^Parabola intersections and locus problems$/,"parabola_intersections_locus"]
+    ].forEach(function(pair){
+      var s=ch.sections.find(function(x){return x&&x.h&&pair[0].test(x.h.en||"");});
+      if(s&&typeof window.VENU_DG[pair[1]]==="function")s.dg=pair[1];
+    });
+  }
+})();

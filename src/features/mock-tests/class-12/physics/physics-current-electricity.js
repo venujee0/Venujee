@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-current-electricity"]={"questions": [{"id": "physics-current-electricity_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "34.81 m", "hi": "34.81 m"}, {"en": "96.1 m", "hi": "96.1 m"}, {"en": "17.41 m", "hi": "17.41 m"}, {"en": "69.62 m", "hi": "69.62 m"}]}, {"id": "physics-current-electricity_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "86.84 N", "hi": "86.84 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "98.84 N", "hi": "98.84 N"}]}, {"id": "physics-current-electricity_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "6.25 kg·m²", "hi": "6.25 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}, {"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}]}, {"id": "physics-current-electricity_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 849 K and 373 K. Its maximum efficiency is:", "hi": "[JEE Main] 849 K व 373 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.07%", "hi": "56.07%"}, {"en": "68.57%", "hi": "68.57%"}, {"en": "43.93%", "hi": "43.93%"}, {"en": "42.05%", "hi": "42.05%"}]}, {"id": "physics-current-electricity_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "67.63", "hi": "67.63"}, {"en": "52.63", "hi": "52.63"}, {"en": "26.32", "hi": "26.32"}, {"en": "105.26", "hi": "105.26"}]}, {"id": "physics-current-electricity_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (656 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 656 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "656 Hz", "hi": "656 Hz"}, {"en": "708.53 Hz", "hi": "708.53 Hz"}, {"en": "624.76 Hz", "hi": "624.76 Hz"}, {"en": "690.53 Hz", "hi": "690.53 Hz"}]}, {"id": "physics-current-electricity_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "0.352 m/s²", "hi": "0.352 m/s²"}, {"en": "0.704 m/s²", "hi": "0.704 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-current-electricity_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^2 / C^2 with % errors 3.1%, 2.1%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 3.1%, 2.1%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.9%", "hi": "13.9%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-current-electricity_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.15 m", "hi": "57.15 m"}, {"en": "114.29 m", "hi": "114.29 m"}, {"en": "122.5 m", "hi": "122.5 m"}, {"en": "228.58 m", "hi": "228.58 m"}]}, {"id": "physics-current-electricity_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "182.4 N", "hi": "182.4 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "194.4 N", "hi": "194.4 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-current-electricity_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "118.75 kg·m²", "hi": "118.75 kg·m²"}, {"en": "237.5 kg·m²", "hi": "237.5 kg·m²"}, {"en": "712.5 kg·m²", "hi": "712.5 kg·m²"}, {"en": "593.75 kg·m²", "hi": "593.75 kg·m²"}]}, {"id": "physics-current-electricity_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 958 K and 332 K. Its maximum efficiency is:", "hi": "[JEE Main] 958 K व 332 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.84%", "hi": "77.84%"}, {"en": "65.34%", "hi": "65.34%"}, {"en": "34.66%", "hi": "34.66%"}, {"en": "49.01%", "hi": "49.01%"}]}, {"id": "physics-current-electricity_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.38", "hi": "30.38"}, {"en": "30.76", "hi": "30.76"}, {"en": "7.69", "hi": "7.69"}, {"en": "15.38", "hi": "15.38"}]}, {"id": "physics-current-electricity_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (348 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 348 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "348 Hz", "hi": "348 Hz"}, {"en": "382.06 Hz", "hi": "382.06 Hz"}, {"en": "364.06 Hz", "hi": "364.06 Hz"}, {"en": "333.3 Hz", "hi": "333.3 Hz"}]}, {"id": "physics-current-electricity_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "1.443 m/s²", "hi": "1.443 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.886 m/s²", "hi": "2.886 m/s²"}]}, {"id": "physics-current-electricity_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^3 B^4 / C^4 with % errors 2.3%, 1.5%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^3 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.3%, 1.5%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "25.7%", "hi": "25.7%"}, {"en": "27.1%", "hi": "27.1%"}]}, {"id": "physics-current-electricity_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "153.02 m", "hi": "153.02 m"}, {"en": "76.51 m", "hi": "76.51 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "306.04 m", "hi": "306.04 m"}]}, {"id": "physics-current-electricity_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "157.71 N", "hi": "157.71 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "169.71 N", "hi": "169.71 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-current-electricity_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1512.0 kg·m²", "hi": "1512.0 kg·m²"}, {"en": "1260.0 kg·m²", "hi": "1260.0 kg·m²"}, {"en": "252.0 kg·m²", "hi": "252.0 kg·m²"}, {"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}]}, {"id": "physics-current-electricity_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 944 K and 267 K. Its maximum efficiency is:", "hi": "[JEE Main] 944 K व 267 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.28%", "hi": "28.28%"}, {"en": "53.79%", "hi": "53.79%"}, {"en": "84.22%", "hi": "84.22%"}, {"en": "71.72%", "hi": "71.72%"}]}, {"id": "physics-current-electricity_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.41", "hi": "20.41"}, {"en": "40.82", "hi": "40.82"}, {"en": "55.82", "hi": "55.82"}, {"en": "81.64", "hi": "81.64"}]}, {"id": "physics-current-electricity_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (287 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 287 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "287 Hz", "hi": "287 Hz"}, {"en": "343.59 Hz", "hi": "343.59 Hz"}, {"en": "361.59 Hz", "hi": "361.59 Hz"}, {"en": "246.41 Hz", "hi": "246.41 Hz"}]}, {"id": "physics-current-electricity_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}]}, {"id": "physics-current-electricity_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^5 / C^4 with % errors 3.4%, 3.2%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 3.2%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "42.4%", "hi": "42.4%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "41.0%", "hi": "41.0%"}]}, {"id": "physics-current-electricity_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.62 m", "hi": "1.62 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "6.48 m", "hi": "6.48 m"}, {"en": "3.24 m", "hi": "3.24 m"}]}, {"id": "physics-current-electricity_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "102.44 N", "hi": "102.44 N"}, {"en": "114.44 N", "hi": "114.44 N"}]}, {"id": "physics-current-electricity_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "61.25 kg·m²", "hi": "61.25 kg·m²"}, {"en": "306.25 kg·m²", "hi": "306.25 kg·m²"}, {"en": "122.5 kg·m²", "hi": "122.5 kg·m²"}, {"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}]}, {"id": "physics-current-electricity_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 959 K and 226 K. Its maximum efficiency is:", "hi": "[JEE Main] 959 K व 226 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.32%", "hi": "57.32%"}, {"en": "88.93%", "hi": "88.93%"}, {"en": "23.57%", "hi": "23.57%"}, {"en": "76.43%", "hi": "76.43%"}]}, {"id": "physics-current-electricity_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.93", "hi": "23.93"}, {"en": "8.93", "hi": "8.93"}, {"en": "17.86", "hi": "17.86"}, {"en": "4.46", "hi": "4.46"}]}, {"id": "physics-current-electricity_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (856 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 856 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1064.91 Hz", "hi": "1064.91 Hz"}, {"en": "723.98 Hz", "hi": "723.98 Hz"}, {"en": "856 Hz", "hi": "856 Hz"}, {"en": "1046.91 Hz", "hi": "1046.91 Hz"}]}, {"id": "physics-current-electricity_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.072 m/s²", "hi": "2.072 m/s²"}]}, {"id": "physics-current-electricity_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^3 / C^4 with % errors 3.4%, 3.5%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 3.5%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "35.1%", "hi": "35.1%"}, {"en": "33.7%", "hi": "33.7%"}, {"en": "12.7%", "hi": "12.7%"}]}, {"id": "physics-current-electricity_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.05 m (alt 1)", "hi": "48.05 m (alt 1)"}, {"en": "24.02 m", "hi": "24.02 m"}, {"en": "48.05 m", "hi": "48.05 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-current-electricity_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "265 N", "hi": "265 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "223.4 N", "hi": "223.4 N"}, {"en": "235.4 N", "hi": "235.4 N"}]}, {"id": "physics-current-electricity_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}]}, {"id": "physics-current-electricity_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 676 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 676 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "58.58%", "hi": "58.58%"}, {"en": "53.92%", "hi": "53.92%"}, {"en": "41.42%", "hi": "41.42%"}, {"en": "31.07%", "hi": "31.07%"}]}, {"id": "physics-current-electricity_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.04", "hi": "37.04"}, {"en": "9.26", "hi": "9.26"}, {"en": "33.52", "hi": "33.52"}, {"en": "18.52", "hi": "18.52"}]}, {"id": "physics-current-electricity_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (740 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 740 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "963.98 Hz", "hi": "963.98 Hz"}, {"en": "600.48 Hz", "hi": "600.48 Hz"}, {"en": "981.98 Hz", "hi": "981.98 Hz"}, {"en": "740 Hz", "hi": "740 Hz"}]}, {"id": "physics-current-electricity_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-current-electricity_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^5 / C^4 with % errors 3.2%, 1.2%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.2%, 1.2%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.2%", "hi": "7.2%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "20.6%", "hi": "20.6%"}]}, {"id": "physics-current-electricity_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.72 m", "hi": "7.72 m"}, {"en": "15.44 m", "hi": "15.44 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "3.86 m", "hi": "3.86 m"}]}, {"id": "physics-current-electricity_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50.18 N", "hi": "50.18 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "38.18 N", "hi": "38.18 N"}]}, {"id": "physics-current-electricity_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}]}, {"id": "physics-current-electricity_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1133 K and 216 K. Its maximum efficiency is:", "hi": "[JEE Main] 1133 K व 216 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "93.44%", "hi": "93.44%"}, {"en": "60.7%", "hi": "60.7%"}, {"en": "19.06%", "hi": "19.06%"}, {"en": "80.94%", "hi": "80.94%"}]}, {"id": "physics-current-electricity_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "7.22", "hi": "7.22"}, {"en": "14.44", "hi": "14.44"}, {"en": "22.22", "hi": "22.22"}]}, {"id": "physics-current-electricity_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (918 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 918 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "984.61 Hz", "hi": "984.61 Hz"}, {"en": "1002.61 Hz", "hi": "1002.61 Hz"}, {"en": "859.83 Hz", "hi": "859.83 Hz"}, {"en": "918 Hz", "hi": "918 Hz"}]}, {"id": "physics-current-electricity_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-current-electricity_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^2 / C^2 with % errors 0.7%, 1.7%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.7%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.7%", "hi": "9.7%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "11.1%", "hi": "11.1%"}]}, {"id": "physics-current-electricity_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "19.2 m", "hi": "19.2 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "38.4 m", "hi": "38.4 m"}, {"en": "9.6 m", "hi": "9.6 m"}]}, {"id": "physics-current-electricity_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 14 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "203.14 N", "hi": "203.14 N"}, {"en": "215.14 N", "hi": "215.14 N"}, {"en": "255 N", "hi": "255 N"}]}, {"id": "physics-current-electricity_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "468.75 kg·m²", "hi": "468.75 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}, {"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}]}, {"id": "physics-current-electricity_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 587 K and 211 K. Its maximum efficiency is:", "hi": "[JEE Main] 587 K व 211 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.05%", "hi": "64.05%"}, {"en": "48.04%", "hi": "48.04%"}, {"en": "35.95%", "hi": "35.95%"}, {"en": "76.55%", "hi": "76.55%"}]}, {"id": "physics-current-electricity_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.37", "hi": "12.37"}, {"en": "27.37", "hi": "27.37"}, {"en": "6.18", "hi": "6.18"}, {"en": "24.74", "hi": "24.74"}]}, {"id": "physics-current-electricity_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (435 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 435 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "504.51 Hz", "hi": "504.51 Hz"}, {"en": "486.51 Hz", "hi": "486.51 Hz"}, {"en": "393.35 Hz", "hi": "393.35 Hz"}, {"en": "435 Hz", "hi": "435 Hz"}]}, {"id": "physics-current-electricity_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "0.559 m/s²", "hi": "0.559 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}]}, {"id": "physics-current-electricity_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^1 / C^1 with % errors 0.4%, 1.2%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.4%, 1.2%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "2.1%", "hi": "2.1%"}, {"en": "1.3%", "hi": "1.3%"}]}, {"id": "physics-current-electricity_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.06 m", "hi": "12.06 m"}, {"en": "3.02 m", "hi": "3.02 m"}, {"en": "6.03 m", "hi": "6.03 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-current-electricity_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "193.62 N", "hi": "193.62 N"}, {"en": "181.62 N", "hi": "181.62 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-current-electricity_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "58.5 kg·m²", "hi": "58.5 kg·m²"}, {"en": "29.25 kg·m²", "hi": "29.25 kg·m²"}, {"en": "146.25 kg·m²", "hi": "146.25 kg·m²"}, {"en": "175.5 kg·m²", "hi": "175.5 kg·m²"}]}, {"id": "physics-current-electricity_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1006 K and 290 K. Its maximum efficiency is:", "hi": "[JEE Main] 1006 K व 290 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.17%", "hi": "71.17%"}, {"en": "53.38%", "hi": "53.38%"}, {"en": "83.67%", "hi": "83.67%"}, {"en": "28.83%", "hi": "28.83%"}]}, {"id": "physics-current-electricity_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.07", "hi": "27.07"}, {"en": "108.26", "hi": "108.26"}, {"en": "69.13", "hi": "69.13"}, {"en": "54.13", "hi": "54.13"}]}, {"id": "physics-current-electricity_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (514 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 514 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "547.58 Hz", "hi": "547.58 Hz"}, {"en": "529.58 Hz", "hi": "529.58 Hz"}, {"en": "499.31 Hz", "hi": "499.31 Hz"}, {"en": "514 Hz", "hi": "514 Hz"}]}, {"id": "physics-current-electricity_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.284 m/s²", "hi": "1.284 m/s²"}, {"en": "0.642 m/s²", "hi": "0.642 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^1 / C^4 with % errors 2.5%, 2.3%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.5%, 2.3%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.4%", "hi": "13.4%"}, {"en": "18.0%", "hi": "18.0%"}, {"en": "8.1%", "hi": "8.1%"}, {"en": "19.4%", "hi": "19.4%"}]}, {"id": "physics-current-electricity_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "43.48 m", "hi": "43.48 m"}, {"en": "173.92 m", "hi": "173.92 m"}, {"en": "86.96 m", "hi": "86.96 m"}, {"en": "240.1 m", "hi": "240.1 m"}]}, {"id": "physics-current-electricity_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "305 N", "hi": "305 N"}, {"en": "265.77 N", "hi": "265.77 N"}, {"en": "253.77 N", "hi": "253.77 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-current-electricity_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "506.25 kg·m²", "hi": "506.25 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}]}, {"id": "physics-current-electricity_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 518 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 518 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.38%", "hi": "28.38%"}, {"en": "40.88%", "hi": "40.88%"}, {"en": "71.62%", "hi": "71.62%"}, {"en": "21.29%", "hi": "21.29%"}]}, {"id": "physics-current-electricity_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "45.36", "hi": "45.36"}, {"en": "11.34", "hi": "11.34"}, {"en": "37.68", "hi": "37.68"}, {"en": "22.68", "hi": "22.68"}]}, {"id": "physics-current-electricity_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (751 Hz) approaches a stationary listener at 35 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 751 Hz ध्वनि स्रोत 35 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "751 Hz", "hi": "751 Hz"}, {"en": "680.91 Hz", "hi": "680.91 Hz"}, {"en": "837.18 Hz", "hi": "837.18 Hz"}, {"en": "855.18 Hz", "hi": "855.18 Hz"}]}, {"id": "physics-current-electricity_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.63 m/s²", "hi": "0.63 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "0.315 m/s²", "hi": "0.315 m/s²"}]}, {"id": "physics-current-electricity_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^1 / C^3 with % errors 1.2%, 3.1%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^1 / C^3 में % त्रुटियाँ क्रमशः 1.2%, 3.1%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.4%", "hi": "14.4%"}, {"en": "13.0%", "hi": "13.0%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "13.0% (alt 1)", "hi": "13.0% (alt 1)"}]}, {"id": "physics-current-electricity_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.1 m", "hi": "12.1 m"}, {"en": "11.29 m", "hi": "11.29 m"}, {"en": "5.64 m", "hi": "5.64 m"}, {"en": "22.58 m", "hi": "22.58 m"}]}, {"id": "physics-current-electricity_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "223.76 N", "hi": "223.76 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "211.76 N", "hi": "211.76 N"}]}, {"id": "physics-current-electricity_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}]}, {"id": "physics-current-electricity_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 495 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 495 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "16.52%", "hi": "16.52%"}, {"en": "77.98%", "hi": "77.98%"}, {"en": "22.02%", "hi": "22.02%"}, {"en": "34.52%", "hi": "34.52%"}]}, {"id": "physics-current-electricity_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.46", "hi": "26.46"}, {"en": "5.73", "hi": "5.73"}, {"en": "22.92", "hi": "22.92"}, {"en": "11.46", "hi": "11.46"}]}, {"id": "physics-current-electricity_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (545 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 545 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "498.12 Hz", "hi": "498.12 Hz"}, {"en": "545 Hz", "hi": "545 Hz"}, {"en": "619.62 Hz", "hi": "619.62 Hz"}, {"en": "601.62 Hz", "hi": "601.62 Hz"}]}, {"id": "physics-current-electricity_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^3 B^2 / C^1 with % errors 1.0%, 2.5%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.0%, 2.5%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.3%", "hi": "4.3%"}, {"en": "1.2%", "hi": "1.2%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "10.2%", "hi": "10.2%"}]}, {"id": "physics-current-electricity_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "130.54 m", "hi": "130.54 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "261.08 m", "hi": "261.08 m"}, {"en": "522.16 m", "hi": "522.16 m"}]}, {"id": "physics-current-electricity_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "187.64 N", "hi": "187.64 N"}, {"en": "275 N", "hi": "275 N"}, {"en": "199.64 N", "hi": "199.64 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-current-electricity_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}]}, {"id": "physics-current-electricity_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 501 K and 366 K. Its maximum efficiency is:", "hi": "[JEE Main] 501 K व 366 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.45%", "hi": "39.45%"}, {"en": "73.05%", "hi": "73.05%"}, {"en": "20.21%", "hi": "20.21%"}, {"en": "26.95%", "hi": "26.95%"}]}, {"id": "physics-current-electricity_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "78.89", "hi": "78.89"}, {"en": "63.89", "hi": "63.89"}, {"en": "31.95", "hi": "31.95"}, {"en": "127.78", "hi": "127.78"}]}, {"id": "physics-current-electricity_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (948 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 948 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1185.83 Hz", "hi": "1185.83 Hz"}, {"en": "1167.83 Hz", "hi": "1167.83 Hz"}, {"en": "948 Hz", "hi": "948 Hz"}, {"en": "797.82 Hz", "hi": "797.82 Hz"}]}, {"id": "physics-current-electricity_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.833 m/s²", "hi": "0.833 m/s²"}, {"en": "0.435 m/s²", "hi": "0.435 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.87 m/s²", "hi": "0.87 m/s²"}]}, {"id": "physics-current-electricity_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^4 / C^2 with % errors 0.6%, 1.9%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.6%, 1.9%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.2%", "hi": "12.2%"}, {"en": "3.5%", "hi": "3.5%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "4.4%", "hi": "4.4%"}]}, {"id": "physics-current-electricity_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "50.8 m", "hi": "50.8 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "203.22 m", "hi": "203.22 m"}, {"en": "101.61 m", "hi": "101.61 m"}]}, {"id": "physics-current-electricity_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "151.5 N", "hi": "151.5 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "139.5 N", "hi": "139.5 N"}]}, {"id": "physics-current-electricity_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}]}, {"id": "physics-current-electricity_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 691 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 691 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.89%", "hi": "46.89%"}, {"en": "59.39%", "hi": "59.39%"}, {"en": "53.11%", "hi": "53.11%"}, {"en": "35.17%", "hi": "35.17%"}]}, {"id": "physics-current-electricity_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.3", "hi": "30.3"}, {"en": "15.15", "hi": "15.15"}, {"en": "45.3", "hi": "45.3"}, {"en": "60.6", "hi": "60.6"}]}, {"id": "physics-current-electricity_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (573 Hz) approaches a stationary listener at 14 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 573 Hz ध्वनि स्रोत 14 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "550.34 Hz", "hi": "550.34 Hz"}, {"en": "615.61 Hz", "hi": "615.61 Hz"}, {"en": "573 Hz", "hi": "573 Hz"}, {"en": "597.61 Hz", "hi": "597.61 Hz"}]}, {"id": "physics-current-electricity_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-current-electricity_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^2 / C^3 with % errors 1.4%, 1.2%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.4%, 1.2%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.6%", "hi": "12.6%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "11.2%", "hi": "11.2%"}]}, {"id": "physics-current-electricity_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.4 m", "hi": "102.4 m"}, {"en": "191.08 m", "hi": "191.08 m"}, {"en": "95.54 m", "hi": "95.54 m"}, {"en": "47.77 m", "hi": "47.77 m"}]}, {"id": "physics-current-electricity_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "245 N", "hi": "245 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "191.02 N", "hi": "191.02 N"}, {"en": "203.02 N", "hi": "203.02 N"}]}, {"id": "physics-current-electricity_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 618 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 618 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.44%", "hi": "57.44%"}, {"en": "42.56%", "hi": "42.56%"}, {"en": "55.06%", "hi": "55.06%"}, {"en": "31.92%", "hi": "31.92%"}]}, {"id": "physics-current-electricity_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.78", "hi": "12.78"}, {"en": "27.78", "hi": "27.78"}, {"en": "6.39", "hi": "6.39"}, {"en": "25.56", "hi": "25.56"}]}, {"id": "physics-current-electricity_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (595 Hz) approaches a stationary listener at 28 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 595 Hz ध्वनि स्रोत 28 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "666.4 Hz", "hi": "666.4 Hz"}, {"en": "595 Hz", "hi": "595 Hz"}, {"en": "549.73 Hz", "hi": "549.73 Hz"}, {"en": "648.4 Hz", "hi": "648.4 Hz"}]}, {"id": "physics-current-electricity_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-current-electricity_Q103", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^4 / C^3 with % errors 1.7%, 2.1%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 2.1%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.0%", "hi": "29.0%"}, {"en": "27.6%", "hi": "27.6%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "6.8%", "hi": "6.8%"}]}, {"id": "physics-current-electricity_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "38.26 N", "hi": "38.26 N"}, {"en": "50.26 N", "hi": "50.26 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "230 N", "hi": "230 N"}]}, {"id": "physics-current-electricity_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "49.5 kg·m²", "hi": "49.5 kg·m²"}, {"en": "297.0 kg·m²", "hi": "297.0 kg·m²"}, {"en": "247.5 kg·m²", "hi": "247.5 kg·m²"}]}, {"id": "physics-current-electricity_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 778 K and 412 K. Its maximum efficiency is:", "hi": "[JEE Main] 778 K व 412 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.04%", "hi": "47.04%"}, {"en": "52.96%", "hi": "52.96%"}, {"en": "59.54%", "hi": "59.54%"}, {"en": "35.28%", "hi": "35.28%"}]}, {"id": "physics-current-electricity_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "53.27", "hi": "53.27"}, {"en": "76.54", "hi": "76.54"}, {"en": "38.27", "hi": "38.27"}, {"en": "19.14", "hi": "19.14"}]}, {"id": "physics-current-electricity_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (820 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 820 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "923.19 Hz", "hi": "923.19 Hz"}, {"en": "749.46 Hz", "hi": "749.46 Hz"}, {"en": "820 Hz", "hi": "820 Hz"}, {"en": "905.19 Hz", "hi": "905.19 Hz"}]}, {"id": "physics-current-electricity_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-current-electricity_Q110", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^3 / C^3 with % errors 1.6%, 2.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.6%, 2.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.3%", "hi": "26.3%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "10.1%", "hi": "10.1%"}, {"en": "27.7%", "hi": "27.7%"}]}, {"id": "physics-current-electricity_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "372.1 m", "hi": "372.1 m"}, {"en": "269.54 m", "hi": "269.54 m"}, {"en": "134.77 m", "hi": "134.77 m"}, {"en": "67.39 m", "hi": "67.39 m"}]}, {"id": "physics-current-electricity_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "67.81 N", "hi": "67.81 N"}, {"en": "55.81 N", "hi": "55.81 N"}]}, {"id": "physics-current-electricity_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1210.0 kg·m²", "hi": "1210.0 kg·m²"}, {"en": "3630.0 kg·m²", "hi": "3630.0 kg·m²"}, {"en": "3025.0 kg·m²", "hi": "3025.0 kg·m²"}, {"en": "605.0 kg·m²", "hi": "605.0 kg·m²"}]}, {"id": "physics-current-electricity_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 970 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 970 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.06%", "hi": "32.06%"}, {"en": "50.95%", "hi": "50.95%"}, {"en": "67.94%", "hi": "67.94%"}, {"en": "80.44%", "hi": "80.44%"}]}, {"id": "physics-current-electricity_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.99", "hi": "30.99"}, {"en": "15.49", "hi": "15.49"}, {"en": "45.99", "hi": "45.99"}, {"en": "61.98", "hi": "61.98"}]}, {"id": "physics-current-electricity_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (399 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 399 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "502.44 Hz", "hi": "502.44 Hz"}, {"en": "330.88 Hz", "hi": "330.88 Hz"}, {"en": "520.44 Hz", "hi": "520.44 Hz"}, {"en": "399 Hz", "hi": "399 Hz"}]}, {"id": "physics-current-electricity_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.755 m/s²", "hi": "0.755 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "1.51 m/s²", "hi": "1.51 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-current-electricity_Q118", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^3 / C^3 with % errors 0.8%, 3.5%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 3.5%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.3%", "hi": "19.3%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "1.7%", "hi": "1.7%"}, {"en": "20.7%", "hi": "20.7%"}]}, {"id": "physics-current-electricity_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.76 m", "hi": "9.76 m"}, {"en": "4.88 m", "hi": "4.88 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "2.44 m", "hi": "2.44 m"}]}, {"id": "physics-current-electricity_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "257.25 N", "hi": "257.25 N"}, {"en": "245.25 N", "hi": "245.25 N"}, {"en": "305 N", "hi": "305 N"}]}, {"id": "physics-current-electricity_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1824.0 kg·m²", "hi": "1824.0 kg·m²"}, {"en": "304.0 kg·m²", "hi": "304.0 kg·m²"}, {"en": "608.0 kg·m²", "hi": "608.0 kg·m²"}, {"en": "1520.0 kg·m²", "hi": "1520.0 kg·m²"}]}, {"id": "physics-current-electricity_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 681 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 681 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.88%", "hi": "50.88%"}, {"en": "67.84%", "hi": "67.84%"}, {"en": "80.34%", "hi": "80.34%"}, {"en": "32.16%", "hi": "32.16%"}]}, {"id": "physics-current-electricity_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.54", "hi": "23.54"}, {"en": "47.08", "hi": "47.08"}, {"en": "38.54", "hi": "38.54"}, {"en": "11.77", "hi": "11.77"}]}, {"id": "physics-current-electricity_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (390 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 390 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "390 Hz", "hi": "390 Hz"}, {"en": "363.29 Hz", "hi": "363.29 Hz"}, {"en": "438.95 Hz", "hi": "438.95 Hz"}, {"en": "420.95 Hz", "hi": "420.95 Hz"}]}, {"id": "physics-current-electricity_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "1.96 m/s²", "hi": "1.96 m/s²"}, {"en": "0.98 m/s²", "hi": "0.98 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q126", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^4 / C^4 with % errors 3.4%, 2.4%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 2.4%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "31.4%", "hi": "31.4%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "30.0%", "hi": "30.0%"}, {"en": "10.8%", "hi": "10.8%"}]}, {"id": "physics-current-electricity_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "135.0 m", "hi": "135.0 m"}, {"en": "33.75 m", "hi": "33.75 m"}, {"en": "67.5 m", "hi": "67.5 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-current-electricity_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235 N", "hi": "235 N"}, {"en": "234.13 N", "hi": "234.13 N"}, {"en": "222.13 N", "hi": "222.13 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-current-electricity_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "972.0 kg·m²", "hi": "972.0 kg·m²"}, {"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-current-electricity_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1090 K and 342 K. Its maximum efficiency is:", "hi": "[JEE Main] 1090 K व 342 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.47%", "hi": "51.47%"}, {"en": "68.62%", "hi": "68.62%"}, {"en": "31.38%", "hi": "31.38%"}, {"en": "81.12%", "hi": "81.12%"}]}, {"id": "physics-current-electricity_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.51", "hi": "50.51"}, {"en": "202.04", "hi": "202.04"}, {"en": "116.02", "hi": "116.02"}, {"en": "101.02", "hi": "101.02"}]}, {"id": "physics-current-electricity_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (487 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 487 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "487 Hz", "hi": "487 Hz"}, {"en": "433.46 Hz", "hi": "433.46 Hz"}, {"en": "555.64 Hz", "hi": "555.64 Hz"}, {"en": "573.64 Hz", "hi": "573.64 Hz"}]}, {"id": "physics-current-electricity_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-current-electricity_Q134", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^3 / C^4 with % errors 3.0%, 2.9%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.0%, 2.9%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.9%", "hi": "8.9%"}, {"en": "37.1%", "hi": "37.1%"}, {"en": "35.7%", "hi": "35.7%"}, {"en": "18.3%", "hi": "18.3%"}]}, {"id": "physics-current-electricity_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.8 m", "hi": "57.8 m"}, {"en": "14.45 m", "hi": "14.45 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "115.6 m", "hi": "115.6 m"}]}, {"id": "physics-current-electricity_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "300 N", "hi": "300 N"}, {"en": "252.0 N", "hi": "252.0 N"}, {"en": "264.0 N", "hi": "264.0 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-current-electricity_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "11.0 kg·m²", "hi": "11.0 kg·m²"}, {"en": "66.0 kg·m²", "hi": "66.0 kg·m²"}, {"en": "55.0 kg·m²", "hi": "55.0 kg·m²"}, {"en": "22.0 kg·m²", "hi": "22.0 kg·m²"}]}, {"id": "physics-current-electricity_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1005 K and 342 K. Its maximum efficiency is:", "hi": "[JEE Main] 1005 K व 342 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.47%", "hi": "78.47%"}, {"en": "34.03%", "hi": "34.03%"}, {"en": "49.48%", "hi": "49.48%"}, {"en": "65.97%", "hi": "65.97%"}]}, {"id": "physics-current-electricity_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "443.57", "hi": "443.57"}, {"en": "428.57", "hi": "428.57"}, {"en": "214.28", "hi": "214.28"}, {"en": "857.14", "hi": "857.14"}]}, {"id": "physics-current-electricity_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (913 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 913 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1207.86 Hz", "hi": "1207.86 Hz"}, {"en": "733.85 Hz", "hi": "733.85 Hz"}, {"en": "913 Hz", "hi": "913 Hz"}, {"en": "1225.86 Hz", "hi": "1225.86 Hz"}]}, {"id": "physics-current-electricity_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "1.06 m/s²", "hi": "1.06 m/s²"}, {"en": "2.12 m/s²", "hi": "2.12 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^4 / C^1 with % errors 1.3%, 3.2%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.3%, 3.2%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.4%", "hi": "16.4%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "15.0%", "hi": "15.0%"}, {"en": "10.6%", "hi": "10.6%"}]}, {"id": "physics-current-electricity_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.85 m", "hi": "0.85 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "1.71 m", "hi": "1.71 m"}, {"en": "3.42 m", "hi": "3.42 m"}]}, {"id": "physics-current-electricity_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "255.67 N", "hi": "255.67 N"}, {"en": "243.67 N", "hi": "243.67 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "300 N", "hi": "300 N"}]}, {"id": "physics-current-electricity_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "4752.0 kg·m²", "hi": "4752.0 kg·m²"}, {"en": "3960.0 kg·m²", "hi": "3960.0 kg·m²"}, {"en": "792.0 kg·m²", "hi": "792.0 kg·m²"}, {"en": "1584.0 kg·m²", "hi": "1584.0 kg·m²"}]}, {"id": "physics-current-electricity_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 989 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 989 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.16%", "hi": "48.16%"}, {"en": "64.21%", "hi": "64.21%"}, {"en": "76.71%", "hi": "76.71%"}, {"en": "35.79%", "hi": "35.79%"}]}, {"id": "physics-current-electricity_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.41", "hi": "17.41"}, {"en": "49.81", "hi": "49.81"}, {"en": "69.62", "hi": "69.62"}, {"en": "34.81", "hi": "34.81"}]}, {"id": "physics-current-electricity_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (306 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 306 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "306 Hz", "hi": "306 Hz"}, {"en": "357.53 Hz", "hi": "357.53 Hz"}, {"en": "375.53 Hz", "hi": "375.53 Hz"}, {"en": "267.46 Hz", "hi": "267.46 Hz"}]}, {"id": "physics-current-electricity_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.588 m/s²", "hi": "0.588 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-current-electricity_Q150", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^1 / C^2 with % errors 0.6%, 1.9%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.6%, 1.9%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "10.5%", "hi": "10.5%"}, {"en": "11.9%", "hi": "11.9%"}]}, {"id": "physics-current-electricity_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "112.01 m", "hi": "112.01 m"}, {"en": "224.02 m", "hi": "224.02 m"}, {"en": "240.1 m", "hi": "240.1 m"}, {"en": "448.04 m", "hi": "448.04 m"}]}, {"id": "physics-current-electricity_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "189.39 N", "hi": "189.39 N"}, {"en": "177.39 N", "hi": "177.39 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "230 N", "hi": "230 N"}]}, {"id": "physics-current-electricity_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}]}, {"id": "physics-current-electricity_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 484 K and 202 K. Its maximum efficiency is:", "hi": "[JEE Main] 484 K व 202 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.74%", "hi": "41.74%"}, {"en": "70.76%", "hi": "70.76%"}, {"en": "58.26%", "hi": "58.26%"}, {"en": "43.7%", "hi": "43.7%"}]}, {"id": "physics-current-electricity_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.2", "hi": "20.2"}, {"en": "5.05", "hi": "5.05"}, {"en": "25.1", "hi": "25.1"}, {"en": "10.1", "hi": "10.1"}]}, {"id": "physics-current-electricity_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (259 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 259 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "259 Hz", "hi": "259 Hz"}, {"en": "290.63 Hz", "hi": "290.63 Hz"}, {"en": "308.63 Hz", "hi": "308.63 Hz"}, {"en": "233.58 Hz", "hi": "233.58 Hz"}]}, {"id": "physics-current-electricity_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}]}, {"id": "physics-current-electricity_Q158", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^3 / C^4 with % errors 1.8%, 2.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 2.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.0%", "hi": "16.0%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "0.2%", "hi": "0.2%"}, {"en": "14.6%", "hi": "14.6%"}]}, {"id": "physics-current-electricity_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "63.87 m", "hi": "63.87 m"}, {"en": "127.73 m", "hi": "127.73 m"}, {"en": "255.46 m", "hi": "255.46 m"}, {"en": "136.9 m", "hi": "136.9 m"}]}, {"id": "physics-current-electricity_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "172.98 N", "hi": "172.98 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "160.98 N", "hi": "160.98 N"}]}, {"id": "physics-current-electricity_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}, {"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}]}, {"id": "physics-current-electricity_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1085 K and 416 K. Its maximum efficiency is:", "hi": "[JEE Main] 1085 K व 416 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.24%", "hi": "46.24%"}, {"en": "74.16%", "hi": "74.16%"}, {"en": "61.66%", "hi": "61.66%"}, {"en": "38.34%", "hi": "38.34%"}]}, {"id": "physics-current-electricity_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.0", "hi": "42.0"}, {"en": "13.5", "hi": "13.5"}, {"en": "54.0", "hi": "54.0"}, {"en": "27.0", "hi": "27.0"}]}, {"id": "physics-current-electricity_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (298 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 298 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "298 Hz", "hi": "298 Hz"}, {"en": "382.34 Hz", "hi": "382.34 Hz"}, {"en": "400.34 Hz", "hi": "400.34 Hz"}, {"en": "244.14 Hz", "hi": "244.14 Hz"}]}, {"id": "physics-current-electricity_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q166", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^4 / C^4 with % errors 3.2%, 1.8%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 3.2%, 1.8%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "30.8%", "hi": "30.8%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "32.2%", "hi": "32.2%"}]}, {"id": "physics-current-electricity_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "39.86 m", "hi": "39.86 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "79.72 m", "hi": "79.72 m"}, {"en": "19.93 m", "hi": "19.93 m"}]}, {"id": "physics-current-electricity_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "48.92 N", "hi": "48.92 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "36.92 N", "hi": "36.92 N"}]}, {"id": "physics-current-electricity_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}]}, {"id": "physics-current-electricity_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1065 K and 226 K. Its maximum efficiency is:", "hi": "[JEE Main] 1065 K व 226 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.78%", "hi": "78.78%"}, {"en": "91.28%", "hi": "91.28%"}, {"en": "21.22%", "hi": "21.22%"}, {"en": "59.09%", "hi": "59.09%"}]}, {"id": "physics-current-electricity_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.87", "hi": "22.87"}, {"en": "15.74", "hi": "15.74"}, {"en": "3.94", "hi": "3.94"}, {"en": "7.87", "hi": "7.87"}]}, {"id": "physics-current-electricity_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (278 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 278 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "278 Hz", "hi": "278 Hz"}, {"en": "360.46 Hz", "hi": "360.46 Hz"}, {"en": "233.96 Hz", "hi": "233.96 Hz"}, {"en": "342.46 Hz", "hi": "342.46 Hz"}]}, {"id": "physics-current-electricity_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.667 m/s²", "hi": "6.667 m/s²"}, {"en": "5.575 m/s²", "hi": "5.575 m/s²"}, {"en": "11.15 m/s²", "hi": "11.15 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-current-electricity_Q174", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^1 / C^4 with % errors 1.8%, 1.7%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 1.7%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.3%", "hi": "12.3%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "8.9%", "hi": "8.9%"}]}, {"id": "physics-current-electricity_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.63 m", "hi": "4.63 m"}, {"en": "18.54 m", "hi": "18.54 m"}, {"en": "9.27 m", "hi": "9.27 m"}, {"en": "25.6 m", "hi": "25.6 m"}]}, {"id": "physics-current-electricity_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "163.22 N", "hi": "163.22 N"}, {"en": "151.22 N", "hi": "151.22 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-current-electricity_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "514.5 kg·m²", "hi": "514.5 kg·m²"}, {"en": "85.75 kg·m²", "hi": "85.75 kg·m²"}, {"en": "171.5 kg·m²", "hi": "171.5 kg·m²"}, {"en": "428.75 kg·m²", "hi": "428.75 kg·m²"}]}, {"id": "physics-current-electricity_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1016 K and 324 K. Its maximum efficiency is:", "hi": "[JEE Main] 1016 K व 324 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.08%", "hi": "51.08%"}, {"en": "31.89%", "hi": "31.89%"}, {"en": "68.11%", "hi": "68.11%"}, {"en": "80.61%", "hi": "80.61%"}]}, {"id": "physics-current-electricity_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.77", "hi": "23.77"}, {"en": "4.38", "hi": "4.38"}, {"en": "8.77", "hi": "8.77"}, {"en": "17.54", "hi": "17.54"}]}, {"id": "physics-current-electricity_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (916 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 916 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "774.73 Hz", "hi": "774.73 Hz"}, {"en": "1138.29 Hz", "hi": "1138.29 Hz"}, {"en": "916 Hz", "hi": "916 Hz"}, {"en": "1120.29 Hz", "hi": "1120.29 Hz"}]}, {"id": "physics-current-electricity_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.208 m/s²", "hi": "3.208 m/s²"}, {"en": "6.416 m/s²", "hi": "6.416 m/s²"}, {"en": "6.25 m/s²", "hi": "6.25 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q182", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^2 / C^4 with % errors 2.1%, 2.6%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.1%, 2.6%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.2%", "hi": "29.2%"}, {"en": "27.8%", "hi": "27.8%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "17.4%", "hi": "17.4%"}]}, {"id": "physics-current-electricity_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.32 m", "hi": "25.32 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "101.26 m", "hi": "101.26 m"}, {"en": "50.63 m", "hi": "50.63 m"}]}, {"id": "physics-current-electricity_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "112.78 N", "hi": "112.78 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "124.78 N", "hi": "124.78 N"}]}, {"id": "physics-current-electricity_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "49.0 kg·m²", "hi": "49.0 kg·m²"}, {"en": "294.0 kg·m²", "hi": "294.0 kg·m²"}, {"en": "98.0 kg·m²", "hi": "98.0 kg·m²"}, {"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}]}, {"id": "physics-current-electricity_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1139 K and 204 K. Its maximum efficiency is:", "hi": "[JEE Main] 1139 K व 204 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.57%", "hi": "61.57%"}, {"en": "17.91%", "hi": "17.91%"}, {"en": "94.59%", "hi": "94.59%"}, {"en": "82.09%", "hi": "82.09%"}]}, {"id": "physics-current-electricity_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.36", "hi": "20.36"}, {"en": "2.68", "hi": "2.68"}, {"en": "5.36", "hi": "5.36"}, {"en": "10.72", "hi": "10.72"}]}, {"id": "physics-current-electricity_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (331 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 331 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "331 Hz", "hi": "331 Hz"}, {"en": "365.35 Hz", "hi": "365.35 Hz"}, {"en": "316.12 Hz", "hi": "316.12 Hz"}, {"en": "347.35 Hz", "hi": "347.35 Hz"}]}, {"id": "physics-current-electricity_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-current-electricity_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^4 / C^2 with % errors 2.9%, 1.4%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 1.4%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.9%", "hi": "13.9%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "1.3%", "hi": "1.3%"}]}, {"id": "physics-current-electricity_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "93.88 m", "hi": "93.88 m"}, {"en": "46.94 m", "hi": "46.94 m"}, {"en": "23.47 m", "hi": "23.47 m"}]}, {"id": "physics-current-electricity_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "175.43 N", "hi": "175.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "163.43 N", "hi": "163.43 N"}]}, {"id": "physics-current-electricity_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 585 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 585 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.34%", "hi": "59.34%"}, {"en": "35.13%", "hi": "35.13%"}, {"en": "53.16%", "hi": "53.16%"}, {"en": "46.84%", "hi": "46.84%"}]}, {"id": "physics-current-electricity_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "39.93", "hi": "39.93"}, {"en": "79.86", "hi": "79.86"}, {"en": "94.86", "hi": "94.86"}, {"en": "159.72", "hi": "159.72"}]}, {"id": "physics-current-electricity_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (901 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 901 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "848.59 Hz", "hi": "848.59 Hz"}, {"en": "978.31 Hz", "hi": "978.31 Hz"}, {"en": "960.31 Hz", "hi": "960.31 Hz"}, {"en": "901 Hz", "hi": "901 Hz"}]}, {"id": "physics-current-electricity_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.732 m/s²", "hi": "1.732 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-current-electricity_Q197", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^2 B^3 / C^3 with % errors 0.4%, 2.1%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 2.1%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.1%", "hi": "10.1%"}, {"en": "3.5%", "hi": "3.5%"}, {"en": "11.5%", "hi": "11.5%"}, {"en": "2.5%", "hi": "2.5%"}]}, {"id": "physics-current-electricity_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "127.78 m", "hi": "127.78 m"}, {"en": "63.89 m", "hi": "63.89 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "31.95 m", "hi": "31.95 m"}]}, {"id": "physics-current-electricity_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "181.58 N", "hi": "181.58 N"}, {"en": "193.58 N", "hi": "193.58 N"}]}, {"id": "physics-current-electricity_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3024.0 kg·m²", "hi": "3024.0 kg·m²"}, {"en": "2520.0 kg·m²", "hi": "2520.0 kg·m²"}, {"en": "1008.0 kg·m²", "hi": "1008.0 kg·m²"}, {"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}]}, {"id": "physics-current-electricity_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 845 K and 249 K. Its maximum efficiency is:", "hi": "[JEE Main] 845 K व 249 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.53%", "hi": "70.53%"}, {"en": "52.9%", "hi": "52.9%"}, {"en": "29.47%", "hi": "29.47%"}, {"en": "83.03%", "hi": "83.03%"}]}, {"id": "physics-current-electricity_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.06", "hi": "22.06"}, {"en": "11.03", "hi": "11.03"}, {"en": "44.12", "hi": "44.12"}, {"en": "37.06", "hi": "37.06"}]}, {"id": "physics-current-electricity_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (639 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 639 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "676.82 Hz", "hi": "676.82 Hz"}, {"en": "694.82 Hz", "hi": "694.82 Hz"}, {"en": "639 Hz", "hi": "639 Hz"}, {"en": "605.18 Hz", "hi": "605.18 Hz"}]}, {"id": "physics-current-electricity_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.586 m/s²", "hi": "2.586 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "1.293 m/s²", "hi": "1.293 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-current-electricity_Q205", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^4 B^5 / C^3 with % errors 3.2%, 1.7%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^4 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.2%, 1.7%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "27.2%", "hi": "27.2%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "25.8%", "hi": "25.8%"}]}, {"id": "physics-current-electricity_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "99.18 N", "hi": "99.18 N"}, {"en": "87.18 N", "hi": "87.18 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-current-electricity_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "1875.0 kg·m²", "hi": "1875.0 kg·m²"}, {"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}]}, {"id": "physics-current-electricity_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 536 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 536 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.27%", "hi": "46.27%"}, {"en": "66.23%", "hi": "66.23%"}, {"en": "33.77%", "hi": "33.77%"}, {"en": "25.33%", "hi": "25.33%"}]}, {"id": "physics-current-electricity_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.26", "hi": "9.26"}, {"en": "24.26", "hi": "24.26"}, {"en": "18.52", "hi": "18.52"}, {"en": "4.63", "hi": "4.63"}]}, {"id": "physics-current-electricity_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (688 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 688 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "838.77 Hz", "hi": "838.77 Hz"}, {"en": "820.77 Hz", "hi": "820.77 Hz"}, {"en": "688 Hz", "hi": "688 Hz"}, {"en": "592.2 Hz", "hi": "592.2 Hz"}]}, {"id": "physics-current-electricity_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "5.162 m/s²", "hi": "5.162 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.581 m/s²", "hi": "2.581 m/s²"}]}, {"id": "physics-current-electricity_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^1 B^1 / C^4 with % errors 0.2%, 0.5%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 0.2%, 0.5%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.8%", "hi": "2.8%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "10.5%", "hi": "10.5%"}, {"en": "8.1%", "hi": "8.1%"}]}, {"id": "physics-current-electricity_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "180.0 N", "hi": "180.0 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "192.0 N", "hi": "192.0 N"}]}, {"id": "physics-current-electricity_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2.25 kg·m²", "hi": "2.25 kg·m²"}, {"en": "13.5 kg·m²", "hi": "13.5 kg·m²"}, {"en": "11.25 kg·m²", "hi": "11.25 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}]}, {"id": "physics-current-electricity_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 765 K and 247 K. Its maximum efficiency is:", "hi": "[JEE Main] 765 K व 247 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.78%", "hi": "50.78%"}, {"en": "32.29%", "hi": "32.29%"}, {"en": "67.71%", "hi": "67.71%"}, {"en": "80.21%", "hi": "80.21%"}]}, {"id": "physics-current-electricity_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "58.92", "hi": "58.92"}, {"en": "132.85", "hi": "132.85"}, {"en": "235.7", "hi": "235.7"}, {"en": "117.85", "hi": "117.85"}]}, {"id": "physics-current-electricity_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (754 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 754 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "837.78 Hz", "hi": "837.78 Hz"}, {"en": "754 Hz", "hi": "754 Hz"}, {"en": "855.78 Hz", "hi": "855.78 Hz"}, {"en": "685.45 Hz", "hi": "685.45 Hz"}]}, {"id": "physics-current-electricity_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.998 m/s²", "hi": "0.998 m/s²"}, {"en": "0.499 m/s²", "hi": "0.499 m/s²"}, {"en": "1.0 m/s²", "hi": "1.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-current-electricity_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^3 B^5 / C^2 with % errors 2.4%, 0.5%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 0.5%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.9%", "hi": "12.9%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "14.3%", "hi": "14.3%"}]}, {"id": "physics-current-electricity_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "372.1 m", "hi": "372.1 m"}, {"en": "173.59 m", "hi": "173.59 m"}, {"en": "694.34 m", "hi": "694.34 m"}, {"en": "347.17 m", "hi": "347.17 m"}]}, {"id": "physics-current-electricity_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "236.07 N", "hi": "236.07 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "248.07 N", "hi": "248.07 N"}, {"en": "305 N", "hi": "305 N"}]}, {"id": "physics-current-electricity_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "808.5 kg·m²", "hi": "808.5 kg·m²"}, {"en": "134.75 kg·m²", "hi": "134.75 kg·m²"}, {"en": "673.75 kg·m²", "hi": "673.75 kg·m²"}, {"en": "269.5 kg·m²", "hi": "269.5 kg·m²"}]}, {"id": "physics-current-electricity_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 835 K and 333 K. Its maximum efficiency is:", "hi": "[JEE Main] 835 K व 333 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.12%", "hi": "60.12%"}, {"en": "39.88%", "hi": "39.88%"}, {"en": "45.09%", "hi": "45.09%"}, {"en": "72.62%", "hi": "72.62%"}]}, {"id": "physics-current-electricity_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.8", "hi": "9.8"}, {"en": "39.2", "hi": "39.2"}, {"en": "19.6", "hi": "19.6"}, {"en": "34.6", "hi": "34.6"}]}, {"id": "physics-current-electricity_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (470 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 470 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "512.74 Hz", "hi": "512.74 Hz"}, {"en": "494.74 Hz", "hi": "494.74 Hz"}, {"en": "447.62 Hz", "hi": "447.62 Hz"}, {"en": "470 Hz", "hi": "470 Hz"}]}, {"id": "physics-current-electricity_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.438 m/s²", "hi": "2.438 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}, {"en": "4.876 m/s²", "hi": "4.876 m/s²"}]}, {"id": "physics-current-electricity_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^1 / C^1 with % errors 1.9%, 2.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.9%, 2.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.8%", "hi": "12.8%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "14.2%", "hi": "14.2%"}]}, {"id": "physics-current-electricity_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "193.4 N", "hi": "193.4 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "181.4 N", "hi": "181.4 N"}]}, {"id": "physics-current-electricity_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "23.75 kg·m²", "hi": "23.75 kg·m²"}, {"en": "9.5 kg·m²", "hi": "9.5 kg·m²"}, {"en": "4.75 kg·m²", "hi": "4.75 kg·m²"}, {"en": "28.5 kg·m²", "hi": "28.5 kg·m²"}]}, {"id": "physics-current-electricity_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 671 K and 292 K. Its maximum efficiency is:", "hi": "[JEE Main] 671 K व 292 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.48%", "hi": "56.48%"}, {"en": "43.52%", "hi": "43.52%"}, {"en": "42.36%", "hi": "42.36%"}, {"en": "68.98%", "hi": "68.98%"}]}, {"id": "physics-current-electricity_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.28", "hi": "19.28"}, {"en": "38.56", "hi": "38.56"}, {"en": "9.64", "hi": "9.64"}, {"en": "34.28", "hi": "34.28"}]}, {"id": "physics-current-electricity_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (349 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 349 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "412.22 Hz", "hi": "412.22 Hz"}, {"en": "313.09 Hz", "hi": "313.09 Hz"}, {"en": "349 Hz", "hi": "349 Hz"}, {"en": "394.22 Hz", "hi": "394.22 Hz"}]}, {"id": "physics-current-electricity_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "4.348 m/s²", "hi": "4.348 m/s²"}, {"en": "2.174 m/s²", "hi": "2.174 m/s²"}]}, {"id": "physics-current-electricity_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^4 B^1 / C^1 with % errors 3.4%, 0.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 0.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.3%", "hi": "14.3%"}, {"en": "15.1%", "hi": "15.1%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-current-electricity_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.8 m (alt 1)", "hi": "28.8 m (alt 1)"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "28.8 m", "hi": "28.8 m"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-current-electricity_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "118.21 N", "hi": "118.21 N"}, {"en": "106.21 N", "hi": "106.21 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "145 N", "hi": "145 N"}]}, {"id": "physics-current-electricity_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}]}, {"id": "physics-current-electricity_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1072 K and 362 K. Its maximum efficiency is:", "hi": "[JEE Main] 1072 K व 362 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.23%", "hi": "66.23%"}, {"en": "49.67%", "hi": "49.67%"}, {"en": "78.73%", "hi": "78.73%"}, {"en": "33.77%", "hi": "33.77%"}]}, {"id": "physics-current-electricity_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "121.48", "hi": "121.48"}, {"en": "106.48", "hi": "106.48"}, {"en": "53.24", "hi": "53.24"}, {"en": "212.96", "hi": "212.96"}]}, {"id": "physics-current-electricity_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (834 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 834 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "698.42 Hz", "hi": "698.42 Hz"}, {"en": "1034.89 Hz", "hi": "1034.89 Hz"}, {"en": "834 Hz", "hi": "834 Hz"}, {"en": "1052.89 Hz", "hi": "1052.89 Hz"}]}, {"id": "physics-current-electricity_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}]}, {"id": "physics-current-electricity_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^4 / C^1 with % errors 2.0%, 3.5%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 3.5%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.4%", "hi": "1.4%"}, {"en": "28.0%", "hi": "28.0%"}, {"en": "26.6%", "hi": "26.6%"}, {"en": "8.1%", "hi": "8.1%"}]}, {"id": "physics-current-electricity_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "235.2 m", "hi": "235.2 m"}, {"en": "470.4 m", "hi": "470.4 m"}, {"en": "117.6 m", "hi": "117.6 m"}, {"en": "313.6 m", "hi": "313.6 m"}]}, {"id": "physics-current-electricity_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "173.33 N", "hi": "173.33 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "185.33 N", "hi": "185.33 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-current-electricity_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}]}, {"id": "physics-current-electricity_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 846 K and 265 K. Its maximum efficiency is:", "hi": "[JEE Main] 846 K व 265 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.51%", "hi": "51.51%"}, {"en": "31.32%", "hi": "31.32%"}, {"en": "81.18%", "hi": "81.18%"}, {"en": "68.68%", "hi": "68.68%"}]}, {"id": "physics-current-electricity_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (320 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 320 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "320 Hz", "hi": "320 Hz"}, {"en": "256.6 Hz", "hi": "256.6 Hz"}, {"en": "443.0 Hz", "hi": "443.0 Hz"}, {"en": "425.0 Hz", "hi": "425.0 Hz"}]}, {"id": "physics-current-electricity_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.313 m/s²", "hi": "0.313 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.626 m/s²", "hi": "0.626 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}]}, {"id": "physics-current-electricity_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^4 / C^4 with % errors 1.9%, 0.6%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 0.6%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.6%", "hi": "16.6%"}, {"en": "21.4%", "hi": "21.4%"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "22.8%", "hi": "22.8%"}]}, {"id": "physics-current-electricity_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "242.68 m", "hi": "242.68 m"}, {"en": "485.36 m", "hi": "485.36 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "121.34 m", "hi": "121.34 m"}]}, {"id": "physics-current-electricity_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "179.52 N", "hi": "179.52 N"}, {"en": "191.52 N", "hi": "191.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-current-electricity_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.25 kg·m²", "hi": "5.25 kg·m²"}, {"en": "10.5 kg·m²", "hi": "10.5 kg·m²"}, {"en": "26.25 kg·m²", "hi": "26.25 kg·m²"}, {"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}]}, {"id": "physics-current-electricity_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 688 K and 333 K. Its maximum efficiency is:", "hi": "[JEE Main] 688 K व 333 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "38.7%", "hi": "38.7%"}, {"en": "64.1%", "hi": "64.1%"}, {"en": "51.6%", "hi": "51.6%"}, {"en": "48.4%", "hi": "48.4%"}]}, {"id": "physics-current-electricity_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.72", "hi": "4.72"}, {"en": "24.45", "hi": "24.45"}, {"en": "9.45", "hi": "9.45"}, {"en": "18.9", "hi": "18.9"}]}, {"id": "physics-current-electricity_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (905 Hz) approaches a stationary listener at 14 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 905 Hz ध्वनि स्रोत 14 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "943.87 Hz", "hi": "943.87 Hz"}, {"en": "905 Hz", "hi": "905 Hz"}, {"en": "869.21 Hz", "hi": "869.21 Hz"}, {"en": "961.87 Hz", "hi": "961.87 Hz"}]}, {"id": "physics-current-electricity_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "2.352 m/s²", "hi": "2.352 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-current-electricity_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^4 / C^3 with % errors 3.0%, 1.9%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 1.9%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "31.5%", "hi": "31.5%"}, {"en": "30.1%", "hi": "30.1%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "14.9%", "hi": "14.9%"}]}, {"id": "physics-current-electricity_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.24 m", "hi": "12.24 m"}, {"en": "24.48 m", "hi": "24.48 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "48.96 m", "hi": "48.96 m"}]}, {"id": "physics-current-electricity_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "162.5 kg·m²", "hi": "162.5 kg·m²"}, {"en": "81.25 kg·m²", "hi": "81.25 kg·m²"}, {"en": "406.25 kg·m²", "hi": "406.25 kg·m²"}, {"en": "487.5 kg·m²", "hi": "487.5 kg·m²"}]}, {"id": "physics-current-electricity_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 876 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 876 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.05%", "hi": "56.05%"}, {"en": "42.04%", "hi": "42.04%"}, {"en": "43.95%", "hi": "43.95%"}, {"en": "68.55%", "hi": "68.55%"}]}, {"id": "physics-current-electricity_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.59", "hi": "41.59"}, {"en": "83.18", "hi": "83.18"}, {"en": "56.59", "hi": "56.59"}, {"en": "20.8", "hi": "20.8"}]}, {"id": "physics-current-electricity_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (712 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 712 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "890.0 Hz", "hi": "890.0 Hz"}, {"en": "908.0 Hz", "hi": "908.0 Hz"}, {"en": "712 Hz", "hi": "712 Hz"}, {"en": "593.33 Hz", "hi": "593.33 Hz"}]}, {"id": "physics-current-electricity_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.236 m/s²", "hi": "3.236 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "1.618 m/s²", "hi": "1.618 m/s²"}]}, {"id": "physics-current-electricity_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^4 B^1 / C^3 with % errors 0.8%, 0.5%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^4 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 0.5%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.8%", "hi": "11.8%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "13.2%", "hi": "13.2%"}, {"en": "4.0%", "hi": "4.0%"}]}, {"id": "physics-current-electricity_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.24 m", "hi": "86.24 m"}, {"en": "43.12 m", "hi": "43.12 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "21.56 m", "hi": "21.56 m"}]}, {"id": "physics-current-electricity_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "225 N", "hi": "225 N"}, {"en": "167.56 N", "hi": "167.56 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "155.56 N", "hi": "155.56 N"}]}, {"id": "physics-current-electricity_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}]}, {"id": "physics-current-electricity_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 633 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 633 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.88%", "hi": "62.88%"}, {"en": "27.84%", "hi": "27.84%"}, {"en": "37.12%", "hi": "37.12%"}, {"en": "49.62%", "hi": "49.62%"}]}, {"id": "physics-current-electricity_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "125.98", "hi": "125.98"}, {"en": "62.99", "hi": "62.99"}, {"en": "77.99", "hi": "77.99"}, {"en": "31.5", "hi": "31.5"}]}, {"id": "physics-current-electricity_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (792 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 792 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "792 Hz", "hi": "792 Hz"}, {"en": "982.77 Hz", "hi": "982.77 Hz"}, {"en": "663.25 Hz", "hi": "663.25 Hz"}, {"en": "1000.77 Hz", "hi": "1000.77 Hz"}]}, {"id": "physics-current-electricity_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "1.42 m/s²", "hi": "1.42 m/s²"}, {"en": "2.84 m/s²", "hi": "2.84 m/s²"}]}, {"id": "physics-current-electricity_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^6 B^1 / C^4 with % errors 1.1%, 3.5%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 3.5%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.3%", "hi": "4.3%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "11.3%", "hi": "11.3%"}, {"en": "12.7%", "hi": "12.7%"}]}, {"id": "physics-current-electricity_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "144.4 m", "hi": "144.4 m"}, {"en": "269.46 m", "hi": "269.46 m"}, {"en": "134.73 m", "hi": "134.73 m"}, {"en": "67.36 m", "hi": "67.36 m"}]}, {"id": "physics-current-electricity_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}]}, {"id": "physics-current-electricity_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1166 K and 299 K. Its maximum efficiency is:", "hi": "[JEE Main] 1166 K व 299 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.64%", "hi": "25.64%"}, {"en": "55.77%", "hi": "55.77%"}, {"en": "86.86%", "hi": "86.86%"}, {"en": "74.36%", "hi": "74.36%"}]}, {"id": "physics-current-electricity_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.85", "hi": "7.85"}, {"en": "3.92", "hi": "3.92"}, {"en": "15.7", "hi": "15.7"}, {"en": "22.85", "hi": "22.85"}]}, {"id": "physics-current-electricity_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (893 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 893 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1194.82 Hz", "hi": "1194.82 Hz"}, {"en": "893 Hz", "hi": "893 Hz"}, {"en": "719.48 Hz", "hi": "719.48 Hz"}, {"en": "1176.82 Hz", "hi": "1176.82 Hz"}]}, {"id": "physics-current-electricity_Q278", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}]}, {"id": "physics-current-electricity_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^4 B^1 / C^2 with % errors 2.4%, 1.3%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 1.3%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "11.9%", "hi": "11.9%"}, {"en": "9.3%", "hi": "9.3%"}]}, {"id": "physics-current-electricity_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.6 m", "hi": "57.6 m"}, {"en": "41.72 m", "hi": "41.72 m"}, {"en": "10.43 m", "hi": "10.43 m"}, {"en": "20.86 m", "hi": "20.86 m"}]}, {"id": "physics-current-electricity_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.6 N", "hi": "147.6 N"}, {"en": "159.6 N", "hi": "159.6 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-current-electricity_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.75 kg·m²", "hi": "5.75 kg·m²"}, {"en": "11.5 kg·m²", "hi": "11.5 kg·m²"}, {"en": "28.75 kg·m²", "hi": "28.75 kg·m²"}, {"en": "34.5 kg·m²", "hi": "34.5 kg·m²"}]}, {"id": "physics-current-electricity_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1131 K and 257 K. Its maximum efficiency is:", "hi": "[JEE Main] 1131 K व 257 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "89.78%", "hi": "89.78%"}, {"en": "77.28%", "hi": "77.28%"}, {"en": "57.96%", "hi": "57.96%"}, {"en": "22.72%", "hi": "22.72%"}]}, {"id": "physics-current-electricity_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "45.46", "hi": "45.46"}, {"en": "11.37", "hi": "11.37"}, {"en": "22.73", "hi": "22.73"}, {"en": "37.73", "hi": "37.73"}]}, {"id": "physics-current-electricity_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (474 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 474 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "457.84 Hz", "hi": "457.84 Hz"}, {"en": "474 Hz", "hi": "474 Hz"}, {"en": "509.34 Hz", "hi": "509.34 Hz"}, {"en": "491.34 Hz", "hi": "491.34 Hz"}]}, {"id": "physics-current-electricity_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.448 m/s²", "hi": "8.448 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}, {"en": "4.224 m/s²", "hi": "4.224 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-current-electricity_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^4 B^3 / C^4 with % errors 0.9%, 0.4%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 0.4%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.8%", "hi": "17.8%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "14.0%", "hi": "14.0%"}]}, {"id": "physics-current-electricity_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "382.16 m", "hi": "382.16 m"}, {"en": "191.08 m", "hi": "191.08 m"}, {"en": "764.32 m", "hi": "764.32 m"}]}, {"id": "physics-current-electricity_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "176.84 N", "hi": "176.84 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "188.84 N", "hi": "188.84 N"}]}, {"id": "physics-current-electricity_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}, {"en": "1000.0 kg·m²", "hi": "1000.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}]}, {"id": "physics-current-electricity_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1134 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 1134 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.69%", "hi": "33.69%"}, {"en": "66.31%", "hi": "66.31%"}, {"en": "78.81%", "hi": "78.81%"}, {"en": "49.73%", "hi": "49.73%"}]}, {"id": "physics-current-electricity_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.38", "hi": "24.38"}, {"en": "39.38", "hi": "39.38"}, {"en": "12.19", "hi": "12.19"}, {"en": "48.76", "hi": "48.76"}]}, {"id": "physics-current-electricity_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (780 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 780 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "831.35 Hz", "hi": "831.35 Hz"}, {"en": "734.63 Hz", "hi": "734.63 Hz"}, {"en": "849.35 Hz", "hi": "849.35 Hz"}, {"en": "780 Hz", "hi": "780 Hz"}]}, {"id": "physics-current-electricity_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-current-electricity_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Current Electricity: if Z = A^5 B^3 / C^1 with % errors 3.2%, 1.6%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] विद्युत धारा: यदि Z = A^5 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 1.6%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.3%", "hi": "23.3%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "24.7%", "hi": "24.7%"}, {"en": "13.7%", "hi": "13.7%"}]}, {"id": "physics-current-electricity_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "46.23 m", "hi": "46.23 m"}, {"en": "92.45 m", "hi": "92.45 m"}, {"en": "184.9 m", "hi": "184.9 m"}, {"en": "92.45 m (alt 1)", "hi": "92.45 m (alt 1)"}]}, {"id": "physics-current-electricity_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "176.0 N", "hi": "176.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "188.0 N", "hi": "188.0 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-current-electricity_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}, {"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}]}, {"id": "physics-current-electricity_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 762 K and 348 K. Its maximum efficiency is:", "hi": "[JEE Main] 762 K व 348 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.75%", "hi": "40.75%"}, {"en": "45.67%", "hi": "45.67%"}, {"en": "54.33%", "hi": "54.33%"}, {"en": "66.83%", "hi": "66.83%"}]}, {"id": "physics-current-electricity_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "70.56", "hi": "70.56"}, {"en": "55.56", "hi": "55.56"}, {"en": "27.78", "hi": "27.78"}, {"en": "111.12", "hi": "111.12"}]}], "answerKeys": {"physics-current-electricity_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 31 cos53°, R = v_top²/g = 34.81 m.", "hi": "R = (u cos53°)²/g = 34.81 m।"}, "steps": {"en": ["At peak, v = 31 cos53°.", "R = v²/10 = 34.81 m."], "hi": ["शीर्ष पर v = 31 cos53°।", "R = 34.81 m।"]}}, "physics-current-electricity_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 86.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 86.84 N।"]}}, "physics-current-electricity_Q003": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 31.25 kg·m².", "hi": "I = 1.25 MR² = 31.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 31.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 31.25 kg·m²।"]}}, "physics-current-electricity_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 373/849)×100% = 56.07%.", "hi": "η = (1 − 373/849)×100% = 56.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.07%।"]}}, "physics-current-electricity_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 52.63.", "hi": "Q = (1/R)√(L/C) = 52.63।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 52.63."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 52.63।"]}}, "physics-current-electricity_Q006": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 690.53 Hz.", "hi": "f′ = 690.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 690.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 690.53 Hz।"]}}, "physics-current-electricity_Q007": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.352 m/s².", "hi": "a_w = 0.352 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.352 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.352 m/s²।"]}}, "physics-current-electricity_Q008": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 2(2.1%) + 2(2.6%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+2(2.1)+2(2.6).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-current-electricity_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 35 cos15°, R = v_top²/g = 114.29 m.", "hi": "R = (u cos15°)²/g = 114.29 m।"}, "steps": {"en": ["At peak, v = 35 cos15°.", "R = v²/10 = 114.29 m."], "hi": ["शीर्ष पर v = 35 cos15°।", "R = 114.29 m।"]}}, "physics-current-electricity_Q010": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 182.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 182.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 182.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 182.4 N।"]}}, "physics-current-electricity_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 593.75 kg·m².", "hi": "I = 1.25 MR² = 593.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 593.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 593.75 kg·m²।"]}}, "physics-current-electricity_Q012": {"correctOption": 1, "explanation": {"en": "η = (1 − 332/958)×100% = 65.34%.", "hi": "η = (1 − 332/958)×100% = 65.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.34%।"]}}, "physics-current-electricity_Q013": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 15.38.", "hi": "Q = (1/R)√(L/C) = 15.38।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.38."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.38।"]}}, "physics-current-electricity_Q014": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 364.06 Hz.", "hi": "f′ = 364.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 364.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 364.06 Hz।"]}}, "physics-current-electricity_Q015": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-current-electricity_Q016": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 4(1.5%) + 4(3.2%) = 25.7%.", "hi": "ΔZ/Z = 25.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+4(1.5)+4(3.2).", "Total = 25.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.7%।"]}}, "physics-current-electricity_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 65 cos53°, R = v_top²/g = 153.02 m.", "hi": "R = (u cos53°)²/g = 153.02 m।"}, "steps": {"en": ["At peak, v = 65 cos53°.", "R = v²/10 = 153.02 m."], "hi": ["शीर्ष पर v = 65 cos53°।", "R = 153.02 m।"]}}, "physics-current-electricity_Q018": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.71 N।"]}}, "physics-current-electricity_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1260.0 kg·m².", "hi": "I = 1.25 MR² = 1260.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1260.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1260.0 kg·m²।"]}}, "physics-current-electricity_Q020": {"correctOption": 3, "explanation": {"en": "η = (1 − 267/944)×100% = 71.72%.", "hi": "η = (1 − 267/944)×100% = 71.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.72%।"]}}, "physics-current-electricity_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-current-electricity_Q022": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 343.59 Hz.", "hi": "f′ = 343.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 343.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 343.59 Hz।"]}}, "physics-current-electricity_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-current-electricity_Q024": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.4%) + 5(3.2%) + 4(2.0%) = 41.0%.", "hi": "ΔZ/Z = 41.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.4)+5(3.2)+4(2.0).", "Total = 41.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 41.0%।"]}}, "physics-current-electricity_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 22 cos75°, R = v_top²/g = 3.24 m.", "hi": "R = (u cos75°)²/g = 3.24 m।"}, "steps": {"en": ["At peak, v = 22 cos75°.", "R = v²/10 = 3.24 m."], "hi": ["शीर्ष पर v = 22 cos75°।", "R = 3.24 m।"]}}, "physics-current-electricity_Q026": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.44 N।"]}}, "physics-current-electricity_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 306.25 kg·m².", "hi": "I = 1.25 MR² = 306.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 306.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 306.25 kg·m²।"]}}, "physics-current-electricity_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 226/959)×100% = 76.43%.", "hi": "η = (1 − 226/959)×100% = 76.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.43%।"]}}, "physics-current-electricity_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.93.", "hi": "Q = (1/R)√(L/C) = 8.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.93।"]}}, "physics-current-electricity_Q030": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1046.91 Hz.", "hi": "f′ = 1046.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1046.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1046.91 Hz।"]}}, "physics-current-electricity_Q031": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-current-electricity_Q032": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.4%) + 3(3.5%) + 4(0.7%) = 33.7%.", "hi": "ΔZ/Z = 33.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.4)+3(3.5)+4(0.7).", "Total = 33.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 33.7%।"]}}, "physics-current-electricity_Q033": {"correctOption": 2, "explanation": {"en": "v_top = 31 cos45°, R = v_top²/g = 48.05 m.", "hi": "R = (u cos45°)²/g = 48.05 m।"}, "steps": {"en": ["At peak, v = 31 cos45°.", "R = v²/10 = 48.05 m."], "hi": ["शीर्ष पर v = 31 cos45°।", "R = 48.05 m।"]}}, "physics-current-electricity_Q034": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.4 N।"]}}, "physics-current-electricity_Q035": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-current-electricity_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 396/676)×100% = 41.42%.", "hi": "η = (1 − 396/676)×100% = 41.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 41.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 41.42%।"]}}, "physics-current-electricity_Q037": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.52.", "hi": "Q = (1/R)√(L/C) = 18.52।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.52."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.52।"]}}, "physics-current-electricity_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 963.98 Hz.", "hi": "f′ = 963.98 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 963.98 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 963.98 Hz।"]}}, "physics-current-electricity_Q039": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-current-electricity_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.2%) + 5(1.2%) + 4(1.7%) = 19.2%.", "hi": "ΔZ/Z = 19.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.2)+5(1.2)+4(1.7).", "Total = 19.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.2%।"]}}, "physics-current-electricity_Q041": {"correctOption": 0, "explanation": {"en": "v_top = 11 cos37°, R = v_top²/g = 7.72 m.", "hi": "R = (u cos37°)²/g = 7.72 m।"}, "steps": {"en": ["At peak, v = 11 cos37°.", "R = v²/10 = 7.72 m."], "hi": ["शीर्ष पर v = 11 cos37°।", "R = 7.72 m।"]}}, "physics-current-electricity_Q042": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.18 N।"]}}, "physics-current-electricity_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 480.0 kg·m².", "hi": "I = 1.25 MR² = 480.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 480.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 480.0 kg·m²।"]}}, "physics-current-electricity_Q044": {"correctOption": 3, "explanation": {"en": "η = (1 − 216/1133)×100% = 80.94%.", "hi": "η = (1 − 216/1133)×100% = 80.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.94%।"]}}, "physics-current-electricity_Q045": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.22.", "hi": "Q = (1/R)√(L/C) = 7.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.22।"]}}, "physics-current-electricity_Q046": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 984.61 Hz.", "hi": "f′ = 984.61 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 984.61 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 984.61 Hz।"]}}, "physics-current-electricity_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-current-electricity_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.7%) + 2(1.7%) + 2(2.8%) = 9.7%.", "hi": "ΔZ/Z = 9.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.7)+2(1.7)+2(2.8).", "Total = 9.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.7%।"]}}, "physics-current-electricity_Q049": {"correctOption": 0, "explanation": {"en": "v_top = 16 cos30°, R = v_top²/g = 19.2 m.", "hi": "R = (u cos30°)²/g = 19.2 m।"}, "steps": {"en": ["At peak, v = 16 cos30°.", "R = v²/10 = 19.2 m."], "hi": ["शीर्ष पर v = 16 cos30°।", "R = 19.2 m।"]}}, "physics-current-electricity_Q050": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 203.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 203.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 203.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 203.14 N।"]}}, "physics-current-electricity_Q051": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 468.75 kg·m².", "hi": "I = 1.25 MR² = 468.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 468.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 468.75 kg·m²।"]}}, "physics-current-electricity_Q052": {"correctOption": 0, "explanation": {"en": "η = (1 − 211/587)×100% = 64.05%.", "hi": "η = (1 − 211/587)×100% = 64.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.05%।"]}}, "physics-current-electricity_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.37.", "hi": "Q = (1/R)√(L/C) = 12.37।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.37."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.37।"]}}, "physics-current-electricity_Q054": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 486.51 Hz.", "hi": "f′ = 486.51 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 486.51 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 486.51 Hz।"]}}, "physics-current-electricity_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-current-electricity_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.4%) + 1(1.2%) + 1(0.5%) = 3.7%.", "hi": "ΔZ/Z = 3.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.4)+1(1.2)+1(0.5).", "Total = 3.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.7%।"]}}, "physics-current-electricity_Q057": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos75°, R = v_top²/g = 6.03 m.", "hi": "R = (u cos75°)²/g = 6.03 m।"}, "steps": {"en": ["At peak, v = 30 cos75°.", "R = v²/10 = 6.03 m."], "hi": ["शीर्ष पर v = 30 cos75°।", "R = 6.03 m।"]}}, "physics-current-electricity_Q058": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 181.62 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 181.62 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 181.62 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 181.62 N।"]}}, "physics-current-electricity_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 146.25 kg·m².", "hi": "I = 1.25 MR² = 146.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 146.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 146.25 kg·m²।"]}}, "physics-current-electricity_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 290/1006)×100% = 71.17%.", "hi": "η = (1 − 290/1006)×100% = 71.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.17%।"]}}, "physics-current-electricity_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 54.13.", "hi": "Q = (1/R)√(L/C) = 54.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.13।"]}}, "physics-current-electricity_Q062": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 529.58 Hz.", "hi": "f′ = 529.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 529.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 529.58 Hz।"]}}, "physics-current-electricity_Q063": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.642 m/s².", "hi": "a_w = 0.642 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.642 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.642 m/s²।"]}}, "physics-current-electricity_Q064": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.5%) + 1(2.3%) + 4(3.3%) = 18.0%.", "hi": "ΔZ/Z = 18.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.5)+1(2.3)+4(3.3).", "Total = 18.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.0%।"]}}, "physics-current-electricity_Q065": {"correctOption": 2, "explanation": {"en": "v_top = 49 cos53°, R = v_top²/g = 86.96 m.", "hi": "R = (u cos53°)²/g = 86.96 m।"}, "steps": {"en": ["At peak, v = 49 cos53°.", "R = v²/10 = 86.96 m."], "hi": ["शीर्ष पर v = 49 cos53°।", "R = 86.96 m।"]}}, "physics-current-electricity_Q066": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 253.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 253.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 253.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 253.77 N।"]}}, "physics-current-electricity_Q067": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 506.25 kg·m².", "hi": "I = 1.25 MR² = 506.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 506.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 506.25 kg·m²।"]}}, "physics-current-electricity_Q068": {"correctOption": 0, "explanation": {"en": "η = (1 − 371/518)×100% = 28.38%.", "hi": "η = (1 − 371/518)×100% = 28.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 28.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 28.38%।"]}}, "physics-current-electricity_Q069": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.68.", "hi": "Q = (1/R)√(L/C) = 22.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.68।"]}}, "physics-current-electricity_Q070": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 837.18 Hz.", "hi": "f′ = 837.18 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 837.18 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 837.18 Hz।"]}}, "physics-current-electricity_Q071": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.315 m/s².", "hi": "a_w = 0.315 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.315 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.315 m/s²।"]}}, "physics-current-electricity_Q072": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 1(3.1%) + 3(2.5%) = 13.0%.", "hi": "ΔZ/Z = 13.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+1(3.1)+3(2.5).", "Total = 13.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.0%।"]}}, "physics-current-electricity_Q073": {"correctOption": 1, "explanation": {"en": "v_top = 11 cos15°, R = v_top²/g = 11.29 m.", "hi": "R = (u cos15°)²/g = 11.29 m।"}, "steps": {"en": ["At peak, v = 11 cos15°.", "R = v²/10 = 11.29 m."], "hi": ["शीर्ष पर v = 11 cos15°।", "R = 11.29 m।"]}}, "physics-current-electricity_Q074": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.76 N।"]}}, "physics-current-electricity_Q075": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-current-electricity_Q076": {"correctOption": 2, "explanation": {"en": "η = (1 − 386/495)×100% = 22.02%.", "hi": "η = (1 − 386/495)×100% = 22.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 22.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 22.02%।"]}}, "physics-current-electricity_Q077": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.46.", "hi": "Q = (1/R)√(L/C) = 11.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.46।"]}}, "physics-current-electricity_Q078": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 601.62 Hz.", "hi": "f′ = 601.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 601.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 601.62 Hz।"]}}, "physics-current-electricity_Q079": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-current-electricity_Q080": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.0%) + 2(2.5%) + 1(0.8%) = 8.8%.", "hi": "ΔZ/Z = 8.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.0)+2(2.5)+1(0.8).", "Total = 8.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.8%।"]}}, "physics-current-electricity_Q081": {"correctOption": 2, "explanation": {"en": "v_top = 59 cos30°, R = v_top²/g = 261.08 m.", "hi": "R = (u cos30°)²/g = 261.08 m।"}, "steps": {"en": ["At peak, v = 59 cos30°.", "R = v²/10 = 261.08 m."], "hi": ["शीर्ष पर v = 59 cos30°।", "R = 261.08 m।"]}}, "physics-current-electricity_Q082": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 187.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 187.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 187.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 187.64 N।"]}}, "physics-current-electricity_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 12.5 kg·m².", "hi": "I = 1.25 MR² = 12.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 12.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 12.5 kg·m²।"]}}, "physics-current-electricity_Q084": {"correctOption": 3, "explanation": {"en": "η = (1 − 366/501)×100% = 26.95%.", "hi": "η = (1 − 366/501)×100% = 26.95%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 26.95%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 26.95%।"]}}, "physics-current-electricity_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 63.89.", "hi": "Q = (1/R)√(L/C) = 63.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 63.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 63.89।"]}}, "physics-current-electricity_Q086": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1167.83 Hz.", "hi": "f′ = 1167.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1167.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1167.83 Hz।"]}}, "physics-current-electricity_Q087": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.435 m/s².", "hi": "a_w = 0.435 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.435 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.435 m/s²।"]}}, "physics-current-electricity_Q088": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.6%) + 4(1.9%) + 2(1.0%) = 10.8%.", "hi": "ΔZ/Z = 10.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.6)+4(1.9)+2(1.0).", "Total = 10.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.8%।"]}}, "physics-current-electricity_Q089": {"correctOption": 3, "explanation": {"en": "v_top = 33 cos15°, R = v_top²/g = 101.61 m.", "hi": "R = (u cos15°)²/g = 101.61 m।"}, "steps": {"en": ["At peak, v = 33 cos15°.", "R = v²/10 = 101.61 m."], "hi": ["शीर्ष पर v = 33 cos15°।", "R = 101.61 m।"]}}, "physics-current-electricity_Q090": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 139.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 139.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 139.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 139.5 N।"]}}, "physics-current-electricity_Q091": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 240.0 kg·m².", "hi": "I = 1.25 MR² = 240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 240.0 kg·m²।"]}}, "physics-current-electricity_Q092": {"correctOption": 0, "explanation": {"en": "η = (1 − 367/691)×100% = 46.89%.", "hi": "η = (1 − 367/691)×100% = 46.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.89%।"]}}, "physics-current-electricity_Q093": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 30.3.", "hi": "Q = (1/R)√(L/C) = 30.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.3।"]}}, "physics-current-electricity_Q094": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 597.61 Hz.", "hi": "f′ = 597.61 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 597.61 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 597.61 Hz।"]}}, "physics-current-electricity_Q095": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-current-electricity_Q096": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.4%) + 2(1.2%) + 3(0.6%) = 11.2%.", "hi": "ΔZ/Z = 11.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.4)+2(1.2)+3(0.6).", "Total = 11.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.2%।"]}}, "physics-current-electricity_Q097": {"correctOption": 2, "explanation": {"en": "v_top = 32 cos15°, R = v_top²/g = 95.54 m.", "hi": "R = (u cos15°)²/g = 95.54 m।"}, "steps": {"en": ["At peak, v = 32 cos15°.", "R = v²/10 = 95.54 m."], "hi": ["शीर्ष पर v = 32 cos15°।", "R = 95.54 m।"]}}, "physics-current-electricity_Q098": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.02 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.02 N।"]}}, "physics-current-electricity_Q099": {"correctOption": 1, "explanation": {"en": "η = (1 − 355/618)×100% = 42.56%.", "hi": "η = (1 − 355/618)×100% = 42.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.56%।"]}}, "physics-current-electricity_Q100": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.78.", "hi": "Q = (1/R)√(L/C) = 12.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.78।"]}}, "physics-current-electricity_Q101": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 648.4 Hz.", "hi": "f′ = 648.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 648.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 648.4 Hz।"]}}, "physics-current-electricity_Q102": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-current-electricity_Q103": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.7%) + 4(2.1%) + 3(3.0%) = 27.6%.", "hi": "ΔZ/Z = 27.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.7)+4(2.1)+3(3.0).", "Total = 27.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.6%।"]}}, "physics-current-electricity_Q104": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.26 N।"]}}, "physics-current-electricity_Q105": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 247.5 kg·m².", "hi": "I = 1.25 MR² = 247.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 247.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 247.5 kg·m²।"]}}, "physics-current-electricity_Q106": {"correctOption": 0, "explanation": {"en": "η = (1 − 412/778)×100% = 47.04%.", "hi": "η = (1 − 412/778)×100% = 47.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.04%।"]}}, "physics-current-electricity_Q107": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 38.27.", "hi": "Q = (1/R)√(L/C) = 38.27।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.27."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.27।"]}}, "physics-current-electricity_Q108": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 905.19 Hz.", "hi": "f′ = 905.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 905.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 905.19 Hz।"]}}, "physics-current-electricity_Q109": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-current-electricity_Q110": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 3(2.7%) + 3(3.4%) = 26.3%.", "hi": "ΔZ/Z = 26.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+3(2.7)+3(3.4).", "Total = 26.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.3%।"]}}, "physics-current-electricity_Q111": {"correctOption": 2, "explanation": {"en": "v_top = 61 cos53°, R = v_top²/g = 134.77 m.", "hi": "R = (u cos53°)²/g = 134.77 m।"}, "steps": {"en": ["At peak, v = 61 cos53°.", "R = v²/10 = 134.77 m."], "hi": ["शीर्ष पर v = 61 cos53°।", "R = 134.77 m।"]}}, "physics-current-electricity_Q112": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.81 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.81 N।"]}}, "physics-current-electricity_Q113": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3025.0 kg·m².", "hi": "I = 1.25 MR² = 3025.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3025.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3025.0 kg·m²।"]}}, "physics-current-electricity_Q114": {"correctOption": 2, "explanation": {"en": "η = (1 − 311/970)×100% = 67.94%.", "hi": "η = (1 − 311/970)×100% = 67.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.94%।"]}}, "physics-current-electricity_Q115": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 30.99.", "hi": "Q = (1/R)√(L/C) = 30.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.99।"]}}, "physics-current-electricity_Q116": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 502.44 Hz.", "hi": "f′ = 502.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 502.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 502.44 Hz।"]}}, "physics-current-electricity_Q117": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.755 m/s².", "hi": "a_w = 0.755 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.755 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.755 m/s²।"]}}, "physics-current-electricity_Q118": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 3(3.5%) + 3(2.4%) = 19.3%.", "hi": "ΔZ/Z = 19.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+3(3.5)+3(2.4).", "Total = 19.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.3%।"]}}, "physics-current-electricity_Q119": {"correctOption": 1, "explanation": {"en": "v_top = 27 cos75°, R = v_top²/g = 4.88 m.", "hi": "R = (u cos75°)²/g = 4.88 m।"}, "steps": {"en": ["At peak, v = 27 cos75°.", "R = v²/10 = 4.88 m."], "hi": ["शीर्ष पर v = 27 cos75°।", "R = 4.88 m।"]}}, "physics-current-electricity_Q120": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 245.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 245.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 245.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 245.25 N।"]}}, "physics-current-electricity_Q121": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1520.0 kg·m².", "hi": "I = 1.25 MR² = 1520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1520.0 kg·m²।"]}}, "physics-current-electricity_Q122": {"correctOption": 1, "explanation": {"en": "η = (1 − 219/681)×100% = 67.84%.", "hi": "η = (1 − 219/681)×100% = 67.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.84%।"]}}, "physics-current-electricity_Q123": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 23.54.", "hi": "Q = (1/R)√(L/C) = 23.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.54।"]}}, "physics-current-electricity_Q124": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 420.95 Hz.", "hi": "f′ = 420.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 420.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 420.95 Hz।"]}}, "physics-current-electricity_Q125": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.98 m/s².", "hi": "a_w = 0.98 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.98 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.98 m/s²।"]}}, "physics-current-electricity_Q126": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.4%) + 4(2.4%) + 4(3.4%) = 30.0%.", "hi": "ΔZ/Z = 30.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.4)+4(2.4)+4(3.4).", "Total = 30.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.0%।"]}}, "physics-current-electricity_Q127": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos30°, R = v_top²/g = 67.5 m.", "hi": "R = (u cos30°)²/g = 67.5 m।"}, "steps": {"en": ["At peak, v = 30 cos30°.", "R = v²/10 = 67.5 m."], "hi": ["शीर्ष पर v = 30 cos30°।", "R = 67.5 m।"]}}, "physics-current-electricity_Q128": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 222.13 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 222.13 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 222.13 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 222.13 N।"]}}, "physics-current-electricity_Q129": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 810.0 kg·m².", "hi": "I = 1.25 MR² = 810.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 810.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 810.0 kg·m²।"]}}, "physics-current-electricity_Q130": {"correctOption": 1, "explanation": {"en": "η = (1 − 342/1090)×100% = 68.62%.", "hi": "η = (1 − 342/1090)×100% = 68.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.62%।"]}}, "physics-current-electricity_Q131": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 101.02.", "hi": "Q = (1/R)√(L/C) = 101.02।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 101.02."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 101.02।"]}}, "physics-current-electricity_Q132": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 555.64 Hz.", "hi": "f′ = 555.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 555.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 555.64 Hz।"]}}, "physics-current-electricity_Q133": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-current-electricity_Q134": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(3.0%) + 3(2.9%) + 4(3.0%) = 35.7%.", "hi": "ΔZ/Z = 35.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.0)+3(2.9)+4(3.0).", "Total = 35.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 35.7%।"]}}, "physics-current-electricity_Q135": {"correctOption": 2, "explanation": {"en": "v_top = 34 cos60°, R = v_top²/g = 28.9 m.", "hi": "R = (u cos60°)²/g = 28.9 m।"}, "steps": {"en": ["At peak, v = 34 cos60°.", "R = v²/10 = 28.9 m."], "hi": ["शीर्ष पर v = 34 cos60°।", "R = 28.9 m।"]}}, "physics-current-electricity_Q136": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 252.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 252.0 N।"]}}, "physics-current-electricity_Q137": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 55.0 kg·m².", "hi": "I = 1.25 MR² = 55.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 55.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 55.0 kg·m²।"]}}, "physics-current-electricity_Q138": {"correctOption": 3, "explanation": {"en": "η = (1 − 342/1005)×100% = 65.97%.", "hi": "η = (1 − 342/1005)×100% = 65.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.97%।"]}}, "physics-current-electricity_Q139": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 428.57.", "hi": "Q = (1/R)√(L/C) = 428.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 428.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 428.57।"]}}, "physics-current-electricity_Q140": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1207.86 Hz.", "hi": "f′ = 1207.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1207.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1207.86 Hz।"]}}, "physics-current-electricity_Q141": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.06 m/s².", "hi": "a_w = 1.06 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.06 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.06 m/s²।"]}}, "physics-current-electricity_Q142": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.3%) + 4(3.2%) + 1(0.9%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.3)+4(3.2)+1(0.9).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-current-electricity_Q143": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos75°, R = v_top²/g = 1.71 m.", "hi": "R = (u cos75°)²/g = 1.71 m।"}, "steps": {"en": ["At peak, v = 16 cos75°.", "R = v²/10 = 1.71 m."], "hi": ["शीर्ष पर v = 16 cos75°।", "R = 1.71 m।"]}}, "physics-current-electricity_Q144": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 243.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 243.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 243.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 243.67 N।"]}}, "physics-current-electricity_Q145": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3960.0 kg·m².", "hi": "I = 1.25 MR² = 3960.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3960.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3960.0 kg·m²।"]}}, "physics-current-electricity_Q146": {"correctOption": 1, "explanation": {"en": "η = (1 − 354/989)×100% = 64.21%.", "hi": "η = (1 − 354/989)×100% = 64.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.21%।"]}}, "physics-current-electricity_Q147": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 34.81.", "hi": "Q = (1/R)√(L/C) = 34.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 34.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 34.81।"]}}, "physics-current-electricity_Q148": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 357.53 Hz.", "hi": "f′ = 357.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 357.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 357.53 Hz।"]}}, "physics-current-electricity_Q149": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.588 m/s².", "hi": "a_w = 0.588 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.588 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.588 m/s²।"]}}, "physics-current-electricity_Q150": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.6%) + 1(1.9%) + 2(2.8%) = 10.5%.", "hi": "ΔZ/Z = 10.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.6)+1(1.9)+2(2.8).", "Total = 10.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.5%।"]}}, "physics-current-electricity_Q151": {"correctOption": 1, "explanation": {"en": "v_top = 49 cos15°, R = v_top²/g = 224.02 m.", "hi": "R = (u cos15°)²/g = 224.02 m।"}, "steps": {"en": ["At peak, v = 49 cos15°.", "R = v²/10 = 224.02 m."], "hi": ["शीर्ष पर v = 49 cos15°।", "R = 224.02 m।"]}}, "physics-current-electricity_Q152": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.39 N।"]}}, "physics-current-electricity_Q153": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-current-electricity_Q154": {"correctOption": 2, "explanation": {"en": "η = (1 − 202/484)×100% = 58.26%.", "hi": "η = (1 − 202/484)×100% = 58.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.26%।"]}}, "physics-current-electricity_Q155": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.1.", "hi": "Q = (1/R)√(L/C) = 10.1।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.1."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.1।"]}}, "physics-current-electricity_Q156": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 290.63 Hz.", "hi": "f′ = 290.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 290.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 290.63 Hz।"]}}, "physics-current-electricity_Q157": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-current-electricity_Q158": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 3(2.4%) + 4(1.4%) = 14.6%.", "hi": "ΔZ/Z = 14.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+3(2.4)+4(1.4).", "Total = 14.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.6%।"]}}, "physics-current-electricity_Q159": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos15°, R = v_top²/g = 127.73 m.", "hi": "R = (u cos15°)²/g = 127.73 m।"}, "steps": {"en": ["At peak, v = 37 cos15°.", "R = v²/10 = 127.73 m."], "hi": ["शीर्ष पर v = 37 cos15°।", "R = 127.73 m।"]}}, "physics-current-electricity_Q160": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.98 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.98 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.98 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.98 N।"]}}, "physics-current-electricity_Q161": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-current-electricity_Q162": {"correctOption": 2, "explanation": {"en": "η = (1 − 416/1085)×100% = 61.66%.", "hi": "η = (1 − 416/1085)×100% = 61.66%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.66%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.66%।"]}}, "physics-current-electricity_Q163": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 27.0.", "hi": "Q = (1/R)√(L/C) = 27.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.0।"]}}, "physics-current-electricity_Q164": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 382.34 Hz.", "hi": "f′ = 382.34 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 382.34 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 382.34 Hz।"]}}, "physics-current-electricity_Q165": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-current-electricity_Q166": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.2%) + 4(1.8%) + 4(1.9%) = 30.8%.", "hi": "ΔZ/Z = 30.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.2)+4(1.8)+4(1.9).", "Total = 30.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.8%।"]}}, "physics-current-electricity_Q167": {"correctOption": 0, "explanation": {"en": "v_top = 25 cos37°, R = v_top²/g = 39.86 m.", "hi": "R = (u cos37°)²/g = 39.86 m।"}, "steps": {"en": ["At peak, v = 25 cos37°.", "R = v²/10 = 39.86 m."], "hi": ["शीर्ष पर v = 25 cos37°।", "R = 39.86 m।"]}}, "physics-current-electricity_Q168": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.92 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.92 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.92 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.92 N।"]}}, "physics-current-electricity_Q169": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 80.0 kg·m².", "hi": "I = 1.25 MR² = 80.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 80.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 80.0 kg·m²।"]}}, "physics-current-electricity_Q170": {"correctOption": 0, "explanation": {"en": "η = (1 − 226/1065)×100% = 78.78%.", "hi": "η = (1 − 226/1065)×100% = 78.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.78%।"]}}, "physics-current-electricity_Q171": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 7.87.", "hi": "Q = (1/R)√(L/C) = 7.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.87।"]}}, "physics-current-electricity_Q172": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 342.46 Hz.", "hi": "f′ = 342.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 342.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 342.46 Hz।"]}}, "physics-current-electricity_Q173": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.575 m/s².", "hi": "a_w = 5.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.575 m/s²।"]}}, "physics-current-electricity_Q174": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 1(1.7%) + 4(2.2%) = 12.3%.", "hi": "ΔZ/Z = 12.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+1(1.7)+4(2.2).", "Total = 12.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.3%।"]}}, "physics-current-electricity_Q175": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-current-electricity_Q176": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 151.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 151.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 151.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 151.22 N।"]}}, "physics-current-electricity_Q177": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 428.75 kg·m².", "hi": "I = 1.25 MR² = 428.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 428.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 428.75 kg·m²।"]}}, "physics-current-electricity_Q178": {"correctOption": 2, "explanation": {"en": "η = (1 − 324/1016)×100% = 68.11%.", "hi": "η = (1 − 324/1016)×100% = 68.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.11%।"]}}, "physics-current-electricity_Q179": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.77.", "hi": "Q = (1/R)√(L/C) = 8.77।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.77."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.77।"]}}, "physics-current-electricity_Q180": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1120.29 Hz.", "hi": "f′ = 1120.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1120.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1120.29 Hz।"]}}, "physics-current-electricity_Q181": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.208 m/s².", "hi": "a_w = 3.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.208 m/s²।"]}}, "physics-current-electricity_Q182": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.1%) + 2(2.6%) + 4(2.5%) = 27.8%.", "hi": "ΔZ/Z = 27.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.1)+2(2.6)+4(2.5).", "Total = 27.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.8%।"]}}, "physics-current-electricity_Q183": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos60°, R = v_top²/g = 50.63 m.", "hi": "R = (u cos60°)²/g = 50.63 m।"}, "steps": {"en": ["At peak, v = 45 cos60°.", "R = v²/10 = 50.63 m."], "hi": ["शीर्ष पर v = 45 cos60°।", "R = 50.63 m।"]}}, "physics-current-electricity_Q184": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.78 N।"]}}, "physics-current-electricity_Q185": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 245.0 kg·m².", "hi": "I = 1.25 MR² = 245.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 245.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 245.0 kg·m²।"]}}, "physics-current-electricity_Q186": {"correctOption": 3, "explanation": {"en": "η = (1 − 204/1139)×100% = 82.09%.", "hi": "η = (1 − 204/1139)×100% = 82.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 82.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 82.09%।"]}}, "physics-current-electricity_Q187": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 5.36.", "hi": "Q = (1/R)√(L/C) = 5.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.36।"]}}, "physics-current-electricity_Q188": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 347.35 Hz.", "hi": "f′ = 347.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 347.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 347.35 Hz।"]}}, "physics-current-electricity_Q189": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-current-electricity_Q190": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.9%) + 4(1.4%) + 2(2.0%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.9)+4(1.4)+2(2.0).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-current-electricity_Q191": {"correctOption": 2, "explanation": {"en": "v_top = 36 cos53°, R = v_top²/g = 46.94 m.", "hi": "R = (u cos53°)²/g = 46.94 m।"}, "steps": {"en": ["At peak, v = 36 cos53°.", "R = v²/10 = 46.94 m."], "hi": ["शीर्ष पर v = 36 cos53°।", "R = 46.94 m।"]}}, "physics-current-electricity_Q192": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.43 N।"]}}, "physics-current-electricity_Q193": {"correctOption": 3, "explanation": {"en": "η = (1 − 311/585)×100% = 46.84%.", "hi": "η = (1 − 311/585)×100% = 46.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.84%।"]}}, "physics-current-electricity_Q194": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 79.86.", "hi": "Q = (1/R)√(L/C) = 79.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 79.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 79.86।"]}}, "physics-current-electricity_Q195": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 960.31 Hz.", "hi": "f′ = 960.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 960.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 960.31 Hz।"]}}, "physics-current-electricity_Q196": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.732 m/s².", "hi": "a_w = 1.732 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.732 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.732 m/s²।"]}}, "physics-current-electricity_Q197": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.4%) + 3(2.1%) + 3(1.0%) = 10.1%.", "hi": "ΔZ/Z = 10.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.4)+3(2.1)+3(1.0).", "Total = 10.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.1%।"]}}, "physics-current-electricity_Q198": {"correctOption": 1, "explanation": {"en": "v_top = 42 cos53°, R = v_top²/g = 63.89 m.", "hi": "R = (u cos53°)²/g = 63.89 m।"}, "steps": {"en": ["At peak, v = 42 cos53°.", "R = v²/10 = 63.89 m."], "hi": ["शीर्ष पर v = 42 cos53°।", "R = 63.89 m।"]}}, "physics-current-electricity_Q199": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 181.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 181.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 181.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 181.58 N।"]}}, "physics-current-electricity_Q200": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2520.0 kg·m².", "hi": "I = 1.25 MR² = 2520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2520.0 kg·m²।"]}}, "physics-current-electricity_Q201": {"correctOption": 0, "explanation": {"en": "η = (1 − 249/845)×100% = 70.53%.", "hi": "η = (1 − 249/845)×100% = 70.53%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.53%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.53%।"]}}, "physics-current-electricity_Q202": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 22.06.", "hi": "Q = (1/R)√(L/C) = 22.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.06।"]}}, "physics-current-electricity_Q203": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 676.82 Hz.", "hi": "f′ = 676.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 676.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 676.82 Hz।"]}}, "physics-current-electricity_Q204": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.293 m/s².", "hi": "a_w = 1.293 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.293 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.293 m/s²।"]}}, "physics-current-electricity_Q205": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 5(1.7%) + 3(1.5%) = 25.8%.", "hi": "ΔZ/Z = 25.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+5(1.7)+3(1.5).", "Total = 25.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.8%।"]}}, "physics-current-electricity_Q206": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.18 N।"]}}, "physics-current-electricity_Q207": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1875.0 kg·m².", "hi": "I = 1.25 MR² = 1875.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1875.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1875.0 kg·m²।"]}}, "physics-current-electricity_Q208": {"correctOption": 2, "explanation": {"en": "η = (1 − 355/536)×100% = 33.77%.", "hi": "η = (1 − 355/536)×100% = 33.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 33.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 33.77%।"]}}, "physics-current-electricity_Q209": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.26.", "hi": "Q = (1/R)√(L/C) = 9.26।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.26."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.26।"]}}, "physics-current-electricity_Q210": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 820.77 Hz.", "hi": "f′ = 820.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 820.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 820.77 Hz।"]}}, "physics-current-electricity_Q211": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.581 m/s².", "hi": "a_w = 2.581 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.581 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.581 m/s²।"]}}, "physics-current-electricity_Q212": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.2%) + 1(0.5%) + 4(2.1%) = 9.1%.", "hi": "ΔZ/Z = 9.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.2)+1(0.5)+4(2.1).", "Total = 9.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.1%।"]}}, "physics-current-electricity_Q213": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 180.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 180.0 N।"]}}, "physics-current-electricity_Q214": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 11.25 kg·m².", "hi": "I = 1.25 MR² = 11.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 11.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 11.25 kg·m²।"]}}, "physics-current-electricity_Q215": {"correctOption": 2, "explanation": {"en": "η = (1 − 247/765)×100% = 67.71%.", "hi": "η = (1 − 247/765)×100% = 67.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.71%।"]}}, "physics-current-electricity_Q216": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 117.85.", "hi": "Q = (1/R)√(L/C) = 117.85।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 117.85."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 117.85।"]}}, "physics-current-electricity_Q217": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 837.78 Hz.", "hi": "f′ = 837.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 837.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 837.78 Hz।"]}}, "physics-current-electricity_Q218": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.499 m/s².", "hi": "a_w = 0.499 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.499 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.499 m/s²।"]}}, "physics-current-electricity_Q219": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 5(0.5%) + 2(1.6%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+5(0.5)+2(1.6).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-current-electricity_Q220": {"correctOption": 3, "explanation": {"en": "v_top = 61 cos15°, R = v_top²/g = 347.17 m.", "hi": "R = (u cos15°)²/g = 347.17 m।"}, "steps": {"en": ["At peak, v = 61 cos15°.", "R = v²/10 = 347.17 m."], "hi": ["शीर्ष पर v = 61 cos15°।", "R = 347.17 m।"]}}, "physics-current-electricity_Q221": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 236.07 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 236.07 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 236.07 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 236.07 N।"]}}, "physics-current-electricity_Q222": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 673.75 kg·m².", "hi": "I = 1.25 MR² = 673.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 673.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 673.75 kg·m²।"]}}, "physics-current-electricity_Q223": {"correctOption": 0, "explanation": {"en": "η = (1 − 333/835)×100% = 60.12%.", "hi": "η = (1 − 333/835)×100% = 60.12%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.12%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.12%।"]}}, "physics-current-electricity_Q224": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 19.6.", "hi": "Q = (1/R)√(L/C) = 19.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.6।"]}}, "physics-current-electricity_Q225": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 494.74 Hz.", "hi": "f′ = 494.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 494.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 494.74 Hz।"]}}, "physics-current-electricity_Q226": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.438 m/s².", "hi": "a_w = 2.438 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.438 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.438 m/s²।"]}}, "physics-current-electricity_Q227": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.9%) + 1(2.4%) + 1(0.9%) = 12.8%.", "hi": "ΔZ/Z = 12.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.9)+1(2.4)+1(0.9).", "Total = 12.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.8%।"]}}, "physics-current-electricity_Q228": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 181.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 181.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 181.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 181.4 N।"]}}, "physics-current-electricity_Q229": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 23.75 kg·m².", "hi": "I = 1.25 MR² = 23.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 23.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 23.75 kg·m²।"]}}, "physics-current-electricity_Q230": {"correctOption": 0, "explanation": {"en": "η = (1 − 292/671)×100% = 56.48%.", "hi": "η = (1 − 292/671)×100% = 56.48%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.48%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.48%।"]}}, "physics-current-electricity_Q231": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 19.28.", "hi": "Q = (1/R)√(L/C) = 19.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.28।"]}}, "physics-current-electricity_Q232": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 394.22 Hz.", "hi": "f′ = 394.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 394.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 394.22 Hz।"]}}, "physics-current-electricity_Q233": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.174 m/s².", "hi": "a_w = 2.174 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.174 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.174 m/s²।"]}}, "physics-current-electricity_Q234": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(3.4%) + 1(0.4%) + 1(1.1%) = 15.1%.", "hi": "ΔZ/Z = 15.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.4)+1(0.4)+1(1.1).", "Total = 15.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.1%।"]}}, "physics-current-electricity_Q235": {"correctOption": 2, "explanation": {"en": "v_top = 24 cos45°, R = v_top²/g = 28.8 m.", "hi": "R = (u cos45°)²/g = 28.8 m।"}, "steps": {"en": ["At peak, v = 24 cos45°.", "R = v²/10 = 28.8 m."], "hi": ["शीर्ष पर v = 24 cos45°।", "R = 28.8 m।"]}}, "physics-current-electricity_Q236": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 106.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 106.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 106.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 106.21 N।"]}}, "physics-current-electricity_Q237": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-current-electricity_Q238": {"correctOption": 0, "explanation": {"en": "η = (1 − 362/1072)×100% = 66.23%.", "hi": "η = (1 − 362/1072)×100% = 66.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.23%।"]}}, "physics-current-electricity_Q239": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 106.48.", "hi": "Q = (1/R)√(L/C) = 106.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 106.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 106.48।"]}}, "physics-current-electricity_Q240": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1034.89 Hz.", "hi": "f′ = 1034.89 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1034.89 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1034.89 Hz।"]}}, "physics-current-electricity_Q241": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-current-electricity_Q242": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.0%) + 4(3.5%) + 1(2.6%) = 26.6%.", "hi": "ΔZ/Z = 26.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.0)+4(3.5)+1(2.6).", "Total = 26.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.6%।"]}}, "physics-current-electricity_Q243": {"correctOption": 0, "explanation": {"en": "v_top = 56 cos30°, R = v_top²/g = 235.2 m.", "hi": "R = (u cos30°)²/g = 235.2 m।"}, "steps": {"en": ["At peak, v = 56 cos30°.", "R = v²/10 = 235.2 m."], "hi": ["शीर्ष पर v = 56 cos30°।", "R = 235.2 m।"]}}, "physics-current-electricity_Q244": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.33 N।"]}}, "physics-current-electricity_Q245": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 15.0 kg·m².", "hi": "I = 1.25 MR² = 15.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 15.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 15.0 kg·m²।"]}}, "physics-current-electricity_Q246": {"correctOption": 3, "explanation": {"en": "η = (1 − 265/846)×100% = 68.68%.", "hi": "η = (1 − 265/846)×100% = 68.68%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.68%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.68%।"]}}, "physics-current-electricity_Q247": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 425.0 Hz.", "hi": "f′ = 425.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 425.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 425.0 Hz।"]}}, "physics-current-electricity_Q248": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.313 m/s².", "hi": "a_w = 0.313 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.313 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.313 m/s²।"]}}, "physics-current-electricity_Q249": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 4(0.6%) + 4(1.9%) = 21.4%.", "hi": "ΔZ/Z = 21.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+4(0.6)+4(1.9).", "Total = 21.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.4%।"]}}, "physics-current-electricity_Q250": {"correctOption": 0, "explanation": {"en": "v_top = 51 cos15°, R = v_top²/g = 242.68 m.", "hi": "R = (u cos15°)²/g = 242.68 m।"}, "steps": {"en": ["At peak, v = 51 cos15°.", "R = v²/10 = 242.68 m."], "hi": ["शीर्ष पर v = 51 cos15°।", "R = 242.68 m।"]}}, "physics-current-electricity_Q251": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 179.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 179.52 N।"]}}, "physics-current-electricity_Q252": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 26.25 kg·m².", "hi": "I = 1.25 MR² = 26.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 26.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 26.25 kg·m²।"]}}, "physics-current-electricity_Q253": {"correctOption": 2, "explanation": {"en": "η = (1 − 333/688)×100% = 51.6%.", "hi": "η = (1 − 333/688)×100% = 51.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.6%।"]}}, "physics-current-electricity_Q254": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 9.45.", "hi": "Q = (1/R)√(L/C) = 9.45।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.45."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.45।"]}}, "physics-current-electricity_Q255": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 943.87 Hz.", "hi": "f′ = 943.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 943.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 943.87 Hz।"]}}, "physics-current-electricity_Q256": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.176 m/s².", "hi": "a_w = 1.176 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.176 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.176 m/s²।"]}}, "physics-current-electricity_Q257": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.0%) + 4(1.9%) + 3(1.5%) = 30.1%.", "hi": "ΔZ/Z = 30.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.0)+4(1.9)+3(1.5).", "Total = 30.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.1%।"]}}, "physics-current-electricity_Q258": {"correctOption": 1, "explanation": {"en": "v_top = 26 cos53°, R = v_top²/g = 24.48 m.", "hi": "R = (u cos53°)²/g = 24.48 m।"}, "steps": {"en": ["At peak, v = 26 cos53°.", "R = v²/10 = 24.48 m."], "hi": ["शीर्ष पर v = 26 cos53°।", "R = 24.48 m।"]}}, "physics-current-electricity_Q259": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 406.25 kg·m².", "hi": "I = 1.25 MR² = 406.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 406.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 406.25 kg·m²।"]}}, "physics-current-electricity_Q260": {"correctOption": 0, "explanation": {"en": "η = (1 − 385/876)×100% = 56.05%.", "hi": "η = (1 − 385/876)×100% = 56.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.05%।"]}}, "physics-current-electricity_Q261": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 41.59.", "hi": "Q = (1/R)√(L/C) = 41.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 41.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 41.59।"]}}, "physics-current-electricity_Q262": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 890.0 Hz.", "hi": "f′ = 890.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 890.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 890.0 Hz।"]}}, "physics-current-electricity_Q263": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.618 m/s².", "hi": "a_w = 1.618 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.618 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.618 m/s²।"]}}, "physics-current-electricity_Q264": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 1(0.5%) + 3(2.7%) = 11.8%.", "hi": "ΔZ/Z = 11.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+1(0.5)+3(2.7).", "Total = 11.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.8%।"]}}, "physics-current-electricity_Q265": {"correctOption": 1, "explanation": {"en": "v_top = 26 cos37°, R = v_top²/g = 43.12 m.", "hi": "R = (u cos37°)²/g = 43.12 m।"}, "steps": {"en": ["At peak, v = 26 cos37°.", "R = v²/10 = 43.12 m."], "hi": ["शीर्ष पर v = 26 cos37°।", "R = 43.12 m।"]}}, "physics-current-electricity_Q266": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 155.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 155.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 155.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 155.56 N।"]}}, "physics-current-electricity_Q267": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-current-electricity_Q268": {"correctOption": 2, "explanation": {"en": "η = (1 − 398/633)×100% = 37.12%.", "hi": "η = (1 − 398/633)×100% = 37.12%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.12%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.12%।"]}}, "physics-current-electricity_Q269": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 62.99.", "hi": "Q = (1/R)√(L/C) = 62.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 62.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 62.99।"]}}, "physics-current-electricity_Q270": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 982.77 Hz.", "hi": "f′ = 982.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 982.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 982.77 Hz।"]}}, "physics-current-electricity_Q271": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.42 m/s².", "hi": "a_w = 1.42 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.42 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.42 m/s²।"]}}, "physics-current-electricity_Q272": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 1(3.5%) + 4(0.3%) = 11.3%.", "hi": "ΔZ/Z = 11.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+1(3.5)+4(0.3).", "Total = 11.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.3%।"]}}, "physics-current-electricity_Q273": {"correctOption": 2, "explanation": {"en": "v_top = 38 cos15°, R = v_top²/g = 134.73 m.", "hi": "R = (u cos15°)²/g = 134.73 m।"}, "steps": {"en": ["At peak, v = 38 cos15°.", "R = v²/10 = 134.73 m."], "hi": ["शीर्ष पर v = 38 cos15°।", "R = 134.73 m।"]}}, "physics-current-electricity_Q274": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 625.0 kg·m².", "hi": "I = 1.25 MR² = 625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 625.0 kg·m²।"]}}, "physics-current-electricity_Q275": {"correctOption": 3, "explanation": {"en": "η = (1 − 299/1166)×100% = 74.36%.", "hi": "η = (1 − 299/1166)×100% = 74.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.36%।"]}}, "physics-current-electricity_Q276": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.85.", "hi": "Q = (1/R)√(L/C) = 7.85।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.85."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.85।"]}}, "physics-current-electricity_Q277": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1176.82 Hz.", "hi": "f′ = 1176.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1176.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1176.82 Hz।"]}}, "physics-current-electricity_Q278": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-current-electricity_Q279": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(2.4%) + 1(1.3%) + 2(0.5%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.4)+1(1.3)+2(0.5).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-current-electricity_Q280": {"correctOption": 3, "explanation": {"en": "v_top = 24 cos53°, R = v_top²/g = 20.86 m.", "hi": "R = (u cos53°)²/g = 20.86 m।"}, "steps": {"en": ["At peak, v = 24 cos53°.", "R = v²/10 = 20.86 m."], "hi": ["शीर्ष पर v = 24 cos53°।", "R = 20.86 m।"]}}, "physics-current-electricity_Q281": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.6 N।"]}}, "physics-current-electricity_Q282": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 28.75 kg·m².", "hi": "I = 1.25 MR² = 28.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 28.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 28.75 kg·m²।"]}}, "physics-current-electricity_Q283": {"correctOption": 1, "explanation": {"en": "η = (1 − 257/1131)×100% = 77.28%.", "hi": "η = (1 − 257/1131)×100% = 77.28%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.28%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.28%।"]}}, "physics-current-electricity_Q284": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.73.", "hi": "Q = (1/R)√(L/C) = 22.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.73।"]}}, "physics-current-electricity_Q285": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 491.34 Hz.", "hi": "f′ = 491.34 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 491.34 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 491.34 Hz।"]}}, "physics-current-electricity_Q286": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.224 m/s².", "hi": "a_w = 4.224 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.224 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.224 m/s²।"]}}, "physics-current-electricity_Q287": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(0.9%) + 3(0.4%) + 4(2.9%) = 16.4%.", "hi": "ΔZ/Z = 16.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.9)+3(0.4)+4(2.9).", "Total = 16.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.4%।"]}}, "physics-current-electricity_Q288": {"correctOption": 1, "explanation": {"en": "v_top = 64 cos15°, R = v_top²/g = 382.16 m.", "hi": "R = (u cos15°)²/g = 382.16 m।"}, "steps": {"en": ["At peak, v = 64 cos15°.", "R = v²/10 = 382.16 m."], "hi": ["शीर्ष पर v = 64 cos15°।", "R = 382.16 m।"]}}, "physics-current-electricity_Q289": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.84 N।"]}}, "physics-current-electricity_Q290": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1000.0 kg·m².", "hi": "I = 1.25 MR² = 1000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1000.0 kg·m²।"]}}, "physics-current-electricity_Q291": {"correctOption": 1, "explanation": {"en": "η = (1 − 382/1134)×100% = 66.31%.", "hi": "η = (1 − 382/1134)×100% = 66.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.31%।"]}}, "physics-current-electricity_Q292": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 24.38.", "hi": "Q = (1/R)√(L/C) = 24.38।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 24.38."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 24.38।"]}}, "physics-current-electricity_Q293": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 831.35 Hz.", "hi": "f′ = 831.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 831.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 831.35 Hz।"]}}, "physics-current-electricity_Q294": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-current-electricity_Q295": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.2%) + 3(1.6%) + 1(2.5%) = 23.3%.", "hi": "ΔZ/Z = 23.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.2)+3(1.6)+1(2.5).", "Total = 23.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.3%।"]}}, "physics-current-electricity_Q296": {"correctOption": 1, "explanation": {"en": "v_top = 43 cos45°, R = v_top²/g = 92.45 m.", "hi": "R = (u cos45°)²/g = 92.45 m।"}, "steps": {"en": ["At peak, v = 43 cos45°.", "R = v²/10 = 92.45 m."], "hi": ["शीर्ष पर v = 43 cos45°।", "R = 92.45 m।"]}}, "physics-current-electricity_Q297": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.0 N।"]}}, "physics-current-electricity_Q298": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-current-electricity_Q299": {"correctOption": 2, "explanation": {"en": "η = (1 − 348/762)×100% = 54.33%.", "hi": "η = (1 − 348/762)×100% = 54.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.33%।"]}}, "physics-current-electricity_Q300": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 55.56.", "hi": "Q = (1/R)√(L/C) = 55.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 55.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 55.56।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-current-electricity"] = {
+  "questions": [
+    {
+      "id": "physics-current-electricity_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A uniform copper wire of resistance 4 Ω is uniformly stretched to 2 times its original length (keeping volume constant). Find its new resistance.",
+        "hi": "4 Ω प्रतिरोध वाले एकसमान ताँबे के तार को आयतन नियत रखते हुए इसकी मूल लंबाई का 2 गुना खींचा जाता है। इसका नया प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A battery of EMF 12 V and internal resistance 2 Ω is connected to a variable external resistor R. Find the maximum power that can be delivered to R.",
+        "hi": "12 V विद्युत वाहक बल और 2 Ω आंतरिक प्रतिरोध वाली एक बैटरी को परिवर्ती बाह्य प्रतिरोध R से जोड़ा गया है। R को प्रदान की जा सकने वाली अधिकतम शक्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q003",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder graphite consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी graphite में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q004",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network boron, a 40 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ boron में 40 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "640 ms",
+          "hi": "640 ms"
+        },
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "3200 ms",
+          "hi": "3200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q005",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor diamond of resistance 2 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक diamond को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q006",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder boron consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी boron में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q007",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell diamond has EMF 12 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल diamond का EMF 12 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "6 W",
+          "hi": "6 W"
+        },
+        {
+          "en": "12 W",
+          "hi": "12 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q008",
+      "difficulty": "Easy",
+      "topic": "Current Electricity",
+      "subtopic": "Instruments & Conduction",
+      "question": {
+        "en": "How does the drift velocity v_d of electrons in a metallic conductor change when the temperature of the conductor increases at constant applied electric field?",
+        "hi": "नियत विद्युत क्षेत्र में धात्विक चालक का ताप बढ़ाने पर इलेक्ट्रॉनों का अपवाह वेग v_d कैसे बदलता है?"
+      },
+      "options": [
+        {
+          "en": "It decreases because relaxation time τ decreases",
+          "hi": "यह घटता है क्योंकि विश्रांति काल τ घट जाता है"
+        },
+        {
+          "en": "It increases because thermal speed increases",
+          "hi": "यह बढ़ता है क्योंकि ऊष्मीय चाल बढ़ती है"
+        },
+        {
+          "en": "It remains unchanged since n is constant",
+          "hi": "n नियत रहने से यह अपरिवर्तित रहता है"
+        },
+        {
+          "en": "It increases proportionally to T",
+          "hi": "यह T के अनुक्रमानुपाती बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q009",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit diamond, two resistors 9 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ diamond में 9 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q010",
+      "difficulty": "Easy",
+      "topic": "Current Electricity",
+      "subtopic": "Instruments & Conduction",
+      "question": {
+        "en": "In a balanced Wheatstone bridge, if the positions of the battery and the galvanometer are interchanged, what happens to the null deflection condition?",
+        "hi": "संतुलित व्हीटस्टोन सेतु में यदि बैटरी और धारामापी की स्थिति आपस में बदल दी जाए, तो शून्य विक्षेप की स्थिति पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "The bridge becomes unbalanced",
+          "hi": "सेतु असंतुलित हो जाता है"
+        },
+        {
+          "en": "Current through the galvanometer doubles",
+          "hi": "धारामापी में धारा दोगुनी हो जाती है"
+        },
+        {
+          "en": "The balance condition reverses to P/Q = S/R",
+          "hi": "संतुलन शर्त P/Q = S/R हो जाती है"
+        },
+        {
+          "en": "The bridge remains balanced",
+          "hi": "सेतु संतुलित बना रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q011",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer diamond of coil resistance 40 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी diamond, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4829 Ω",
+          "hi": "0.4829 Ω"
+        },
+        {
+          "en": "0.2414 Ω",
+          "hi": "0.2414 Ω"
+        },
+        {
+          "en": "0.1207 Ω",
+          "hi": "0.1207 Ω"
+        },
+        {
+          "en": "1.2072 Ω",
+          "hi": "1.2072 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q012",
+      "difficulty": "Easy",
+      "topic": "Current Electricity",
+      "subtopic": "Instruments & Conduction",
+      "question": {
+        "en": "Why is a potentiometer preferred over a voltmeter for measuring the EMF of a cell?",
+        "hi": "सेल का विद्युत वाहक बल (EMF) मापने के लिए वोल्टमीटर की तुलना में विभवमापी को वरीयता क्यों दी जाती है?"
+      },
+      "options": [
+        {
+          "en": "At null point it draws zero current from the cell",
+          "hi": "शून्य विक्षेप स्थिति पर यह सेल से कोई धारा नहीं लेता"
+        },
+        {
+          "en": "It has lower resistance than a voltmeter",
+          "hi": "इसका प्रतिरोध वोल्टमीटर से कम होता है"
+        },
+        {
+          "en": "It directly measures internal resistance without a standard resistor",
+          "hi": "यह बिना मानक प्रतिरोध के सीधे आंतरिक प्रतिरोध मापता है"
+        },
+        {
+          "en": "It works only on AC",
+          "hi": "यह केवल AC पर कार्य करता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q013",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network diamond, a 30 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ diamond में 30 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "360 ms",
+          "hi": "360 ms"
+        },
+        {
+          "en": "90 ms",
+          "hi": "90 ms"
+        },
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        },
+        {
+          "en": "1800 ms",
+          "hi": "1800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q014",
+      "difficulty": "Easy",
+      "topic": "Current Electricity",
+      "subtopic": "Instruments & Conduction",
+      "question": {
+        "en": "Which material is preferred for making standard resistance coils due to its high resistivity and negligible temperature coefficient of resistance?",
+        "hi": "उच्च प्रतिरोधकता और नगण्य प्रतिरोध ताप गुणांक के कारण मानक प्रतिरोध कुंडलियाँ बनाने के लिए किस मिश्रधातु का उपयोग किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "Pure Copper",
+          "hi": "शुद्ध ताँबा"
+        },
+        {
+          "en": "Pure Tungsten",
+          "hi": "शुद्ध टंगस्टन"
+        },
+        {
+          "en": "Manganin or Constantan",
+          "hi": "मैंगनीन या कॉन्स्टैंटन"
+        },
+        {
+          "en": "Silicon",
+          "hi": "सिलिकॉन"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q015",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder diamond consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी diamond में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q016",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor alpha of resistance 2 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक alpha को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q017",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor boron of resistance 3 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक boron को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "75 Ω",
+          "hi": "75 Ω"
+        },
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        },
+        {
+          "en": "37 Ω",
+          "hi": "37 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q018",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell alpha has EMF 4 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल alpha का EMF 4 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "2 W",
+          "hi": "2 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q019",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell boron has EMF 24 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल boron का EMF 24 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q020",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit alpha, two resistors 3 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ alpha में 3 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q021",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit boron, two resistors 12 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ boron में 12 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        },
+        {
+          "en": "72/5 Ω",
+          "hi": "72/5 Ω"
+        },
+        {
+          "en": "61/5 Ω",
+          "hi": "61/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q022",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer alpha of coil resistance 40 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी alpha, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1603 Ω",
+          "hi": "0.1603 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4008 Ω",
+          "hi": "0.4008 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q023",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer boron of coil resistance 50 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी boron, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4016 Ω",
+          "hi": "0.4016 Ω"
+        },
+        {
+          "en": "0.1004 Ω",
+          "hi": "0.1004 Ω"
+        },
+        {
+          "en": "0.2008 Ω",
+          "hi": "0.2008 Ω"
+        },
+        {
+          "en": "1.0040 Ω",
+          "hi": "1.0040 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q024",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network alpha, a 10 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ alpha में 10 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q025",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder alpha consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी alpha में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q026",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor beta of resistance 3 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक beta को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "54 Ω",
+          "hi": "54 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q027",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell beta has EMF 12 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल beta का EMF 12 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q028",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit beta, two resistors 6 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ beta में 6 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q029",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer beta of coil resistance 50 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी beta, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1002 Ω",
+          "hi": "0.1002 Ω"
+        },
+        {
+          "en": "0.2004 Ω",
+          "hi": "0.2004 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.5010 Ω",
+          "hi": "0.5010 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q030",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network beta, a 20 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ beta में 20 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q031",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder beta consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी beta में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q032",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor gamma of resistance 4 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक gamma को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "128 Ω",
+          "hi": "128 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q033",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell gamma has EMF 24 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल gamma का EMF 24 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "192 W",
+          "hi": "192 W"
+        },
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q034",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit gamma, two resistors 9 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ gamma में 9 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        },
+        {
+          "en": "43/5 Ω",
+          "hi": "43/5 Ω"
+        },
+        {
+          "en": "18/5 Ω",
+          "hi": "18/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q035",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer gamma of coil resistance 60 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी gamma, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.2405 Ω",
+          "hi": "0.2405 Ω"
+        },
+        {
+          "en": "0.0601 Ω",
+          "hi": "0.0601 Ω"
+        },
+        {
+          "en": "0.1202 Ω",
+          "hi": "0.1202 Ω"
+        },
+        {
+          "en": "0.6012 Ω",
+          "hi": "0.6012 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q036",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network gamma, a 30 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ gamma में 30 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "360 ms",
+          "hi": "360 ms"
+        },
+        {
+          "en": "90 ms",
+          "hi": "90 ms"
+        },
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        },
+        {
+          "en": "1800 ms",
+          "hi": "1800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q037",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder gamma consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी gamma में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q038",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor delta of resistance 5 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक delta को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "25 Ω",
+          "hi": "25 Ω"
+        },
+        {
+          "en": "125 Ω",
+          "hi": "125 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "62 Ω",
+          "hi": "62 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q039",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell delta has EMF 16 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल delta का EMF 16 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q040",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit delta, two resistors 12 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ delta में 12 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q041",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer delta of coil resistance 40 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी delta, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.6452 Ω",
+          "hi": "0.6452 Ω"
+        },
+        {
+          "en": "0.3226 Ω",
+          "hi": "0.3226 Ω"
+        },
+        {
+          "en": "0.1613 Ω",
+          "hi": "0.1613 Ω"
+        },
+        {
+          "en": "1.6129 Ω",
+          "hi": "1.6129 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q042",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network delta, a 40 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ delta में 40 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "640 ms",
+          "hi": "640 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "3200 ms",
+          "hi": "3200 ms"
+        },
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q043",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder delta consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी delta में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q044",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor epsilon of resistance 6 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक epsilon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q045",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell epsilon has EMF 6 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल epsilon का EMF 6 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q046",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit epsilon, two resistors 3 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ epsilon में 3 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "12/5 Ω",
+          "hi": "12/5 Ω"
+        },
+        {
+          "en": "37/5 Ω",
+          "hi": "37/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q047",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer epsilon of coil resistance 50 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी epsilon, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1001 Ω",
+          "hi": "0.1001 Ω"
+        },
+        {
+          "en": "0.0250 Ω",
+          "hi": "0.0250 Ω"
+        },
+        {
+          "en": "0.2503 Ω",
+          "hi": "0.2503 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q048",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network epsilon, a 50 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ epsilon में 50 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "50 ms",
+          "hi": "50 ms"
+        },
+        {
+          "en": "1000 ms",
+          "hi": "1000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q049",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder epsilon consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी epsilon में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q050",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor zeta of resistance 7 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक zeta को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "126 Ω",
+          "hi": "126 Ω"
+        },
+        {
+          "en": "63 Ω",
+          "hi": "63 Ω"
+        },
+        {
+          "en": "31 Ω",
+          "hi": "31 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q051",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell zeta has EMF 16 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल zeta का EMF 16 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q052",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit zeta, two resistors 6 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ zeta में 6 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q053",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer zeta of coil resistance 60 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी zeta, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1602 Ω",
+          "hi": "0.1602 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.4005 Ω",
+          "hi": "0.4005 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q054",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network zeta, a 10 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ zeta में 10 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q055",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder zeta consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी zeta में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q056",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor eta of resistance 2 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक eta को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q057",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell eta has EMF 12 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल eta का EMF 12 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "12 W",
+          "hi": "12 W"
+        },
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "6 W",
+          "hi": "6 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q058",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit eta, two resistors 9 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ eta में 9 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "72/7 Ω",
+          "hi": "72/7 Ω"
+        },
+        {
+          "en": "71/7 Ω",
+          "hi": "71/7 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q059",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer eta of coil resistance 40 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी eta, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4829 Ω",
+          "hi": "0.4829 Ω"
+        },
+        {
+          "en": "0.1207 Ω",
+          "hi": "0.1207 Ω"
+        },
+        {
+          "en": "0.2414 Ω",
+          "hi": "0.2414 Ω"
+        },
+        {
+          "en": "1.2072 Ω",
+          "hi": "1.2072 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q060",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network eta, a 20 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ eta में 20 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "1200 ms",
+          "hi": "1200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q061",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder eta consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी eta में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q062",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor theta of resistance 3 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक theta को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "75 Ω",
+          "hi": "75 Ω"
+        },
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        },
+        {
+          "en": "37 Ω",
+          "hi": "37 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q063",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell theta has EMF 24 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल theta का EMF 24 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q064",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit theta, two resistors 12 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ theta में 12 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q065",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer theta of coil resistance 50 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी theta, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4016 Ω",
+          "hi": "0.4016 Ω"
+        },
+        {
+          "en": "0.1004 Ω",
+          "hi": "0.1004 Ω"
+        },
+        {
+          "en": "0.2008 Ω",
+          "hi": "0.2008 Ω"
+        },
+        {
+          "en": "1.0040 Ω",
+          "hi": "1.0040 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q066",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network theta, a 30 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ theta में 30 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "480 ms",
+          "hi": "480 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "2400 ms",
+          "hi": "2400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q067",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder theta consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी theta में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q068",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor iota of resistance 4 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक iota को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q069",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell iota has EMF 8 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल iota का EMF 8 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q070",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit iota, two resistors 3 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ iota में 3 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "18/7 Ω",
+          "hi": "18/7 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        },
+        {
+          "en": "53/7 Ω",
+          "hi": "53/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q071",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer iota of coil resistance 60 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी iota, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.0200 Ω",
+          "hi": "0.0200 Ω"
+        },
+        {
+          "en": "0.2001 Ω",
+          "hi": "0.2001 Ω"
+        },
+        {
+          "en": "0.0400 Ω",
+          "hi": "0.0400 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q072",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network iota, a 40 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ iota में 40 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q073",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder iota consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी iota में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q074",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor kappa of resistance 5 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक kappa को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "45 Ω",
+          "hi": "45 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        },
+        {
+          "en": "22 Ω",
+          "hi": "22 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q075",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell kappa has EMF 8 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल kappa का EMF 8 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Twelve identical resistors, each of resistance 12 Ω, are connected to form the edges of a cube. Find the equivalent resistance across a body diagonal of the cube.",
+        "hi": "प्रत्येक 12 Ω प्रतिरोध वाले बारह एकसमान प्रतिरोधकों को जोड़कर एक घन की भुजाएँ बनाई गई हैं। घन के मुख्य विकर्ण के सिरों पर तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two cells of EMFs 6 V and 12 V with internal resistances 2 Ω and 4 Ω respectively are connected in parallel (positive to positive). Find the equivalent EMF of the combination.",
+        "hi": "क्रमशः 6 V और 12 V विद्युत वाहक बल तथा 2 Ω और 4 Ω आंतरिक प्रतिरोध वाले दो सेल समानांतर क्रम में (धन से धन) जुड़े हैं। संयोजन का तुल्य विद्युत वाहक बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "9 V",
+          "hi": "9 V"
+        },
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "6 V",
+          "hi": "6 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q078",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Twelve identical resistors, each of resistance 24 Ω, are connected to form the edges of a cube. Find the equivalent resistance across a adjacent edge of the cube.",
+        "hi": "प्रत्येक 24 Ω प्रतिरोध वाले बारह एकसमान प्रतिरोधकों को जोड़कर एक घन की भुजाएँ बनाई गई हैं। घन के सन्निकट भुजा के सिरों पर तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q079",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer argon of coil resistance 60 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी argon, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.0200 Ω",
+          "hi": "0.0200 Ω"
+        },
+        {
+          "en": "0.0400 Ω",
+          "hi": "0.0400 Ω"
+        },
+        {
+          "en": "0.2001 Ω",
+          "hi": "0.2001 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q080",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit neon, two resistors 6 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ neon में 6 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "48/5 Ω",
+          "hi": "48/5 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "49/5 Ω",
+          "hi": "49/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q081",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network argon, a 50 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ argon में 50 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "50 ms",
+          "hi": "50 ms"
+        },
+        {
+          "en": "1000 ms",
+          "hi": "1000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q082",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor argon of resistance 4 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक argon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q083",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit kappa, two resistors 6 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ kappa में 6 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "9/2 Ω",
+          "hi": "9/2 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "19/2 Ω",
+          "hi": "19/2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder argon consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी argon में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q085",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer kappa of coil resistance 40 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी kappa, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1606 Ω",
+          "hi": "0.1606 Ω"
+        },
+        {
+          "en": "0.3213 Ω",
+          "hi": "0.3213 Ω"
+        },
+        {
+          "en": "0.0803 Ω",
+          "hi": "0.0803 Ω"
+        },
+        {
+          "en": "0.8032 Ω",
+          "hi": "0.8032 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q086",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer neon of coil resistance 40 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी neon, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3213 Ω",
+          "hi": "0.3213 Ω"
+        },
+        {
+          "en": "0.1606 Ω",
+          "hi": "0.1606 Ω"
+        },
+        {
+          "en": "0.0803 Ω",
+          "hi": "0.0803 Ω"
+        },
+        {
+          "en": "0.8032 Ω",
+          "hi": "0.8032 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q087",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network kappa, a 50 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ kappa में 50 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "2000 ms",
+          "hi": "2000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q088",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell argon has EMF 8 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल argon का EMF 8 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q089",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder kappa consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी kappa में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q090",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor neon of resistance 5 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक neon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "45 Ω",
+          "hi": "45 Ω"
+        },
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        },
+        {
+          "en": "22 Ω",
+          "hi": "22 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q091",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor lambda of resistance 6 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक lambda को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "96 Ω",
+          "hi": "96 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "192 Ω",
+          "hi": "192 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q092",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network neon, a 10 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ neon में 10 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q093",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell lambda has EMF 18 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल lambda का EMF 18 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "27 W",
+          "hi": "27 W"
+        },
+        {
+          "en": "54 W",
+          "hi": "54 W"
+        },
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        },
+        {
+          "en": "13 W",
+          "hi": "13 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q094",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit argon, two resistors 3 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ argon में 3 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "16/3 Ω",
+          "hi": "16/3 Ω"
+        },
+        {
+          "en": "8/3 Ω",
+          "hi": "8/3 Ω"
+        },
+        {
+          "en": "23/3 Ω",
+          "hi": "23/3 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q095",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit lambda, two resistors 9 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ lambda में 9 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q096",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell neon has EMF 8 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल neon का EMF 8 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q097",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer lambda of coil resistance 50 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी lambda, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1505 Ω",
+          "hi": "0.1505 Ω"
+        },
+        {
+          "en": "0.3009 Ω",
+          "hi": "0.3009 Ω"
+        },
+        {
+          "en": "0.0752 Ω",
+          "hi": "0.0752 Ω"
+        },
+        {
+          "en": "0.7523 Ω",
+          "hi": "0.7523 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q098",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder neon consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी neon में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q099",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network lambda, a 10 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ lambda में 10 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q100",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder lambda consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी lambda में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q101",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor mu of resistance 7 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक mu को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "175 Ω",
+          "hi": "175 Ω"
+        },
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "350 Ω",
+          "hi": "350 Ω"
+        },
+        {
+          "en": "87 Ω",
+          "hi": "87 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q102",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell mu has EMF 32 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल mu का EMF 32 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "256 W",
+          "hi": "256 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q103",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit mu, two resistors 12 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ mu में 12 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        },
+        {
+          "en": "72/5 Ω",
+          "hi": "72/5 Ω"
+        },
+        {
+          "en": "61/5 Ω",
+          "hi": "61/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q104",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer mu of coil resistance 60 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी mu, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1604 Ω",
+          "hi": "0.1604 Ω"
+        },
+        {
+          "en": "0.3209 Ω",
+          "hi": "0.3209 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.8021 Ω",
+          "hi": "0.8021 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q105",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network mu, a 20 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ mu में 20 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "1600 ms",
+          "hi": "1600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q106",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder mu consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी mu में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q107",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor nu of resistance 2 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक nu को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q108",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell nu has EMF 4 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल nu का EMF 4 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        },
+        {
+          "en": "2 W",
+          "hi": "2 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q109",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit nu, two resistors 3 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ nu में 3 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "16/3 Ω",
+          "hi": "16/3 Ω"
+        },
+        {
+          "en": "8/3 Ω",
+          "hi": "8/3 Ω"
+        },
+        {
+          "en": "23/3 Ω",
+          "hi": "23/3 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q110",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer nu of coil resistance 40 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी nu, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1603 Ω",
+          "hi": "0.1603 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4008 Ω",
+          "hi": "0.4008 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q111",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network nu, a 30 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ nu में 30 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q112",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder nu consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी nu में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q113",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor xi of resistance 3 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक xi को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "54 Ω",
+          "hi": "54 Ω"
+        },
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q114",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell xi has EMF 12 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल xi का EMF 12 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q115",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit xi, two resistors 6 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ xi में 6 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "48/5 Ω",
+          "hi": "48/5 Ω"
+        },
+        {
+          "en": "49/5 Ω",
+          "hi": "49/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q116",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer xi of coil resistance 50 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी xi, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.2004 Ω",
+          "hi": "0.2004 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.5010 Ω",
+          "hi": "0.5010 Ω"
+        },
+        {
+          "en": "0.1002 Ω",
+          "hi": "0.1002 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q117",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network xi, a 40 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ xi में 40 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "1600 ms",
+          "hi": "1600 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q118",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder xi consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी xi में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q119",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor omicron of resistance 4 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक omicron को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "128 Ω",
+          "hi": "128 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q120",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell omicron has EMF 24 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल omicron का EMF 24 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "192 W",
+          "hi": "192 W"
+        },
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q121",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit omicron, two resistors 9 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ omicron में 9 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 Ω",
+          "hi": "33 Ω"
+        },
+        {
+          "en": "144/11 Ω",
+          "hi": "144/11 Ω"
+        },
+        {
+          "en": "72/11 Ω",
+          "hi": "72/11 Ω"
+        },
+        {
+          "en": "127/11 Ω",
+          "hi": "127/11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q122",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer omicron of coil resistance 60 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी omicron, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.2405 Ω",
+          "hi": "0.2405 Ω"
+        },
+        {
+          "en": "0.1202 Ω",
+          "hi": "0.1202 Ω"
+        },
+        {
+          "en": "0.0601 Ω",
+          "hi": "0.0601 Ω"
+        },
+        {
+          "en": "0.6012 Ω",
+          "hi": "0.6012 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q123",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network omicron, a 50 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ omicron में 50 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        },
+        {
+          "en": "300 ms",
+          "hi": "300 ms"
+        },
+        {
+          "en": "150 ms",
+          "hi": "150 ms"
+        },
+        {
+          "en": "3000 ms",
+          "hi": "3000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q124",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder omicron consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी omicron में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q125",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor rho of resistance 5 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक rho को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "25 Ω",
+          "hi": "25 Ω"
+        },
+        {
+          "en": "125 Ω",
+          "hi": "125 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "62 Ω",
+          "hi": "62 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q126",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell rho has EMF 16 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल rho का EMF 16 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q127",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit rho, two resistors 12 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ rho में 12 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 Ω",
+          "hi": "36 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q128",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer rho of coil resistance 40 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी rho, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.6452 Ω",
+          "hi": "0.6452 Ω"
+        },
+        {
+          "en": "0.3226 Ω",
+          "hi": "0.3226 Ω"
+        },
+        {
+          "en": "0.1613 Ω",
+          "hi": "0.1613 Ω"
+        },
+        {
+          "en": "1.6129 Ω",
+          "hi": "1.6129 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q129",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network rho, a 10 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ rho में 10 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q130",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder rho consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी rho में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q131",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor sigma of resistance 6 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक sigma को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q132",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell sigma has EMF 6 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल sigma का EMF 6 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q133",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit sigma, two resistors 3 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ sigma में 3 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q134",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer sigma of coil resistance 50 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी sigma, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1001 Ω",
+          "hi": "0.1001 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.0250 Ω",
+          "hi": "0.0250 Ω"
+        },
+        {
+          "en": "0.2503 Ω",
+          "hi": "0.2503 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q135",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network sigma, a 20 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ sigma में 20 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q136",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder sigma consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी sigma में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q137",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor tau of resistance 7 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक tau को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "126 Ω",
+          "hi": "126 Ω"
+        },
+        {
+          "en": "31 Ω",
+          "hi": "31 Ω"
+        },
+        {
+          "en": "63 Ω",
+          "hi": "63 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q138",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell tau has EMF 16 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल tau का EMF 16 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q139",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit tau, two resistors 6 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ tau में 6 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q140",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer tau of coil resistance 60 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी tau, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1602 Ω",
+          "hi": "0.1602 Ω"
+        },
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4005 Ω",
+          "hi": "0.4005 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q141",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network tau, a 30 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ tau में 30 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "1200 ms",
+          "hi": "1200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q142",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder tau consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी tau में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q143",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor upsilon of resistance 2 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक upsilon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q144",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell upsilon has EMF 12 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल upsilon का EMF 12 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "6 W",
+          "hi": "6 W"
+        },
+        {
+          "en": "12 W",
+          "hi": "12 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q145",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit upsilon, two resistors 9 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ upsilon में 9 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        },
+        {
+          "en": "43/5 Ω",
+          "hi": "43/5 Ω"
+        },
+        {
+          "en": "18/5 Ω",
+          "hi": "18/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q146",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer upsilon of coil resistance 40 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी upsilon, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4829 Ω",
+          "hi": "0.4829 Ω"
+        },
+        {
+          "en": "0.1207 Ω",
+          "hi": "0.1207 Ω"
+        },
+        {
+          "en": "1.2072 Ω",
+          "hi": "1.2072 Ω"
+        },
+        {
+          "en": "0.2414 Ω",
+          "hi": "0.2414 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q147",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network upsilon, a 40 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ upsilon में 40 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "480 ms",
+          "hi": "480 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "2400 ms",
+          "hi": "2400 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q148",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder upsilon consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी upsilon में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q149",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor phi of resistance 3 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक phi को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        },
+        {
+          "en": "37 Ω",
+          "hi": "37 Ω"
+        },
+        {
+          "en": "75 Ω",
+          "hi": "75 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q150",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell phi has EMF 24 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल phi का EMF 24 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A 12 V ideal battery is connected to a series resistor R₁ = 2 Ω followed by a parallel combination of R₂ = 4 Ω and a 5 μF capacitor. Find the steady-state charge on the capacitor.",
+        "hi": "एक 12 V की आदर्श बैटरी को श्रेणी प्रतिरोध R₁ = 2 Ω से जोड़ा गया है, जिसके आगे R₂ = 4 Ω और 5 μF का संधारित्र समानांतर क्रम में जुड़े हैं। स्थायी अवस्था में संधारित्र पर आवेश ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "40 μC",
+          "hi": "40 μC"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a circuit with an ideal battery, resistors R₁ = 6 Ω and R₂ = 3 Ω are connected such that from the terminals of a 4 μF capacitor, R₁ and R₂ appear in parallel when the battery is shorted. Find the RC time constant τ in μs.",
+        "hi": "एक परिपथ में एक आदर्श बैटरी, R₁ = 6 Ω, R₂ = 3 Ω तथा 4 μF का संधारित्र इस प्रकार जुड़े हैं कि बैटरी को लघु-पथित करने पर संधारित्र के सिरों से R₁ और R₂ समानांतर दिखते हैं। RC समय नियतांक τ (μs में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8 μs",
+          "hi": "8 μs"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q153",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor xenon of resistance 6 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक xenon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "192 Ω",
+          "hi": "192 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "96 Ω",
+          "hi": "96 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q154",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit xenon, two resistors 9 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ xenon में 9 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72/11 Ω",
+          "hi": "72/11 Ω"
+        },
+        {
+          "en": "33 Ω",
+          "hi": "33 Ω"
+        },
+        {
+          "en": "144/11 Ω",
+          "hi": "144/11 Ω"
+        },
+        {
+          "en": "127/11 Ω",
+          "hi": "127/11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q155",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell xenon has EMF 18 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल xenon का EMF 18 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "54 W",
+          "hi": "54 W"
+        },
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        },
+        {
+          "en": "27 W",
+          "hi": "27 W"
+        },
+        {
+          "en": "13 W",
+          "hi": "13 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q156",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer xenon of coil resistance 50 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी xenon, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3009 Ω",
+          "hi": "0.3009 Ω"
+        },
+        {
+          "en": "0.0752 Ω",
+          "hi": "0.0752 Ω"
+        },
+        {
+          "en": "0.7523 Ω",
+          "hi": "0.7523 Ω"
+        },
+        {
+          "en": "0.1505 Ω",
+          "hi": "0.1505 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q157",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit phi, two resistors 12 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ phi में 12 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q158",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer phi of coil resistance 50 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी phi, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4016 Ω",
+          "hi": "0.4016 Ω"
+        },
+        {
+          "en": "0.2008 Ω",
+          "hi": "0.2008 Ω"
+        },
+        {
+          "en": "0.1004 Ω",
+          "hi": "0.1004 Ω"
+        },
+        {
+          "en": "1.0040 Ω",
+          "hi": "1.0040 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q159",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network phi, a 50 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ phi में 50 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "4000 ms",
+          "hi": "4000 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q160",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder phi consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी phi में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q161",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor chi of resistance 4 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक chi को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q162",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell chi has EMF 8 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल chi का EMF 8 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q163",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit chi, two resistors 3 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ chi में 3 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "12/5 Ω",
+          "hi": "12/5 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "37/5 Ω",
+          "hi": "37/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q164",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer chi of coil resistance 60 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी chi, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.0400 Ω",
+          "hi": "0.0400 Ω"
+        },
+        {
+          "en": "0.0200 Ω",
+          "hi": "0.0200 Ω"
+        },
+        {
+          "en": "0.2001 Ω",
+          "hi": "0.2001 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q165",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network chi, a 10 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ chi में 10 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q166",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder chi consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी chi में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q167",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor psi of resistance 5 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक psi को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        },
+        {
+          "en": "45 Ω",
+          "hi": "45 Ω"
+        },
+        {
+          "en": "22 Ω",
+          "hi": "22 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q168",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell psi has EMF 8 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल psi का EMF 8 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q169",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit psi, two resistors 6 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ psi में 6 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q170",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer psi of coil resistance 40 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी psi, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3213 Ω",
+          "hi": "0.3213 Ω"
+        },
+        {
+          "en": "0.1606 Ω",
+          "hi": "0.1606 Ω"
+        },
+        {
+          "en": "0.0803 Ω",
+          "hi": "0.0803 Ω"
+        },
+        {
+          "en": "0.8032 Ω",
+          "hi": "0.8032 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q171",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network psi, a 20 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ psi में 20 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder psi consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी psi में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q173",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor omega of resistance 6 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक omega को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "96 Ω",
+          "hi": "96 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "192 Ω",
+          "hi": "192 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q174",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell omega has EMF 18 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल omega का EMF 18 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "54 W",
+          "hi": "54 W"
+        },
+        {
+          "en": "27 W",
+          "hi": "27 W"
+        },
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        },
+        {
+          "en": "13 W",
+          "hi": "13 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q175",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit omega, two resistors 9 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ omega में 9 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "72/7 Ω",
+          "hi": "72/7 Ω"
+        },
+        {
+          "en": "71/7 Ω",
+          "hi": "71/7 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q176",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer omega of coil resistance 50 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी omega, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3009 Ω",
+          "hi": "0.3009 Ω"
+        },
+        {
+          "en": "0.0752 Ω",
+          "hi": "0.0752 Ω"
+        },
+        {
+          "en": "0.7523 Ω",
+          "hi": "0.7523 Ω"
+        },
+        {
+          "en": "0.1505 Ω",
+          "hi": "0.1505 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q177",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network omega, a 30 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ omega में 30 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "360 ms",
+          "hi": "360 ms"
+        },
+        {
+          "en": "90 ms",
+          "hi": "90 ms"
+        },
+        {
+          "en": "1800 ms",
+          "hi": "1800 ms"
+        },
+        {
+          "en": "180 ms",
+          "hi": "180 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder omega consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी omega में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q179",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor auric of resistance 7 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक auric को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "350 Ω",
+          "hi": "350 Ω"
+        },
+        {
+          "en": "175 Ω",
+          "hi": "175 Ω"
+        },
+        {
+          "en": "87 Ω",
+          "hi": "87 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q180",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell auric has EMF 32 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल auric का EMF 32 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "256 W",
+          "hi": "256 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q181",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit auric, two resistors 12 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ auric में 12 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q182",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer auric of coil resistance 60 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी auric, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3209 Ω",
+          "hi": "0.3209 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.8021 Ω",
+          "hi": "0.8021 Ω"
+        },
+        {
+          "en": "0.1604 Ω",
+          "hi": "0.1604 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q183",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network auric, a 40 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ auric में 40 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "640 ms",
+          "hi": "640 ms"
+        },
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "3200 ms",
+          "hi": "3200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q184",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder auric consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी auric में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q185",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor ferric of resistance 2 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक ferric को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q186",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell ferric has EMF 4 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल ferric का EMF 4 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "2 W",
+          "hi": "2 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q187",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit ferric, two resistors 3 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ ferric में 3 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/7 Ω",
+          "hi": "18/7 Ω"
+        },
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        },
+        {
+          "en": "53/7 Ω",
+          "hi": "53/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q188",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer ferric of coil resistance 40 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी ferric, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1603 Ω",
+          "hi": "0.1603 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.4008 Ω",
+          "hi": "0.4008 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q189",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network ferric, a 50 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ ferric में 50 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "50 ms",
+          "hi": "50 ms"
+        },
+        {
+          "en": "1000 ms",
+          "hi": "1000 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder ferric consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी ferric में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q191",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor cupric of resistance 3 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक cupric को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "54 Ω",
+          "hi": "54 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        },
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q192",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell cupric has EMF 12 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल cupric का EMF 12 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q193",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit cupric, two resistors 6 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ cupric में 6 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "9/2 Ω",
+          "hi": "9/2 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "19/2 Ω",
+          "hi": "19/2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q194",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer cupric of coil resistance 50 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी cupric, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1002 Ω",
+          "hi": "0.1002 Ω"
+        },
+        {
+          "en": "0.2004 Ω",
+          "hi": "0.2004 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.5010 Ω",
+          "hi": "0.5010 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q195",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network cupric, a 10 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ cupric में 10 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder cupric consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी cupric में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q197",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor zinc of resistance 4 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक zinc को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "128 Ω",
+          "hi": "128 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q198",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell zinc has EMF 24 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल zinc का EMF 24 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "192 W",
+          "hi": "192 W"
+        },
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q199",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit zinc, two resistors 9 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ zinc में 9 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q200",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer zinc of coil resistance 60 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी zinc, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.2405 Ω",
+          "hi": "0.2405 Ω"
+        },
+        {
+          "en": "0.0601 Ω",
+          "hi": "0.0601 Ω"
+        },
+        {
+          "en": "0.6012 Ω",
+          "hi": "0.6012 Ω"
+        },
+        {
+          "en": "0.1202 Ω",
+          "hi": "0.1202 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q201",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network zinc, a 20 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ zinc में 20 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "1200 ms",
+          "hi": "1200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q202",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder zinc consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी zinc में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q203",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor quartz of resistance 5 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक quartz को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "125 Ω",
+          "hi": "125 Ω"
+        },
+        {
+          "en": "25 Ω",
+          "hi": "25 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "62 Ω",
+          "hi": "62 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q204",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell quartz has EMF 16 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल quartz का EMF 16 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q205",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit quartz, two resistors 12 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ quartz में 12 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "72/5 Ω",
+          "hi": "72/5 Ω"
+        },
+        {
+          "en": "61/5 Ω",
+          "hi": "61/5 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q206",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer quartz of coil resistance 40 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी quartz, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.6452 Ω",
+          "hi": "0.6452 Ω"
+        },
+        {
+          "en": "0.3226 Ω",
+          "hi": "0.3226 Ω"
+        },
+        {
+          "en": "0.1613 Ω",
+          "hi": "0.1613 Ω"
+        },
+        {
+          "en": "1.6129 Ω",
+          "hi": "1.6129 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q207",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network quartz, a 30 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ quartz में 30 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "480 ms",
+          "hi": "480 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "2400 ms",
+          "hi": "2400 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q208",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder quartz consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी quartz में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q209",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor silicon of resistance 6 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक silicon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q210",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell silicon has EMF 6 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल silicon का EMF 6 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q211",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit silicon, two resistors 3 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ silicon में 3 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "8/3 Ω",
+          "hi": "8/3 Ω"
+        },
+        {
+          "en": "16/3 Ω",
+          "hi": "16/3 Ω"
+        },
+        {
+          "en": "23/3 Ω",
+          "hi": "23/3 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q212",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer silicon of coil resistance 50 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी silicon, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1001 Ω",
+          "hi": "0.1001 Ω"
+        },
+        {
+          "en": "0.0250 Ω",
+          "hi": "0.0250 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.2503 Ω",
+          "hi": "0.2503 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q213",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network silicon, a 40 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ silicon में 40 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q214",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder silicon consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी silicon में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q215",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor germanium of resistance 7 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक germanium को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "63 Ω",
+          "hi": "63 Ω"
+        },
+        {
+          "en": "126 Ω",
+          "hi": "126 Ω"
+        },
+        {
+          "en": "31 Ω",
+          "hi": "31 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q216",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell germanium has EMF 16 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल germanium का EMF 16 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q217",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit germanium, two resistors 6 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ germanium में 6 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "48/5 Ω",
+          "hi": "48/5 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "49/5 Ω",
+          "hi": "49/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q218",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer germanium of coil resistance 60 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी germanium, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.1602 Ω",
+          "hi": "0.1602 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4005 Ω",
+          "hi": "0.4005 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q219",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network germanium, a 50 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ germanium में 50 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        },
+        {
+          "en": "100 ms",
+          "hi": "100 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "2000 ms",
+          "hi": "2000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder germanium consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी germanium में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q221",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor cobalt of resistance 2 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक cobalt को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q222",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell cobalt has EMF 12 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल cobalt का EMF 12 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "12 W",
+          "hi": "12 W"
+        },
+        {
+          "en": "6 W",
+          "hi": "6 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q223",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit cobalt, two resistors 9 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ cobalt में 9 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 Ω",
+          "hi": "33 Ω"
+        },
+        {
+          "en": "144/11 Ω",
+          "hi": "144/11 Ω"
+        },
+        {
+          "en": "72/11 Ω",
+          "hi": "72/11 Ω"
+        },
+        {
+          "en": "127/11 Ω",
+          "hi": "127/11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q224",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer cobalt of coil resistance 40 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी cobalt, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4829 Ω",
+          "hi": "0.4829 Ω"
+        },
+        {
+          "en": "0.2414 Ω",
+          "hi": "0.2414 Ω"
+        },
+        {
+          "en": "0.1207 Ω",
+          "hi": "0.1207 Ω"
+        },
+        {
+          "en": "1.2072 Ω",
+          "hi": "1.2072 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q225",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network cobalt, a 10 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ cobalt में 10 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: An infinite 2D square lattice grid is constructed from identical resistors of resistance 4 Ω along every edge. Find the equivalent resistance between two adjacent nodes A and B.",
+        "hi": "ओलंपियाड स्तर: प्रत्येक भुजा पर 4 Ω प्रतिरोध वाले एकसमान प्रतिरोधकों से एक अनंत द्विविमीय वर्गाकार जाली (grid) बनाई गई है। दो आसन्न बिंदुओं A और B के बीच तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 Ω",
+          "hi": "8/3 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A frustum of a solid conducting cone of length L has circular end radii r and 2r. What is the ratio of its axial resistance to the resistance of a uniform cylinder of the same length L, same material, and radius r?",
+        "hi": "ओलंपियाड स्तर: L लंबाई के एक ठोस चालक शंकु छिन्नक के वृत्ताकार सिरों की त्रिज्याएँ r और 2r हैं। इसके अक्षीय प्रतिरोध का समान लंबाई L, समान पदार्थ और त्रिज्या r वाले एकसमान बेलन के प्रतिरोध से अनुपात क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q228",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network xenon, a 20 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ xenon में 20 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "1200 ms",
+          "hi": "1200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q229",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit krypton, two resistors 12 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ krypton में 12 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "36 Ω",
+          "hi": "36 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder xenon consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी xenon में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q231",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer krypton of coil resistance 60 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी krypton, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3209 Ω",
+          "hi": "0.3209 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.1604 Ω",
+          "hi": "0.1604 Ω"
+        },
+        {
+          "en": "0.8021 Ω",
+          "hi": "0.8021 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q232",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor krypton of resistance 7 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक krypton को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "350 Ω",
+          "hi": "350 Ω"
+        },
+        {
+          "en": "87 Ω",
+          "hi": "87 Ω"
+        },
+        {
+          "en": "175 Ω",
+          "hi": "175 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q233",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network krypton, a 30 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ krypton में 30 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "480 ms",
+          "hi": "480 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "2400 ms",
+          "hi": "2400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q234",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell krypton has EMF 32 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल krypton का EMF 32 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "256 W",
+          "hi": "256 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder cobalt consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी cobalt में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q236",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor nickel of resistance 3 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक nickel को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        },
+        {
+          "en": "75 Ω",
+          "hi": "75 Ω"
+        },
+        {
+          "en": "37 Ω",
+          "hi": "37 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q237",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell nickel has EMF 24 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल nickel का EMF 24 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q238",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit nickel, two resistors 12 Ω and 24 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ nickel में 12 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 Ω",
+          "hi": "36 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q239",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer nickel of coil resistance 50 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी nickel, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.4016 Ω",
+          "hi": "0.4016 Ω"
+        },
+        {
+          "en": "0.1004 Ω",
+          "hi": "0.1004 Ω"
+        },
+        {
+          "en": "0.2008 Ω",
+          "hi": "0.2008 Ω"
+        },
+        {
+          "en": "1.0040 Ω",
+          "hi": "1.0040 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q240",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network nickel, a 20 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ nickel में 20 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "1600 ms",
+          "hi": "1600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q241",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder nickel consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी nickel में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q242",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor titanium of resistance 4 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक titanium को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q243",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell titanium has EMF 8 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल titanium का EMF 8 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q244",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit titanium, two resistors 3 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ titanium में 3 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q245",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer titanium of coil resistance 60 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी titanium, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        },
+        {
+          "en": "0.0200 Ω",
+          "hi": "0.0200 Ω"
+        },
+        {
+          "en": "0.2001 Ω",
+          "hi": "0.2001 Ω"
+        },
+        {
+          "en": "0.0400 Ω",
+          "hi": "0.0400 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q246",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network titanium, a 30 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ titanium में 30 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "30 ms",
+          "hi": "30 ms"
+        },
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q247",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder titanium consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी titanium में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q248",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor tungsten of resistance 5 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक tungsten को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "45 Ω",
+          "hi": "45 Ω"
+        },
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        },
+        {
+          "en": "22 Ω",
+          "hi": "22 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q249",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell tungsten has EMF 8 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल tungsten का EMF 8 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q250",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit tungsten, two resistors 6 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ tungsten में 6 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q251",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer tungsten of coil resistance 40 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी tungsten, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3213 Ω",
+          "hi": "0.3213 Ω"
+        },
+        {
+          "en": "0.0803 Ω",
+          "hi": "0.0803 Ω"
+        },
+        {
+          "en": "0.8032 Ω",
+          "hi": "0.8032 Ω"
+        },
+        {
+          "en": "0.1606 Ω",
+          "hi": "0.1606 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q252",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network tungsten, a 40 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ tungsten में 40 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "320 ms",
+          "hi": "320 ms"
+        },
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "1600 ms",
+          "hi": "1600 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder tungsten consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी tungsten में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q254",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor platinum of resistance 6 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक platinum को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "96 Ω",
+          "hi": "96 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "192 Ω",
+          "hi": "192 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q255",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell platinum has EMF 18 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल platinum का EMF 18 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "54 W",
+          "hi": "54 W"
+        },
+        {
+          "en": "108 W",
+          "hi": "108 W"
+        },
+        {
+          "en": "27 W",
+          "hi": "27 W"
+        },
+        {
+          "en": "13 W",
+          "hi": "13 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q256",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit platinum, two resistors 9 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ platinum में 9 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "36/5 Ω",
+          "hi": "36/5 Ω"
+        },
+        {
+          "en": "43/5 Ω",
+          "hi": "43/5 Ω"
+        },
+        {
+          "en": "18/5 Ω",
+          "hi": "18/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q257",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer platinum of coil resistance 50 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी platinum, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3009 Ω",
+          "hi": "0.3009 Ω"
+        },
+        {
+          "en": "0.0752 Ω",
+          "hi": "0.0752 Ω"
+        },
+        {
+          "en": "0.1505 Ω",
+          "hi": "0.1505 Ω"
+        },
+        {
+          "en": "0.7523 Ω",
+          "hi": "0.7523 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q258",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network platinum, a 50 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ platinum में 50 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "300 ms",
+          "hi": "300 ms"
+        },
+        {
+          "en": "600 ms",
+          "hi": "600 ms"
+        },
+        {
+          "en": "150 ms",
+          "hi": "150 ms"
+        },
+        {
+          "en": "3000 ms",
+          "hi": "3000 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder platinum consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी platinum में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q260",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor silver of resistance 7 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक silver को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "175 Ω",
+          "hi": "175 Ω"
+        },
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "350 Ω",
+          "hi": "350 Ω"
+        },
+        {
+          "en": "87 Ω",
+          "hi": "87 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q261",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell silver has EMF 32 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल silver का EMF 32 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "256 W",
+          "hi": "256 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q262",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit silver, two resistors 12 Ω and 6 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ silver में 12 Ω और 6 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q263",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer silver of coil resistance 60 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी silver, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.3209 Ω",
+          "hi": "0.3209 Ω"
+        },
+        {
+          "en": "0.1604 Ω",
+          "hi": "0.1604 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.8021 Ω",
+          "hi": "0.8021 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q264",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network silver, a 10 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ silver में 10 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder silver consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी silver में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q266",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor bronze of resistance 2 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "2 Ω प्रतिरोध वाले चालक bronze को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q267",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell bronze has EMF 4 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल bronze का EMF 4 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "2 W",
+          "hi": "2 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q268",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit bronze, two resistors 3 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ bronze में 3 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "24/5 Ω",
+          "hi": "24/5 Ω"
+        },
+        {
+          "en": "37/5 Ω",
+          "hi": "37/5 Ω"
+        },
+        {
+          "en": "12/5 Ω",
+          "hi": "12/5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q269",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer bronze of coil resistance 40 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी bronze, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1603 Ω",
+          "hi": "0.1603 Ω"
+        },
+        {
+          "en": "0.0802 Ω",
+          "hi": "0.0802 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4008 Ω",
+          "hi": "0.4008 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q270",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network bronze, a 20 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ bronze में 20 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q271",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder bronze consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी bronze में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q272",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor brass of resistance 3 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "3 Ω प्रतिरोध वाले चालक brass को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "27 Ω",
+          "hi": "27 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "54 Ω",
+          "hi": "54 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q273",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell brass has EMF 12 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल brass का EMF 12 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q274",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit brass, two resistors 6 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ brass में 6 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q275",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer brass of coil resistance 50 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी brass, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1002 Ω",
+          "hi": "0.1002 Ω"
+        },
+        {
+          "en": "0.2004 Ω",
+          "hi": "0.2004 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.5010 Ω",
+          "hi": "0.5010 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q276",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network brass, a 30 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ brass में 30 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "60 ms",
+          "hi": "60 ms"
+        },
+        {
+          "en": "1200 ms",
+          "hi": "1200 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder brass consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी brass में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q278",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor invar of resistance 4 Ω is stretched uniformly until its length becomes 4 times the original length. What is its new resistance?",
+        "hi": "4 Ω प्रतिरोध वाले चालक invar को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 4 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64 Ω",
+          "hi": "64 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "128 Ω",
+          "hi": "128 Ω"
+        },
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q279",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell invar has EMF 24 V and internal resistance 3 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल invar का EMF 24 V और आंतरिक प्रतिरोध 3 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "192 W",
+          "hi": "192 W"
+        },
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q280",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit invar, two resistors 9 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ invar में 9 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        },
+        {
+          "en": "72/7 Ω",
+          "hi": "72/7 Ω"
+        },
+        {
+          "en": "71/7 Ω",
+          "hi": "71/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q281",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer invar of coil resistance 60 Ω shows full-scale deflection at 6 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी invar, 6 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1202 Ω",
+          "hi": "0.1202 Ω"
+        },
+        {
+          "en": "0.2405 Ω",
+          "hi": "0.2405 Ω"
+        },
+        {
+          "en": "0.0601 Ω",
+          "hi": "0.0601 Ω"
+        },
+        {
+          "en": "0.6012 Ω",
+          "hi": "0.6012 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q282",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network invar, a 40 kΩ resistor is in series with a 6 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ invar में 40 kΩ का प्रतिरोध 6 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "480 ms",
+          "hi": "480 ms"
+        },
+        {
+          "en": "120 ms",
+          "hi": "120 ms"
+        },
+        {
+          "en": "240 ms",
+          "hi": "240 ms"
+        },
+        {
+          "en": "2400 ms",
+          "hi": "2400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q283",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder invar consists of repeating L-sections, each with a series resistor 3 Ω and a shunt resistor 36 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी invar में प्रत्येक L-खंड में 3 Ω का श्रेणी प्रतिरोध और 36 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q284",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor steel of resistance 5 Ω is stretched uniformly until its length becomes 5 times the original length. What is its new resistance?",
+        "hi": "5 Ω प्रतिरोध वाले चालक steel को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 5 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "125 Ω",
+          "hi": "125 Ω"
+        },
+        {
+          "en": "25 Ω",
+          "hi": "25 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "62 Ω",
+          "hi": "62 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q285",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell steel has EMF 16 V and internal resistance 4 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल steel का EMF 16 V और आंतरिक प्रतिरोध 4 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q286",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit steel, two resistors 12 Ω and 12 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ steel में 12 Ω और 12 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q287",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer steel of coil resistance 40 Ω shows full-scale deflection at 8 mA. What shunt resistance is needed to convert it into an ammeter of range 1 A?",
+        "hi": "40 Ω कुंडली प्रतिरोध वाला धारामापी steel, 8 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 1 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.6452 Ω",
+          "hi": "0.6452 Ω"
+        },
+        {
+          "en": "0.1613 Ω",
+          "hi": "0.1613 Ω"
+        },
+        {
+          "en": "1.6129 Ω",
+          "hi": "1.6129 Ω"
+        },
+        {
+          "en": "0.3226 Ω",
+          "hi": "0.3226 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q288",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network steel, a 50 kΩ resistor is in series with a 8 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ steel में 50 kΩ का प्रतिरोध 8 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "4000 ms",
+          "hi": "4000 ms"
+        },
+        {
+          "en": "400 ms",
+          "hi": "400 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder steel consists of repeating L-sections, each with a series resistor 1 Ω and a shunt resistor 2 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी steel में प्रत्येक L-खंड में 1 Ω का श्रेणी प्रतिरोध और 2 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q290",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor carbon of resistance 6 Ω is stretched uniformly until its length becomes 2 times the original length. What is its new resistance?",
+        "hi": "6 Ω प्रतिरोध वाले चालक carbon को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 2 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q291",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell carbon has EMF 6 V and internal resistance 1 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल carbon का EMF 6 V और आंतरिक प्रतिरोध 1 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "18 W",
+          "hi": "18 W"
+        },
+        {
+          "en": "36 W",
+          "hi": "36 W"
+        },
+        {
+          "en": "9 W",
+          "hi": "9 W"
+        },
+        {
+          "en": "4 W",
+          "hi": "4 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q292",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit carbon, two resistors 3 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ carbon में 3 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/7 Ω",
+          "hi": "18/7 Ω"
+        },
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "36/7 Ω",
+          "hi": "36/7 Ω"
+        },
+        {
+          "en": "53/7 Ω",
+          "hi": "53/7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q293",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer carbon of coil resistance 50 Ω shows full-scale deflection at 2 mA. What shunt resistance is needed to convert it into an ammeter of range 2 A?",
+        "hi": "50 Ω कुंडली प्रतिरोध वाला धारामापी carbon, 2 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 2 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1001 Ω",
+          "hi": "0.1001 Ω"
+        },
+        {
+          "en": "0.0250 Ω",
+          "hi": "0.0250 Ω"
+        },
+        {
+          "en": "0.0501 Ω",
+          "hi": "0.0501 Ω"
+        },
+        {
+          "en": "0.2503 Ω",
+          "hi": "0.2503 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q294",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network carbon, a 10 kΩ resistor is in series with a 2 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ carbon में 10 kΩ का प्रतिरोध 2 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "10 ms",
+          "hi": "10 ms"
+        },
+        {
+          "en": "200 ms",
+          "hi": "200 ms"
+        },
+        {
+          "en": "20 ms",
+          "hi": "20 ms"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Resistor Networks",
+      "subtopic": "Infinite Ladder Network",
+      "question": {
+        "en": "[Pro Max] Infinite resistor ladder carbon consists of repeating L-sections, each with a series resistor 2 Ω and a shunt resistor 12 Ω. Find its equivalent input resistance.",
+        "hi": "[Pro Max] अनंत प्रतिरोध सीढ़ी carbon में प्रत्येक L-खंड में 2 Ω का श्रेणी प्रतिरोध और 12 Ω का समानांतर प्रतिरोध है। इसका तुल्य निवेश प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "17 Ω",
+          "hi": "17 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q296",
+      "difficulty": "Medium",
+      "topic": "Resistance & Resistivity",
+      "subtopic": "Volume-Conserving Wire Stretching",
+      "question": {
+        "en": "Conductor graphite of resistance 7 Ω is stretched uniformly until its length becomes 3 times the original length. What is its new resistance?",
+        "hi": "7 Ω प्रतिरोध वाले चालक graphite को एकसमान रूप से खींचकर इसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है। इसका नया प्रतिरोध क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "126 Ω",
+          "hi": "126 Ω"
+        },
+        {
+          "en": "63 Ω",
+          "hi": "63 Ω"
+        },
+        {
+          "en": "31 Ω",
+          "hi": "31 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q297",
+      "difficulty": "Hard",
+      "topic": "DC Circuits",
+      "subtopic": "Maximum Power Transfer",
+      "question": {
+        "en": "Cell graphite has EMF 16 V and internal resistance 2 Ω. What is the maximum power it can deliver to an external variable resistor?",
+        "hi": "सेल graphite का EMF 16 V और आंतरिक प्रतिरोध 2 Ω है। यह किसी बाह्य परिवर्ती प्रतिरोध को अधिकतम कितनी शक्ति दे सकता है?"
+      },
+      "options": [
+        {
+          "en": "64 W",
+          "hi": "64 W"
+        },
+        {
+          "en": "128 W",
+          "hi": "128 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q298",
+      "difficulty": "Easy",
+      "topic": "Resistor Networks",
+      "subtopic": "Parallel Combination",
+      "question": {
+        "en": "In circuit graphite, two resistors 6 Ω and 18 Ω are connected in parallel across a DC source. Find their equivalent resistance.",
+        "hi": "परिपथ graphite में 6 Ω और 18 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। इनका तुल्य प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "9/2 Ω",
+          "hi": "9/2 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "19/2 Ω",
+          "hi": "19/2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q299",
+      "difficulty": "Hard",
+      "topic": "Electrical Instruments",
+      "subtopic": "Ammeter Shunt Conversion",
+      "question": {
+        "en": "Galvanometer graphite of coil resistance 60 Ω shows full-scale deflection at 4 mA. What shunt resistance is needed to convert it into an ammeter of range 3 A?",
+        "hi": "60 Ω कुंडली प्रतिरोध वाला धारामापी graphite, 4 mA पर पूर्ण पैमाना विक्षेप देता है। इसे 3 A परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "0.1602 Ω",
+          "hi": "0.1602 Ω"
+        },
+        {
+          "en": "0.0401 Ω",
+          "hi": "0.0401 Ω"
+        },
+        {
+          "en": "0.4005 Ω",
+          "hi": "0.4005 Ω"
+        },
+        {
+          "en": "0.0801 Ω",
+          "hi": "0.0801 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-current-electricity_Q300",
+      "difficulty": "Medium",
+      "topic": "RC Circuits",
+      "subtopic": "Time Constant",
+      "question": {
+        "en": "In RC network graphite, a 20 kΩ resistor is in series with a 4 μF capacitor. What is the capacitive time constant τ?",
+        "hi": "RC परिपथ graphite में 20 kΩ का प्रतिरोध 4 μF संधारित्र के श्रेणीक्रम में है। परिपथ का समय नियतांक τ क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 ms",
+          "hi": "80 ms"
+        },
+        {
+          "en": "160 ms",
+          "hi": "160 ms"
+        },
+        {
+          "en": "40 ms",
+          "hi": "40 ms"
+        },
+        {
+          "en": "800 ms",
+          "hi": "800 ms"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-current-electricity_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At constant volume, A' = A/2 and L' = 2L, so R' = 2² R = 4 × 4 = 16 Ω.",
+        "hi": "नियत आयतन पर R' = n²R = 4 × 4 = 16 Ω।"
+      },
+      "steps": {
+        "en": [
+          "Use R ∝ L² at constant volume.",
+          "R' = 2² × 4 = 16 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर R ∝ L² का उपयोग करें।",
+          "R' = 16 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power transfer occurs at R = r = 2 Ω, giving P_max = E²/(4r) = 12²/(4×2) = 18 W.",
+        "hi": "अधिकतम शक्ति स्थानांतरण R = r पर होता है: P_max = E²/(4r) = 18 W।"
+      },
+      "steps": {
+        "en": [
+          "Apply maximum power theorem R = r.",
+          "P_max = 12²/8 = 18 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति प्रमेय R = r लागू करें।",
+          "P_max = 18 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms.",
+        "hi": "समय नियतांक τ = R C = 320 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 320 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v_d = eEτ/m; higher temperature increases lattice collisions, lowering τ and hence v_d.",
+        "hi": "v_d = eEτ/m; ताप बढ़ने से टक्करें बढ़ती हैं जिससे τ और v_d घटते हैं।"
+      },
+      "steps": {
+        "en": [
+          "v_d = eEτ/m; higher temperature increases lattice collisions, lowering τ and hence v_d."
+        ],
+        "hi": [
+          "v_d = eEτ/m; ताप बढ़ने से टक्करें बढ़ती हैं जिससे τ और v_d घटते हैं।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The balance condition P/Q = R/S is symmetric under interchange of source and detector.",
+        "hi": "संतुलन शर्त P/Q = R/S स्रोत और संसूचक के विनिमय के प्रति सममित होती है।"
+      },
+      "steps": {
+        "en": [
+          "The balance condition P/Q = R/S is symmetric under interchange of source and detector."
+        ],
+        "hi": [
+          "संतुलन शर्त P/Q = R/S स्रोत और संसूचक के विनिमय के प्रति सममित होती है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At balance, zero current flows through the cell, so terminal voltage equals true EMF (V = E − Ir = E).",
+        "hi": "संतुलन पर सेल से धारा I = 0 होती है, अतः टर्मिनल वोल्टता वास्तविक EMF के बराबर होती है।"
+      },
+      "steps": {
+        "en": [
+          "At balance, zero current flows through the cell, so terminal voltage equals true EMF (V = E − Ir = E)."
+        ],
+        "hi": [
+          "संतुलन पर सेल से धारा I = 0 होती है, अतः टर्मिनल वोल्टता वास्तविक EMF के बराबर होती है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms.",
+        "hi": "समय नियतांक τ = R C = 180 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 180 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q014": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Alloys like Manganin and Constantan have very small α (~10⁻⁵ K⁻¹) and high resistivity.",
+        "hi": "मैंगनीन और कॉन्स्टैंटन का प्रतिरोध ताप गुणांक अत्यंत कम और प्रतिरोधकता उच्च होती है।"
+      },
+      "steps": {
+        "en": [
+          "Alloys like Manganin and Constantan have very small α (~10⁻⁵ K⁻¹) and high resistivity."
+        ],
+        "hi": [
+          "मैंगनीन और कॉन्स्टैंटन का प्रतिरोध ताप गुणांक अत्यंत कम और प्रतिरोधकता उच्च होती है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms.",
+        "hi": "समय नियतांक τ = R C = 20 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 20 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms.",
+        "hi": "समय नियतांक τ = R C = 180 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 180 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms.",
+        "hi": "समय नियतांक τ = R C = 320 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 320 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms.",
+        "hi": "समय नियतांक τ = R C = 100 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 100 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms.",
+        "hi": "समय नियतांक τ = R C = 40 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 40 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms.",
+        "hi": "समय नियतांक τ = R C = 120 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 120 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms.",
+        "hi": "समय नियतांक τ = R C = 240 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 240 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (2×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (2×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using symmetry and equipotential nodes on the cube, R_eq across body diagonal = 10 Ω.",
+        "hi": "घन की सममिति और समविभव बिंदुओं से मुख्य विकर्ण के परितः R_eq = 10 Ω।"
+      },
+      "steps": {
+        "en": [
+          "Identify equipotential vertices by symmetry.",
+          "Compute R_eq = 10 Ω."
+        ],
+        "hi": [
+          "सममिति से समविभव शीर्ष पहचानें।",
+          "R_eq = 10 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_eq = (E₁/r₁ + E₂/r₂)/(1/r₁ + 1/r₂) = (6×4 + 12×2)/(2+4) = 8 V.",
+        "hi": "E_eq = (E₁r₂ + E₂r₁)/(r₁ + r₂) = 8 V।"
+      },
+      "steps": {
+        "en": [
+          "Apply parallel cell formula E_eq = (E₁r₂ + E₂r₁)/(r₁ + r₂).",
+          "E_eq = 8 V."
+        ],
+        "hi": [
+          "समानांतर सेल सूत्र लागू करें।",
+          "E_eq = 8 V।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using symmetry and equipotential nodes on the cube, R_eq across adjacent edge = 14 Ω.",
+        "hi": "घन की सममिति और समविभव बिंदुओं से सन्निकट भुजा के परितः R_eq = 14 Ω।"
+      },
+      "steps": {
+        "en": [
+          "Identify equipotential vertices by symmetry.",
+          "Compute R_eq = 14 Ω."
+        ],
+        "hi": [
+          "सममिति से समविभव शीर्ष पहचानें।",
+          "R_eq = 14 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms.",
+        "hi": "समय नियतांक τ = R C = 100 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 100 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (4×10⁻⁶ F) = 200 ms.",
+        "hi": "समय नियतांक τ = R C = 200 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (4×10⁻⁶ F) = 200 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 200 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms.",
+        "hi": "समय नियतांक τ = R C = 40 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 40 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (6×10⁻⁶ F) = 60 ms.",
+        "hi": "समय नियतांक τ = R C = 60 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (6×10⁻⁶ F) = 60 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 60 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (8×10⁻⁶ F) = 160 ms.",
+        "hi": "समय नियतांक τ = R C = 160 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (8×10⁻⁶ F) = 160 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 160 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (2×10⁻⁶ F) = 60 ms.",
+        "hi": "समय नियतांक τ = R C = 60 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (2×10⁻⁶ F) = 60 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 60 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (4×10⁻⁶ F) = 160 ms.",
+        "hi": "समय नियतांक τ = R C = 160 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (4×10⁻⁶ F) = 160 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 160 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (6×10⁻⁶ F) = 300 ms.",
+        "hi": "समय नियतांक τ = R C = 300 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (6×10⁻⁶ F) = 300 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 300 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (8×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (8×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (2×10⁻⁶ F) = 40 ms.",
+        "hi": "समय नियतांक τ = R C = 40 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (2×10⁻⁶ F) = 40 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 40 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (4×10⁻⁶ F) = 120 ms.",
+        "hi": "समय नियतांक τ = R C = 120 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (4×10⁻⁶ F) = 120 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 120 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (6×10⁻⁶ F) = 240 ms.",
+        "hi": "समय नियतांक τ = R C = 240 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (6×10⁻⁶ F) = 240 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 240 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In steady state, no current flows through C, so V_C = V·R₂/(R₁ + R₂) = 8 V and Q = C·V_C = 40 μC.",
+        "hi": "स्थायी अवस्था में संधारित्र से धारा शून्य है, अतः V_C = 8 V और Q = 40 μC।"
+      },
+      "steps": {
+        "en": [
+          "Treat capacitor branch as open circuit in steady state.",
+          "Q = 5 × 8 = 40 μC."
+        ],
+        "hi": [
+          "स्थायी अवस्था में संधारित्र शाखा को खुला परिपथ मानें।",
+          "Q = 40 μC।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Thevenin resistance R_th = R₁R₂/(R₁ + R₂) = 2 Ω, so τ = R_th·C = 8 μs.",
+        "hi": "थेवेनिन प्रतिरोध R_th = 2 Ω से τ = R_th·C = 8 μs।"
+      },
+      "steps": {
+        "en": [
+          "Find R_th across capacitor with ideal voltage source shorted.",
+          "τ = R_th·C = 8 μs."
+        ],
+        "hi": [
+          "आदर्श स्रोत को लघु-पथित कर R_th निकालें।",
+          "τ = 8 μs।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (8×10⁻⁶ F) = 400 ms.",
+        "hi": "समय नियतांक τ = R C = 400 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (8×10⁻⁶ F) = 400 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 400 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms.",
+        "hi": "समय नियतांक τ = R C = 20 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 20 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q167": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms.",
+        "hi": "समय नियतांक τ = R C = 180 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (6×10⁻⁶ F) = 180 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 180 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms.",
+        "hi": "समय नियतांक τ = R C = 320 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (8×10⁻⁶ F) = 320 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 320 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms.",
+        "hi": "समय नियतांक τ = R C = 100 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (2×10⁻⁶ F) = 100 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 100 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms.",
+        "hi": "समय नियतांक τ = R C = 40 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (4×10⁻⁶ F) = 40 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 40 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×18)/(9+18) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×18)/(9+18) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q200": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms.",
+        "hi": "समय नियतांक τ = R C = 120 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 120 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×18)/(12+18) = 36/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×18)/(12+18) = 36/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms.",
+        "hi": "समय नियतांक τ = R C = 240 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 240 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×24)/(3+24) = 8/3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×24)/(3+24) = 8/3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (2×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (2×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×24)/(6+24) = 24/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×24)/(6+24) = 24/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (4×10⁻⁶ F) = 200 ms.",
+        "hi": "समय नियतांक τ = R C = 200 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (4×10⁻⁶ F) = 200 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 200 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 2 = 32 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 2 = 32 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 12²/(4×3) = 12 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 12 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×24)/(9+24) = 72/11 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×24)/(9+24) = 72/11 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 40) / (1 − 6×10⁻³) ≈ 0.2414 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2414 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (6×10⁻⁶ F) = 60 ms.",
+        "hi": "समय नियतांक τ = R C = 60 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (6×10⁻⁶ F) = 60 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 60 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By superposition: inject current I at A (splits I/4 into each of 4 edges) and extract I at B (collects I/4 from each of 4 edges). Current in edge AB is I/4 + I/4 = I/2, so V_AB = (I/2)4 ⇒ R_eq = 4/2 = 2 Ω.",
+        "hi": "अध्यारोपण सिद्धांत से भुजा AB में कुल धारा I/4 + I/4 = I/2 है। अतः R_eq = 4/2 = 2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "Superpose source +I at A and sink −I at B.",
+          "Current in AB is I/2, giving R_eq = R/2 = 2 Ω."
+        ],
+        "hi": [
+          "A पर +I स्रोत और B पर −I सिंक का अध्यारोपण करें।",
+          "R_eq = 2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating dR = ρ dx / (π r(x)²) gives R_frustum = ρL/(π r₁ r₂) = ρL/(π 2r²), whereas R_cyl = ρL/(πr²). Ratio = 1/2.",
+        "hi": "समाकलन से R_frustum = ρL/(π r₁ r₂) = ρL/(2πr²), अतः अनुपात = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Integrate dR = ρ dx / (π r(x)²).",
+          "R_frustum / R_cyl = r / (2r) = 1/2."
+        ],
+        "hi": [
+          "dR = ρ dx / (π r(x)²) का समाकलन करें।",
+          "अनुपात = 1/2।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms.",
+        "hi": "समय नियतांक τ = R C = 120 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (6×10⁻⁶ F) = 120 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 120 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms.",
+        "hi": "समय नियतांक τ = R C = 240 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (8×10⁻⁶ F) = 240 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 240 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 3 = 75 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 3 = 75 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 24²/(4×4) = 36 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 36 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×24)/(12+24) = 8 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×24)/(12+24) = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 50) / (2 − 8×10⁻³) ≈ 0.2008 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.2008 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (8×10⁻⁶ F) = 160 ms.",
+        "hi": "समय नियतांक τ = R C = 160 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (8×10⁻⁶ F) = 160 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 160 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 4 = 16 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 4 = 16 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 8²/(4×1) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×6)/(3+6) = 2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×6)/(3+6) = 2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 60) / (3 − 2×10⁻³) ≈ 0.0400 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0400 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (2×10⁻⁶ F) = 60 ms.",
+        "hi": "समय नियतांक τ = R C = 60 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (2×10⁻⁶ F) = 60 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 60 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q247": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 5 = 45 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 5 = 45 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 8²/(4×2) = 8 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 8 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×6)/(6+6) = 3 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×6)/(6+6) = 3 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 40) / (1 − 4×10⁻³) ≈ 0.1606 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1606 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (4×10⁻⁶ F) = 160 ms.",
+        "hi": "समय नियतांक τ = R C = 160 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (4×10⁻⁶ F) = 160 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 160 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 6 = 96 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 6 = 96 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 18²/(4×3) = 27 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 27 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×6)/(9+6) = 18/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×6)/(9+6) = 18/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 50) / (2 − 6×10⁻³) ≈ 0.1505 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1505 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (6×10⁻⁶ F) = 300 ms.",
+        "hi": "समय नियतांक τ = R C = 300 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (6×10⁻⁶ F) = 300 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 300 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 7 = 175 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 7 = 175 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 32²/(4×4) = 64 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 64 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×6)/(12+6) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×6)/(12+6) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 60) / (3 − 8×10⁻³) ≈ 0.1604 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1604 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (8×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (8×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 2 = 8 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 2 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 4²/(4×1) = 4 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 4 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×12)/(3+12) = 12/5 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×12)/(3+12) = 12/5 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 40) / (1 − 2×10⁻³) ≈ 0.0802 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0802 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (2×10⁻⁶ F) = 40 ms.",
+        "hi": "समय नियतांक τ = R C = 40 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (2×10⁻⁶ F) = 40 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 40 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 3 = 27 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 3 = 27 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 12²/(4×2) = 18 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 18 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×12)/(6+12) = 4 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×12)/(6+12) = 4 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 50) / (2 − 4×10⁻³) ≈ 0.1002 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1002 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (30×10³ Ω) × (4×10⁻⁶ F) = 120 ms.",
+        "hi": "समय नियतांक τ = R C = 120 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (30×10³ Ω) × (4×10⁻⁶ F) = 120 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 120 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω.",
+        "hi": "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 4 reduces area by 4, so R_new = 4² × 4 = 64 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 4 गुनी करने पर क्षेत्रफल 1/4 गुना होता है, अतः R_new = 4² × 4 = 64 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 3 Ω: P_max = E²/(4r) = 24²/(4×3) = 48 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 48 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (9×12)/(9+12) = 36/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (9×12)/(9+12) = 36/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (6×10⁻³ × 60) / (3 − 6×10⁻³) ≈ 0.1202 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.1202 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q282": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (40×10³ Ω) × (6×10⁻⁶ F) = 240 ms.",
+        "hi": "समय नियतांक τ = R C = 240 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (40×10³ Ω) × (6×10⁻⁶ F) = 240 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 240 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω.",
+        "hi": "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 3 + (36 R)/(36 + R) ⇒ R² − 3R − 108 = 0 ⇒ R = 12 Ω."
+        ],
+        "hi": [
+          "R = 3 + (36 R)/(36 + R) हल करने पर R = 12 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω.",
+        "hi": "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 5 reduces area by 5, so R_new = 5² × 5 = 125 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 5 गुनी करने पर क्षेत्रफल 1/5 गुना होता है, अतः R_new = 5² × 5 = 125 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 4 Ω: P_max = E²/(4r) = 16²/(4×4) = 16 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 16 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (12×12)/(12+12) = 6 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (12×12)/(12+12) = 6 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (8×10⁻³ × 40) / (1 − 8×10⁻³) ≈ 0.3226 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.3226 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (50×10³ Ω) × (8×10⁻⁶ F) = 400 ms.",
+        "hi": "समय नियतांक τ = R C = 400 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (50×10³ Ω) × (8×10⁻⁶ F) = 400 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 400 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω.",
+        "hi": "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 1 + (2 R)/(2 + R) ⇒ R² − 1R − 2 = 0 ⇒ R = 2 Ω."
+        ],
+        "hi": [
+          "R = 1 + (2 R)/(2 + R) हल करने पर R = 2 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω.",
+        "hi": "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 2 reduces area by 2, so R_new = 2² × 6 = 24 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 2 गुनी करने पर क्षेत्रफल 1/2 गुना होता है, अतः R_new = 2² × 6 = 24 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 1 Ω: P_max = E²/(4r) = 6²/(4×1) = 9 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 9 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (3×18)/(3+18) = 18/7 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (3×18)/(3+18) = 18/7 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (2×10⁻³ × 50) / (2 − 2×10⁻³) ≈ 0.0501 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0501 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms.",
+        "hi": "समय नियतांक τ = R C = 20 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (10×10³ Ω) × (2×10⁻⁶ F) = 20 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 20 ms।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q295": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω.",
+        "hi": "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Let R_eq = R. Then R = 2 + (12 R)/(12 + R) ⇒ R² − 2R − 24 = 0 ⇒ R = 6 Ω."
+        ],
+        "hi": [
+          "R = 2 + (12 R)/(12 + R) हल करने पर R = 6 Ω प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω.",
+        "hi": "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+      },
+      "steps": {
+        "en": [
+          "With constant volume AL = const, stretching length by 3 reduces area by 3, so R_new = 3² × 7 = 63 Ω."
+        ],
+        "hi": [
+          "नियत आयतन पर लंबाई 3 गुनी करने पर क्षेत्रफल 1/3 गुना होता है, अतः R_new = 3² × 7 = 63 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W.",
+        "hi": "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+      },
+      "steps": {
+        "en": [
+          "Maximum power occurs at R = r = 2 Ω: P_max = E²/(4r) = 16²/(4×2) = 32 W."
+        ],
+        "hi": [
+          "अधिकतम शक्ति R = r पर मिलती है: P_max = E²/(4r) = 32 W।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω.",
+        "hi": "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+      },
+      "steps": {
+        "en": [
+          "For parallel resistors, R_eq = (6×18)/(6+18) = 9/2 Ω."
+        ],
+        "hi": [
+          "समानांतर संयोजन में R_eq = (6×18)/(6+18) = 9/2 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω.",
+        "hi": "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g R_g / (I − I_g) = (4×10⁻³ × 60) / (3 − 4×10⁻³) ≈ 0.0801 Ω."
+        ],
+        "hi": [
+          "शंट S = I_g R_g / (I − I_g) ≈ 0.0801 Ω।"
+        ]
+      }
+    },
+    "physics-current-electricity_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms.",
+        "hi": "समय नियतांक τ = R C = 80 ms।"
+      },
+      "steps": {
+        "en": [
+          "The RC time constant is τ = R C = (20×10³ Ω) × (4×10⁻⁶ F) = 80 ms."
+        ],
+        "hi": [
+          "समय नियतांक τ = R C = 80 ms।"
+        ]
+      }
+    }
+  }
+};
+})(window);

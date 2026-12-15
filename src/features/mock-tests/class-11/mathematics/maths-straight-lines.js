@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-straight-lines"]={"questions": [{"id": "maths-straight-lines_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + -12i)| ≤ 2, maximum value of |z − (-3 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -12i)| ≤ 2 हो, तो |z − (-3 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "12.32", "hi": "12.32"}, {"en": "14.32", "hi": "14.32"}, {"en": "16.32", "hi": "16.32"}, {"en": "19.32", "hi": "19.32"}]}, {"id": "maths-straight-lines_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^748 is divided by prime 13:", "hi": "[ओलंपियाड] 7^748 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-straight-lines_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "12167", "hi": "12167"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}]}, {"id": "maths-straight-lines_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}]}, {"id": "maths-straight-lines_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4368", "hi": "4368"}, {"en": "4384", "hi": "4384"}, {"en": "4363", "hi": "4363"}, {"en": "524160", "hi": "524160"}]}, {"id": "maths-straight-lines_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + 0i)| ≤ 6, maximum value of |z − (11 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 0i)| ≤ 6 हो, तो |z − (11 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "7.6", "hi": "7.6"}, {"en": "19.6", "hi": "19.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "22.6", "hi": "22.6"}]}, {"id": "maths-straight-lines_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^343 is divided by prime 11:", "hi": "[ओलंपियाड] 3^343 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-straight-lines_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-straight-lines_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}]}, {"id": "maths-straight-lines_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1001", "hi": "1001"}, {"en": "997", "hi": "997"}, {"en": "24024", "hi": "24024"}, {"en": "1015", "hi": "1015"}]}, {"id": "maths-straight-lines_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + -3i)| ≤ 4, maximum value of |z − (-4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -3i)| ≤ 4 हो, तो |z − (-4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "20.04", "hi": "20.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "9.04", "hi": "9.04"}, {"en": "13.04", "hi": "13.04"}]}, {"id": "maths-straight-lines_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^358 is divided by prime 11:", "hi": "[ओलंपियाड] 7^358 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "665.5", "hi": "665.5"}, {"en": "1331", "hi": "1331"}, {"en": "221.83", "hi": "221.83"}, {"en": "5.5", "hi": "5.5"}]}, {"id": "maths-straight-lines_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}]}, {"id": "maths-straight-lines_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1820", "hi": "1820"}, {"en": "1816", "hi": "1816"}, {"en": "1836", "hi": "1836"}, {"en": "43680", "hi": "43680"}]}, {"id": "maths-straight-lines_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -6i)| ≤ 6, maximum value of |z − (-7 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -6i)| ≤ 6 हो, तो |z − (-7 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "18.17", "hi": "18.17"}, {"en": "6.17", "hi": "6.17"}, {"en": "12.17", "hi": "12.17"}, {"en": "21.17", "hi": "21.17"}]}, {"id": "maths-straight-lines_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 14^598 is divided by prime 17:", "hi": "[ओलंपियाड] 14^598 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q021", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}]}, {"id": "maths-straight-lines_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3024", "hi": "3024"}, {"en": "126", "hi": "126"}, {"en": "135", "hi": "135"}, {"en": "122", "hi": "122"}]}, {"id": "maths-straight-lines_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + -9i)| ≤ 5, maximum value of |z − (8 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -9i)| ≤ 5 हो, तो |z − (8 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "8.54", "hi": "8.54"}, {"en": "16.54", "hi": "16.54"}, {"en": "3.54", "hi": "3.54"}, {"en": "13.54", "hi": "13.54"}]}, {"id": "maths-straight-lines_Q025", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^239 is divided by prime 5:", "hi": "[ओलंपियाड] 2^239 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "1774.67", "hi": "1774.67"}, {"en": "11.0", "hi": "11.0"}, {"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}]}, {"id": "maths-straight-lines_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}]}, {"id": "maths-straight-lines_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1380", "hi": "1380"}, {"en": "1365", "hi": "1365"}, {"en": "32760", "hi": "32760"}, {"en": "1361", "hi": "1361"}]}, {"id": "maths-straight-lines_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-8 + -5i)| ≤ 1, maximum value of |z − (2 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -5i)| ≤ 1 हो, तो |z − (2 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "15.66", "hi": "15.66"}, {"en": "12.66", "hi": "12.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "10.66", "hi": "10.66"}]}, {"id": "maths-straight-lines_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^699 is divided by prime 11:", "hi": "[ओलंपियाड] 4^699 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "166.67", "hi": "166.67"}, {"en": "500.0", "hi": "500.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "1000", "hi": "1000"}]}, {"id": "maths-straight-lines_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-straight-lines_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "103", "hi": "103"}, {"en": "120", "hi": "120"}, {"en": "105", "hi": "105"}]}, {"id": "maths-straight-lines_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + -11i)| ≤ 1, maximum value of |z − (11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -11i)| ≤ 1 हो, तो |z − (11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "29.0", "hi": "29.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "26.0", "hi": "26.0"}]}, {"id": "maths-straight-lines_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^166 is divided by prime 7:", "hi": "[ओलंपियाड] 6^166 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "818.83", "hi": "818.83"}, {"en": "8.5", "hi": "8.5"}, {"en": "4913", "hi": "4913"}, {"en": "2456.5", "hi": "2456.5"}]}, {"id": "maths-straight-lines_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}]}, {"id": "maths-straight-lines_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4896", "hi": "4896"}, {"en": "813", "hi": "813"}, {"en": "816", "hi": "816"}, {"en": "834", "hi": "834"}]}, {"id": "maths-straight-lines_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (7 + 5i)| ≤ 6, maximum value of |z − (-2 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 5i)| ≤ 6 हो, तो |z − (-2 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "15.0", "hi": "15.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-straight-lines_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^98 is divided by prime 17:", "hi": "[ओलंपियाड] 7^98 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}]}, {"id": "maths-straight-lines_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15120", "hi": "15120"}, {"en": "121", "hi": "121"}, {"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}]}, {"id": "maths-straight-lines_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + -8i)| ≤ 1, maximum value of |z − (8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -8i)| ≤ 1 हो, तो |z − (8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "20.25", "hi": "20.25"}, {"en": "19.25", "hi": "19.25"}, {"en": "21.25", "hi": "21.25"}, {"en": "24.25", "hi": "24.25"}]}, {"id": "maths-straight-lines_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^63 is divided by prime 5:", "hi": "[ओलंपियाड] 2^63 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "512", "hi": "512"}, {"en": "256.0", "hi": "256.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "85.33", "hi": "85.33"}]}, {"id": "maths-straight-lines_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30", "hi": "30"}, {"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-straight-lines_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -9i)| ≤ 3, maximum value of |z − (-9 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -9i)| ≤ 3 हो, तो |z − (-9 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.4", "hi": "9.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "3.4", "hi": "3.4"}, {"en": "12.4", "hi": "12.4"}]}, {"id": "maths-straight-lines_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^1242 is divided by prime 17:", "hi": "[ओलंपियाड] 6^1242 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-straight-lines_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}]}, {"id": "maths-straight-lines_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19", "hi": "19"}, {"en": "42", "hi": "42"}, {"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}]}, {"id": "maths-straight-lines_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + -6i)| ≤ 2, maximum value of |z − (6 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -6i)| ≤ 2 हो, तो |z − (6 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "20.3", "hi": "20.3"}, {"en": "13.3", "hi": "13.3"}, {"en": "17.3", "hi": "17.3"}, {"en": "15.3", "hi": "15.3"}]}, {"id": "maths-straight-lines_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^1376 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1376 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}]}, {"id": "maths-straight-lines_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "217", "hi": "217"}, {"en": "232", "hi": "232"}, {"en": "220", "hi": "220"}, {"en": "1320", "hi": "1320"}]}, {"id": "maths-straight-lines_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 4i)| ≤ 4, maximum value of |z − (3 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 4i)| ≤ 4 हो, तो |z − (3 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "4.6", "hi": "4.6"}, {"en": "12.6", "hi": "12.6"}, {"en": "15.6", "hi": "15.6"}, {"en": "8.6", "hi": "8.6"}]}, {"id": "maths-straight-lines_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^746 is divided by prime 11:", "hi": "[ओलंपियाड] 3^746 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "27", "hi": "27"}, {"en": "4.5", "hi": "4.5"}, {"en": "13.5", "hi": "13.5"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-straight-lines_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}]}, {"id": "maths-straight-lines_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "26", "hi": "26"}]}, {"id": "maths-straight-lines_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -8i)| ≤ 1, maximum value of |z − (-10 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -8i)| ≤ 1 हो, तो |z − (-10 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.08", "hi": "16.08"}, {"en": "11.08", "hi": "11.08"}, {"en": "13.08", "hi": "13.08"}, {"en": "12.08", "hi": "12.08"}]}, {"id": "maths-straight-lines_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^691 is divided by prime 13:", "hi": "[ओलंपियाड] 4^691 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}]}, {"id": "maths-straight-lines_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q071", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "360", "hi": "360"}, {"en": "21", "hi": "21"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 11i)| ≤ 2, maximum value of |z − (-8 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 11i)| ≤ 2 हो, तो |z − (-8 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "7.81", "hi": "7.81"}, {"en": "9.81", "hi": "9.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "5.81", "hi": "5.81"}]}, {"id": "maths-straight-lines_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^941 is divided by prime 17:", "hi": "[ओलंपियाड] 10^941 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-straight-lines_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2998", "hi": "2998"}, {"en": "360360", "hi": "360360"}, {"en": "3003", "hi": "3003"}, {"en": "3018", "hi": "3018"}]}, {"id": "maths-straight-lines_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 9i)| ≤ 6, maximum value of |z − (12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 9i)| ≤ 6 हो, तो |z − (12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "31.67", "hi": "31.67"}, {"en": "28.67", "hi": "28.67"}, {"en": "16.67", "hi": "16.67"}, {"en": "22.67", "hi": "22.67"}]}, {"id": "maths-straight-lines_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^516 is divided by prime 11:", "hi": "[ओलंपियाड] 2^516 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}]}, {"id": "maths-straight-lines_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -9i)| ≤ 3, maximum value of |z − (-9 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -9i)| ≤ 3 हो, तो |z − (-9 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "19.15", "hi": "19.15"}, {"en": "10.15", "hi": "10.15"}, {"en": "16.15", "hi": "16.15"}, {"en": "13.15", "hi": "13.15"}]}, {"id": "maths-straight-lines_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^1129 is divided by prime 17:", "hi": "[ओलंपियाड] 7^1129 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}]}, {"id": "maths-straight-lines_Q083", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6428", "hi": "6428"}, {"en": "32432400", "hi": "32432400"}, {"en": "6450", "hi": "6450"}, {"en": "6435", "hi": "6435"}]}, {"id": "maths-straight-lines_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -2i)| ≤ 4, maximum value of |z − (-9 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -2i)| ≤ 4 हो, तो |z − (-9 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "6.24", "hi": "6.24"}, {"en": "1.76", "hi": "1.76"}, {"en": "2.24", "hi": "2.24"}, {"en": "9.24", "hi": "9.24"}]}, {"id": "maths-straight-lines_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^259 is divided by prime 17:", "hi": "[ओलंपियाड] 6^259 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-straight-lines_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "1728", "hi": "1728"}, {"en": "288.0", "hi": "288.0"}]}, {"id": "maths-straight-lines_Q088", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "299", "hi": "299"}, {"en": "283", "hi": "283"}, {"en": "1716", "hi": "1716"}, {"en": "286", "hi": "286"}]}, {"id": "maths-straight-lines_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -2i)| ≤ 4, maximum value of |z − (-5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -2i)| ≤ 4 हो, तो |z − (-5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "13.08", "hi": "13.08"}, {"en": "10.08", "hi": "10.08"}, {"en": "2.08", "hi": "2.08"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "maths-straight-lines_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^1456 is divided by prime 19:", "hi": "[ओलंपियाड] 15^1456 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-straight-lines_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "15625", "hi": "15625"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-straight-lines_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-straight-lines_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 5i)| ≤ 5, maximum value of |z − (4 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 5i)| ≤ 5 हो, तो |z − (4 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "23.03", "hi": "23.03"}, {"en": "10.03", "hi": "10.03"}, {"en": "20.03", "hi": "20.03"}, {"en": "15.03", "hi": "15.03"}]}, {"id": "maths-straight-lines_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^134 is divided by prime 5:", "hi": "[ओलंपियाड] 2^134 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}]}, {"id": "maths-straight-lines_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "91", "hi": "91"}, {"en": "156", "hi": "156"}, {"en": "76", "hi": "76"}, {"en": "78", "hi": "78"}]}, {"id": "maths-straight-lines_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 4i)| ≤ 1, maximum value of |z − (-7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 4i)| ≤ 1 हो, तो |z − (-7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "17.15", "hi": "17.15"}, {"en": "13.15", "hi": "13.15"}, {"en": "14.15", "hi": "14.15"}, {"en": "12.15", "hi": "12.15"}]}, {"id": "maths-straight-lines_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^1052 is divided by prime 19:", "hi": "[ओलंपियाड] 4^1052 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}]}, {"id": "maths-straight-lines_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2730", "hi": "2730"}, {"en": "455", "hi": "455"}, {"en": "470", "hi": "470"}, {"en": "452", "hi": "452"}]}, {"id": "maths-straight-lines_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 7i)| ≤ 5, maximum value of |z − (3 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 7i)| ≤ 5 हो, तो |z − (3 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "14.65", "hi": "14.65"}, {"en": "24.65", "hi": "24.65"}, {"en": "27.65", "hi": "27.65"}, {"en": "19.65", "hi": "19.65"}]}, {"id": "maths-straight-lines_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^806 is divided by prime 11:", "hi": "[ओलंपियाड] 3^806 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 0i)| ≤ 1, maximum value of |z − (2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 0i)| ≤ 1 हो, तो |z − (2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "13.37", "hi": "13.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "11.37", "hi": "11.37"}, {"en": "16.37", "hi": "16.37"}]}, {"id": "maths-straight-lines_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^429 is divided by prime 19:", "hi": "[ओलंपियाड] 4^429 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -10i)| ≤ 5, maximum value of |z − (-3 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -10i)| ≤ 5 हो, तो |z − (-3 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "5.39", "hi": "5.39"}, {"en": "0.39", "hi": "0.39"}, {"en": "10.39", "hi": "10.39"}, {"en": "13.39", "hi": "13.39"}]}, {"id": "maths-straight-lines_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^1111 is divided by prime 19:", "hi": "[ओलंपियाड] 11^1111 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}]}, {"id": "maths-straight-lines_Q113", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 8i)| ≤ 4, maximum value of |z − (4 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 8i)| ≤ 4 हो, तो |z − (4 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "10.77", "hi": "10.77"}, {"en": "17.77", "hi": "17.77"}, {"en": "14.77", "hi": "14.77"}, {"en": "6.77", "hi": "6.77"}]}, {"id": "maths-straight-lines_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^1209 is divided by prime 17:", "hi": "[ओलंपियाड] 13^1209 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "16", "hi": "16"}]}, {"id": "maths-straight-lines_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4999", "hi": "4999"}, {"en": "5020", "hi": "5020"}, {"en": "3603600", "hi": "3603600"}, {"en": "5005", "hi": "5005"}]}, {"id": "maths-straight-lines_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 2i)| ≤ 5, maximum value of |z − (1 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 2i)| ≤ 5 हो, तो |z − (1 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "16.05", "hi": "16.05"}, {"en": "6.05", "hi": "6.05"}, {"en": "11.05", "hi": "11.05"}, {"en": "19.05", "hi": "19.05"}]}, {"id": "maths-straight-lines_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^368 is divided by prime 11:", "hi": "[ओलंपियाड] 2^368 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q120", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "220", "hi": "220"}, {"en": "5040", "hi": "5040"}, {"en": "206", "hi": "206"}]}, {"id": "maths-straight-lines_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 1, maximum value of |z − (-9 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 1 हो, तो |z − (-9 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-straight-lines_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^285 is divided by prime 5:", "hi": "[ओलंपियाड] 3^285 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3360", "hi": "3360"}, {"en": "557", "hi": "557"}, {"en": "576", "hi": "576"}, {"en": "560", "hi": "560"}]}, {"id": "maths-straight-lines_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 8i)| ≤ 1, maximum value of |z − (-8 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 8i)| ≤ 1 हो, तो |z − (-8 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "28.08", "hi": "28.08"}, {"en": "23.08", "hi": "23.08"}, {"en": "25.08", "hi": "25.08"}, {"en": "24.08", "hi": "24.08"}]}, {"id": "maths-straight-lines_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^395 is divided by prime 7:", "hi": "[ओलंपियाड] 4^395 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "64", "hi": "64"}, {"en": "10.67", "hi": "10.67"}, {"en": "32.0", "hi": "32.0"}]}, {"id": "maths-straight-lines_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "35", "hi": "35"}, {"en": "32", "hi": "32"}, {"en": "42", "hi": "42"}]}, {"id": "maths-straight-lines_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 11i)| ≤ 5, maximum value of |z − (8 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 11i)| ≤ 5 हो, तो |z − (8 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "11.18", "hi": "11.18"}, {"en": "16.18", "hi": "16.18"}, {"en": "6.18", "hi": "6.18"}, {"en": "19.18", "hi": "19.18"}]}, {"id": "maths-straight-lines_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^244 is divided by prime 7:", "hi": "[ओलंपियाड] 3^244 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -2i)| ≤ 1, maximum value of |z − (9 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -2i)| ≤ 1 हो, तो |z − (9 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "10.44", "hi": "10.44"}, {"en": "11.44", "hi": "11.44"}, {"en": "9.44", "hi": "9.44"}, {"en": "14.44", "hi": "14.44"}]}, {"id": "maths-straight-lines_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^76 is divided by prime 7:", "hi": "[ओलंपियाड] 5^76 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "682.67", "hi": "682.67"}, {"en": "4096", "hi": "4096"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-straight-lines_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "715", "hi": "715"}, {"en": "17160", "hi": "17160"}, {"en": "711", "hi": "711"}, {"en": "728", "hi": "728"}]}, {"id": "maths-straight-lines_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 5i)| ≤ 6, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 5i)| ≤ 6 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "22.04", "hi": "22.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "7.04", "hi": "7.04"}, {"en": "19.04", "hi": "19.04"}]}, {"id": "maths-straight-lines_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^467 is divided by prime 7:", "hi": "[ओलंपियाड] 5^467 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 4i)| ≤ 4, maximum value of |z − (-7 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 4i)| ≤ 4 हो, तो |z − (-7 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "11.28", "hi": "11.28"}, {"en": "14.28", "hi": "14.28"}, {"en": "7.28", "hi": "7.28"}, {"en": "3.28", "hi": "3.28"}]}, {"id": "maths-straight-lines_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^41 is divided by prime 7:", "hi": "[ओलंपियाड] 5^41 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}, {"en": "9261", "hi": "9261"}]}, {"id": "maths-straight-lines_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "72", "hi": "72"}, {"en": "45", "hi": "45"}, {"en": "34", "hi": "34"}, {"en": "36", "hi": "36"}]}, {"id": "maths-straight-lines_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -7i)| ≤ 3, maximum value of |z − (-9 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -7i)| ≤ 3 हो, तो |z − (-9 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "25.02", "hi": "25.02"}, {"en": "22.02", "hi": "22.02"}, {"en": "19.02", "hi": "19.02"}, {"en": "28.02", "hi": "28.02"}]}, {"id": "maths-straight-lines_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^307 is divided by prime 5:", "hi": "[ओलंपियाड] 2^307 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}]}, {"id": "maths-straight-lines_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1300", "hi": "1300"}, {"en": "1282", "hi": "1282"}, {"en": "154440", "hi": "154440"}, {"en": "1287", "hi": "1287"}]}, {"id": "maths-straight-lines_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -6i)| ≤ 3, maximum value of |z − (8 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -6i)| ≤ 3 हो, तो |z − (8 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "21.36", "hi": "21.36"}, {"en": "24.36", "hi": "24.36"}, {"en": "15.36", "hi": "15.36"}, {"en": "18.36", "hi": "18.36"}]}, {"id": "maths-straight-lines_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^178 is divided by prime 11:", "hi": "[ओलंपियाड] 3^178 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "125", "hi": "125"}, {"en": "2.5", "hi": "2.5"}, {"en": "62.5", "hi": "62.5"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "maths-straight-lines_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "136", "hi": "136"}, {"en": "134", "hi": "134"}, {"en": "272", "hi": "272"}]}, {"id": "maths-straight-lines_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 5i)| ≤ 6, maximum value of |z − (10 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 5i)| ≤ 6 हो, तो |z − (10 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "15.03", "hi": "15.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "24.03", "hi": "24.03"}, {"en": "9.03", "hi": "9.03"}]}, {"id": "maths-straight-lines_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^248 is divided by prime 13:", "hi": "[ओलंपियाड] 10^248 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}]}, {"id": "maths-straight-lines_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}]}, {"id": "maths-straight-lines_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31", "hi": "31"}, {"en": "840", "hi": "840"}, {"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}]}, {"id": "maths-straight-lines_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 3, maximum value of |z − (-5 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 3 हो, तो |z − (-5 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "13.0", "hi": "13.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-straight-lines_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^166 is divided by prime 5:", "hi": "[ओलंपियाड] 3^166 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}, {"en": "171.5", "hi": "171.5"}, {"en": "57.17", "hi": "57.17"}]}, {"id": "maths-straight-lines_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}]}, {"id": "maths-straight-lines_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 11i)| ≤ 3, maximum value of |z − (-7 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 11i)| ≤ 3 हो, तो |z − (-7 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-straight-lines_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1188 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1188 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "2197", "hi": "2197"}, {"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-straight-lines_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 3i)| ≤ 6, maximum value of |z − (-4 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 3i)| ≤ 6 हो, तो |z − (-4 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "15.71", "hi": "15.71"}, {"en": "6.71", "hi": "6.71"}, {"en": "12.71", "hi": "12.71"}, {"en": "0.71", "hi": "0.71"}]}, {"id": "maths-straight-lines_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^207 is divided by prime 7:", "hi": "[ओलंपियाड] 3^207 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "457.33", "hi": "457.33"}, {"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-straight-lines_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 7i)| ≤ 2, maximum value of |z − (2 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 7i)| ≤ 2 हो, तो |z − (2 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "5.07", "hi": "5.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "12.07", "hi": "12.07"}, {"en": "9.07", "hi": "9.07"}]}, {"id": "maths-straight-lines_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^323 is divided by prime 11:", "hi": "[ओलंपियाड] 10^323 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-straight-lines_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1", "hi": "1"}, {"en": "5040", "hi": "5040"}, {"en": "7", "hi": "7"}, {"en": "14", "hi": "14"}]}, {"id": "maths-straight-lines_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 11i)| ≤ 5, maximum value of |z − (-10 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 11i)| ≤ 5 हो, तो |z − (-10 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "32.84", "hi": "32.84"}, {"en": "29.84", "hi": "29.84"}, {"en": "24.84", "hi": "24.84"}, {"en": "19.84", "hi": "19.84"}]}, {"id": "maths-straight-lines_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^1153 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1153 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "1333.33", "hi": "1333.33"}, {"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "8000", "hi": "8000"}]}, {"id": "maths-straight-lines_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-straight-lines_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -8i)| ≤ 1, maximum value of |z − (-12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -8i)| ≤ 1 हो, तो |z − (-12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "25.08", "hi": "25.08"}, {"en": "28.08", "hi": "28.08"}, {"en": "24.08", "hi": "24.08"}, {"en": "23.08", "hi": "23.08"}]}, {"id": "maths-straight-lines_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^527 is divided by prime 17:", "hi": "[ओलंपियाड] 14^527 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-straight-lines_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -11i)| ≤ 2, maximum value of |z − (-8 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -11i)| ≤ 2 हो, तो |z − (-8 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "0.0", "hi": "0.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-straight-lines_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^215 is divided by prime 5:", "hi": "[ओलंपियाड] 4^215 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}]}, {"id": "maths-straight-lines_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 0i)| ≤ 3, maximum value of |z − (1 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 0i)| ≤ 3 हो, तो |z − (1 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "10.63", "hi": "10.63"}, {"en": "7.63", "hi": "7.63"}, {"en": "16.63", "hi": "16.63"}, {"en": "13.63", "hi": "13.63"}]}, {"id": "maths-straight-lines_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^307 is divided by prime 5:", "hi": "[ओलंपियाड] 3^307 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}]}, {"id": "maths-straight-lines_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11456", "hi": "11456"}, {"en": "11433", "hi": "11433"}, {"en": "11440", "hi": "11440"}, {"en": "57657600", "hi": "57657600"}]}, {"id": "maths-straight-lines_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -12i)| ≤ 4, maximum value of |z − (-10 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -12i)| ≤ 4 हो, तो |z − (-10 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "22.65", "hi": "22.65"}, {"en": "15.65", "hi": "15.65"}, {"en": "11.65", "hi": "11.65"}, {"en": "19.65", "hi": "19.65"}]}, {"id": "maths-straight-lines_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^599 is divided by prime 11:", "hi": "[ओलंपियाड] 6^599 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "8", "hi": "8"}]}, {"id": "maths-straight-lines_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}]}, {"id": "maths-straight-lines_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 5i)| ≤ 3, maximum value of |z − (-7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 5i)| ≤ 3 हो, तो |z − (-7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "15.37", "hi": "15.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "18.37", "hi": "18.37"}, {"en": "9.37", "hi": "9.37"}]}, {"id": "maths-straight-lines_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^804 is divided by prime 19:", "hi": "[ओलंपियाड] 2^804 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}]}, {"id": "maths-straight-lines_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11880", "hi": "11880"}, {"en": "507", "hi": "507"}, {"en": "491", "hi": "491"}, {"en": "495", "hi": "495"}]}, {"id": "maths-straight-lines_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 8i)| ≤ 3, maximum value of |z − (10 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 8i)| ≤ 3 हो, तो |z − (10 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "6.16", "hi": "6.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "9.16", "hi": "9.16"}, {"en": "0.16", "hi": "0.16"}]}, {"id": "maths-straight-lines_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^260 is divided by prime 13:", "hi": "[ओलंपियाड] 5^260 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}]}, {"id": "maths-straight-lines_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "792", "hi": "792"}, {"en": "785", "hi": "785"}, {"en": "3991680", "hi": "3991680"}, {"en": "804", "hi": "804"}]}, {"id": "maths-straight-lines_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -11i)| ≤ 3, maximum value of |z − (-2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -11i)| ≤ 3 हो, तो |z − (-2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "5.06", "hi": "5.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "11.06", "hi": "11.06"}, {"en": "14.06", "hi": "14.06"}]}, {"id": "maths-straight-lines_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^1209 is divided by prime 17:", "hi": "[ओलंपियाड] 7^1209 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "13", "hi": "13"}]}, {"id": "maths-straight-lines_Q208", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "176", "hi": "176"}, {"en": "162", "hi": "162"}, {"en": "165", "hi": "165"}, {"en": "990", "hi": "990"}]}, {"id": "maths-straight-lines_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -11i)| ≤ 1, maximum value of |z − (-12 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -11i)| ≤ 1 हो, तो |z − (-12 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "31.59", "hi": "31.59"}, {"en": "28.59", "hi": "28.59"}, {"en": "27.59", "hi": "27.59"}, {"en": "26.59", "hi": "26.59"}]}, {"id": "maths-straight-lines_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^804 is divided by prime 17:", "hi": "[ओलंपियाड] 7^804 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}]}, {"id": "maths-straight-lines_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 10i)| ≤ 1, maximum value of |z − (-9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 10i)| ≤ 1 हो, तो |z − (-9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "25.19", "hi": "25.19"}, {"en": "22.19", "hi": "22.19"}, {"en": "21.19", "hi": "21.19"}, {"en": "20.19", "hi": "20.19"}]}, {"id": "maths-straight-lines_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^433 is divided by prime 13:", "hi": "[ओलंपियाड] 8^433 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-straight-lines_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}]}, {"id": "maths-straight-lines_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "55", "hi": "55"}, {"en": "66", "hi": "66"}, {"en": "110", "hi": "110"}]}, {"id": "maths-straight-lines_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -10i)| ≤ 4, maximum value of |z − (5 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -10i)| ≤ 4 हो, तो |z − (5 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "29.36", "hi": "29.36"}, {"en": "26.36", "hi": "26.36"}, {"en": "18.36", "hi": "18.36"}, {"en": "22.36", "hi": "22.36"}]}, {"id": "maths-straight-lines_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^151 is divided by prime 5:", "hi": "[ओलंपियाड] 2^151 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "504", "hi": "504"}, {"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}, {"en": "81", "hi": "81"}]}, {"id": "maths-straight-lines_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + 11i)| ≤ 6, maximum value of |z − (-4 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 11i)| ≤ 6 हो, तो |z − (-4 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "14.06", "hi": "14.06"}, {"en": "2.06", "hi": "2.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "8.06", "hi": "8.06"}]}, {"id": "maths-straight-lines_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 17^160 is divided by prime 19:", "hi": "[ओलंपियाड] 17^160 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 11i)| ≤ 4, maximum value of |z − (-2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 11i)| ≤ 4 हो, तो |z − (-2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "16.22", "hi": "16.22"}, {"en": "13.22", "hi": "13.22"}, {"en": "5.22", "hi": "5.22"}, {"en": "9.22", "hi": "9.22"}]}, {"id": "maths-straight-lines_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^733 is divided by prime 13:", "hi": "[ओलंपियाड] 3^733 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "132", "hi": "132"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}]}, {"id": "maths-straight-lines_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 6i)| ≤ 3, maximum value of |z − (-10 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 6i)| ≤ 3 हो, तो |z − (-10 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "9.32", "hi": "9.32"}, {"en": "3.32", "hi": "3.32"}, {"en": "6.32", "hi": "6.32"}, {"en": "12.32", "hi": "12.32"}]}, {"id": "maths-straight-lines_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^1106 is divided by prime 17:", "hi": "[ओलंपियाड] 10^1106 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}]}, {"id": "maths-straight-lines_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -5i)| ≤ 5, maximum value of |z − (-11 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -5i)| ≤ 5 हो, तो |z − (-11 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "27.67", "hi": "27.67"}, {"en": "22.67", "hi": "22.67"}, {"en": "30.67", "hi": "30.67"}, {"en": "17.67", "hi": "17.67"}]}, {"id": "maths-straight-lines_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^1326 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1326 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}]}, {"id": "maths-straight-lines_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}]}, {"id": "maths-straight-lines_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "56", "hi": "56"}, {"en": "36", "hi": "36"}, {"en": "28", "hi": "28"}, {"en": "26", "hi": "26"}]}, {"id": "maths-straight-lines_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 5i)| ≤ 1, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 5i)| ≤ 1 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "17.36", "hi": "17.36"}, {"en": "18.36", "hi": "18.36"}, {"en": "22.36", "hi": "22.36"}, {"en": "19.36", "hi": "19.36"}]}, {"id": "maths-straight-lines_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^307 is divided by prime 5:", "hi": "[ओलंपियाड] 4^307 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-straight-lines_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "90", "hi": "90"}, {"en": "55", "hi": "55"}, {"en": "43", "hi": "43"}]}, {"id": "maths-straight-lines_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 3, maximum value of |z − (-11 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 3 हो, तो |z − (-11 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "10.47", "hi": "10.47"}, {"en": "4.47", "hi": "4.47"}, {"en": "1.47", "hi": "1.47"}, {"en": "7.47", "hi": "7.47"}]}, {"id": "maths-straight-lines_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^190 is divided by prime 5:", "hi": "[ओलंपियाड] 2^190 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "604800", "hi": "604800"}, {"en": "120", "hi": "120"}, {"en": "113", "hi": "113"}]}, {"id": "maths-straight-lines_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -12i)| ≤ 3, maximum value of |z − (-11 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -12i)| ≤ 3 हो, तो |z − (-11 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "29.85", "hi": "29.85"}, {"en": "23.85", "hi": "23.85"}, {"en": "20.85", "hi": "20.85"}, {"en": "26.85", "hi": "26.85"}]}, {"id": "maths-straight-lines_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^346 is divided by prime 11:", "hi": "[ओलंपियाड] 10^346 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}]}, {"id": "maths-straight-lines_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "804", "hi": "804"}, {"en": "95040", "hi": "95040"}, {"en": "787", "hi": "787"}, {"en": "792", "hi": "792"}]}, {"id": "maths-straight-lines_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 4i)| ≤ 2, maximum value of |z − (6 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 4i)| ≤ 2 हो, तो |z − (6 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "5.28", "hi": "5.28"}, {"en": "9.28", "hi": "9.28"}, {"en": "12.28", "hi": "12.28"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "maths-straight-lines_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^328 is divided by prime 11:", "hi": "[ओलंपियाड] 9^328 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "562.5", "hi": "562.5"}, {"en": "3375", "hi": "3375"}, {"en": "7.5", "hi": "7.5"}, {"en": "1687.5", "hi": "1687.5"}]}, {"id": "maths-straight-lines_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}]}, {"id": "maths-straight-lines_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -6i)| ≤ 2, maximum value of |z − (-1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -6i)| ≤ 2 हो, तो |z − (-1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "9.21", "hi": "9.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "5.21", "hi": "5.21"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "maths-straight-lines_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^46 is divided by prime 5:", "hi": "[ओलंपियाड] 3^46 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -12i)| ≤ 6, maximum value of |z − (-2 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -12i)| ≤ 6 हो, तो |z − (-2 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "8.24", "hi": "8.24"}, {"en": "11.24", "hi": "11.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "3.76", "hi": "3.76"}]}, {"id": "maths-straight-lines_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^416 is divided by prime 7:", "hi": "[ओलंपियाड] 4^416 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}]}, {"id": "maths-straight-lines_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 6i)| ≤ 4, maximum value of |z − (1 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 6i)| ≤ 4 हो, तो |z − (1 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "7.16", "hi": "7.16"}, {"en": "0.84", "hi": "0.84"}, {"en": "10.16", "hi": "10.16"}, {"en": "3.16", "hi": "3.16"}]}, {"id": "maths-straight-lines_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 17^821 is divided by prime 19:", "hi": "[ओलंपियाड] 17^821 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-straight-lines_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7920", "hi": "7920"}, {"en": "341", "hi": "341"}, {"en": "330", "hi": "330"}, {"en": "326", "hi": "326"}]}, {"id": "maths-straight-lines_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 3, maximum value of |z − (5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 3 हो, तो |z − (5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "15.04", "hi": "15.04"}, {"en": "12.04", "hi": "12.04"}, {"en": "18.04", "hi": "18.04"}, {"en": "9.04", "hi": "9.04"}]}, {"id": "maths-straight-lines_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^323 is divided by prime 19:", "hi": "[ओलंपियाड] 5^323 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8563", "hi": "8563"}, {"en": "8586", "hi": "8586"}, {"en": "1028160", "hi": "1028160"}, {"en": "8568", "hi": "8568"}]}, {"id": "maths-straight-lines_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -7i)| ≤ 5, maximum value of |z − (7 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -7i)| ≤ 5 हो, तो |z − (7 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "23.03", "hi": "23.03"}, {"en": "10.03", "hi": "10.03"}, {"en": "15.03", "hi": "15.03"}, {"en": "20.03", "hi": "20.03"}]}, {"id": "maths-straight-lines_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^1044 is divided by prime 17:", "hi": "[ओलंपियाड] 14^1044 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-straight-lines_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "98017920", "hi": "98017920"}, {"en": "19441", "hi": "19441"}, {"en": "19465", "hi": "19465"}, {"en": "19448", "hi": "19448"}]}, {"id": "maths-straight-lines_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -12i)| ≤ 1, maximum value of |z − (10 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -12i)| ≤ 1 हो, तो |z − (10 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "19.03", "hi": "19.03"}, {"en": "14.03", "hi": "14.03"}, {"en": "15.03", "hi": "15.03"}, {"en": "16.03", "hi": "16.03"}]}, {"id": "maths-straight-lines_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^55 is divided by prime 5:", "hi": "[ओलंपियाड] 2^55 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 7i)| ≤ 5, maximum value of |z − (0 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 7i)| ≤ 5 हो, तो |z − (0 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "20.81", "hi": "20.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "7.81", "hi": "7.81"}, {"en": "17.81", "hi": "17.81"}]}, {"id": "maths-straight-lines_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^386 is divided by prime 19:", "hi": "[ओलंपियाड] 18^386 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-straight-lines_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 2i)| ≤ 5, maximum value of |z − (-6 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 2i)| ≤ 5 हो, तो |z − (-6 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "27.7", "hi": "27.7"}, {"en": "14.7", "hi": "14.7"}, {"en": "19.7", "hi": "19.7"}, {"en": "24.7", "hi": "24.7"}]}, {"id": "maths-straight-lines_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^481 is divided by prime 7:", "hi": "[ओलंपियाड] 4^481 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-straight-lines_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}]}, {"id": "maths-straight-lines_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2380", "hi": "2380"}, {"en": "2397", "hi": "2397"}, {"en": "57120", "hi": "57120"}, {"en": "2376", "hi": "2376"}]}, {"id": "maths-straight-lines_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -2i)| ≤ 3, maximum value of |z − (8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -2i)| ≤ 3 हो, तो |z − (8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "14.04", "hi": "14.04"}, {"en": "11.04", "hi": "11.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "20.04", "hi": "20.04"}]}, {"id": "maths-straight-lines_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^824 is divided by prime 13:", "hi": "[ओलंपियाड] 2^824 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-straight-lines_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-straight-lines_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}]}, {"id": "maths-straight-lines_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 4i)| ≤ 5, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 4i)| ≤ 5 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "18.44", "hi": "18.44"}, {"en": "5.44", "hi": "5.44"}, {"en": "15.44", "hi": "15.44"}, {"en": "10.44", "hi": "10.44"}]}, {"id": "maths-straight-lines_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^546 is divided by prime 13:", "hi": "[ओलंपियाड] 2^546 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-straight-lines_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "216", "hi": "216"}, {"en": "108.0", "hi": "108.0"}, {"en": "36.0", "hi": "36.0"}]}, {"id": "maths-straight-lines_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}]}, {"id": "maths-straight-lines_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 12i)| ≤ 1, maximum value of |z − (8 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 12i)| ≤ 1 हो, तो |z − (8 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "20.21", "hi": "20.21"}, {"en": "25.21", "hi": "25.21"}, {"en": "22.21", "hi": "22.21"}, {"en": "21.21", "hi": "21.21"}]}, {"id": "maths-straight-lines_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^402 is divided by prime 19:", "hi": "[ओलंपियाड] 2^402 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-straight-lines_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}]}, {"id": "maths-straight-lines_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "60480", "hi": "60480"}, {"en": "78", "hi": "78"}, {"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}]}, {"id": "maths-straight-lines_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -4i)| ≤ 5, maximum value of |z − (-10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -4i)| ≤ 5 हो, तो |z − (-10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "18.41", "hi": "18.41"}, {"en": "23.41", "hi": "23.41"}, {"en": "31.41", "hi": "31.41"}, {"en": "28.41", "hi": "28.41"}]}, {"id": "maths-straight-lines_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^154 is divided by prime 5:", "hi": "[ओलंपियाड] 4^154 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-straight-lines_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-straight-lines_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + -3i)| ≤ 4, maximum value of |z − (11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -3i)| ≤ 4 हो, तो |z − (11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "4.06", "hi": "4.06"}, {"en": "15.06", "hi": "15.06"}, {"en": "12.06", "hi": "12.06"}]}, {"id": "maths-straight-lines_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^317 is divided by prime 11:", "hi": "[ओलंपियाड] 3^317 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-straight-lines_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -9i)| ≤ 2, maximum value of |z − (-11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -9i)| ≤ 2 हो, तो |z − (-11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "16.12", "hi": "16.12"}, {"en": "14.12", "hi": "14.12"}, {"en": "18.12", "hi": "18.12"}, {"en": "21.12", "hi": "21.12"}]}], "answerKeys": {"maths-straight-lines_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.32 + 2 = 16.32.", "hi": "अधिकतम = 14.32 + 2 = 16.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.32।"]}}, "maths-straight-lines_Q002": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^748 ≡ 7^4 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 7^748 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q003": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-straight-lines_Q004": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-straight-lines_Q005": {"correctOption": 0, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q006": {"correctOption": 0, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-straight-lines_Q007": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.6 + 6 = 19.6.", "hi": "अधिकतम = 13.6 + 6 = 19.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.6।"]}}, "maths-straight-lines_Q008": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^343 ≡ 3^3 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^343 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-straight-lines_Q009": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-straight-lines_Q010": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-straight-lines_Q011": {"correctOption": 1, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q012": {"correctOption": 0, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-straight-lines_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.04 + 4 = 17.04.", "hi": "अधिकतम = 13.04 + 4 = 17.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.04।"]}}, "maths-straight-lines_Q014": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^358 ≡ 7^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 7^358 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q015": {"correctOption": 0, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-straight-lines_Q016": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-straight-lines_Q017": {"correctOption": 0, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q018": {"correctOption": 0, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-straight-lines_Q019": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.17 + 6 = 18.17.", "hi": "अधिकतम = 12.17 + 6 = 18.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.17।"]}}, "maths-straight-lines_Q020": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^598 ≡ 14^6 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 14^598 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-straight-lines_Q021": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-straight-lines_Q022": {"correctOption": 1, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q023": {"correctOption": 1, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-straight-lines_Q024": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.54 + 5 = 13.54.", "hi": "अधिकतम = 8.54 + 5 = 13.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.54।"]}}, "maths-straight-lines_Q025": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^239 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^239 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q026": {"correctOption": 3, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-straight-lines_Q027": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-straight-lines_Q028": {"correctOption": 3, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q029": {"correctOption": 1, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-straight-lines_Q030": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.66 + 1 = 12.66.", "hi": "अधिकतम = 11.66 + 1 = 12.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.66।"]}}, "maths-straight-lines_Q031": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^699 ≡ 4^9 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^699 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q032": {"correctOption": 1, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-straight-lines_Q033": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-straight-lines_Q034": {"correctOption": 2, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q035": {"correctOption": 3, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-straight-lines_Q036": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 25.0 + 1 = 26.0.", "hi": "अधिकतम = 25.0 + 1 = 26.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.0।"]}}, "maths-straight-lines_Q037": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^166 ≡ 6^4 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^166 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-straight-lines_Q038": {"correctOption": 3, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-straight-lines_Q039": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-straight-lines_Q040": {"correctOption": 0, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q041": {"correctOption": 2, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-straight-lines_Q042": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.0 + 6 = 21.0.", "hi": "अधिकतम = 15.0 + 6 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-straight-lines_Q043": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^98 ≡ 7^2 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 7^98 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-straight-lines_Q044": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-straight-lines_Q045": {"correctOption": 3, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q046": {"correctOption": 3, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-straight-lines_Q047": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.25 + 1 = 21.25.", "hi": "अधिकतम = 20.25 + 1 = 21.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.25।"]}}, "maths-straight-lines_Q048": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^63 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^63 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q049": {"correctOption": 1, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-straight-lines_Q050": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-straight-lines_Q051": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.4 + 3 = 9.4.", "hi": "अधिकतम = 6.4 + 3 = 9.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.4।"]}}, "maths-straight-lines_Q052": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^1242 ≡ 6^10 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 6^1242 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-straight-lines_Q053": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-straight-lines_Q054": {"correctOption": 0, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-straight-lines_Q055": {"correctOption": 3, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-straight-lines_Q056": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.3 + 2 = 17.3.", "hi": "अधिकतम = 15.3 + 2 = 17.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.3।"]}}, "maths-straight-lines_Q057": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1376 ≡ 5^8 ≡ 4 (mod 19).", "hi": "फर्मा प्रमेय से 5^1376 ≡ 4 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q058": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-straight-lines_Q059": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q060": {"correctOption": 2, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-straight-lines_Q061": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.6 + 4 = 12.6.", "hi": "अधिकतम = 8.6 + 4 = 12.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.6।"]}}, "maths-straight-lines_Q062": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^746 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^746 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q063": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-straight-lines_Q064": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-straight-lines_Q065": {"correctOption": 2, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q066": {"correctOption": 1, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-straight-lines_Q067": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.08 + 1 = 13.08.", "hi": "अधिकतम = 12.08 + 1 = 13.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.08।"]}}, "maths-straight-lines_Q068": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^691 ≡ 4^7 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^691 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q069": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-straight-lines_Q070": {"correctOption": 0, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q071": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-straight-lines_Q072": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.81 + 2 = 9.81.", "hi": "अधिकतम = 7.81 + 2 = 9.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.81।"]}}, "maths-straight-lines_Q073": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^941 ≡ 10^13 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 10^941 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q074": {"correctOption": 0, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q075": {"correctOption": 2, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-straight-lines_Q076": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.67 + 6 = 28.67.", "hi": "अधिकतम = 22.67 + 6 = 28.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.67।"]}}, "maths-straight-lines_Q077": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^516 ≡ 2^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 2^516 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q078": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-straight-lines_Q079": {"correctOption": 0, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q080": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.15 + 3 = 16.15.", "hi": "अधिकतम = 13.15 + 3 = 16.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.15।"]}}, "maths-straight-lines_Q081": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^1129 ≡ 7^9 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 7^1129 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-straight-lines_Q082": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-straight-lines_Q083": {"correctOption": 2, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q084": {"correctOption": 3, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-straight-lines_Q085": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 4 = 6.24.", "hi": "अधिकतम = 2.24 + 4 = 6.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.24।"]}}, "maths-straight-lines_Q086": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^259 ≡ 6^3 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 6^259 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-straight-lines_Q087": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-straight-lines_Q088": {"correctOption": 3, "explanation": {"en": "v_5(11^25−1) = v_5(10) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q089": {"correctOption": 3, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-straight-lines_Q090": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.08 + 4 = 10.08.", "hi": "अधिकतम = 6.08 + 4 = 10.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.08।"]}}, "maths-straight-lines_Q091": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^1456 ≡ 15^16 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 15^1456 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-straight-lines_Q092": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-straight-lines_Q093": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-straight-lines_Q094": {"correctOption": 1, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q095": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.03 + 5 = 20.03.", "hi": "अधिकतम = 15.03 + 5 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-straight-lines_Q096": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^134 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^134 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q097": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-straight-lines_Q098": {"correctOption": 1, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q099": {"correctOption": 3, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-straight-lines_Q100": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.15 + 1 = 14.15.", "hi": "अधिकतम = 13.15 + 1 = 14.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.15।"]}}, "maths-straight-lines_Q101": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^1052 ≡ 4^8 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 4^1052 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-straight-lines_Q102": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-straight-lines_Q103": {"correctOption": 3, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q104": {"correctOption": 1, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-straight-lines_Q105": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.65 + 5 = 24.65.", "hi": "अधिकतम = 19.65 + 5 = 24.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.65।"]}}, "maths-straight-lines_Q106": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^806 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^806 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q107": {"correctOption": 1, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q108": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 1 = 13.37.", "hi": "अधिकतम = 12.37 + 1 = 13.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.37।"]}}, "maths-straight-lines_Q109": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^429 ≡ 4^15 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 4^429 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q110": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.39 + 5 = 10.39.", "hi": "अधिकतम = 5.39 + 5 = 10.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.39।"]}}, "maths-straight-lines_Q111": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^1111 ≡ 11^13 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 11^1111 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q112": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-straight-lines_Q113": {"correctOption": 1, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q114": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.77 + 4 = 14.77.", "hi": "अधिकतम = 10.77 + 4 = 14.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.77।"]}}, "maths-straight-lines_Q115": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^1209 ≡ 13^9 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 13^1209 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-straight-lines_Q116": {"correctOption": 0, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q117": {"correctOption": 3, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-straight-lines_Q118": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.05 + 5 = 16.05.", "hi": "अधिकतम = 11.05 + 5 = 16.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.05।"]}}, "maths-straight-lines_Q119": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^368 ≡ 2^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 2^368 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q120": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q121": {"correctOption": 0, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-straight-lines_Q122": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.0 + 1 = 15.0.", "hi": "अधिकतम = 14.0 + 1 = 15.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.0।"]}}, "maths-straight-lines_Q123": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^285 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^285 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q124": {"correctOption": 3, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-straight-lines_Q125": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 24.08 + 1 = 25.08.", "hi": "अधिकतम = 24.08 + 1 = 25.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.08।"]}}, "maths-straight-lines_Q126": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^395 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^395 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-straight-lines_Q127": {"correctOption": 3, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-straight-lines_Q128": {"correctOption": 0, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q129": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-straight-lines_Q130": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.18 + 5 = 16.18.", "hi": "अधिकतम = 11.18 + 5 = 16.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.18।"]}}, "maths-straight-lines_Q131": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^244 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^244 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q132": {"correctOption": 2, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q133": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.44 + 1 = 11.44.", "hi": "अधिकतम = 10.44 + 1 = 11.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.44।"]}}, "maths-straight-lines_Q134": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^76 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^76 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-straight-lines_Q135": {"correctOption": 2, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-straight-lines_Q136": {"correctOption": 0, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-straight-lines_Q137": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.04 + 6 = 19.04.", "hi": "अधिकतम = 13.04 + 6 = 19.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.04।"]}}, "maths-straight-lines_Q138": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^467 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^467 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q139": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q140": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.28 + 4 = 11.28.", "hi": "अधिकतम = 7.28 + 4 = 11.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.28।"]}}, "maths-straight-lines_Q141": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^41 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^41 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q142": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-straight-lines_Q143": {"correctOption": 0, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q144": {"correctOption": 3, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-straight-lines_Q145": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 22.02 + 3 = 25.02.", "hi": "अधिकतम = 22.02 + 3 = 25.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.02।"]}}, "maths-straight-lines_Q146": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^307 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^307 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q147": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-straight-lines_Q148": {"correctOption": 0, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q149": {"correctOption": 3, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-straight-lines_Q150": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.36 + 3 = 21.36.", "hi": "अधिकतम = 18.36 + 3 = 21.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.36।"]}}, "maths-straight-lines_Q151": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^178 ≡ 3^8 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^178 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-straight-lines_Q152": {"correctOption": 2, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-straight-lines_Q153": {"correctOption": 2, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q154": {"correctOption": 1, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-straight-lines_Q155": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.03 + 6 = 21.03.", "hi": "अधिकतम = 15.03 + 6 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-straight-lines_Q156": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^248 ≡ 10^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 10^248 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q157": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-straight-lines_Q158": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q159": {"correctOption": 3, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-straight-lines_Q160": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.0 + 3 = 10.0.", "hi": "अधिकतम = 7.0 + 3 = 10.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.0।"]}}, "maths-straight-lines_Q161": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^166 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^166 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q162": {"correctOption": 2, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-straight-lines_Q163": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-straight-lines_Q164": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.0 + 3 = 11.0.", "hi": "अधिकतम = 8.0 + 3 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-straight-lines_Q165": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1188 ≡ 8^4 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 8^1188 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-straight-lines_Q166": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-straight-lines_Q167": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.71 + 6 = 12.71.", "hi": "अधिकतम = 6.71 + 6 = 12.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.71।"]}}, "maths-straight-lines_Q168": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^207 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^207 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-straight-lines_Q169": {"correctOption": 2, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-straight-lines_Q170": {"correctOption": 1, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q171": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.07 + 2 = 9.07.", "hi": "अधिकतम = 7.07 + 2 = 9.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.07।"]}}, "maths-straight-lines_Q172": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^323 ≡ 10^3 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^323 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-straight-lines_Q173": {"correctOption": 2, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-straight-lines_Q174": {"correctOption": 0, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q175": {"correctOption": 2, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-straight-lines_Q176": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.84 + 5 = 29.84.", "hi": "अधिकतम = 24.84 + 5 = 29.84।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.84."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.84।"]}}, "maths-straight-lines_Q177": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1153 ≡ 5^1 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 5^1153 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-straight-lines_Q178": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-straight-lines_Q179": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-straight-lines_Q180": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.08 + 1 = 25.08.", "hi": "अधिकतम = 24.08 + 1 = 25.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.08।"]}}, "maths-straight-lines_Q181": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^527 ≡ 14^15 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 14^527 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q182": {"correctOption": 2, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-straight-lines_Q183": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.0 + 2 = 4.0.", "hi": "अधिकतम = 2.0 + 2 = 4.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.0।"]}}, "maths-straight-lines_Q184": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^215 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^215 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q185": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-straight-lines_Q186": {"correctOption": 2, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q187": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.63 + 3 = 13.63.", "hi": "अधिकतम = 10.63 + 3 = 13.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.63।"]}}, "maths-straight-lines_Q188": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^307 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^307 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-straight-lines_Q189": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-straight-lines_Q190": {"correctOption": 1, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q191": {"correctOption": 2, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-straight-lines_Q192": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.65 + 4 = 19.65.", "hi": "अधिकतम = 15.65 + 4 = 19.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.65।"]}}, "maths-straight-lines_Q193": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^599 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^599 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-straight-lines_Q194": {"correctOption": 0, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-straight-lines_Q195": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-straight-lines_Q196": {"correctOption": 2, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q197": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 3 = 15.37.", "hi": "अधिकतम = 12.37 + 3 = 15.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.37।"]}}, "maths-straight-lines_Q198": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^804 ≡ 2^12 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 2^804 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q199": {"correctOption": 3, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q200": {"correctOption": 3, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-straight-lines_Q201": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.16 + 3 = 6.16.", "hi": "अधिकतम = 3.16 + 3 = 6.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.16।"]}}, "maths-straight-lines_Q202": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^260 ≡ 5^8 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 5^260 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-straight-lines_Q203": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-straight-lines_Q204": {"correctOption": 2, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q205": {"correctOption": 0, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-straight-lines_Q206": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 3 = 11.06.", "hi": "अधिकतम = 8.06 + 3 = 11.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.06।"]}}, "maths-straight-lines_Q207": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^1209 ≡ 7^9 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 7^1209 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-straight-lines_Q208": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q209": {"correctOption": 2, "explanation": {"en": "C(11, 3) = 165.", "hi": "C(11, 3) = 165।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,3) = 165."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 165।"]}}, "maths-straight-lines_Q210": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 27.59 + 1 = 28.59.", "hi": "अधिकतम = 27.59 + 1 = 28.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.59।"]}}, "maths-straight-lines_Q211": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^804 ≡ 7^4 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 7^804 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q212": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-straight-lines_Q213": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.19 + 1 = 22.19.", "hi": "अधिकतम = 21.19 + 1 = 22.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.19।"]}}, "maths-straight-lines_Q214": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^433 ≡ 8^1 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^433 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-straight-lines_Q215": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-straight-lines_Q216": {"correctOption": 1, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-straight-lines_Q217": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.36 + 4 = 26.36.", "hi": "अधिकतम = 22.36 + 4 = 26.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.36।"]}}, "maths-straight-lines_Q218": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^151 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^151 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q219": {"correctOption": 2, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q220": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-straight-lines_Q221": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-straight-lines_Q222": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^160 ≡ 17^16 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 17^160 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-straight-lines_Q223": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.22 + 4 = 13.22.", "hi": "अधिकतम = 9.22 + 4 = 13.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.22।"]}}, "maths-straight-lines_Q224": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^733 ≡ 3^1 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 3^733 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q225": {"correctOption": 2, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q226": {"correctOption": 2, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-straight-lines_Q227": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.32 + 3 = 9.32.", "hi": "अधिकतम = 6.32 + 3 = 9.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.32।"]}}, "maths-straight-lines_Q228": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^1106 ≡ 10^2 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 10^1106 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-straight-lines_Q229": {"correctOption": 2, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q230": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 22.67 + 5 = 27.67.", "hi": "अधिकतम = 22.67 + 5 = 27.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.67।"]}}, "maths-straight-lines_Q231": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1326 ≡ 5^12 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 5^1326 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-straight-lines_Q232": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-straight-lines_Q233": {"correctOption": 2, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q234": {"correctOption": 2, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-straight-lines_Q235": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.36 + 1 = 19.36.", "hi": "अधिकतम = 18.36 + 1 = 19.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.36।"]}}, "maths-straight-lines_Q236": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^307 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^307 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q237": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-straight-lines_Q238": {"correctOption": 1, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q239": {"correctOption": 0, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-straight-lines_Q240": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.47 + 3 = 7.47.", "hi": "अधिकतम = 4.47 + 3 = 7.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.47।"]}}, "maths-straight-lines_Q241": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^190 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^190 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q242": {"correctOption": 2, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q243": {"correctOption": 2, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-straight-lines_Q244": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.85 + 3 = 26.85.", "hi": "अधिकतम = 23.85 + 3 = 26.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.85।"]}}, "maths-straight-lines_Q245": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^346 ≡ 10^6 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^346 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-straight-lines_Q246": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-straight-lines_Q247": {"correctOption": 3, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-straight-lines_Q248": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.28 + 2 = 9.28.", "hi": "अधिकतम = 7.28 + 2 = 9.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.28।"]}}, "maths-straight-lines_Q249": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^328 ≡ 9^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 9^328 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q250": {"correctOption": 3, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-straight-lines_Q251": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-straight-lines_Q252": {"correctOption": 2, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q253": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.21 + 2 = 9.21.", "hi": "अधिकतम = 7.21 + 2 = 9.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.21।"]}}, "maths-straight-lines_Q254": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^46 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^46 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q255": {"correctOption": 2, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q256": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 6 = 8.24.", "hi": "अधिकतम = 2.24 + 6 = 8.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.24।"]}}, "maths-straight-lines_Q257": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^416 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^416 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-straight-lines_Q258": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-straight-lines_Q259": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.16 + 4 = 7.16.", "hi": "अधिकतम = 3.16 + 4 = 7.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.16।"]}}, "maths-straight-lines_Q260": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^821 ≡ 17^11 ≡ 4 (mod 19).", "hi": "फर्मा प्रमेय से 17^821 ≡ 4 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q261": {"correctOption": 0, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q262": {"correctOption": 2, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-straight-lines_Q263": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.04 + 3 = 15.04.", "hi": "अधिकतम = 12.04 + 3 = 15.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.04।"]}}, "maths-straight-lines_Q264": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^323 ≡ 5^17 ≡ 4 (mod 19).", "hi": "फर्मा प्रमेय से 5^323 ≡ 4 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q265": {"correctOption": 0, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q266": {"correctOption": 3, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-straight-lines_Q267": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.03 + 5 = 20.03.", "hi": "अधिकतम = 15.03 + 5 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-straight-lines_Q268": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^1044 ≡ 14^4 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 14^1044 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-straight-lines_Q269": {"correctOption": 3, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-straight-lines_Q270": {"correctOption": 3, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-straight-lines_Q271": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.03 + 1 = 16.03.", "hi": "अधिकतम = 15.03 + 1 = 16.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.03।"]}}, "maths-straight-lines_Q272": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^55 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^55 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-straight-lines_Q273": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.81 + 5 = 17.81.", "hi": "अधिकतम = 12.81 + 5 = 17.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.81।"]}}, "maths-straight-lines_Q274": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^386 ≡ 18^8 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^386 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-straight-lines_Q275": {"correctOption": 1, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q276": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.7 + 5 = 24.7.", "hi": "अधिकतम = 19.7 + 5 = 24.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.7।"]}}, "maths-straight-lines_Q277": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^481 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^481 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-straight-lines_Q278": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-straight-lines_Q279": {"correctOption": 2, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-straight-lines_Q280": {"correctOption": 0, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-straight-lines_Q281": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.04 + 3 = 17.04.", "hi": "अधिकतम = 14.04 + 3 = 17.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.04।"]}}, "maths-straight-lines_Q282": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^824 ≡ 2^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 2^824 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q283": {"correctOption": 1, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q284": {"correctOption": 3, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-straight-lines_Q285": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.44 + 5 = 15.44.", "hi": "अधिकतम = 10.44 + 5 = 15.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.44।"]}}, "maths-straight-lines_Q286": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^546 ≡ 2^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 2^546 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-straight-lines_Q287": {"correctOption": 2, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-straight-lines_Q288": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-straight-lines_Q289": {"correctOption": 3, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-straight-lines_Q290": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.21 + 1 = 22.21.", "hi": "अधिकतम = 21.21 + 1 = 22.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.21।"]}}, "maths-straight-lines_Q291": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^18 ≡ 1 (mod 19) ⇒ 2^402 ≡ 2^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 2^402 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 2^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-straight-lines_Q292": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-straight-lines_Q293": {"correctOption": 3, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q294": {"correctOption": 3, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-straight-lines_Q295": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.41 + 5 = 28.41.", "hi": "अधिकतम = 23.41 + 5 = 28.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.41।"]}}, "maths-straight-lines_Q296": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^154 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^154 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-straight-lines_Q297": {"correctOption": 3, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-straight-lines_Q298": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.06 + 4 = 12.06.", "hi": "अधिकतम = 8.06 + 4 = 12.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.06।"]}}, "maths-straight-lines_Q299": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^317 ≡ 3^7 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 3^317 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-straight-lines_Q300": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.12 + 2 = 18.12.", "hi": "अधिकतम = 16.12 + 2 = 18.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.12।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-straight-lines"] = {
+  "questions": [
+    {
+      "id": "maths-straight-lines_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the perpendicular distance between the parallel lines 3x + 4y + 4 = 0 and 3x + 4y + 14 = 0.",
+        "hi": "समानांतर रेखाओं 3x + 4y + 4 = 0 और 3x + 4y + 14 = 0 के बीच की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the acute angle between two lines having slopes 2 and 1/3.",
+        "hi": "प्रवणता 2 और 1/3 वाली दो रेखाओं के बीच का न्यूनकोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q003",
+      "difficulty": "Easy",
+      "topic": "Slope of Line",
+      "subtopic": "Perpendicular Condition",
+      "question": {
+        "en": "Two non-vertical lines with slopes m₁ and m₂ are mutually perpendicular if and only if:",
+        "hi": "m₁ और m₂ ढाल वाली दो गैर-ऊर्ध्वाधर रेखाएँ परस्पर लंबवत होती हैं यदि और केवल यदि:"
+      },
+      "options": [
+        {
+          "en": "m₁ = m₂",
+          "hi": "m₁ = m₂"
+        },
+        {
+          "en": "m₁ + m₂ = 0",
+          "hi": "m₁ + m₂ = 0"
+        },
+        {
+          "en": "m₁ m₂ = 1",
+          "hi": "m₁ m₂ = 1"
+        },
+        {
+          "en": "m₁ m₂ = −1",
+          "hi": "m₁ m₂ = −1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q004",
+      "difficulty": "Easy",
+      "topic": "Triangle Centers",
+      "subtopic": "Orthocenter of Right Triangle",
+      "question": {
+        "en": "Where does the orthocenter of a right-angled triangle lie?",
+        "hi": "एक समकोण त्रिभुज का लंबकेंद्र (orthocenter) कहाँ स्थित होता है?"
+      },
+      "options": [
+        {
+          "en": "At the midpoint of the hypotenuse",
+          "hi": "कर्ण के मध्य बिंदु पर"
+        },
+        {
+          "en": "At the vertex containing the 90° angle",
+          "hi": "90° कोण वाले शीर्ष पर"
+        },
+        {
+          "en": "Outside the triangle",
+          "hi": "त्रिभुज के बाहर"
+        },
+        {
+          "en": "At the centroid",
+          "hi": "केंद्रक पर"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q005",
+      "difficulty": "Medium",
+      "topic": "Concurrency",
+      "subtopic": "Three Lines Concurrency",
+      "question": {
+        "en": "How do we test whether three distinct lines aᵢx + bᵢy + cᵢ = 0 (i = 1, 2, 3) are concurrent?",
+        "hi": "तीन भिन्न रेखाएँ aᵢx + bᵢy + cᵢ = 0 (i = 1, 2, 3) संगामी हैं, इसकी जाँच कैसे की जाती है?"
+      },
+      "options": [
+        {
+          "en": "The sum of their slopes is zero",
+          "hi": "उनकी ढालों का योग शून्य हो"
+        },
+        {
+          "en": "Their y-intercepts are equal",
+          "hi": "उनके y-अंतःखंड बराबर हों"
+        },
+        {
+          "en": "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+          "hi": "a₁a₂ + b₁b₂ + c₁c₂ = 0"
+        },
+        {
+          "en": "The 3×3 determinant of coefficients [aᵢ bᵢ cᵢ] equals zero (with no two parallel)",
+          "hi": "गुणांकों [aᵢ bᵢ cᵢ] का 3×3 सारणिक शून्य हो (और कोई दो समानांतर न हों)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q006",
+      "difficulty": "Medium",
+      "topic": "Angle Bisectors",
+      "subtopic": "Orthogonality of Bisectors",
+      "question": {
+        "en": "What is the angle between the two angle bisectors of any pair of intersecting lines?",
+        "hi": "किन्हीं दो प्रतिच्छेदी रेखाओं के दोनों कोण समद्विभाजकों के बीच का कोण कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90° (always perpendicular)",
+          "hi": "90° (सदैव लंबवत)"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "Depends on the lines' angle",
+          "hi": "रेखाओं के कोण पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q007",
+      "difficulty": "Hard",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Homogeneous 2nd-Degree Equation",
+      "question": {
+        "en": "When does ax² + 2hxy + by² = 0 represent two real and distinct straight lines through the origin?",
+        "hi": "समीकरण ax² + 2hxy + by² = 0 मूल बिंदु से जाने वाली दो वास्तविक और भिन्न सरल रेखाओं को कब निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "h² − ab = 0",
+          "hi": "h² − ab = 0"
+        },
+        {
+          "en": "h² − ab > 0",
+          "hi": "h² − ab > 0"
+        },
+        {
+          "en": "h² − ab < 0",
+          "hi": "h² − ab < 0"
+        },
+        {
+          "en": "a + b = 0 only",
+          "hi": "केवल a + b = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Point Property",
+      "question": {
+        "en": "All lines of the form (a + 2b)x + (a − 3b)y + (5a − 10b) = 0 (for arbitrary a, b) pass through a fixed point. Which method finds it?",
+        "hi": "सभी रेखाएँ (a + 2b)x + (a − 3b)y + (5a − 10b) = 0 एक स्थिर बिंदु से गुजरती हैं। इसे ज्ञात करने की विधि क्या है?"
+      },
+      "options": [
+        {
+          "en": "Set x = y = 0 directly",
+          "hi": "सीधे x = y = 0 रखना"
+        },
+        {
+          "en": "Group by parameters a(...) + b(...) = 0 and solve both parenthetical lines simultaneously",
+          "hi": "प्राचलों a(...) + b(...) = 0 के अनुसार समूहित कर दोनों रेखाओं को एकसाथ हल करना"
+        },
+        {
+          "en": "Differentiate with respect to x",
+          "hi": "x के सापेक्ष अवकलन करना"
+        },
+        {
+          "en": "Multiply coefficients of a and b",
+          "hi": "a और b के गुणांकों का गुणा करना"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q009",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 2) and (4, 6) in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में बिंदुओं (1, 2) और (4, 6) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q010",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (-2) = 0 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में बिंदु (1, 1) से रेखा 3x + 4y + (-2) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q011",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 3 = 0 and 3x + 4y + 13 = 0 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में समानांतर रेखाओं 3x + 4y + 3 = 0 तथा 3x + 4y + 13 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q012",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (1, 6) in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में शीर्षों (1, 2), (4, 1) तथा (1, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 3)",
+          "hi": "(2, 3)"
+        },
+        {
+          "en": "(3, 2)",
+          "hi": "(3, 2)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(6, 9)",
+          "hi": "(6, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q013",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/4 + y/3 = 1 and the coordinate axes in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में रेखा x/4 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q014",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 2x + 3y = 12 in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में रेखा 2x + 3y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q015",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (2, 7) across the line x + y = 2 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में रेखा x + y = 2 के सापेक्ष बिंदु (2, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(0, -5)",
+          "hi": "(0, -5)"
+        },
+        {
+          "en": "(5, 0)",
+          "hi": "(5, 0)"
+        },
+        {
+          "en": "(-5, 0)",
+          "hi": "(-5, 0)"
+        },
+        {
+          "en": "(2, 7)",
+          "hi": "(2, 7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q016",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 2 and 1/3 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में 2 और 1/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q017",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 3x² + 10xy + λy² = 0 represent two perpendicular lines in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में λ के किस मान के लिए 3x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q018",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 11) + b(2x − y − 1) = 0 (a, b ∈ ℝ) pass through which fixed point in an algebraic exercise?",
+        "hi": "एक बीजगणितीय अभ्यास में सभी रेखाएँ a(x + 3y − 11) + b(2x − y − 1) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 2)",
+          "hi": "(3, 2)"
+        },
+        {
+          "en": "(-2, -3)",
+          "hi": "(-2, -3)"
+        },
+        {
+          "en": "(2, 3)",
+          "hi": "(2, 3)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q019",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (4, 8) internally in ratio 1:2 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में बिंदुओं (1, 2) और (4, 8) को मिलाने वाले रेखाखंड को 1:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q020",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 25 in an algebraic exercise.",
+        "hi": "एक बीजगणितीय अभ्यास में मूल बिंदु से रेखा 3x + 4y = 25 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(-3, -4)",
+          "hi": "(-3, -4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q021",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 2) and (7, 14) for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में बिंदुओं (2, 2) और (7, 14) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q022",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (-4) = 0 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में बिंदु (1, 1) से रेखा 5x + 12y + (-4) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q023",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 4 = 0 and 5x + 12y + 30 = 0 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में समानांतर रेखाओं 5x + 12y + 4 = 0 तथा 5x + 12y + 30 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q024",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (4, 6) for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में शीर्षों (1, 2), (4, 1) तथा (4, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 4)",
+          "hi": "(4, 4)"
+        },
+        {
+          "en": "(9, 9)",
+          "hi": "(9, 9)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(3, 3)",
+          "hi": "(3, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q025",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/6 + y/3 = 1 and the coordinate axes for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में रेखा x/6 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q026",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 3x + 3y = 12 for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में रेखा 3x + 3y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q027",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (3, 7) across the line x + y = 4 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में रेखा x + y = 4 के सापेक्ष बिंदु (3, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-3, 1)",
+          "hi": "(-3, 1)"
+        },
+        {
+          "en": "(1, -3)",
+          "hi": "(1, -3)"
+        },
+        {
+          "en": "(3, -1)",
+          "hi": "(3, -1)"
+        },
+        {
+          "en": "(3, 7)",
+          "hi": "(3, 7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q028",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 3 and 1/2 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में 3 और 1/2 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q029",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 5x² + 10xy + λy² = 0 represent two perpendicular lines for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में λ के किस मान के लिए 5x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 12) + b(2x − y − 3) = 0 (a, b ∈ ℝ) pass through which fixed point for a coordinate geometry problem?",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में सभी रेखाएँ a(x + 3y − 12) + b(2x − y − 3) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 3)",
+          "hi": "(3, 3)"
+        },
+        {
+          "en": "(-3, -3)",
+          "hi": "(-3, -3)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q031",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 2:2 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 2:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q032",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 169 for a coordinate geometry problem.",
+        "hi": "निर्देशांक ज्यामिति के एक प्रश्न में मूल बिंदु से रेखा 5x + 12y = 169 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 5)",
+          "hi": "(12, 5)"
+        },
+        {
+          "en": "(6, 13)",
+          "hi": "(6, 13)"
+        },
+        {
+          "en": "(-5, -12)",
+          "hi": "(-5, -12)"
+        },
+        {
+          "en": "(5, 12)",
+          "hi": "(5, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q033",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 2) and (11, 17) during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान बिंदुओं (3, 2) और (11, 17) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q034",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (-6) = 0 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान बिंदु (1, 1) से रेखा 8x + 15y + (-6) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q035",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 5 = 0 and 8x + 15y + 39 = 0 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान समानांतर रेखाओं 8x + 15y + 5 = 0 तथा 8x + 15y + 39 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q036",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (7, 6) during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान शीर्षों (1, 2), (4, 1) तथा (7, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(12, 9)",
+          "hi": "(12, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q037",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/8 + y/3 = 1 and the coordinate axes during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान रेखा x/8 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q038",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 4x + 3y = 12 during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान रेखा 4x + 3y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q039",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (4, 7) across the line x + y = 6 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान रेखा x + y = 6 के सापेक्ष बिंदु (4, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, -1)",
+          "hi": "(2, -1)"
+        },
+        {
+          "en": "(1, -2)",
+          "hi": "(1, -2)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(-1, 2)",
+          "hi": "(-1, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q040",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 4 and 3/5 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान 4 और 3/5 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q041",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 7x² + 10xy + λy² = 0 represent two perpendicular lines during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान λ के किस मान के लिए 7x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 13) + b(2x − y − 5) = 0 (a, b ∈ ℝ) pass through which fixed point during an analytical derivation?",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान सभी रेखाएँ a(x + 3y − 13) + b(2x − y − 5) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(-4, -3)",
+          "hi": "(-4, -3)"
+        },
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(5, 2)",
+          "hi": "(5, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q043",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 3:2 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 3:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q044",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 289 during an analytical derivation.",
+        "hi": "एक विश्लेषणात्मक व्युत्पत्ति के दौरान मूल बिंदु से रेखा 8x + 15y = 289 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(15, 8)",
+          "hi": "(15, 8)"
+        },
+        {
+          "en": "(8, 15)",
+          "hi": "(8, 15)"
+        },
+        {
+          "en": "(9, 16)",
+          "hi": "(9, 16)"
+        },
+        {
+          "en": "(-8, -15)",
+          "hi": "(-8, -15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q045",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 3) and (7, 11) in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में बिंदुओं (1, 3) और (7, 11) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q046",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (-4) = 0 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में बिंदु (1, 1) से रेखा 6x + 8y + (-4) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q047",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 6 = 0 and 6x + 8y + 26 = 0 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में समानांतर रेखाओं 6x + 8y + 6 = 0 तथा 6x + 8y + 26 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q048",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (10, 6) in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में शीर्षों (1, 2), (4, 1) तथा (10, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "(15, 9)",
+          "hi": "(15, 9)"
+        },
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q049",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/10 + y/3 = 1 and the coordinate axes in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में रेखा x/10 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q050",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 5x + 3y = 12 in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में रेखा 5x + 3y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-5/3",
+          "hi": "-5/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q051",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (5, 7) across the line x + y = 8 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में रेखा x + y = 8 के सापेक्ष बिंदु (5, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, 3)",
+          "hi": "(1, 3)"
+        },
+        {
+          "en": "(3, 1)",
+          "hi": "(3, 1)"
+        },
+        {
+          "en": "(-1, -3)",
+          "hi": "(-1, -3)"
+        },
+        {
+          "en": "(5, 7)",
+          "hi": "(5, 7)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q052",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 5 and 2/3 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में 5 और 2/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q053",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 9x² + 10xy + λy² = 0 represent two perpendicular lines in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में λ के किस मान के लिए 9x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "-9",
+          "hi": "-9"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q054",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 14) + b(2x − y − 7) = 0 (a, b ∈ ℝ) pass through which fixed point in a standard JEE practice problem?",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में सभी रेखाएँ a(x + 3y − 14) + b(2x − y − 7) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(-5, -3)",
+          "hi": "(-5, -3)"
+        },
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        },
+        {
+          "en": "(6, 2)",
+          "hi": "(6, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q055",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 1:3 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 1:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q056",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 6x + 8y = 100 in a standard JEE practice problem.",
+        "hi": "एक मानक JEE अभ्यास प्रश्न में मूल बिंदु से रेखा 6x + 8y = 100 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 6)",
+          "hi": "(8, 6)"
+        },
+        {
+          "en": "(7, 9)",
+          "hi": "(7, 9)"
+        },
+        {
+          "en": "(-6, -8)",
+          "hi": "(-6, -8)"
+        },
+        {
+          "en": "(6, 8)",
+          "hi": "(6, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q057",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 3) and (8, 11) within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में बिंदुओं (2, 3) और (8, 11) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q058",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (3) = 0 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में बिंदु (1, 1) से रेखा 3x + 4y + (3) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q059",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 7 = 0 and 3x + 4y + 22 = 0 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में समानांतर रेखाओं 3x + 4y + 7 = 0 तथा 3x + 4y + 22 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q060",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (13, 6) within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में शीर्षों (1, 2), (4, 1) तथा (13, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(7, 4)",
+          "hi": "(7, 4)"
+        },
+        {
+          "en": "(18, 9)",
+          "hi": "(18, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q061",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/12 + y/3 = 1 and the coordinate axes within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में रेखा x/12 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q062",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 6x + 3y = 12 within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में रेखा 6x + 3y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q063",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (6, 7) across the line x + y = 2 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में रेखा x + y = 2 के सापेक्ष बिंदु (6, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-4, -5)",
+          "hi": "(-4, -5)"
+        },
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(6, 7)",
+          "hi": "(6, 7)"
+        },
+        {
+          "en": "(-5, -4)",
+          "hi": "(-5, -4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q064",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 6 and 5/7 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में 6 और 5/7 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q065",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 11x² + 10xy + λy² = 0 represent two perpendicular lines within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में λ के किस मान के लिए 11x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-11",
+          "hi": "-11"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q066",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 15) + b(2x − y − 9) = 0 (a, b ∈ ℝ) pass through which fixed point within a discrete mathematical model?",
+        "hi": "एक विविक्त गणितीय मॉडल में सभी रेखाएँ a(x + 3y − 15) + b(2x − y − 9) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(-6, -3)",
+          "hi": "(-6, -3)"
+        },
+        {
+          "en": "(7, 2)",
+          "hi": "(7, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q067",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 2:3 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 2:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q068",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 50 within a discrete mathematical model.",
+        "hi": "एक विविक्त गणितीय मॉडल में मूल बिंदु से रेखा 3x + 4y = 50 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 6)",
+          "hi": "(8, 6)"
+        },
+        {
+          "en": "(7, 9)",
+          "hi": "(7, 9)"
+        },
+        {
+          "en": "(6, 8)",
+          "hi": "(6, 8)"
+        },
+        {
+          "en": "(-6, -8)",
+          "hi": "(-6, -8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q069",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 3) and (13, 27) for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में बिंदुओं (3, 3) और (13, 27) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q070",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (9) = 0 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में बिंदु (1, 1) से रेखा 5x + 12y + (9) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q071",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 8 = 0 and 5x + 12y + 47 = 0 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में समानांतर रेखाओं 5x + 12y + 8 = 0 तथा 5x + 12y + 47 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q072",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (16, 6) for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में शीर्षों (1, 2), (4, 1) तथा (16, 6) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 7)",
+          "hi": "(3, 7)"
+        },
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(7, 3)",
+          "hi": "(7, 3)"
+        },
+        {
+          "en": "(21, 9)",
+          "hi": "(21, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q073",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/14 + y/3 = 1 and the coordinate axes for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में रेखा x/14 + y/3 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q074",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 2x + 4y = 12 for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में रेखा 2x + 4y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q075",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (7, 7) across the line x + y = 4 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में रेखा x + y = 4 के सापेक्ष बिंदु (7, 7) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 3)",
+          "hi": "(3, 3)"
+        },
+        {
+          "en": "(7, 7)",
+          "hi": "(7, 7)"
+        },
+        {
+          "en": "(-3, -3)",
+          "hi": "(-3, -3)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the image (reflection) of the point (1, 2) in the line x + y − 5 = 0.",
+        "hi": "रेखा x + y − 5 = 0 में बिंदु (1, 2) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(2, 3)",
+          "hi": "(2, 3)"
+        },
+        {
+          "en": "(-1, 0)",
+          "hi": "(-1, 0)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the circumcenter of the triangle with vertices (0, 0), (4, 0), and (0, 6).",
+        "hi": "शीर्षों (0, 0), (4, 0) और (0, 6) वाले त्रिभुज का परिकेंद्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 3)",
+          "hi": "(2, 3)"
+        },
+        {
+          "en": "(0, 0)",
+          "hi": "(0, 0)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(1, 2)",
+          "hi": "(1, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q078",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 7 and 3/4 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में 7 और 3/4 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q079",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 13x² + 10xy + λy² = 0 represent two perpendicular lines for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में λ के किस मान के लिए 13x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-13",
+          "hi": "-13"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q080",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 16) + b(2x − y − 11) = 0 (a, b ∈ ℝ) pass through which fixed point for a competitive exam test item?",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में सभी रेखाएँ a(x + 3y − 16) + b(2x − y − 11) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(7, 3)",
+          "hi": "(7, 3)"
+        },
+        {
+          "en": "(3, 7)",
+          "hi": "(3, 7)"
+        },
+        {
+          "en": "(-7, -3)",
+          "hi": "(-7, -3)"
+        },
+        {
+          "en": "(8, 2)",
+          "hi": "(8, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q081",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (7, 14) internally in ratio 3:3 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में बिंदुओं (1, 2) और (7, 14) को मिलाने वाले रेखाखंड को 3:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q082",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 338 for a competitive exam test item.",
+        "hi": "एक प्रतियोगी परीक्षा प्रश्न में मूल बिंदु से रेखा 5x + 12y = 338 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(10, 24)",
+          "hi": "(10, 24)"
+        },
+        {
+          "en": "(24, 10)",
+          "hi": "(24, 10)"
+        },
+        {
+          "en": "(11, 25)",
+          "hi": "(11, 25)"
+        },
+        {
+          "en": "(-10, -24)",
+          "hi": "(-10, -24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q083",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 4) and (17, 34) in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में बिंदुओं (1, 4) और (17, 34) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q084",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (11) = 0 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में बिंदु (1, 1) से रेखा 8x + 15y + (11) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q085",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 9 = 0 and 8x + 15y + 60 = 0 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में समानांतर रेखाओं 8x + 15y + 9 = 0 तथा 8x + 15y + 60 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q086",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (1, 9) in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में शीर्षों (1, 2), (4, 1) तथा (1, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(6, 12)",
+          "hi": "(6, 12)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q087",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/4 + y/5 = 1 and the coordinate axes in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में रेखा x/4 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q088",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 3x + 4y = 12 in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में रेखा 3x + 4y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q089",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (2, 8) across the line x + y = 6 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में रेखा x + y = 6 के सापेक्ष बिंदु (2, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, -2)",
+          "hi": "(4, -2)"
+        },
+        {
+          "en": "(2, -4)",
+          "hi": "(2, -4)"
+        },
+        {
+          "en": "(2, 8)",
+          "hi": "(2, 8)"
+        },
+        {
+          "en": "(-2, 4)",
+          "hi": "(-2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q090",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 2 and 1/3 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में 2 और 1/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q091",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 15x² + 10xy + λy² = 0 represent two perpendicular lines in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में λ के किस मान के लिए 15x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "-15",
+          "hi": "-15"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 14) + b(2x − y − 0) = 0 (a, b ∈ ℝ) pass through which fixed point in a geometric vector configuration?",
+        "hi": "एक ज्यामितीय सदिश विन्यास में सभी रेखाएँ a(x + 3y − 14) + b(2x − y − 0) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(-2, -4)",
+          "hi": "(-2, -4)"
+        },
+        {
+          "en": "(3, 3)",
+          "hi": "(3, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q093",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (4, 8) internally in ratio 1:2 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में बिंदुओं (1, 2) और (4, 8) को मिलाने वाले रेखाखंड को 1:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q094",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 578 in a geometric vector configuration.",
+        "hi": "एक ज्यामितीय सदिश विन्यास में मूल बिंदु से रेखा 8x + 15y = 578 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(30, 16)",
+          "hi": "(30, 16)"
+        },
+        {
+          "en": "(16, 30)",
+          "hi": "(16, 30)"
+        },
+        {
+          "en": "(17, 31)",
+          "hi": "(17, 31)"
+        },
+        {
+          "en": "(-16, -30)",
+          "hi": "(-16, -30)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q095",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 4) and (14, 20) during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान बिंदुओं (2, 4) और (14, 20) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q096",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (6) = 0 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान बिंदु (1, 1) से रेखा 6x + 8y + (6) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q097",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 10 = 0 and 6x + 8y + 40 = 0 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान समानांतर रेखाओं 6x + 8y + 10 = 0 तथा 6x + 8y + 40 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q098",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (4, 9) during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान शीर्षों (1, 2), (4, 1) तथा (4, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        },
+        {
+          "en": "(9, 12)",
+          "hi": "(9, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q099",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/6 + y/5 = 1 and the coordinate axes during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान रेखा x/6 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q100",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 4x + 4y = 12 during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान रेखा 4x + 4y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q101",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (3, 8) across the line x + y = 8 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान रेखा x + y = 8 के सापेक्ष बिंदु (3, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 0)",
+          "hi": "(5, 0)"
+        },
+        {
+          "en": "(0, -5)",
+          "hi": "(0, -5)"
+        },
+        {
+          "en": "(0, 5)",
+          "hi": "(0, 5)"
+        },
+        {
+          "en": "(3, 8)",
+          "hi": "(3, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q102",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 3 and 1/2 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान 3 और 1/2 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q103",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 17x² + 10xy + λy² = 0 represent two perpendicular lines during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान λ के किस मान के लिए 17x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-17",
+          "hi": "-17"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q104",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 15) + b(2x − y − 2) = 0 (a, b ∈ ℝ) pass through which fixed point during a calculus boundary analysis?",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान सभी रेखाएँ a(x + 3y − 15) + b(2x − y − 2) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(4, 3)",
+          "hi": "(4, 3)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        },
+        {
+          "en": "(-3, -4)",
+          "hi": "(-3, -4)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q105",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 2:2 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 2:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q106",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 6x + 8y = 200 during a calculus boundary analysis.",
+        "hi": "एक कलन सीमा विश्लेषण के दौरान मूल बिंदु से रेखा 6x + 8y = 200 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(16, 12)",
+          "hi": "(16, 12)"
+        },
+        {
+          "en": "(12, 16)",
+          "hi": "(12, 16)"
+        },
+        {
+          "en": "(13, 17)",
+          "hi": "(13, 17)"
+        },
+        {
+          "en": "(-12, -16)",
+          "hi": "(-12, -16)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q107",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 4) and (12, 16) in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में बिंदुओं (3, 4) और (12, 16) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q108",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (8) = 0 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में बिंदु (1, 1) से रेखा 3x + 4y + (8) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q109",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 11 = 0 and 3x + 4y + 31 = 0 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में समानांतर रेखाओं 3x + 4y + 11 = 0 तथा 3x + 4y + 31 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q110",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (7, 9) in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में शीर्षों (1, 2), (4, 1) तथा (7, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 5)",
+          "hi": "(5, 5)"
+        },
+        {
+          "en": "(12, 12)",
+          "hi": "(12, 12)"
+        },
+        {
+          "en": "(4, 4)",
+          "hi": "(4, 4)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q111",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/8 + y/5 = 1 and the coordinate axes in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में रेखा x/8 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q112",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 5x + 4y = 12 in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में रेखा 5x + 4y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-5/4",
+          "hi": "-5/4"
+        },
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q113",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (4, 8) across the line x + y = 2 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में रेखा x + y = 2 के सापेक्ष बिंदु (4, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-2, -6)",
+          "hi": "(-2, -6)"
+        },
+        {
+          "en": "(6, 2)",
+          "hi": "(6, 2)"
+        },
+        {
+          "en": "(-6, -2)",
+          "hi": "(-6, -2)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q114",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 4 and 3/5 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में 4 और 3/5 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q115",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 19x² + 10xy + λy² = 0 represent two perpendicular lines in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में λ के किस मान के लिए 19x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "-19",
+          "hi": "-19"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q116",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 16) + b(2x − y − 4) = 0 (a, b ∈ ℝ) pass through which fixed point in a combinatorics counting task?",
+        "hi": "एक क्रमचय-संचय गणना कार्य में सभी रेखाएँ a(x + 3y − 16) + b(2x − y − 4) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(-4, -4)",
+          "hi": "(-4, -4)"
+        },
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(4, 4)",
+          "hi": "(4, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q117",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 3:2 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 3:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q118",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 75 in a combinatorics counting task.",
+        "hi": "एक क्रमचय-संचय गणना कार्य में मूल बिंदु से रेखा 3x + 4y = 75 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(12, 9)",
+          "hi": "(12, 9)"
+        },
+        {
+          "en": "(10, 13)",
+          "hi": "(10, 13)"
+        },
+        {
+          "en": "(9, 12)",
+          "hi": "(9, 12)"
+        },
+        {
+          "en": "(-9, -12)",
+          "hi": "(-9, -12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q119",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 2) and (16, 38) for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए बिंदुओं (1, 2) और (16, 38) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q120",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (22) = 0 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए बिंदु (1, 1) से रेखा 5x + 12y + (22) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q121",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 12 = 0 and 5x + 12y + 64 = 0 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए समानांतर रेखाओं 5x + 12y + 12 = 0 तथा 5x + 12y + 64 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q122",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (10, 9) for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए शीर्षों (1, 2), (4, 1) तथा (10, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        },
+        {
+          "en": "(6, 5)",
+          "hi": "(6, 5)"
+        },
+        {
+          "en": "(15, 12)",
+          "hi": "(15, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q123",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/10 + y/5 = 1 and the coordinate axes for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए रेखा x/10 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q124",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 6x + 4y = 12 for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए रेखा 6x + 4y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q125",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (5, 8) across the line x + y = 4 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए रेखा x + y = 4 के सापेक्ष बिंदु (5, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-4, -1)",
+          "hi": "(-4, -1)"
+        },
+        {
+          "en": "(-1, -4)",
+          "hi": "(-1, -4)"
+        },
+        {
+          "en": "(4, 1)",
+          "hi": "(4, 1)"
+        },
+        {
+          "en": "(5, 8)",
+          "hi": "(5, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q126",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 5 and 2/3 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए 5 और 2/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q127",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 21x² + 10xy + λy² = 0 represent two perpendicular lines for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए λ के किस मान के लिए 21x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-21",
+          "hi": "-21"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q128",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 17) + b(2x − y − 6) = 0 (a, b ∈ ℝ) pass through which fixed point for a probability experiment?",
+        "hi": "एक प्रायिकता प्रयोग के लिए सभी रेखाएँ a(x + 3y − 17) + b(2x − y − 6) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        },
+        {
+          "en": "(-5, -4)",
+          "hi": "(-5, -4)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q129",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 1:3 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 1:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q130",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 507 for a probability experiment.",
+        "hi": "एक प्रायिकता प्रयोग के लिए मूल बिंदु से रेखा 5x + 12y = 507 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(36, 15)",
+          "hi": "(36, 15)"
+        },
+        {
+          "en": "(16, 37)",
+          "hi": "(16, 37)"
+        },
+        {
+          "en": "(15, 36)",
+          "hi": "(15, 36)"
+        },
+        {
+          "en": "(-15, -36)",
+          "hi": "(-15, -36)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q131",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 2) and (26, 47) in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में बिंदुओं (2, 2) और (26, 47) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q132",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (28) = 0 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में बिंदु (1, 1) से रेखा 8x + 15y + (28) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q133",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 13 = 0 and 8x + 15y + 81 = 0 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में समानांतर रेखाओं 8x + 15y + 13 = 0 तथा 8x + 15y + 81 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q134",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (13, 9) in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में शीर्षों (1, 2), (4, 1) तथा (13, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(7, 5)",
+          "hi": "(7, 5)"
+        },
+        {
+          "en": "(18, 12)",
+          "hi": "(18, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q135",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/12 + y/5 = 1 and the coordinate axes in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में रेखा x/12 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q136",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 2x + 5y = 12 in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में रेखा 2x + 5y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "-5/2",
+          "hi": "-5/2"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q137",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (6, 8) across the line x + y = 6 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में रेखा x + y = 6 के सापेक्ष बिंदु (6, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-2, 0)",
+          "hi": "(-2, 0)"
+        },
+        {
+          "en": "(0, -2)",
+          "hi": "(0, -2)"
+        },
+        {
+          "en": "(2, 0)",
+          "hi": "(2, 0)"
+        },
+        {
+          "en": "(6, 8)",
+          "hi": "(6, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q138",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 6 and 5/7 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में 6 और 5/7 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q139",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 23x² + 10xy + λy² = 0 represent two perpendicular lines in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में λ के किस मान के लिए 23x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "-23",
+          "hi": "-23"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q140",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 18) + b(2x − y − 8) = 0 (a, b ∈ ℝ) pass through which fixed point in an Olympiad warm-up question?",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में सभी रेखाएँ a(x + 3y − 18) + b(2x − y − 8) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(-6, -4)",
+          "hi": "(-6, -4)"
+        },
+        {
+          "en": "(7, 3)",
+          "hi": "(7, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q141",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 2:3 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 2:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q142",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 867 in an Olympiad warm-up question.",
+        "hi": "एक ओलंपियाड अभ्यास प्रश्न में मूल बिंदु से रेखा 8x + 15y = 867 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(45, 24)",
+          "hi": "(45, 24)"
+        },
+        {
+          "en": "(24, 45)",
+          "hi": "(24, 45)"
+        },
+        {
+          "en": "(25, 46)",
+          "hi": "(25, 46)"
+        },
+        {
+          "en": "(-24, -45)",
+          "hi": "(-24, -45)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q143",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 2) and (21, 26) within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में बिंदुओं (3, 2) और (21, 26) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q144",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (16) = 0 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में बिंदु (1, 1) से रेखा 6x + 8y + (16) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q145",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 14 = 0 and 6x + 8y + 54 = 0 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में समानांतर रेखाओं 6x + 8y + 14 = 0 तथा 6x + 8y + 54 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q146",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (16, 9) within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में शीर्षों (1, 2), (4, 1) तथा (16, 9) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(8, 5)",
+          "hi": "(8, 5)"
+        },
+        {
+          "en": "(7, 4)",
+          "hi": "(7, 4)"
+        },
+        {
+          "en": "(21, 12)",
+          "hi": "(21, 12)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q147",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/14 + y/5 = 1 and the coordinate axes within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में रेखा x/14 + y/5 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q148",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 3x + 5y = 12 within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में रेखा 3x + 5y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        },
+        {
+          "en": "-5/3",
+          "hi": "-5/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q149",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (7, 8) across the line x + y = 8 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में रेखा x + y = 8 के सापेक्ष बिंदु (7, 8) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, 0)",
+          "hi": "(1, 0)"
+        },
+        {
+          "en": "(0, -1)",
+          "hi": "(0, -1)"
+        },
+        {
+          "en": "(0, 1)",
+          "hi": "(0, 1)"
+        },
+        {
+          "en": "(7, 8)",
+          "hi": "(7, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q150",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 7 and 3/4 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में 7 और 3/4 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "For all real values of a and b, the family of lines (a + b)x + (b − a)y − -1a − 3b = 0 passes through a fixed point. Find its coordinates.",
+        "hi": "a और b के सभी वास्तविक मानों के लिए रेखा-कुल (a + b)x + (b − a)y − -1a − 3b = 0 एक स्थिर बिंदु से गुजरता है। उसके निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-1, -2)",
+          "hi": "(-1, -2)"
+        },
+        {
+          "en": "(-1, 3)",
+          "hi": "(-1, 3)"
+        },
+        {
+          "en": "(2, 1)",
+          "hi": "(2, 1)"
+        },
+        {
+          "en": "(1, 2)",
+          "hi": "(1, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the equation of the bisector of the ACUTE angle between the lines 3x + 4y − 7 = 0 and 4x + 3y − 7 = 0.",
+        "hi": "रेखाओं 3x + 4y − 7 = 0 और 4x + 3y − 7 = 0 के बीच न्यूनकोण के समद्विभाजक का समीकरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "x − y = 0",
+          "hi": "x − y = 0"
+        },
+        {
+          "en": "7x + y − 14 = 0",
+          "hi": "7x + y − 14 = 0"
+        },
+        {
+          "en": "x + y − 2 = 0",
+          "hi": "x + y − 2 = 0"
+        },
+        {
+          "en": "x + 7y − 14 = 0",
+          "hi": "x + 7y − 14 = 0"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q153",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 25x² + 10xy + λy² = 0 represent two perpendicular lines within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में λ के किस मान के लिए 25x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "-25",
+          "hi": "-25"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q154",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 19) + b(2x − y − 10) = 0 (a, b ∈ ℝ) pass through which fixed point within a linear transformation study?",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में सभी रेखाएँ a(x + 3y − 19) + b(2x − y − 10) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(-7, -4)",
+          "hi": "(-7, -4)"
+        },
+        {
+          "en": "(7, 4)",
+          "hi": "(7, 4)"
+        },
+        {
+          "en": "(8, 3)",
+          "hi": "(8, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q155",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (7, 14) internally in ratio 3:3 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में बिंदुओं (1, 2) और (7, 14) को मिलाने वाले रेखाखंड को 3:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q156",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 6x + 8y = 300 within a linear transformation study.",
+        "hi": "एक रैखिक रूपांतरण अध्ययन में मूल बिंदु से रेखा 6x + 8y = 300 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(18, 24)",
+          "hi": "(18, 24)"
+        },
+        {
+          "en": "(24, 18)",
+          "hi": "(24, 18)"
+        },
+        {
+          "en": "(19, 25)",
+          "hi": "(19, 25)"
+        },
+        {
+          "en": "(-18, -24)",
+          "hi": "(-18, -24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q157",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 3) and (13, 19) for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए बिंदुओं (1, 3) और (13, 19) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q158",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (13) = 0 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए बिंदु (1, 1) से रेखा 3x + 4y + (13) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q159",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 15 = 0 and 3x + 4y + 40 = 0 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए समानांतर रेखाओं 3x + 4y + 15 = 0 तथा 3x + 4y + 40 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q160",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (1, 12) for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए शीर्षों (1, 2), (4, 1) तथा (1, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 2)",
+          "hi": "(5, 2)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(2, 5)",
+          "hi": "(2, 5)"
+        },
+        {
+          "en": "(6, 15)",
+          "hi": "(6, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q161",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/4 + y/7 = 1 and the coordinate axes for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए रेखा x/4 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q162",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 4x + 5y = 12 for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए रेखा 4x + 5y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "-5/4",
+          "hi": "-5/4"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q163",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (2, 9) across the line x + y = 2 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए रेखा x + y = 2 के सापेक्ष बिंदु (2, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(0, -7)",
+          "hi": "(0, -7)"
+        },
+        {
+          "en": "(7, 0)",
+          "hi": "(7, 0)"
+        },
+        {
+          "en": "(-7, 0)",
+          "hi": "(-7, 0)"
+        },
+        {
+          "en": "(2, 9)",
+          "hi": "(2, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q164",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 2 and 1/3 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए 2 और 1/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q165",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 27x² + 10xy + λy² = 0 represent two perpendicular lines for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए λ के किस मान के लिए 27x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "-27",
+          "hi": "-27"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q166",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 17) + b(2x − y − -1) = 0 (a, b ∈ ℝ) pass through which fixed point for a real-valued function domain?",
+        "hi": "एक वास्तविक फलन प्रांत के लिए सभी रेखाएँ a(x + 3y − 17) + b(2x − y − -1) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 2)",
+          "hi": "(5, 2)"
+        },
+        {
+          "en": "(2, 5)",
+          "hi": "(2, 5)"
+        },
+        {
+          "en": "(-2, -5)",
+          "hi": "(-2, -5)"
+        },
+        {
+          "en": "(3, 4)",
+          "hi": "(3, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q167",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (4, 8) internally in ratio 1:2 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए बिंदुओं (1, 2) और (4, 8) को मिलाने वाले रेखाखंड को 1:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q168",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 100 for a real-valued function domain.",
+        "hi": "एक वास्तविक फलन प्रांत के लिए मूल बिंदु से रेखा 3x + 4y = 100 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(16, 12)",
+          "hi": "(16, 12)"
+        },
+        {
+          "en": "(12, 16)",
+          "hi": "(12, 16)"
+        },
+        {
+          "en": "(13, 17)",
+          "hi": "(13, 17)"
+        },
+        {
+          "en": "(-12, -16)",
+          "hi": "(-12, -16)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q169",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 3) and (22, 51) during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान बिंदुओं (2, 3) और (22, 51) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q170",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (35) = 0 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान बिंदु (1, 1) से रेखा 5x + 12y + (35) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q171",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 16 = 0 and 5x + 12y + 81 = 0 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान समानांतर रेखाओं 5x + 12y + 16 = 0 तथा 5x + 12y + 81 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q172",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (4, 12) during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान शीर्षों (1, 2), (4, 1) तथा (4, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(9, 15)",
+          "hi": "(9, 15)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q173",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/6 + y/7 = 1 and the coordinate axes during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान रेखा x/6 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q174",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 5x + 5y = 12 during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान रेखा 5x + 5y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q175",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (3, 9) across the line x + y = 4 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान रेखा x + y = 4 के सापेक्ष बिंदु (3, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-5, 1)",
+          "hi": "(-5, 1)"
+        },
+        {
+          "en": "(1, -5)",
+          "hi": "(1, -5)"
+        },
+        {
+          "en": "(5, -1)",
+          "hi": "(5, -1)"
+        },
+        {
+          "en": "(3, 9)",
+          "hi": "(3, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q176",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 3 and 1/2 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान 3 और 1/2 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q177",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 29x² + 10xy + λy² = 0 represent two perpendicular lines during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान λ के किस मान के लिए 29x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-29",
+          "hi": "-29"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 18) + b(2x − y − 1) = 0 (a, b ∈ ℝ) pass through which fixed point during a sequence convergence check?",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान सभी रेखाएँ a(x + 3y − 18) + b(2x − y − 1) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        },
+        {
+          "en": "(-3, -5)",
+          "hi": "(-3, -5)"
+        },
+        {
+          "en": "(4, 4)",
+          "hi": "(4, 4)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q179",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 2:2 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 2:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q180",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 676 during a sequence convergence check.",
+        "hi": "एक अनुक्रम अभिसरण जाँच के दौरान मूल बिंदु से रेखा 5x + 12y = 676 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(48, 20)",
+          "hi": "(48, 20)"
+        },
+        {
+          "en": "(21, 49)",
+          "hi": "(21, 49)"
+        },
+        {
+          "en": "(20, 48)",
+          "hi": "(20, 48)"
+        },
+        {
+          "en": "(-20, -48)",
+          "hi": "(-20, -48)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q181",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 3) and (35, 63) in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में बिंदुओं (3, 3) और (35, 63) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q182",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (45) = 0 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में बिंदु (1, 1) से रेखा 8x + 15y + (45) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q183",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 17 = 0 and 8x + 15y + 102 = 0 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में समानांतर रेखाओं 8x + 15y + 17 = 0 तथा 8x + 15y + 102 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q184",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (7, 12) in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में शीर्षों (1, 2), (4, 1) तथा (7, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(5, 6)",
+          "hi": "(5, 6)"
+        },
+        {
+          "en": "(12, 15)",
+          "hi": "(12, 15)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q185",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/8 + y/7 = 1 and the coordinate axes in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में रेखा x/8 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q186",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 6x + 5y = 12 in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में रेखा 6x + 5y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-6/5",
+          "hi": "-6/5"
+        },
+        {
+          "en": "-5/6",
+          "hi": "-5/6"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q187",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (4, 9) across the line x + y = 6 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में रेखा x + y = 6 के सापेक्ष बिंदु (4, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, -3)",
+          "hi": "(2, -3)"
+        },
+        {
+          "en": "(3, -2)",
+          "hi": "(3, -2)"
+        },
+        {
+          "en": "(4, 9)",
+          "hi": "(4, 9)"
+        },
+        {
+          "en": "(-3, 2)",
+          "hi": "(-3, 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q188",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 4 and 3/5 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में 4 और 3/5 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q189",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 31x² + 10xy + λy² = 0 represent two perpendicular lines in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में λ के किस मान के लिए 31x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "-31",
+          "hi": "-31"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 19) + b(2x − y − 3) = 0 (a, b ∈ ℝ) pass through which fixed point in a planar locus investigation?",
+        "hi": "एक समतलीय बिंदुपथ जाँच में सभी रेखाएँ a(x + 3y − 19) + b(2x − y − 3) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        },
+        {
+          "en": "(5, 4)",
+          "hi": "(5, 4)"
+        },
+        {
+          "en": "(-4, -5)",
+          "hi": "(-4, -5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q191",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 3:2 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 3:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q192",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 1156 in a planar locus investigation.",
+        "hi": "एक समतलीय बिंदुपथ जाँच में मूल बिंदु से रेखा 8x + 15y = 1156 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(60, 32)",
+          "hi": "(60, 32)"
+        },
+        {
+          "en": "(33, 61)",
+          "hi": "(33, 61)"
+        },
+        {
+          "en": "(32, 60)",
+          "hi": "(32, 60)"
+        },
+        {
+          "en": "(-32, -60)",
+          "hi": "(-32, -60)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q193",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 4) and (25, 36) for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए बिंदुओं (1, 4) और (25, 36) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q194",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (26) = 0 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए बिंदु (1, 1) से रेखा 6x + 8y + (26) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q195",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 18 = 0 and 6x + 8y + 68 = 0 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए समानांतर रेखाओं 6x + 8y + 18 = 0 तथा 6x + 8y + 68 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q196",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (10, 12) for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए शीर्षों (1, 2), (4, 1) तथा (10, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 6)",
+          "hi": "(6, 6)"
+        },
+        {
+          "en": "(15, 15)",
+          "hi": "(15, 15)"
+        },
+        {
+          "en": "(5, 5)",
+          "hi": "(5, 5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q197",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/10 + y/7 = 1 and the coordinate axes for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए रेखा x/10 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q198",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 2x + 6y = 12 for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए रेखा 2x + 6y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q199",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (5, 9) across the line x + y = 8 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए रेखा x + y = 8 के सापेक्ष बिंदु (5, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, -1)",
+          "hi": "(3, -1)"
+        },
+        {
+          "en": "(1, -3)",
+          "hi": "(1, -3)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(-1, 3)",
+          "hi": "(-1, 3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q200",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 5 and 2/3 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए 5 और 2/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q201",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 33x² + 10xy + λy² = 0 represent two perpendicular lines for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए λ के किस मान के लिए 33x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-33",
+          "hi": "-33"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q202",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 20) + b(2x − y − 5) = 0 (a, b ∈ ℝ) pass through which fixed point for an initial-value differential system?",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए सभी रेखाएँ a(x + 3y − 20) + b(2x − y − 5) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(-5, -5)",
+          "hi": "(-5, -5)"
+        },
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(5, 5)",
+          "hi": "(5, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q203",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 1:3 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 1:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q204",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 6x + 8y = 400 for an initial-value differential system.",
+        "hi": "एक प्रारंभिक-मान अवकल निकाय के लिए मूल बिंदु से रेखा 6x + 8y = 400 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(32, 24)",
+          "hi": "(32, 24)"
+        },
+        {
+          "en": "(25, 33)",
+          "hi": "(25, 33)"
+        },
+        {
+          "en": "(24, 32)",
+          "hi": "(24, 32)"
+        },
+        {
+          "en": "(-24, -32)",
+          "hi": "(-24, -32)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q205",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 4) and (17, 24) within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में बिंदुओं (2, 4) और (17, 24) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q206",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (18) = 0 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में बिंदु (1, 1) से रेखा 3x + 4y + (18) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q207",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 19 = 0 and 3x + 4y + 49 = 0 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में समानांतर रेखाओं 3x + 4y + 19 = 0 तथा 3x + 4y + 49 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q208",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (13, 12) within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में शीर्षों (1, 2), (4, 1) तथा (13, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 6)",
+          "hi": "(5, 6)"
+        },
+        {
+          "en": "(7, 6)",
+          "hi": "(7, 6)"
+        },
+        {
+          "en": "(18, 15)",
+          "hi": "(18, 15)"
+        },
+        {
+          "en": "(6, 5)",
+          "hi": "(6, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q209",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/12 + y/7 = 1 and the coordinate axes within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में रेखा x/12 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q210",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 3x + 6y = 12 within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में रेखा 3x + 6y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q211",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (6, 9) across the line x + y = 2 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में रेखा x + y = 2 के सापेक्ष बिंदु (6, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-4, -7)",
+          "hi": "(-4, -7)"
+        },
+        {
+          "en": "(7, 4)",
+          "hi": "(7, 4)"
+        },
+        {
+          "en": "(6, 9)",
+          "hi": "(6, 9)"
+        },
+        {
+          "en": "(-7, -4)",
+          "hi": "(-7, -4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q212",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 6 and 5/7 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में 6 और 5/7 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q213",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 35x² + 10xy + λy² = 0 represent two perpendicular lines within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में λ के किस मान के लिए 35x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "-35",
+          "hi": "-35"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q214",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 21) + b(2x − y − 7) = 0 (a, b ∈ ℝ) pass through which fixed point within a symmetric algebraic identity?",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में सभी रेखाएँ a(x + 3y − 21) + b(2x − y − 7) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 6)",
+          "hi": "(5, 6)"
+        },
+        {
+          "en": "(-6, -5)",
+          "hi": "(-6, -5)"
+        },
+        {
+          "en": "(6, 5)",
+          "hi": "(6, 5)"
+        },
+        {
+          "en": "(7, 4)",
+          "hi": "(7, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q215",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 2:3 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 2:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q216",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 125 within a symmetric algebraic identity.",
+        "hi": "एक सममित बीजगणितीय सर्वसमिका में मूल बिंदु से रेखा 3x + 4y = 125 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(20, 15)",
+          "hi": "(20, 15)"
+        },
+        {
+          "en": "(16, 21)",
+          "hi": "(16, 21)"
+        },
+        {
+          "en": "(15, 20)",
+          "hi": "(15, 20)"
+        },
+        {
+          "en": "(-15, -20)",
+          "hi": "(-15, -20)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q217",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 4) and (28, 64) during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान बिंदुओं (3, 4) और (28, 64) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q218",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (48) = 0 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान बिंदु (1, 1) से रेखा 5x + 12y + (48) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q219",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 20 = 0 and 5x + 12y + 98 = 0 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान समानांतर रेखाओं 5x + 12y + 20 = 0 तथा 5x + 12y + 98 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q220",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (16, 12) during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान शीर्षों (1, 2), (4, 1) तथा (16, 12) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(5, 7)",
+          "hi": "(5, 7)"
+        },
+        {
+          "en": "(7, 5)",
+          "hi": "(7, 5)"
+        },
+        {
+          "en": "(8, 6)",
+          "hi": "(8, 6)"
+        },
+        {
+          "en": "(21, 15)",
+          "hi": "(21, 15)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q221",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/14 + y/7 = 1 and the coordinate axes during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान रेखा x/14 + y/7 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q222",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 4x + 6y = 12 during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान रेखा 4x + 6y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q223",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (7, 9) across the line x + y = 4 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान रेखा x + y = 4 के सापेक्ष बिंदु (7, 9) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-5, -3)",
+          "hi": "(-5, -3)"
+        },
+        {
+          "en": "(-3, -5)",
+          "hi": "(-3, -5)"
+        },
+        {
+          "en": "(5, 3)",
+          "hi": "(5, 3)"
+        },
+        {
+          "en": "(7, 9)",
+          "hi": "(7, 9)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q224",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 7 and 3/4 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान 7 और 3/4 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q225",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 37x² + 10xy + λy² = 0 represent two perpendicular lines during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान λ के किस मान के लिए 37x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-37",
+          "hi": "-37"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Pair of lines): Find the area of the triangle formed by the pair of lines x² − 4xy + y² = 0 and the line x + y = 6.",
+        "hi": "ओलंपियाड स्तर (सरल रेखा युग्म): रेखा-युग्म x² − 4xy + y² = 0 तथा रेखा x + y = 6 द्वारा निर्मित त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6√3",
+          "hi": "6√3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12√3",
+          "hi": "12√3"
+        },
+        {
+          "en": "3√3",
+          "hi": "3√3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Reflection principle): Points A(1, 3) and B(7, 5) lie in the first quadrant, and P is a variable point on the x-axis. Find the minimum possible value of PA + PB.",
+        "hi": "ओलंपियाड स्तर (परावर्तन सिद्धांत): प्रथम चतुर्थांश में बिंदु A(1, 3) और B(7, 5) स्थित हैं तथा P x-अक्ष पर एक चर बिंदु है। PA + PB का न्यूनतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q228",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 22) + b(2x − y − 9) = 0 (a, b ∈ ℝ) pass through which fixed point during a quantitative reasoning drill?",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान सभी रेखाएँ a(x + 3y − 22) + b(2x − y − 9) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 7)",
+          "hi": "(5, 7)"
+        },
+        {
+          "en": "(7, 5)",
+          "hi": "(7, 5)"
+        },
+        {
+          "en": "(-7, -5)",
+          "hi": "(-7, -5)"
+        },
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q229",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (7, 14) internally in ratio 3:3 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान बिंदुओं (1, 2) और (7, 14) को मिलाने वाले रेखाखंड को 3:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q230",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 845 during a quantitative reasoning drill.",
+        "hi": "एक मात्रात्मक तर्क अभ्यास के दौरान मूल बिंदु से रेखा 5x + 12y = 845 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(60, 25)",
+          "hi": "(60, 25)"
+        },
+        {
+          "en": "(26, 61)",
+          "hi": "(26, 61)"
+        },
+        {
+          "en": "(25, 60)",
+          "hi": "(25, 60)"
+        },
+        {
+          "en": "(-25, -60)",
+          "hi": "(-25, -60)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q231",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 2) and (41, 77) in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में बिंदुओं (1, 2) और (41, 77) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q232",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (62) = 0 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में बिंदु (1, 1) से रेखा 8x + 15y + (62) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q233",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 21 = 0 and 8x + 15y + 123 = 0 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में समानांतर रेखाओं 8x + 15y + 21 = 0 तथा 8x + 15y + 123 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q234",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (1, 15) in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में शीर्षों (1, 2), (4, 1) तथा (1, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 2)",
+          "hi": "(6, 2)"
+        },
+        {
+          "en": "(3, 7)",
+          "hi": "(3, 7)"
+        },
+        {
+          "en": "(2, 6)",
+          "hi": "(2, 6)"
+        },
+        {
+          "en": "(6, 18)",
+          "hi": "(6, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q235",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/4 + y/9 = 1 and the coordinate axes in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में रेखा x/4 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q236",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 5x + 6y = 12 in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में रेखा 5x + 6y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-5/6",
+          "hi": "-5/6"
+        },
+        {
+          "en": "-6/5",
+          "hi": "-6/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q237",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (2, 10) across the line x + y = 6 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में रेखा x + y = 6 के सापेक्ष बिंदु (2, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, -4)",
+          "hi": "(4, -4)"
+        },
+        {
+          "en": "(2, 10)",
+          "hi": "(2, 10)"
+        },
+        {
+          "en": "(-4, 4)",
+          "hi": "(-4, 4)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q238",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 2 and 1/3 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में 2 और 1/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q239",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 39x² + 10xy + λy² = 0 represent two perpendicular lines in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में λ के किस मान के लिए 39x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "-39",
+          "hi": "-39"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q240",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 20) + b(2x − y − -2) = 0 (a, b ∈ ℝ) pass through which fixed point in an Euclidean plane construction?",
+        "hi": "एक यूक्लिडीय समतल रचना में सभी रेखाएँ a(x + 3y − 20) + b(2x − y − -2) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(6, 2)",
+          "hi": "(6, 2)"
+        },
+        {
+          "en": "(-2, -6)",
+          "hi": "(-2, -6)"
+        },
+        {
+          "en": "(2, 6)",
+          "hi": "(2, 6)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q241",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (4, 8) internally in ratio 1:2 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में बिंदुओं (1, 2) और (4, 8) को मिलाने वाले रेखाखंड को 1:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q242",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 1445 in an Euclidean plane construction.",
+        "hi": "एक यूक्लिडीय समतल रचना में मूल बिंदु से रेखा 8x + 15y = 1445 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(75, 40)",
+          "hi": "(75, 40)"
+        },
+        {
+          "en": "(40, 75)",
+          "hi": "(40, 75)"
+        },
+        {
+          "en": "(41, 76)",
+          "hi": "(41, 76)"
+        },
+        {
+          "en": "(-40, -75)",
+          "hi": "(-40, -75)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q243",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 2) and (32, 42) for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में बिंदुओं (2, 2) और (32, 42) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q244",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (36) = 0 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में बिंदु (1, 1) से रेखा 6x + 8y + (36) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q245",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 22 = 0 and 6x + 8y + 82 = 0 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में समानांतर रेखाओं 6x + 8y + 22 = 0 तथा 6x + 8y + 82 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q246",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (4, 15) for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में शीर्षों (1, 2), (4, 1) तथा (4, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(9, 18)",
+          "hi": "(9, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q247",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/6 + y/9 = 1 and the coordinate axes for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में रेखा x/6 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q248",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 6x + 6y = 12 for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में रेखा 6x + 6y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q249",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (3, 10) across the line x + y = 8 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में रेखा x + y = 8 के सापेक्ष बिंदु (3, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-2, 5)",
+          "hi": "(-2, 5)"
+        },
+        {
+          "en": "(5, -2)",
+          "hi": "(5, -2)"
+        },
+        {
+          "en": "(2, -5)",
+          "hi": "(2, -5)"
+        },
+        {
+          "en": "(3, 10)",
+          "hi": "(3, 10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q250",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 3 and 1/2 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में 3 और 1/2 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q251",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 41x² + 10xy + λy² = 0 represent two perpendicular lines for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में λ के किस मान के लिए 41x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "-41",
+          "hi": "-41"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q252",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 21) + b(2x − y − 0) = 0 (a, b ∈ ℝ) pass through which fixed point for a stochastic trial evaluation?",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में सभी रेखाएँ a(x + 3y − 21) + b(2x − y − 0) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(-3, -6)",
+          "hi": "(-3, -6)"
+        },
+        {
+          "en": "(4, 5)",
+          "hi": "(4, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q253",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 2:2 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 2:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q254",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 6x + 8y = 500 for a stochastic trial evaluation.",
+        "hi": "एक यादृच्छिक परीक्षण मूल्यांकन में मूल बिंदु से रेखा 6x + 8y = 500 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(40, 30)",
+          "hi": "(40, 30)"
+        },
+        {
+          "en": "(31, 41)",
+          "hi": "(31, 41)"
+        },
+        {
+          "en": "(-30, -40)",
+          "hi": "(-30, -40)"
+        },
+        {
+          "en": "(30, 40)",
+          "hi": "(30, 40)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q255",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 2) and (21, 26) within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में बिंदुओं (3, 2) और (21, 26) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q256",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 3x + 4y + (23) = 0 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में बिंदु (1, 1) से रेखा 3x + 4y + (23) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q257",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 3x + 4y + 23 = 0 and 3x + 4y + 58 = 0 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में समानांतर रेखाओं 3x + 4y + 23 = 0 तथा 3x + 4y + 58 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q258",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (7, 15) within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में शीर्षों (1, 2), (4, 1) तथा (7, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(5, 7)",
+          "hi": "(5, 7)"
+        },
+        {
+          "en": "(12, 18)",
+          "hi": "(12, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q259",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/8 + y/9 = 1 and the coordinate axes within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में रेखा x/8 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q260",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 2x + 7y = 12 within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में रेखा 2x + 7y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-2/7",
+          "hi": "-2/7"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "-7/2",
+          "hi": "-7/2"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q261",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (4, 10) across the line x + y = 2 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में रेखा x + y = 2 के सापेक्ष बिंदु (4, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-2, -8)",
+          "hi": "(-2, -8)"
+        },
+        {
+          "en": "(-8, -2)",
+          "hi": "(-8, -2)"
+        },
+        {
+          "en": "(8, 2)",
+          "hi": "(8, 2)"
+        },
+        {
+          "en": "(4, 10)",
+          "hi": "(4, 10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q262",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 4 and 3/5 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में 4 और 3/5 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q263",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 43x² + 10xy + λy² = 0 represent two perpendicular lines within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में λ के किस मान के लिए 43x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "-43",
+          "hi": "-43"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q264",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 22) + b(2x − y − 2) = 0 (a, b ∈ ℝ) pass through which fixed point within a finite series summation?",
+        "hi": "एक परिमित श्रेणी योगफल में सभी रेखाएँ a(x + 3y − 22) + b(2x − y − 2) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(6, 4)",
+          "hi": "(6, 4)"
+        },
+        {
+          "en": "(4, 6)",
+          "hi": "(4, 6)"
+        },
+        {
+          "en": "(-4, -6)",
+          "hi": "(-4, -6)"
+        },
+        {
+          "en": "(5, 5)",
+          "hi": "(5, 5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q265",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 3:2 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 3:2 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(4, 8)",
+          "hi": "(4, 8)"
+        },
+        {
+          "en": "(8, 4)",
+          "hi": "(8, 4)"
+        },
+        {
+          "en": "(5, 9)",
+          "hi": "(5, 9)"
+        },
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q266",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 3x + 4y = 150 within a finite series summation.",
+        "hi": "एक परिमित श्रेणी योगफल में मूल बिंदु से रेखा 3x + 4y = 150 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(24, 18)",
+          "hi": "(24, 18)"
+        },
+        {
+          "en": "(19, 25)",
+          "hi": "(19, 25)"
+        },
+        {
+          "en": "(-18, -24)",
+          "hi": "(-18, -24)"
+        },
+        {
+          "en": "(18, 24)",
+          "hi": "(18, 24)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q267",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (1, 3) and (31, 75) during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान बिंदुओं (1, 3) और (31, 75) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q268",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 5x + 12y + (61) = 0 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान बिंदु (1, 1) से रेखा 5x + 12y + (61) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q269",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 5x + 12y + 24 = 0 and 5x + 12y + 115 = 0 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान समानांतर रेखाओं 5x + 12y + 24 = 0 तथा 5x + 12y + 115 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91",
+          "hi": "91"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q270",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (10, 15) during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान शीर्षों (1, 2), (4, 1) तथा (10, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 5)",
+          "hi": "(6, 5)"
+        },
+        {
+          "en": "(6, 7)",
+          "hi": "(6, 7)"
+        },
+        {
+          "en": "(15, 18)",
+          "hi": "(15, 18)"
+        },
+        {
+          "en": "(5, 6)",
+          "hi": "(5, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q271",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/10 + y/9 = 1 and the coordinate axes during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान रेखा x/10 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q272",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 3x + 7y = 12 during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान रेखा 3x + 7y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-3/7",
+          "hi": "-3/7"
+        },
+        {
+          "en": "-7/3",
+          "hi": "-7/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q273",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (5, 10) across the line x + y = 4 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान रेखा x + y = 4 के सापेक्ष बिंदु (5, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(-1, -6)",
+          "hi": "(-1, -6)"
+        },
+        {
+          "en": "(6, 1)",
+          "hi": "(6, 1)"
+        },
+        {
+          "en": "(-6, -1)",
+          "hi": "(-6, -1)"
+        },
+        {
+          "en": "(5, 10)",
+          "hi": "(5, 10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q274",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 5 and 2/3 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान 5 और 2/3 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q275",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 45x² + 10xy + λy² = 0 represent two perpendicular lines during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान λ के किस मान के लिए 45x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "-45",
+          "hi": "-45"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q276",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 23) + b(2x − y − 4) = 0 (a, b ∈ ℝ) pass through which fixed point during an optimization problem?",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान सभी रेखाएँ a(x + 3y − 23) + b(2x − y − 4) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(5, 6)",
+          "hi": "(5, 6)"
+        },
+        {
+          "en": "(6, 5)",
+          "hi": "(6, 5)"
+        },
+        {
+          "en": "(-5, -6)",
+          "hi": "(-5, -6)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q277",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (5, 10) internally in ratio 1:3 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान बिंदुओं (1, 2) और (5, 10) को मिलाने वाले रेखाखंड को 1:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(2, 4)",
+          "hi": "(2, 4)"
+        },
+        {
+          "en": "(4, 2)",
+          "hi": "(4, 2)"
+        },
+        {
+          "en": "(3, 5)",
+          "hi": "(3, 5)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q278",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 5x + 12y = 1014 during an optimization problem.",
+        "hi": "एक इष्टतमीकरण प्रश्न के दौरान मूल बिंदु से रेखा 5x + 12y = 1014 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(72, 30)",
+          "hi": "(72, 30)"
+        },
+        {
+          "en": "(31, 73)",
+          "hi": "(31, 73)"
+        },
+        {
+          "en": "(30, 72)",
+          "hi": "(30, 72)"
+        },
+        {
+          "en": "(-30, -72)",
+          "hi": "(-30, -72)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q279",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (2, 3) and (50, 93) in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में बिंदुओं (2, 3) और (50, 93) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "138",
+          "hi": "138"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q280",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 8x + 15y + (79) = 0 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में बिंदु (1, 1) से रेखा 8x + 15y + (79) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q281",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 8x + 15y + 25 = 0 and 8x + 15y + 144 = 0 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में समानांतर रेखाओं 8x + 15y + 25 = 0 तथा 8x + 15y + 144 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "119",
+          "hi": "119"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q282",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (13, 15) in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में शीर्षों (1, 2), (4, 1) तथा (13, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 6)",
+          "hi": "(6, 6)"
+        },
+        {
+          "en": "(7, 7)",
+          "hi": "(7, 7)"
+        },
+        {
+          "en": "(18, 18)",
+          "hi": "(18, 18)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q283",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/12 + y/9 = 1 and the coordinate axes in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में रेखा x/12 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q284",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 4x + 7y = 12 in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में रेखा 4x + 7y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-4/7",
+          "hi": "-4/7"
+        },
+        {
+          "en": "-7/4",
+          "hi": "-7/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q285",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (6, 10) across the line x + y = 6 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में रेखा x + y = 6 के सापेक्ष बिंदु (6, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(0, -4)",
+          "hi": "(0, -4)"
+        },
+        {
+          "en": "(-4, 0)",
+          "hi": "(-4, 0)"
+        },
+        {
+          "en": "(4, 0)",
+          "hi": "(4, 0)"
+        },
+        {
+          "en": "(6, 10)",
+          "hi": "(6, 10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q286",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 6 and 5/7 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में 6 और 5/7 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q287",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 47x² + 10xy + λy² = 0 represent two perpendicular lines in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में λ के किस मान के लिए 47x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "-47",
+          "hi": "-47"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q288",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 24) + b(2x − y − 6) = 0 (a, b ∈ ℝ) pass through which fixed point in a vector space projection?",
+        "hi": "एक सदिश समष्टि प्रक्षेप में सभी रेखाएँ a(x + 3y − 24) + b(2x − y − 6) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(-6, -6)",
+          "hi": "(-6, -6)"
+        },
+        {
+          "en": "(7, 5)",
+          "hi": "(7, 5)"
+        },
+        {
+          "en": "(6, 6)",
+          "hi": "(6, 6)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q289",
+      "difficulty": "Easy",
+      "topic": "Section Formula",
+      "subtopic": "Internal Ratio Point",
+      "question": {
+        "en": "Find the point dividing the segment from (1, 2) to (6, 12) internally in ratio 2:3 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में बिंदुओं (1, 2) और (6, 12) को मिलाने वाले रेखाखंड को 2:3 के अनुपात में अंतः विभाजित करने वाला बिंदु ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(6, 3)",
+          "hi": "(6, 3)"
+        },
+        {
+          "en": "(4, 7)",
+          "hi": "(4, 7)"
+        },
+        {
+          "en": "(3, 6)",
+          "hi": "(3, 6)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q290",
+      "difficulty": "Hard",
+      "topic": "Foot of Perpendicular",
+      "subtopic": "Projection from Origin",
+      "question": {
+        "en": "Find the foot of the perpendicular drawn from the origin to 8x + 15y = 1734 in a vector space projection.",
+        "hi": "एक सदिश समष्टि प्रक्षेप में मूल बिंदु से रेखा 8x + 15y = 1734 पर डाले गए लंब का पाद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(90, 48)",
+          "hi": "(90, 48)"
+        },
+        {
+          "en": "(49, 91)",
+          "hi": "(49, 91)"
+        },
+        {
+          "en": "(-48, -90)",
+          "hi": "(-48, -90)"
+        },
+        {
+          "en": "(48, 90)",
+          "hi": "(48, 90)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q291",
+      "difficulty": "Easy",
+      "topic": "Coordinate Distance",
+      "subtopic": "Euclidean Distance",
+      "question": {
+        "en": "Find the distance between points (3, 3) and (39, 51) for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए बिंदुओं (3, 3) और (39, 51) के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q292",
+      "difficulty": "Medium",
+      "topic": "Point-to-Line Distance",
+      "subtopic": "Perpendicular Distance",
+      "question": {
+        "en": "Compute the perpendicular distance from (1, 1) to the line 6x + 8y + (46) = 0 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए बिंदु (1, 1) से रेखा 6x + 8y + (46) = 0 की लंबवत दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q293",
+      "difficulty": "Medium",
+      "topic": "Parallel Lines",
+      "subtopic": "Distance Between Parallel Lines",
+      "question": {
+        "en": "Find the distance between parallel lines 6x + 8y + 26 = 0 and 6x + 8y + 96 = 0 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए समानांतर रेखाओं 6x + 8y + 26 = 0 तथा 6x + 8y + 96 = 0 के बीच की दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q294",
+      "difficulty": "Easy",
+      "topic": "Triangle Geometry",
+      "subtopic": "Centroid Coordinates",
+      "question": {
+        "en": "Determine the centroid of the triangle with vertices (1, 2), (4, 1), and (16, 15) for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए शीर्षों (1, 2), (4, 1) तथा (16, 15) वाले त्रिभुज का केंद्रक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(7, 6)",
+          "hi": "(7, 6)"
+        },
+        {
+          "en": "(6, 7)",
+          "hi": "(6, 7)"
+        },
+        {
+          "en": "(8, 7)",
+          "hi": "(8, 7)"
+        },
+        {
+          "en": "(21, 18)",
+          "hi": "(21, 18)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q295",
+      "difficulty": "Easy",
+      "topic": "Intercept Form",
+      "subtopic": "Triangle Formed with Axes",
+      "question": {
+        "en": "Find the area of the triangle enclosed by the line x/14 + y/9 = 1 and the coordinate axes for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए रेखा x/14 + y/9 = 1 तथा निर्देशांक अक्षों द्वारा बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q296",
+      "difficulty": "Easy",
+      "topic": "Slope & Perpendicularity",
+      "subtopic": "Perpendicular Line Slope",
+      "question": {
+        "en": "What is the slope of any line perpendicular to 5x + 7y = 12 for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए रेखा 5x + 7y = 12 के लंबवत किसी भी रेखा की ढाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "-5/7",
+          "hi": "-5/7"
+        },
+        {
+          "en": "-7/5",
+          "hi": "-7/5"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q297",
+      "difficulty": "Hard",
+      "topic": "Image of a Point",
+      "subtopic": "Reflection Across x + y = c",
+      "question": {
+        "en": "Find the mirror image of point (7, 10) across the line x + y = 8 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए रेखा x + y = 8 के सापेक्ष बिंदु (7, 10) का प्रतिबिंब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, -2)",
+          "hi": "(1, -2)"
+        },
+        {
+          "en": "(2, -1)",
+          "hi": "(2, -1)"
+        },
+        {
+          "en": "(-2, 1)",
+          "hi": "(-2, 1)"
+        },
+        {
+          "en": "(7, 10)",
+          "hi": "(7, 10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q298",
+      "difficulty": "Hard",
+      "topic": "Angle Between Lines",
+      "subtopic": "Acute Angle Calculation",
+      "question": {
+        "en": "Find the acute angle between lines of slopes 7 and 3/4 for a differential family curve.",
+        "hi": "एक अवकल वक्र कुल के लिए 7 और 3/4 ढाल वाली दो रेखाओं के बीच का न्यून कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45°",
+          "hi": "45°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "90°",
+          "hi": "90°"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q299",
+      "difficulty": "Medium",
+      "topic": "Pair of Straight Lines",
+      "subtopic": "Orthogonal Pair Condition",
+      "question": {
+        "en": "For what value of λ does 49x² + 10xy + λy² = 0 represent two perpendicular lines for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए λ के किस मान के लिए 49x² + 10xy + λy² = 0 दो लंबवत रेखाओं को निरूपित करता है?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "-49",
+          "hi": "-49"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-straight-lines_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Family of Lines",
+      "subtopic": "Fixed Concurrency Point",
+      "question": {
+        "en": "All lines a(x + 3y − 25) + b(2x − y − 8) = 0 (a, b ∈ ℝ) pass through which fixed point for a differential family curve?",
+        "hi": "एक अवकल वक्र कुल के लिए सभी रेखाएँ a(x + 3y − 25) + b(2x − y − 8) = 0 किस स्थिर बिंदु से होकर गुजरती हैं?"
+      },
+      "options": [
+        {
+          "en": "(6, 7)",
+          "hi": "(6, 7)"
+        },
+        {
+          "en": "(-7, -6)",
+          "hi": "(-7, -6)"
+        },
+        {
+          "en": "(7, 6)",
+          "hi": "(7, 6)"
+        },
+        {
+          "en": "(8, 5)",
+          "hi": "(8, 5)"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-straight-lines_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = |14 − 4| / √(3² + 4²) = 10/5 = 2.",
+        "hi": "दूरी d = |14 − 4| / √(3² + 4²) = 2।"
+      },
+      "steps": {
+        "en": [
+          "Use d = |c₁ − c₂| / √(a² + b²).",
+          "d = 2."
+        ],
+        "hi": [
+          "समानांतर रेखाओं के बीच दूरी का सूत्र लगाएँ।",
+          "d = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using tan θ = |(m₁ − m₂)/(1 + m₁m₂)| (or m₁m₂ = −1 for 90°) gives θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| से कोण θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply tan θ = |(m₁ − m₂)/(1 + m₁m₂)|.",
+          "θ = 45°."
+        ],
+        "hi": [
+          "tan θ का सूत्र लागू करें।",
+          "कोण = 45°।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotating a line by 90° transforms slope m₁ to −1/m₁, so m₁m₂ = −1.",
+        "hi": "रेखा को 90° घुमाने पर ढाल −1/m₁ हो जाती है, अतः m₁m₂ = −1।"
+      },
+      "steps": {
+        "en": [
+          "Rotating a line by 90° transforms slope m₁ to −1/m₁, so m₁m₂ = −1."
+        ],
+        "hi": [
+          "रेखा को 90° घुमाने पर ढाल −1/m₁ हो जाती है, अतः m₁m₂ = −1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Two legs of a right triangle are already altitudes to each other, intersecting at the right-angled vertex.",
+        "hi": "समकोण की दोनों भुजाएँ परस्पर शीर्षलंब होती हैं, अतः वे समकोण शीर्ष पर मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Two legs of a right triangle are already altitudes to each other, intersecting at the right-angled vertex."
+        ],
+        "hi": [
+          "समकोण की दोनों भुजाएँ परस्पर शीर्षलंब होती हैं, अतः वे समकोण शीर्ष पर मिलती हैं।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Consistency of three linear equations in two unknowns requires det[aᵢ bᵢ cᵢ] = 0.",
+        "hi": "दो चरों में तीन रैखिक समीकरणों की संगति के लिए सारणिक det[aᵢ bᵢ cᵢ] = 0 होना आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "Consistency of three linear equations in two unknowns requires det[aᵢ bᵢ cᵢ] = 0."
+        ],
+        "hi": [
+          "दो चरों में तीन रैखिक समीकरणों की संगति के लिए सारणिक det[aᵢ bᵢ cᵢ] = 0 होना आवश्यक है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "If the lines make angle θ, the supplementary angle is π − θ, so the bisectors sit at θ/2 + (π−θ)/2 = π/2 = 90°.",
+        "hi": "अंतः और बाह्य कोणों के अर्धकों का योग θ/2 + (180°−θ)/2 = 90° होता है।"
+      },
+      "steps": {
+        "en": [
+          "If the lines make angle θ, the supplementary angle is π − θ, so the bisectors sit at θ/2 + (π−θ)/2 = π/2 = 90°."
+        ],
+        "hi": [
+          "अंतः और बाह्य कोणों के अर्धकों का योग θ/2 + (180°−θ)/2 = 90° होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing by x² gives a quadratic in y/x = m whose discriminant is 4(h² − ab) > 0 for real distinct slopes.",
+        "hi": "y/x = m में द्विघात समीकरण के विविक्तकर h² − ab > 0 होने पर दो वास्तविक भिन्न ढाल मिलती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Dividing by x² gives a quadratic in y/x = m whose discriminant is 4(h² − ab) > 0 for real distinct slopes."
+        ],
+        "hi": [
+          "y/x = m में द्विघात समीकरण के विविक्तकर h² − ab > 0 होने पर दो वास्तविक भिन्न ढाल मिलती हैं।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rewriting as aL₁ + bL₂ = 0 shows every member passes through the intersection L₁ = 0 and L₂ = 0.",
+        "hi": "aL₁ + bL₂ = 0 रूप में लिखने पर सभी रेखाएँ L₁ = 0 और L₂ = 0 के प्रतिच्छेद बिंदु से जाती हैं।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting as aL₁ + bL₂ = 0 shows every member passes through the intersection L₁ = 0 and L₂ = 0."
+        ],
+        "hi": [
+          "aL₁ + bL₂ = 0 रूप में लिखने पर सभी रेखाएँ L₁ = 0 और L₂ = 0 के प्रतिच्छेद बिंदु से जाती हैं।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(4−1)² + (6−2)²] = √(9 + 16) = 5.",
+        "hi": "दूरी सूत्र से d = √(3² + 4²) = 5।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(4−1)² + (6−2)²] = √(9 + 16) = 5."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(3² + 4²) = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (-2)| / √(3² + 4²) = 5 / 5 = 1.",
+        "hi": "लंबवत दूरी = |3 + 4 + (-2)| / 5 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (-2)| / √(3² + 4²) = 5 / 5 = 1."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (-2)| / 5 = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 10 / 5 = 2.",
+        "hi": "समानांतर रेखाओं की दूरी = |13 − 3| / 5 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 10 / 5 = 2."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |13 − 3| / 5 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 9/3) = (2, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 9/3) = (2, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With intercepts 4 and 3, area = ½ × 4 × 3 = 6.",
+        "hi": "अंतःखंड 4 और 3 होने से क्षेत्रफल = ½ × 4 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 4 and 3, area = ½ × 4 × 3 = 6."
+        ],
+        "hi": [
+          "अंतःखंड 4 और 3 होने से क्षेत्रफल = ½ × 4 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −2/3, so perpendicular slope = −1/m = 3/2.",
+        "hi": "दी गई रेखा की ढाल −2/3 है, अतः लंबवत ढाल = 3/2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −2/3, so perpendicular slope = −1/m = 3/2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −2/3 है, अतः लंबवत ढाल = 3/2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−7, 2−2) = (-5, 0).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−7, 2−2) = (-5, 0) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−7, 2−2) = (-5, 0)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−7, 2−2) = (-5, 0) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 3 + λ = 0 ⇒ λ = -3.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -3।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 3 + λ = 0 ⇒ λ = -3."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 11 and 2x − y = 1 simultaneously yields the fixed point (2, 3).",
+        "hi": "x + 3y = 11 तथा 2x − y = 1 को हल करने पर स्थिर बिंदु (2, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 11 and 2x − y = 1 simultaneously yields the fixed point (2, 3)."
+        ],
+        "hi": [
+          "x + 3y = 11 तथा 2x − y = 1 को हल करने पर स्थिर बिंदु (2, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·25/25, 4·25/25) = (3, 4).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (3, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·25/25, 4·25/25) = (3, 4)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (3, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = √[(7−2)² + (14−2)²] = √(25 + 144) = 13.",
+        "hi": "दूरी सूत्र से d = √(5² + 12²) = 13।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(7−2)² + (14−2)²] = √(25 + 144) = 13."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(5² + 12²) = 13।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (-4)| / √(5² + 12²) = 13 / 13 = 1.",
+        "hi": "लंबवत दूरी = |5 + 12 + (-4)| / 13 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (-4)| / √(5² + 12²) = 13 / 13 = 1."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (-4)| / 13 = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 26 / 13 = 2.",
+        "hi": "समानांतर रेखाओं की दूरी = |30 − 4| / 13 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 26 / 13 = 2."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |30 − 4| / 13 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 9/3) = (3, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 9/3) = (3, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 6 and 3, area = ½ × 6 × 3 = 9.",
+        "hi": "अंतःखंड 6 और 3 होने से क्षेत्रफल = ½ × 6 × 3 = 9।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 6 and 3, area = ½ × 6 × 3 = 9."
+        ],
+        "hi": [
+          "अंतःखंड 6 और 3 होने से क्षेत्रफल = ½ × 6 × 3 = 9।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of given line is −3/3, so perpendicular slope = −1/m = 1.",
+        "hi": "दी गई रेखा की ढाल −3/3 है, अतः लंबवत ढाल = 1।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −3/3, so perpendicular slope = −1/m = 1."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −3/3 है, अतः लंबवत ढाल = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−7, 4−3) = (-3, 1).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−7, 4−3) = (-3, 1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−7, 4−3) = (-3, 1)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−7, 4−3) = (-3, 1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 5 + λ = 0 ⇒ λ = -5.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -5।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 5 + λ = 0 ⇒ λ = -5."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 12 and 2x − y = 3 simultaneously yields the fixed point (3, 3).",
+        "hi": "x + 3y = 12 तथा 2x − y = 3 को हल करने पर स्थिर बिंदु (3, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 12 and 2x − y = 3 simultaneously yields the fixed point (3, 3)."
+        ],
+        "hi": [
+          "x + 3y = 12 तथा 2x − y = 3 को हल करने पर स्थिर बिंदु (3, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·169/169, 12·169/169) = (5, 12).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (5, 12)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·169/169, 12·169/169) = (5, 12)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (5, 12)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = √[(11−3)² + (17−2)²] = √(64 + 225) = 17.",
+        "hi": "दूरी सूत्र से d = √(8² + 15²) = 17।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(11−3)² + (17−2)²] = √(64 + 225) = 17."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(8² + 15²) = 17।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (-6)| / √(8² + 15²) = 17 / 17 = 1.",
+        "hi": "लंबवत दूरी = |8 + 15 + (-6)| / 17 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (-6)| / √(8² + 15²) = 17 / 17 = 1."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (-6)| / 17 = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 34 / 17 = 2.",
+        "hi": "समानांतर रेखाओं की दूरी = |39 − 5| / 17 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 34 / 17 = 2."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |39 − 5| / 17 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 9/3) = (4, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 9/3) = (4, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With intercepts 8 and 3, area = ½ × 8 × 3 = 12.",
+        "hi": "अंतःखंड 8 और 3 होने से क्षेत्रफल = ½ × 8 × 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 8 and 3, area = ½ × 8 × 3 = 12."
+        ],
+        "hi": [
+          "अंतःखंड 8 और 3 होने से क्षेत्रफल = ½ × 8 × 3 = 12।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −4/3, so perpendicular slope = −1/m = 3/4.",
+        "hi": "दी गई रेखा की ढाल −4/3 है, अतः लंबवत ढाल = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −4/3, so perpendicular slope = −1/m = 3/4."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −4/3 है, अतः लंबवत ढाल = 3/4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−7, 6−4) = (-1, 2).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−7, 6−4) = (-1, 2) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−7, 6−4) = (-1, 2)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−7, 6−4) = (-1, 2) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 7 + λ = 0 ⇒ λ = -7.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -7।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 7 + λ = 0 ⇒ λ = -7."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -7।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 13 and 2x − y = 5 simultaneously yields the fixed point (4, 3).",
+        "hi": "x + 3y = 13 तथा 2x − y = 5 को हल करने पर स्थिर बिंदु (4, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 13 and 2x − y = 5 simultaneously yields the fixed point (4, 3)."
+        ],
+        "hi": [
+          "x + 3y = 13 तथा 2x − y = 5 को हल करने पर स्थिर बिंदु (4, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·289/289, 15·289/289) = (8, 15).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (8, 15)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·289/289, 15·289/289) = (8, 15)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (8, 15)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(7−1)² + (11−3)²] = √(36 + 64) = 10.",
+        "hi": "दूरी सूत्र से d = √(6² + 8²) = 10।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(7−1)² + (11−3)²] = √(36 + 64) = 10."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(6² + 8²) = 10।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (-4)| / √(6² + 8²) = 10 / 10 = 1.",
+        "hi": "लंबवत दूरी = |6 + 8 + (-4)| / 10 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (-4)| / √(6² + 8²) = 10 / 10 = 1."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (-4)| / 10 = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 20 / 10 = 2.",
+        "hi": "समानांतर रेखाओं की दूरी = |26 − 6| / 10 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 20 / 10 = 2."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |26 − 6| / 10 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 9/3) = (5, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 9/3) = (5, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 10 and 3, area = ½ × 10 × 3 = 15.",
+        "hi": "अंतःखंड 10 और 3 होने से क्षेत्रफल = ½ × 10 × 3 = 15।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 10 and 3, area = ½ × 10 × 3 = 15."
+        ],
+        "hi": [
+          "अंतःखंड 10 और 3 होने से क्षेत्रफल = ½ × 10 × 3 = 15।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of given line is −5/3, so perpendicular slope = −1/m = 3/5.",
+        "hi": "दी गई रेखा की ढाल −5/3 है, अतः लंबवत ढाल = 3/5।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −5/3, so perpendicular slope = −1/m = 3/5."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −5/3 है, अतः लंबवत ढाल = 3/5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−7, 8−5) = (1, 3).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−7, 8−5) = (1, 3) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−7, 8−5) = (1, 3)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−7, 8−5) = (1, 3) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 9 + λ = 0 ⇒ λ = -9.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -9।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 9 + λ = 0 ⇒ λ = -9."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -9।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 14 and 2x − y = 7 simultaneously yields the fixed point (5, 3).",
+        "hi": "x + 3y = 14 तथा 2x − y = 7 को हल करने पर स्थिर बिंदु (5, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 14 and 2x − y = 7 simultaneously yields the fixed point (5, 3)."
+        ],
+        "hi": [
+          "x + 3y = 14 तथा 2x − y = 7 को हल करने पर स्थिर बिंदु (5, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·100/100, 8·100/100) = (6, 8).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (6, 8)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·100/100, 8·100/100) = (6, 8)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (6, 8)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(8−2)² + (11−3)²] = √(36 + 64) = 10.",
+        "hi": "दूरी सूत्र से d = √(6² + 8²) = 10।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(8−2)² + (11−3)²] = √(36 + 64) = 10."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(6² + 8²) = 10।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (3)| / √(3² + 4²) = 10 / 5 = 2.",
+        "hi": "लंबवत दूरी = |3 + 4 + (3)| / 5 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (3)| / √(3² + 4²) = 10 / 5 = 2."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (3)| / 5 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 15 / 5 = 3.",
+        "hi": "समानांतर रेखाओं की दूरी = |22 − 7| / 5 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 15 / 5 = 3."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |22 − 7| / 5 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 9/3) = (6, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 9/3) = (6, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 12 and 3, area = ½ × 12 × 3 = 18.",
+        "hi": "अंतःखंड 12 और 3 होने से क्षेत्रफल = ½ × 12 × 3 = 18।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 12 and 3, area = ½ × 12 × 3 = 18."
+        ],
+        "hi": [
+          "अंतःखंड 12 और 3 होने से क्षेत्रफल = ½ × 12 × 3 = 18।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −6/3, so perpendicular slope = −1/m = 1/2.",
+        "hi": "दी गई रेखा की ढाल −6/3 है, अतः लंबवत ढाल = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −6/3, so perpendicular slope = −1/m = 1/2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −6/3 है, अतः लंबवत ढाल = 1/2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−7, 2−6) = (-5, -4).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−7, 2−6) = (-5, -4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−7, 2−6) = (-5, -4)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−7, 2−6) = (-5, -4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 11 + λ = 0 ⇒ λ = -11.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -11।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 11 + λ = 0 ⇒ λ = -11."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -11।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving x + 3y = 15 and 2x − y = 9 simultaneously yields the fixed point (6, 3).",
+        "hi": "x + 3y = 15 तथा 2x − y = 9 को हल करने पर स्थिर बिंदु (6, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 15 and 2x − y = 9 simultaneously yields the fixed point (6, 3)."
+        ],
+        "hi": [
+          "x + 3y = 15 तथा 2x − y = 9 को हल करने पर स्थिर बिंदु (6, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·50/25, 4·50/25) = (6, 8).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (6, 8)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·50/25, 4·50/25) = (6, 8)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (6, 8)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(13−3)² + (27−3)²] = √(100 + 576) = 26.",
+        "hi": "दूरी सूत्र से d = √(10² + 24²) = 26।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(13−3)² + (27−3)²] = √(100 + 576) = 26."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(10² + 24²) = 26।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (9)| / √(5² + 12²) = 26 / 13 = 2.",
+        "hi": "लंबवत दूरी = |5 + 12 + (9)| / 13 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (9)| / √(5² + 12²) = 26 / 13 = 2."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (9)| / 13 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 39 / 13 = 3.",
+        "hi": "समानांतर रेखाओं की दूरी = |47 − 8| / 13 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 39 / 13 = 3."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |47 − 8| / 13 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 9/3) = (7, 3).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 3)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 9/3) = (7, 3)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With intercepts 14 and 3, area = ½ × 14 × 3 = 21.",
+        "hi": "अंतःखंड 14 और 3 होने से क्षेत्रफल = ½ × 14 × 3 = 21।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 14 and 3, area = ½ × 14 × 3 = 21."
+        ],
+        "hi": [
+          "अंतःखंड 14 और 3 होने से क्षेत्रफल = ½ × 14 × 3 = 21।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of given line is −2/4, so perpendicular slope = −1/m = 2.",
+        "hi": "दी गई रेखा की ढाल −2/4 है, अतः लंबवत ढाल = 2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −2/4, so perpendicular slope = −1/m = 2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −2/4 है, अतः लंबवत ढाल = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−7, 4−7) = (-3, -3).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−7, 4−7) = (-3, -3) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−7, 4−7) = (-3, -3)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−7, 4−7) = (-3, -3) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "(x' − 1)/1 = (y' − 2)/1 = −2(1 + 2 − 5)/(1² + 1²) = 2 ⇒ (x', y') = (3, 4).",
+        "hi": "प्रतिबिंब सूत्र से (x', y') = (3, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply reflection formula (x'−x₀)/a = (y'−y₀)/b = −2(ax₀+by₀+c)/(a²+b²).",
+          "Image = (3, 4)."
+        ],
+        "hi": [
+          "प्रतिबिंब सूत्र लागू करें।",
+          "प्रतिबिंब = (3, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The triangle is right-angled at (0, 0), so its circumcenter is the midpoint of the hypotenuse joining (4, 0) and (0, 6), which is (2, 3).",
+        "hi": "यह (0, 0) पर समकोण त्रिभुज है, अतः परिकेंद्र कर्ण का मध्य-बिंदु (2, 3) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Notice angle at (0,0) is 90°.",
+          "Midpoint of hypotenuse = (2, 3)."
+        ],
+        "hi": [
+          "(0,0) पर समकोण पहचानें।",
+          "परिकेंद्र = (2, 3)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 13 + λ = 0 ⇒ λ = -13.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -13।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 13 + λ = 0 ⇒ λ = -13."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -13।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 16 and 2x − y = 11 simultaneously yields the fixed point (7, 3).",
+        "hi": "x + 3y = 16 तथा 2x − y = 11 को हल करने पर स्थिर बिंदु (7, 3) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 16 and 2x − y = 11 simultaneously yields the fixed point (7, 3)."
+        ],
+        "hi": [
+          "x + 3y = 16 तथा 2x − y = 11 को हल करने पर स्थिर बिंदु (7, 3) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·338/169, 12·338/169) = (10, 24).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (10, 24)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·338/169, 12·338/169) = (10, 24)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (10, 24)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(17−1)² + (34−4)²] = √(256 + 900) = 34.",
+        "hi": "दूरी सूत्र से d = √(16² + 30²) = 34।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(17−1)² + (34−4)²] = √(256 + 900) = 34."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(16² + 30²) = 34।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (11)| / √(8² + 15²) = 34 / 17 = 2.",
+        "hi": "लंबवत दूरी = |8 + 15 + (11)| / 17 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (11)| / √(8² + 15²) = 34 / 17 = 2."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (11)| / 17 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 51 / 17 = 3.",
+        "hi": "समानांतर रेखाओं की दूरी = |60 − 9| / 17 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 51 / 17 = 3."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |60 − 9| / 17 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 12/3) = (2, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 12/3) = (2, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 4 and 5, area = ½ × 4 × 5 = 10.",
+        "hi": "अंतःखंड 4 और 5 होने से क्षेत्रफल = ½ × 4 × 5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 4 and 5, area = ½ × 4 × 5 = 10."
+        ],
+        "hi": [
+          "अंतःखंड 4 और 5 होने से क्षेत्रफल = ½ × 4 × 5 = 10।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of given line is −3/4, so perpendicular slope = −1/m = 4/3.",
+        "hi": "दी गई रेखा की ढाल −3/4 है, अतः लंबवत ढाल = 4/3।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −3/4, so perpendicular slope = −1/m = 4/3."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −3/4 है, अतः लंबवत ढाल = 4/3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−8, 6−2) = (-2, 4).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−8, 6−2) = (-2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−8, 6−2) = (-2, 4)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−8, 6−2) = (-2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 15 + λ = 0 ⇒ λ = -15.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -15।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 15 + λ = 0 ⇒ λ = -15."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -15।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 14 and 2x − y = 0 simultaneously yields the fixed point (2, 4).",
+        "hi": "x + 3y = 14 तथा 2x − y = 0 को हल करने पर स्थिर बिंदु (2, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 14 and 2x − y = 0 simultaneously yields the fixed point (2, 4)."
+        ],
+        "hi": [
+          "x + 3y = 14 तथा 2x − y = 0 को हल करने पर स्थिर बिंदु (2, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·578/289, 15·578/289) = (16, 30).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (16, 30)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·578/289, 15·578/289) = (16, 30)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (16, 30)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = √[(14−2)² + (20−4)²] = √(144 + 256) = 20.",
+        "hi": "दूरी सूत्र से d = √(12² + 16²) = 20।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(14−2)² + (20−4)²] = √(144 + 256) = 20."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(12² + 16²) = 20।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (6)| / √(6² + 8²) = 20 / 10 = 2.",
+        "hi": "लंबवत दूरी = |6 + 8 + (6)| / 10 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (6)| / √(6² + 8²) = 20 / 10 = 2."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (6)| / 10 = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 30 / 10 = 3.",
+        "hi": "समानांतर रेखाओं की दूरी = |40 − 10| / 10 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 30 / 10 = 3."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |40 − 10| / 10 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 12/3) = (3, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 12/3) = (3, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 6 and 5, area = ½ × 6 × 5 = 15.",
+        "hi": "अंतःखंड 6 और 5 होने से क्षेत्रफल = ½ × 6 × 5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 6 and 5, area = ½ × 6 × 5 = 15."
+        ],
+        "hi": [
+          "अंतःखंड 6 और 5 होने से क्षेत्रफल = ½ × 6 × 5 = 15।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −4/4, so perpendicular slope = −1/m = 1.",
+        "hi": "दी गई रेखा की ढाल −4/4 है, अतः लंबवत ढाल = 1।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −4/4, so perpendicular slope = −1/m = 1."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −4/4 है, अतः लंबवत ढाल = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−8, 8−3) = (0, 5).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−8, 8−3) = (0, 5) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−8, 8−3) = (0, 5)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−8, 8−3) = (0, 5) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 17 + λ = 0 ⇒ λ = -17.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -17।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 17 + λ = 0 ⇒ λ = -17."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -17।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving x + 3y = 15 and 2x − y = 2 simultaneously yields the fixed point (3, 4).",
+        "hi": "x + 3y = 15 तथा 2x − y = 2 को हल करने पर स्थिर बिंदु (3, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 15 and 2x − y = 2 simultaneously yields the fixed point (3, 4)."
+        ],
+        "hi": [
+          "x + 3y = 15 तथा 2x − y = 2 को हल करने पर स्थिर बिंदु (3, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·200/100, 8·200/100) = (12, 16).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (12, 16)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·200/100, 8·200/100) = (12, 16)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (12, 16)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = √[(12−3)² + (16−4)²] = √(81 + 144) = 15.",
+        "hi": "दूरी सूत्र से d = √(9² + 12²) = 15।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(12−3)² + (16−4)²] = √(81 + 144) = 15."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(9² + 12²) = 15।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (8)| / √(3² + 4²) = 15 / 5 = 3.",
+        "hi": "लंबवत दूरी = |3 + 4 + (8)| / 5 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (8)| / √(3² + 4²) = 15 / 5 = 3."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (8)| / 5 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 20 / 5 = 4.",
+        "hi": "समानांतर रेखाओं की दूरी = |31 − 11| / 5 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 20 / 5 = 4."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |31 − 11| / 5 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 12/3) = (4, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 12/3) = (4, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 8 and 5, area = ½ × 8 × 5 = 20.",
+        "hi": "अंतःखंड 8 और 5 होने से क्षेत्रफल = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 8 and 5, area = ½ × 8 × 5 = 20."
+        ],
+        "hi": [
+          "अंतःखंड 8 और 5 होने से क्षेत्रफल = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −5/4, so perpendicular slope = −1/m = 4/5.",
+        "hi": "दी गई रेखा की ढाल −5/4 है, अतः लंबवत ढाल = 4/5।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −5/4, so perpendicular slope = −1/m = 4/5."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −5/4 है, अतः लंबवत ढाल = 4/5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−8, 2−4) = (-6, -2).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−8, 2−4) = (-6, -2) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−8, 2−4) = (-6, -2)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−8, 2−4) = (-6, -2) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 19 + λ = 0 ⇒ λ = -19.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -19।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 19 + λ = 0 ⇒ λ = -19."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -19।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving x + 3y = 16 and 2x − y = 4 simultaneously yields the fixed point (4, 4).",
+        "hi": "x + 3y = 16 तथा 2x − y = 4 को हल करने पर स्थिर बिंदु (4, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 16 and 2x − y = 4 simultaneously yields the fixed point (4, 4)."
+        ],
+        "hi": [
+          "x + 3y = 16 तथा 2x − y = 4 को हल करने पर स्थिर बिंदु (4, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·75/25, 4·75/25) = (9, 12).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (9, 12)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·75/25, 4·75/25) = (9, 12)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (9, 12)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = √[(16−1)² + (38−2)²] = √(225 + 1296) = 39.",
+        "hi": "दूरी सूत्र से d = √(15² + 36²) = 39।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(16−1)² + (38−2)²] = √(225 + 1296) = 39."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(15² + 36²) = 39।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (22)| / √(5² + 12²) = 39 / 13 = 3.",
+        "hi": "लंबवत दूरी = |5 + 12 + (22)| / 13 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (22)| / √(5² + 12²) = 39 / 13 = 3."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (22)| / 13 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 52 / 13 = 4.",
+        "hi": "समानांतर रेखाओं की दूरी = |64 − 12| / 13 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 52 / 13 = 4."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |64 − 12| / 13 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 12/3) = (5, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 12/3) = (5, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 10 and 5, area = ½ × 10 × 5 = 25.",
+        "hi": "अंतःखंड 10 और 5 होने से क्षेत्रफल = ½ × 10 × 5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 10 and 5, area = ½ × 10 × 5 = 25."
+        ],
+        "hi": [
+          "अंतःखंड 10 और 5 होने से क्षेत्रफल = ½ × 10 × 5 = 25।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of given line is −6/4, so perpendicular slope = −1/m = 2/3.",
+        "hi": "दी गई रेखा की ढाल −6/4 है, अतः लंबवत ढाल = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −6/4, so perpendicular slope = −1/m = 2/3."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −6/4 है, अतः लंबवत ढाल = 2/3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−8, 4−5) = (-4, -1).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−8, 4−5) = (-4, -1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−8, 4−5) = (-4, -1)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−8, 4−5) = (-4, -1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 21 + λ = 0 ⇒ λ = -21.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -21।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 21 + λ = 0 ⇒ λ = -21."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -21।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q128": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 17 and 2x − y = 6 simultaneously yields the fixed point (5, 4).",
+        "hi": "x + 3y = 17 तथा 2x − y = 6 को हल करने पर स्थिर बिंदु (5, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 17 and 2x − y = 6 simultaneously yields the fixed point (5, 4)."
+        ],
+        "hi": [
+          "x + 3y = 17 तथा 2x − y = 6 को हल करने पर स्थिर बिंदु (5, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·507/169, 12·507/169) = (15, 36).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (15, 36)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·507/169, 12·507/169) = (15, 36)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (15, 36)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(26−2)² + (47−2)²] = √(576 + 2025) = 51.",
+        "hi": "दूरी सूत्र से d = √(24² + 45²) = 51।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(26−2)² + (47−2)²] = √(576 + 2025) = 51."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(24² + 45²) = 51।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (28)| / √(8² + 15²) = 51 / 17 = 3.",
+        "hi": "लंबवत दूरी = |8 + 15 + (28)| / 17 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (28)| / √(8² + 15²) = 51 / 17 = 3."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (28)| / 17 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 68 / 17 = 4.",
+        "hi": "समानांतर रेखाओं की दूरी = |81 − 13| / 17 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 68 / 17 = 4."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |81 − 13| / 17 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 12/3) = (6, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 12/3) = (6, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 12 and 5, area = ½ × 12 × 5 = 30.",
+        "hi": "अंतःखंड 12 और 5 होने से क्षेत्रफल = ½ × 12 × 5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 12 and 5, area = ½ × 12 × 5 = 30."
+        ],
+        "hi": [
+          "अंतःखंड 12 और 5 होने से क्षेत्रफल = ½ × 12 × 5 = 30।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −2/5, so perpendicular slope = −1/m = 5/2.",
+        "hi": "दी गई रेखा की ढाल −2/5 है, अतः लंबवत ढाल = 5/2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −2/5, so perpendicular slope = −1/m = 5/2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −2/5 है, अतः लंबवत ढाल = 5/2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−8, 6−6) = (-2, 0).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−8, 6−6) = (-2, 0) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−8, 6−6) = (-2, 0)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−8, 6−6) = (-2, 0) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 23 + λ = 0 ⇒ λ = -23.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -23।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 23 + λ = 0 ⇒ λ = -23."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -23।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 18 and 2x − y = 8 simultaneously yields the fixed point (6, 4).",
+        "hi": "x + 3y = 18 तथा 2x − y = 8 को हल करने पर स्थिर बिंदु (6, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 18 and 2x − y = 8 simultaneously yields the fixed point (6, 4)."
+        ],
+        "hi": [
+          "x + 3y = 18 तथा 2x − y = 8 को हल करने पर स्थिर बिंदु (6, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·867/289, 15·867/289) = (24, 45).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (24, 45)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·867/289, 15·867/289) = (24, 45)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (24, 45)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(21−3)² + (26−2)²] = √(324 + 576) = 30.",
+        "hi": "दूरी सूत्र से d = √(18² + 24²) = 30।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(21−3)² + (26−2)²] = √(324 + 576) = 30."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(18² + 24²) = 30।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (16)| / √(6² + 8²) = 30 / 10 = 3.",
+        "hi": "लंबवत दूरी = |6 + 8 + (16)| / 10 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (16)| / √(6² + 8²) = 30 / 10 = 3."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (16)| / 10 = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 40 / 10 = 4.",
+        "hi": "समानांतर रेखाओं की दूरी = |54 − 14| / 10 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 40 / 10 = 4."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |54 − 14| / 10 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 12/3) = (7, 4).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 4)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 12/3) = (7, 4)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 4)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 14 and 5, area = ½ × 14 × 5 = 35.",
+        "hi": "अंतःखंड 14 और 5 होने से क्षेत्रफल = ½ × 14 × 5 = 35।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 14 and 5, area = ½ × 14 × 5 = 35."
+        ],
+        "hi": [
+          "अंतःखंड 14 और 5 होने से क्षेत्रफल = ½ × 14 × 5 = 35।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −3/5, so perpendicular slope = −1/m = 5/3.",
+        "hi": "दी गई रेखा की ढाल −3/5 है, अतः लंबवत ढाल = 5/3।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −3/5, so perpendicular slope = −1/m = 5/3."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −3/5 है, अतः लंबवत ढाल = 5/3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−8, 8−7) = (0, 1).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−8, 8−7) = (0, 1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−8, 8−7) = (0, 1)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−8, 8−7) = (0, 1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Regroup as a(x − y − (-1)) + b(x + y − 3) = 0. Solving x − y = -1 and x + y = 3 yields (1, 2).",
+        "hi": "a और b के पदों को अलग करने पर x − y = -1 तथा x + y = 3 प्राप्त होता है, जिसका हल (1, 2) है।"
+      },
+      "steps": {
+        "en": [
+          "Group terms in a and b separately.",
+          "Solve the intersection of the two base lines ⇒ (1, 2)."
+        ],
+        "hi": [
+          "a और b के गुणांक शून्य रखें।",
+          "स्थिर बिंदु = (1, 2)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With c₁ = c₂ = −7 (< 0), rewrite as −3x − 4y + 7 = 0 and −4x − 3y + 7 = 0. Here a₁a₂ + b₁b₂ = 12 + 12 = +24 > 0, so the minus sign gives the acute bisector: 7x + 7y − 14 = 0 ⇒ x + y − 2 = 0.",
+        "hi": "दोनों समीकरणों के अचर पद धनात्मक बनाने पर a₁a₂ + b₁b₂ = +24 > 0 है, अतः ऋणात्मक चिह्न न्यूनकोण समद्विभाजक x + y − 2 = 0 देता है।"
+      },
+      "steps": {
+        "en": [
+          "Make constant terms same sign and check sign of a₁a₂ + b₁b₂ > 0.",
+          "Take '−' sign between normalized lines ⇒ x + y − 2 = 0."
+        ],
+        "hi": [
+          "a₁a₂ + b₁b₂ का चिह्न जाँचें।",
+          "न्यूनकोण समद्विभाजक: x + y − 2 = 0।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 25 + λ = 0 ⇒ λ = -25.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -25।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 25 + λ = 0 ⇒ λ = -25."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -25।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 19 and 2x − y = 10 simultaneously yields the fixed point (7, 4).",
+        "hi": "x + 3y = 19 तथा 2x − y = 10 को हल करने पर स्थिर बिंदु (7, 4) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 19 and 2x − y = 10 simultaneously yields the fixed point (7, 4)."
+        ],
+        "hi": [
+          "x + 3y = 19 तथा 2x − y = 10 को हल करने पर स्थिर बिंदु (7, 4) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·300/100, 8·300/100) = (18, 24).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (18, 24)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·300/100, 8·300/100) = (18, 24)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (18, 24)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(13−1)² + (19−3)²] = √(144 + 256) = 20.",
+        "hi": "दूरी सूत्र से d = √(12² + 16²) = 20।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(13−1)² + (19−3)²] = √(144 + 256) = 20."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(12² + 16²) = 20।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (13)| / √(3² + 4²) = 20 / 5 = 4.",
+        "hi": "लंबवत दूरी = |3 + 4 + (13)| / 5 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (13)| / √(3² + 4²) = 20 / 5 = 4."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (13)| / 5 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 25 / 5 = 5.",
+        "hi": "समानांतर रेखाओं की दूरी = |40 − 15| / 5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 25 / 5 = 5."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |40 − 15| / 5 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 15/3) = (2, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 15/3) = (2, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 4 and 7, area = ½ × 4 × 7 = 14.",
+        "hi": "अंतःखंड 4 और 7 होने से क्षेत्रफल = ½ × 4 × 7 = 14।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 4 and 7, area = ½ × 4 × 7 = 14."
+        ],
+        "hi": [
+          "अंतःखंड 4 और 7 होने से क्षेत्रफल = ½ × 4 × 7 = 14।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Slope of given line is −4/5, so perpendicular slope = −1/m = 5/4.",
+        "hi": "दी गई रेखा की ढाल −4/5 है, अतः लंबवत ढाल = 5/4।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −4/5, so perpendicular slope = −1/m = 5/4."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −4/5 है, अतः लंबवत ढाल = 5/4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−9, 2−2) = (-7, 0).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−9, 2−2) = (-7, 0) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−9, 2−2) = (-7, 0)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−9, 2−2) = (-7, 0) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 27 + λ = 0 ⇒ λ = -27.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -27।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 27 + λ = 0 ⇒ λ = -27."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -27।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving x + 3y = 17 and 2x − y = -1 simultaneously yields the fixed point (2, 5).",
+        "hi": "x + 3y = 17 तथा 2x − y = -1 को हल करने पर स्थिर बिंदु (2, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 17 and 2x − y = -1 simultaneously yields the fixed point (2, 5)."
+        ],
+        "hi": [
+          "x + 3y = 17 तथा 2x − y = -1 को हल करने पर स्थिर बिंदु (2, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·100/25, 4·100/25) = (12, 16).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (12, 16)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·100/25, 4·100/25) = (12, 16)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (12, 16)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = √[(22−2)² + (51−3)²] = √(400 + 2304) = 52.",
+        "hi": "दूरी सूत्र से d = √(20² + 48²) = 52।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(22−2)² + (51−3)²] = √(400 + 2304) = 52."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(20² + 48²) = 52।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (35)| / √(5² + 12²) = 52 / 13 = 4.",
+        "hi": "लंबवत दूरी = |5 + 12 + (35)| / 13 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (35)| / √(5² + 12²) = 52 / 13 = 4."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (35)| / 13 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 65 / 13 = 5.",
+        "hi": "समानांतर रेखाओं की दूरी = |81 − 16| / 13 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 65 / 13 = 5."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |81 − 16| / 13 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 15/3) = (3, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 15/3) = (3, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With intercepts 6 and 7, area = ½ × 6 × 7 = 21.",
+        "hi": "अंतःखंड 6 और 7 होने से क्षेत्रफल = ½ × 6 × 7 = 21।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 6 and 7, area = ½ × 6 × 7 = 21."
+        ],
+        "hi": [
+          "अंतःखंड 6 और 7 होने से क्षेत्रफल = ½ × 6 × 7 = 21।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −5/5, so perpendicular slope = −1/m = 1.",
+        "hi": "दी गई रेखा की ढाल −5/5 है, अतः लंबवत ढाल = 1।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −5/5, so perpendicular slope = −1/m = 1."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −5/5 है, अतः लंबवत ढाल = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−9, 4−3) = (-5, 1).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−9, 4−3) = (-5, 1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−9, 4−3) = (-5, 1)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−9, 4−3) = (-5, 1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 29 + λ = 0 ⇒ λ = -29.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -29।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 29 + λ = 0 ⇒ λ = -29."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -29।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving x + 3y = 18 and 2x − y = 1 simultaneously yields the fixed point (3, 5).",
+        "hi": "x + 3y = 18 तथा 2x − y = 1 को हल करने पर स्थिर बिंदु (3, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 18 and 2x − y = 1 simultaneously yields the fixed point (3, 5)."
+        ],
+        "hi": [
+          "x + 3y = 18 तथा 2x − y = 1 को हल करने पर स्थिर बिंदु (3, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·676/169, 12·676/169) = (20, 48).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (20, 48)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·676/169, 12·676/169) = (20, 48)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (20, 48)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(35−3)² + (63−3)²] = √(1024 + 3600) = 68.",
+        "hi": "दूरी सूत्र से d = √(32² + 60²) = 68।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(35−3)² + (63−3)²] = √(1024 + 3600) = 68."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(32² + 60²) = 68।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (45)| / √(8² + 15²) = 68 / 17 = 4.",
+        "hi": "लंबवत दूरी = |8 + 15 + (45)| / 17 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (45)| / √(8² + 15²) = 68 / 17 = 4."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (45)| / 17 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 85 / 17 = 5.",
+        "hi": "समानांतर रेखाओं की दूरी = |102 − 17| / 17 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 85 / 17 = 5."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |102 − 17| / 17 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 15/3) = (4, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 15/3) = (4, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With intercepts 8 and 7, area = ½ × 8 × 7 = 28.",
+        "hi": "अंतःखंड 8 और 7 होने से क्षेत्रफल = ½ × 8 × 7 = 28।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 8 and 7, area = ½ × 8 × 7 = 28."
+        ],
+        "hi": [
+          "अंतःखंड 8 और 7 होने से क्षेत्रफल = ½ × 8 × 7 = 28।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −6/5, so perpendicular slope = −1/m = 5/6.",
+        "hi": "दी गई रेखा की ढाल −6/5 है, अतः लंबवत ढाल = 5/6।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −6/5, so perpendicular slope = −1/m = 5/6."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −6/5 है, अतः लंबवत ढाल = 5/6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−9, 6−4) = (-3, 2).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−9, 6−4) = (-3, 2) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−9, 6−4) = (-3, 2)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−9, 6−4) = (-3, 2) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 31 + λ = 0 ⇒ λ = -31.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -31।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 31 + λ = 0 ⇒ λ = -31."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -31।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 19 and 2x − y = 3 simultaneously yields the fixed point (4, 5).",
+        "hi": "x + 3y = 19 तथा 2x − y = 3 को हल करने पर स्थिर बिंदु (4, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 19 and 2x − y = 3 simultaneously yields the fixed point (4, 5)."
+        ],
+        "hi": [
+          "x + 3y = 19 तथा 2x − y = 3 को हल करने पर स्थिर बिंदु (4, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1156/289, 15·1156/289) = (32, 60).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (32, 60)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1156/289, 15·1156/289) = (32, 60)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (32, 60)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = √[(25−1)² + (36−4)²] = √(576 + 1024) = 40.",
+        "hi": "दूरी सूत्र से d = √(24² + 32²) = 40।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(25−1)² + (36−4)²] = √(576 + 1024) = 40."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(24² + 32²) = 40।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (26)| / √(6² + 8²) = 40 / 10 = 4.",
+        "hi": "लंबवत दूरी = |6 + 8 + (26)| / 10 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (26)| / √(6² + 8²) = 40 / 10 = 4."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (26)| / 10 = 4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 50 / 10 = 5.",
+        "hi": "समानांतर रेखाओं की दूरी = |68 − 18| / 10 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 50 / 10 = 5."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |68 − 18| / 10 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 15/3) = (5, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 15/3) = (5, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 10 and 7, area = ½ × 10 × 7 = 35.",
+        "hi": "अंतःखंड 10 और 7 होने से क्षेत्रफल = ½ × 10 × 7 = 35।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 10 and 7, area = ½ × 10 × 7 = 35."
+        ],
+        "hi": [
+          "अंतःखंड 10 और 7 होने से क्षेत्रफल = ½ × 10 × 7 = 35।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −2/6, so perpendicular slope = −1/m = 3.",
+        "hi": "दी गई रेखा की ढाल −2/6 है, अतः लंबवत ढाल = 3।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −2/6, so perpendicular slope = −1/m = 3."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −2/6 है, अतः लंबवत ढाल = 3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−9, 8−5) = (-1, 3).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−9, 8−5) = (-1, 3) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−9, 8−5) = (-1, 3)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−9, 8−5) = (-1, 3) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 33 + λ = 0 ⇒ λ = -33.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -33।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 33 + λ = 0 ⇒ λ = -33."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -33।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving x + 3y = 20 and 2x − y = 5 simultaneously yields the fixed point (5, 5).",
+        "hi": "x + 3y = 20 तथा 2x − y = 5 को हल करने पर स्थिर बिंदु (5, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 20 and 2x − y = 5 simultaneously yields the fixed point (5, 5)."
+        ],
+        "hi": [
+          "x + 3y = 20 तथा 2x − y = 5 को हल करने पर स्थिर बिंदु (5, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·400/100, 8·400/100) = (24, 32).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (24, 32)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·400/100, 8·400/100) = (24, 32)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (24, 32)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(17−2)² + (24−4)²] = √(225 + 400) = 25.",
+        "hi": "दूरी सूत्र से d = √(15² + 20²) = 25।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(17−2)² + (24−4)²] = √(225 + 400) = 25."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(15² + 20²) = 25।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (18)| / √(3² + 4²) = 25 / 5 = 5.",
+        "hi": "लंबवत दूरी = |3 + 4 + (18)| / 5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (18)| / √(3² + 4²) = 25 / 5 = 5."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (18)| / 5 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 30 / 5 = 6.",
+        "hi": "समानांतर रेखाओं की दूरी = |49 − 19| / 5 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 30 / 5 = 6."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |49 − 19| / 5 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 15/3) = (6, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 15/3) = (6, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With intercepts 12 and 7, area = ½ × 12 × 7 = 42.",
+        "hi": "अंतःखंड 12 और 7 होने से क्षेत्रफल = ½ × 12 × 7 = 42।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 12 and 7, area = ½ × 12 × 7 = 42."
+        ],
+        "hi": [
+          "अंतःखंड 12 और 7 होने से क्षेत्रफल = ½ × 12 × 7 = 42।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −3/6, so perpendicular slope = −1/m = 2.",
+        "hi": "दी गई रेखा की ढाल −3/6 है, अतः लंबवत ढाल = 2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −3/6, so perpendicular slope = −1/m = 2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −3/6 है, अतः लंबवत ढाल = 2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−9, 2−6) = (-7, -4).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−9, 2−6) = (-7, -4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−9, 2−6) = (-7, -4)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−9, 2−6) = (-7, -4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 35 + λ = 0 ⇒ λ = -35.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -35।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 35 + λ = 0 ⇒ λ = -35."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -35।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 21 and 2x − y = 7 simultaneously yields the fixed point (6, 5).",
+        "hi": "x + 3y = 21 तथा 2x − y = 7 को हल करने पर स्थिर बिंदु (6, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 21 and 2x − y = 7 simultaneously yields the fixed point (6, 5)."
+        ],
+        "hi": [
+          "x + 3y = 21 तथा 2x − y = 7 को हल करने पर स्थिर बिंदु (6, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·125/25, 4·125/25) = (15, 20).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (15, 20)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·125/25, 4·125/25) = (15, 20)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (15, 20)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "d = √[(28−3)² + (64−4)²] = √(625 + 3600) = 65.",
+        "hi": "दूरी सूत्र से d = √(25² + 60²) = 65।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(28−3)² + (64−4)²] = √(625 + 3600) = 65."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(25² + 60²) = 65।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (48)| / √(5² + 12²) = 65 / 13 = 5.",
+        "hi": "लंबवत दूरी = |5 + 12 + (48)| / 13 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (48)| / √(5² + 12²) = 65 / 13 = 5."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (48)| / 13 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 78 / 13 = 6.",
+        "hi": "समानांतर रेखाओं की दूरी = |98 − 20| / 13 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 78 / 13 = 6."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |98 − 20| / 13 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 15/3) = (7, 5).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 5)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 15/3) = (7, 5)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 5)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With intercepts 14 and 7, area = ½ × 14 × 7 = 49.",
+        "hi": "अंतःखंड 14 और 7 होने से क्षेत्रफल = ½ × 14 × 7 = 49।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 14 and 7, area = ½ × 14 × 7 = 49."
+        ],
+        "hi": [
+          "अंतःखंड 14 और 7 होने से क्षेत्रफल = ½ × 14 × 7 = 49।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −4/6, so perpendicular slope = −1/m = 3/2.",
+        "hi": "दी गई रेखा की ढाल −4/6 है, अतः लंबवत ढाल = 3/2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −4/6, so perpendicular slope = −1/m = 3/2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −4/6 है, अतः लंबवत ढाल = 3/2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−9, 4−7) = (-5, -3).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−9, 4−7) = (-5, -3) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−9, 4−7) = (-5, -3)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−9, 4−7) = (-5, -3) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 37 + λ = 0 ⇒ λ = -37.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -37।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 37 + λ = 0 ⇒ λ = -37."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -37।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The pair x² − 4xy + y² = 0 has angle 60° (symmetrical about y = x, perpendicular to x + y = 6), forming an equilateral triangle of altitude h = 6/√2. Area = h²/√3 = 6²/(2√3) = 6√3.",
+        "hi": "रेखा-युग्म और x + y = 6 एक समबाहु त्रिभुज बनाते हैं जिसकी ऊँचाई h = 6/√2 है। क्षेत्रफल = h²/√3 = 6√3।"
+      },
+      "steps": {
+        "en": [
+          "Verify lines make ±30° with y = x ⇒ equilateral triangle.",
+          "Altitude h = 6/√2 ⇒ Area = h²/√3 = 6√3."
+        ],
+        "hi": [
+          "समबाहु त्रिभुज की पहचान करें।",
+          "क्षेत्रफल = 6√3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reflect B across the x-axis to B'(7, −5). Since PB = PB', min(PA + PB) = AB' = √((7−1)² + (−5−3)²) = √(6² + 8²) = 10.",
+        "hi": "B का x-अक्ष में प्रतिबिंब B'(7, −5) लेने पर न्यूनतम मान AB' = √(6² + 8²) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Reflect B across the x-axis to B'.",
+          "Compute AB' = 10."
+        ],
+        "hi": [
+          "B का x-अक्ष में प्रतिबिंब लें।",
+          "न्यूनतम दूरी = 10।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving x + 3y = 22 and 2x − y = 9 simultaneously yields the fixed point (7, 5).",
+        "hi": "x + 3y = 22 तथा 2x − y = 9 को हल करने पर स्थिर बिंदु (7, 5) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 22 and 2x − y = 9 simultaneously yields the fixed point (7, 5)."
+        ],
+        "hi": [
+          "x + 3y = 22 तथा 2x − y = 9 को हल करने पर स्थिर बिंदु (7, 5) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+3·7)/6, (3·2+3·14)/6) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·845/169, 12·845/169) = (25, 60).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (25, 60)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·845/169, 12·845/169) = (25, 60)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (25, 60)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "d = √[(41−1)² + (77−2)²] = √(1600 + 5625) = 85.",
+        "hi": "दूरी सूत्र से d = √(40² + 75²) = 85।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(41−1)² + (77−2)²] = √(1600 + 5625) = 85."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(40² + 75²) = 85।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (62)| / √(8² + 15²) = 85 / 17 = 5.",
+        "hi": "लंबवत दूरी = |8 + 15 + (62)| / 17 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (62)| / √(8² + 15²) = 85 / 17 = 5."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (62)| / 17 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 102 / 17 = 6.",
+        "hi": "समानांतर रेखाओं की दूरी = |123 − 21| / 17 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 102 / 17 = 6."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |123 − 21| / 17 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 18/3) = (2, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6/3, 18/3) = (2, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (2, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 4 and 9, area = ½ × 4 × 9 = 18.",
+        "hi": "अंतःखंड 4 और 9 होने से क्षेत्रफल = ½ × 4 × 9 = 18।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 4 and 9, area = ½ × 4 × 9 = 18."
+        ],
+        "hi": [
+          "अंतःखंड 4 और 9 होने से क्षेत्रफल = ½ × 4 × 9 = 18।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Slope of given line is −5/6, so perpendicular slope = −1/m = 6/5.",
+        "hi": "दी गई रेखा की ढाल −5/6 है, अतः लंबवत ढाल = 6/5।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −5/6, so perpendicular slope = −1/m = 6/5."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −5/6 है, अतः लंबवत ढाल = 6/5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−10, 6−2) = (-4, 4).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−10, 6−2) = (-4, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−10, 6−2) = (-4, 4)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−10, 6−2) = (-4, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(2 − 1/3) / (1 + 2·1/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 39 + λ = 0 ⇒ λ = -39.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -39।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 39 + λ = 0 ⇒ λ = -39."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -39।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 20 and 2x − y = -2 simultaneously yields the fixed point (2, 6).",
+        "hi": "x + 3y = 20 तथा 2x − y = -2 को हल करने पर स्थिर बिंदु (2, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 20 and 2x − y = -2 simultaneously yields the fixed point (2, 6)."
+        ],
+        "hi": [
+          "x + 3y = 20 तथा 2x − y = -2 को हल करने पर स्थिर बिंदु (2, 6) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+1·4)/3, (2·2+1·8)/3) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1445/289, 15·1445/289) = (40, 75).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (40, 75)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1445/289, 15·1445/289) = (40, 75)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (40, 75)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(32−2)² + (42−2)²] = √(900 + 1600) = 50.",
+        "hi": "दूरी सूत्र से d = √(30² + 40²) = 50।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(32−2)² + (42−2)²] = √(900 + 1600) = 50."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(30² + 40²) = 50।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (36)| / √(6² + 8²) = 50 / 10 = 5.",
+        "hi": "लंबवत दूरी = |6 + 8 + (36)| / 10 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (36)| / √(6² + 8²) = 50 / 10 = 5."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (36)| / 10 = 5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 60 / 10 = 6.",
+        "hi": "समानांतर रेखाओं की दूरी = |82 − 22| / 10 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 60 / 10 = 6."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |82 − 22| / 10 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 18/3) = (3, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (9/3, 18/3) = (3, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (3, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 6 and 9, area = ½ × 6 × 9 = 27.",
+        "hi": "अंतःखंड 6 और 9 होने से क्षेत्रफल = ½ × 6 × 9 = 27।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 6 and 9, area = ½ × 6 × 9 = 27."
+        ],
+        "hi": [
+          "अंतःखंड 6 और 9 होने से क्षेत्रफल = ½ × 6 × 9 = 27।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −6/6, so perpendicular slope = −1/m = 1.",
+        "hi": "दी गई रेखा की ढाल −6/6 है, अतः लंबवत ढाल = 1।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −6/6, so perpendicular slope = −1/m = 1."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −6/6 है, अतः लंबवत ढाल = 1।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−10, 8−3) = (-2, 5).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−10, 8−3) = (-2, 5) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−10, 8−3) = (-2, 5)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−10, 8−3) = (-2, 5) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(3 − 1/2) / (1 + 3·1/2)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 41 + λ = 0 ⇒ λ = -41.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -41।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 41 + λ = 0 ⇒ λ = -41."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -41।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 21 and 2x − y = 0 simultaneously yields the fixed point (3, 6).",
+        "hi": "x + 3y = 21 तथा 2x − y = 0 को हल करने पर स्थिर बिंदु (3, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 21 and 2x − y = 0 simultaneously yields the fixed point (3, 6)."
+        ],
+        "hi": [
+          "x + 3y = 21 तथा 2x − y = 0 को हल करने पर स्थिर बिंदु (3, 6) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+2·5)/4, (2·2+2·10)/4) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·500/100, 8·500/100) = (30, 40).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (30, 40)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (6·500/100, 8·500/100) = (30, 40)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (30, 40)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "d = √[(21−3)² + (26−2)²] = √(324 + 576) = 30.",
+        "hi": "दूरी सूत्र से d = √(18² + 24²) = 30।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(21−3)² + (26−2)²] = √(324 + 576) = 30."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(18² + 24²) = 30।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |3(1) + 4(1) + (23)| / √(3² + 4²) = 30 / 5 = 6.",
+        "hi": "लंबवत दूरी = |3 + 4 + (23)| / 5 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |3(1) + 4(1) + (23)| / √(3² + 4²) = 30 / 5 = 6."
+        ],
+        "hi": [
+          "लंबवत दूरी = |3 + 4 + (23)| / 5 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(3² + 4²) = 35 / 5 = 7.",
+        "hi": "समानांतर रेखाओं की दूरी = |58 − 23| / 5 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(3² + 4²) = 35 / 5 = 7."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |58 − 23| / 5 = 7।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 18/3) = (4, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (12/3, 18/3) = (4, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (4, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 8 and 9, area = ½ × 8 × 9 = 36.",
+        "hi": "अंतःखंड 8 और 9 होने से क्षेत्रफल = ½ × 8 × 9 = 36।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 8 and 9, area = ½ × 8 × 9 = 36."
+        ],
+        "hi": [
+          "अंतःखंड 8 और 9 होने से क्षेत्रफल = ½ × 8 × 9 = 36।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Slope of given line is −2/7, so perpendicular slope = −1/m = 7/2.",
+        "hi": "दी गई रेखा की ढाल −2/7 है, अतः लंबवत ढाल = 7/2।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −2/7, so perpendicular slope = −1/m = 7/2."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −2/7 है, अतः लंबवत ढाल = 7/2।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 2 = 0 gives (2−10, 2−4) = (-8, -2).",
+        "hi": "रेखा x + y = 2 में प्रतिबिंब (2−10, 2−4) = (-8, -2) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 2 = 0 gives (2−10, 2−4) = (-8, -2)."
+        ],
+        "hi": [
+          "रेखा x + y = 2 में प्रतिबिंब (2−10, 2−4) = (-8, -2) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(4 − 3/5) / (1 + 4·3/5)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 43 + λ = 0 ⇒ λ = -43.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -43।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 43 + λ = 0 ⇒ λ = -43."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -43।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving x + 3y = 22 and 2x − y = 2 simultaneously yields the fixed point (4, 6).",
+        "hi": "x + 3y = 22 तथा 2x − y = 2 को हल करने पर स्थिर बिंदु (4, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 22 and 2x − y = 2 simultaneously yields the fixed point (4, 6)."
+        ],
+        "hi": [
+          "x + 3y = 22 तथा 2x − y = 2 को हल करने पर स्थिर बिंदु (4, 6) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8).",
+        "hi": "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((2·1+3·6)/5, (2·2+3·12)/5) = (4, 8)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (4, 8) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·150/25, 4·150/25) = (18, 24).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (18, 24)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (3·150/25, 4·150/25) = (18, 24)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (18, 24)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(31−1)² + (75−3)²] = √(900 + 5184) = 78.",
+        "hi": "दूरी सूत्र से d = √(30² + 72²) = 78।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(31−1)² + (75−3)²] = √(900 + 5184) = 78."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(30² + 72²) = 78।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |5(1) + 12(1) + (61)| / √(5² + 12²) = 78 / 13 = 6.",
+        "hi": "लंबवत दूरी = |5 + 12 + (61)| / 13 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |5(1) + 12(1) + (61)| / √(5² + 12²) = 78 / 13 = 6."
+        ],
+        "hi": [
+          "लंबवत दूरी = |5 + 12 + (61)| / 13 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(5² + 12²) = 91 / 13 = 7.",
+        "hi": "समानांतर रेखाओं की दूरी = |115 − 24| / 13 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(5² + 12²) = 91 / 13 = 7."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |115 − 24| / 13 = 7।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 18/3) = (5, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (15/3, 18/3) = (5, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (5, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 10 and 9, area = ½ × 10 × 9 = 45.",
+        "hi": "अंतःखंड 10 और 9 होने से क्षेत्रफल = ½ × 10 × 9 = 45।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 10 and 9, area = ½ × 10 × 9 = 45."
+        ],
+        "hi": [
+          "अंतःखंड 10 और 9 होने से क्षेत्रफल = ½ × 10 × 9 = 45।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −3/7, so perpendicular slope = −1/m = 7/3.",
+        "hi": "दी गई रेखा की ढाल −3/7 है, अतः लंबवत ढाल = 7/3।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −3/7, so perpendicular slope = −1/m = 7/3."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −3/7 है, अतः लंबवत ढाल = 7/3।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 4 = 0 gives (4−10, 4−5) = (-6, -1).",
+        "hi": "रेखा x + y = 4 में प्रतिबिंब (4−10, 4−5) = (-6, -1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 4 = 0 gives (4−10, 4−5) = (-6, -1)."
+        ],
+        "hi": [
+          "रेखा x + y = 4 में प्रतिबिंब (4−10, 4−5) = (-6, -1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(5 − 2/3) / (1 + 5·2/3)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 45 + λ = 0 ⇒ λ = -45.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -45।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 45 + λ = 0 ⇒ λ = -45."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -45।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving x + 3y = 23 and 2x − y = 4 simultaneously yields the fixed point (5, 6).",
+        "hi": "x + 3y = 23 तथा 2x − y = 4 को हल करने पर स्थिर बिंदु (5, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 23 and 2x − y = 4 simultaneously yields the fixed point (5, 6)."
+        ],
+        "hi": [
+          "x + 3y = 23 तथा 2x − y = 4 को हल करने पर स्थिर बिंदु (5, 6) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4).",
+        "hi": "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+1·5)/4, (3·2+1·10)/4) = (2, 4)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (2, 4) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·1014/169, 12·1014/169) = (30, 72).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (30, 72)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (5·1014/169, 12·1014/169) = (30, 72)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (30, 72)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(50−2)² + (93−3)²] = √(2304 + 8100) = 102.",
+        "hi": "दूरी सूत्र से d = √(48² + 90²) = 102।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(50−2)² + (93−3)²] = √(2304 + 8100) = 102."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(48² + 90²) = 102।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Distance = |8(1) + 15(1) + (79)| / √(8² + 15²) = 102 / 17 = 6.",
+        "hi": "लंबवत दूरी = |8 + 15 + (79)| / 17 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |8(1) + 15(1) + (79)| / √(8² + 15²) = 102 / 17 = 6."
+        ],
+        "hi": [
+          "लंबवत दूरी = |8 + 15 + (79)| / 17 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(8² + 15²) = 119 / 17 = 7.",
+        "hi": "समानांतर रेखाओं की दूरी = |144 − 25| / 17 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(8² + 15²) = 119 / 17 = 7."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |144 − 25| / 17 = 7।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 18/3) = (6, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (18/3, 18/3) = (6, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (6, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With intercepts 12 and 9, area = ½ × 12 × 9 = 54.",
+        "hi": "अंतःखंड 12 और 9 होने से क्षेत्रफल = ½ × 12 × 9 = 54।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 12 and 9, area = ½ × 12 × 9 = 54."
+        ],
+        "hi": [
+          "अंतःखंड 12 और 9 होने से क्षेत्रफल = ½ × 12 × 9 = 54।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −4/7, so perpendicular slope = −1/m = 7/4.",
+        "hi": "दी गई रेखा की ढाल −4/7 है, अतः लंबवत ढाल = 7/4।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −4/7, so perpendicular slope = −1/m = 7/4."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −4/7 है, अतः लंबवत ढाल = 7/4।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 6 = 0 gives (6−10, 6−6) = (-4, 0).",
+        "hi": "रेखा x + y = 6 में प्रतिबिंब (6−10, 6−6) = (-4, 0) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 6 = 0 gives (6−10, 6−6) = (-4, 0)."
+        ],
+        "hi": [
+          "रेखा x + y = 6 में प्रतिबिंब (6−10, 6−6) = (-4, 0) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(6 − 5/7) / (1 + 6·5/7)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 47 + λ = 0 ⇒ λ = -47.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -47।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 47 + λ = 0 ⇒ λ = -47."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -47।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 24 and 2x − y = 6 simultaneously yields the fixed point (6, 6).",
+        "hi": "x + 3y = 24 तथा 2x − y = 6 को हल करने पर स्थिर बिंदु (6, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 24 and 2x − y = 6 simultaneously yields the fixed point (6, 6)."
+        ],
+        "hi": [
+          "x + 3y = 24 तथा 2x − y = 6 को हल करने पर स्थिर बिंदु (6, 6) मिलता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6).",
+        "hi": "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By section formula, ((3·1+2·6)/5, (3·2+2·12)/5) = (3, 6)."
+        ],
+        "hi": [
+          "विभाजन सूत्र से बिंदु (3, 6) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1734/289, 15·1734/289) = (48, 90).",
+        "hi": "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (48, 90)।"
+      },
+      "steps": {
+        "en": [
+          "Foot = (ac/(a²+b²), bc/(a²+b²)) = (8·1734/289, 15·1734/289) = (48, 90)."
+        ],
+        "hi": [
+          "लंब का पाद = (ac/(a²+b²), bc/(a²+b²)) = (48, 90)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d = √[(39−3)² + (51−3)²] = √(1296 + 2304) = 60.",
+        "hi": "दूरी सूत्र से d = √(36² + 48²) = 60।"
+      },
+      "steps": {
+        "en": [
+          "d = √[(39−3)² + (51−3)²] = √(1296 + 2304) = 60."
+        ],
+        "hi": [
+          "दूरी सूत्र से d = √(36² + 48²) = 60।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Distance = |6(1) + 8(1) + (46)| / √(6² + 8²) = 60 / 10 = 6.",
+        "hi": "लंबवत दूरी = |6 + 8 + (46)| / 10 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |6(1) + 8(1) + (46)| / √(6² + 8²) = 60 / 10 = 6."
+        ],
+        "hi": [
+          "लंबवत दूरी = |6 + 8 + (46)| / 10 = 6।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Distance = |c₂ − c₁| / √(6² + 8²) = 70 / 10 = 7.",
+        "hi": "समानांतर रेखाओं की दूरी = |96 − 26| / 10 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Distance = |c₂ − c₁| / √(6² + 8²) = 70 / 10 = 7."
+        ],
+        "hi": [
+          "समानांतर रेखाओं की दूरी = |96 − 26| / 10 = 7।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 18/3) = (7, 6).",
+        "hi": "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 6)।"
+      },
+      "steps": {
+        "en": [
+          "Centroid = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (21/3, 18/3) = (7, 6)."
+        ],
+        "hi": [
+          "केंद्रक = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) = (7, 6)।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With intercepts 14 and 9, area = ½ × 14 × 9 = 63.",
+        "hi": "अंतःखंड 14 और 9 होने से क्षेत्रफल = ½ × 14 × 9 = 63।"
+      },
+      "steps": {
+        "en": [
+          "With intercepts 14 and 9, area = ½ × 14 × 9 = 63."
+        ],
+        "hi": [
+          "अंतःखंड 14 और 9 होने से क्षेत्रफल = ½ × 14 × 9 = 63।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Slope of given line is −5/7, so perpendicular slope = −1/m = 7/5.",
+        "hi": "दी गई रेखा की ढाल −5/7 है, अतः लंबवत ढाल = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "Slope of given line is −5/7, so perpendicular slope = −1/m = 7/5."
+        ],
+        "hi": [
+          "दी गई रेखा की ढाल −5/7 है, अतः लंबवत ढाल = 7/5।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using reflection formula across x + y − 8 = 0 gives (8−10, 8−7) = (-2, 1).",
+        "hi": "रेखा x + y = 8 में प्रतिबिंब (8−10, 8−7) = (-2, 1) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using reflection formula across x + y − 8 = 0 gives (8−10, 8−7) = (-2, 1)."
+        ],
+        "hi": [
+          "रेखा x + y = 8 में प्रतिबिंब (8−10, 8−7) = (-2, 1) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°.",
+        "hi": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "tan θ = |(7 − 3/4) / (1 + 7·3/4)| = 1, giving θ = 45°."
+        ],
+        "hi": [
+          "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = 1 से θ = 45° प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 49 + λ = 0 ⇒ λ = -49.",
+        "hi": "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -49।"
+      },
+      "steps": {
+        "en": [
+          "Lines represented by ax² + 2hxy + by² = 0 are perpendicular iff a + b = 0 ⇒ 49 + λ = 0 ⇒ λ = -49."
+        ],
+        "hi": [
+          "ax² + 2hxy + by² = 0 की रेखाएँ लंबवत होती हैं यदि a + b = 0 ⇒ λ = -49।"
+        ]
+      }
+    },
+    "maths-straight-lines_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving x + 3y = 25 and 2x − y = 8 simultaneously yields the fixed point (7, 6).",
+        "hi": "x + 3y = 25 तथा 2x − y = 8 को हल करने पर स्थिर बिंदु (7, 6) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Solving x + 3y = 25 and 2x − y = 8 simultaneously yields the fixed point (7, 6)."
+        ],
+        "hi": [
+          "x + 3y = 25 तथा 2x − y = 8 को हल करने पर स्थिर बिंदु (7, 6) मिलता है।"
+        ]
+      }
+    }
+  }
+};
+})(window);

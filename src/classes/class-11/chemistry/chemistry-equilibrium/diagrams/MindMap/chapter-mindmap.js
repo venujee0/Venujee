@@ -1,0 +1,10 @@
+(function(){
+'use strict';
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-equilibrium_s12",{"mode":"flow","titleEn":"Buffer capacity and preparation","titleHi":"बफर क्षमता एवं निर्माण","items":[{"en":"1. Introduction","hi":"बफर क्षमता एवं निर्माण","sub":"Equilibrium"},{"en":"Core idea.","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"pH = pK_a + log([A⁻]"},{"en":"Concept explained in depth","hi":"मुख्य विचार।","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"अवधारणा की गहरी व्याख्या","sub":"JEE & NCERT focus"}]});
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-equilibrium_s41",{"mode":"flow","titleEn":"Buffer capacity and preparation — definition, scope and key terminology","titleHi":"बफर क्षमता एवं निर्माण — परिभाषा, क्षेत्र एवं प्रमुख शब्दावली","items":[{"en":"1. Introduction","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"Equilibrium"},{"en":"Core idea.","hi":"मुख्य विचार।","sub":"pH = pK_a + log([A⁻]"},{"en":"Concept explained in depth","hi":"अवधारणा की गहरी व्याख्या","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"चरणबद्ध हल-विधि","sub":"JEE & NCERT focus"}]});
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-equilibrium_s70",{"mode":"flow","titleEn":"Buffer capacity and preparation — microscopic model and conceptual reasoning","titleHi":"बफर क्षमता एवं निर्माण — सूक्ष्म मॉडल एवं वैचारिक तर्क","items":[{"en":"1. Introduction","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"Equilibrium"},{"en":"Core idea.","hi":"मुख्य विचार।","sub":"pH = pK_a + log([A⁻]"},{"en":"Concept explained in depth","hi":"अवधारणा की गहरी व्याख्या","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"चरणबद्ध हल-विधि","sub":"JEE & NCERT focus"}]});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="chemistry-equilibrium";});
+  if(ch&&ch.sections&&ch.sections[12])ch.sections[12].dm="dm_chemistry-equilibrium_s12";
+  if(ch&&ch.sections&&ch.sections[41])ch.sections[41].dm="dm_chemistry-equilibrium_s41";
+  if(ch&&ch.sections&&ch.sections[70])ch.sections[70].dm="dm_chemistry-equilibrium_s70";
+})();

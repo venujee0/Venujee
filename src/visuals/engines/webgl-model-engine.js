@@ -7,6 +7,75 @@
   const active = new Set();
   let raf = 0;
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const DEFAULT_CDN_TIMEOUT_MS = 8000;
+  const DEFAULT_MODEL_TIMEOUT_MS = 15000;
+  const THREE_BASE_URL = 'https://cdn.jsdelivr.net/npm/three@0.170.0';
+
+  function isHindi() {
+    return !!(window.VENU_RUNTIME && window.VENU_RUNTIME.lang === 'hi');
+  }
+
+  function msg(en, hi) {
+    return isHindi() ? hi : en;
+  }
+
+  function getTimeoutMs(kind) {
+    const custom = kind === 'cdn' ? window.VENU_WEBGL_CDN_TIMEOUT_MS : window.VENU_WEBGL_MODEL_TIMEOUT_MS;
+    const n = Number(custom);
+    if (Number.isFinite(n) && n > 0) return n;
+    return kind === 'cdn' ? DEFAULT_CDN_TIMEOUT_MS : DEFAULT_MODEL_TIMEOUT_MS;
+  }
+
+  function withTimeout(promise, ms, label) {
+    let timer = null;
+    const timeoutPromise = new Promise((_, reject) => {
+      timer = setTimeout(() => {
+        const err = new Error((label || 'Request') + ' timed out after ' + ms + 'ms');
+        err.code = 'ETIMEDOUT';
+        reject(err);
+      }, ms);
+    });
+    return Promise.race([
+      Promise.resolve(promise).finally(() => { if (timer) clearTimeout(timer); }),
+      timeoutPromise
+    ]);
+  }
+
+  function classifyLoadError(error) {
+    const code = error && error.code ? String(error.code) : '';
+    const text = String((error && error.message) || error || '');
+    if (code === 'EWEBGL' || /webgl/i.test(text)) return 'webgl';
+    if (code === 'ETIMEDOUT' || /timed out|timeout/i.test(text)) return 'timeout';
+    if (code === 'EINVALID' || /invalid|empty|no visible geometry|parse|json|gltf|unexpected token|magic|header/i.test(text)) return 'invalid';
+    if ((typeof navigator !== 'undefined' && navigator.onLine === false) || /network|failed to fetch|fetch|load|import|offline|err_/i.test(text)) return 'network';
+    return 'unknown';
+  }
+
+  function isWebGLAvailable() {
+    if (window.VENU_WEBGL_FORCE_UNAVAILABLE) return false;
+    if (typeof document === 'undefined') return false;
+    try {
+      const testCanvas = document.createElement('canvas');
+      if (!testCanvas || typeof testCanvas.getContext !== 'function') return false;
+      return !!(testCanvas.getContext('webgl2') || testCanvas.getContext('webgl') || testCanvas.getContext('experimental-webgl'));
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function restoreOriginalCanvas(container) {
+    if (!container) return;
+    const canvas = container.querySelector('canvas.d3c');
+    if (canvas) {
+      canvas.style.removeProperty('display');
+      canvas.style.removeProperty('height');
+      canvas.style.removeProperty('visibility');
+    }
+    const state = mounted.get(container);
+    if (state && state.host) {
+      state.host.style.display = 'none';
+    }
+  }
 
   function assetFor(key) {
     const catalog = window.VENU_MOTION_MODELS;
@@ -15,24 +84,47 @@
   }
 
   function ensureThree() {
-    if (THREE) return Promise.resolve();
+    if (THREE && GLTFLoader && OrbitControls) return Promise.resolve();
+    const preloaded = window.VENU_THREE_LOADERS;
+    if (preloaded && preloaded.THREE && preloaded.GLTFLoader && preloaded.OrbitControls) {
+      THREE = preloaded.THREE;
+      GLTFLoader = preloaded.GLTFLoader;
+      FBXLoader = preloaded.FBXLoader || null;
+      OrbitControls = preloaded.OrbitControls;
+      KTX2Loader = preloaded.KTX2Loader || null;
+      MeshoptDecoder = preloaded.MeshoptDecoder || null;
+      return Promise.resolve();
+    }
     if (!imports) {
-      imports = Promise.all([
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/FBXLoader.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.js'),
-        import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/meshopt_decoder.module.js')
-      ]).then(([three, loader, fbx, controls, ktx2, meshopt]) => {
+      const cdnTimeout = getTimeoutMs('cdn');
+      const importer = typeof window.VENU_THREE_IMPORTER === 'function'
+        ? window.VENU_THREE_IMPORTER
+        : (url => import(url));
+      const coreImports = Promise.all([
+        withTimeout(importer(THREE_BASE_URL + '/build/three.module.js'), cdnTimeout, 'Three.js core'),
+        withTimeout(importer(THREE_BASE_URL + '/examples/jsm/loaders/GLTFLoader.js'), cdnTimeout, 'GLTFLoader'),
+        withTimeout(importer(THREE_BASE_URL + '/examples/jsm/controls/OrbitControls.js'), cdnTimeout, 'OrbitControls')
+      ]);
+      const optionalImports = Promise.allSettled([
+        withTimeout(importer(THREE_BASE_URL + '/examples/jsm/loaders/FBXLoader.js'), cdnTimeout, 'FBXLoader'),
+        withTimeout(importer(THREE_BASE_URL + '/examples/jsm/loaders/KTX2Loader.js'), cdnTimeout, 'KTX2Loader'),
+        withTimeout(importer(THREE_BASE_URL + '/examples/jsm/libs/meshopt_decoder.module.js'), cdnTimeout, 'MeshoptDecoder')
+      ]);
+      imports = Promise.all([coreImports, optionalImports]).then(([[three, loader, controls], optResults]) => {
+        if (!three || !three.WebGLRenderer || !loader || !loader.GLTFLoader || !controls || !controls.OrbitControls) {
+          throw new Error('Three.js CDN modules returned an incomplete response.');
+        }
         THREE = three;
         GLTFLoader = loader.GLTFLoader;
-        FBXLoader = fbx.FBXLoader;
         OrbitControls = controls.OrbitControls;
-        KTX2Loader = ktx2.KTX2Loader;
-        MeshoptDecoder = meshopt.MeshoptDecoder;
+        FBXLoader = optResults[0].status === 'fulfilled' && optResults[0].value ? optResults[0].value.FBXLoader : null;
+        KTX2Loader = optResults[1].status === 'fulfilled' && optResults[1].value ? optResults[1].value.KTX2Loader : null;
+        MeshoptDecoder = optResults[2].status === 'fulfilled' && optResults[2].value ? optResults[2].value.MeshoptDecoder : null;
       }).catch(error => {
         imports = null;
+        THREE = null;
+        GLTFLoader = null;
+        OrbitControls = null;
         throw error;
       });
     }
@@ -124,20 +216,83 @@
     });
   }
 
+  function createFallbackTree(kind) {
+    const group = new THREE.Group();
+    const trunk = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.18, 0.28, 1.8, 8),
+      new THREE.MeshStandardMaterial({ color: 0x6b4423, roughness: 0.95 })
+    );
+    trunk.position.y = 0.9;
+    group.add(trunk);
+    if (kind === 'conifer') {
+      const leafMat = new THREE.MeshStandardMaterial({ color: 0x2d6a4f, roughness: 0.9 });
+      [
+        { r: 1.35, h: 2.2, y: 2.3 },
+        { r: 1.0, h: 1.8, y: 3.4 },
+        { r: 0.65, h: 1.4, y: 4.3 }
+      ].forEach(tier => {
+        const cone = new THREE.Mesh(new THREE.ConeGeometry(tier.r, tier.h, 8), leafMat);
+        cone.position.y = tier.y;
+        group.add(cone);
+      });
+    } else {
+      const canopyMat = new THREE.MeshStandardMaterial({ color: 0x40916c, roughness: 0.9 });
+      const crown = new THREE.Mesh(new THREE.SphereGeometry(1.45, 10, 8), canopyMat);
+      crown.position.y = 2.6;
+      group.add(crown);
+    }
+    group.scale.setScalar(1.3);
+    return group;
+  }
+
+  function createFallbackGrass() {
+    const group = new THREE.Group();
+    const bladeMat = new THREE.MeshStandardMaterial({ color: 0x52b788, roughness: 0.95 });
+    for (let i = 0; i < 3; i++) {
+      const tuft = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.42, 5), bladeMat);
+      tuft.position.set((i - 1) * 0.14, 0.21, (i % 2) * 0.1);
+      tuft.rotation.z = (i - 1) * 0.18;
+      group.add(tuft);
+    }
+    return group;
+  }
+
+  function isValidModelScene(gltf) {
+    if (!gltf || !gltf.scene || typeof gltf.scene.traverse !== 'function') return false;
+    try {
+      const box = new THREE.Box3().setFromObject(gltf.scene);
+      return !box.isEmpty();
+    } catch (_) {
+      return false;
+    }
+  }
+
   async function loadRoadsideAssets(state) {
-    return;
     const loader = new GLTFLoader();
+    if (MeshoptDecoder && typeof loader.setMeshoptDecoder === 'function') {
+      loader.setMeshoptDecoder(MeshoptDecoder);
+    }
+    const modelTimeout = getTimeoutMs('model');
     const specs = [
       { key: 'grass', url: ROADSIDE_ASSETS.grass },
       { key: 'broadleaf', url: ROADSIDE_ASSETS.broadleaf },
       { key: 'conifer', url: ROADSIDE_ASSETS.conifer }
     ];
-    const results = await Promise.allSettled(specs.map(spec => loader.loadAsync(spec.url)));
+    const results = await Promise.allSettled(
+      specs.map(spec => withTimeout(loader.loadAsync(spec.url), modelTimeout, 'Roadside ' + spec.key))
+    );
     if (!state.host.isConnected) return;
     const loaded = {};
+    const errors = {};
     results.forEach((result, index) => {
-      if (result.status === 'fulfilled') loaded[specs[index].key] = result.value.scene;
-      else console.warn('[VenuJEE 3D] Roadside asset unavailable:', specs[index].key, result.reason);
+      const key = specs[index].key;
+      if (result.status === 'fulfilled' && isValidModelScene(result.value)) {
+        loaded[key] = result.value.scene;
+      } else {
+        const reason = result.status === 'rejected' ? result.reason : new Error('Invalid or empty GLB roadside asset');
+        errors[key] = classifyLoadError(reason);
+        console.warn('[VenuJEE 3D] Roadside asset unavailable (using procedural fallback):', key, reason);
+      }
     });
 
     // Keep the tree kits close enough to the road to be visible in the
@@ -151,12 +306,16 @@
       { key: 'broadleaf', side: -1, z: 38, scale: 0.18 },
       { key: 'conifer', side: 1, z: 42, scale: 0.20 }
     ];
+    const fallbackBroadleaf = loaded.broadleaf ? null : createFallbackTree('broadleaf');
+    const fallbackConifer = loaded.conifer ? null : createFallbackTree('conifer');
+    const fallbackGrass = loaded.grass ? null : createFallbackGrass();
+
     state.environment.segments.forEach((segment, index) => {
       treePlacements.forEach((placement, placementIndex) => {
-        const source = loaded[placement.key];
+        const source = loaded[placement.key] || (placement.key === 'conifer' ? fallbackConifer : fallbackBroadleaf);
         if (!source) return;
         const treeGroup = source.clone(true);
-        treeGroup.scale.setScalar(placement.scale);
+        if (loaded[placement.key]) treeGroup.scale.setScalar(placement.scale);
         const sideJitter = ((index + placementIndex) % 2) * 0.7;
         treeGroup.position.set(placement.side * (11.8 + sideJitter), 0, placement.z);
         treeGroup.rotation.y = (index * 0.31 + placementIndex * 0.67) % (Math.PI * 2);
@@ -164,11 +323,12 @@
         segment.add(treeGroup);
       });
 
-      if (loaded.grass) {
+      const grassSource = loaded.grass || fallbackGrass;
+      if (grassSource) {
         for (const side of [-1, 1]) {
           for (let z = -42; z <= 42; z += 14) {
-            const patch = loaded.grass.clone(true);
-            patch.scale.setScalar(0.9 + ((index + z) % 3) * 0.12);
+            const patch = grassSource.clone(true);
+            if (loaded.grass) patch.scale.setScalar(0.9 + ((index + z) % 3) * 0.12);
             patch.position.set(side * (5.9 + ((index + z) % 2) * 0.45), 0.015, z);
             patch.rotation.y = (index * 0.7 + z * 0.03) % (Math.PI * 2);
             markFoliage(patch);
@@ -180,9 +340,15 @@
     state.vegetationStatus = {
       grass: !!loaded.grass,
       broadleafTrees: !!loaded.broadleaf,
-      coniferTrees: !!loaded.conifer
+      coniferTrees: !!loaded.conifer,
+      fallbackUsed: !loaded.grass || !loaded.broadleaf || !loaded.conifer,
+      errors
     };
-    state.host.dataset.vegetationLoaded = String(Object.values(state.vegetationStatus).some(Boolean));
+    state.host.dataset.vegetationLoaded = String(Object.values({
+      grass: state.vegetationStatus.grass,
+      broadleafTrees: state.vegetationStatus.broadleafTrees,
+      coniferTrees: state.vegetationStatus.coniferTrees
+    }).some(Boolean));
     state.host.dataset.vegetationStatus = JSON.stringify(state.vegetationStatus);
   }
 
@@ -252,43 +418,10 @@
     });
   }
 
-  function createMount(container) {
-    const existing = mounted.get(container);
-    if (existing) return existing;
-    const originalCanvas = container.querySelector('canvas.d3c');
-    if (!originalCanvas) return null;
-
-    const host = document.createElement('div');
-    host.className = 'd3-webgl-host';
-    host.setAttribute('aria-label', 'Interactive 3D model. Drag to rotate and pinch to zoom.');
-    host.style.cssText = 'width:100%;height:clamp(240px,62vw,430px);position:relative;overflow:hidden;border-radius:12px;touch-action:pan-y;background:linear-gradient(#dce9ef,#f4f6f4 72%);display:block';
-    originalCanvas.insertAdjacentElement('afterend', host);
-
-    const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0xdce9ef);
-    scene.fog = new THREE.Fog(0xdce9ef, 28, 90);
-    const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 160);
-    camera.position.set(7, 4.4, 8.5);
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.6));
-    renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-    renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.08;
-    renderer.domElement.style.cssText = 'width:100%;height:100%;display:block;outline:none';
-    renderer.domElement.setAttribute('aria-label', '3D model. Drag to rotate; pinch or scroll to zoom.');
-    host.appendChild(renderer.domElement);
-    const statusNode = document.createElement('div');
-    statusNode.className = 'd3-webgl-status';
-    statusNode.textContent = 'Loading realistic 3D model…';
-    statusNode.style.cssText = 'position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:rgba(248,250,252,.86);color:#172033;font:600 14px system-ui;z-index:2';
-    host.appendChild(statusNode);
-
-    // Keep a readable key beside the in-scene arrows so each vector is identifiable.
-    const arrowLegend = document.createElement('div');
-    arrowLegend.className = 'd3-motion-arrow-legend';
-    const hindi = !!(window.VENU_RUNTIME && window.VENU_RUNTIME.lang === 'hi');
+  function renderArrowLegend(arrowLegend) {
+    if (!arrowLegend) return;
+    arrowLegend.innerHTML = '';
+    const hindi = isHindi();
     [
       { color: '#60a5fa', label: hindi ? 'विस्थापन' : 'Displacement' },
       { color: '#22c55e', label: hindi ? 'वेग' : 'Velocity' },
@@ -301,6 +434,60 @@
       entry.appendChild(document.createTextNode(item.label));
       arrowLegend.appendChild(entry);
     });
+  }
+
+  function createMount(container) {
+    const existing = mounted.get(container);
+    if (existing) return existing;
+    const originalCanvas = container.querySelector('canvas.d3c');
+    if (!originalCanvas) return null;
+
+    if (!window.VENU_THREE_LOADERS && !isWebGLAvailable()) {
+      const err = new Error('WebGL context is unavailable in this browser.');
+      err.code = 'EWEBGL';
+      throw err;
+    }
+
+    const host = document.createElement('div');
+    host.className = 'd3-webgl-host';
+    host.setAttribute('aria-label', 'Interactive 3D model. Drag to rotate and pinch to zoom.');
+    host.style.cssText = 'width:100%;height:clamp(240px,62vw,430px);position:relative;overflow:hidden;border-radius:12px;touch-action:pan-y;background:linear-gradient(#dce9ef,#f4f6f4 72%);display:block';
+
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
+    } catch (webglErr) {
+      const err = new Error('WebGL renderer initialization failed: ' + String(webglErr && webglErr.message || webglErr));
+      err.code = 'EWEBGL';
+      throw err;
+    }
+
+    originalCanvas.insertAdjacentElement('afterend', host);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0xdce9ef);
+    scene.fog = new THREE.Fog(0xdce9ef, 28, 90);
+    const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 160);
+    camera.position.set(7, 4.4, 8.5);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.6));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.08;
+    renderer.domElement.style.cssText = 'width:100%;height:100%;display:block;outline:none';
+    renderer.domElement.setAttribute('aria-label', '3D model. Drag to rotate; pinch or scroll to zoom.');
+    host.appendChild(renderer.domElement);
+    const statusNode = document.createElement('div');
+    statusNode.className = 'd3-webgl-status';
+    statusNode.textContent = msg('Loading realistic 3D model…', 'यथार्थवादी 3D मॉडल लोड हो रहा है…');
+    statusNode.style.cssText = 'position:absolute;inset:0;display:grid;place-items:center;padding:18px;text-align:center;background:rgba(248,250,252,.86);color:#172033;font:600 14px system-ui;z-index:2';
+    host.appendChild(statusNode);
+
+    // Keep a readable key beside the in-scene arrows so each vector is identifiable.
+    const arrowLegend = document.createElement('div');
+    arrowLegend.className = 'd3-motion-arrow-legend';
+    renderArrowLegend(arrowLegend);
     host.appendChild(arrowLegend);
     originalCanvas.style.setProperty('display', 'none', 'important');
     originalCanvas.style.setProperty('height', '0', 'important');
@@ -331,7 +518,7 @@
     const environment = addEnvironment(scene);
     const sky = addSky(scene);
 
-    const state = { host, statusNode, originalCanvas, scene, camera, renderer, controls, environment, sky, vegetationStatus: { grass: false, broadleafTrees: false, coniferTrees: false }, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
+    const state = { host, statusNode, arrowLegend, originalCanvas, scene, camera, renderer, controls, environment, sky, vegetationStatus: { grass: false, broadleafTrees: false, coniferTrees: false }, model: null, mixer: null, animationClips: [], activeAction: null, activeClipName: '', clock: new THREE.Clock(), objectKey: null, loadPromise: null, modelState: 'loading', wheelNodes: [], motionDistance: 0, motionSpeed: 0 };
     container.dataset.modelState = 'loading';
     mounted.set(container, state);
     active.add(state);
@@ -357,7 +544,11 @@
 
   function fitModel(state, root, config) {
     const box = new THREE.Box3().setFromObject(root);
-    if (box.isEmpty()) throw new Error('The GLB model has no visible geometry.');
+    if (box.isEmpty()) {
+      const err = new Error('The GLB model has no visible geometry.');
+      err.code = 'EINVALID';
+      throw err;
+    }
     const size = box.getSize(new THREE.Vector3());
     const center = box.getCenter(new THREE.Vector3());
     root.position.sub(center);
@@ -565,9 +756,8 @@
         if (!reducedMotion) { animateRig(state, delta); updateSky(state.sky, delta); }
         if (state.wheelNodes.length && !reducedMotion) {
           const angle = state.motionDistance / Math.max(0.01, state.wheelRadius || 0.32);
-          state.wheelNodes.forEach(({ node, radius }) => {
-            const axis = state.objectKey === 'bike' ? 'x' : 'x';
-            node.rotation[axis] = angle;
+          state.wheelNodes.forEach(({ node }) => {
+            node.rotation.x = angle;
           });
         }
         state.controls.update();
@@ -578,9 +768,107 @@
     raf = requestAnimationFrame(frame);
   }
 
+  function buildErrorText(key, errorKind) {
+    if (errorKind === 'webgl') {
+      return msg(
+        'WebGL 3D is unavailable on this device/browser. Using built-in interactive 3D canvas.',
+        'इस डिवाइस/ब्राउज़र पर WebGL 3D उपलब्ध नहीं है। बिल्ट-इन इंटरैक्टिव 3D कैनवास उपयोग हो रहा है।'
+      );
+    }
+    if (errorKind === 'timeout') {
+      return msg(
+        '3D model loading timed out. Check your connection, tap Retry, or use the built-in 3D canvas.',
+        '3D मॉडल लोड होने में समय समाप्त हो गया। कनेक्शन जाँचें, पुनः प्रयास करें, या बिल्ट-इन 3D कैनवास उपयोग करें।'
+      );
+    }
+    if (errorKind === 'invalid') {
+      return key === 'man'
+        ? msg(
+            'The supplied Ninja GLB could not be decoded. Check that the GLB is valid; no substitute character is being shown.',
+            'दिया गया Ninja GLB मॉडल डिकोड नहीं हो सका। कृपया जाँचें कि GLB फ़ाइल मान्य है।'
+          )
+        : msg(
+            '3D model response was invalid or empty. Tap Retry or switch to the built-in 3D canvas.',
+            '3D मॉडल की प्रतिक्रिया अमान्य या खाली थी। पुनः प्रयास करें या बिल्ट-इन 3D कैनवास उपयोग करें।'
+          );
+    }
+    if (errorKind === 'network') {
+      return msg(
+        '3D model or CDN is unreachable offline. Using or switching to built-in 3D canvas fallback.',
+        'ऑफ़लाइन होने के कारण 3D मॉडल या CDN उपलब्ध नहीं है। बिल्ट-इन 3D कैनवास फ़ॉलबैक उपलब्ध है।'
+      );
+    }
+    return msg(
+      '3D model could not load. Check your connection and tap Retry or use the built-in 3D canvas.',
+      '3D मॉडल लोड नहीं हो सका। कनेक्शन जाँचें और पुनः प्रयास करें या बिल्ट-इन 3D कैनवास उपयोग करें।'
+    );
+  }
+
+  function renderFallbackBanner(container, key, errorKind, errorMessage) {
+    container.dataset.modelState = 'fallback';
+    container.dataset.modelKey = key;
+    container.dataset.modelError = errorMessage || '';
+    restoreOriginalCanvas(container);
+    let notice = container.querySelector('.d3-webgl-status-error');
+    if (!notice) {
+      notice = document.createElement('div');
+      notice.className = 'd3-webgl-status-error';
+      const canvas = container.querySelector('canvas.d3c');
+      if (canvas && canvas.parentNode === container) {
+        canvas.insertAdjacentElement('beforebegin', notice);
+      } else {
+        container.appendChild(notice);
+      }
+    }
+    notice.style.cssText = 'margin:0 0 8px;padding:10px 14px;text-align:center;border-radius:10px;background:#fef3c7;color:#78350f;border:1px solid #f59e0b;font:600 13px/1.4 system-ui;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px';
+    notice.innerHTML = '';
+    const textSpan = document.createElement('span');
+    textSpan.textContent = buildErrorText(key, errorKind);
+    notice.appendChild(textSpan);
+    if (errorKind !== 'webgl') {
+      const retryBtn = document.createElement('button');
+      retryBtn.type = 'button';
+      retryBtn.className = 'btn sm';
+      retryBtn.textContent = msg('Retry 3D', '3D पुनः प्रयास करें');
+      retryBtn.onclick = () => {
+        if (notice.parentNode) notice.parentNode.removeChild(notice);
+        loadModel(container, key);
+      };
+      notice.appendChild(retryBtn);
+    }
+  }
+
+  function renderStateErrorOverlay(container, state, key, errorKind) {
+    state.statusNode.hidden = false;
+    state.statusNode.innerHTML = '';
+    const box = document.createElement('div');
+    box.style.cssText = 'max-width:420px;display:flex;flex-direction:column;gap:10px;align-items:center';
+    const textSpan = document.createElement('span');
+    textSpan.textContent = buildErrorText(key, errorKind);
+    box.appendChild(textSpan);
+    const actions = document.createElement('div');
+    actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;justify-content:center';
+    const retryBtn = document.createElement('button');
+    retryBtn.type = 'button';
+    retryBtn.className = 'btn sm';
+    retryBtn.textContent = msg('Retry', 'पुनः प्रयास करें');
+    retryBtn.onclick = () => loadModel(container, key);
+    actions.appendChild(retryBtn);
+    const fallbackBtn = document.createElement('button');
+    fallbackBtn.type = 'button';
+    fallbackBtn.className = 'btn sm';
+    fallbackBtn.textContent = msg('Use Built-in 3D Canvas', 'बिल्ट-इन 3D कैनवास दिखाएँ');
+    fallbackBtn.onclick = () => renderFallbackBanner(container, key, errorKind, container.dataset.modelError || '');
+    actions.appendChild(fallbackBtn);
+    box.appendChild(actions);
+    state.statusNode.appendChild(box);
+  }
+
   async function loadModel(container, key) {
     const item = assetFor(key);
     if (!item) return false;
+    const staleNotice = container && container.querySelector && container.querySelector('.d3-webgl-status-error');
+    if (staleNotice && staleNotice.parentNode) staleNotice.parentNode.removeChild(staleNotice);
     let state = null;
     try {
       await ensureThree();
@@ -594,9 +882,9 @@
       state.rigBones = [];
       state.modelState = 'loading';
       state.statusNode.hidden = false;
-      state.statusNode.textContent = 'Loading realistic 3D model…';
+      state.statusNode.textContent = msg('Loading realistic 3D model…', 'यथार्थवादी 3D मॉडल लोड हो रहा है…');
       state.host.style.display = 'block';
-      state.originalCanvas.style.display = 'none';
+      state.originalCanvas.style.setProperty('display', 'none', 'important');
       if (state.model) {
         state.scene.remove(state.model);
         disposeObject(state.model);
@@ -607,19 +895,40 @@
       state.animationClips = [];
       state.activeAction = null;
       state.activeClipName = '';
+      const modelTimeout = getTimeoutMs('model');
       const task = (async () => {
         let loadedRoot, loadedAnimations = [];
+        const assetUrl = new URL(item.asset, (typeof document !== 'undefined' && document.baseURI) || 'http://localhost/').href;
         if (item.format === 'fbx') {
+          if (!FBXLoader) throw new Error('FBXLoader is unavailable.');
           const fbxLoader = new FBXLoader();
-          const fbx = await fbxLoader.loadAsync(new URL(item.asset, document.baseURI).href);
+          const fbx = await withTimeout(fbxLoader.loadAsync(assetUrl), modelTimeout, 'FBX model ' + key);
+          if (!fbx || typeof fbx.traverse !== 'function') {
+            const err = new Error('Invalid FBX model response.');
+            err.code = 'EINVALID';
+            throw err;
+          }
           loadedRoot = fbx;
           loadedAnimations = fbx.animations || [];
         } else {
           const loader = new GLTFLoader();
-          const ktx2 = new KTX2Loader().setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/basis/').detectSupport(state.renderer);
-          loader.setKTX2Loader(ktx2);
-          loader.setMeshoptDecoder(MeshoptDecoder);
-          const gltf = await loader.loadAsync(new URL(item.asset, document.baseURI).href);
+          if (KTX2Loader && typeof loader.setKTX2Loader === 'function') {
+            try {
+              const ktx2 = new KTX2Loader().setTranscoderPath(THREE_BASE_URL + '/examples/jsm/libs/basis/').detectSupport(state.renderer);
+              loader.setKTX2Loader(ktx2);
+            } catch (ktxErr) {
+              console.warn('[VenuJEE 3D] KTX2 decoder setup skipped:', ktxErr);
+            }
+          }
+          if (MeshoptDecoder && typeof loader.setMeshoptDecoder === 'function') {
+            loader.setMeshoptDecoder(MeshoptDecoder);
+          }
+          const gltf = await withTimeout(loader.loadAsync(assetUrl), modelTimeout, 'GLB model ' + key);
+          if (!gltf || !gltf.scene || typeof gltf.scene.traverse !== 'function') {
+            const err = new Error('Invalid GLB model response.');
+            err.code = 'EINVALID';
+            throw err;
+          }
           loadedRoot = gltf.scene;
           loadedAnimations = gltf.animations || [];
         }
@@ -670,7 +979,9 @@
       state.loadPromise = null;
       return loaded;
     } catch (error) {
-      console.warn('[VenuJEE 3D] User model load failed:', key, error);
+      const errorKind = classifyLoadError(error);
+      const errorText = String((error && error.message) || error || '');
+      console.warn('[VenuJEE 3D] User model load failed:', key, errorKind, error);
       if (key === 'man') {
         console.warn('[VenuJEE 3D] The supplied Ninja GLB could not be loaded. No substitute character will be displayed.', error);
       }
@@ -680,20 +991,12 @@
         container.dataset.modelState = 'error';
         container.dataset.modelKey = key;
         state.host.dataset.modelState = 'error';
-        state.statusNode.hidden = false;
-        state.statusNode.textContent = key === 'man' ? 'The supplied Ninja GLB could not be decoded. Check that the uploaded GLB is valid; no substitute character is being shown.' : '3D model could not load (' + String(error && error.message || error).slice(0, 180) + '). Check the connection and tap the object again to retry.';
-        container.dataset.modelError = String(error && error.message || error);
+        container.dataset.modelError = errorText;
         state.host.style.display = 'block';
-        state.originalCanvas.style.display = 'none';
+        state.originalCanvas.style.setProperty('display', 'none', 'important');
+        renderStateErrorOverlay(container, state, key, errorKind);
       } else if (container && container.isConnected) {
-        container.dataset.modelState = 'error';
-        container.dataset.modelKey = key;
-        const canvas = container.querySelector('canvas.d3c');
-        if (canvas) canvas.style.display = 'none';
-        let notice = container.querySelector('.d3-webgl-status-error');
-        if (!notice) { notice = document.createElement('div'); notice.className = 'd3-webgl-status-error'; container.appendChild(notice); }
-        notice.textContent = 'Advanced 3D model could not start. Please reload or check your connection.';
-        notice.style.cssText = 'padding:18px;text-align:center;border-radius:12px;background:#fff1f2;color:#9f1239;font:600 14px system-ui';
+        renderFallbackBanner(container, key, errorKind, errorText);
       }
       return false;
     }
@@ -719,6 +1022,27 @@
     if (container) loadModel(container, button.getAttribute('data-object'));
   });
 
+  document.addEventListener('venu:languagechange', () => {
+    document.querySelectorAll('.d3[data-d3]').forEach(container => {
+      const state = mounted.get(container);
+      if (state) {
+        renderArrowLegend(state.arrowLegend);
+        if (state.modelState === 'loading') {
+          state.statusNode.textContent = msg('Loading realistic 3D model…', 'यथार्थवादी 3D मॉडल लोड हो रहा है…');
+        } else if (state.modelState === 'error') {
+          renderStateErrorOverlay(container, state, state.objectKey || 'car', classifyLoadError(container.dataset.modelError));
+        }
+      } else if (container.dataset.modelState === 'fallback') {
+        renderFallbackBanner(
+          container,
+          container.dataset.modelKey || 'car',
+          classifyLoadError(container.dataset.modelError),
+          container.dataset.modelError || ''
+        );
+      }
+    });
+  });
+
   const observer = new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(node => {
     if (node.nodeType === 1) scan(node);
   })));
@@ -731,6 +1055,37 @@
     setMotion: setMotion,
     rescan: () => scan(document),
     isReady: key => !!assetFor(key),
-    getStatus: container => { const state = mounted.get(container); return state ? { key: state.objectKey, loaded: !!state.model, modelState: state.modelState, error: container.dataset.modelError || '', wheelNodes: state.wheelNodes.length, wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x), motionDistance: state.motionDistance, motionSpeed: state.motionSpeed, motionAcceleration: state.motionAcceleration, roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [], animationClips: state.animationClips.length, rigBones: (state.rigBones || []).length, activeClip: state.activeClipName, vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false } } : (container ? { key: container.dataset.modelKey || null, loaded: false, modelState: container.dataset.modelState || null, wheelNodes: 0, animationClips: 0, activeClip: '' } : null); }
+    getStatus: container => {
+      const state = mounted.get(container);
+      return state
+        ? {
+            key: state.objectKey,
+            loaded: !!state.model,
+            modelState: state.modelState,
+            error: container.dataset.modelError || '',
+            wheelNodes: state.wheelNodes.length,
+            wheelAngles: state.wheelNodes.map(({ node }) => node.rotation.x),
+            motionDistance: state.motionDistance,
+            motionSpeed: state.motionSpeed,
+            motionAcceleration: state.motionAcceleration,
+            roadSegmentCenters: state.environment ? state.environment.segments.map(segment => segment.position.z) : [],
+            animationClips: state.animationClips.length,
+            rigBones: (state.rigBones || []).length,
+            activeClip: state.activeClipName,
+            vegetation: state.vegetationStatus || { grass: false, broadleafTrees: false, coniferTrees: false }
+          }
+        : (container
+            ? {
+                key: container.dataset.modelKey || null,
+                loaded: false,
+                modelState: container.dataset.modelState || null,
+                error: container.dataset.modelError || '',
+                fallbackActive: container.dataset.modelState === 'fallback',
+                wheelNodes: 0,
+                animationClips: 0,
+                activeClip: ''
+              }
+            : null);
+    }
   };
 })();

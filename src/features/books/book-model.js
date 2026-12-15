@@ -30,6 +30,7 @@ function book(cls,sub){
     rec.start=add({t:'opener'}).num;
     c.sections.forEach(function(s,si){
       var p={t:'concept',si:si};
+      if(s.d1){p.fig1=no+'.'+(++figN)}
       if(s.dg){p.fig2=no+'.'+(++figN)}
       if(s.d3){p.fig=no+'.'+(++figN)}
       add(p);

@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-laws-of-motion"]={"questions": [{"id": "physics-laws-of-motion_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "143.75 m", "hi": "143.75 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "287.5 m", "hi": "287.5 m"}, {"en": "71.88 m", "hi": "71.88 m"}]}, {"id": "physics-laws-of-motion_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "151.39 N", "hi": "151.39 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "139.39 N", "hi": "139.39 N"}]}, {"id": "physics-laws-of-motion_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "33.0 kg·m²", "hi": "33.0 kg·m²"}, {"en": "5.5 kg·m²", "hi": "5.5 kg·m²"}, {"en": "11.0 kg·m²", "hi": "11.0 kg·m²"}, {"en": "27.5 kg·m²", "hi": "27.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1119 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 1119 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.87%", "hi": "70.87%"}, {"en": "29.13%", "hi": "29.13%"}, {"en": "83.37%", "hi": "83.37%"}, {"en": "53.15%", "hi": "53.15%"}]}, {"id": "physics-laws-of-motion_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 50 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 50 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.0", "hi": "35.0"}, {"en": "40.0", "hi": "40.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "physics-laws-of-motion_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (706 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 706 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "766.9 Hz", "hi": "766.9 Hz"}, {"en": "706 Hz", "hi": "706 Hz"}, {"en": "654.06 Hz", "hi": "654.06 Hz"}, {"en": "784.9 Hz", "hi": "784.9 Hz"}]}, {"id": "physics-laws-of-motion_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.495 m/s²", "hi": "0.495 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.99 m/s²", "hi": "0.99 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-laws-of-motion_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^3 B^3 / C^4 with % errors 3.3%, 0.6%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^3 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 0.6%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.3%", "hi": "16.3%"}, {"en": "11.3%", "hi": "11.3%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "14.9%", "hi": "14.9%"}]}, {"id": "physics-laws-of-motion_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.9 m", "hi": "5.9 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "2.95 m", "hi": "2.95 m"}, {"en": "1.48 m", "hi": "1.48 m"}]}, {"id": "physics-laws-of-motion_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "213.46 N", "hi": "213.46 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "225.46 N", "hi": "225.46 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-laws-of-motion_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 482 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 482 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "14.94%", "hi": "14.94%"}, {"en": "32.42%", "hi": "32.42%"}, {"en": "19.92%", "hi": "19.92%"}, {"en": "80.08%", "hi": "80.08%"}]}, {"id": "physics-laws-of-motion_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "148.86", "hi": "148.86"}, {"en": "37.22", "hi": "37.22"}, {"en": "74.43", "hi": "74.43"}, {"en": "89.43", "hi": "89.43"}]}, {"id": "physics-laws-of-motion_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (439 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 439 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "470.85 Hz", "hi": "470.85 Hz"}, {"en": "488.85 Hz", "hi": "488.85 Hz"}, {"en": "411.18 Hz", "hi": "411.18 Hz"}, {"en": "439 Hz", "hi": "439 Hz"}]}, {"id": "physics-laws-of-motion_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-laws-of-motion_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^3 B^1 / C^4 with % errors 2.4%, 2.5%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^3 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 2.5%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "24.3%", "hi": "24.3%"}, {"en": "22.9%", "hi": "22.9%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-laws-of-motion_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "165.32 m", "hi": "165.32 m"}, {"en": "41.33 m", "hi": "41.33 m"}, {"en": "82.66 m", "hi": "82.66 m"}]}, {"id": "physics-laws-of-motion_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "137.41 N", "hi": "137.41 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "125.41 N", "hi": "125.41 N"}]}, {"id": "physics-laws-of-motion_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}, {"en": "612.5 kg·m²", "hi": "612.5 kg·m²"}, {"en": "122.5 kg·m²", "hi": "122.5 kg·m²"}, {"en": "735.0 kg·m²", "hi": "735.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 981 K and 308 K. Its maximum efficiency is:", "hi": "[JEE Main] 981 K व 308 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.1%", "hi": "81.1%"}, {"en": "68.6%", "hi": "68.6%"}, {"en": "31.4%", "hi": "31.4%"}, {"en": "51.45%", "hi": "51.45%"}]}, {"id": "physics-laws-of-motion_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.44", "hi": "14.44"}, {"en": "3.61", "hi": "3.61"}, {"en": "7.22", "hi": "7.22"}, {"en": "22.22", "hi": "22.22"}]}, {"id": "physics-laws-of-motion_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (472 Hz) approaches a stationary listener at 73 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 472 Hz ध्वनि स्रोत 73 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "619.05 Hz", "hi": "619.05 Hz"}, {"en": "601.05 Hz", "hi": "601.05 Hz"}, {"en": "388.57 Hz", "hi": "388.57 Hz"}, {"en": "472 Hz", "hi": "472 Hz"}]}, {"id": "physics-laws-of-motion_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}]}, {"id": "physics-laws-of-motion_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^2 / C^1 with % errors 3.0%, 2.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 2.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.6%", "hi": "14.6%"}, {"en": "13.2%", "hi": "13.2%"}, {"en": "1.6%", "hi": "1.6%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-laws-of-motion_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "564.48 m", "hi": "564.48 m"}, {"en": "282.24 m", "hi": "282.24 m"}, {"en": "141.12 m", "hi": "141.12 m"}, {"en": "302.5 m", "hi": "302.5 m"}]}, {"id": "physics-laws-of-motion_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "38.14 N", "hi": "38.14 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "50.14 N", "hi": "50.14 N"}]}, {"id": "physics-laws-of-motion_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3888.0 kg·m²", "hi": "3888.0 kg·m²"}, {"en": "1296.0 kg·m²", "hi": "1296.0 kg·m²"}, {"en": "3240.0 kg·m²", "hi": "3240.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 781 K and 348 K. Its maximum efficiency is:", "hi": "[JEE Main] 781 K व 348 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.58%", "hi": "41.58%"}, {"en": "67.94%", "hi": "67.94%"}, {"en": "44.56%", "hi": "44.56%"}, {"en": "55.44%", "hi": "55.44%"}]}, {"id": "physics-laws-of-motion_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "53.03", "hi": "53.03"}, {"en": "106.07", "hi": "106.07"}, {"en": "212.14", "hi": "212.14"}, {"en": "121.07", "hi": "121.07"}]}, {"id": "physics-laws-of-motion_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (409 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 409 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "528.75 Hz", "hi": "528.75 Hz"}, {"en": "333.48 Hz", "hi": "333.48 Hz"}, {"en": "546.75 Hz", "hi": "546.75 Hz"}, {"en": "409 Hz", "hi": "409 Hz"}]}, {"id": "physics-laws-of-motion_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-laws-of-motion_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^5 / C^4 with % errors 0.6%, 0.8%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 0.8%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "18.8%", "hi": "18.8%"}, {"en": "20.2%", "hi": "20.2%"}]}, {"id": "physics-laws-of-motion_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.72 m", "hi": "10.72 m"}, {"en": "21.44 m", "hi": "21.44 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "5.36 m", "hi": "5.36 m"}]}, {"id": "physics-laws-of-motion_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "236.07 N", "hi": "236.07 N"}, {"en": "305 N", "hi": "305 N"}, {"en": "248.07 N", "hi": "248.07 N"}]}, {"id": "physics-laws-of-motion_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}, {"en": "183.75 kg·m²", "hi": "183.75 kg·m²"}, {"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}, {"en": "918.75 kg·m²", "hi": "918.75 kg·m²"}]}, {"id": "physics-laws-of-motion_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 747 K and 254 K. Its maximum efficiency is:", "hi": "[JEE Main] 747 K व 254 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.5%", "hi": "49.5%"}, {"en": "78.5%", "hi": "78.5%"}, {"en": "34.0%", "hi": "34.0%"}, {"en": "66.0%", "hi": "66.0%"}]}, {"id": "physics-laws-of-motion_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "57.34", "hi": "57.34"}, {"en": "114.68", "hi": "114.68"}, {"en": "72.34", "hi": "72.34"}, {"en": "28.67", "hi": "28.67"}]}, {"id": "physics-laws-of-motion_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (299 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 299 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "373.45 Hz", "hi": "373.45 Hz"}, {"en": "299 Hz", "hi": "299 Hz"}, {"en": "258.02 Hz", "hi": "258.02 Hz"}, {"en": "355.45 Hz", "hi": "355.45 Hz"}]}, {"id": "physics-laws-of-motion_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}]}, {"id": "physics-laws-of-motion_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^4 / C^4 with % errors 1.0%, 2.9%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 2.9%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.0%", "hi": "3.0%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "27.6%", "hi": "27.6%"}, {"en": "26.2%", "hi": "26.2%"}]}, {"id": "physics-laws-of-motion_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.66 m", "hi": "18.66 m"}, {"en": "74.64 m", "hi": "74.64 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "37.32 m", "hi": "37.32 m"}]}, {"id": "physics-laws-of-motion_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "99.43 N", "hi": "99.43 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "111.43 N", "hi": "111.43 N"}, {"en": "175 N", "hi": "175 N"}]}, {"id": "physics-laws-of-motion_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1188.0 kg·m²", "hi": "1188.0 kg·m²"}, {"en": "990.0 kg·m²", "hi": "990.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "396.0 kg·m²", "hi": "396.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1039 K and 335 K. Its maximum efficiency is:", "hi": "[JEE Main] 1039 K व 335 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.76%", "hi": "67.76%"}, {"en": "50.82%", "hi": "50.82%"}, {"en": "80.26%", "hi": "80.26%"}, {"en": "32.24%", "hi": "32.24%"}]}, {"id": "physics-laws-of-motion_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.74", "hi": "43.74"}, {"en": "21.87", "hi": "21.87"}, {"en": "10.94", "hi": "10.94"}, {"en": "36.87", "hi": "36.87"}]}, {"id": "physics-laws-of-motion_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (605 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 605 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "726.86 Hz", "hi": "726.86 Hz"}, {"en": "605 Hz", "hi": "605 Hz"}, {"en": "518.14 Hz", "hi": "518.14 Hz"}, {"en": "744.86 Hz", "hi": "744.86 Hz"}]}, {"id": "physics-laws-of-motion_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-laws-of-motion_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^5 / C^4 with % errors 2.5%, 1.3%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.5%, 1.3%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.2%", "hi": "23.2%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-laws-of-motion_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "94.47 m", "hi": "94.47 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "377.88 m", "hi": "377.88 m"}, {"en": "188.94 m", "hi": "188.94 m"}]}, {"id": "physics-laws-of-motion_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "66.55 N", "hi": "66.55 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "54.55 N", "hi": "54.55 N"}]}, {"id": "physics-laws-of-motion_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 709 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 709 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.29%", "hi": "47.29%"}, {"en": "75.55%", "hi": "75.55%"}, {"en": "36.95%", "hi": "36.95%"}, {"en": "63.05%", "hi": "63.05%"}]}, {"id": "physics-laws-of-motion_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.24", "hi": "9.24"}, {"en": "4.62", "hi": "4.62"}, {"en": "18.48", "hi": "18.48"}, {"en": "24.24", "hi": "24.24"}]}, {"id": "physics-laws-of-motion_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (501 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 501 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "535.75 Hz", "hi": "535.75 Hz"}, {"en": "485.3 Hz", "hi": "485.3 Hz"}, {"en": "501 Hz", "hi": "501 Hz"}, {"en": "517.75 Hz", "hi": "517.75 Hz"}]}, {"id": "physics-laws-of-motion_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "1.618 m/s²", "hi": "1.618 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.236 m/s²", "hi": "3.236 m/s²"}]}, {"id": "physics-laws-of-motion_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^5 / C^4 with % errors 2.3%, 3.2%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.3%, 3.2%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "28.1%", "hi": "28.1%"}, {"en": "26.7%", "hi": "26.7%"}]}, {"id": "physics-laws-of-motion_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "348.1 m", "hi": "348.1 m"}, {"en": "162.39 m", "hi": "162.39 m"}, {"en": "649.56 m", "hi": "649.56 m"}, {"en": "324.78 m", "hi": "324.78 m"}]}, {"id": "physics-laws-of-motion_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "179.52 N", "hi": "179.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "191.52 N", "hi": "191.52 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-laws-of-motion_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 687 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 687 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.64%", "hi": "57.64%"}, {"en": "54.86%", "hi": "54.86%"}, {"en": "42.36%", "hi": "42.36%"}, {"en": "31.77%", "hi": "31.77%"}]}, {"id": "physics-laws-of-motion_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.36", "hi": "22.36"}, {"en": "44.72", "hi": "44.72"}, {"en": "89.44", "hi": "89.44"}, {"en": "59.72", "hi": "59.72"}]}, {"id": "physics-laws-of-motion_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (471 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 471 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "631.56 Hz", "hi": "631.56 Hz"}, {"en": "471 Hz", "hi": "471 Hz"}, {"en": "382.2 Hz", "hi": "382.2 Hz"}, {"en": "613.56 Hz", "hi": "613.56 Hz"}]}, {"id": "physics-laws-of-motion_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.526 m/s²", "hi": "0.526 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.052 m/s²", "hi": "1.052 m/s²"}, {"en": "1.0 m/s²", "hi": "1.0 m/s²"}]}, {"id": "physics-laws-of-motion_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^2 / C^4 with % errors 2.1%, 2.8%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.1%, 2.8%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.6%", "hi": "17.6%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-laws-of-motion_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.89 m", "hi": "23.89 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "47.78 m", "hi": "47.78 m"}, {"en": "11.95 m", "hi": "11.95 m"}]}, {"id": "physics-laws-of-motion_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "141.94 N", "hi": "141.94 N"}, {"en": "153.94 N", "hi": "153.94 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "155 N", "hi": "155 N"}]}, {"id": "physics-laws-of-motion_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 752 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 752 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.38%", "hi": "44.38%"}, {"en": "59.18%", "hi": "59.18%"}, {"en": "40.82%", "hi": "40.82%"}, {"en": "71.68%", "hi": "71.68%"}]}, {"id": "physics-laws-of-motion_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "13.52", "hi": "13.52"}, {"en": "42.03", "hi": "42.03"}, {"en": "27.03", "hi": "27.03"}, {"en": "54.06", "hi": "54.06"}]}, {"id": "physics-laws-of-motion_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (372 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 372 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "486.46 Hz", "hi": "486.46 Hz"}, {"en": "301.14 Hz", "hi": "301.14 Hz"}, {"en": "372 Hz", "hi": "372 Hz"}, {"en": "504.46 Hz", "hi": "504.46 Hz"}]}, {"id": "physics-laws-of-motion_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-laws-of-motion_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^3 / C^3 with % errors 1.9%, 0.8%, 3.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.9%, 0.8%, 3.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.6%", "hi": "17.6%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "23.8%", "hi": "23.8%"}, {"en": "22.4%", "hi": "22.4%"}]}, {"id": "physics-laws-of-motion_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "110.45 m (alt 1)", "hi": "110.45 m (alt 1)"}, {"en": "55.23 m", "hi": "55.23 m"}, {"en": "110.45 m", "hi": "110.45 m"}, {"en": "220.9 m", "hi": "220.9 m"}]}, {"id": "physics-laws-of-motion_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "119.58 N", "hi": "119.58 N"}, {"en": "131.58 N", "hi": "131.58 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-laws-of-motion_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 451 K and 353 K. Its maximum efficiency is:", "hi": "[JEE Main] 451 K व 353 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "16.3%", "hi": "16.3%"}, {"en": "78.27%", "hi": "78.27%"}, {"en": "34.23%", "hi": "34.23%"}, {"en": "21.73%", "hi": "21.73%"}]}, {"id": "physics-laws-of-motion_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "59.19", "hi": "59.19"}, {"en": "88.38", "hi": "88.38"}, {"en": "22.09", "hi": "22.09"}, {"en": "44.19", "hi": "44.19"}]}, {"id": "physics-laws-of-motion_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (333 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 333 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "356.04 Hz", "hi": "356.04 Hz"}, {"en": "333 Hz", "hi": "333 Hz"}, {"en": "312.76 Hz", "hi": "312.76 Hz"}, {"en": "374.04 Hz", "hi": "374.04 Hz"}]}, {"id": "physics-laws-of-motion_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.559 m/s²", "hi": "0.559 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}]}, {"id": "physics-laws-of-motion_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^4 / C^2 with % errors 3.5%, 0.3%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 3.5%, 0.3%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.2%", "hi": "11.2%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "9.8%", "hi": "9.8%"}]}, {"id": "physics-laws-of-motion_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.5 m", "hi": "22.5 m"}, {"en": "5.62 m", "hi": "5.62 m"}, {"en": "11.25 m", "hi": "11.25 m"}, {"en": "11.25 m (alt 1)", "hi": "11.25 m (alt 1)"}]}, {"id": "physics-laws-of-motion_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "265 N", "hi": "265 N"}, {"en": "230.94 N", "hi": "230.94 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "242.94 N", "hi": "242.94 N"}]}, {"id": "physics-laws-of-motion_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}, {"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}, {"en": "70.0 kg·m²", "hi": "70.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 487 K and 266 K. Its maximum efficiency is:", "hi": "[JEE Main] 487 K व 266 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.62%", "hi": "54.62%"}, {"en": "45.38%", "hi": "45.38%"}, {"en": "57.88%", "hi": "57.88%"}, {"en": "34.04%", "hi": "34.04%"}]}, {"id": "physics-laws-of-motion_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.36", "hi": "19.36"}, {"en": "38.73", "hi": "38.73"}, {"en": "53.73", "hi": "53.73"}, {"en": "77.46", "hi": "77.46"}]}, {"id": "physics-laws-of-motion_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (869 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 869 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "968.03 Hz", "hi": "968.03 Hz"}, {"en": "869 Hz", "hi": "869 Hz"}, {"en": "800.7 Hz", "hi": "800.7 Hz"}, {"en": "950.03 Hz", "hi": "950.03 Hz"}]}, {"id": "physics-laws-of-motion_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "1.634 m/s²", "hi": "1.634 m/s²"}, {"en": "3.268 m/s²", "hi": "3.268 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-laws-of-motion_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^2 / C^1 with % errors 3.4%, 2.3%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 2.3%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.0%", "hi": "15.0%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "25.6%", "hi": "25.6%"}]}, {"id": "physics-laws-of-motion_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "96.1 m", "hi": "96.1 m"}, {"en": "179.32 m", "hi": "179.32 m"}, {"en": "89.66 m", "hi": "89.66 m"}, {"en": "44.83 m", "hi": "44.83 m"}]}, {"id": "physics-laws-of-motion_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195 N", "hi": "195 N"}, {"en": "184.62 N", "hi": "184.62 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "196.62 N", "hi": "196.62 N"}]}, {"id": "physics-laws-of-motion_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "184.0 kg·m²", "hi": "184.0 kg·m²"}, {"en": "552.0 kg·m²", "hi": "552.0 kg·m²"}, {"en": "92.0 kg·m²", "hi": "92.0 kg·m²"}, {"en": "460.0 kg·m²", "hi": "460.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 717 K and 257 K. Its maximum efficiency is:", "hi": "[JEE Main] 717 K व 257 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.12%", "hi": "48.12%"}, {"en": "64.16%", "hi": "64.16%"}, {"en": "35.84%", "hi": "35.84%"}, {"en": "76.66%", "hi": "76.66%"}]}, {"id": "physics-laws-of-motion_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.26", "hi": "32.26"}, {"en": "64.51", "hi": "64.51"}, {"en": "129.02", "hi": "129.02"}, {"en": "79.51", "hi": "79.51"}]}, {"id": "physics-laws-of-motion_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (663 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 663 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "578.0 Hz", "hi": "578.0 Hz"}, {"en": "777.31 Hz", "hi": "777.31 Hz"}, {"en": "795.31 Hz", "hi": "795.31 Hz"}, {"en": "663 Hz", "hi": "663 Hz"}]}, {"id": "physics-laws-of-motion_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}]}, {"id": "physics-laws-of-motion_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^2 / C^2 with % errors 0.4%, 0.7%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 0.7%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.4%", "hi": "2.4%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "6.6%", "hi": "6.6%"}]}, {"id": "physics-laws-of-motion_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.63 m", "hi": "4.63 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "9.27 m", "hi": "9.27 m"}, {"en": "18.54 m", "hi": "18.54 m"}]}, {"id": "physics-laws-of-motion_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "199.64 N", "hi": "199.64 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "211.64 N", "hi": "211.64 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-laws-of-motion_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "684.0 kg·m²", "hi": "684.0 kg·m²"}, {"en": "4104.0 kg·m²", "hi": "4104.0 kg·m²"}, {"en": "1368.0 kg·m²", "hi": "1368.0 kg·m²"}, {"en": "3420.0 kg·m²", "hi": "3420.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 534 K and 321 K. Its maximum efficiency is:", "hi": "[JEE Main] 534 K व 321 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.89%", "hi": "39.89%"}, {"en": "52.39%", "hi": "52.39%"}, {"en": "60.11%", "hi": "60.11%"}, {"en": "29.92%", "hi": "29.92%"}]}, {"id": "physics-laws-of-motion_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.37", "hi": "15.37"}, {"en": "45.74", "hi": "45.74"}, {"en": "61.48", "hi": "61.48"}, {"en": "30.74", "hi": "30.74"}]}, {"id": "physics-laws-of-motion_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (362 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 362 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "310.03 Hz", "hi": "310.03 Hz"}, {"en": "362 Hz", "hi": "362 Hz"}, {"en": "434.91 Hz", "hi": "434.91 Hz"}, {"en": "452.91 Hz", "hi": "452.91 Hz"}]}, {"id": "physics-laws-of-motion_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.51 m/s²", "hi": "1.51 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "0.755 m/s²", "hi": "0.755 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-laws-of-motion_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^3 B^3 / C^2 with % errors 0.5%, 1.5%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 1.5%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.0%", "hi": "12.0%"}, {"en": "10.6%", "hi": "10.6%"}, {"en": "1.6%", "hi": "1.6%"}, {"en": "4.3%", "hi": "4.3%"}]}, {"id": "physics-laws-of-motion_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "156.94 m", "hi": "156.94 m"}, {"en": "313.87 m", "hi": "313.87 m"}, {"en": "627.74 m", "hi": "627.74 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-laws-of-motion_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "223.06 N", "hi": "223.06 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "211.06 N", "hi": "211.06 N"}, {"en": "235 N", "hi": "235 N"}]}, {"id": "physics-laws-of-motion_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "468.75 kg·m²", "hi": "468.75 kg·m²"}, {"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}, {"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 582 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 582 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "58.38%", "hi": "58.38%"}, {"en": "34.41%", "hi": "34.41%"}, {"en": "54.12%", "hi": "54.12%"}, {"en": "45.88%", "hi": "45.88%"}]}, {"id": "physics-laws-of-motion_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.36", "hi": "22.36"}, {"en": "44.72", "hi": "44.72"}, {"en": "11.18", "hi": "11.18"}, {"en": "37.36", "hi": "37.36"}]}, {"id": "physics-laws-of-motion_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (715 Hz) approaches a stationary listener at 14 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 715 Hz ध्वनि स्रोत 14 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "686.72 Hz", "hi": "686.72 Hz"}, {"en": "763.71 Hz", "hi": "763.71 Hz"}, {"en": "715 Hz", "hi": "715 Hz"}, {"en": "745.71 Hz", "hi": "745.71 Hz"}]}, {"id": "physics-laws-of-motion_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "7.692 m/s²", "hi": "7.692 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}]}, {"id": "physics-laws-of-motion_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^5 / C^4 with % errors 1.8%, 1.6%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 1.6%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.4%", "hi": "24.4%"}, {"en": "23.0%", "hi": "23.0%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "7.0%", "hi": "7.0%"}]}, {"id": "physics-laws-of-motion_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "93.0 m", "hi": "93.0 m"}, {"en": "46.5 m", "hi": "46.5 m"}, {"en": "72.9 m", "hi": "72.9 m"}, {"en": "23.25 m", "hi": "23.25 m"}]}, {"id": "physics-laws-of-motion_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "87.18 N", "hi": "87.18 N"}, {"en": "99.18 N", "hi": "99.18 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-laws-of-motion_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1029.0 kg·m²", "hi": "1029.0 kg·m²"}, {"en": "343.0 kg·m²", "hi": "343.0 kg·m²"}, {"en": "171.5 kg·m²", "hi": "171.5 kg·m²"}, {"en": "857.5 kg·m²", "hi": "857.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 457 K and 204 K. Its maximum efficiency is:", "hi": "[JEE Main] 457 K व 204 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.64%", "hi": "44.64%"}, {"en": "41.52%", "hi": "41.52%"}, {"en": "55.36%", "hi": "55.36%"}, {"en": "67.86%", "hi": "67.86%"}]}, {"id": "physics-laws-of-motion_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "45.46", "hi": "45.46"}, {"en": "11.37", "hi": "11.37"}, {"en": "22.73", "hi": "22.73"}, {"en": "37.73", "hi": "37.73"}]}, {"id": "physics-laws-of-motion_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (733 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 733 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "733 Hz", "hi": "733 Hz"}, {"en": "666.36 Hz", "hi": "666.36 Hz"}, {"en": "814.44 Hz", "hi": "814.44 Hz"}, {"en": "832.44 Hz", "hi": "832.44 Hz"}]}, {"id": "physics-laws-of-motion_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.403 m/s²", "hi": "0.403 m/s²"}, {"en": "0.806 m/s²", "hi": "0.806 m/s²"}]}, {"id": "physics-laws-of-motion_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^1 / C^1 with % errors 0.3%, 2.0%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.3%, 2.0%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "0.6%", "hi": "0.6%"}, {"en": "3.4% (alt 1)", "hi": "3.4% (alt 1)"}]}, {"id": "physics-laws-of-motion_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "331.8 m", "hi": "331.8 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "165.9 m", "hi": "165.9 m"}, {"en": "82.95 m", "hi": "82.95 m"}]}, {"id": "physics-laws-of-motion_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "275 N", "hi": "275 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "230.18 N", "hi": "230.18 N"}, {"en": "218.18 N", "hi": "218.18 N"}]}, {"id": "physics-laws-of-motion_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "78.0 kg·m²", "hi": "78.0 kg·m²"}, {"en": "65.0 kg·m²", "hi": "65.0 kg·m²"}, {"en": "13.0 kg·m²", "hi": "13.0 kg·m²"}, {"en": "26.0 kg·m²", "hi": "26.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1195 K and 248 K. Its maximum efficiency is:", "hi": "[JEE Main] 1195 K व 248 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.75%", "hi": "91.75%"}, {"en": "20.75%", "hi": "20.75%"}, {"en": "79.25%", "hi": "79.25%"}, {"en": "59.44%", "hi": "59.44%"}]}, {"id": "physics-laws-of-motion_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 77 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 77 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.99", "hi": "27.99"}, {"en": "25.98", "hi": "25.98"}, {"en": "6.5", "hi": "6.5"}, {"en": "12.99", "hi": "12.99"}]}, {"id": "physics-laws-of-motion_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (380 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 380 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "436.12 Hz", "hi": "436.12 Hz"}, {"en": "418.12 Hz", "hi": "418.12 Hz"}, {"en": "348.25 Hz", "hi": "348.25 Hz"}, {"en": "380 Hz", "hi": "380 Hz"}]}, {"id": "physics-laws-of-motion_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}]}, {"id": "physics-laws-of-motion_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^4 / C^2 with % errors 0.7%, 1.9%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.9%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "17.8%", "hi": "17.8%"}]}, {"id": "physics-laws-of-motion_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.58 m", "hi": "14.58 m"}, {"en": "7.29 m", "hi": "7.29 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "3.65 m", "hi": "3.65 m"}]}, {"id": "physics-laws-of-motion_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175.0 N", "hi": "175.0 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "187.0 N", "hi": "187.0 N"}]}, {"id": "physics-laws-of-motion_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "56.0 kg·m²", "hi": "56.0 kg·m²"}, {"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "140.0 kg·m²", "hi": "140.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 537 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 537 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.58%", "hi": "24.58%"}, {"en": "45.27%", "hi": "45.27%"}, {"en": "32.77%", "hi": "32.77%"}, {"en": "67.23%", "hi": "67.23%"}]}, {"id": "physics-laws-of-motion_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "363.64", "hi": "363.64"}, {"en": "181.82", "hi": "181.82"}, {"en": "196.82", "hi": "196.82"}, {"en": "90.91", "hi": "90.91"}]}, {"id": "physics-laws-of-motion_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (939 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 939 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1120.21 Hz", "hi": "1120.21 Hz"}, {"en": "808.25 Hz", "hi": "808.25 Hz"}, {"en": "939 Hz", "hi": "939 Hz"}, {"en": "1138.21 Hz", "hi": "1138.21 Hz"}]}, {"id": "physics-laws-of-motion_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}]}, {"id": "physics-laws-of-motion_Q136", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^3 / C^2 with % errors 2.4%, 1.1%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 1.1%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.3%", "hi": "13.3%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "21.3%", "hi": "21.3%"}, {"en": "19.9%", "hi": "19.9%"}]}, {"id": "physics-laws-of-motion_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "130.39 m", "hi": "130.39 m"}, {"en": "65.19 m", "hi": "65.19 m"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "260.78 m", "hi": "260.78 m"}]}, {"id": "physics-laws-of-motion_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "65.57 N", "hi": "65.57 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "53.57 N", "hi": "53.57 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-laws-of-motion_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1085 K and 295 K. Its maximum efficiency is:", "hi": "[JEE Main] 1085 K व 295 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.61%", "hi": "54.61%"}, {"en": "27.19%", "hi": "27.19%"}, {"en": "72.81%", "hi": "72.81%"}, {"en": "85.31%", "hi": "85.31%"}]}, {"id": "physics-laws-of-motion_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.48", "hi": "21.48"}, {"en": "85.94", "hi": "85.94"}, {"en": "42.97", "hi": "42.97"}, {"en": "57.97", "hi": "57.97"}]}, {"id": "physics-laws-of-motion_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (355 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 355 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "355 Hz", "hi": "355 Hz"}, {"en": "394.01 Hz", "hi": "394.01 Hz"}, {"en": "376.01 Hz", "hi": "376.01 Hz"}, {"en": "336.21 Hz", "hi": "336.21 Hz"}]}, {"id": "physics-laws-of-motion_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "0.588 m/s²", "hi": "0.588 m/s²"}]}, {"id": "physics-laws-of-motion_Q144", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^5 / C^3 with % errors 0.7%, 3.2%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 3.2%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "27.6%", "hi": "27.6%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "26.2%", "hi": "26.2%"}]}, {"id": "physics-laws-of-motion_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.49 m", "hi": "14.49 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "7.25 m", "hi": "7.25 m"}, {"en": "28.98 m", "hi": "28.98 m"}]}, {"id": "physics-laws-of-motion_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "209.73 N", "hi": "209.73 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "197.73 N", "hi": "197.73 N"}]}, {"id": "physics-laws-of-motion_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 849 K and 407 K. Its maximum efficiency is:", "hi": "[JEE Main] 849 K व 407 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.56%", "hi": "64.56%"}, {"en": "52.06%", "hi": "52.06%"}, {"en": "39.05%", "hi": "39.05%"}, {"en": "47.94%", "hi": "47.94%"}]}, {"id": "physics-laws-of-motion_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 8 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 8 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "88.39", "hi": "88.39"}, {"en": "353.56", "hi": "353.56"}, {"en": "191.78", "hi": "191.78"}, {"en": "176.78", "hi": "176.78"}]}, {"id": "physics-laws-of-motion_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (767 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 767 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "843.95 Hz", "hi": "843.95 Hz"}, {"en": "702.91 Hz", "hi": "702.91 Hz"}, {"en": "767 Hz", "hi": "767 Hz"}, {"en": "861.95 Hz", "hi": "861.95 Hz"}]}, {"id": "physics-laws-of-motion_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.208 m/s²", "hi": "1.208 m/s²"}, {"en": "2.416 m/s²", "hi": "2.416 m/s²"}]}, {"id": "physics-laws-of-motion_Q152", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^3 B^2 / C^1 with % errors 1.5%, 2.7%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.5%, 2.7%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.0%", "hi": "14.0%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "12.6%", "hi": "12.6%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-laws-of-motion_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "141.43 N", "hi": "141.43 N"}, {"en": "153.43 N", "hi": "153.43 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-laws-of-motion_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 477 K and 322 K. Its maximum efficiency is:", "hi": "[JEE Main] 477 K व 322 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.99%", "hi": "44.99%"}, {"en": "67.51%", "hi": "67.51%"}, {"en": "32.49%", "hi": "32.49%"}, {"en": "24.37%", "hi": "24.37%"}]}, {"id": "physics-laws-of-motion_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.98", "hi": "19.98"}, {"en": "9.96", "hi": "9.96"}, {"en": "2.49", "hi": "2.49"}, {"en": "4.98", "hi": "4.98"}]}, {"id": "physics-laws-of-motion_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (834 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 834 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "774.75 Hz", "hi": "774.75 Hz"}, {"en": "903.06 Hz", "hi": "903.06 Hz"}, {"en": "834 Hz", "hi": "834 Hz"}, {"en": "921.06 Hz", "hi": "921.06 Hz"}]}, {"id": "physics-laws-of-motion_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-laws-of-motion_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^2 / C^2 with % errors 0.5%, 3.0%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 3.0%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "11.1%", "hi": "11.1%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "9.7%", "hi": "9.7%"}]}, {"id": "physics-laws-of-motion_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "125.0 m", "hi": "125.0 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "125.0 m (alt 1)", "hi": "125.0 m (alt 1)"}]}, {"id": "physics-laws-of-motion_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "196.89 N", "hi": "196.89 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "184.89 N", "hi": "184.89 N"}]}, {"id": "physics-laws-of-motion_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3327.5 kg·m²", "hi": "3327.5 kg·m²"}, {"en": "1331.0 kg·m²", "hi": "1331.0 kg·m²"}, {"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}, {"en": "3993.0 kg·m²", "hi": "3993.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 846 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 846 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.28%", "hi": "47.28%"}, {"en": "52.72%", "hi": "52.72%"}, {"en": "65.22%", "hi": "65.22%"}, {"en": "39.54%", "hi": "39.54%"}]}, {"id": "physics-laws-of-motion_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.25", "hi": "6.25"}, {"en": "12.49", "hi": "12.49"}, {"en": "27.49", "hi": "27.49"}, {"en": "24.98", "hi": "24.98"}]}, {"id": "physics-laws-of-motion_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (553 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 553 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "704.2 Hz", "hi": "704.2 Hz"}, {"en": "686.2 Hz", "hi": "686.2 Hz"}, {"en": "463.1 Hz", "hi": "463.1 Hz"}, {"en": "553 Hz", "hi": "553 Hz"}]}, {"id": "physics-laws-of-motion_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.762 m/s²", "hi": "4.762 m/s²"}, {"en": "2.381 m/s²", "hi": "2.381 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-laws-of-motion_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^2 / C^1 with % errors 2.8%, 2.8%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.8%, 2.8%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.9%", "hi": "7.9%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "0.5%", "hi": "0.5%"}, {"en": "10.7%", "hi": "10.7%"}]}, {"id": "physics-laws-of-motion_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "55.09 m", "hi": "55.09 m"}, {"en": "110.18 m", "hi": "110.18 m"}, {"en": "27.55 m", "hi": "27.55 m"}, {"en": "152.1 m", "hi": "152.1 m"}]}, {"id": "physics-laws-of-motion_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "181.58 N", "hi": "181.58 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "169.58 N", "hi": "169.58 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-laws-of-motion_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 862 K and 327 K. Its maximum efficiency is:", "hi": "[JEE Main] 862 K व 327 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.55%", "hi": "46.55%"}, {"en": "62.06%", "hi": "62.06%"}, {"en": "74.56%", "hi": "74.56%"}, {"en": "37.94%", "hi": "37.94%"}]}, {"id": "physics-laws-of-motion_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.99", "hi": "28.99"}, {"en": "57.98", "hi": "57.98"}, {"en": "43.99", "hi": "43.99"}, {"en": "14.49", "hi": "14.49"}]}, {"id": "physics-laws-of-motion_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (256 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 256 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "315.36 Hz", "hi": "315.36 Hz"}, {"en": "333.36 Hz", "hi": "333.36 Hz"}, {"en": "256 Hz", "hi": "256 Hz"}, {"en": "215.45 Hz", "hi": "215.45 Hz"}]}, {"id": "physics-laws-of-motion_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "0.904 m/s²", "hi": "0.904 m/s²"}, {"en": "0.452 m/s²", "hi": "0.452 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-laws-of-motion_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^4 B^4 / C^2 with % errors 1.6%, 2.3%, 3.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.6%, 2.3%, 3.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.6%", "hi": "22.6%"}, {"en": "24.0%", "hi": "24.0%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "7.4%", "hi": "7.4%"}]}, {"id": "physics-laws-of-motion_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "186.06 m", "hi": "186.06 m"}, {"en": "46.52 m", "hi": "46.52 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "93.03 m", "hi": "93.03 m"}]}, {"id": "physics-laws-of-motion_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "102.0 N", "hi": "102.0 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "114.0 N", "hi": "114.0 N"}]}, {"id": "physics-laws-of-motion_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "945.0 kg·m²", "hi": "945.0 kg·m²"}, {"en": "1134.0 kg·m²", "hi": "1134.0 kg·m²"}, {"en": "378.0 kg·m²", "hi": "378.0 kg·m²"}, {"en": "189.0 kg·m²", "hi": "189.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 878 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 878 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.65%", "hi": "68.65%"}, {"en": "56.15%", "hi": "56.15%"}, {"en": "42.11%", "hi": "42.11%"}, {"en": "43.85%", "hi": "43.85%"}]}, {"id": "physics-laws-of-motion_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.83", "hi": "20.83"}, {"en": "41.66", "hi": "41.66"}, {"en": "10.41", "hi": "10.41"}, {"en": "35.83", "hi": "35.83"}]}, {"id": "physics-laws-of-motion_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (489 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 489 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "643.04 Hz", "hi": "643.04 Hz"}, {"en": "489 Hz", "hi": "489 Hz"}, {"en": "401.59 Hz", "hi": "401.59 Hz"}, {"en": "625.04 Hz", "hi": "625.04 Hz"}]}, {"id": "physics-laws-of-motion_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-laws-of-motion_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^3 / C^1 with % errors 3.0%, 0.3%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 0.3%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "10.3%", "hi": "10.3%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-laws-of-motion_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "104.0 N", "hi": "104.0 N"}, {"en": "116.0 N", "hi": "116.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-laws-of-motion_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "2178.0 kg·m²", "hi": "2178.0 kg·m²"}, {"en": "1815.0 kg·m²", "hi": "1815.0 kg·m²"}, {"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1007 K and 284 K. Its maximum efficiency is:", "hi": "[JEE Main] 1007 K व 284 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "84.3%", "hi": "84.3%"}, {"en": "71.8%", "hi": "71.8%"}, {"en": "53.85%", "hi": "53.85%"}, {"en": "28.2%", "hi": "28.2%"}]}, {"id": "physics-laws-of-motion_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.47", "hi": "11.47"}, {"en": "22.94", "hi": "22.94"}, {"en": "5.74", "hi": "5.74"}, {"en": "26.47", "hi": "26.47"}]}, {"id": "physics-laws-of-motion_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (360 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 360 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "468.97 Hz", "hi": "468.97 Hz"}, {"en": "360 Hz", "hi": "360 Hz"}, {"en": "292.12 Hz", "hi": "292.12 Hz"}, {"en": "486.97 Hz", "hi": "486.97 Hz"}]}, {"id": "physics-laws-of-motion_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-laws-of-motion_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^3 B^1 / C^1 with % errors 1.5%, 2.7%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.5%, 2.7%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.7%", "hi": "4.7%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "10.1%", "hi": "10.1%"}, {"en": "11.5%", "hi": "11.5%"}]}, {"id": "physics-laws-of-motion_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.36 m", "hi": "25.36 m"}, {"en": "6.34 m", "hi": "6.34 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "12.68 m", "hi": "12.68 m"}]}, {"id": "physics-laws-of-motion_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "178.11 N", "hi": "178.11 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "166.11 N", "hi": "166.11 N"}]}, {"id": "physics-laws-of-motion_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1750.0 kg·m²", "hi": "1750.0 kg·m²"}, {"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}, {"en": "700.0 kg·m²", "hi": "700.0 kg·m²"}, {"en": "2100.0 kg·m²", "hi": "2100.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1115 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 1115 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.46%", "hi": "79.46%"}, {"en": "59.59%", "hi": "59.59%"}, {"en": "91.96%", "hi": "91.96%"}, {"en": "20.54%", "hi": "20.54%"}]}, {"id": "physics-laws-of-motion_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "53.89", "hi": "53.89"}, {"en": "19.45", "hi": "19.45"}, {"en": "77.78", "hi": "77.78"}, {"en": "38.89", "hi": "38.89"}]}, {"id": "physics-laws-of-motion_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (793 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 793 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1059.0 Hz", "hi": "1059.0 Hz"}, {"en": "640.43 Hz", "hi": "640.43 Hz"}, {"en": "793 Hz", "hi": "793 Hz"}, {"en": "1041.0 Hz", "hi": "1041.0 Hz"}]}, {"id": "physics-laws-of-motion_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-laws-of-motion_Q198", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^2 / C^3 with % errors 3.2%, 3.3%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 3.2%, 3.3%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.7%", "hi": "3.7%"}, {"en": "18.3%", "hi": "18.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-laws-of-motion_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "261.08 m", "hi": "261.08 m"}, {"en": "522.16 m", "hi": "522.16 m"}, {"en": "130.54 m", "hi": "130.54 m"}, {"en": "348.1 m", "hi": "348.1 m"}]}, {"id": "physics-laws-of-motion_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "124.59 N", "hi": "124.59 N"}, {"en": "112.59 N", "hi": "112.59 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-laws-of-motion_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 519 K and 302 K. Its maximum efficiency is:", "hi": "[JEE Main] 519 K व 302 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.81%", "hi": "41.81%"}, {"en": "54.31%", "hi": "54.31%"}, {"en": "31.36%", "hi": "31.36%"}, {"en": "58.19%", "hi": "58.19%"}]}, {"id": "physics-laws-of-motion_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "57.34", "hi": "57.34"}, {"en": "28.67", "hi": "28.67"}, {"en": "14.34", "hi": "14.34"}, {"en": "43.67", "hi": "43.67"}]}, {"id": "physics-laws-of-motion_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (427 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 427 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "363.86 Hz", "hi": "363.86 Hz"}, {"en": "534.65 Hz", "hi": "534.65 Hz"}, {"en": "427 Hz", "hi": "427 Hz"}, {"en": "516.65 Hz", "hi": "516.65 Hz"}]}, {"id": "physics-laws-of-motion_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.704 m/s²", "hi": "3.704 m/s²"}, {"en": "1.852 m/s²", "hi": "1.852 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}]}, {"id": "physics-laws-of-motion_Q206", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^1 / C^1 with % errors 3.2%, 1.8%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 1.8%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.1%", "hi": "9.1%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "7.7% (alt 1)", "hi": "7.7% (alt 1)"}, {"en": "7.7%", "hi": "7.7%"}]}, {"id": "physics-laws-of-motion_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "331.36 m", "hi": "331.36 m"}, {"en": "82.84 m", "hi": "82.84 m"}, {"en": "165.68 m", "hi": "165.68 m"}, {"en": "220.9 m", "hi": "220.9 m"}]}, {"id": "physics-laws-of-motion_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "105.33 N", "hi": "105.33 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "93.33 N", "hi": "93.33 N"}]}, {"id": "physics-laws-of-motion_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "437.5 kg·m²", "hi": "437.5 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 913 K and 318 K. Its maximum efficiency is:", "hi": "[JEE Main] 913 K व 318 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.67%", "hi": "77.67%"}, {"en": "48.88%", "hi": "48.88%"}, {"en": "65.17%", "hi": "65.17%"}, {"en": "34.83%", "hi": "34.83%"}]}, {"id": "physics-laws-of-motion_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "59.19", "hi": "59.19"}, {"en": "88.38", "hi": "88.38"}, {"en": "22.09", "hi": "22.09"}, {"en": "44.19", "hi": "44.19"}]}, {"id": "physics-laws-of-motion_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (812 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 812 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "782.1 Hz", "hi": "782.1 Hz"}, {"en": "844.28 Hz", "hi": "844.28 Hz"}, {"en": "812 Hz", "hi": "812 Hz"}, {"en": "862.28 Hz", "hi": "862.28 Hz"}]}, {"id": "physics-laws-of-motion_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.666 m/s²", "hi": "1.666 m/s²"}]}, {"id": "physics-laws-of-motion_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^4 B^5 / C^4 with % errors 0.2%, 0.4%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^4 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.2%, 0.4%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-laws-of-motion_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.8 m", "hi": "9.8 m"}, {"en": "19.6 m", "hi": "19.6 m"}, {"en": "78.4 m", "hi": "78.4 m"}, {"en": "39.2 m", "hi": "39.2 m"}]}, {"id": "physics-laws-of-motion_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "169.58 N", "hi": "169.58 N"}, {"en": "157.58 N", "hi": "157.58 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "165 N", "hi": "165 N"}]}, {"id": "physics-laws-of-motion_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}, {"en": "121.0 kg·m²", "hi": "121.0 kg·m²"}, {"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}, {"en": "60.5 kg·m²", "hi": "60.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 563 K and 363 K. Its maximum efficiency is:", "hi": "[JEE Main] 563 K व 363 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.48%", "hi": "64.48%"}, {"en": "26.64%", "hi": "26.64%"}, {"en": "35.52%", "hi": "35.52%"}, {"en": "48.02%", "hi": "48.02%"}]}, {"id": "physics-laws-of-motion_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.42", "hi": "30.42"}, {"en": "15.42", "hi": "15.42"}, {"en": "7.71", "hi": "7.71"}, {"en": "30.84", "hi": "30.84"}]}, {"id": "physics-laws-of-motion_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (425 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 425 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "389.49 Hz", "hi": "389.49 Hz"}, {"en": "467.64 Hz", "hi": "467.64 Hz"}, {"en": "425 Hz", "hi": "425 Hz"}, {"en": "485.64 Hz", "hi": "485.64 Hz"}]}, {"id": "physics-laws-of-motion_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^5 / C^2 with % errors 2.8%, 3.1%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 3.1%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "32.5%", "hi": "32.5%"}, {"en": "0.1%", "hi": "0.1%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "31.1%", "hi": "31.1%"}]}, {"id": "physics-laws-of-motion_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "280.9 m", "hi": "280.9 m"}, {"en": "203.48 m", "hi": "203.48 m"}, {"en": "50.87 m", "hi": "50.87 m"}, {"en": "101.74 m", "hi": "101.74 m"}]}, {"id": "physics-laws-of-motion_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "228.67 N", "hi": "228.67 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "216.67 N", "hi": "216.67 N"}]}, {"id": "physics-laws-of-motion_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}, {"en": "972.0 kg·m²", "hi": "972.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 893 K and 406 K. Its maximum efficiency is:", "hi": "[JEE Main] 893 K व 406 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.04%", "hi": "67.04%"}, {"en": "45.46%", "hi": "45.46%"}, {"en": "54.54%", "hi": "54.54%"}, {"en": "40.91%", "hi": "40.91%"}]}, {"id": "physics-laws-of-motion_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.91", "hi": "4.91"}, {"en": "9.82", "hi": "9.82"}, {"en": "19.64", "hi": "19.64"}, {"en": "24.82", "hi": "24.82"}]}, {"id": "physics-laws-of-motion_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (284 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 284 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "284 Hz", "hi": "284 Hz"}, {"en": "239.01 Hz", "hi": "239.01 Hz"}, {"en": "367.86 Hz", "hi": "367.86 Hz"}, {"en": "349.86 Hz", "hi": "349.86 Hz"}]}, {"id": "physics-laws-of-motion_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}]}, {"id": "physics-laws-of-motion_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^1 / C^1 with % errors 2.9%, 3.3%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.9%, 3.3%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "20.0%", "hi": "20.0%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "12.0%", "hi": "12.0%"}]}, {"id": "physics-laws-of-motion_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "195.5 N", "hi": "195.5 N"}, {"en": "207.5 N", "hi": "207.5 N"}]}, {"id": "physics-laws-of-motion_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "269.5 kg·m²", "hi": "269.5 kg·m²"}, {"en": "134.75 kg·m²", "hi": "134.75 kg·m²"}, {"en": "673.75 kg·m²", "hi": "673.75 kg·m²"}, {"en": "808.5 kg·m²", "hi": "808.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 923 K and 330 K. Its maximum efficiency is:", "hi": "[JEE Main] 923 K व 330 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.19%", "hi": "48.19%"}, {"en": "76.75%", "hi": "76.75%"}, {"en": "64.25%", "hi": "64.25%"}, {"en": "35.75%", "hi": "35.75%"}]}, {"id": "physics-laws-of-motion_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "188.98", "hi": "188.98"}, {"en": "377.96", "hi": "377.96"}, {"en": "755.92", "hi": "755.92"}, {"en": "392.96", "hi": "392.96"}]}, {"id": "physics-laws-of-motion_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (478 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 478 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "532.3 Hz", "hi": "532.3 Hz"}, {"en": "514.3 Hz", "hi": "514.3 Hz"}, {"en": "446.48 Hz", "hi": "446.48 Hz"}, {"en": "478 Hz", "hi": "478 Hz"}]}, {"id": "physics-laws-of-motion_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}]}, {"id": "physics-laws-of-motion_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^5 / C^1 with % errors 1.6%, 1.3%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 1.3%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.9%", "hi": "17.9%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "19.3%", "hi": "19.3%"}]}, {"id": "physics-laws-of-motion_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "63.04 m", "hi": "63.04 m"}, {"en": "252.16 m", "hi": "252.16 m"}, {"en": "126.08 m", "hi": "126.08 m"}, {"en": "168.1 m", "hi": "168.1 m"}]}, {"id": "physics-laws-of-motion_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "171.6 N", "hi": "171.6 N"}, {"en": "183.6 N", "hi": "183.6 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-laws-of-motion_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}, {"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1165 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 1165 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.8%", "hi": "18.8%"}, {"en": "81.2%", "hi": "81.2%"}, {"en": "93.7%", "hi": "93.7%"}, {"en": "60.9%", "hi": "60.9%"}]}, {"id": "physics-laws-of-motion_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.88", "hi": "10.88"}, {"en": "36.76", "hi": "36.76"}, {"en": "21.76", "hi": "21.76"}, {"en": "43.52", "hi": "43.52"}]}, {"id": "physics-laws-of-motion_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (275 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 275 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "312.71 Hz", "hi": "312.71 Hz"}, {"en": "275 Hz", "hi": "275 Hz"}, {"en": "330.71 Hz", "hi": "330.71 Hz"}, {"en": "245.41 Hz", "hi": "245.41 Hz"}]}, {"id": "physics-laws-of-motion_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.284 m/s²", "hi": "1.284 m/s²"}, {"en": "0.642 m/s²", "hi": "0.642 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-laws-of-motion_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^4 B^4 / C^2 with % errors 1.9%, 2.3%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 2.3%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.3%", "hi": "6.3%"}, {"en": "21.0%", "hi": "21.0%"}, {"en": "22.4%", "hi": "22.4%"}, {"en": "2.6%", "hi": "2.6%"}]}, {"id": "physics-laws-of-motion_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.4 m", "hi": "86.4 m"}, {"en": "43.2 m", "hi": "43.2 m"}, {"en": "21.6 m", "hi": "21.6 m"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-laws-of-motion_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.42 N", "hi": "37.42 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "49.42 N", "hi": "49.42 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-laws-of-motion_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1074 K and 211 K. Its maximum efficiency is:", "hi": "[JEE Main] 1074 K व 211 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.35%", "hi": "80.35%"}, {"en": "19.65%", "hi": "19.65%"}, {"en": "60.26%", "hi": "60.26%"}, {"en": "92.85%", "hi": "92.85%"}]}, {"id": "physics-laws-of-motion_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "27.5", "hi": "27.5"}, {"en": "6.25", "hi": "6.25"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "physics-laws-of-motion_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (443 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 443 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "477.21 Hz", "hi": "477.21 Hz"}, {"en": "459.21 Hz", "hi": "459.21 Hz"}, {"en": "427.9 Hz", "hi": "427.9 Hz"}, {"en": "443 Hz", "hi": "443 Hz"}]}, {"id": "physics-laws-of-motion_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "2.886 m/s²", "hi": "2.886 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.443 m/s²", "hi": "1.443 m/s²"}]}, {"id": "physics-laws-of-motion_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^1 / C^2 with % errors 2.8%, 2.8%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 2.8%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.2%", "hi": "20.2%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "14.6%", "hi": "14.6%"}, {"en": "21.6%", "hi": "21.6%"}]}, {"id": "physics-laws-of-motion_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.45 m", "hi": "26.45 m"}, {"en": "26.45 m (alt 1)", "hi": "26.45 m (alt 1)"}, {"en": "13.22 m", "hi": "13.22 m"}, {"en": "52.9 m", "hi": "52.9 m"}]}, {"id": "physics-laws-of-motion_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "49.14 N", "hi": "49.14 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "37.14 N", "hi": "37.14 N"}]}, {"id": "physics-laws-of-motion_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1123 K and 276 K. Its maximum efficiency is:", "hi": "[JEE Main] 1123 K व 276 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.56%", "hi": "56.56%"}, {"en": "24.58%", "hi": "24.58%"}, {"en": "87.92%", "hi": "87.92%"}, {"en": "75.42%", "hi": "75.42%"}]}, {"id": "physics-laws-of-motion_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "51.08", "hi": "51.08"}, {"en": "72.16", "hi": "72.16"}, {"en": "18.04", "hi": "18.04"}, {"en": "36.08", "hi": "36.08"}]}, {"id": "physics-laws-of-motion_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (795 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 795 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "648.2 Hz", "hi": "648.2 Hz"}, {"en": "1027.76 Hz", "hi": "1027.76 Hz"}, {"en": "1045.76 Hz", "hi": "1045.76 Hz"}, {"en": "795 Hz", "hi": "795 Hz"}]}, {"id": "physics-laws-of-motion_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}]}, {"id": "physics-laws-of-motion_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^4 B^1 / C^2 with % errors 1.8%, 1.7%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.7%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.9%", "hi": "10.9%"}, {"en": "14.3%", "hi": "14.3%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "15.7%", "hi": "15.7%"}]}, {"id": "physics-laws-of-motion_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "40.0 m", "hi": "40.0 m"}, {"en": "20.0 m", "hi": "20.0 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "80.0 m", "hi": "80.0 m"}]}, {"id": "physics-laws-of-motion_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "135.43 N", "hi": "135.43 N"}, {"en": "123.43 N", "hi": "123.43 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "175 N", "hi": "175 N"}]}, {"id": "physics-laws-of-motion_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3085.5 kg·m²", "hi": "3085.5 kg·m²"}, {"en": "2571.25 kg·m²", "hi": "2571.25 kg·m²"}, {"en": "514.25 kg·m²", "hi": "514.25 kg·m²"}, {"en": "1028.5 kg·m²", "hi": "1028.5 kg·m²"}]}, {"id": "physics-laws-of-motion_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1183 K and 332 K. Its maximum efficiency is:", "hi": "[JEE Main] 1183 K व 332 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.06%", "hi": "28.06%"}, {"en": "53.95%", "hi": "53.95%"}, {"en": "71.94%", "hi": "71.94%"}, {"en": "84.44%", "hi": "84.44%"}]}, {"id": "physics-laws-of-motion_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.52", "hi": "5.52"}, {"en": "11.04", "hi": "11.04"}, {"en": "2.76", "hi": "2.76"}, {"en": "20.52", "hi": "20.52"}]}, {"id": "physics-laws-of-motion_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (353 Hz) approaches a stationary listener at 43 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 353 Hz ध्वनि स्रोत 43 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "422.11 Hz", "hi": "422.11 Hz"}, {"en": "353 Hz", "hi": "353 Hz"}, {"en": "313.37 Hz", "hi": "313.37 Hz"}, {"en": "404.11 Hz", "hi": "404.11 Hz"}]}, {"id": "physics-laws-of-motion_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}]}, {"id": "physics-laws-of-motion_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^2 B^4 / C^1 with % errors 1.6%, 0.2%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^2 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 0.2%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.1%", "hi": "4.1%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-laws-of-motion_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "135.2 m (alt 1)", "hi": "135.2 m (alt 1)"}, {"en": "135.2 m", "hi": "135.2 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "67.6 m", "hi": "67.6 m"}]}, {"id": "physics-laws-of-motion_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175.64 N", "hi": "175.64 N"}, {"en": "163.64 N", "hi": "163.64 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-laws-of-motion_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "264.0 kg·m²", "hi": "264.0 kg·m²"}, {"en": "220.0 kg·m²", "hi": "220.0 kg·m²"}, {"en": "88.0 kg·m²", "hi": "88.0 kg·m²"}, {"en": "44.0 kg·m²", "hi": "44.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 778 K and 263 K. Its maximum efficiency is:", "hi": "[JEE Main] 778 K व 263 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.8%", "hi": "33.8%"}, {"en": "66.2%", "hi": "66.2%"}, {"en": "78.7%", "hi": "78.7%"}, {"en": "49.65%", "hi": "49.65%"}]}, {"id": "physics-laws-of-motion_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "63.32", "hi": "63.32"}, {"en": "31.66", "hi": "31.66"}, {"en": "15.83", "hi": "15.83"}, {"en": "46.66", "hi": "46.66"}]}, {"id": "physics-laws-of-motion_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (540 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 540 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.46 Hz", "hi": "454.46 Hz"}, {"en": "683.22 Hz", "hi": "683.22 Hz"}, {"en": "540 Hz", "hi": "540 Hz"}, {"en": "665.22 Hz", "hi": "665.22 Hz"}]}, {"id": "physics-laws-of-motion_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.301 m/s²", "hi": "1.301 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "2.602 m/s²", "hi": "2.602 m/s²"}]}, {"id": "physics-laws-of-motion_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^4 / C^3 with % errors 1.8%, 3.1%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.8%, 3.1%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.1%", "hi": "24.1%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "0.7%", "hi": "0.7%"}, {"en": "25.5%", "hi": "25.5%"}]}, {"id": "physics-laws-of-motion_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "3.86 m", "hi": "3.86 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "7.72 m", "hi": "7.72 m"}, {"en": "15.44 m", "hi": "15.44 m"}]}, {"id": "physics-laws-of-motion_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "98.49 N", "hi": "98.49 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "86.49 N", "hi": "86.49 N"}]}, {"id": "physics-laws-of-motion_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2187.0 kg·m²", "hi": "2187.0 kg·m²"}, {"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 991 K and 226 K. Its maximum efficiency is:", "hi": "[JEE Main] 991 K व 226 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.19%", "hi": "77.19%"}, {"en": "22.81%", "hi": "22.81%"}, {"en": "89.69%", "hi": "89.69%"}, {"en": "57.89%", "hi": "57.89%"}]}, {"id": "physics-laws-of-motion_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (487 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 487 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "544.67 Hz", "hi": "544.67 Hz"}, {"en": "562.67 Hz", "hi": "562.67 Hz"}, {"en": "487 Hz", "hi": "487 Hz"}, {"en": "440.37 Hz", "hi": "440.37 Hz"}]}, {"id": "physics-laws-of-motion_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}]}, {"id": "physics-laws-of-motion_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^5 B^1 / C^1 with % errors 1.7%, 0.6%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.7%, 0.6%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.2%", "hi": "9.2%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "10.4%", "hi": "10.4%"}, {"en": "11.8%", "hi": "11.8%"}]}, {"id": "physics-laws-of-motion_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "3.02 m", "hi": "3.02 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "1.51 m", "hi": "1.51 m"}, {"en": "0.76 m", "hi": "0.76 m"}]}, {"id": "physics-laws-of-motion_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "137.37 N", "hi": "137.37 N"}, {"en": "149.37 N", "hi": "149.37 N"}]}, {"id": "physics-laws-of-motion_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1944.0 kg·m²", "hi": "1944.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "1620.0 kg·m²", "hi": "1620.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 954 K and 280 K. Its maximum efficiency is:", "hi": "[JEE Main] 954 K व 280 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.99%", "hi": "52.99%"}, {"en": "29.35%", "hi": "29.35%"}, {"en": "83.15%", "hi": "83.15%"}, {"en": "70.65%", "hi": "70.65%"}]}, {"id": "physics-laws-of-motion_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "48.02", "hi": "48.02"}, {"en": "39.01", "hi": "39.01"}, {"en": "12.01", "hi": "12.01"}, {"en": "24.01", "hi": "24.01"}]}, {"id": "physics-laws-of-motion_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (441 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 441 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "557.4 Hz", "hi": "557.4 Hz"}, {"en": "575.4 Hz", "hi": "575.4 Hz"}, {"en": "441 Hz", "hi": "441 Hz"}, {"en": "364.82 Hz", "hi": "364.82 Hz"}]}, {"id": "physics-laws-of-motion_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (9 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.936 m/s²", "hi": "0.936 m/s²"}, {"en": "1.0 m/s²", "hi": "1.0 m/s²"}, {"en": "0.468 m/s²", "hi": "0.468 m/s²"}]}, {"id": "physics-laws-of-motion_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^6 B^4 / C^3 with % errors 2.0%, 3.5%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 3.5%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.2%", "hi": "7.2%"}, {"en": "31.1%", "hi": "31.1%"}, {"en": "32.5%", "hi": "32.5%"}, {"en": "3.1%", "hi": "3.1%"}]}, {"id": "physics-laws-of-motion_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "764.32 m", "hi": "764.32 m"}, {"en": "191.08 m", "hi": "191.08 m"}, {"en": "382.16 m", "hi": "382.16 m"}]}, {"id": "physics-laws-of-motion_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "194.78 N", "hi": "194.78 N"}, {"en": "206.78 N", "hi": "206.78 N"}]}, {"id": "physics-laws-of-motion_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}]}, {"id": "physics-laws-of-motion_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1174 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 1174 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.01%", "hi": "82.01%"}, {"en": "69.51%", "hi": "69.51%"}, {"en": "52.13%", "hi": "52.13%"}, {"en": "30.49%", "hi": "30.49%"}]}, {"id": "physics-laws-of-motion_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.06", "hi": "9.06"}, {"en": "24.06", "hi": "24.06"}, {"en": "4.53", "hi": "4.53"}, {"en": "18.12", "hi": "18.12"}]}, {"id": "physics-laws-of-motion_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (871 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 871 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "871 Hz", "hi": "871 Hz"}, {"en": "1049.85 Hz", "hi": "1049.85 Hz"}, {"en": "1031.85 Hz", "hi": "1031.85 Hz"}, {"en": "753.54 Hz", "hi": "753.54 Hz"}]}, {"id": "physics-laws-of-motion_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-laws-of-motion_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Laws of Motion: if Z = A^1 B^3 / C^1 with % errors 3.2%, 3.4%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गति के नियम: यदि Z = A^1 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 3.4%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.8%", "hi": "15.8%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-laws-of-motion_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "288.3 m", "hi": "288.3 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "576.6 m", "hi": "576.6 m"}, {"en": "144.15 m", "hi": "144.15 m"}]}, {"id": "physics-laws-of-motion_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "275 N", "hi": "275 N"}, {"en": "246.91 N", "hi": "246.91 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "234.91 N", "hi": "234.91 N"}]}], "answerKeys": {"physics-laws-of-motion_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 63 cos53°, R = v_top²/g = 143.75 m.", "hi": "R = (u cos53°)²/g = 143.75 m।"}, "steps": {"en": ["At peak, v = 63 cos53°.", "R = v²/10 = 143.75 m."], "hi": ["शीर्ष पर v = 63 cos53°।", "R = 143.75 m।"]}}, "physics-laws-of-motion_Q002": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 139.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 139.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 139.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 139.39 N।"]}}, "physics-laws-of-motion_Q003": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 27.5 kg·m².", "hi": "I = 1.25 MR² = 27.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 27.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 27.5 kg·m²।"]}}, "physics-laws-of-motion_Q004": {"correctOption": 0, "explanation": {"en": "η = (1 − 326/1119)×100% = 70.87%.", "hi": "η = (1 − 326/1119)×100% = 70.87%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.87%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.87%।"]}}, "physics-laws-of-motion_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 20.0.", "hi": "Q = (1/R)√(L/C) = 20.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.0।"]}}, "physics-laws-of-motion_Q006": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 766.9 Hz.", "hi": "f′ = 766.9 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 766.9 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 766.9 Hz।"]}}, "physics-laws-of-motion_Q007": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.495 m/s².", "hi": "a_w = 0.495 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.495 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.495 m/s²।"]}}, "physics-laws-of-motion_Q008": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.3%) + 3(0.6%) + 4(0.8%) = 14.9%.", "hi": "ΔZ/Z = 14.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.3)+3(0.6)+4(0.8).", "Total = 14.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.9%।"]}}, "physics-laws-of-motion_Q009": {"correctOption": 2, "explanation": {"en": "v_top = 21 cos75°, R = v_top²/g = 2.95 m.", "hi": "R = (u cos75°)²/g = 2.95 m।"}, "steps": {"en": ["At peak, v = 21 cos75°.", "R = v²/10 = 2.95 m."], "hi": ["शीर्ष पर v = 21 cos75°।", "R = 2.95 m।"]}}, "physics-laws-of-motion_Q010": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 213.46 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 213.46 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 213.46 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 213.46 N।"]}}, "physics-laws-of-motion_Q011": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-laws-of-motion_Q012": {"correctOption": 2, "explanation": {"en": "η = (1 − 386/482)×100% = 19.92%.", "hi": "η = (1 − 386/482)×100% = 19.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 19.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 19.92%।"]}}, "physics-laws-of-motion_Q013": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 74.43.", "hi": "Q = (1/R)√(L/C) = 74.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 74.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 74.43।"]}}, "physics-laws-of-motion_Q014": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 470.85 Hz.", "hi": "f′ = 470.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 470.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 470.85 Hz।"]}}, "physics-laws-of-motion_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-laws-of-motion_Q016": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 1(2.5%) + 4(3.3%) = 22.9%.", "hi": "ΔZ/Z = 22.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+1(2.5)+4(3.3).", "Total = 22.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.9%।"]}}, "physics-laws-of-motion_Q017": {"correctOption": 3, "explanation": {"en": "v_top = 36 cos37°, R = v_top²/g = 82.66 m.", "hi": "R = (u cos37°)²/g = 82.66 m।"}, "steps": {"en": ["At peak, v = 36 cos37°.", "R = v²/10 = 82.66 m."], "hi": ["शीर्ष पर v = 36 cos37°।", "R = 82.66 m।"]}}, "physics-laws-of-motion_Q018": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 125.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 125.41 N।"]}}, "physics-laws-of-motion_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 612.5 kg·m².", "hi": "I = 1.25 MR² = 612.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 612.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 612.5 kg·m²।"]}}, "physics-laws-of-motion_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 308/981)×100% = 68.6%.", "hi": "η = (1 − 308/981)×100% = 68.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.6%।"]}}, "physics-laws-of-motion_Q021": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 7.22.", "hi": "Q = (1/R)√(L/C) = 7.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.22।"]}}, "physics-laws-of-motion_Q022": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 601.05 Hz.", "hi": "f′ = 601.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 601.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 601.05 Hz।"]}}, "physics-laws-of-motion_Q023": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-laws-of-motion_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.0%) + 2(2.9%) + 1(1.4%) = 13.2%.", "hi": "ΔZ/Z = 13.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.0)+2(2.9)+1(1.4).", "Total = 13.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.2%।"]}}, "physics-laws-of-motion_Q025": {"correctOption": 1, "explanation": {"en": "v_top = 55 cos15°, R = v_top²/g = 282.24 m.", "hi": "R = (u cos15°)²/g = 282.24 m।"}, "steps": {"en": ["At peak, v = 55 cos15°.", "R = v²/10 = 282.24 m."], "hi": ["शीर्ष पर v = 55 cos15°।", "R = 282.24 m।"]}}, "physics-laws-of-motion_Q026": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.14 N।"]}}, "physics-laws-of-motion_Q027": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3240.0 kg·m².", "hi": "I = 1.25 MR² = 3240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3240.0 kg·m²।"]}}, "physics-laws-of-motion_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 348/781)×100% = 55.44%.", "hi": "η = (1 − 348/781)×100% = 55.44%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.44%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.44%।"]}}, "physics-laws-of-motion_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 106.07.", "hi": "Q = (1/R)√(L/C) = 106.07।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 106.07."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 106.07।"]}}, "physics-laws-of-motion_Q030": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 528.75 Hz.", "hi": "f′ = 528.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 528.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 528.75 Hz।"]}}, "physics-laws-of-motion_Q031": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-laws-of-motion_Q032": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.6%) + 5(0.8%) + 4(2.8%) = 18.8%.", "hi": "ΔZ/Z = 18.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.6)+5(0.8)+4(2.8).", "Total = 18.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.8%।"]}}, "physics-laws-of-motion_Q033": {"correctOption": 0, "explanation": {"en": "v_top = 40 cos75°, R = v_top²/g = 10.72 m.", "hi": "R = (u cos75°)²/g = 10.72 m।"}, "steps": {"en": ["At peak, v = 40 cos75°.", "R = v²/10 = 10.72 m."], "hi": ["शीर्ष पर v = 40 cos75°।", "R = 10.72 m।"]}}, "physics-laws-of-motion_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 236.07 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 236.07 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 236.07 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 236.07 N।"]}}, "physics-laws-of-motion_Q035": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 918.75 kg·m².", "hi": "I = 1.25 MR² = 918.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 918.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 918.75 kg·m²।"]}}, "physics-laws-of-motion_Q036": {"correctOption": 3, "explanation": {"en": "η = (1 − 254/747)×100% = 66.0%.", "hi": "η = (1 − 254/747)×100% = 66.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.0%।"]}}, "physics-laws-of-motion_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 57.34.", "hi": "Q = (1/R)√(L/C) = 57.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 57.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 57.34।"]}}, "physics-laws-of-motion_Q038": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 355.45 Hz.", "hi": "f′ = 355.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 355.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 355.45 Hz।"]}}, "physics-laws-of-motion_Q039": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-laws-of-motion_Q040": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.0%) + 4(2.9%) + 4(2.4%) = 26.2%.", "hi": "ΔZ/Z = 26.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.0)+4(2.9)+4(2.4).", "Total = 26.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.2%।"]}}, "physics-laws-of-motion_Q041": {"correctOption": 3, "explanation": {"en": "v_top = 20 cos15°, R = v_top²/g = 37.32 m.", "hi": "R = (u cos15°)²/g = 37.32 m।"}, "steps": {"en": ["At peak, v = 20 cos15°.", "R = v²/10 = 37.32 m."], "hi": ["शीर्ष पर v = 20 cos15°।", "R = 37.32 m।"]}}, "physics-laws-of-motion_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 99.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 99.43 N।"]}}, "physics-laws-of-motion_Q043": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 990.0 kg·m².", "hi": "I = 1.25 MR² = 990.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 990.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 990.0 kg·m²।"]}}, "physics-laws-of-motion_Q044": {"correctOption": 0, "explanation": {"en": "η = (1 − 335/1039)×100% = 67.76%.", "hi": "η = (1 − 335/1039)×100% = 67.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.76%।"]}}, "physics-laws-of-motion_Q045": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 21.87.", "hi": "Q = (1/R)√(L/C) = 21.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.87।"]}}, "physics-laws-of-motion_Q046": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 726.86 Hz.", "hi": "f′ = 726.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 726.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 726.86 Hz।"]}}, "physics-laws-of-motion_Q047": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-laws-of-motion_Q048": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.5%) + 5(1.3%) + 4(3.2%) = 21.8%.", "hi": "ΔZ/Z = 21.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.5)+5(1.3)+4(3.2).", "Total = 21.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.8%।"]}}, "physics-laws-of-motion_Q049": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos15°, R = v_top²/g = 188.94 m.", "hi": "R = (u cos15°)²/g = 188.94 m।"}, "steps": {"en": ["At peak, v = 45 cos15°.", "R = v²/10 = 188.94 m."], "hi": ["शीर्ष पर v = 45 cos15°।", "R = 188.94 m।"]}}, "physics-laws-of-motion_Q050": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.55 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.55 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.55 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.55 N।"]}}, "physics-laws-of-motion_Q051": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 135.0 kg·m².", "hi": "I = 1.25 MR² = 135.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 135.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 135.0 kg·m²।"]}}, "physics-laws-of-motion_Q052": {"correctOption": 3, "explanation": {"en": "η = (1 − 262/709)×100% = 63.05%.", "hi": "η = (1 − 262/709)×100% = 63.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.05%।"]}}, "physics-laws-of-motion_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.24.", "hi": "Q = (1/R)√(L/C) = 9.24।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.24."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.24।"]}}, "physics-laws-of-motion_Q054": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 517.75 Hz.", "hi": "f′ = 517.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 517.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 517.75 Hz।"]}}, "physics-laws-of-motion_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.618 m/s².", "hi": "a_w = 1.618 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.618 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.618 m/s²।"]}}, "physics-laws-of-motion_Q056": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.3%) + 5(3.2%) + 4(2.1%) = 26.7%.", "hi": "ΔZ/Z = 26.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.3)+5(3.2)+4(2.1).", "Total = 26.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.7%।"]}}, "physics-laws-of-motion_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 59 cos15°, R = v_top²/g = 324.78 m.", "hi": "R = (u cos15°)²/g = 324.78 m।"}, "steps": {"en": ["At peak, v = 59 cos15°.", "R = v²/10 = 324.78 m."], "hi": ["शीर्ष पर v = 59 cos15°।", "R = 324.78 m।"]}}, "physics-laws-of-motion_Q058": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 179.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 179.52 N।"]}}, "physics-laws-of-motion_Q059": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-laws-of-motion_Q060": {"correctOption": 2, "explanation": {"en": "η = (1 − 396/687)×100% = 42.36%.", "hi": "η = (1 − 396/687)×100% = 42.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.36%।"]}}, "physics-laws-of-motion_Q061": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 44.72.", "hi": "Q = (1/R)√(L/C) = 44.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.72।"]}}, "physics-laws-of-motion_Q062": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 613.56 Hz.", "hi": "f′ = 613.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 613.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 613.56 Hz।"]}}, "physics-laws-of-motion_Q063": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.526 m/s².", "hi": "a_w = 0.526 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.526 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.526 m/s²।"]}}, "physics-laws-of-motion_Q064": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.1%) + 2(2.8%) + 4(1.6%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.1)+2(2.8)+4(1.6).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-laws-of-motion_Q065": {"correctOption": 0, "explanation": {"en": "v_top = 16 cos15°, R = v_top²/g = 23.89 m.", "hi": "R = (u cos15°)²/g = 23.89 m।"}, "steps": {"en": ["At peak, v = 16 cos15°.", "R = v²/10 = 23.89 m."], "hi": ["शीर्ष पर v = 16 cos15°।", "R = 23.89 m।"]}}, "physics-laws-of-motion_Q066": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 141.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 141.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 141.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 141.94 N।"]}}, "physics-laws-of-motion_Q067": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-laws-of-motion_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 307/752)×100% = 59.18%.", "hi": "η = (1 − 307/752)×100% = 59.18%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.18%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.18%।"]}}, "physics-laws-of-motion_Q069": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 27.03.", "hi": "Q = (1/R)√(L/C) = 27.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.03।"]}}, "physics-laws-of-motion_Q070": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 486.46 Hz.", "hi": "f′ = 486.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 486.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 486.46 Hz।"]}}, "physics-laws-of-motion_Q071": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-laws-of-motion_Q072": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.9%) + 3(0.8%) + 3(3.5%) = 22.4%.", "hi": "ΔZ/Z = 22.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.9)+3(0.8)+3(3.5).", "Total = 22.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.4%।"]}}, "physics-laws-of-motion_Q073": {"correctOption": 2, "explanation": {"en": "v_top = 47 cos45°, R = v_top²/g = 110.45 m.", "hi": "R = (u cos45°)²/g = 110.45 m।"}, "steps": {"en": ["At peak, v = 47 cos45°.", "R = v²/10 = 110.45 m."], "hi": ["शीर्ष पर v = 47 cos45°।", "R = 110.45 m।"]}}, "physics-laws-of-motion_Q074": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 119.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 119.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 119.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 119.58 N।"]}}, "physics-laws-of-motion_Q075": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 22.5 kg·m².", "hi": "I = 1.25 MR² = 22.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 22.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 22.5 kg·m²।"]}}, "physics-laws-of-motion_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 353/451)×100% = 21.73%.", "hi": "η = (1 − 353/451)×100% = 21.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 21.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 21.73%।"]}}, "physics-laws-of-motion_Q077": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 44.19.", "hi": "Q = (1/R)√(L/C) = 44.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.19।"]}}, "physics-laws-of-motion_Q078": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 356.04 Hz.", "hi": "f′ = 356.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 356.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 356.04 Hz।"]}}, "physics-laws-of-motion_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-laws-of-motion_Q080": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.5%) + 4(0.3%) + 2(0.8%) = 9.8%.", "hi": "ΔZ/Z = 9.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.5)+4(0.3)+2(0.8).", "Total = 9.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.8%।"]}}, "physics-laws-of-motion_Q081": {"correctOption": 2, "explanation": {"en": "v_top = 15 cos45°, R = v_top²/g = 11.25 m.", "hi": "R = (u cos45°)²/g = 11.25 m।"}, "steps": {"en": ["At peak, v = 15 cos45°.", "R = v²/10 = 11.25 m."], "hi": ["शीर्ष पर v = 15 cos45°।", "R = 11.25 m।"]}}, "physics-laws-of-motion_Q082": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.94 N।"]}}, "physics-laws-of-motion_Q083": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 70.0 kg·m².", "hi": "I = 1.25 MR² = 70.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 70.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 70.0 kg·m²।"]}}, "physics-laws-of-motion_Q084": {"correctOption": 1, "explanation": {"en": "η = (1 − 266/487)×100% = 45.38%.", "hi": "η = (1 − 266/487)×100% = 45.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.38%।"]}}, "physics-laws-of-motion_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 38.73.", "hi": "Q = (1/R)√(L/C) = 38.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.73।"]}}, "physics-laws-of-motion_Q086": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 950.03 Hz.", "hi": "f′ = 950.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 950.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 950.03 Hz।"]}}, "physics-laws-of-motion_Q087": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.634 m/s².", "hi": "a_w = 1.634 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.634 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.634 m/s²।"]}}, "physics-laws-of-motion_Q088": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.4%) + 2(2.3%) + 1(2.6%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.4)+2(2.3)+1(2.6).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-laws-of-motion_Q089": {"correctOption": 2, "explanation": {"en": "v_top = 31 cos15°, R = v_top²/g = 89.66 m.", "hi": "R = (u cos15°)²/g = 89.66 m।"}, "steps": {"en": ["At peak, v = 31 cos15°.", "R = v²/10 = 89.66 m."], "hi": ["शीर्ष पर v = 31 cos15°।", "R = 89.66 m।"]}}, "physics-laws-of-motion_Q090": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.62 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.62 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.62 N।"]}}, "physics-laws-of-motion_Q091": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 460.0 kg·m².", "hi": "I = 1.25 MR² = 460.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 460.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 460.0 kg·m²।"]}}, "physics-laws-of-motion_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 257/717)×100% = 64.16%.", "hi": "η = (1 − 257/717)×100% = 64.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.16%।"]}}, "physics-laws-of-motion_Q093": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 64.51.", "hi": "Q = (1/R)√(L/C) = 64.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 64.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 64.51।"]}}, "physics-laws-of-motion_Q094": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 777.31 Hz.", "hi": "f′ = 777.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 777.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 777.31 Hz।"]}}, "physics-laws-of-motion_Q095": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-laws-of-motion_Q096": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 2(0.7%) + 2(0.7%) = 5.2%.", "hi": "ΔZ/Z = 5.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+2(0.7)+2(0.7).", "Total = 5.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.2%।"]}}, "physics-laws-of-motion_Q097": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-laws-of-motion_Q098": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 199.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 199.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 199.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 199.64 N।"]}}, "physics-laws-of-motion_Q099": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3420.0 kg·m².", "hi": "I = 1.25 MR² = 3420.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3420.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3420.0 kg·m²।"]}}, "physics-laws-of-motion_Q100": {"correctOption": 0, "explanation": {"en": "η = (1 − 321/534)×100% = 39.89%.", "hi": "η = (1 − 321/534)×100% = 39.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.89%।"]}}, "physics-laws-of-motion_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 30.74.", "hi": "Q = (1/R)√(L/C) = 30.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.74।"]}}, "physics-laws-of-motion_Q102": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 434.91 Hz.", "hi": "f′ = 434.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 434.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 434.91 Hz।"]}}, "physics-laws-of-motion_Q103": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.755 m/s².", "hi": "a_w = 0.755 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.755 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.755 m/s²।"]}}, "physics-laws-of-motion_Q104": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 3(1.5%) + 2(2.3%) = 10.6%.", "hi": "ΔZ/Z = 10.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+3(1.5)+2(2.3).", "Total = 10.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.6%।"]}}, "physics-laws-of-motion_Q105": {"correctOption": 1, "explanation": {"en": "v_top = 58 cos15°, R = v_top²/g = 313.87 m.", "hi": "R = (u cos15°)²/g = 313.87 m।"}, "steps": {"en": ["At peak, v = 58 cos15°.", "R = v²/10 = 313.87 m."], "hi": ["शीर्ष पर v = 58 cos15°।", "R = 313.87 m।"]}}, "physics-laws-of-motion_Q106": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.06 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.06 N।"]}}, "physics-laws-of-motion_Q107": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 468.75 kg·m².", "hi": "I = 1.25 MR² = 468.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 468.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 468.75 kg·m²।"]}}, "physics-laws-of-motion_Q108": {"correctOption": 3, "explanation": {"en": "η = (1 − 315/582)×100% = 45.88%.", "hi": "η = (1 − 315/582)×100% = 45.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.88%।"]}}, "physics-laws-of-motion_Q109": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 22.36.", "hi": "Q = (1/R)√(L/C) = 22.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.36।"]}}, "physics-laws-of-motion_Q110": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 745.71 Hz.", "hi": "f′ = 745.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 745.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 745.71 Hz।"]}}, "physics-laws-of-motion_Q111": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.846 m/s².", "hi": "a_w = 3.846 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.846 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.846 m/s²।"]}}, "physics-laws-of-motion_Q112": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 5(1.6%) + 4(3.3%) = 23.0%.", "hi": "ΔZ/Z = 23.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+5(1.6)+4(3.3).", "Total = 23.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.0%।"]}}, "physics-laws-of-motion_Q113": {"correctOption": 1, "explanation": {"en": "v_top = 27 cos37°, R = v_top²/g = 46.5 m.", "hi": "R = (u cos37°)²/g = 46.5 m।"}, "steps": {"en": ["At peak, v = 27 cos37°.", "R = v²/10 = 46.5 m."], "hi": ["शीर्ष पर v = 27 cos37°।", "R = 46.5 m।"]}}, "physics-laws-of-motion_Q114": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.18 N।"]}}, "physics-laws-of-motion_Q115": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 857.5 kg·m².", "hi": "I = 1.25 MR² = 857.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 857.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 857.5 kg·m²।"]}}, "physics-laws-of-motion_Q116": {"correctOption": 2, "explanation": {"en": "η = (1 − 204/457)×100% = 55.36%.", "hi": "η = (1 − 204/457)×100% = 55.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.36%।"]}}, "physics-laws-of-motion_Q117": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.73.", "hi": "Q = (1/R)√(L/C) = 22.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.73।"]}}, "physics-laws-of-motion_Q118": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 814.44 Hz.", "hi": "f′ = 814.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 814.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 814.44 Hz।"]}}, "physics-laws-of-motion_Q119": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.403 m/s².", "hi": "a_w = 0.403 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.403 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.403 m/s²।"]}}, "physics-laws-of-motion_Q120": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.3%) + 1(2.0%) + 1(1.1%) = 3.4%.", "hi": "ΔZ/Z = 3.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.3)+1(2.0)+1(1.1).", "Total = 3.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.4%।"]}}, "physics-laws-of-motion_Q121": {"correctOption": 2, "explanation": {"en": "v_top = 51 cos37°, R = v_top²/g = 165.9 m.", "hi": "R = (u cos37°)²/g = 165.9 m।"}, "steps": {"en": ["At peak, v = 51 cos37°.", "R = v²/10 = 165.9 m."], "hi": ["शीर्ष पर v = 51 cos37°।", "R = 165.9 m।"]}}, "physics-laws-of-motion_Q122": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 218.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 218.18 N।"]}}, "physics-laws-of-motion_Q123": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 65.0 kg·m².", "hi": "I = 1.25 MR² = 65.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 65.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 65.0 kg·m²।"]}}, "physics-laws-of-motion_Q124": {"correctOption": 2, "explanation": {"en": "η = (1 − 248/1195)×100% = 79.25%.", "hi": "η = (1 − 248/1195)×100% = 79.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.25%।"]}}, "physics-laws-of-motion_Q125": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 12.99.", "hi": "Q = (1/R)√(L/C) = 12.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.99।"]}}, "physics-laws-of-motion_Q126": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 418.12 Hz.", "hi": "f′ = 418.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 418.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 418.12 Hz।"]}}, "physics-laws-of-motion_Q127": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-laws-of-motion_Q128": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.7%) + 4(1.9%) + 2(3.0%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.7)+4(1.9)+2(3.0).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-laws-of-motion_Q129": {"correctOption": 1, "explanation": {"en": "v_top = 33 cos75°, R = v_top²/g = 7.29 m.", "hi": "R = (u cos75°)²/g = 7.29 m।"}, "steps": {"en": ["At peak, v = 33 cos75°.", "R = v²/10 = 7.29 m."], "hi": ["शीर्ष पर v = 33 cos75°।", "R = 7.29 m।"]}}, "physics-laws-of-motion_Q130": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 175.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 175.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 175.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 175.0 N।"]}}, "physics-laws-of-motion_Q131": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 140.0 kg·m².", "hi": "I = 1.25 MR² = 140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 140.0 kg·m²।"]}}, "physics-laws-of-motion_Q132": {"correctOption": 2, "explanation": {"en": "η = (1 − 361/537)×100% = 32.77%.", "hi": "η = (1 − 361/537)×100% = 32.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.77%।"]}}, "physics-laws-of-motion_Q133": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 181.82.", "hi": "Q = (1/R)√(L/C) = 181.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 181.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 181.82।"]}}, "physics-laws-of-motion_Q134": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1120.21 Hz.", "hi": "f′ = 1120.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1120.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1120.21 Hz।"]}}, "physics-laws-of-motion_Q135": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-laws-of-motion_Q136": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.4%) + 3(1.1%) + 2(1.1%) = 19.9%.", "hi": "ΔZ/Z = 19.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.4)+3(1.1)+2(1.1).", "Total = 19.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.9%।"]}}, "physics-laws-of-motion_Q137": {"correctOption": 0, "explanation": {"en": "v_top = 60 cos53°, R = v_top²/g = 130.39 m.", "hi": "R = (u cos53°)²/g = 130.39 m।"}, "steps": {"en": ["At peak, v = 60 cos53°.", "R = v²/10 = 130.39 m."], "hi": ["शीर्ष पर v = 60 cos53°।", "R = 130.39 m।"]}}, "physics-laws-of-motion_Q138": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.57 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.57 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.57 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.57 N।"]}}, "physics-laws-of-motion_Q139": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 625.0 kg·m².", "hi": "I = 1.25 MR² = 625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 625.0 kg·m²।"]}}, "physics-laws-of-motion_Q140": {"correctOption": 2, "explanation": {"en": "η = (1 − 295/1085)×100% = 72.81%.", "hi": "η = (1 − 295/1085)×100% = 72.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.81%।"]}}, "physics-laws-of-motion_Q141": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 42.97.", "hi": "Q = (1/R)√(L/C) = 42.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 42.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 42.97।"]}}, "physics-laws-of-motion_Q142": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 376.01 Hz.", "hi": "f′ = 376.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 376.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 376.01 Hz।"]}}, "physics-laws-of-motion_Q143": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.588 m/s².", "hi": "a_w = 0.588 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.588 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.588 m/s²।"]}}, "physics-laws-of-motion_Q144": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.7%) + 5(3.2%) + 3(2.0%) = 26.2%.", "hi": "ΔZ/Z = 26.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.7)+5(3.2)+3(2.0).", "Total = 26.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.2%।"]}}, "physics-laws-of-motion_Q145": {"correctOption": 0, "explanation": {"en": "v_top = 20 cos53°, R = v_top²/g = 14.49 m.", "hi": "R = (u cos53°)²/g = 14.49 m।"}, "steps": {"en": ["At peak, v = 20 cos53°.", "R = v²/10 = 14.49 m."], "hi": ["शीर्ष पर v = 20 cos53°।", "R = 14.49 m।"]}}, "physics-laws-of-motion_Q146": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 197.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 197.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 197.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 197.73 N।"]}}, "physics-laws-of-motion_Q147": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 30.0 kg·m².", "hi": "I = 1.25 MR² = 30.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 30.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 30.0 kg·m²।"]}}, "physics-laws-of-motion_Q148": {"correctOption": 1, "explanation": {"en": "η = (1 − 407/849)×100% = 52.06%.", "hi": "η = (1 − 407/849)×100% = 52.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.06%।"]}}, "physics-laws-of-motion_Q149": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 176.78.", "hi": "Q = (1/R)√(L/C) = 176.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 176.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 176.78।"]}}, "physics-laws-of-motion_Q150": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 843.95 Hz.", "hi": "f′ = 843.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 843.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 843.95 Hz।"]}}, "physics-laws-of-motion_Q151": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.208 m/s².", "hi": "a_w = 1.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.208 m/s²।"]}}, "physics-laws-of-motion_Q152": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 2(2.7%) + 1(2.7%) = 12.6%.", "hi": "ΔZ/Z = 12.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+2(2.7)+1(2.7).", "Total = 12.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.6%।"]}}, "physics-laws-of-motion_Q153": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 141.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 141.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 141.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 141.43 N।"]}}, "physics-laws-of-motion_Q154": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 250.0 kg·m².", "hi": "I = 1.25 MR² = 250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 250.0 kg·m²।"]}}, "physics-laws-of-motion_Q155": {"correctOption": 2, "explanation": {"en": "η = (1 − 322/477)×100% = 32.49%.", "hi": "η = (1 − 322/477)×100% = 32.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.49%।"]}}, "physics-laws-of-motion_Q156": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 4.98.", "hi": "Q = (1/R)√(L/C) = 4.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.98।"]}}, "physics-laws-of-motion_Q157": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 903.06 Hz.", "hi": "f′ = 903.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 903.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 903.06 Hz।"]}}, "physics-laws-of-motion_Q158": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-laws-of-motion_Q159": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.5%) + 2(3.0%) + 2(1.6%) = 9.7%.", "hi": "ΔZ/Z = 9.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.5)+2(3.0)+2(1.6).", "Total = 9.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.7%।"]}}, "physics-laws-of-motion_Q160": {"correctOption": 0, "explanation": {"en": "v_top = 50 cos45°, R = v_top²/g = 125.0 m.", "hi": "R = (u cos45°)²/g = 125.0 m।"}, "steps": {"en": ["At peak, v = 50 cos45°.", "R = v²/10 = 125.0 m."], "hi": ["शीर्ष पर v = 50 cos45°।", "R = 125.0 m।"]}}, "physics-laws-of-motion_Q161": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.89 N।"]}}, "physics-laws-of-motion_Q162": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3327.5 kg·m².", "hi": "I = 1.25 MR² = 3327.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3327.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3327.5 kg·m²।"]}}, "physics-laws-of-motion_Q163": {"correctOption": 1, "explanation": {"en": "η = (1 − 400/846)×100% = 52.72%.", "hi": "η = (1 − 400/846)×100% = 52.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.72%।"]}}, "physics-laws-of-motion_Q164": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.49.", "hi": "Q = (1/R)√(L/C) = 12.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.49।"]}}, "physics-laws-of-motion_Q165": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 686.2 Hz.", "hi": "f′ = 686.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 686.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 686.2 Hz।"]}}, "physics-laws-of-motion_Q166": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.381 m/s².", "hi": "a_w = 2.381 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.381 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.381 m/s²।"]}}, "physics-laws-of-motion_Q167": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 2(2.8%) + 1(2.3%) = 10.7%.", "hi": "ΔZ/Z = 10.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+2(2.8)+1(2.3).", "Total = 10.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.7%।"]}}, "physics-laws-of-motion_Q168": {"correctOption": 0, "explanation": {"en": "v_top = 39 cos53°, R = v_top²/g = 55.09 m.", "hi": "R = (u cos53°)²/g = 55.09 m।"}, "steps": {"en": ["At peak, v = 39 cos53°.", "R = v²/10 = 55.09 m."], "hi": ["शीर्ष पर v = 39 cos53°।", "R = 55.09 m।"]}}, "physics-laws-of-motion_Q169": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.58 N।"]}}, "physics-laws-of-motion_Q170": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-laws-of-motion_Q171": {"correctOption": 1, "explanation": {"en": "η = (1 − 327/862)×100% = 62.06%.", "hi": "η = (1 − 327/862)×100% = 62.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.06%।"]}}, "physics-laws-of-motion_Q172": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 28.99.", "hi": "Q = (1/R)√(L/C) = 28.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.99।"]}}, "physics-laws-of-motion_Q173": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 315.36 Hz.", "hi": "f′ = 315.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 315.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 315.36 Hz।"]}}, "physics-laws-of-motion_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.452 m/s².", "hi": "a_w = 0.452 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.452 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.452 m/s²।"]}}, "physics-laws-of-motion_Q175": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.6%) + 4(2.3%) + 2(3.5%) = 22.6%.", "hi": "ΔZ/Z = 22.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.6)+4(2.3)+2(3.5).", "Total = 22.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.6%।"]}}, "physics-laws-of-motion_Q176": {"correctOption": 3, "explanation": {"en": "v_top = 61 cos60°, R = v_top²/g = 93.03 m.", "hi": "R = (u cos60°)²/g = 93.03 m।"}, "steps": {"en": ["At peak, v = 61 cos60°.", "R = v²/10 = 93.03 m."], "hi": ["शीर्ष पर v = 61 cos60°।", "R = 93.03 m।"]}}, "physics-laws-of-motion_Q177": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.0 N।"]}}, "physics-laws-of-motion_Q178": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 945.0 kg·m².", "hi": "I = 1.25 MR² = 945.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 945.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 945.0 kg·m²।"]}}, "physics-laws-of-motion_Q179": {"correctOption": 1, "explanation": {"en": "η = (1 − 385/878)×100% = 56.15%.", "hi": "η = (1 − 385/878)×100% = 56.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.15%।"]}}, "physics-laws-of-motion_Q180": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 20.83.", "hi": "Q = (1/R)√(L/C) = 20.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.83।"]}}, "physics-laws-of-motion_Q181": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 625.04 Hz.", "hi": "f′ = 625.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 625.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 625.04 Hz।"]}}, "physics-laws-of-motion_Q182": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-laws-of-motion_Q183": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.0%) + 3(0.3%) + 1(2.0%) = 8.9%.", "hi": "ΔZ/Z = 8.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.0)+3(0.3)+1(2.0).", "Total = 8.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.9%।"]}}, "physics-laws-of-motion_Q184": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 104.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 104.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 104.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 104.0 N।"]}}, "physics-laws-of-motion_Q185": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1815.0 kg·m².", "hi": "I = 1.25 MR² = 1815.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1815.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1815.0 kg·m²।"]}}, "physics-laws-of-motion_Q186": {"correctOption": 1, "explanation": {"en": "η = (1 − 284/1007)×100% = 71.8%.", "hi": "η = (1 − 284/1007)×100% = 71.8%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.8%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.8%।"]}}, "physics-laws-of-motion_Q187": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 11.47.", "hi": "Q = (1/R)√(L/C) = 11.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.47।"]}}, "physics-laws-of-motion_Q188": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 468.97 Hz.", "hi": "f′ = 468.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 468.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 468.97 Hz।"]}}, "physics-laws-of-motion_Q189": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-laws-of-motion_Q190": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 1(2.7%) + 1(2.9%) = 10.1%.", "hi": "ΔZ/Z = 10.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+1(2.7)+1(2.9).", "Total = 10.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.1%।"]}}, "physics-laws-of-motion_Q191": {"correctOption": 3, "explanation": {"en": "v_top = 13 cos30°, R = v_top²/g = 12.68 m.", "hi": "R = (u cos30°)²/g = 12.68 m।"}, "steps": {"en": ["At peak, v = 13 cos30°.", "R = v²/10 = 12.68 m."], "hi": ["शीर्ष पर v = 13 cos30°।", "R = 12.68 m।"]}}, "physics-laws-of-motion_Q192": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 166.11 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 166.11 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 166.11 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 166.11 N।"]}}, "physics-laws-of-motion_Q193": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1750.0 kg·m².", "hi": "I = 1.25 MR² = 1750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1750.0 kg·m²।"]}}, "physics-laws-of-motion_Q194": {"correctOption": 0, "explanation": {"en": "η = (1 − 229/1115)×100% = 79.46%.", "hi": "η = (1 − 229/1115)×100% = 79.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.46%।"]}}, "physics-laws-of-motion_Q195": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 38.89.", "hi": "Q = (1/R)√(L/C) = 38.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.89।"]}}, "physics-laws-of-motion_Q196": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1041.0 Hz.", "hi": "f′ = 1041.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1041.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1041.0 Hz।"]}}, "physics-laws-of-motion_Q197": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-laws-of-motion_Q198": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.2%) + 2(3.3%) + 3(1.3%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.2)+2(3.3)+3(1.3).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-laws-of-motion_Q199": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos30°, R = v_top²/g = 261.08 m.", "hi": "R = (u cos30°)²/g = 261.08 m।"}, "steps": {"en": ["At peak, v = 59 cos30°.", "R = v²/10 = 261.08 m."], "hi": ["शीर्ष पर v = 59 cos30°।", "R = 261.08 m।"]}}, "physics-laws-of-motion_Q200": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.59 N।"]}}, "physics-laws-of-motion_Q201": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-laws-of-motion_Q202": {"correctOption": 0, "explanation": {"en": "η = (1 − 302/519)×100% = 41.81%.", "hi": "η = (1 − 302/519)×100% = 41.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 41.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 41.81%।"]}}, "physics-laws-of-motion_Q203": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 28.67.", "hi": "Q = (1/R)√(L/C) = 28.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.67।"]}}, "physics-laws-of-motion_Q204": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 516.65 Hz.", "hi": "f′ = 516.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 516.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 516.65 Hz।"]}}, "physics-laws-of-motion_Q205": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.852 m/s².", "hi": "a_w = 1.852 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.852 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.852 m/s²।"]}}, "physics-laws-of-motion_Q206": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 1(1.8%) + 1(2.7%) = 7.7%.", "hi": "ΔZ/Z = 7.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+1(1.8)+1(2.7).", "Total = 7.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.7%।"]}}, "physics-laws-of-motion_Q207": {"correctOption": 2, "explanation": {"en": "v_top = 47 cos30°, R = v_top²/g = 165.68 m.", "hi": "R = (u cos30°)²/g = 165.68 m।"}, "steps": {"en": ["At peak, v = 47 cos30°.", "R = v²/10 = 165.68 m."], "hi": ["शीर्ष पर v = 47 cos30°।", "R = 165.68 m।"]}}, "physics-laws-of-motion_Q208": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 93.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 93.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 93.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 93.33 N।"]}}, "physics-laws-of-motion_Q209": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 437.5 kg·m².", "hi": "I = 1.25 MR² = 437.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 437.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 437.5 kg·m²।"]}}, "physics-laws-of-motion_Q210": {"correctOption": 2, "explanation": {"en": "η = (1 − 318/913)×100% = 65.17%.", "hi": "η = (1 − 318/913)×100% = 65.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.17%।"]}}, "physics-laws-of-motion_Q211": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 44.19.", "hi": "Q = (1/R)√(L/C) = 44.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.19।"]}}, "physics-laws-of-motion_Q212": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 844.28 Hz.", "hi": "f′ = 844.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 844.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 844.28 Hz।"]}}, "physics-laws-of-motion_Q213": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.833 m/s².", "hi": "a_w = 0.833 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.833 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.833 m/s²।"]}}, "physics-laws-of-motion_Q214": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.2%) + 5(0.4%) + 4(1.8%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.2)+5(0.4)+4(1.8).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-laws-of-motion_Q215": {"correctOption": 1, "explanation": {"en": "v_top = 28 cos60°, R = v_top²/g = 19.6 m.", "hi": "R = (u cos60°)²/g = 19.6 m।"}, "steps": {"en": ["At peak, v = 28 cos60°.", "R = v²/10 = 19.6 m."], "hi": ["शीर्ष पर v = 28 cos60°।", "R = 19.6 m।"]}}, "physics-laws-of-motion_Q216": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-laws-of-motion_Q217": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 302.5 kg·m².", "hi": "I = 1.25 MR² = 302.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 302.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 302.5 kg·m²।"]}}, "physics-laws-of-motion_Q218": {"correctOption": 2, "explanation": {"en": "η = (1 − 363/563)×100% = 35.52%.", "hi": "η = (1 − 363/563)×100% = 35.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.52%।"]}}, "physics-laws-of-motion_Q219": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 15.42.", "hi": "Q = (1/R)√(L/C) = 15.42।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.42."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.42।"]}}, "physics-laws-of-motion_Q220": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 467.64 Hz.", "hi": "f′ = 467.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 467.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 467.64 Hz।"]}}, "physics-laws-of-motion_Q221": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 5(3.1%) + 2(0.8%) = 31.1%.", "hi": "ΔZ/Z = 31.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+5(3.1)+2(0.8).", "Total = 31.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.1%।"]}}, "physics-laws-of-motion_Q222": {"correctOption": 3, "explanation": {"en": "v_top = 53 cos53°, R = v_top²/g = 101.74 m.", "hi": "R = (u cos53°)²/g = 101.74 m।"}, "steps": {"en": ["At peak, v = 53 cos53°.", "R = v²/10 = 101.74 m."], "hi": ["शीर्ष पर v = 53 cos53°।", "R = 101.74 m।"]}}, "physics-laws-of-motion_Q223": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 216.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 216.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 216.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 216.67 N।"]}}, "physics-laws-of-motion_Q224": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 810.0 kg·m².", "hi": "I = 1.25 MR² = 810.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 810.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 810.0 kg·m²।"]}}, "physics-laws-of-motion_Q225": {"correctOption": 2, "explanation": {"en": "η = (1 − 406/893)×100% = 54.54%.", "hi": "η = (1 − 406/893)×100% = 54.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.54%।"]}}, "physics-laws-of-motion_Q226": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 9.82.", "hi": "Q = (1/R)√(L/C) = 9.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.82।"]}}, "physics-laws-of-motion_Q227": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 349.86 Hz.", "hi": "f′ = 349.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 349.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 349.86 Hz।"]}}, "physics-laws-of-motion_Q228": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-laws-of-motion_Q229": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.9%) + 1(3.3%) + 1(0.8%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.9)+1(3.3)+1(0.8).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}, "physics-laws-of-motion_Q230": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.5 N।"]}}, "physics-laws-of-motion_Q231": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 673.75 kg·m².", "hi": "I = 1.25 MR² = 673.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 673.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 673.75 kg·m²।"]}}, "physics-laws-of-motion_Q232": {"correctOption": 2, "explanation": {"en": "η = (1 − 330/923)×100% = 64.25%.", "hi": "η = (1 − 330/923)×100% = 64.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.25%।"]}}, "physics-laws-of-motion_Q233": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 377.96.", "hi": "Q = (1/R)√(L/C) = 377.96।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 377.96."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 377.96।"]}}, "physics-laws-of-motion_Q234": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 514.3 Hz.", "hi": "f′ = 514.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 514.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 514.3 Hz।"]}}, "physics-laws-of-motion_Q235": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-laws-of-motion_Q236": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 5(1.3%) + 1(3.4%) = 17.9%.", "hi": "ΔZ/Z = 17.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+5(1.3)+1(3.4).", "Total = 17.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.9%।"]}}, "physics-laws-of-motion_Q237": {"correctOption": 2, "explanation": {"en": "v_top = 41 cos30°, R = v_top²/g = 126.08 m.", "hi": "R = (u cos30°)²/g = 126.08 m।"}, "steps": {"en": ["At peak, v = 41 cos30°.", "R = v²/10 = 126.08 m."], "hi": ["शीर्ष पर v = 41 cos30°।", "R = 126.08 m।"]}}, "physics-laws-of-motion_Q238": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.6 N।"]}}, "physics-laws-of-motion_Q239": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-laws-of-motion_Q240": {"correctOption": 1, "explanation": {"en": "η = (1 − 219/1165)×100% = 81.2%.", "hi": "η = (1 − 219/1165)×100% = 81.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.2%।"]}}, "physics-laws-of-motion_Q241": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 21.76.", "hi": "Q = (1/R)√(L/C) = 21.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.76।"]}}, "physics-laws-of-motion_Q242": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 312.71 Hz.", "hi": "f′ = 312.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 312.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 312.71 Hz।"]}}, "physics-laws-of-motion_Q243": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.642 m/s².", "hi": "a_w = 0.642 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.642 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.642 m/s²।"]}}, "physics-laws-of-motion_Q244": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.9%) + 4(2.3%) + 2(2.1%) = 21.0%.", "hi": "ΔZ/Z = 21.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.9)+4(2.3)+2(2.1).", "Total = 21.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.0%।"]}}, "physics-laws-of-motion_Q245": {"correctOption": 1, "explanation": {"en": "v_top = 24 cos30°, R = v_top²/g = 43.2 m.", "hi": "R = (u cos30°)²/g = 43.2 m।"}, "steps": {"en": ["At peak, v = 24 cos30°.", "R = v²/10 = 43.2 m."], "hi": ["शीर्ष पर v = 24 cos30°।", "R = 43.2 m।"]}}, "physics-laws-of-motion_Q246": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.42 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.42 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.42 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.42 N।"]}}, "physics-laws-of-motion_Q247": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 200.0 kg·m².", "hi": "I = 1.25 MR² = 200.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 200.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 200.0 kg·m²।"]}}, "physics-laws-of-motion_Q248": {"correctOption": 0, "explanation": {"en": "η = (1 − 211/1074)×100% = 80.35%.", "hi": "η = (1 − 211/1074)×100% = 80.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.35%।"]}}, "physics-laws-of-motion_Q249": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 12.5.", "hi": "Q = (1/R)√(L/C) = 12.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.5।"]}}, "physics-laws-of-motion_Q250": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 459.21 Hz.", "hi": "f′ = 459.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 459.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 459.21 Hz।"]}}, "physics-laws-of-motion_Q251": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-laws-of-motion_Q252": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 1(2.8%) + 2(1.7%) = 20.2%.", "hi": "ΔZ/Z = 20.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+1(2.8)+2(1.7).", "Total = 20.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.2%।"]}}, "physics-laws-of-motion_Q253": {"correctOption": 0, "explanation": {"en": "v_top = 23 cos45°, R = v_top²/g = 26.45 m.", "hi": "R = (u cos45°)²/g = 26.45 m।"}, "steps": {"en": ["At peak, v = 23 cos45°.", "R = v²/10 = 26.45 m."], "hi": ["शीर्ष पर v = 23 cos45°।", "R = 26.45 m।"]}}, "physics-laws-of-motion_Q254": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.14 N।"]}}, "physics-laws-of-motion_Q255": {"correctOption": 3, "explanation": {"en": "η = (1 − 276/1123)×100% = 75.42%.", "hi": "η = (1 − 276/1123)×100% = 75.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.42%।"]}}, "physics-laws-of-motion_Q256": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 36.08.", "hi": "Q = (1/R)√(L/C) = 36.08।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.08."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.08।"]}}, "physics-laws-of-motion_Q257": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1027.76 Hz.", "hi": "f′ = 1027.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1027.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1027.76 Hz।"]}}, "physics-laws-of-motion_Q258": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-laws-of-motion_Q259": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 1(1.7%) + 2(2.7%) = 14.3%.", "hi": "ΔZ/Z = 14.3%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+1(1.7)+2(2.7).", "Total = 14.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.3%।"]}}, "physics-laws-of-motion_Q260": {"correctOption": 0, "explanation": {"en": "v_top = 40 cos60°, R = v_top²/g = 40.0 m.", "hi": "R = (u cos60°)²/g = 40.0 m।"}, "steps": {"en": ["At peak, v = 40 cos60°.", "R = v²/10 = 40.0 m."], "hi": ["शीर्ष पर v = 40 cos60°।", "R = 40.0 m।"]}}, "physics-laws-of-motion_Q261": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 123.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 123.43 N।"]}}, "physics-laws-of-motion_Q262": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2571.25 kg·m².", "hi": "I = 1.25 MR² = 2571.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2571.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2571.25 kg·m²।"]}}, "physics-laws-of-motion_Q263": {"correctOption": 2, "explanation": {"en": "η = (1 − 332/1183)×100% = 71.94%.", "hi": "η = (1 − 332/1183)×100% = 71.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.94%।"]}}, "physics-laws-of-motion_Q264": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 5.52.", "hi": "Q = (1/R)√(L/C) = 5.52।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.52."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.52।"]}}, "physics-laws-of-motion_Q265": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 404.11 Hz.", "hi": "f′ = 404.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 404.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 404.11 Hz।"]}}, "physics-laws-of-motion_Q266": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-laws-of-motion_Q267": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.6%) + 4(0.2%) + 1(2.3%) = 6.3%.", "hi": "ΔZ/Z = 6.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.6)+4(0.2)+1(2.3).", "Total = 6.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.3%।"]}}, "physics-laws-of-motion_Q268": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos45°, R = v_top²/g = 135.2 m.", "hi": "R = (u cos45°)²/g = 135.2 m।"}, "steps": {"en": ["At peak, v = 52 cos45°.", "R = v²/10 = 135.2 m."], "hi": ["शीर्ष पर v = 52 cos45°।", "R = 135.2 m।"]}}, "physics-laws-of-motion_Q269": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.64 N।"]}}, "physics-laws-of-motion_Q270": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 220.0 kg·m².", "hi": "I = 1.25 MR² = 220.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 220.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 220.0 kg·m²।"]}}, "physics-laws-of-motion_Q271": {"correctOption": 1, "explanation": {"en": "η = (1 − 263/778)×100% = 66.2%.", "hi": "η = (1 − 263/778)×100% = 66.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.2%।"]}}, "physics-laws-of-motion_Q272": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 31.66.", "hi": "Q = (1/R)√(L/C) = 31.66।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.66."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.66।"]}}, "physics-laws-of-motion_Q273": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 665.22 Hz.", "hi": "f′ = 665.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 665.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 665.22 Hz।"]}}, "physics-laws-of-motion_Q274": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.301 m/s².", "hi": "a_w = 1.301 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.301 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.301 m/s²।"]}}, "physics-laws-of-motion_Q275": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.8%) + 4(3.1%) + 3(0.9%) = 24.1%.", "hi": "ΔZ/Z = 24.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.8)+4(3.1)+3(0.9).", "Total = 24.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.1%।"]}}, "physics-laws-of-motion_Q276": {"correctOption": 2, "explanation": {"en": "v_top = 11 cos37°, R = v_top²/g = 7.72 m.", "hi": "R = (u cos37°)²/g = 7.72 m।"}, "steps": {"en": ["At peak, v = 11 cos37°.", "R = v²/10 = 7.72 m."], "hi": ["शीर्ष पर v = 11 cos37°।", "R = 7.72 m।"]}}, "physics-laws-of-motion_Q277": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 86.49 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 86.49 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 86.49 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 86.49 N।"]}}, "physics-laws-of-motion_Q278": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1822.5 kg·m².", "hi": "I = 1.25 MR² = 1822.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1822.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1822.5 kg·m²।"]}}, "physics-laws-of-motion_Q279": {"correctOption": 0, "explanation": {"en": "η = (1 − 226/991)×100% = 77.19%.", "hi": "η = (1 − 226/991)×100% = 77.19%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.19%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.19%।"]}}, "physics-laws-of-motion_Q280": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 544.67 Hz.", "hi": "f′ = 544.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 544.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 544.67 Hz।"]}}, "physics-laws-of-motion_Q281": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-laws-of-motion_Q282": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(0.6%) + 1(1.3%) = 10.4%.", "hi": "ΔZ/Z = 10.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(0.6)+1(1.3).", "Total = 10.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.4%।"]}}, "physics-laws-of-motion_Q283": {"correctOption": 2, "explanation": {"en": "v_top = 15 cos75°, R = v_top²/g = 1.51 m.", "hi": "R = (u cos75°)²/g = 1.51 m।"}, "steps": {"en": ["At peak, v = 15 cos75°.", "R = v²/10 = 1.51 m."], "hi": ["शीर्ष पर v = 15 cos75°।", "R = 1.51 m।"]}}, "physics-laws-of-motion_Q284": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 137.37 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 137.37 N।"]}}, "physics-laws-of-motion_Q285": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1620.0 kg·m².", "hi": "I = 1.25 MR² = 1620.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1620.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1620.0 kg·m²।"]}}, "physics-laws-of-motion_Q286": {"correctOption": 3, "explanation": {"en": "η = (1 − 280/954)×100% = 70.65%.", "hi": "η = (1 − 280/954)×100% = 70.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.65%।"]}}, "physics-laws-of-motion_Q287": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 24.01.", "hi": "Q = (1/R)√(L/C) = 24.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 24.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 24.01।"]}}, "physics-laws-of-motion_Q288": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 557.4 Hz.", "hi": "f′ = 557.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 557.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 557.4 Hz।"]}}, "physics-laws-of-motion_Q289": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.468 m/s².", "hi": "a_w = 0.468 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.468 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.468 m/s²।"]}}, "physics-laws-of-motion_Q290": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.0%) + 4(3.5%) + 3(1.7%) = 31.1%.", "hi": "ΔZ/Z = 31.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.0)+4(3.5)+3(1.7).", "Total = 31.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.1%।"]}}, "physics-laws-of-motion_Q291": {"correctOption": 3, "explanation": {"en": "v_top = 64 cos15°, R = v_top²/g = 382.16 m.", "hi": "R = (u cos15°)²/g = 382.16 m।"}, "steps": {"en": ["At peak, v = 64 cos15°.", "R = v²/10 = 382.16 m."], "hi": ["शीर्ष पर v = 64 cos15°।", "R = 382.16 m।"]}}, "physics-laws-of-motion_Q292": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 194.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 194.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 194.78 N।"]}}, "physics-laws-of-motion_Q293": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-laws-of-motion_Q294": {"correctOption": 1, "explanation": {"en": "η = (1 − 358/1174)×100% = 69.51%.", "hi": "η = (1 − 358/1174)×100% = 69.51%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.51%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.51%।"]}}, "physics-laws-of-motion_Q295": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.06.", "hi": "Q = (1/R)√(L/C) = 9.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.06।"]}}, "physics-laws-of-motion_Q296": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1031.85 Hz.", "hi": "f′ = 1031.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1031.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1031.85 Hz।"]}}, "physics-laws-of-motion_Q297": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-laws-of-motion_Q298": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 3(3.4%) + 1(1.0%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+3(3.4)+1(1.0).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-laws-of-motion_Q299": {"correctOption": 0, "explanation": {"en": "v_top = 62 cos30°, R = v_top²/g = 288.3 m.", "hi": "R = (u cos30°)²/g = 288.3 m।"}, "steps": {"en": ["At peak, v = 62 cos30°.", "R = v²/10 = 288.3 m."], "hi": ["शीर्ष पर v = 62 cos30°।", "R = 288.3 m।"]}}, "physics-laws-of-motion_Q300": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 234.91 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 234.91 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 234.91 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 234.91 N।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-laws-of-motion"] = {
+  "questions": [
+    {
+      "id": "physics-laws-of-motion_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two blocks of masses 2 kg and 4 kg are connected by a light inextensible string passing over a smooth massless pulley (g = 10 m/s²). Find the tension in the string.",
+        "hi": "2 kg और 4 kg द्रव्यमान के दो गुटके एक चिकनी भारहीन घिरनी से गुजरती हल्की अवितान्य डोरी से जुड़े हैं (g = 10 m/s²)। डोरी में तनाव ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95/3 N",
+          "hi": "95/3 N"
+        },
+        {
+          "en": "40/3 N",
+          "hi": "40/3 N"
+        },
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "10/3 N",
+          "hi": "10/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A block slides down a rough inclined plane of angle 37° (sin 37° = 0.6, cos 37° = 0.8) with coefficient of kinetic friction μ = 1/4 (g = 10 m/s²). Find its downward acceleration.",
+        "hi": "एक गुटका 37° आनति वाले खुरदरे आनत तल पर नीचे फिसलता है (sin 37° = 0.6, cos 37° = 0.8, घर्षण गुणांक μ = 1/4, g = 10 m/s²)। इसका नीचे की ओर त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q003",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block carbon of mass 4 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 12 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 4 kg के गुटके carbon को 12 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q004",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator diamond, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट diamond में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q005",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system carbon, a 3 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय carbon में 3 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q006",
+      "difficulty": "Easy",
+      "topic": "Newton's Laws & Friction",
+      "subtopic": "Fundamental Concepts",
+      "question": {
+        "en": "A block of mass m rests on a rough horizontal table with coefficient of static friction μ_s. If a horizontal force F < μ_s m g is applied, what is the frictional force acting on the block?",
+        "hi": "द्रव्यमान m का एक गुटका स्थैतिक घर्षण गुणांक μ_s वाली खुरदरी क्षैतिज मेज पर रखा है। यदि क्षैतिज बल F < μ_s m g लगाया जाए, तो गुटके पर घर्षण बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "μ_s m g",
+          "hi": "μ_s m g"
+        },
+        {
+          "en": "F (opposing the applied force)",
+          "hi": "F (आरोपित बल के विपरीत)"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "μ_k m g",
+          "hi": "μ_k m g"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q007",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball carbon of mass 2 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद carbon कठोर दीवार से लंबवत 15 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 N·s",
+          "hi": "10 N·s"
+        },
+        {
+          "en": "50 N·s",
+          "hi": "50 N·s"
+        },
+        {
+          "en": "60 N·s",
+          "hi": "60 N·s"
+        },
+        {
+          "en": "70 N·s",
+          "hi": "70 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q008",
+      "difficulty": "Easy",
+      "topic": "Newton's Laws & Friction",
+      "subtopic": "Fundamental Concepts",
+      "question": {
+        "en": "Why is it easier to pull a lawn roller at an angle θ above the horizontal than to push it at the same angle θ below the horizontal?",
+        "hi": "क्षैतिज से θ कोण ऊपर की ओर लॉन रोलर को खींचना, उसी θ कोण नीचे की ओर धकेलने की तुलना में आसान क्यों होता है?"
+      },
+      "options": [
+        {
+          "en": "Pulling increases the normal reaction",
+          "hi": "खींचने पर अभिलंब प्रतिक्रिया बढ़ जाती है"
+        },
+        {
+          "en": "Pushing reverses the direction of static friction",
+          "hi": "धकेलने से स्थैतिक घर्षण की दिशा उलट जाती है"
+        },
+        {
+          "en": "Pulling eliminates gravity along the horizontal",
+          "hi": "खींचने से क्षैतिज दिशा में गुरुत्व समाप्त हो जाता है"
+        },
+        {
+          "en": "Pulling reduces the normal reaction N = mg − F sinθ, reducing friction",
+          "hi": "खींचने पर अभिलंब प्रतिक्रिया N = mg − F sinθ कम हो जाती है, जिससे घर्षण घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q009",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig graphite, masses 3 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था graphite में 3 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 m/s²",
+          "hi": "7/2 m/s²"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        },
+        {
+          "en": "9/2 m/s²",
+          "hi": "9/2 m/s²"
+        },
+        {
+          "en": "3/2 m/s²",
+          "hi": "3/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q010",
+      "difficulty": "Easy",
+      "topic": "Newton's Laws & Friction",
+      "subtopic": "Fundamental Concepts",
+      "question": {
+        "en": "In a non-inertial frame accelerating linearly with acceleration a₀, what pseudo-force acts on a particle of mass m?",
+        "hi": "रैखिक त्वरण a₀ से त्वरित अजड़त्वीय निर्देश तंत्र में द्रव्यमान m के कण पर कौन-सा छद्म बल लगता है?"
+      },
+      "options": [
+        {
+          "en": "+m a₀ (along frame acceleration)",
+          "hi": "+m a₀ (तंत्र के त्वरण की दिशा में)"
+        },
+        {
+          "en": "−m a₀ (opposite to frame acceleration)",
+          "hi": "−m a₀ (तंत्र के त्वरण के विपरीत)"
+        },
+        {
+          "en": "Zero if the particle is at rest in the frame",
+          "hi": "यदि कण तंत्र में स्थिर हो तो शून्य"
+        },
+        {
+          "en": "m g − m a₀",
+          "hi": "m g − m a₀"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q011",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup graphite with masses 3 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था graphite में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "85/2 N",
+          "hi": "85/2 N"
+        },
+        {
+          "en": "75/4 N",
+          "hi": "75/4 N"
+        },
+        {
+          "en": "75/2 N",
+          "hi": "75/2 N"
+        },
+        {
+          "en": "95/2 N",
+          "hi": "95/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q012",
+      "difficulty": "Medium",
+      "topic": "Newton's Laws & Friction",
+      "subtopic": "Fundamental Concepts",
+      "question": {
+        "en": "Two blocks connected by a massless spring are in equilibrium. If the string supporting the upper block is suddenly cut, which quantity of the lower block remains unchanged immediately after the cut?",
+        "hi": "भारहीन स्प्रिंग से जुड़े दो गुटके साम्यावस्था में हैं। यदि ऊपरी गुटके को सहारा देने वाली डोरी अचानक काट दी जाए, तो निचले गुटके की कौन-सी राशि तुरंत अपरिवर्तित रहती है?"
+      },
+      "options": [
+        {
+          "en": "Tension in the cut string",
+          "hi": "कटी हुई डोरी में तनाव"
+        },
+        {
+          "en": "Acceleration of the upper block",
+          "hi": "ऊपरी गुटके का त्वरण"
+        },
+        {
+          "en": "Spring force (and hence instantaneous acceleration of the lower block)",
+          "hi": "स्प्रिंग बल (अतः निचले गुटके का तात्क्षणिक त्वरण)"
+        },
+        {
+          "en": "Total momentum of the system after 1 second",
+          "hi": "1 सेकंड बाद निकाय का कुल संवेग"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q013",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator graphite, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट graphite में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q014",
+      "difficulty": "Easy",
+      "topic": "Newton's Laws & Friction",
+      "subtopic": "Fundamental Concepts",
+      "question": {
+        "en": "What is the angle of repose α for a block on an inclined plane with coefficient of static friction μ_s?",
+        "hi": "स्थैतिक घर्षण गुणांक μ_s वाले आनत तल पर रखे गुटके के लिए विश्राम कोण α क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "sin⁻¹(μ_s)",
+          "hi": "sin⁻¹(μ_s)"
+        },
+        {
+          "en": "cos⁻¹(μ_s)",
+          "hi": "cos⁻¹(μ_s)"
+        },
+        {
+          "en": "tan⁻¹(μ_s)",
+          "hi": "tan⁻¹(μ_s)"
+        },
+        {
+          "en": "cot⁻¹(μ_s)",
+          "hi": "cot⁻¹(μ_s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q015",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block graphite of mass 5 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 20 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 5 kg के गुटके graphite को 20 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q016",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig alpha, masses 2 kg and 4 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था alpha में 2 kg और 4 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q017",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system graphite, a 4 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय graphite में 4 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q018",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup alpha with masses 2 kg and 4 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 4 kg द्रव्यमान वाली एटवुड व्यवस्था alpha में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "95/3 N",
+          "hi": "95/3 N"
+        },
+        {
+          "en": "40/3 N",
+          "hi": "40/3 N"
+        },
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "110/3 N",
+          "hi": "110/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q019",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball graphite of mass 3 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद graphite कठोर दीवार से लंबवत 20 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N·s",
+          "hi": "30 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        },
+        {
+          "en": "110 N·s",
+          "hi": "110 N·s"
+        },
+        {
+          "en": "90 N·s",
+          "hi": "90 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q020",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator alpha, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट alpha में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q021",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig diamond, masses 4 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था diamond में 4 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q022",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block alpha of mass 4 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 12 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 4 kg के गुटके alpha को 12 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q023",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup diamond with masses 4 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था diamond में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "53 N",
+          "hi": "53 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system alpha, a 2 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय alpha में 2 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q025",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball alpha of mass 2 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद alpha कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 N·s",
+          "hi": "8 N·s"
+        },
+        {
+          "en": "42 N·s",
+          "hi": "42 N·s"
+        },
+        {
+          "en": "32 N·s",
+          "hi": "32 N·s"
+        },
+        {
+          "en": "52 N·s",
+          "hi": "52 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q026",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig beta, masses 3 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था beta में 3 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 m/s²",
+          "hi": "7/2 m/s²"
+        },
+        {
+          "en": "9/2 m/s²",
+          "hi": "9/2 m/s²"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        },
+        {
+          "en": "3/2 m/s²",
+          "hi": "3/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q027",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup beta with masses 3 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था beta में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "85/2 N",
+          "hi": "85/2 N"
+        },
+        {
+          "en": "75/4 N",
+          "hi": "75/4 N"
+        },
+        {
+          "en": "75/2 N",
+          "hi": "75/2 N"
+        },
+        {
+          "en": "95/2 N",
+          "hi": "95/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q028",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator beta, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट beta में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q029",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block beta of mass 5 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 20 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 5 kg के गुटके beta को 20 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system beta, a 3 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय beta में 3 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "29 N",
+          "hi": "29 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "21/2 N",
+          "hi": "21/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q031",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball beta of mass 3 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद beta कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 N·s",
+          "hi": "27 N·s"
+        },
+        {
+          "en": "63 N·s",
+          "hi": "63 N·s"
+        },
+        {
+          "en": "73 N·s",
+          "hi": "73 N·s"
+        },
+        {
+          "en": "83 N·s",
+          "hi": "83 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q032",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig gamma, masses 4 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था gamma में 4 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q033",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup gamma with masses 4 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था gamma में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "53 N",
+          "hi": "53 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q034",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator gamma, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट gamma में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        },
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q035",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block gamma of mass 6 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 30 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 6 kg के गुटके gamma को 30 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q036",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system gamma, a 4 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय gamma में 4 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q037",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball gamma of mass 4 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद gamma कठोर दीवार से लंबवत 20 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 N·s",
+          "hi": "56 N·s"
+        },
+        {
+          "en": "114 N·s",
+          "hi": "114 N·s"
+        },
+        {
+          "en": "104 N·s",
+          "hi": "104 N·s"
+        },
+        {
+          "en": "124 N·s",
+          "hi": "124 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q038",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig delta, masses 5 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था delta में 5 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 m/s²",
+          "hi": "5/3 m/s²"
+        },
+        {
+          "en": "8/3 m/s²",
+          "hi": "8/3 m/s²"
+        },
+        {
+          "en": "11/3 m/s²",
+          "hi": "11/3 m/s²"
+        },
+        {
+          "en": "2/3 m/s²",
+          "hi": "2/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q039",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup delta with masses 5 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था delta में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "175/3 N",
+          "hi": "175/3 N"
+        },
+        {
+          "en": "190/3 N",
+          "hi": "190/3 N"
+        },
+        {
+          "en": "175/6 N",
+          "hi": "175/6 N"
+        },
+        {
+          "en": "205/3 N",
+          "hi": "205/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q040",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator delta, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट delta में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q041",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block delta of mass 7 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 42 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 7 kg के गुटके delta को 42 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system delta, a 2 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय delta में 2 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q043",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball delta of mass 5 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद delta कठोर दीवार से लंबवत 10 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 N·s",
+          "hi": "0 N·s"
+        },
+        {
+          "en": "110 N·s",
+          "hi": "110 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        },
+        {
+          "en": "120 N·s",
+          "hi": "120 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q044",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig epsilon, masses 6 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था epsilon में 6 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/7 m/s²",
+          "hi": "17/7 m/s²"
+        },
+        {
+          "en": "24/7 m/s²",
+          "hi": "24/7 m/s²"
+        },
+        {
+          "en": "10/7 m/s²",
+          "hi": "10/7 m/s²"
+        },
+        {
+          "en": "1/2 m/s²",
+          "hi": "1/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q045",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup epsilon with masses 6 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था epsilon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "515/7 N",
+          "hi": "515/7 N"
+        },
+        {
+          "en": "480/7 N",
+          "hi": "480/7 N"
+        },
+        {
+          "en": "240/7 N",
+          "hi": "240/7 N"
+        },
+        {
+          "en": "550/7 N",
+          "hi": "550/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q046",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator epsilon, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट epsilon में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q047",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block epsilon of mass 8 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 8 kg के गुटके epsilon को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q048",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system epsilon, a 3 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय epsilon में 3 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q049",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball epsilon of mass 2 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद epsilon कठोर दीवार से लंबवत 15 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 N·s",
+          "hi": "10 N·s"
+        },
+        {
+          "en": "60 N·s",
+          "hi": "60 N·s"
+        },
+        {
+          "en": "70 N·s",
+          "hi": "70 N·s"
+        },
+        {
+          "en": "50 N·s",
+          "hi": "50 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q050",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig zeta, masses 2 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था zeta में 2 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37/7 m/s²",
+          "hi": "37/7 m/s²"
+        },
+        {
+          "en": "44/7 m/s²",
+          "hi": "44/7 m/s²"
+        },
+        {
+          "en": "30/7 m/s²",
+          "hi": "30/7 m/s²"
+        },
+        {
+          "en": "23/7 m/s²",
+          "hi": "23/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q051",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup zeta with masses 2 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था zeta में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "235/7 N",
+          "hi": "235/7 N"
+        },
+        {
+          "en": "200/7 N",
+          "hi": "200/7 N"
+        },
+        {
+          "en": "100/7 N",
+          "hi": "100/7 N"
+        },
+        {
+          "en": "270/7 N",
+          "hi": "270/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q052",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator zeta, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट zeta में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q053",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block zeta of mass 4 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 16 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 4 kg के गुटके zeta को 16 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q054",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system zeta, a 4 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय zeta में 4 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q055",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball zeta of mass 3 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद zeta कठोर दीवार से लंबवत 20 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 N·s",
+          "hi": "90 N·s"
+        },
+        {
+          "en": "30 N·s",
+          "hi": "30 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        },
+        {
+          "en": "110 N·s",
+          "hi": "110 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q056",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig eta, masses 3 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था eta में 3 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q057",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup eta with masses 3 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था eta में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q058",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator eta, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट eta में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q059",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block eta of mass 5 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 25 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 5 kg के गुटके eta को 25 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system eta, a 2 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय eta में 2 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q061",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball eta of mass 4 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद eta कठोर दीवार से लंबवत 10 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 N·s",
+          "hi": "96 N·s"
+        },
+        {
+          "en": "16 N·s",
+          "hi": "16 N·s"
+        },
+        {
+          "en": "106 N·s",
+          "hi": "106 N·s"
+        },
+        {
+          "en": "116 N·s",
+          "hi": "116 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q062",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig theta, masses 4 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था theta में 4 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30/11 m/s²",
+          "hi": "30/11 m/s²"
+        },
+        {
+          "en": "41/11 m/s²",
+          "hi": "41/11 m/s²"
+        },
+        {
+          "en": "52/11 m/s²",
+          "hi": "52/11 m/s²"
+        },
+        {
+          "en": "19/11 m/s²",
+          "hi": "19/11 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q063",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup theta with masses 4 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था theta में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "560/11 N",
+          "hi": "560/11 N"
+        },
+        {
+          "en": "615/11 N",
+          "hi": "615/11 N"
+        },
+        {
+          "en": "280/11 N",
+          "hi": "280/11 N"
+        },
+        {
+          "en": "670/11 N",
+          "hi": "670/11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q064",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator theta, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट theta में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q065",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block theta of mass 6 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 36 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 6 kg के गुटके theta को 36 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q066",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system theta, a 3 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय theta में 3 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        },
+        {
+          "en": "27/2 N",
+          "hi": "27/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q067",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball theta of mass 5 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद theta कठोर दीवार से लंबवत 15 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 N·s",
+          "hi": "5 N·s"
+        },
+        {
+          "en": "145 N·s",
+          "hi": "145 N·s"
+        },
+        {
+          "en": "155 N·s",
+          "hi": "155 N·s"
+        },
+        {
+          "en": "165 N·s",
+          "hi": "165 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q068",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig iota, masses 5 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था iota में 5 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43/13 m/s²",
+          "hi": "43/13 m/s²"
+        },
+        {
+          "en": "56/13 m/s²",
+          "hi": "56/13 m/s²"
+        },
+        {
+          "en": "30/13 m/s²",
+          "hi": "30/13 m/s²"
+        },
+        {
+          "en": "17/13 m/s²",
+          "hi": "17/13 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q069",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup iota with masses 5 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था iota में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "800/13 N",
+          "hi": "800/13 N"
+        },
+        {
+          "en": "865/13 N",
+          "hi": "865/13 N"
+        },
+        {
+          "en": "400/13 N",
+          "hi": "400/13 N"
+        },
+        {
+          "en": "930/13 N",
+          "hi": "930/13 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q070",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator iota, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट iota में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        },
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q071",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block iota of mass 7 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 21 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 7 kg के गुटके iota को 21 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q072",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system iota, a 4 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय iota में 4 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q073",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball iota of mass 2 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद iota कठोर दीवार से लंबवत 20 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N·s",
+          "hi": "12 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        },
+        {
+          "en": "78 N·s",
+          "hi": "78 N·s"
+        },
+        {
+          "en": "88 N·s",
+          "hi": "88 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q074",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig kappa, masses 6 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था kappa में 6 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q075",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup kappa with masses 6 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था kappa में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "77 N",
+          "hi": "77 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "82 N",
+          "hi": "82 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A block of mass 2 kg rests on top of a 4 kg block placed on a smooth horizontal floor. The coefficient of static friction between the two blocks is 1/2 (g = 10 m/s²). Find the maximum horizontal force F applied to the lower block so both move together without slipping.",
+        "hi": "चिकने क्षैतिज फर्श पर रखे 4 kg गुटके के ऊपर 2 kg का गुटका रखा है। दोनों गुटकों के बीच स्थैतिक घर्षण गुणांक 1/2 है (g = 10 m/s²)। निचले गुटके पर लगाया जाने वाला अधिकतम क्षैतिज बल F क्या है जिससे दोनों बिना फिसले साथ चलें?"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A block rests on a smooth wedge of inclination 37° (tan 37° = 3/4). What horizontal acceleration must be given to the wedge so that the block remains stationary relative to the wedge (g = 10 m/s²)?",
+        "hi": "एक गुटका 37° आनति वाले चिकने वेज पर रखा है (tan 37° = 3/4)। वेज को कितना क्षैतिज त्वरण दिया जाए कि गुटका वेज के सापेक्ष स्थिर रहे (g = 10 m/s²)?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "15/2 m/s²",
+          "hi": "15/2 m/s²"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q078",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block diamond of mass 6 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 30 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 6 kg के गुटके diamond को 30 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q079",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator argon, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट argon में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        },
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q080",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system diamond, a 2 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय diamond में 2 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q081",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block argon of mass 8 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 8 kg के गुटके argon को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q082",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball diamond of mass 4 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद diamond कठोर दीवार से लंबवत 10 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 N·s",
+          "hi": "96 N·s"
+        },
+        {
+          "en": "16 N·s",
+          "hi": "16 N·s"
+        },
+        {
+          "en": "106 N·s",
+          "hi": "106 N·s"
+        },
+        {
+          "en": "116 N·s",
+          "hi": "116 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q083",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator kappa, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट kappa में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        },
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q084",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig boron, masses 5 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था boron में 5 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 m/s²",
+          "hi": "5/3 m/s²"
+        },
+        {
+          "en": "8/3 m/s²",
+          "hi": "8/3 m/s²"
+        },
+        {
+          "en": "11/3 m/s²",
+          "hi": "11/3 m/s²"
+        },
+        {
+          "en": "2/3 m/s²",
+          "hi": "2/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q085",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block kappa of mass 8 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 32 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 8 kg के गुटके kappa को 32 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q086",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup boron with masses 5 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था boron में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "190/3 N",
+          "hi": "190/3 N"
+        },
+        {
+          "en": "175/6 N",
+          "hi": "175/6 N"
+        },
+        {
+          "en": "205/3 N",
+          "hi": "205/3 N"
+        },
+        {
+          "en": "175/3 N",
+          "hi": "175/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q087",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system kappa, a 2 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय kappa में 2 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q088",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator boron, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट boron में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        },
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q089",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball kappa of mass 3 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद kappa कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N·s",
+          "hi": "12 N·s"
+        },
+        {
+          "en": "48 N·s",
+          "hi": "48 N·s"
+        },
+        {
+          "en": "58 N·s",
+          "hi": "58 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q090",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block boron of mass 7 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 42 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 7 kg के गुटके boron को 42 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q091",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig lambda, masses 2 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था lambda में 2 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system boron, a 3 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय boron में 3 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "27/2 N",
+          "hi": "27/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q093",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup lambda with masses 2 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था lambda में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q094",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball boron of mass 5 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद boron कठोर दीवार से लंबवत 15 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 N·s",
+          "hi": "5 N·s"
+        },
+        {
+          "en": "145 N·s",
+          "hi": "145 N·s"
+        },
+        {
+          "en": "155 N·s",
+          "hi": "155 N·s"
+        },
+        {
+          "en": "165 N·s",
+          "hi": "165 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q095",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator lambda, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट lambda में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q096",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig argon, masses 6 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था argon में 6 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/7 m/s²",
+          "hi": "17/7 m/s²"
+        },
+        {
+          "en": "24/7 m/s²",
+          "hi": "24/7 m/s²"
+        },
+        {
+          "en": "1/2 m/s²",
+          "hi": "1/2 m/s²"
+        },
+        {
+          "en": "10/7 m/s²",
+          "hi": "10/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q097",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block lambda of mass 4 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 20 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 4 kg के गुटके lambda को 20 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q098",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup argon with masses 6 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था argon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "515/7 N",
+          "hi": "515/7 N"
+        },
+        {
+          "en": "240/7 N",
+          "hi": "240/7 N"
+        },
+        {
+          "en": "480/7 N",
+          "hi": "480/7 N"
+        },
+        {
+          "en": "550/7 N",
+          "hi": "550/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q099",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system lambda, a 3 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय lambda में 3 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "38 N",
+          "hi": "38 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q100",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball lambda of mass 4 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद lambda कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 N·s",
+          "hi": "84 N·s"
+        },
+        {
+          "en": "36 N·s",
+          "hi": "36 N·s"
+        },
+        {
+          "en": "94 N·s",
+          "hi": "94 N·s"
+        },
+        {
+          "en": "104 N·s",
+          "hi": "104 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q101",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig mu, masses 3 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था mu में 3 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q102",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup mu with masses 3 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था mu में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "47 N",
+          "hi": "47 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q103",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator mu, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट mu में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q104",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block mu of mass 5 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 30 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 5 kg के गुटके mu को 30 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system mu, a 4 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय mu में 4 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "88 N",
+          "hi": "88 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q106",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball mu of mass 5 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद mu कठोर दीवार से लंबवत 20 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 N·s",
+          "hi": "70 N·s"
+        },
+        {
+          "en": "140 N·s",
+          "hi": "140 N·s"
+        },
+        {
+          "en": "150 N·s",
+          "hi": "150 N·s"
+        },
+        {
+          "en": "130 N·s",
+          "hi": "130 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q107",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig nu, masses 4 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था nu में 4 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q108",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup nu with masses 4 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था nu में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "175/3 N",
+          "hi": "175/3 N"
+        },
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "160/3 N",
+          "hi": "160/3 N"
+        },
+        {
+          "en": "190/3 N",
+          "hi": "190/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q109",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator nu, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट nu में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q110",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block nu of mass 6 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 18 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 6 kg के गुटके nu को 18 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q111",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system nu, a 2 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय nu में 2 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q112",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball nu of mass 2 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद nu कठोर दीवार से लंबवत 10 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 N·s",
+          "hi": "0 N·s"
+        },
+        {
+          "en": "50 N·s",
+          "hi": "50 N·s"
+        },
+        {
+          "en": "40 N·s",
+          "hi": "40 N·s"
+        },
+        {
+          "en": "60 N·s",
+          "hi": "60 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q113",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig xi, masses 5 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था xi में 5 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27/7 m/s²",
+          "hi": "27/7 m/s²"
+        },
+        {
+          "en": "20/7 m/s²",
+          "hi": "20/7 m/s²"
+        },
+        {
+          "en": "34/7 m/s²",
+          "hi": "34/7 m/s²"
+        },
+        {
+          "en": "13/7 m/s²",
+          "hi": "13/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q114",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup xi with masses 5 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था xi में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "485/7 N",
+          "hi": "485/7 N"
+        },
+        {
+          "en": "225/7 N",
+          "hi": "225/7 N"
+        },
+        {
+          "en": "450/7 N",
+          "hi": "450/7 N"
+        },
+        {
+          "en": "520/7 N",
+          "hi": "520/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q115",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator xi, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट xi में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q116",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block xi of mass 7 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 28 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 7 kg के गुटके xi को 28 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system xi, a 3 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय xi में 3 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "29 N",
+          "hi": "29 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "21/2 N",
+          "hi": "21/2 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q118",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball xi of mass 3 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद xi कठोर दीवार से लंबवत 15 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·s",
+          "hi": "15 N·s"
+        },
+        {
+          "en": "85 N·s",
+          "hi": "85 N·s"
+        },
+        {
+          "en": "95 N·s",
+          "hi": "95 N·s"
+        },
+        {
+          "en": "75 N·s",
+          "hi": "75 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q119",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig omicron, masses 6 kg and 10 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था omicron में 6 kg और 10 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 m/s²",
+          "hi": "7/2 m/s²"
+        },
+        {
+          "en": "9/2 m/s²",
+          "hi": "9/2 m/s²"
+        },
+        {
+          "en": "3/2 m/s²",
+          "hi": "3/2 m/s²"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q120",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup omicron with masses 6 kg and 10 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 10 kg द्रव्यमान वाली एटवुड व्यवस्था omicron में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "75 N",
+          "hi": "75 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "75/2 N",
+          "hi": "75/2 N"
+        },
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q121",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator omicron, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट omicron में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        },
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q122",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block omicron of mass 8 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 40 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 8 kg के गुटके omicron को 40 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q123",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system omicron, a 4 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय omicron में 4 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q124",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball omicron of mass 4 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद omicron कठोर दीवार से लंबवत 20 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N·s",
+          "hi": "120 N·s"
+        },
+        {
+          "en": "40 N·s",
+          "hi": "40 N·s"
+        },
+        {
+          "en": "130 N·s",
+          "hi": "130 N·s"
+        },
+        {
+          "en": "140 N·s",
+          "hi": "140 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q125",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig rho, masses 2 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था rho में 2 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59/9 m/s²",
+          "hi": "59/9 m/s²"
+        },
+        {
+          "en": "68/9 m/s²",
+          "hi": "68/9 m/s²"
+        },
+        {
+          "en": "50/9 m/s²",
+          "hi": "50/9 m/s²"
+        },
+        {
+          "en": "41/9 m/s²",
+          "hi": "41/9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q126",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup rho with masses 2 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था rho में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "325/9 N",
+          "hi": "325/9 N"
+        },
+        {
+          "en": "280/9 N",
+          "hi": "280/9 N"
+        },
+        {
+          "en": "140/9 N",
+          "hi": "140/9 N"
+        },
+        {
+          "en": "370/9 N",
+          "hi": "370/9 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q127",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator rho, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट rho में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q128",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block rho of mass 4 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 4 kg के गुटके rho को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system rho, a 2 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय rho में 2 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q130",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball rho of mass 5 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद rho कठोर दीवार से लंबवत 10 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N·s",
+          "hi": "120 N·s"
+        },
+        {
+          "en": "20 N·s",
+          "hi": "20 N·s"
+        },
+        {
+          "en": "130 N·s",
+          "hi": "130 N·s"
+        },
+        {
+          "en": "140 N·s",
+          "hi": "140 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q131",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig sigma, masses 3 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था sigma में 3 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61/11 m/s²",
+          "hi": "61/11 m/s²"
+        },
+        {
+          "en": "72/11 m/s²",
+          "hi": "72/11 m/s²"
+        },
+        {
+          "en": "50/11 m/s²",
+          "hi": "50/11 m/s²"
+        },
+        {
+          "en": "39/11 m/s²",
+          "hi": "39/11 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q132",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup sigma with masses 3 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था sigma में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "535/11 N",
+          "hi": "535/11 N"
+        },
+        {
+          "en": "240/11 N",
+          "hi": "240/11 N"
+        },
+        {
+          "en": "480/11 N",
+          "hi": "480/11 N"
+        },
+        {
+          "en": "590/11 N",
+          "hi": "590/11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q133",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator sigma, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट sigma में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q134",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block sigma of mass 5 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 15 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 5 kg के गुटके sigma को 15 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q135",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system sigma, a 3 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय sigma में 3 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q136",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball sigma of mass 2 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद sigma कठोर दीवार से लंबवत 15 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58 N·s",
+          "hi": "58 N·s"
+        },
+        {
+          "en": "2 N·s",
+          "hi": "2 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        },
+        {
+          "en": "78 N·s",
+          "hi": "78 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q137",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig tau, masses 4 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था tau में 4 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63/13 m/s²",
+          "hi": "63/13 m/s²"
+        },
+        {
+          "en": "76/13 m/s²",
+          "hi": "76/13 m/s²"
+        },
+        {
+          "en": "50/13 m/s²",
+          "hi": "50/13 m/s²"
+        },
+        {
+          "en": "37/13 m/s²",
+          "hi": "37/13 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q138",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup tau with masses 4 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था tau में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "720/13 N",
+          "hi": "720/13 N"
+        },
+        {
+          "en": "785/13 N",
+          "hi": "785/13 N"
+        },
+        {
+          "en": "360/13 N",
+          "hi": "360/13 N"
+        },
+        {
+          "en": "850/13 N",
+          "hi": "850/13 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q139",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator tau, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट tau में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q140",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block tau of mass 6 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 6 kg के गुटके tau को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system tau, a 4 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय tau में 4 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q142",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball tau of mass 3 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद tau कठोर दीवार से लंबवत 20 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 N·s",
+          "hi": "102 N·s"
+        },
+        {
+          "en": "18 N·s",
+          "hi": "18 N·s"
+        },
+        {
+          "en": "112 N·s",
+          "hi": "112 N·s"
+        },
+        {
+          "en": "122 N·s",
+          "hi": "122 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q143",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig upsilon, masses 5 kg and 10 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था upsilon में 5 kg और 10 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q144",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup upsilon with masses 5 kg and 10 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 10 kg द्रव्यमान वाली एटवुड व्यवस्था upsilon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "215/3 N",
+          "hi": "215/3 N"
+        },
+        {
+          "en": "100/3 N",
+          "hi": "100/3 N"
+        },
+        {
+          "en": "230/3 N",
+          "hi": "230/3 N"
+        },
+        {
+          "en": "200/3 N",
+          "hi": "200/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q145",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator upsilon, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट upsilon में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q146",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block upsilon of mass 7 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 35 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 7 kg के गुटके upsilon को 35 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system upsilon, a 2 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय upsilon में 2 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q148",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball upsilon of mass 4 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद upsilon कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 N·s",
+          "hi": "64 N·s"
+        },
+        {
+          "en": "16 N·s",
+          "hi": "16 N·s"
+        },
+        {
+          "en": "74 N·s",
+          "hi": "74 N·s"
+        },
+        {
+          "en": "84 N·s",
+          "hi": "84 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q149",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig phi, masses 6 kg and 11 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था phi में 6 kg और 11 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67/17 m/s²",
+          "hi": "67/17 m/s²"
+        },
+        {
+          "en": "84/17 m/s²",
+          "hi": "84/17 m/s²"
+        },
+        {
+          "en": "33/17 m/s²",
+          "hi": "33/17 m/s²"
+        },
+        {
+          "en": "50/17 m/s²",
+          "hi": "50/17 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q150",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup phi with masses 6 kg and 11 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 11 kg द्रव्यमान वाली एटवुड व्यवस्था phi में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "1405/17 N",
+          "hi": "1405/17 N"
+        },
+        {
+          "en": "660/17 N",
+          "hi": "660/17 N"
+        },
+        {
+          "en": "1490/17 N",
+          "hi": "1490/17 N"
+        },
+        {
+          "en": "1320/17 N",
+          "hi": "1320/17 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A block of mass m slides down a smooth wedge of mass M = 1m and inclination 45° placed on a smooth horizontal floor (g = 10 m/s²). Find the horizontal acceleration of the wedge.",
+        "hi": "चिकने क्षैतिज फर्श पर रखे M = 1m द्रव्यमान और 45° आनति वाले चिकने वेज पर m द्रव्यमान का एक गुटका नीचे फिसलता है (g = 10 m/s²)। वेज का क्षैतिज त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A circular track of radius 30 m is banked at angle θ with tan θ = 0.5, and the coefficient of friction between tires and road is μ = 0.5 (g = 10 m/s²). Find the maximum safe speed without skidding outward.",
+        "hi": "30 m त्रिज्या का एक वृत्ताकार पथ कोण θ पर बंकित है जहाँ tan θ = 0.5 है, तथा टायर और सड़क के बीच घर्षण गुणांक μ = 0.5 है (g = 10 m/s²)। बिना फिसले अधिकतम सुरक्षित चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m/s",
+          "hi": "20 m/s"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q153",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system argon, a 4 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय argon में 4 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q154",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup neon with masses 2 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था neon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "235/7 N",
+          "hi": "235/7 N"
+        },
+        {
+          "en": "200/7 N",
+          "hi": "200/7 N"
+        },
+        {
+          "en": "100/7 N",
+          "hi": "100/7 N"
+        },
+        {
+          "en": "270/7 N",
+          "hi": "270/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q155",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball argon of mass 2 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद argon कठोर दीवार से लंबवत 20 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N·s",
+          "hi": "12 N·s"
+        },
+        {
+          "en": "78 N·s",
+          "hi": "78 N·s"
+        },
+        {
+          "en": "88 N·s",
+          "hi": "88 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q156",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator neon, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट neon में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q157",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig neon, masses 2 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था neon में 2 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37/7 m/s²",
+          "hi": "37/7 m/s²"
+        },
+        {
+          "en": "30/7 m/s²",
+          "hi": "30/7 m/s²"
+        },
+        {
+          "en": "44/7 m/s²",
+          "hi": "44/7 m/s²"
+        },
+        {
+          "en": "23/7 m/s²",
+          "hi": "23/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q158",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator phi, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट phi में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q159",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block phi of mass 8 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 48 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 8 kg के गुटके phi को 48 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q160",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system phi, a 3 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय phi में 3 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "27/2 N",
+          "hi": "27/2 N"
+        },
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q161",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball phi of mass 5 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद phi कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 N·s",
+          "hi": "45 N·s"
+        },
+        {
+          "en": "105 N·s",
+          "hi": "105 N·s"
+        },
+        {
+          "en": "115 N·s",
+          "hi": "115 N·s"
+        },
+        {
+          "en": "125 N·s",
+          "hi": "125 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q162",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig chi, masses 2 kg and 4 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था chi में 2 kg और 4 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q163",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup chi with masses 2 kg and 4 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 4 kg द्रव्यमान वाली एटवुड व्यवस्था chi में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "95/3 N",
+          "hi": "95/3 N"
+        },
+        {
+          "en": "40/3 N",
+          "hi": "40/3 N"
+        },
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "110/3 N",
+          "hi": "110/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q164",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator chi, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट chi में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q165",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block chi of mass 4 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 12 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 4 kg के गुटके chi को 12 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q166",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system chi, a 4 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय chi में 4 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q167",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball chi of mass 2 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद chi कठोर दीवार से लंबवत 20 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 N·s",
+          "hi": "28 N·s"
+        },
+        {
+          "en": "62 N·s",
+          "hi": "62 N·s"
+        },
+        {
+          "en": "72 N·s",
+          "hi": "72 N·s"
+        },
+        {
+          "en": "52 N·s",
+          "hi": "52 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q168",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig psi, masses 3 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था psi में 3 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 m/s²",
+          "hi": "7/2 m/s²"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        },
+        {
+          "en": "9/2 m/s²",
+          "hi": "9/2 m/s²"
+        },
+        {
+          "en": "3/2 m/s²",
+          "hi": "3/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q169",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup psi with masses 3 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था psi में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "75/2 N",
+          "hi": "75/2 N"
+        },
+        {
+          "en": "85/2 N",
+          "hi": "85/2 N"
+        },
+        {
+          "en": "75/4 N",
+          "hi": "75/4 N"
+        },
+        {
+          "en": "95/2 N",
+          "hi": "95/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q170",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator psi, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट psi में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q171",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block psi of mass 5 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 20 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 5 kg के गुटके psi को 20 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system psi, a 2 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय psi में 2 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q173",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball psi of mass 3 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद psi कठोर दीवार से लंबवत 10 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N·s",
+          "hi": "60 N·s"
+        },
+        {
+          "en": "0 N·s",
+          "hi": "0 N·s"
+        },
+        {
+          "en": "70 N·s",
+          "hi": "70 N·s"
+        },
+        {
+          "en": "80 N·s",
+          "hi": "80 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q174",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig omega, masses 4 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था omega में 4 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q175",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup omega with masses 4 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था omega में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "53 N",
+          "hi": "53 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q176",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator omega, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट omega में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q177",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block omega of mass 6 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 30 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 6 kg के गुटके omega को 30 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system omega, a 3 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय omega में 3 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "38 N",
+          "hi": "38 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q179",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball omega of mass 4 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद omega कठोर दीवार से लंबवत 15 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N·s",
+          "hi": "20 N·s"
+        },
+        {
+          "en": "110 N·s",
+          "hi": "110 N·s"
+        },
+        {
+          "en": "120 N·s",
+          "hi": "120 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q180",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig auric, masses 5 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था auric में 5 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 m/s²",
+          "hi": "8/3 m/s²"
+        },
+        {
+          "en": "5/3 m/s²",
+          "hi": "5/3 m/s²"
+        },
+        {
+          "en": "11/3 m/s²",
+          "hi": "11/3 m/s²"
+        },
+        {
+          "en": "2/3 m/s²",
+          "hi": "2/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q181",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup auric with masses 5 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था auric में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "190/3 N",
+          "hi": "190/3 N"
+        },
+        {
+          "en": "175/6 N",
+          "hi": "175/6 N"
+        },
+        {
+          "en": "205/3 N",
+          "hi": "205/3 N"
+        },
+        {
+          "en": "175/3 N",
+          "hi": "175/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q182",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator auric, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट auric में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q183",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block auric of mass 7 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 42 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 7 kg के गुटके auric को 42 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q184",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system auric, a 4 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय auric में 4 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "88 N",
+          "hi": "88 N"
+        },
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q185",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball auric of mass 5 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद auric कठोर दीवार से लंबवत 20 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 N·s",
+          "hi": "50 N·s"
+        },
+        {
+          "en": "160 N·s",
+          "hi": "160 N·s"
+        },
+        {
+          "en": "170 N·s",
+          "hi": "170 N·s"
+        },
+        {
+          "en": "150 N·s",
+          "hi": "150 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q186",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig ferric, masses 6 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था ferric में 6 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/7 m/s²",
+          "hi": "17/7 m/s²"
+        },
+        {
+          "en": "24/7 m/s²",
+          "hi": "24/7 m/s²"
+        },
+        {
+          "en": "10/7 m/s²",
+          "hi": "10/7 m/s²"
+        },
+        {
+          "en": "1/2 m/s²",
+          "hi": "1/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q187",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup ferric with masses 6 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था ferric में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "515/7 N",
+          "hi": "515/7 N"
+        },
+        {
+          "en": "240/7 N",
+          "hi": "240/7 N"
+        },
+        {
+          "en": "550/7 N",
+          "hi": "550/7 N"
+        },
+        {
+          "en": "480/7 N",
+          "hi": "480/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q188",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator ferric, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट ferric में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q189",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block ferric of mass 8 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 8 kg के गुटके ferric को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system ferric, a 2 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय ferric में 2 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q191",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball ferric of mass 2 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद ferric कठोर दीवार से लंबवत 10 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 N·s",
+          "hi": "8 N·s"
+        },
+        {
+          "en": "58 N·s",
+          "hi": "58 N·s"
+        },
+        {
+          "en": "48 N·s",
+          "hi": "48 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q192",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig cupric, masses 2 kg and 5 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था cupric में 2 kg और 5 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37/7 m/s²",
+          "hi": "37/7 m/s²"
+        },
+        {
+          "en": "30/7 m/s²",
+          "hi": "30/7 m/s²"
+        },
+        {
+          "en": "44/7 m/s²",
+          "hi": "44/7 m/s²"
+        },
+        {
+          "en": "23/7 m/s²",
+          "hi": "23/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q193",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup cupric with masses 2 kg and 5 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 5 kg द्रव्यमान वाली एटवुड व्यवस्था cupric में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "235/7 N",
+          "hi": "235/7 N"
+        },
+        {
+          "en": "100/7 N",
+          "hi": "100/7 N"
+        },
+        {
+          "en": "270/7 N",
+          "hi": "270/7 N"
+        },
+        {
+          "en": "200/7 N",
+          "hi": "200/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q194",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator cupric, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट cupric में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        },
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q195",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block cupric of mass 4 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 16 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 4 kg के गुटके cupric को 16 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system cupric, a 3 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय cupric में 3 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "29 N",
+          "hi": "29 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "21/2 N",
+          "hi": "21/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q197",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball cupric of mass 3 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद cupric कठोर दीवार से लंबवत 15 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 N·s",
+          "hi": "3 N·s"
+        },
+        {
+          "en": "97 N·s",
+          "hi": "97 N·s"
+        },
+        {
+          "en": "107 N·s",
+          "hi": "107 N·s"
+        },
+        {
+          "en": "87 N·s",
+          "hi": "87 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q198",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig zinc, masses 3 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था zinc में 3 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q199",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup zinc with masses 3 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था zinc में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q200",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator zinc, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट zinc में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        },
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q201",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block zinc of mass 5 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 25 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 5 kg के गुटके zinc को 25 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q202",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system zinc, a 4 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय zinc में 4 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q203",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball zinc of mass 4 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद zinc कठोर दीवार से लंबवत 20 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "136 N·s",
+          "hi": "136 N·s"
+        },
+        {
+          "en": "24 N·s",
+          "hi": "24 N·s"
+        },
+        {
+          "en": "146 N·s",
+          "hi": "146 N·s"
+        },
+        {
+          "en": "156 N·s",
+          "hi": "156 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q204",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig quartz, masses 4 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था quartz में 4 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41/11 m/s²",
+          "hi": "41/11 m/s²"
+        },
+        {
+          "en": "52/11 m/s²",
+          "hi": "52/11 m/s²"
+        },
+        {
+          "en": "19/11 m/s²",
+          "hi": "19/11 m/s²"
+        },
+        {
+          "en": "30/11 m/s²",
+          "hi": "30/11 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q205",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup quartz with masses 4 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था quartz में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "615/11 N",
+          "hi": "615/11 N"
+        },
+        {
+          "en": "280/11 N",
+          "hi": "280/11 N"
+        },
+        {
+          "en": "670/11 N",
+          "hi": "670/11 N"
+        },
+        {
+          "en": "560/11 N",
+          "hi": "560/11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q206",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator quartz, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट quartz में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q207",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block quartz of mass 6 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 36 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 6 kg के गुटके quartz को 36 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q208",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system quartz, a 2 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय quartz में 2 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q209",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball quartz of mass 5 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद quartz कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N·s",
+          "hi": "20 N·s"
+        },
+        {
+          "en": "90 N·s",
+          "hi": "90 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        },
+        {
+          "en": "80 N·s",
+          "hi": "80 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q210",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig silicon, masses 5 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था silicon में 5 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43/13 m/s²",
+          "hi": "43/13 m/s²"
+        },
+        {
+          "en": "56/13 m/s²",
+          "hi": "56/13 m/s²"
+        },
+        {
+          "en": "17/13 m/s²",
+          "hi": "17/13 m/s²"
+        },
+        {
+          "en": "30/13 m/s²",
+          "hi": "30/13 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q211",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup silicon with masses 5 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था silicon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "800/13 N",
+          "hi": "800/13 N"
+        },
+        {
+          "en": "865/13 N",
+          "hi": "865/13 N"
+        },
+        {
+          "en": "400/13 N",
+          "hi": "400/13 N"
+        },
+        {
+          "en": "930/13 N",
+          "hi": "930/13 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q212",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator silicon, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट silicon में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q213",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block silicon of mass 7 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 21 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 7 kg के गुटके silicon को 21 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q214",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system silicon, a 3 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय silicon में 3 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q215",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball silicon of mass 2 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद silicon कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 N·s",
+          "hi": "42 N·s"
+        },
+        {
+          "en": "18 N·s",
+          "hi": "18 N·s"
+        },
+        {
+          "en": "52 N·s",
+          "hi": "52 N·s"
+        },
+        {
+          "en": "62 N·s",
+          "hi": "62 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q216",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig germanium, masses 6 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था germanium में 6 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q217",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup germanium with masses 6 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था germanium में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "77 N",
+          "hi": "77 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "82 N",
+          "hi": "82 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q218",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator germanium, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट germanium में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q219",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block germanium of mass 8 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 32 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 8 kg के गुटके germanium को 32 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system germanium, a 4 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय germanium में 4 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q221",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball germanium of mass 3 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद germanium कठोर दीवार से लंबवत 20 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 N·s",
+          "hi": "42 N·s"
+        },
+        {
+          "en": "78 N·s",
+          "hi": "78 N·s"
+        },
+        {
+          "en": "88 N·s",
+          "hi": "88 N·s"
+        },
+        {
+          "en": "98 N·s",
+          "hi": "98 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q222",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig cobalt, masses 2 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था cobalt में 2 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q223",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup cobalt with masses 2 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था cobalt में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q224",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator cobalt, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट cobalt में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q225",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block cobalt of mass 4 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 20 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 4 kg के गुटके cobalt को 20 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A uniform flexible chain rests on a rough horizontal table with coefficient of static friction μ = 1/3. What maximum fraction of its total length can hang vertically over the edge without the chain sliding?",
+        "hi": "ओलंपियाड स्तर: एकसमान लचीली जंजीर μ = 1/3 स्थैतिक घर्षण गुणांक वाली खुरदरी क्षैतिज मेज पर रखी है। बिना फिसले इसकी कुल लंबाई का अधिकतम कितना भाग मेज के किनारे से ऊर्ध्वाधर लटक सकता है?"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Block A (2 kg) is suspended from a ceiling by an inextensible string, and Block B (3 kg) hangs below A via a massless spring in equilibrium (g = 10 m/s²). If the upper string is suddenly cut, find the instantaneous downward acceleration of Block A.",
+        "hi": "ओलंपियाड स्तर: गुटका A (2 kg) छत से एक डोरी द्वारा लटका है और गुटका B (3 kg), A के नीचे एक भारहीन स्प्रिंग द्वारा साम्यावस्था में लटका है (g = 10 m/s²)। यदि ऊपरी डोरी अचानक काट दी जाए, तो गुटके A का तात्क्षणिक नीचे की ओर त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25 m/s²",
+          "hi": "25 m/s²"
+        },
+        {
+          "en": "50/3",
+          "hi": "50/3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q228",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block neon of mass 4 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 16 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 4 kg के गुटके neon को 16 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q229",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig xenon, masses 3 kg and 6 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था xenon में 3 kg और 6 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system neon, a 2 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय neon में 2 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q231",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup xenon with masses 3 kg and 6 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 6 kg द्रव्यमान वाली एटवुड व्यवस्था xenon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q232",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball neon of mass 3 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद neon कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N·s",
+          "hi": "12 N·s"
+        },
+        {
+          "en": "58 N·s",
+          "hi": "58 N·s"
+        },
+        {
+          "en": "48 N·s",
+          "hi": "48 N·s"
+        },
+        {
+          "en": "68 N·s",
+          "hi": "68 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q233",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator xenon, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट xenon में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q234",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system cobalt, a 2 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय cobalt में 2 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q235",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block xenon of mass 5 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 25 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 5 kg के गुटके xenon को 25 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q236",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball cobalt of mass 4 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद cobalt कठोर दीवार से लंबवत 10 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 N·s",
+          "hi": "0 N·s"
+        },
+        {
+          "en": "90 N·s",
+          "hi": "90 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        },
+        {
+          "en": "80 N·s",
+          "hi": "80 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q237",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system xenon, a 3 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय xenon में 3 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "38 N",
+          "hi": "38 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q238",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig nickel, masses 3 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था nickel में 3 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q239",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball xenon of mass 4 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद xenon कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 N·s",
+          "hi": "36 N·s"
+        },
+        {
+          "en": "94 N·s",
+          "hi": "94 N·s"
+        },
+        {
+          "en": "84 N·s",
+          "hi": "84 N·s"
+        },
+        {
+          "en": "104 N·s",
+          "hi": "104 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q240",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup nickel with masses 3 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था nickel में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "47 N",
+          "hi": "47 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q241",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig krypton, masses 4 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था krypton में 4 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41/11 m/s²",
+          "hi": "41/11 m/s²"
+        },
+        {
+          "en": "52/11 m/s²",
+          "hi": "52/11 m/s²"
+        },
+        {
+          "en": "19/11 m/s²",
+          "hi": "19/11 m/s²"
+        },
+        {
+          "en": "30/11 m/s²",
+          "hi": "30/11 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q242",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator nickel, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट nickel में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q243",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup krypton with masses 4 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था krypton में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "615/11 N",
+          "hi": "615/11 N"
+        },
+        {
+          "en": "280/11 N",
+          "hi": "280/11 N"
+        },
+        {
+          "en": "560/11 N",
+          "hi": "560/11 N"
+        },
+        {
+          "en": "670/11 N",
+          "hi": "670/11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q244",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block nickel of mass 5 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 30 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 5 kg के गुटके nickel को 30 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "9 m/s²",
+          "hi": "9 m/s²"
+        },
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q245",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator krypton, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट krypton में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q246",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system nickel, a 3 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय nickel में 3 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "27/2 N",
+          "hi": "27/2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q247",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block krypton of mass 6 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 36 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 6 kg के गुटके krypton को 36 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q248",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball nickel of mass 5 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद nickel कठोर दीवार से लंबवत 15 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 N·s",
+          "hi": "25 N·s"
+        },
+        {
+          "en": "135 N·s",
+          "hi": "135 N·s"
+        },
+        {
+          "en": "125 N·s",
+          "hi": "125 N·s"
+        },
+        {
+          "en": "145 N·s",
+          "hi": "145 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q249",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system krypton, a 4 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय krypton में 4 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "88 N",
+          "hi": "88 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q250",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig titanium, masses 4 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था titanium में 4 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q251",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup titanium with masses 4 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था titanium में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "175/3 N",
+          "hi": "175/3 N"
+        },
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "160/3 N",
+          "hi": "160/3 N"
+        },
+        {
+          "en": "190/3 N",
+          "hi": "190/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q252",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator titanium, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट titanium में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        },
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q253",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block titanium of mass 6 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 18 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 6 kg के गुटके titanium को 18 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "0 m/s²",
+          "hi": "0 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system titanium, a 4 kg block rests atop a 6 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय titanium में 4 kg का गुटका चिकने फर्श पर रखे 6 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q255",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball titanium of mass 2 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद titanium कठोर दीवार से लंबवत 20 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N·s",
+          "hi": "20 N·s"
+        },
+        {
+          "en": "70 N·s",
+          "hi": "70 N·s"
+        },
+        {
+          "en": "80 N·s",
+          "hi": "80 N·s"
+        },
+        {
+          "en": "60 N·s",
+          "hi": "60 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q256",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig tungsten, masses 5 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था tungsten में 5 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20/7 m/s²",
+          "hi": "20/7 m/s²"
+        },
+        {
+          "en": "27/7 m/s²",
+          "hi": "27/7 m/s²"
+        },
+        {
+          "en": "34/7 m/s²",
+          "hi": "34/7 m/s²"
+        },
+        {
+          "en": "13/7 m/s²",
+          "hi": "13/7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q257",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup tungsten with masses 5 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था tungsten में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "450/7 N",
+          "hi": "450/7 N"
+        },
+        {
+          "en": "485/7 N",
+          "hi": "485/7 N"
+        },
+        {
+          "en": "225/7 N",
+          "hi": "225/7 N"
+        },
+        {
+          "en": "520/7 N",
+          "hi": "520/7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q258",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator tungsten, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट tungsten में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q259",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block tungsten of mass 7 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 28 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 7 kg के गुटके tungsten को 28 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system tungsten, a 2 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय tungsten में 2 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q261",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball tungsten of mass 3 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद tungsten कठोर दीवार से लंबवत 10 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N·s",
+          "hi": "12 N·s"
+        },
+        {
+          "en": "82 N·s",
+          "hi": "82 N·s"
+        },
+        {
+          "en": "72 N·s",
+          "hi": "72 N·s"
+        },
+        {
+          "en": "92 N·s",
+          "hi": "92 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q262",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig platinum, masses 6 kg and 10 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था platinum में 6 kg और 10 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 m/s²",
+          "hi": "7/2 m/s²"
+        },
+        {
+          "en": "9/2 m/s²",
+          "hi": "9/2 m/s²"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        },
+        {
+          "en": "3/2 m/s²",
+          "hi": "3/2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q263",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup platinum with masses 6 kg and 10 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 10 kg द्रव्यमान वाली एटवुड व्यवस्था platinum में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "75 N",
+          "hi": "75 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "75/2 N",
+          "hi": "75/2 N"
+        },
+        {
+          "en": "85 N",
+          "hi": "85 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q264",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator platinum, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट platinum में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        },
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q265",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block platinum of mass 8 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 40 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 8 kg के गुटके platinum को 40 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q266",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system platinum, a 3 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय platinum में 3 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "38 N",
+          "hi": "38 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q267",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball platinum of mass 4 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद platinum कठोर दीवार से लंबवत 15 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 N·s",
+          "hi": "4 N·s"
+        },
+        {
+          "en": "116 N·s",
+          "hi": "116 N·s"
+        },
+        {
+          "en": "126 N·s",
+          "hi": "126 N·s"
+        },
+        {
+          "en": "136 N·s",
+          "hi": "136 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q268",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig silver, masses 2 kg and 7 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था silver में 2 kg और 7 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50/9 m/s²",
+          "hi": "50/9 m/s²"
+        },
+        {
+          "en": "59/9 m/s²",
+          "hi": "59/9 m/s²"
+        },
+        {
+          "en": "68/9 m/s²",
+          "hi": "68/9 m/s²"
+        },
+        {
+          "en": "41/9 m/s²",
+          "hi": "41/9 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q269",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup silver with masses 2 kg and 7 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 7 kg द्रव्यमान वाली एटवुड व्यवस्था silver में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "325/9 N",
+          "hi": "325/9 N"
+        },
+        {
+          "en": "280/9 N",
+          "hi": "280/9 N"
+        },
+        {
+          "en": "140/9 N",
+          "hi": "140/9 N"
+        },
+        {
+          "en": "370/9 N",
+          "hi": "370/9 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q270",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator silver, a person of mass 75 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट silver में 75 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "450 N",
+          "hi": "450 N"
+        },
+        {
+          "en": "1050 N",
+          "hi": "1050 N"
+        },
+        {
+          "en": "750 N",
+          "hi": "750 N"
+        },
+        {
+          "en": "1100 N",
+          "hi": "1100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q271",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block silver of mass 4 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 4 kg के गुटके silver को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system silver, a 4 kg block rests atop a 7 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय silver में 4 kg का गुटका चिकने फर्श पर रखे 7 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "52 N",
+          "hi": "52 N"
+        },
+        {
+          "en": "88 N",
+          "hi": "88 N"
+        },
+        {
+          "en": "44 N",
+          "hi": "44 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q273",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball silver of mass 5 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 14 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद silver कठोर दीवार से लंबवत 20 m/s से टकराकर 14 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N·s",
+          "hi": "30 N·s"
+        },
+        {
+          "en": "170 N·s",
+          "hi": "170 N·s"
+        },
+        {
+          "en": "180 N·s",
+          "hi": "180 N·s"
+        },
+        {
+          "en": "190 N·s",
+          "hi": "190 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q274",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig bronze, masses 3 kg and 8 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था bronze में 3 kg और 8 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61/11 m/s²",
+          "hi": "61/11 m/s²"
+        },
+        {
+          "en": "50/11 m/s²",
+          "hi": "50/11 m/s²"
+        },
+        {
+          "en": "72/11 m/s²",
+          "hi": "72/11 m/s²"
+        },
+        {
+          "en": "39/11 m/s²",
+          "hi": "39/11 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q275",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup bronze with masses 3 kg and 8 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 3 kg और 8 kg द्रव्यमान वाली एटवुड व्यवस्था bronze में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "480/11 N",
+          "hi": "480/11 N"
+        },
+        {
+          "en": "535/11 N",
+          "hi": "535/11 N"
+        },
+        {
+          "en": "240/11 N",
+          "hi": "240/11 N"
+        },
+        {
+          "en": "590/11 N",
+          "hi": "590/11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q276",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator bronze, a person of mass 50 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट bronze में 50 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "400 N",
+          "hi": "400 N"
+        },
+        {
+          "en": "500 N",
+          "hi": "500 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q277",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block bronze of mass 5 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 15 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 5 kg के गुटके bronze को 15 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system bronze, a 2 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय bronze में 2 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q279",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball bronze of mass 2 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "2 kg द्रव्यमान की गेंद bronze कठोर दीवार से लंबवत 10 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 N·s",
+          "hi": "32 N·s"
+        },
+        {
+          "en": "8 N·s",
+          "hi": "8 N·s"
+        },
+        {
+          "en": "42 N·s",
+          "hi": "42 N·s"
+        },
+        {
+          "en": "52 N·s",
+          "hi": "52 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q280",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig brass, masses 4 kg and 9 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था brass में 4 kg और 9 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63/13 m/s²",
+          "hi": "63/13 m/s²"
+        },
+        {
+          "en": "50/13 m/s²",
+          "hi": "50/13 m/s²"
+        },
+        {
+          "en": "76/13 m/s²",
+          "hi": "76/13 m/s²"
+        },
+        {
+          "en": "37/13 m/s²",
+          "hi": "37/13 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q281",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup brass with masses 4 kg and 9 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 4 kg और 9 kg द्रव्यमान वाली एटवुड व्यवस्था brass में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "785/13 N",
+          "hi": "785/13 N"
+        },
+        {
+          "en": "720/13 N",
+          "hi": "720/13 N"
+        },
+        {
+          "en": "360/13 N",
+          "hi": "360/13 N"
+        },
+        {
+          "en": "850/13 N",
+          "hi": "850/13 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q282",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator brass, a person of mass 55 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट brass में 55 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "715 N",
+          "hi": "715 N"
+        },
+        {
+          "en": "385 N",
+          "hi": "385 N"
+        },
+        {
+          "en": "550 N",
+          "hi": "550 N"
+        },
+        {
+          "en": "765 N",
+          "hi": "765 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q283",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block brass of mass 6 kg on a rough floor (μ_k = 0.2) is pushed horizontally with 24 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.2) पर रखे 6 kg के गुटके brass को 24 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system brass, a 3 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.3 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय brass में 3 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.3 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "29 N",
+          "hi": "29 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        },
+        {
+          "en": "21/2 N",
+          "hi": "21/2 N"
+        },
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q285",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball brass of mass 3 kg strikes a rigid wall normally at 15 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "3 kg द्रव्यमान की गेंद brass कठोर दीवार से लंबवत 15 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 N·s",
+          "hi": "27 N·s"
+        },
+        {
+          "en": "63 N·s",
+          "hi": "63 N·s"
+        },
+        {
+          "en": "73 N·s",
+          "hi": "73 N·s"
+        },
+        {
+          "en": "83 N·s",
+          "hi": "83 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q286",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig invar, masses 5 kg and 10 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था invar में 5 kg और 10 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q287",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup invar with masses 5 kg and 10 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 5 kg और 10 kg द्रव्यमान वाली एटवुड व्यवस्था invar में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "215/3 N",
+          "hi": "215/3 N"
+        },
+        {
+          "en": "200/3 N",
+          "hi": "200/3 N"
+        },
+        {
+          "en": "100/3 N",
+          "hi": "100/3 N"
+        },
+        {
+          "en": "230/3 N",
+          "hi": "230/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q288",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator invar, a person of mass 60 kg stands on a weighing scale while the lift accelerates upward at 4 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट invar में 60 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 4 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "840 N",
+          "hi": "840 N"
+        },
+        {
+          "en": "360 N",
+          "hi": "360 N"
+        },
+        {
+          "en": "600 N",
+          "hi": "600 N"
+        },
+        {
+          "en": "890 N",
+          "hi": "890 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q289",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block invar of mass 7 kg on a rough floor (μ_k = 0.3) is pushed horizontally with 35 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.3) पर रखे 7 kg के गुटके invar को 35 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m/s²",
+          "hi": "4 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system invar, a 4 kg block rests atop a 4 kg block on a smooth floor. If μ_s = 0.4 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय invar में 4 kg का गुटका चिकने फर्श पर रखे 4 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.4 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q291",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball invar of mass 4 kg strikes a rigid wall normally at 20 m/s and rebounds normally at 6 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "4 kg द्रव्यमान की गेंद invar कठोर दीवार से लंबवत 20 m/s से टकराकर 6 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 N·s",
+          "hi": "56 N·s"
+        },
+        {
+          "en": "114 N·s",
+          "hi": "114 N·s"
+        },
+        {
+          "en": "124 N·s",
+          "hi": "124 N·s"
+        },
+        {
+          "en": "104 N·s",
+          "hi": "104 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q292",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig steel, masses 6 kg and 11 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था steel में 6 kg और 11 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67/17 m/s²",
+          "hi": "67/17 m/s²"
+        },
+        {
+          "en": "50/17 m/s²",
+          "hi": "50/17 m/s²"
+        },
+        {
+          "en": "84/17 m/s²",
+          "hi": "84/17 m/s²"
+        },
+        {
+          "en": "33/17 m/s²",
+          "hi": "33/17 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q293",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup steel with masses 6 kg and 11 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 6 kg और 11 kg द्रव्यमान वाली एटवुड व्यवस्था steel में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "1405/17 N",
+          "hi": "1405/17 N"
+        },
+        {
+          "en": "660/17 N",
+          "hi": "660/17 N"
+        },
+        {
+          "en": "1490/17 N",
+          "hi": "1490/17 N"
+        },
+        {
+          "en": "1320/17 N",
+          "hi": "1320/17 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q294",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator steel, a person of mass 65 kg stands on a weighing scale while the lift accelerates upward at 2 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट steel में 65 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 2 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "520 N",
+          "hi": "520 N"
+        },
+        {
+          "en": "650 N",
+          "hi": "650 N"
+        },
+        {
+          "en": "830 N",
+          "hi": "830 N"
+        },
+        {
+          "en": "780 N",
+          "hi": "780 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q295",
+      "difficulty": "Hard",
+      "topic": "Friction Dynamics",
+      "subtopic": "Horizontal Kinetic Friction",
+      "question": {
+        "en": "Block steel of mass 8 kg on a rough floor (μ_k = 0.1) is pushed horizontally with 48 N (g = 10 m/s²). Find its acceleration.",
+        "hi": "खुरदरी सतह (μ_k = 0.1) पर रखे 8 kg के गुटके steel को 48 N के क्षैतिज बल से धकेला जाता है (g = 10 m/s²)। इसका त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "5 m/s²",
+          "hi": "5 m/s²"
+        },
+        {
+          "en": "10 m/s²",
+          "hi": "10 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Two-Block Friction",
+      "subtopic": "Maximum Common Acceleration Force",
+      "question": {
+        "en": "[Pro Max] In stacked system steel, a 2 kg block rests atop a 5 kg block on a smooth floor. If μ_s = 0.2 between the blocks (g = 10 m/s²), find the maximum horizontal force on the lower block so both move together.",
+        "hi": "[Pro Max] निकाय steel में 2 kg का गुटका चिकने फर्श पर रखे 5 kg के गुटके के ऊपर रखा है। यदि गुटकों के बीच μ_s = 0.2 है (g = 10 m/s²), तो दोनों के साथ चलने हेतु निचले गुटके पर अधिकतम क्षैतिज बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "14 N",
+          "hi": "14 N"
+        },
+        {
+          "en": "28 N",
+          "hi": "28 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q297",
+      "difficulty": "Hard",
+      "topic": "Impulse & Momentum",
+      "subtopic": "Rebound Impulse",
+      "question": {
+        "en": "Ball steel of mass 5 kg strikes a rigid wall normally at 10 m/s and rebounds normally at 10 m/s. Find the magnitude of impulse imparted by the wall.",
+        "hi": "5 kg द्रव्यमान की गेंद steel कठोर दीवार से लंबवत 10 m/s से टकराकर 10 m/s से वापस लौटती है। दीवार द्वारा दिए गए आवेग का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 N·s",
+          "hi": "0 N·s"
+        },
+        {
+          "en": "110 N·s",
+          "hi": "110 N·s"
+        },
+        {
+          "en": "120 N·s",
+          "hi": "120 N·s"
+        },
+        {
+          "en": "100 N·s",
+          "hi": "100 N·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q298",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Acceleration",
+      "question": {
+        "en": "In pulley rig carbon, masses 2 kg and 4 kg hang over a smooth massless pulley (g = 10 m/s²). Find the magnitude of acceleration of the system.",
+        "hi": "घिरनी व्यवस्था carbon में 2 kg और 4 kg के द्रव्यमान चिकनी भारहीन घिरनी से लटके हैं (g = 10 m/s²)। निकाय के त्वरण का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/3 m/s²",
+          "hi": "13/3 m/s²"
+        },
+        {
+          "en": "10/3 m/s²",
+          "hi": "10/3 m/s²"
+        },
+        {
+          "en": "16/3 m/s²",
+          "hi": "16/3 m/s²"
+        },
+        {
+          "en": "7/3 m/s²",
+          "hi": "7/3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q299",
+      "difficulty": "Medium",
+      "topic": "Connected Bodies",
+      "subtopic": "Atwood Machine Tension",
+      "question": {
+        "en": "For Atwood setup carbon with masses 2 kg and 4 kg on a frictionless pulley (g = 10 m/s²), calculate the tension in the string.",
+        "hi": "घर्षणरहित घिरनी पर 2 kg और 4 kg द्रव्यमान वाली एटवुड व्यवस्था carbon में डोरी का तनाव ज्ञात कीजिए (g = 10 m/s²)।"
+      },
+      "options": [
+        {
+          "en": "80/3 N",
+          "hi": "80/3 N"
+        },
+        {
+          "en": "95/3 N",
+          "hi": "95/3 N"
+        },
+        {
+          "en": "40/3 N",
+          "hi": "40/3 N"
+        },
+        {
+          "en": "110/3 N",
+          "hi": "110/3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-laws-of-motion_Q300",
+      "difficulty": "Easy",
+      "topic": "Pseudo Forces",
+      "subtopic": "Apparent Weight in Lift",
+      "question": {
+        "en": "In elevator carbon, a person of mass 70 kg stands on a weighing scale while the lift accelerates upward at 3 m/s² (g = 10 m/s²). What reading does the scale show?",
+        "hi": "लिफ्ट carbon में 70 kg द्रव्यमान का एक व्यक्ति तुला पर खड़ा है और लिफ्ट 3 m/s² से ऊपर की ओर त्वरित होती है (g = 10 m/s²)। तुला का पाठ्यांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "910 N",
+          "hi": "910 N"
+        },
+        {
+          "en": "490 N",
+          "hi": "490 N"
+        },
+        {
+          "en": "700 N",
+          "hi": "700 N"
+        },
+        {
+          "en": "960 N",
+          "hi": "960 N"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-laws-of-motion_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2m₁m₂g/(m₁ + m₂) = 2(2)(4)(10)/(2+4) = 80/3 N.",
+        "hi": "तनाव T = 2m₁m₂g/(m₁ + m₂) = 80/3 N।"
+      },
+      "steps": {
+        "en": [
+          "Acceleration a = (m₂−m₁)g/(m₁+m₂).",
+          "Substitute into T = m₁(g+a) = 80/3 N."
+        ],
+        "hi": [
+          "त्वरण a = (m₂−m₁)g/(m₁+m₂)।",
+          "T = 80/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = g(sin 37° − μ cos 37°) = 10(0.6 − 1/4×0.8) = 4 m/s².",
+        "hi": "a = g(sin 37° − μ cos 37°) = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Normal N = mg cos 37°.",
+          "ma = mg sin 37° − μN ⇒ a = 4 m/s²."
+        ],
+        "hi": [
+          "अभिलंब N = mg cos 37°।",
+          "a = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Static friction is self-adjusting and equals the applied horizontal force F as long as F ≤ f_max = μ_s m g.",
+        "hi": "स्थैतिक घर्षण स्व-समायोजित होता है; जब तक F ≤ μ_s m g है, घर्षण बल F के बराबर रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Static friction is self-adjusting and equals the applied horizontal force F as long as F ≤ f_max = μ_s m g."
+        ],
+        "hi": [
+          "स्थैतिक घर्षण स्व-समायोजित होता है; जब तक F ≤ μ_s m g है, घर्षण बल F के बराबर रहता है।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 10) = 50 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(15 + 10) = 50 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 10) = 50 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(15 + 10) = 50 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Upward vertical component F sinθ reduces N to mg − F sinθ, whereas pushing increases N to mg + F sinθ.",
+        "hi": "ऊपर की ओर घटक F sinθ अभिलंब बल N = mg − F sinθ को घटाता है, जिससे घर्षण μN कम होता है।"
+      },
+      "steps": {
+        "en": [
+          "Upward vertical component F sinθ reduces N to mg − F sinθ, whereas pushing increases N to mg + F sinθ."
+        ],
+        "hi": [
+          "ऊपर की ओर घटक F sinθ अभिलंब बल N = mg − F sinθ को घटाता है, जिससे घर्षण μN कम होता है।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition, the inertial (pseudo) force in a frame with acceleration a₀ is F_pseudo = −m a₀.",
+        "hi": "परिभाषा के अनुसार त्वरण a₀ वाले अजड़त्वीय तंत्र में छद्म बल F_pseudo = −m a₀ होता है।"
+      },
+      "steps": {
+        "en": [
+          "By definition, the inertial (pseudo) force in a frame with acceleration a₀ is F_pseudo = −m a₀."
+        ],
+        "hi": [
+          "परिभाषा के अनुसार त्वरण a₀ वाले अजड़त्वीय तंत्र में छद्म बल F_pseudo = −m a₀ होता है।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A spring's extension cannot change instantaneously, so the spring force on the lower block remains unchanged at t = 0⁺.",
+        "hi": "स्प्रिंग की लंबाई में परिवर्तन तात्क्षणिक नहीं हो सकता, अतः निचले गुटके पर स्प्रिंग बल t = 0⁺ पर अपरिवर्तित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "A spring's extension cannot change instantaneously, so the spring force on the lower block remains unchanged at t = 0⁺."
+        ],
+        "hi": [
+          "स्प्रिंग की लंबाई में परिवर्तन तात्क्षणिक नहीं हो सकता, अतः निचले गुटके पर स्प्रिंग बल t = 0⁺ पर अपरिवर्तित रहता है।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q014": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At impending motion, mg sinα = μ_s mg cosα ⇒ tanα = μ_s.",
+        "hi": "फिसलन प्रारंभ होने की स्थिति में mg sinα = μ_s mg cosα ⇒ tanα = μ_s।"
+      },
+      "steps": {
+        "en": [
+          "At impending motion, mg sinα = μ_s mg cosα ⇒ tanα = μ_s."
+        ],
+        "hi": [
+          "फिसलन प्रारंभ होने की स्थिति में mg sinα = μ_s mg cosα ⇒ tanα = μ_s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 10) = 90 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(20 + 10) = 90 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 10) = 90 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(20 + 10) = 90 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 6) = 32 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(10 + 6) = 32 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 6) = 32 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(10 + 6) = 32 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 6) = 63 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(15 + 6) = 63 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 6) = 63 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(15 + 6) = 63 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q032": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 6) = 104 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(20 + 6) = 104 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 6) = 104 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(20 + 6) = 104 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 5 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 5 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 10) = 100 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(10 + 10) = 100 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 10) = 100 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(10 + 10) = 100 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 10) = 50 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(15 + 10) = 50 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 10) = 50 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(15 + 10) = 50 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 10) = 90 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(20 + 10) = 90 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 10) = 90 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(20 + 10) = 90 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 14) = 96 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(10 + 14) = 96 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 14) = 96 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(10 + 14) = 96 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 14) = 145 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(15 + 14) = 145 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 14) = 145 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(15 + 14) = 145 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−5)×10 / (5+8) = 30/13 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/13 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−5)×10 / (5+8) = 30/13 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/13 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×8×10 / (5+8) = 800/13 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 800/13 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×8×10 / (5+8) = 800/13 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 800/13 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 0 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 0 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 14) = 68 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(20 + 14) = 68 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 14) = 68 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(20 + 14) = 68 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−6)×10 / (6+9) = 2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−6)×10 / (6+9) = 2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×9×10 / (6+9) = 72 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 72 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×9×10 / (6+9) = 72 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 72 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μg = 5 m/s². Thus F_max = (m₁ + m₂)a_max = (2+4)×5 = 30 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μg = 5 m/s²। अतः F_max = (m₁+m₂)a_max = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Max friction f_max = μm₁g ⇒ a_max = μg = 5 m/s².",
+          "F_max = (2+4)a_max = 30 N."
+        ],
+        "hi": [
+          "अधिकतम त्वरण a_max = μg = 5 m/s²।",
+          "F_max = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In the wedge frame, pseudo-force balance along the incline requires ma cos 37° = mg sin 37° ⇒ a = g tan 37° = 15/2 m/s².",
+        "hi": "वेज के फ्रेम में छद्म बल संतुलन से a = g tan 37° = 15/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Balance pseudo-force ma cos θ against mg sin θ.",
+          "a = 10 × 3/4 = 15/2 m/s²."
+        ],
+        "hi": [
+          "छद्म बल ma cos θ को mg sin θ से संतुलित करें।",
+          "a = 15/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 0 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 0 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 14) = 96 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(10 + 14) = 96 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 14) = 96 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(10 + 14) = 96 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 6) = 48 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(10 + 6) = 48 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 6) = 48 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(10 + 6) = 48 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−2)×10 / (2+6) = 5 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−2)×10 / (2+6) = 5 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×6×10 / (2+6) = 30 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×6×10 / (2+6) = 30 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 14) = 145 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(15 + 14) = 145 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 14) = 145 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(15 + 14) = 145 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 6) = 84 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(15 + 6) = 84 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 6) = 84 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(15 + 6) = 84 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−3)×10 / (3+7) = 4 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−3)×10 / (3+7) = 4 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×7×10 / (3+7) = 42 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 42 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×7×10 / (3+7) = 42 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 42 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 6) = 130 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(20 + 6) = 130 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 6) = 130 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(20 + 6) = 130 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−4)×10 / (4+8) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−4)×10 / (4+8) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×8×10 / (4+8) = 160/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 160/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×8×10 / (4+8) = 160/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 160/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q109": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 10) = 40 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(10 + 10) = 40 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 10) = 40 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(10 + 10) = 40 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−5)×10 / (5+9) = 20/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 20/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−5)×10 / (5+9) = 20/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 20/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×9×10 / (5+9) = 450/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 450/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×9×10 / (5+9) = 450/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 450/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 10) = 75 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(15 + 10) = 75 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 10) = 75 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(15 + 10) = 75 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (10−6)×10 / (6+10) = 5/2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (10−6)×10 / (6+10) = 5/2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×10×10 / (6+10) = 75 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×10×10 / (6+10) = 75 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 10) = 120 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(20 + 10) = 120 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 10) = 120 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(20 + 10) = 120 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−2)×10 / (2+7) = 50/9 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/9 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−2)×10 / (2+7) = 50/9 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/9 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×7×10 / (2+7) = 280/9 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 280/9 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×7×10 / (2+7) = 280/9 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 280/9 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q128": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 5 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 5 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 14) = 120 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(10 + 14) = 120 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 14) = 120 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(10 + 14) = 120 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−3)×10 / (3+8) = 50/11 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/11 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−3)×10 / (3+8) = 50/11 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/11 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×8×10 / (3+8) = 480/11 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/11 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×8×10 / (3+8) = 480/11 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/11 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 14) = 58 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(15 + 14) = 58 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 14) = 58 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(15 + 14) = 58 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−4)×10 / (4+9) = 50/13 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/13 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−4)×10 / (4+9) = 50/13 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/13 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×9×10 / (4+9) = 720/13 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 720/13 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×9×10 / (4+9) = 720/13 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 720/13 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 14) = 102 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(20 + 14) = 102 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 14) = 102 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(20 + 14) = 102 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (10−5)×10 / (5+10) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (10−5)×10 / (5+10) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×10×10 / (5+10) = 200/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×10×10 / (5+10) = 200/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 6) = 64 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(10 + 6) = 64 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 6) = 64 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(10 + 6) = 64 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (11−6)×10 / (6+11) = 50/17 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (11−6)×10 / (6+11) = 50/17 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/17 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×11×10 / (6+11) = 1320/17 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 1320/17 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×11×10 / (6+11) = 1320/17 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 1320/17 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using constraint a_rel sin 45° and horizontal force N sin 45° = Ma_W, we get a_W = (mg sin 45° cos 45°)/(M + m sin²45°) = g/(2(1) + 1) = 10/3 m/s².",
+        "hi": "समीकरण N sin 45° = Ma_W और वेज के सापेक्ष गति से a_W = g/(2k + 1) = 10/3 m/s² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Write normal N = m(g cos 45° − a_W sin 45°).",
+          "Substitute into N sin 45° = 1m a_W ⇒ a_W = 10/3 m/s²."
+        ],
+        "hi": [
+          "N = m(g cos 45° − a_W sin 45°) लिखें।",
+          "N sin 45° = 1m a_W में रखकर a_W = 10/3 m/s² निकालें।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v_max = √[Rg(tan θ + μ)/(1 − μ tan θ)] = √[30×10×(1.0)/(0.75)] = 20 m/s.",
+        "hi": "v_max = √[Rg(tan θ + μ)/(1 − μ tan θ)] = 20 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Apply v_max² = Rg(tan θ + μ)/(1 − μ tan θ).",
+          "v_max = √(400) = 20 m/s."
+        ],
+        "hi": [
+          "v_max² = Rg(tan θ + μ)/(1 − μ tan θ) लागू करें।",
+          "v_max = 20 m/s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 14) = 68 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(20 + 14) = 68 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 14) = 68 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(20 + 14) = 68 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 6) = 105 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(15 + 6) = 105 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 6) = 105 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(15 + 6) = 105 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 0 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 0 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 6) = 52 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(20 + 6) = 52 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 6) = 52 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(20 + 6) = 52 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−3)×10 / (3+5) = 5/2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×5×10 / (3+5) = 75/2 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75/2 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 10) = 60 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(10 + 10) = 60 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 10) = 60 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(10 + 10) = 60 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−4)×10 / (4+6) = 2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×6×10 / (4+6) = 48 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 48 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 10) = 100 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(15 + 10) = 100 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 10) = 100 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(15 + 10) = 100 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−5)×10 / (5+7) = 5/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×7×10 / (5+7) = 175/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 175/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 10) = 150 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(20 + 10) = 150 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 10) = 150 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(20 + 10) = 150 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−6)×10 / (6+8) = 10/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×8×10 / (6+8) = 480/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 14) = 48 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(10 + 14) = 48 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 14) = 48 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(10 + 14) = 48 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (5−2)×10 / (2+5) = 30/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×5×10 / (2+5) = 200/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 14) = 87 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(15 + 14) = 87 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 14) = 87 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(15 + 14) = 87 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 15 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 15 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 14) = 136 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(20 + 14) = 136 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 14) = 136 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(20 + 14) = 136 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 5 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 6 N. Thus a = (F − f_k)/m = 5 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 6 N, अतः a = (F − f_k)/m = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 6) = 80 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(10 + 6) = 80 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 6) = 80 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(10 + 6) = 80 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−5)×10 / (5+8) = 30/13 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/13 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−5)×10 / (5+8) = 30/13 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/13 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×8×10 / (5+8) = 800/13 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 800/13 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×8×10 / (5+8) = 800/13 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 800/13 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 14 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 14 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 24 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 24 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 6) = 42 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(15 + 6) = 42 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(15 + 6) = 42 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(15 + 6) = 42 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−6)×10 / (6+9) = 2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−6)×10 / (6+9) = 2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×9×10 / (6+9) = 72 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 72 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×9×10 / (6+9) = 72 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 72 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 1 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 1 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 24 N. Thus a = (F − f_k)/m = 1 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 24 N, अतः a = (F − f_k)/m = 1 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 36 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 36 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 6) = 78 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(20 + 6) = 78 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(20 + 6) = 78 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(20 + 6) = 78 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−2)×10 / (2+6) = 5 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−2)×10 / (2+6) = 5 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×6×10 / (2+6) = 30 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×6×10 / (2+6) = 30 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let hanging fraction be f. Equilibrium requires f·Mg = μ(1 − f)Mg ⇒ f = μ/(1 + μ) = (1/3)/(1 + 1/3) = 1/4.",
+        "hi": "लटकने वाला भाग f मानें। संतुलन के लिए f·Mg = μ(1 − f)Mg ⇒ f = μ/(1 + μ) = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Equate hanging weight fMg to max friction μ(1−f)Mg.",
+          "Solve f = μ/(1+μ) = 1/4."
+        ],
+        "hi": [
+          "लटकते भार fMg को अधिकतम घर्षण μ(1−f)Mg के बराबर करें।",
+          "f = 1/4 हल करें।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Before cutting, spring tension T_s = m₂g. Immediately after cutting, T_s cannot change instantaneously, so net downward force on A is m₁g + T_s = (m₁ + m₂)g ⇒ a_A = (m₁+m₂)g/m₁ = 25 m/s².",
+        "hi": "डोरी कटने से ठीक पहले स्प्रिंग तनाव m₂g है जो तुरंत नहीं बदलता। अतः A पर कुल बल (m₁+m₂)g होने से a_A = 25 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Initial spring force = 3g.",
+          "After cut, a_A = (2+3)g/2 = 25 m/s²."
+        ],
+        "hi": [
+          "प्रारंभिक स्प्रिंग बल = 3g।",
+          "कटने के तुरंत बाद a_A = 25 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 4 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 4 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (6−3)×10 / (3+6) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×6×10 / (3+6) = 40 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 6) = 48 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(10 + 6) = 48 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 6) = 48 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(10 + 6) = 48 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 16 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 16 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 10) = 80 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(10 + 10) = 80 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(10 + 10) = 80 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(10 + 10) = 80 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−3)×10 / (3+7) = 4 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−3)×10 / (3+7) = 4 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 6) = 84 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(15 + 6) = 84 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 6) = 84 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(15 + 6) = 84 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×7×10 / (3+7) = 42 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 42 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×7×10 / (3+7) = 42 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 42 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−4)×10 / (4+7) = 30/11 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 30/11 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×7×10 / (4+7) = 560/11 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 560/11 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 4 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 4 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 10 N. Thus a = (F − f_k)/m = 4 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 10 N, अतः a = (F − f_k)/m = 4 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 27 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 27 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 10) = 125 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(15 + 10) = 125 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(15 + 10) = 125 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(15 + 10) = 125 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−4)×10 / (4+8) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−4)×10 / (4+8) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×8×10 / (4+8) = 160/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 160/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×8×10 / (4+8) = 160/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 160/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 0 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 0 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 18 N. Thus a = (F − f_k)/m = 0 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 18 N, अतः a = (F − f_k)/m = 0 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 40 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 40 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 10) = 60 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(20 + 10) = 60 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(20 + 10) = 60 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(20 + 10) = 60 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−5)×10 / (5+9) = 20/7 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 20/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−5)×10 / (5+9) = 20/7 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 20/7 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×9×10 / (5+9) = 450/7 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 450/7 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×9×10 / (5+9) = 450/7 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 450/7 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 7 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 7 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 18 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 18 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 14) = 72 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(10 + 14) = 72 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(10 + 14) = 72 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(10 + 14) = 72 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (10−6)×10 / (6+10) = 5/2 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (10−6)×10 / (6+10) = 5/2 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×10×10 / (6+10) = 75 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×10×10 / (6+10) = 75 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 75 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 16 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 16 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 30 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 30 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 14) = 116 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(15 + 14) = 116 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(15 + 14) = 116 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(15 + 14) = 116 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (7−2)×10 / (2+7) = 50/9 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/9 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (7−2)×10 / (2+7) = 50/9 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/9 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×7×10 / (2+7) = 280/9 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 280/9 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×7×10 / (2+7) = 280/9 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 280/9 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 75(10 + 4) = 1050 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 75(10 + 4) = 1050 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 3 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 3 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 44 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 44 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 14) = 170 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(20 + 14) = 170 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(20 + 14) = 170 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(20 + 14) = 170 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (8−3)×10 / (3+8) = 50/11 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/11 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (8−3)×10 / (3+8) = 50/11 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/11 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×8×10 / (3+8) = 480/11 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/11 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×3×8×10 / (3+8) = 480/11 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 480/11 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 50(10 + 2) = 600 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 50(10 + 2) = 600 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 5 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 5 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 12 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 12 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 6) = 32 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 2(10 + 6) = 32 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 2(10 + 6) = 32 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 2(10 + 6) = 32 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (9−4)×10 / (4+9) = 50/13 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/13 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (9−4)×10 / (4+9) = 50/13 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/13 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×9×10 / (4+9) = 720/13 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 720/13 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×4×9×10 / (4+9) = 720/13 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 720/13 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 55(10 + 3) = 715 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 55(10 + 3) = 715 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 12 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 12 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 3 m/s². Hence F_max = (m₁ + m₂)a_max = 21 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 21 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 6) = 63 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 3(15 + 6) = 63 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 3(15 + 6) = 63 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 3(15 + 6) = 63 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (10−5)×10 / (5+10) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (10−5)×10 / (5+10) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×10×10 / (5+10) = 200/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×5×10×10 / (5+10) = 200/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 200/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 60(10 + 4) = 840 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 60(10 + 4) = 840 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 2 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 21 N. Thus a = (F − f_k)/m = 2 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 21 N, अतः a = (F − f_k)/m = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 4 m/s². Hence F_max = (m₁ + m₂)a_max = 32 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 32 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 6) = 104 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 4(20 + 6) = 104 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 4(20 + 6) = 104 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 4(20 + 6) = 104 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (11−6)×10 / (6+11) = 50/17 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 50/17 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (11−6)×10 / (6+11) = 50/17 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 50/17 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×11×10 / (6+11) = 1320/17 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 1320/17 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×6×11×10 / (6+11) = 1320/17 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 1320/17 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 65(10 + 2) = 780 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 65(10 + 2) = 780 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 5 m/s².",
+        "hi": "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 5 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "f_k = μ_k m g = 8 N. Thus a = (F − f_k)/m = 5 m/s²."
+        ],
+        "hi": [
+          "गतिक घर्षण f_k = μ_k m g = 8 N, अतः a = (F − f_k)/m = 5 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N.",
+        "hi": "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+      },
+      "steps": {
+        "en": [
+          "Max acceleration of upper block is a_max = μ_s g = 2 m/s². Hence F_max = (m₁ + m₂)a_max = 14 N."
+        ],
+        "hi": [
+          "ऊपरी गुटके का अधिकतम त्वरण a_max = μ_s g। अतः F_max = (m₁ + m₂)a_max = 14 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 10) = 100 N·s.",
+        "hi": "आवेग J = m(v_in + v_out) = 5(10 + 10) = 100 N·s।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J = |Δp| = m(v_in + v_out) = 5(10 + 10) = 100 N·s."
+        ],
+        "hi": [
+          "आवेग J = m(v_in + v_out) = 5(10 + 10) = 100 N·s।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s².",
+        "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = (4−2)×10 / (2+4) = 10/3 m/s²."
+        ],
+        "hi": [
+          "a = (m₂ − m₁)g / (m₁ + m₂) = 10/3 m/s²।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N.",
+        "hi": "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+      },
+      "steps": {
+        "en": [
+          "T = 2 m₁ m₂ g / (m₁ + m₂) = 2×2×4×10 / (2+4) = 80/3 N."
+        ],
+        "hi": [
+          "डोरी में तनाव T = 2 m₁ m₂ g / (m₁ + m₂) = 80/3 N।"
+        ]
+      }
+    },
+    "physics-laws-of-motion_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N.",
+        "hi": "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+      },
+      "steps": {
+        "en": [
+          "Normal reaction N = m(g + a) = 70(10 + 3) = 910 N."
+        ],
+        "hi": [
+          "अभिलंब प्रतिक्रिया N = m(g + a) = 70(10 + 3) = 910 N।"
+        ]
+      }
+    }
+  }
+};
+})(window);

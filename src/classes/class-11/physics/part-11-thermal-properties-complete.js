@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys10_cond_i2d'] = window.VENU_I2D_SVG('thermal_cond_2d');
+  DG['phys10_cond_i2d'] = '<div class="i2d" data-i2d="thermal_cond_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -67,7 +67,7 @@
       trapHi: 'बिना उपलब्ध ऊष्मा जाँचे मान लेना कि पूरी बर्फ पिघल गई—यदि ऊष्मा कम है तो अंतिम ताप 0 °C होगा और कुछ बर्फ बची रहेगी!',
       qEn: '[JEE Adv] 10 g of steam at 100 °C is passed into a mixture of 100 g of water and 20 g of ice at 0 °C. Find the final temperature and composition of the mixture.',
       qHi: '[JEE Adv] 0 °C पर 100 g पानी व 20 g बर्फ के मिश्रण में 100 °C की 10 g भाप प्रवाहित की जाती है। अंतिम ताप व मिश्रण का संघटन ज्ञात करें।',
-      sEn: 'Heat needed to melt 20 g ice = 20 × 80 = 1600 cal. Steam condensing to 100 °C water releases 10 × 540 = 5400 cal (> 1600 cal, so all ice melts!). Now we have (100+20) = 120 g water at 0 °C and 10 g water at 100 °C with 5400 − 1600 = 3800 cal surplus! Wait: heat balance from 0 °C: 5400 + 10(100) − 1600 = (100 + 20 + 10)(1) T ⇒ 4800 = 130 T ⇒ T = 480/13 ≈ 36.9 °C.',
+      sEn: 'Heat needed to melt 20 g ice = 20 × 80 = 1600 cal. Steam condensing to 100 °C water releases 10 × 540 = 5400 cal (> 1600 cal, so all ice melts!). Now we have (100+20) = 120 g water at 0 °C and 10 g water at 100 °C with Heat balance from 0 °C: 5400 + 10(100) − 1600 = (100 + 20 + 10)(1) T ⇒ 4800 = 130 T ⇒ T = 480/13 ≈ 36.9 °C.',
       sHi: '20 g बर्फ पिघलाने हेतु ऊष्मा = 1600 cal। 10 g भाप संघनित होकर 0 °C तक आने में 10×(540+100) = 6400 cal देती है। शेष 4800 cal से 130 g पानी का ताप T = 4800/130 ≈ 36.9 °C होगा।'
     },
     {
@@ -122,20 +122,42 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly.', 'सीधे मुख्य सूत्र का उपयोग करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve a phase-change, thermal expansion, or series-slab problem on ' + tEn + '.', tHi + ' पर अवस्था परिवर्तन, ऊष्मीय प्रसार या श्रेणी पटल प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Solve the differential ice-growth / blackbody equilibrium problem in ' + tEn + '.', '[Olympiad] ' + tHi + ' में अवकल बर्फ-वृद्धि या कृष्णिका संतुलन समस्या हल करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State and derive the core law/formula of ' + tEn + '.', tHi + ' का मुख्य नियम व सूत्र व्युत्पत्ति सहित लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Convert 68 °F into Celsius and Kelvin.'; l1Hi = '68 °F को सेल्सियस व केल्विन में बदलें।'; l1sEn = 'C = (5/9)(68 − 32) = 20 °C = 293.15 K.'; l1sHi = 'C = (5/9)(68 − 32) = 20 °C = 293.15 K.';
+      l2En = 'Find the final temperature when 100 g water at 80 °C is mixed with 100 g water at 20 °C.'; l2Hi = '80 °C के 100 g पानी को 20 °C के 100 g पानी में मिलाने पर अंतिम ताप ज्ञात करें।'; l2sEn = 'T_mix = (80 + 20)/2 = 50 °C.'; l2sHi = 'T_mix = (80 + 20)/2 = 50 °C.';
+      l3En = '[JEE Main] Three identical rods of thermal conductivity k, 2k, and 3k are joined in a Y-junction. Free ends of k, 2k, 3k are kept at 100 °C, 50 °C, and 0 °C respectively. Find the steady-state junction temperature T_J.'; l3Hi = '[JEE Main] k, 2k व 3k चालकता की तीन समान छड़ें Y-संधि में जुड़ी हैं जिनके सिरे क्रमशः 100 °C, 50 °C व 0 °C पर हैं। संधि का ताप T_J ज्ञात करें।'; l3sEn = 'Σ(T_i − T_J)/R_i = 0 ⇒ 1(100 − T_J) + 2(50 − T_J) + 3(0 − T_J) = 0 ⇒ 200 − 6T_J = 0 ⇒ T_J = 100/3 ≈ 33.3 °C.'; l3sHi = 'Σ(T_i − T_J)/R_i = 0 ⇒ 1(100 − T_J) + 2(50 − T_J) + 3(0 − T_J) = 0 ⇒ 200 − 6T_J = 0 ⇒ T_J = 100/3 ≈ 33.3 °C.';
+      l5En = '[Olympiad / Irodov] A spherical blackbody of radius R, density ρ, and specific heat c cools in vacuum from T₁ to T₂ (surroundings at 0 K). Derive the exact time taken for this cooling.'; l5Hi = '[Olympiad / Irodov] R त्रिज्या, ρ घनत्व व c विशिष्ट ऊष्मा की गोलाकार कृष्णिका निर्वात (0 K परिवेश) में T₁ से T₂ तक ठंडी होती है। इसमें लगा सटीक समय ज्ञात करें।'; l5sEn = '−mc dT/dt = σ (4πR²) T⁴ ⇒ dt = −[ρ R c / (3σ)] T⁻⁴ dT ⇒ t = [ρ R c / (9σ)] (1/T₂³ − 1/T₁³)!'; l5sHi = '−mc dT/dt = σ (4πR²) T⁴ ⇒ dt = −[ρ R c / (3σ)] T⁻⁴ dT ⇒ t = [ρ R c / (9σ)] (1/T₂³ − 1/T₁³)!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch10 = CH.filter(function (c) { return c.id === 'physics-thermal-properties'; })[0];

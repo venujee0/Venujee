@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-limits-derivatives"]={"questions": [{"id": "maths-limits-derivatives_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (10 + -3i)| ≤ 1, maximum value of |z − (1 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -3i)| ≤ 1 हो, तो |z − (1 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "15.4", "hi": "15.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "12.4", "hi": "12.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-limits-derivatives_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^251 is divided by prime 7:", "hi": "[ओलंपियाड] 3^251 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "62.5", "hi": "62.5"}, {"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}, {"en": "125", "hi": "125"}]}, {"id": "maths-limits-derivatives_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "26, (104, 0)", "hi": "26, (104, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "52, (26, 0)", "hi": "52, (26, 0)"}]}, {"id": "maths-limits-derivatives_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "95040", "hi": "95040"}, {"en": "792", "hi": "792"}, {"en": "804", "hi": "804"}, {"en": "787", "hi": "787"}]}, {"id": "maths-limits-derivatives_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -8i)| ≤ 3, maximum value of |z − (1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -8i)| ≤ 3 हो, तो |z − (1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-limits-derivatives_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^43 is divided by prime 7:", "hi": "[ओलंपियाड] 3^43 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "216", "hi": "216"}, {"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}]}, {"id": "maths-limits-derivatives_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}]}, {"id": "maths-limits-derivatives_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "21", "hi": "21"}, {"en": "30", "hi": "30"}]}, {"id": "maths-limits-derivatives_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-7 + 4i)| ≤ 6, maximum value of |z − (5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 4i)| ≤ 6 हो, तो |z − (5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "22.0", "hi": "22.0"}]}, {"id": "maths-limits-derivatives_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^217 is divided by prime 5:", "hi": "[ओलंपियाड] 2^217 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "9.5", "hi": "9.5"}, {"en": "6859", "hi": "6859"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-limits-derivatives_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}]}, {"id": "maths-limits-derivatives_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "220", "hi": "220"}, {"en": "217", "hi": "217"}, {"en": "1320", "hi": "1320"}, {"en": "232", "hi": "232"}]}, {"id": "maths-limits-derivatives_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + 0i)| ≤ 4, maximum value of |z − (-1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 0i)| ≤ 4 हो, तो |z − (-1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "16.4", "hi": "16.4"}, {"en": "23.4", "hi": "23.4"}, {"en": "20.4", "hi": "20.4"}]}, {"id": "maths-limits-derivatives_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^882 is divided by prime 17:", "hi": "[ओलंपियाड] 16^882 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}, {"en": "6.5", "hi": "6.5"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-limits-derivatives_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-limits-derivatives_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "470", "hi": "470"}, {"en": "452", "hi": "452"}, {"en": "2730", "hi": "2730"}, {"en": "455", "hi": "455"}]}, {"id": "maths-limits-derivatives_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (8 + -12i)| ≤ 4, maximum value of |z − (10 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -12i)| ≤ 4 हो, तो |z − (10 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "9.83", "hi": "9.83"}, {"en": "6.83", "hi": "6.83"}, {"en": "2.83", "hi": "2.83"}]}, {"id": "maths-limits-derivatives_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^107 is divided by prime 5:", "hi": "[ओलंपियाड] 4^107 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "3.5", "hi": "3.5"}, {"en": "57.17", "hi": "57.17"}, {"en": "343", "hi": "343"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-limits-derivatives_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}]}, {"id": "maths-limits-derivatives_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}, {"en": "122", "hi": "122"}, {"en": "3024", "hi": "3024"}]}, {"id": "maths-limits-derivatives_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 5i)| ≤ 1, maximum value of |z − (-2 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 5i)| ≤ 1 हो, तो |z − (-2 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "16.26", "hi": "16.26"}, {"en": "19.26", "hi": "19.26"}, {"en": "15.26", "hi": "15.26"}, {"en": "14.26", "hi": "14.26"}]}, {"id": "maths-limits-derivatives_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^1225 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1225 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-limits-derivatives_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "720", "hi": "720"}]}, {"id": "maths-limits-derivatives_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + 7i)| ≤ 3, maximum value of |z − (3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 7i)| ≤ 3 हो, तो |z − (3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "19.28", "hi": "19.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "13.28", "hi": "13.28"}, {"en": "22.28", "hi": "22.28"}]}, {"id": "maths-limits-derivatives_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^211 is divided by prime 13:", "hi": "[ओलंपियाड] 6^211 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-limits-derivatives_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-limits-derivatives_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}]}, {"id": "maths-limits-derivatives_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1282", "hi": "1282"}, {"en": "1287", "hi": "1287"}, {"en": "154440", "hi": "154440"}, {"en": "1300", "hi": "1300"}]}, {"id": "maths-limits-derivatives_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + 8i)| ≤ 6, maximum value of |z − (-4 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 8i)| ≤ 6 हो, तो |z − (-4 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "10.41", "hi": "10.41"}, {"en": "4.59", "hi": "4.59"}, {"en": "7.41", "hi": "7.41"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "maths-limits-derivatives_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 18^281 is divided by prime 19:", "hi": "[ओलंपियाड] 18^281 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}]}, {"id": "maths-limits-derivatives_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "2744", "hi": "2744"}, {"en": "457.33", "hi": "457.33"}]}, {"id": "maths-limits-derivatives_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}]}, {"id": "maths-limits-derivatives_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "134", "hi": "134"}, {"en": "136", "hi": "136"}, {"en": "153", "hi": "153"}, {"en": "272", "hi": "272"}]}, {"id": "maths-limits-derivatives_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -3i)| ≤ 6, maximum value of |z − (11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -3i)| ≤ 6 हो, तो |z − (11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-limits-derivatives_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^578 is divided by prime 17:", "hi": "[ओलंपियाड] 9^578 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}]}, {"id": "maths-limits-derivatives_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}]}, {"id": "maths-limits-derivatives_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4368", "hi": "4368"}, {"en": "4384", "hi": "4384"}, {"en": "524160", "hi": "524160"}, {"en": "4363", "hi": "4363"}]}, {"id": "maths-limits-derivatives_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + 4i)| ≤ 4, maximum value of |z − (4 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 4i)| ≤ 4 हो, तो |z − (4 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "7.62", "hi": "7.62"}, {"en": "3.62", "hi": "3.62"}, {"en": "14.62", "hi": "14.62"}, {"en": "11.62", "hi": "11.62"}]}, {"id": "maths-limits-derivatives_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^194 is divided by prime 5:", "hi": "[ओलंपियाड] 3^194 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "1728", "hi": "1728"}]}, {"id": "maths-limits-derivatives_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "93", "hi": "93"}, {"en": "60480", "hi": "60480"}, {"en": "84", "hi": "84"}]}, {"id": "maths-limits-derivatives_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + 7i)| ≤ 1, maximum value of |z − (9 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 7i)| ≤ 1 हो, तो |z − (9 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "21.95", "hi": "21.95"}, {"en": "20.95", "hi": "20.95"}, {"en": "25.95", "hi": "25.95"}, {"en": "22.95", "hi": "22.95"}]}, {"id": "maths-limits-derivatives_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^874 is divided by prime 13:", "hi": "[ओलंपियाड] 2^874 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}]}, {"id": "maths-limits-derivatives_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "1774.67", "hi": "1774.67"}, {"en": "11.0", "hi": "11.0"}, {"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}]}, {"id": "maths-limits-derivatives_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}]}, {"id": "maths-limits-derivatives_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}, {"en": "840", "hi": "840"}, {"en": "31", "hi": "31"}]}, {"id": "maths-limits-derivatives_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 7i)| ≤ 2, maximum value of |z − (-8 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 7i)| ≤ 2 हो, तो |z − (-8 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "28.6", "hi": "28.6"}, {"en": "25.6", "hi": "25.6"}, {"en": "23.6", "hi": "23.6"}, {"en": "21.6", "hi": "21.6"}]}, {"id": "maths-limits-derivatives_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^278 is divided by prime 5:", "hi": "[ओलंपियाड] 2^278 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}]}, {"id": "maths-limits-derivatives_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8586", "hi": "8586"}, {"en": "8568", "hi": "8568"}, {"en": "1028160", "hi": "1028160"}, {"en": "8563", "hi": "8563"}]}, {"id": "maths-limits-derivatives_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 9i)| ≤ 1, maximum value of |z − (-9 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 9i)| ≤ 1 हो, तो |z − (-9 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "15.32", "hi": "15.32"}, {"en": "18.32", "hi": "18.32"}, {"en": "14.32", "hi": "14.32"}, {"en": "13.32", "hi": "13.32"}]}, {"id": "maths-limits-derivatives_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^161 is divided by prime 5:", "hi": "[ओलंपियाड] 2^161 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q071", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}]}, {"id": "maths-limits-derivatives_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "40320", "hi": "40320"}, {"en": "1", "hi": "1"}, {"en": "8", "hi": "8"}, {"en": "16", "hi": "16"}]}, {"id": "maths-limits-derivatives_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 1i)| ≤ 1, maximum value of |z − (8 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 1i)| ≤ 1 हो, तो |z − (8 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "4.24", "hi": "4.24"}, {"en": "3.24", "hi": "3.24"}, {"en": "5.24", "hi": "5.24"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "maths-limits-derivatives_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^435 is divided by prime 7:", "hi": "[ओलंपियाड] 6^435 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-limits-derivatives_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "323", "hi": "323"}, {"en": "330", "hi": "330"}, {"en": "1663200", "hi": "1663200"}]}, {"id": "maths-limits-derivatives_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -10i)| ≤ 5, maximum value of |z − (-1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -10i)| ≤ 5 हो, तो |z − (-1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "11.61", "hi": "11.61"}, {"en": "1.39", "hi": "1.39"}, {"en": "8.61", "hi": "8.61"}]}, {"id": "maths-limits-derivatives_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^286 is divided by prime 7:", "hi": "[ओलंपियाड] 4^286 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}]}, {"id": "maths-limits-derivatives_Q082", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18582", "hi": "18582"}, {"en": "13366080", "hi": "13366080"}, {"en": "18558", "hi": "18558"}, {"en": "18564", "hi": "18564"}]}, {"id": "maths-limits-derivatives_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 11i)| ≤ 2, maximum value of |z − (-9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 11i)| ≤ 2 हो, तो |z − (-9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "3.16", "hi": "3.16"}, {"en": "5.16", "hi": "5.16"}, {"en": "8.16", "hi": "8.16"}, {"en": "1.16", "hi": "1.16"}]}, {"id": "maths-limits-derivatives_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^186 is divided by prime 13:", "hi": "[ओलंपियाड] 12^186 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}]}, {"id": "maths-limits-derivatives_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 7i)| ≤ 2, maximum value of |z − (-7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 7i)| ≤ 2 हो, तो |z − (-7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "21.42", "hi": "21.42"}, {"en": "24.42", "hi": "24.42"}, {"en": "17.42", "hi": "17.42"}, {"en": "19.42", "hi": "19.42"}]}, {"id": "maths-limits-derivatives_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^941 is divided by prime 13:", "hi": "[ओलंपियाड] 6^941 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}]}, {"id": "maths-limits-derivatives_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}, {"en": "42", "hi": "42"}, {"en": "19", "hi": "19"}]}, {"id": "maths-limits-derivatives_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -9i)| ≤ 5, maximum value of |z − (-1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -9i)| ≤ 5 हो, तो |z − (-1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "15.44", "hi": "15.44"}, {"en": "18.44", "hi": "18.44"}, {"en": "5.44", "hi": "5.44"}, {"en": "10.44", "hi": "10.44"}]}, {"id": "maths-limits-derivatives_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^225 is divided by prime 13:", "hi": "[ओलंपियाड] 10^225 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "3375", "hi": "3375"}, {"en": "562.5", "hi": "562.5"}, {"en": "1687.5", "hi": "1687.5"}]}, {"id": "maths-limits-derivatives_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}]}, {"id": "maths-limits-derivatives_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "118", "hi": "118"}, {"en": "240", "hi": "240"}, {"en": "136", "hi": "136"}, {"en": "120", "hi": "120"}]}, {"id": "maths-limits-derivatives_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -1i)| ≤ 1, maximum value of |z − (11 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -1i)| ≤ 1 हो, तो |z − (11 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "19.1", "hi": "19.1"}, {"en": "20.1", "hi": "20.1"}, {"en": "18.1", "hi": "18.1"}, {"en": "23.1", "hi": "23.1"}]}, {"id": "maths-limits-derivatives_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^945 is divided by prime 19:", "hi": "[ओलंपियाड] 3^945 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "283", "hi": "283"}, {"en": "286", "hi": "286"}, {"en": "299", "hi": "299"}]}, {"id": "maths-limits-derivatives_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 10i)| ≤ 5, maximum value of |z − (7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 10i)| ≤ 5 हो, तो |z − (7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-limits-derivatives_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^509 is divided by prime 13:", "hi": "[ओलंपियाड] 10^509 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}]}, {"id": "maths-limits-derivatives_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "360", "hi": "360"}, {"en": "11", "hi": "11"}, {"en": "15", "hi": "15"}, {"en": "21", "hi": "21"}]}, {"id": "maths-limits-derivatives_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 0i)| ≤ 5, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 0i)| ≤ 5 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "1.71", "hi": "1.71"}, {"en": "14.71", "hi": "14.71"}, {"en": "11.71", "hi": "11.71"}]}, {"id": "maths-limits-derivatives_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^194 is divided by prime 17:", "hi": "[ओलंपियाड] 5^194 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-limits-derivatives_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-limits-derivatives_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}]}, {"id": "maths-limits-derivatives_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1836", "hi": "1836"}, {"en": "43680", "hi": "43680"}, {"en": "1816", "hi": "1816"}, {"en": "1820", "hi": "1820"}]}, {"id": "maths-limits-derivatives_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 7i)| ≤ 2, maximum value of |z − (-7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 7i)| ≤ 2 हो, तो |z − (-7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "13.94", "hi": "13.94"}, {"en": "8.94", "hi": "8.94"}, {"en": "6.94", "hi": "6.94"}, {"en": "10.94", "hi": "10.94"}]}, {"id": "maths-limits-derivatives_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^899 is divided by prime 17:", "hi": "[ओलंपियाड] 3^899 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-limits-derivatives_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "26", "hi": "26"}]}, {"id": "maths-limits-derivatives_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 11i)| ≤ 2, maximum value of |z − (4 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 11i)| ≤ 2 हो, तो |z − (4 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "16.7", "hi": "16.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "9.7", "hi": "9.7"}, {"en": "13.7", "hi": "13.7"}]}, {"id": "maths-limits-derivatives_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^592 is divided by prime 19:", "hi": "[ओलंपियाड] 4^592 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "27", "hi": "27"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-limits-derivatives_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}]}, {"id": "maths-limits-derivatives_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "56", "hi": "56"}, {"en": "336", "hi": "336"}, {"en": "64", "hi": "64"}, {"en": "53", "hi": "53"}]}, {"id": "maths-limits-derivatives_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -6i)| ≤ 6, maximum value of |z − (5 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -6i)| ≤ 6 हो, तो |z − (5 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "22.28", "hi": "22.28"}, {"en": "10.28", "hi": "10.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "25.28", "hi": "25.28"}]}, {"id": "maths-limits-derivatives_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^1219 is divided by prime 17:", "hi": "[ओलंपियाड] 10^1219 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -3i)| ≤ 5, maximum value of |z − (-8 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -3i)| ≤ 5 हो, तो |z − (-8 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "8.34", "hi": "8.34"}, {"en": "18.34", "hi": "18.34"}, {"en": "13.34", "hi": "13.34"}, {"en": "21.34", "hi": "21.34"}]}, {"id": "maths-limits-derivatives_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^295 is divided by prime 5:", "hi": "[ओलंपियाड] 2^295 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-limits-derivatives_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -3i)| ≤ 5, maximum value of |z − (9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -3i)| ≤ 5 हो, तो |z − (9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "21.04", "hi": "21.04"}, {"en": "18.04", "hi": "18.04"}, {"en": "8.04", "hi": "8.04"}, {"en": "13.04", "hi": "13.04"}]}, {"id": "maths-limits-derivatives_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^557 is divided by prime 11:", "hi": "[ओलंपियाड] 8^557 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-limits-derivatives_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3991680", "hi": "3991680"}, {"en": "785", "hi": "785"}, {"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}]}, {"id": "maths-limits-derivatives_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 12i)| ≤ 2, maximum value of |z − (-8 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 12i)| ≤ 2 हो, तो |z − (-8 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "17.89", "hi": "17.89"}, {"en": "15.89", "hi": "15.89"}, {"en": "19.89", "hi": "19.89"}, {"en": "22.89", "hi": "22.89"}]}, {"id": "maths-limits-derivatives_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^421 is divided by prime 11:", "hi": "[ओलंपियाड] 10^421 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}]}, {"id": "maths-limits-derivatives_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}, {"en": "2380", "hi": "2380"}, {"en": "57120", "hi": "57120"}]}, {"id": "maths-limits-derivatives_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 12i)| ≤ 4, maximum value of |z − (-12 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 12i)| ≤ 4 हो, तो |z − (-12 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "4.12", "hi": "4.12"}, {"en": "11.12", "hi": "11.12"}, {"en": "8.12", "hi": "8.12"}, {"en": "0.12", "hi": "0.12"}]}, {"id": "maths-limits-derivatives_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^512 is divided by prime 13:", "hi": "[ओलंपियाड] 9^512 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}]}, {"id": "maths-limits-derivatives_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "462", "hi": "462"}, {"en": "473", "hi": "473"}, {"en": "332640", "hi": "332640"}, {"en": "456", "hi": "456"}]}, {"id": "maths-limits-derivatives_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -12i)| ≤ 3, maximum value of |z − (2 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -12i)| ≤ 3 हो, तो |z − (2 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "15.11", "hi": "15.11"}, {"en": "24.11", "hi": "24.11"}, {"en": "18.11", "hi": "18.11"}, {"en": "21.11", "hi": "21.11"}]}, {"id": "maths-limits-derivatives_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^631 is divided by prime 17:", "hi": "[ओलंपियाड] 3^631 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-limits-derivatives_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "2304.0", "hi": "2304.0"}]}, {"id": "maths-limits-derivatives_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-limits-derivatives_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "252", "hi": "252"}, {"en": "262", "hi": "262"}, {"en": "247", "hi": "247"}, {"en": "30240", "hi": "30240"}]}, {"id": "maths-limits-derivatives_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -7i)| ≤ 4, maximum value of |z − (-2 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -7i)| ≤ 4 हो, तो |z − (-2 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-limits-derivatives_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^214 is divided by prime 7:", "hi": "[ओलंपियाड] 3^214 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6183", "hi": "6183"}, {"en": "6205", "hi": "6205"}, {"en": "742560", "hi": "742560"}, {"en": "6188", "hi": "6188"}]}, {"id": "maths-limits-derivatives_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 8i)| ≤ 2, maximum value of |z − (-12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 8i)| ≤ 2 हो, तो |z − (-12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "29.74", "hi": "29.74"}, {"en": "24.74", "hi": "24.74"}, {"en": "22.74", "hi": "22.74"}, {"en": "26.74", "hi": "26.74"}]}, {"id": "maths-limits-derivatives_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^309 is divided by prime 5:", "hi": "[ओलंपियाड] 3^309 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "364.5", "hi": "364.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "121.5", "hi": "121.5"}, {"en": "729", "hi": "729"}]}, {"id": "maths-limits-derivatives_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 12i)| ≤ 4, maximum value of |z − (2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 12i)| ≤ 4 हो, तो |z − (2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "13.12", "hi": "13.12"}, {"en": "21.12", "hi": "21.12"}, {"en": "17.12", "hi": "17.12"}, {"en": "24.12", "hi": "24.12"}]}, {"id": "maths-limits-derivatives_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^94 is divided by prime 7:", "hi": "[ओलंपियाड] 3^94 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 7i)| ≤ 6, maximum value of |z − (4 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 7i)| ≤ 6 हो, तो |z − (4 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "26.72", "hi": "26.72"}, {"en": "23.72", "hi": "23.72"}, {"en": "11.72", "hi": "11.72"}, {"en": "17.72", "hi": "17.72"}]}, {"id": "maths-limits-derivatives_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^253 is divided by prime 17:", "hi": "[ओलंपियाड] 3^253 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}]}, {"id": "maths-limits-derivatives_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "85.33", "hi": "85.33"}, {"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}, {"en": "256.0", "hi": "256.0"}]}, {"id": "maths-limits-derivatives_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 0i)| ≤ 4, maximum value of |z − (6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 0i)| ≤ 4 हो, तो |z − (6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "6.3", "hi": "6.3"}, {"en": "10.3", "hi": "10.3"}, {"en": "17.3", "hi": "17.3"}, {"en": "14.3", "hi": "14.3"}]}, {"id": "maths-limits-derivatives_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^632 is divided by prime 17:", "hi": "[ओलंपियाड] 4^632 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}]}, {"id": "maths-limits-derivatives_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 0i)| ≤ 6, maximum value of |z − (-7 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 0i)| ≤ 6 हो, तो |z − (-7 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "12.71", "hi": "12.71"}, {"en": "15.71", "hi": "15.71"}, {"en": "6.71", "hi": "6.71"}, {"en": "0.71", "hi": "0.71"}]}, {"id": "maths-limits-derivatives_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^311 is divided by prime 5:", "hi": "[ओलंपियाड] 2^311 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3360", "hi": "3360"}, {"en": "560", "hi": "560"}, {"en": "576", "hi": "576"}, {"en": "557", "hi": "557"}]}, {"id": "maths-limits-derivatives_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 4i)| ≤ 3, maximum value of |z − (-10 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 4i)| ≤ 3 हो, तो |z − (-10 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "5.83", "hi": "5.83"}, {"en": "2.83", "hi": "2.83"}, {"en": "8.83", "hi": "8.83"}, {"en": "11.83", "hi": "11.83"}]}, {"id": "maths-limits-derivatives_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^157 is divided by prime 13:", "hi": "[ओलंपियाड] 3^157 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-limits-derivatives_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12370", "hi": "12370"}, {"en": "8910720", "hi": "8910720"}, {"en": "12393", "hi": "12393"}, {"en": "12376", "hi": "12376"}]}, {"id": "maths-limits-derivatives_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -12i)| ≤ 2, maximum value of |z − (-8 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -12i)| ≤ 2 हो, तो |z − (-8 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "15.45", "hi": "15.45"}, {"en": "13.45", "hi": "13.45"}, {"en": "11.45", "hi": "11.45"}, {"en": "18.45", "hi": "18.45"}]}, {"id": "maths-limits-derivatives_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^664 is divided by prime 13:", "hi": "[ओलंपियाड] 5^664 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "89", "hi": "89"}, {"en": "91", "hi": "91"}, {"en": "182", "hi": "182"}, {"en": "105", "hi": "105"}]}, {"id": "maths-limits-derivatives_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -8i)| ≤ 3, maximum value of |z − (12 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -8i)| ≤ 3 हो, तो |z − (12 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "27.41", "hi": "27.41"}, {"en": "21.41", "hi": "21.41"}, {"en": "30.41", "hi": "30.41"}, {"en": "24.41", "hi": "24.41"}]}, {"id": "maths-limits-derivatives_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^294 is divided by prime 11:", "hi": "[ओलंपियाड] 3^294 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-limits-derivatives_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}, {"en": "8002", "hi": "8002"}, {"en": "8024", "hi": "8024"}]}, {"id": "maths-limits-derivatives_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -11i)| ≤ 3, maximum value of |z − (11 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -11i)| ≤ 3 हो, तो |z − (11 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "9.37", "hi": "9.37"}, {"en": "18.37", "hi": "18.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "15.37", "hi": "15.37"}]}, {"id": "maths-limits-derivatives_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^798 is divided by prime 13:", "hi": "[ओलंपियाड] 4^798 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -12i)| ≤ 2, maximum value of |z − (-4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -12i)| ≤ 2 हो, तो |z − (-4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "27.2", "hi": "27.2"}, {"en": "22.2", "hi": "22.2"}, {"en": "20.2", "hi": "20.2"}, {"en": "24.2", "hi": "24.2"}]}, {"id": "maths-limits-derivatives_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^714 is divided by prime 17:", "hi": "[ओलंपियाड] 6^714 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}]}, {"id": "maths-limits-derivatives_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 7i)| ≤ 2, maximum value of |z − (1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 7i)| ≤ 2 हो, तो |z − (1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "12.21", "hi": "12.21"}, {"en": "10.21", "hi": "10.21"}, {"en": "14.21", "hi": "14.21"}, {"en": "17.21", "hi": "17.21"}]}, {"id": "maths-limits-derivatives_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^645 is divided by prime 13:", "hi": "[ओलंपियाड] 4^645 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 8i)| ≤ 3, maximum value of |z − (4 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 8i)| ≤ 3 हो, तो |z − (4 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-limits-derivatives_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^834 is divided by prime 13:", "hi": "[ओलंपियाड] 2^834 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}]}, {"id": "maths-limits-derivatives_Q192", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "715", "hi": "715"}, {"en": "728", "hi": "728"}, {"en": "17160", "hi": "17160"}, {"en": "711", "hi": "711"}]}, {"id": "maths-limits-derivatives_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 5i)| ≤ 1, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 5i)| ≤ 1 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "15.4", "hi": "15.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-limits-derivatives_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^270 is divided by prime 5:", "hi": "[ओलंपियाड] 2^270 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}]}, {"id": "maths-limits-derivatives_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + -9i)| ≤ 1, maximum value of |z − (-1 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -9i)| ≤ 1 हो, तो |z − (-1 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "14.6", "hi": "14.6"}, {"en": "12.6", "hi": "12.6"}, {"en": "17.6", "hi": "17.6"}]}, {"id": "maths-limits-derivatives_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^581 is divided by prime 19:", "hi": "[ओलंपियाड] 11^581 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}]}, {"id": "maths-limits-derivatives_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}]}, {"id": "maths-limits-derivatives_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -9i)| ≤ 5, maximum value of |z − (8 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -9i)| ≤ 5 हो, तो |z − (8 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-limits-derivatives_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^704 is divided by prime 13:", "hi": "[ओलंपियाड] 2^704 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-limits-derivatives_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}, {"en": "6083.5", "hi": "6083.5"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-limits-derivatives_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "306", "hi": "306"}, {"en": "171", "hi": "171"}, {"en": "151", "hi": "151"}, {"en": "153", "hi": "153"}]}, {"id": "maths-limits-derivatives_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 6i)| ≤ 6, maximum value of |z − (-12 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 6i)| ≤ 6 हो, तो |z − (-12 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "28.2", "hi": "28.2"}, {"en": "31.2", "hi": "31.2"}, {"en": "22.2", "hi": "22.2"}, {"en": "16.2", "hi": "16.2"}]}, {"id": "maths-limits-derivatives_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^859 is divided by prime 17:", "hi": "[ओलंपियाड] 11^859 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "15", "hi": "15"}]}, {"id": "maths-limits-derivatives_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}]}, {"id": "maths-limits-derivatives_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31842", "hi": "31842"}, {"en": "160392960", "hi": "160392960"}, {"en": "31824", "hi": "31824"}, {"en": "31817", "hi": "31817"}]}, {"id": "maths-limits-derivatives_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -9i)| ≤ 3, maximum value of |z − (-10 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -9i)| ≤ 3 हो, तो |z − (-10 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "21.6", "hi": "21.6"}, {"en": "24.6", "hi": "24.6"}, {"en": "18.6", "hi": "18.6"}, {"en": "15.6", "hi": "15.6"}]}, {"id": "maths-limits-derivatives_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^283 is divided by prime 11:", "hi": "[ओलंपियाड] 3^283 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-limits-derivatives_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -1i)| ≤ 6, maximum value of |z − (2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -1i)| ≤ 6 हो, तो |z − (2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "2.39", "hi": "2.39"}, {"en": "9.61", "hi": "9.61"}, {"en": "12.61", "hi": "12.61"}]}, {"id": "maths-limits-derivatives_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^524 is divided by prime 11:", "hi": "[ओलंपियाड] 5^524 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 7i)| ≤ 2, maximum value of |z − (11 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 7i)| ≤ 2 हो, तो |z − (11 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "20.81", "hi": "20.81"}, {"en": "15.81", "hi": "15.81"}, {"en": "13.81", "hi": "13.81"}, {"en": "17.81", "hi": "17.81"}]}, {"id": "maths-limits-derivatives_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^44 is divided by prime 7:", "hi": "[ओलंपियाड] 6^44 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-limits-derivatives_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "665280", "hi": "665280"}, {"en": "924", "hi": "924"}, {"en": "918", "hi": "918"}, {"en": "936", "hi": "936"}]}, {"id": "maths-limits-derivatives_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -2i)| ≤ 3, maximum value of |z − (8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -2i)| ≤ 3 हो, तो |z − (8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "16.6", "hi": "16.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "10.6", "hi": "10.6"}, {"en": "19.6", "hi": "19.6"}]}, {"id": "maths-limits-derivatives_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^1262 is divided by prime 19:", "hi": "[ओलंपियाड] 7^1262 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}]}, {"id": "maths-limits-derivatives_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -3i)| ≤ 6, maximum value of |z − (-11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -3i)| ≤ 6 हो, तो |z − (-11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "27.19", "hi": "27.19"}, {"en": "30.19", "hi": "30.19"}, {"en": "15.19", "hi": "15.19"}, {"en": "21.19", "hi": "21.19"}]}, {"id": "maths-limits-derivatives_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^139 is divided by prime 11:", "hi": "[ओलंपियाड] 3^139 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-limits-derivatives_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}]}, {"id": "maths-limits-derivatives_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 9i)| ≤ 6, maximum value of |z − (9 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 9i)| ≤ 6 हो, तो |z − (9 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "5.05", "hi": "5.05"}, {"en": "20.05", "hi": "20.05"}, {"en": "11.05", "hi": "11.05"}, {"en": "17.05", "hi": "17.05"}]}, {"id": "maths-limits-derivatives_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^652 is divided by prime 11:", "hi": "[ओलंपियाड] 7^652 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "360360", "hi": "360360"}, {"en": "3003", "hi": "3003"}, {"en": "3018", "hi": "3018"}, {"en": "2998", "hi": "2998"}]}, {"id": "maths-limits-derivatives_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 0i)| ≤ 1, maximum value of |z − (10 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 0i)| ≤ 1 हो, तो |z − (10 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "14.87", "hi": "14.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "13.87", "hi": "13.87"}, {"en": "15.87", "hi": "15.87"}]}, {"id": "maths-limits-derivatives_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^621 is divided by prime 17:", "hi": "[ओलंपियाड] 3^621 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}]}, {"id": "maths-limits-derivatives_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -5i)| ≤ 6, maximum value of |z − (-1 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -5i)| ≤ 6 हो, तो |z − (-1 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "2.06", "hi": "2.06"}]}, {"id": "maths-limits-derivatives_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^845 is divided by prime 17:", "hi": "[ओलंपियाड] 9^845 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-limits-derivatives_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "16", "hi": "16"}, {"en": "21", "hi": "21"}, {"en": "28", "hi": "28"}, {"en": "2520", "hi": "2520"}]}, {"id": "maths-limits-derivatives_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -7i)| ≤ 6, maximum value of |z − (-6 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -7i)| ≤ 6 हो, तो |z − (-6 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "16.3", "hi": "16.3"}, {"en": "4.3", "hi": "4.3"}, {"en": "10.3", "hi": "10.3"}, {"en": "19.3", "hi": "19.3"}]}, {"id": "maths-limits-derivatives_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^395 is divided by prime 7:", "hi": "[ओलंपियाड] 4^395 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "4000.0", "hi": "4000.0"}, {"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-limits-derivatives_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 11i)| ≤ 6, maximum value of |z − (-2 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 11i)| ≤ 6 हो, तो |z − (-2 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "10.3", "hi": "10.3"}, {"en": "16.3", "hi": "16.3"}, {"en": "4.3", "hi": "4.3"}, {"en": "19.3", "hi": "19.3"}]}, {"id": "maths-limits-derivatives_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^1214 is divided by prime 17:", "hi": "[ओलंपियाड] 12^1214 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}]}, {"id": "maths-limits-derivatives_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}]}, {"id": "maths-limits-derivatives_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -7i)| ≤ 3, maximum value of |z − (11 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -7i)| ≤ 3 हो, तो |z − (11 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "13.62", "hi": "13.62"}, {"en": "7.62", "hi": "7.62"}, {"en": "10.62", "hi": "10.62"}, {"en": "4.62", "hi": "4.62"}]}, {"id": "maths-limits-derivatives_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^115 is divided by prime 7:", "hi": "[ओलंपियाड] 5^115 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}]}, {"id": "maths-limits-derivatives_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5040", "hi": "5040"}, {"en": "14", "hi": "14"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -8i)| ≤ 6, maximum value of |z − (1 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -8i)| ≤ 6 हो, तो |z − (1 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "7.34", "hi": "7.34"}, {"en": "22.34", "hi": "22.34"}, {"en": "19.34", "hi": "19.34"}, {"en": "13.34", "hi": "13.34"}]}, {"id": "maths-limits-derivatives_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^87 is divided by prime 5:", "hi": "[ओलंपियाड] 3^87 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}]}, {"id": "maths-limits-derivatives_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -2i)| ≤ 6, maximum value of |z − (-4 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -2i)| ≤ 6 हो, तो |z − (-4 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "1.07", "hi": "1.07"}, {"en": "16.07", "hi": "16.07"}, {"en": "13.07", "hi": "13.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-limits-derivatives_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^449 is divided by prime 7:", "hi": "[ओलंपियाड] 2^449 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}, {"en": "55", "hi": "55"}, {"en": "90", "hi": "90"}]}, {"id": "maths-limits-derivatives_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 12i)| ≤ 6, maximum value of |z − (-2 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 12i)| ≤ 6 हो, तो |z − (-2 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "8.83", "hi": "8.83"}, {"en": "3.17", "hi": "3.17"}, {"en": "11.83", "hi": "11.83"}, {"en": "2.83", "hi": "2.83"}]}, {"id": "maths-limits-derivatives_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^472 is divided by prime 13:", "hi": "[ओलंपियाड] 12^472 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 1i)| ≤ 4, maximum value of |z − (3 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 1i)| ≤ 4 हो, तो |z − (3 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-limits-derivatives_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^273 is divided by prime 5:", "hi": "[ओलंपियाड] 3^273 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}]}, {"id": "maths-limits-derivatives_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-limits-derivatives_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "462", "hi": "462"}, {"en": "473", "hi": "473"}, {"en": "457", "hi": "457"}, {"en": "55440", "hi": "55440"}]}, {"id": "maths-limits-derivatives_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 5i)| ≤ 5, maximum value of |z − (-12 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 5i)| ≤ 5 हो, तो |z − (-12 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "18.38", "hi": "18.38"}, {"en": "26.38", "hi": "26.38"}, {"en": "23.38", "hi": "23.38"}, {"en": "13.38", "hi": "13.38"}]}, {"id": "maths-limits-derivatives_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^261 is divided by prime 5:", "hi": "[ओलंपियाड] 3^261 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}]}, {"id": "maths-limits-derivatives_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 0i)| ≤ 2, maximum value of |z − (5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 0i)| ≤ 2 हो, तो |z − (5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "6.06", "hi": "6.06"}, {"en": "13.06", "hi": "13.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "10.06", "hi": "10.06"}]}, {"id": "maths-limits-derivatives_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^167 is divided by prime 5:", "hi": "[ओलंपियाड] 4^167 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -5i)| ≤ 5, maximum value of |z − (1 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -5i)| ≤ 5 हो, तो |z − (1 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-limits-derivatives_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^311 is divided by prime 7:", "hi": "[ओलंपियाड] 6^311 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}]}, {"id": "maths-limits-derivatives_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + -1i)| ≤ 4, maximum value of |z − (2 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -1i)| ≤ 4 हो, तो |z − (2 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-limits-derivatives_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^279 is divided by prime 17:", "hi": "[ओलंपियाड] 7^279 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-limits-derivatives_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-limits-derivatives_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -11i)| ≤ 2, maximum value of |z − (-10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -11i)| ≤ 2 हो, तो |z − (-10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.16", "hi": "14.16"}, {"en": "18.16", "hi": "18.16"}, {"en": "16.16", "hi": "16.16"}, {"en": "21.16", "hi": "21.16"}]}, {"id": "maths-limits-derivatives_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^305 is divided by prime 5:", "hi": "[ओलंपियाड] 4^305 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 3i)| ≤ 3, maximum value of |z − (-12 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 3i)| ≤ 3 हो, तो |z − (-12 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "5.66", "hi": "5.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "8.66", "hi": "8.66"}, {"en": "2.66", "hi": "2.66"}]}, {"id": "maths-limits-derivatives_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^127 is divided by prime 13:", "hi": "[ओलंपियाड] 4^127 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1015", "hi": "1015"}, {"en": "1001", "hi": "1001"}, {"en": "24024", "hi": "24024"}, {"en": "997", "hi": "997"}]}, {"id": "maths-limits-derivatives_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -8i)| ≤ 4, maximum value of |z − (-5 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -8i)| ≤ 4 हो, तो |z − (-5 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "20.89", "hi": "20.89"}, {"en": "17.89", "hi": "17.89"}, {"en": "13.89", "hi": "13.89"}, {"en": "9.89", "hi": "9.89"}]}, {"id": "maths-limits-derivatives_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^277 is divided by prime 5:", "hi": "[ओलंपियाड] 4^277 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}]}, {"id": "maths-limits-derivatives_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 4i)| ≤ 3, maximum value of |z − (3 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 4i)| ≤ 3 हो, तो |z − (3 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "8.18", "hi": "8.18"}, {"en": "17.18", "hi": "17.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "14.18", "hi": "14.18"}]}, {"id": "maths-limits-derivatives_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^75 is divided by prime 5:", "hi": "[ओलंपियाड] 4^75 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-limits-derivatives_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -7i)| ≤ 3, maximum value of |z − (3 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -7i)| ≤ 3 हो, तो |z − (3 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "23.89", "hi": "23.89"}, {"en": "17.89", "hi": "17.89"}, {"en": "14.89", "hi": "14.89"}, {"en": "20.89", "hi": "20.89"}]}, {"id": "maths-limits-derivatives_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^749 is divided by prime 11:", "hi": "[ओलंपियाड] 6^749 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-limits-derivatives_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5040", "hi": "5040"}, {"en": "210", "hi": "210"}, {"en": "206", "hi": "206"}, {"en": "220", "hi": "220"}]}, {"id": "maths-limits-derivatives_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 6i)| ≤ 5, maximum value of |z − (7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 6i)| ≤ 5 हो, तो |z − (7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "4.12", "hi": "4.12"}, {"en": "12.12", "hi": "12.12"}, {"en": "9.12", "hi": "9.12"}, {"en": "0.88", "hi": "0.88"}]}, {"id": "maths-limits-derivatives_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^152 is divided by prime 7:", "hi": "[ओलंपियाड] 3^152 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-limits-derivatives_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-limits-derivatives_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-limits-derivatives_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 12i)| ≤ 2, maximum value of |z − (-2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 12i)| ≤ 2 हो, तो |z − (-2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "12.2", "hi": "12.2"}, {"en": "10.2", "hi": "10.2"}, {"en": "8.2", "hi": "8.2"}, {"en": "15.2", "hi": "15.2"}]}, {"id": "maths-limits-derivatives_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^291 is divided by prime 7:", "hi": "[ओलंपियाड] 4^291 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-limits-derivatives_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20160", "hi": "20160"}, {"en": "36", "hi": "36"}, {"en": "28", "hi": "28"}, {"en": "22", "hi": "22"}]}, {"id": "maths-limits-derivatives_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 0i)| ≤ 6, maximum value of |z − (-12 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 0i)| ≤ 6 हो, तो |z − (-12 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "24.74", "hi": "24.74"}, {"en": "33.74", "hi": "33.74"}, {"en": "30.74", "hi": "30.74"}, {"en": "18.74", "hi": "18.74"}]}, {"id": "maths-limits-derivatives_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^242 is divided by prime 13:", "hi": "[ओलंपियाड] 8^242 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-limits-derivatives_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 9i)| ≤ 1, maximum value of |z − (-4 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 9i)| ≤ 1 हो, तो |z − (-4 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "16.52", "hi": "16.52"}, {"en": "14.52", "hi": "14.52"}, {"en": "15.52", "hi": "15.52"}, {"en": "19.52", "hi": "19.52"}]}, {"id": "maths-limits-derivatives_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^376 is divided by prime 13:", "hi": "[ओलंपियाड] 8^376 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-limits-derivatives_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}]}], "answerKeys": {"maths-limits-derivatives_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 1 = 12.4.", "hi": "अधिकतम = 11.4 + 1 = 12.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.4।"]}}, "maths-limits-derivatives_Q002": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^251 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^251 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-limits-derivatives_Q003": {"correctOption": 0, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-limits-derivatives_Q004": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-limits-derivatives_Q005": {"correctOption": 2, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q006": {"correctOption": 1, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-limits-derivatives_Q007": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.0 + 3 = 9.0.", "hi": "अधिकतम = 6.0 + 3 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-limits-derivatives_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^43 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^43 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q009": {"correctOption": 3, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-limits-derivatives_Q010": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-limits-derivatives_Q011": {"correctOption": 0, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q012": {"correctOption": 0, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-limits-derivatives_Q013": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.0 + 6 = 19.0.", "hi": "अधिकतम = 13.0 + 6 = 19.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.0।"]}}, "maths-limits-derivatives_Q014": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^217 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^217 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q015": {"correctOption": 2, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-limits-derivatives_Q016": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-limits-derivatives_Q017": {"correctOption": 1, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q018": {"correctOption": 0, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-limits-derivatives_Q019": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.4 + 4 = 20.4.", "hi": "अधिकतम = 16.4 + 4 = 20.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.4।"]}}, "maths-limits-derivatives_Q020": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^882 ≡ 16^2 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^882 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q021": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-limits-derivatives_Q022": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-limits-derivatives_Q023": {"correctOption": 3, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q024": {"correctOption": 3, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-limits-derivatives_Q025": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.83 + 4 = 6.83.", "hi": "अधिकतम = 2.83 + 4 = 6.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.83।"]}}, "maths-limits-derivatives_Q026": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^107 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^107 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q027": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-limits-derivatives_Q028": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-limits-derivatives_Q029": {"correctOption": 2, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q030": {"correctOption": 1, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-limits-derivatives_Q031": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.26 + 1 = 16.26.", "hi": "अधिकतम = 15.26 + 1 = 16.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.26।"]}}, "maths-limits-derivatives_Q032": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1225 ≡ 4^9 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 4^1225 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q033": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-limits-derivatives_Q034": {"correctOption": 1, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q035": {"correctOption": 2, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-limits-derivatives_Q036": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.28 + 3 = 19.28.", "hi": "अधिकतम = 16.28 + 3 = 19.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.28।"]}}, "maths-limits-derivatives_Q037": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^211 ≡ 6^7 ≡ 7 (mod 13).", "hi": "फर्मा प्रमेय से 6^211 ≡ 7 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-limits-derivatives_Q038": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-limits-derivatives_Q039": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-limits-derivatives_Q040": {"correctOption": 1, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q041": {"correctOption": 1, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-limits-derivatives_Q042": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 1.41 + 6 = 7.41.", "hi": "अधिकतम = 1.41 + 6 = 7.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.41।"]}}, "maths-limits-derivatives_Q043": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^281 ≡ 18^11 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 18^281 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-limits-derivatives_Q044": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-limits-derivatives_Q045": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-limits-derivatives_Q046": {"correctOption": 1, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q047": {"correctOption": 1, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-limits-derivatives_Q048": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.0 + 6 = 18.0.", "hi": "अधिकतम = 12.0 + 6 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-limits-derivatives_Q049": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^578 ≡ 9^2 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 9^578 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-limits-derivatives_Q050": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-limits-derivatives_Q051": {"correctOption": 1, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q052": {"correctOption": 0, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-limits-derivatives_Q053": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.62 + 4 = 11.62.", "hi": "अधिकतम = 7.62 + 4 = 11.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.62।"]}}, "maths-limits-derivatives_Q054": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^194 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^194 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q055": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-limits-derivatives_Q056": {"correctOption": 0, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q057": {"correctOption": 3, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-limits-derivatives_Q058": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.95 + 1 = 22.95.", "hi": "अधिकतम = 21.95 + 1 = 22.95।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.95."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.95।"]}}, "maths-limits-derivatives_Q059": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^874 ≡ 2^10 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 2^874 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-limits-derivatives_Q060": {"correctOption": 3, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-limits-derivatives_Q061": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-limits-derivatives_Q062": {"correctOption": 1, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q063": {"correctOption": 1, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-limits-derivatives_Q064": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 23.6 + 2 = 25.6.", "hi": "अधिकतम = 23.6 + 2 = 25.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.6।"]}}, "maths-limits-derivatives_Q065": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^278 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^278 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q066": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-limits-derivatives_Q067": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q068": {"correctOption": 1, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-limits-derivatives_Q069": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.32 + 1 = 15.32.", "hi": "अधिकतम = 14.32 + 1 = 15.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.32।"]}}, "maths-limits-derivatives_Q070": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^161 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^161 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q071": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-limits-derivatives_Q072": {"correctOption": 1, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q073": {"correctOption": 2, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-limits-derivatives_Q074": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.24 + 1 = 5.24.", "hi": "अधिकतम = 4.24 + 1 = 5.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.24।"]}}, "maths-limits-derivatives_Q075": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^435 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^435 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-limits-derivatives_Q076": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-limits-derivatives_Q077": {"correctOption": 2, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q078": {"correctOption": 2, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-limits-derivatives_Q079": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.61 + 5 = 8.61.", "hi": "अधिकतम = 3.61 + 5 = 8.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.61।"]}}, "maths-limits-derivatives_Q080": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^286 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^286 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q081": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-limits-derivatives_Q082": {"correctOption": 1, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q083": {"correctOption": 3, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-limits-derivatives_Q084": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.16 + 2 = 5.16.", "hi": "अधिकतम = 3.16 + 2 = 5.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.16।"]}}, "maths-limits-derivatives_Q085": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^186 ≡ 12^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^186 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q086": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-limits-derivatives_Q087": {"correctOption": 1, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q088": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 2 = 21.42.", "hi": "अधिकतम = 19.42 + 2 = 21.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.42।"]}}, "maths-limits-derivatives_Q089": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^941 ≡ 6^5 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 6^941 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q090": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-limits-derivatives_Q091": {"correctOption": 1, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q092": {"correctOption": 1, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-limits-derivatives_Q093": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.44 + 5 = 15.44.", "hi": "अधिकतम = 10.44 + 5 = 15.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.44।"]}}, "maths-limits-derivatives_Q094": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^225 ≡ 10^9 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 10^225 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q095": {"correctOption": 3, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-limits-derivatives_Q096": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-limits-derivatives_Q097": {"correctOption": 0, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q098": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-limits-derivatives_Q099": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.1 + 1 = 20.1.", "hi": "अधिकतम = 19.1 + 1 = 20.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.1।"]}}, "maths-limits-derivatives_Q100": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^945 ≡ 3^9 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 3^945 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-limits-derivatives_Q101": {"correctOption": 3, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q102": {"correctOption": 2, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-limits-derivatives_Q103": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.0 + 5 = 16.0.", "hi": "अधिकतम = 11.0 + 5 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-limits-derivatives_Q104": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^509 ≡ 10^5 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 10^509 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q105": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-limits-derivatives_Q106": {"correctOption": 3, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q107": {"correctOption": 2, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-limits-derivatives_Q108": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 6.71 + 5 = 11.71.", "hi": "अधिकतम = 6.71 + 5 = 11.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.71।"]}}, "maths-limits-derivatives_Q109": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^194 ≡ 5^2 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 5^194 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-limits-derivatives_Q110": {"correctOption": 0, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-limits-derivatives_Q111": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-limits-derivatives_Q112": {"correctOption": 0, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q113": {"correctOption": 3, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-limits-derivatives_Q114": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.94 + 2 = 10.94.", "hi": "अधिकतम = 8.94 + 2 = 10.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.94।"]}}, "maths-limits-derivatives_Q115": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^899 ≡ 3^3 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 3^899 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-limits-derivatives_Q116": {"correctOption": 2, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q117": {"correctOption": 1, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-limits-derivatives_Q118": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.7 + 2 = 13.7.", "hi": "अधिकतम = 11.7 + 2 = 13.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.7।"]}}, "maths-limits-derivatives_Q119": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^592 ≡ 4^16 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 4^592 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-limits-derivatives_Q120": {"correctOption": 0, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-limits-derivatives_Q121": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-limits-derivatives_Q122": {"correctOption": 2, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q123": {"correctOption": 0, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-limits-derivatives_Q124": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.28 + 6 = 22.28.", "hi": "अधिकतम = 16.28 + 6 = 22.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.28।"]}}, "maths-limits-derivatives_Q125": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^1219 ≡ 10^3 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 10^1219 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-limits-derivatives_Q126": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.34 + 5 = 18.34.", "hi": "अधिकतम = 13.34 + 5 = 18.34।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.34."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.34।"]}}, "maths-limits-derivatives_Q127": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^295 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^295 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q128": {"correctOption": 2, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-limits-derivatives_Q129": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.04 + 5 = 18.04.", "hi": "अधिकतम = 13.04 + 5 = 18.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.04।"]}}, "maths-limits-derivatives_Q130": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^557 ≡ 8^7 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 8^557 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q131": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-limits-derivatives_Q132": {"correctOption": 2, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q133": {"correctOption": 3, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-limits-derivatives_Q134": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.89 + 2 = 19.89.", "hi": "अधिकतम = 17.89 + 2 = 19.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.89।"]}}, "maths-limits-derivatives_Q135": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^421 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^421 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-limits-derivatives_Q136": {"correctOption": 0, "explanation": {"en": "v_11(12^11−1) = v_11(11) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q137": {"correctOption": 2, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-limits-derivatives_Q138": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.12 + 4 = 8.12.", "hi": "अधिकतम = 4.12 + 4 = 8.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.12।"]}}, "maths-limits-derivatives_Q139": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^512 ≡ 9^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^512 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q140": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-limits-derivatives_Q141": {"correctOption": 3, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q142": {"correctOption": 0, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-limits-derivatives_Q143": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.11 + 3 = 21.11.", "hi": "अधिकतम = 18.11 + 3 = 21.11।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.11."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.11।"]}}, "maths-limits-derivatives_Q144": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^631 ≡ 3^7 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 3^631 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-limits-derivatives_Q145": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-limits-derivatives_Q146": {"correctOption": 2, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q147": {"correctOption": 0, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-limits-derivatives_Q148": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.0 + 4 = 9.0.", "hi": "अधिकतम = 5.0 + 4 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-limits-derivatives_Q149": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^214 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^214 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q150": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q151": {"correctOption": 3, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-limits-derivatives_Q152": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 24.74 + 2 = 26.74.", "hi": "अधिकतम = 24.74 + 2 = 26.74।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.74."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.74।"]}}, "maths-limits-derivatives_Q153": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^309 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^309 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q154": {"correctOption": 0, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-limits-derivatives_Q155": {"correctOption": 1, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q156": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.12 + 4 = 21.12.", "hi": "अधिकतम = 17.12 + 4 = 21.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.12।"]}}, "maths-limits-derivatives_Q157": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^94 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^94 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q158": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.72 + 6 = 23.72.", "hi": "अधिकतम = 17.72 + 6 = 23.72।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.72."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.72।"]}}, "maths-limits-derivatives_Q159": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^253 ≡ 3^13 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 3^253 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q160": {"correctOption": 3, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-limits-derivatives_Q161": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q162": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.3 + 4 = 14.3.", "hi": "अधिकतम = 10.3 + 4 = 14.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.3।"]}}, "maths-limits-derivatives_Q163": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^632 ≡ 4^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 4^632 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q164": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-limits-derivatives_Q165": {"correctOption": 0, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q166": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.71 + 6 = 12.71.", "hi": "अधिकतम = 6.71 + 6 = 12.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.71।"]}}, "maths-limits-derivatives_Q167": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^311 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^311 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q168": {"correctOption": 1, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q169": {"correctOption": 1, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-limits-derivatives_Q170": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.83 + 3 = 8.83.", "hi": "अधिकतम = 5.83 + 3 = 8.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.83।"]}}, "maths-limits-derivatives_Q171": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^157 ≡ 3^1 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 3^157 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q172": {"correctOption": 1, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q173": {"correctOption": 3, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-limits-derivatives_Q174": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.45 + 2 = 15.45.", "hi": "अधिकतम = 13.45 + 2 = 15.45।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.45."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.45।"]}}, "maths-limits-derivatives_Q175": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^664 ≡ 5^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 5^664 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q176": {"correctOption": 1, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-limits-derivatives_Q177": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.41 + 3 = 27.41.", "hi": "अधिकतम = 24.41 + 3 = 27.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.41।"]}}, "maths-limits-derivatives_Q178": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^294 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^294 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q179": {"correctOption": 3, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q180": {"correctOption": 1, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-limits-derivatives_Q181": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.37 + 3 = 15.37.", "hi": "अधिकतम = 12.37 + 3 = 15.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.37।"]}}, "maths-limits-derivatives_Q182": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^798 ≡ 4^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 4^798 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q183": {"correctOption": 1, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q184": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 22.2 + 2 = 24.2.", "hi": "अधिकतम = 22.2 + 2 = 24.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.2।"]}}, "maths-limits-derivatives_Q185": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^714 ≡ 6^10 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 6^714 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-limits-derivatives_Q186": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-limits-derivatives_Q187": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.21 + 2 = 14.21.", "hi": "अधिकतम = 12.21 + 2 = 14.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.21।"]}}, "maths-limits-derivatives_Q188": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^645 ≡ 4^9 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 4^645 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q189": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.0 + 3 = 8.0.", "hi": "अधिकतम = 5.0 + 3 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-limits-derivatives_Q190": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^834 ≡ 2^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 2^834 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q191": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-limits-derivatives_Q192": {"correctOption": 1, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q193": {"correctOption": 0, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-limits-derivatives_Q194": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.4 + 1 = 12.4.", "hi": "अधिकतम = 11.4 + 1 = 12.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.4।"]}}, "maths-limits-derivatives_Q195": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^270 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^270 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q196": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-limits-derivatives_Q197": {"correctOption": 1, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q198": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.6 + 1 = 14.6.", "hi": "अधिकतम = 13.6 + 1 = 14.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.6।"]}}, "maths-limits-derivatives_Q199": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^581 ≡ 11^5 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 11^581 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-limits-derivatives_Q200": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-limits-derivatives_Q201": {"correctOption": 3, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q202": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.0 + 5 = 18.0.", "hi": "अधिकतम = 13.0 + 5 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-limits-derivatives_Q203": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^704 ≡ 2^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 2^704 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-limits-derivatives_Q204": {"correctOption": 2, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-limits-derivatives_Q205": {"correctOption": 3, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-limits-derivatives_Q206": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 22.2 + 6 = 28.2.", "hi": "अधिकतम = 22.2 + 6 = 28.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.2।"]}}, "maths-limits-derivatives_Q207": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^859 ≡ 11^11 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 11^859 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q208": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-limits-derivatives_Q209": {"correctOption": 2, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-limits-derivatives_Q210": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.6 + 3 = 21.6.", "hi": "अधिकतम = 18.6 + 3 = 21.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.6।"]}}, "maths-limits-derivatives_Q211": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^283 ≡ 3^3 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^283 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-limits-derivatives_Q212": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.61 + 6 = 9.61.", "hi": "अधिकतम = 3.61 + 6 = 9.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.61।"]}}, "maths-limits-derivatives_Q213": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^524 ≡ 5^4 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 5^524 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-limits-derivatives_Q214": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.81 + 2 = 17.81.", "hi": "अधिकतम = 15.81 + 2 = 17.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.81।"]}}, "maths-limits-derivatives_Q215": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^44 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^44 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q216": {"correctOption": 0, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-limits-derivatives_Q217": {"correctOption": 2, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q218": {"correctOption": 1, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-limits-derivatives_Q219": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.6 + 3 = 16.6.", "hi": "अधिकतम = 13.6 + 3 = 16.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.6।"]}}, "maths-limits-derivatives_Q220": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^1262 ≡ 7^2 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 7^1262 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-limits-derivatives_Q221": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.19 + 6 = 27.19.", "hi": "अधिकतम = 21.19 + 6 = 27.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.19।"]}}, "maths-limits-derivatives_Q222": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^139 ≡ 3^9 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^139 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q223": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-limits-derivatives_Q224": {"correctOption": 3, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-limits-derivatives_Q225": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.05 + 6 = 17.05.", "hi": "अधिकतम = 11.05 + 6 = 17.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.05।"]}}, "maths-limits-derivatives_Q226": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^652 ≡ 7^2 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 7^652 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-limits-derivatives_Q227": {"correctOption": 1, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-limits-derivatives_Q228": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.87 + 1 = 15.87.", "hi": "अधिकतम = 14.87 + 1 = 15.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.87।"]}}, "maths-limits-derivatives_Q229": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^621 ≡ 3^13 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 3^621 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q230": {"correctOption": 0, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q231": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-limits-derivatives_Q232": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^845 ≡ 9^13 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 9^845 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-limits-derivatives_Q233": {"correctOption": 2, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q234": {"correctOption": 1, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-limits-derivatives_Q235": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.3 + 6 = 16.3.", "hi": "अधिकतम = 10.3 + 6 = 16.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.3।"]}}, "maths-limits-derivatives_Q236": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^395 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^395 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q237": {"correctOption": 0, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-limits-derivatives_Q238": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.3 + 6 = 16.3.", "hi": "अधिकतम = 10.3 + 6 = 16.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.3।"]}}, "maths-limits-derivatives_Q239": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^1214 ≡ 12^14 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 12^1214 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-limits-derivatives_Q240": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-limits-derivatives_Q241": {"correctOption": 1, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q242": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 3 = 10.62.", "hi": "अधिकतम = 7.62 + 3 = 10.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.62।"]}}, "maths-limits-derivatives_Q243": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^115 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^115 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-limits-derivatives_Q244": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-limits-derivatives_Q245": {"correctOption": 0, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-limits-derivatives_Q246": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.34 + 6 = 19.34.", "hi": "अधिकतम = 13.34 + 6 = 19.34।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.34."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.34।"]}}, "maths-limits-derivatives_Q247": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^87 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^87 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q248": {"correctOption": 1, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-limits-derivatives_Q249": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 6 = 13.07.", "hi": "अधिकतम = 7.07 + 6 = 13.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.07।"]}}, "maths-limits-derivatives_Q250": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^449 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^449 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q251": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q252": {"correctOption": 0, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-limits-derivatives_Q253": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.83 + 6 = 8.83.", "hi": "अधिकतम = 2.83 + 6 = 8.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.83।"]}}, "maths-limits-derivatives_Q254": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^472 ≡ 12^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^472 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q255": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.0 + 4 = 21.0.", "hi": "अधिकतम = 17.0 + 4 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-limits-derivatives_Q256": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^273 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^273 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q257": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-limits-derivatives_Q258": {"correctOption": 1, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-limits-derivatives_Q259": {"correctOption": 0, "explanation": {"en": "C(11, 5) = 462.", "hi": "C(11, 5) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,5) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-limits-derivatives_Q260": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.38 + 5 = 23.38.", "hi": "अधिकतम = 18.38 + 5 = 23.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.38।"]}}, "maths-limits-derivatives_Q261": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^261 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^261 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-limits-derivatives_Q262": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-limits-derivatives_Q263": {"correctOption": 1, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q264": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.06 + 2 = 10.06.", "hi": "अधिकतम = 8.06 + 2 = 10.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.06।"]}}, "maths-limits-derivatives_Q265": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^167 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^167 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q266": {"correctOption": 0, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q267": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 1.0 + 5 = 6.0.", "hi": "अधिकतम = 1.0 + 5 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-limits-derivatives_Q268": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^311 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^311 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-limits-derivatives_Q269": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-limits-derivatives_Q270": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.0 + 4 = 14.0.", "hi": "अधिकतम = 10.0 + 4 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-limits-derivatives_Q271": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^279 ≡ 7^7 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 7^279 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q272": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-limits-derivatives_Q273": {"correctOption": 3, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-limits-derivatives_Q274": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.16 + 2 = 18.16.", "hi": "अधिकतम = 16.16 + 2 = 18.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.16।"]}}, "maths-limits-derivatives_Q275": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^305 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^305 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q276": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.66 + 3 = 8.66.", "hi": "अधिकतम = 5.66 + 3 = 8.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.66।"]}}, "maths-limits-derivatives_Q277": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^127 ≡ 4^7 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^127 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q278": {"correctOption": 1, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-limits-derivatives_Q279": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.89 + 4 = 17.89.", "hi": "अधिकतम = 13.89 + 4 = 17.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.89।"]}}, "maths-limits-derivatives_Q280": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^277 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^277 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q281": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-limits-derivatives_Q282": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.18 + 3 = 14.18.", "hi": "अधिकतम = 11.18 + 3 = 14.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.18।"]}}, "maths-limits-derivatives_Q283": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^75 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^75 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-limits-derivatives_Q284": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.89 + 3 = 20.89.", "hi": "अधिकतम = 17.89 + 3 = 20.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.89।"]}}, "maths-limits-derivatives_Q285": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^749 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^749 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q286": {"correctOption": 3, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q287": {"correctOption": 1, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-limits-derivatives_Q288": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.12 + 5 = 9.12.", "hi": "अधिकतम = 4.12 + 5 = 9.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.12।"]}}, "maths-limits-derivatives_Q289": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^152 ≡ 3^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 3^152 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-limits-derivatives_Q290": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-limits-derivatives_Q291": {"correctOption": 1, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-limits-derivatives_Q292": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.2 + 2 = 12.2.", "hi": "अधिकतम = 10.2 + 2 = 12.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.2।"]}}, "maths-limits-derivatives_Q293": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^291 ≡ 4^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 4^291 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q294": {"correctOption": 2, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-limits-derivatives_Q295": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 24.74 + 6 = 30.74.", "hi": "अधिकतम = 24.74 + 6 = 30.74।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.74."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.74।"]}}, "maths-limits-derivatives_Q296": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^242 ≡ 8^2 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 8^242 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-limits-derivatives_Q297": {"correctOption": 2, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-limits-derivatives_Q298": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.52 + 1 = 16.52.", "hi": "अधिकतम = 15.52 + 1 = 16.52।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.52."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.52।"]}}, "maths-limits-derivatives_Q299": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^376 ≡ 8^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 8^376 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-limits-derivatives_Q300": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["maths-limits-derivatives"] = {
+  "questions": [
+    {
+      "id": "maths-limits-derivatives_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(2x)) / x².",
+        "hi": "सीमा lim_{x→0} (1 − cos(2x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find f'(0) for f(x) = (2x + 1) / (1x + 2).",
+        "hi": "f(x) = (2x + 1) / (1x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q003",
+      "difficulty": "Easy",
+      "topic": "Standard Limits",
+      "subtopic": "Trigonometric Limit",
+      "question": {
+        "en": "What is the exact value of lim_{x→0} (sin x) / x when x is measured in radians?",
+        "hi": "जब x रेडियन में मापा जाता है, तो lim_{x→0} (sin x) / x का सटीक मान क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "π / 180",
+          "hi": "π / 180"
+        },
+        {
+          "en": "Does not exist",
+          "hi": "अस्तित्व नहीं है"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q004",
+      "difficulty": "Easy",
+      "topic": "Standard Limits",
+      "subtopic": "Exponential Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (eˣ − 1) / x.",
+        "hi": "lim_{x→0} (eˣ − 1) / x का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "e",
+          "hi": "e"
+        },
+        {
+          "en": "ln 2",
+          "hi": "ln 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q005",
+      "difficulty": "Medium",
+      "topic": "Existence of Limit",
+      "subtopic": "Left vs Right Hand Limits",
+      "question": {
+        "en": "When does lim_{x→a} f(x) exist as a finite real number L?",
+        "hi": "lim_{x→a} f(x) का एक परिमित वास्तविक संख्या L के रूप में अस्तित्व कब होता है?"
+      },
+      "options": [
+        {
+          "en": "Only when f(a) is defined and equals L",
+          "hi": "केवल जब f(a) परिभाषित हो और L के बराबर हो"
+        },
+        {
+          "en": "Whenever f(x) is differentiable at x = a only",
+          "hi": "केवल जब f(x), x = a पर अवकलनीय हो"
+        },
+        {
+          "en": "When at least one side limit equals L",
+          "hi": "जब कम से कम एक पक्ष की सीमा L हो"
+        },
+        {
+          "en": "Both left-hand limit and right-hand limit exist finitely and equal L",
+          "hi": "बायाँ-पक्ष सीमा और दायाँ-पक्ष सीमा दोनों परिमित रूप से अस्तित्व में हों और L के बराबर हों"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q006",
+      "difficulty": "Medium",
+      "topic": "Standard Limits",
+      "subtopic": "Euler Number Limit",
+      "question": {
+        "en": "What is the value of lim_{n→∞} (1 + 1/n)ⁿ?",
+        "hi": "lim_{n→∞} (1 + 1/n)ⁿ का मान क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "e (≈ 2.71828)",
+          "hi": "e (≈ 2.71828)"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "∞",
+          "hi": "∞"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q007",
+      "difficulty": "Hard",
+      "topic": "Derivatives",
+      "subtopic": "Derivative of |x| at Origin",
+      "question": {
+        "en": "Why is f(x) = |x| continuous at x = 0 yet NOT differentiable at x = 0?",
+        "hi": "फलन f(x) = |x|, x = 0 पर संतत होने के बावजूद x = 0 पर अवकलनीय क्यों नहीं है?"
+      },
+      "options": [
+        {
+          "en": "Left-hand derivative (−1) does not equal right-hand derivative (+1)",
+          "hi": "बायाँ अवकलज (−1) दाएँ अवकलज (+1) के बराबर नहीं है"
+        },
+        {
+          "en": "|x| is discontinuous at x = 0",
+          "hi": "|x|, x = 0 पर असंतत है"
+        },
+        {
+          "en": "Both one-sided derivatives are infinite",
+          "hi": "दोनों एकपक्षीय अवकलज अनंत हैं"
+        },
+        {
+          "en": "|x| is not defined at x = 0",
+          "hi": "|x|, x = 0 पर अपरिभाषित है"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Quotient Rule",
+      "subtopic": "Quotient Derivative Sign",
+      "question": {
+        "en": "If u(x) and v(x) are differentiable with v(x) ≠ 0, what is d/dx [u(x) / v(x)]?",
+        "hi": "यदि u(x) और v(x) अवकलनीय हैं तथा v(x) ≠ 0 है, तो d/dx [u(x) / v(x)] क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "(u v' − v u') / v²",
+          "hi": "(u v' − v u') / v²"
+        },
+        {
+          "en": "(v u' − u v') / v²",
+          "hi": "(v u' − u v') / v²"
+        },
+        {
+          "en": "(u' / v')",
+          "hi": "(u' / v')"
+        },
+        {
+          "en": "(v u' + u v') / v²",
+          "hi": "(v u' + u v') / v²"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q009",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q010",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(3x) / sin(4x) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए lim_{x→0} sin(3x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q011",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 5x + 5) / (2x² − 2x + 7) in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में lim_{x→∞} (4x² + 5x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q012",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 3x² + 6x − 9 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर बहुपद f(x) = 4x³ + 3x² + 6x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q013",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(6x)) / x² in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में lim_{x→0} (1 − cos(6x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q014",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(7x) − 1) / (2x) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान lim_{x→0} (e^(7x) − 1) / (2x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q015",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a JEE Main calculus set, compute f'(0) for f(x) = (3x + 2) / (1x + 3).",
+        "hi": "एक JEE Main कलन सेट के लिए भागफल नियम से f(x) = (3x + 2) / (1x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-7/9",
+          "hi": "-7/9"
+        },
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Indeterminate Forms",
+      "subtopic": "1^Infinity Limit",
+      "question": {
+        "en": "Evaluate lim_{x→∞} (1 + 3/x)^(3x) in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में lim_{x→∞} (1 + 3/x)^(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^6",
+          "hi": "e^6"
+        },
+        {
+          "en": "e^3",
+          "hi": "e^3"
+        },
+        {
+          "en": "e^9",
+          "hi": "e^9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q017",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(4x) + 4 cos(2x) across a restricted real domain and evaluate f'(0).",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर f(x) = 4 sin(4x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q018",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (2x) in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में सीमा lim_{x→0} ln(1 + 4x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q019",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^4 − 16) / (x − 2) for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए lim_{x→2} (x^4 − 16) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q020",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(4x) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान lim_{x→0} sin(6x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q021",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 3x + 5) / (2x² − 2x + 7) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में lim_{x→∞} (7x² + 3x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q022",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 3x² + 4x − 9 with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ बहुपद f(x) = 2x³ + 3x² + 4x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q023",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(8x)) / x² for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए lim_{x→0} (1 − cos(8x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q024",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(5x) − 1) / (2x) in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में lim_{x→0} (e^(5x) − 1) / (2x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q025",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during an eccentricity calculation, compute f'(0) for f(x) = (3x + 2) / (2x + 3).",
+        "hi": "एक उत्केंद्रता गणना के दौरान भागफल नियम से f(x) = (3x + 2) / (2x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5/9",
+          "hi": "-5/9"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q026",
+      "difficulty": "Pro Max",
+      "topic": "Indeterminate Forms",
+      "subtopic": "1^Infinity Limit",
+      "question": {
+        "en": "Evaluate lim_{x→∞} (1 + 3/x)^(3x) in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में lim_{x→∞} (1 + 3/x)^(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^9",
+          "hi": "e^9"
+        },
+        {
+          "en": "e^6",
+          "hi": "e^6"
+        },
+        {
+          "en": "e^3",
+          "hi": "e^3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q027",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(4x) + 6 cos(2x) for a bijective function check and evaluate f'(0).",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए f(x) = 2 sin(4x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q028",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (2x) in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में सीमा lim_{x→0} ln(1 + 7x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q029",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q030",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(4x) during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान lim_{x→0} sin(2x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q031",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 5x + 5) / (2x² − 2x + 7) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में lim_{x→∞} (3x² + 5x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q032",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 3x² + 8x − 9 for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए बहुपद f(x) = 4x³ + 3x² + 8x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q033",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(2x)) / x² in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में lim_{x→0} (1 − cos(2x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q034",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(3x) − 1) / (2x) during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान lim_{x→0} (e^(3x) − 1) / (2x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q035",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in an inverse-mapping exercise, compute f'(0) for f(x) = (3x + 2) / (3x + 3).",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में भागफल नियम से f(x) = (3x + 2) / (3x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q036",
+      "difficulty": "Pro Max",
+      "topic": "Indeterminate Forms",
+      "subtopic": "1^Infinity Limit",
+      "question": {
+        "en": "Evaluate lim_{x→∞} (1 + 3/x)^(3x) for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए lim_{x→∞} (1 + 3/x)^(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^6",
+          "hi": "e^6"
+        },
+        {
+          "en": "e^9",
+          "hi": "e^9"
+        },
+        {
+          "en": "e^3",
+          "hi": "e^3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q037",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(4x) + 4 cos(2x) in a tangent-slope computation and evaluate f'(0).",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में f(x) = 6 sin(4x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q038",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (2x) during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान सीमा lim_{x→0} ln(1 + 3x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q039",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^4 − 16) / (x − 2) in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में lim_{x→2} (x^4 − 16) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q040",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(5x) / sin(4x) for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए lim_{x→0} sin(5x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q041",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (6x² + 3x + 5) / (2x² − 2x + 7) in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में lim_{x→∞} (6x² + 3x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q042",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 3x² + 6x − 9 during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान बहुपद f(x) = 2x³ + 3x² + 6x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q043",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(4x)) / x² in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में lim_{x→0} (1 − cos(4x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q044",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(7x) − 1) / (2x) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए lim_{x→0} (e^(7x) − 1) / (2x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q045",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a hyperbolic-asymptote check, compute f'(0) for f(x) = (3x + 2) / (1x + 3).",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में भागफल नियम से f(x) = (3x + 2) / (1x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "-7/9",
+          "hi": "-7/9"
+        },
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q046",
+      "difficulty": "Pro Max",
+      "topic": "Indeterminate Forms",
+      "subtopic": "1^Infinity Limit",
+      "question": {
+        "en": "Evaluate lim_{x→∞} (1 + 3/x)^(3x) during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान lim_{x→∞} (1 + 3/x)^(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^9",
+          "hi": "e^9"
+        },
+        {
+          "en": "e^6",
+          "hi": "e^6"
+        },
+        {
+          "en": "e^3",
+          "hi": "e^3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q047",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(4x) + 6 cos(2x) in a foot-of-perpendicular problem and evaluate f'(0).",
+        "hi": "एक लंब-पाद प्रश्न में f(x) = 4 sin(4x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q048",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 6x) / (2x) for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए सीमा lim_{x→0} ln(1 + 6x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q049",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q050",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(8x) / sin(4x) during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान lim_{x→0} sin(8x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q051",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (2x² + 5x + 5) / (2x² − 2x + 7) in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में lim_{x→∞} (2x² + 5x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q052",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 3x² + 4x − 9 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए बहुपद f(x) = 4x³ + 3x² + 4x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q053",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(6x)) / x² in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में lim_{x→0} (1 − cos(6x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q054",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(5x) − 1) / (2x) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान lim_{x→0} (e^(5x) − 1) / (2x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q055",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a standard NCERT mathematics drill, compute f'(0) for f(x) = (3x + 2) / (2x + 3).",
+        "hi": "एक मानक NCERT गणित अभ्यास में भागफल नियम से f(x) = (3x + 2) / (2x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5/9",
+          "hi": "-5/9"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q056",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(5x) + 4 cos(2x) for a coordinate-plane locus and evaluate f'(0).",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए f(x) = 2 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q057",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 2x) / (3x) in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में सीमा lim_{x→0} ln(1 + 2x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q058",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^4 − 81) / (x − 3) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर lim_{x→3} (x^4 − 81) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q059",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(5x) in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में lim_{x→0} sin(4x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q060",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (5x² + 3x + 5) / (3x² − 2x + 7) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान lim_{x→∞} (5x² + 3x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q061",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 4x² + 8x − 9 for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए बहुपद f(x) = 2x³ + 4x² + 8x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q062",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(3x) − 1) / (3x) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर lim_{x→0} (e^(3x) − 1) / (3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q063",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a conic-section tangent check, compute f'(0) for f(x) = (3x + 3) / (3x + 4).",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में भागफल नियम से f(x) = (3x + 3) / (3x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3/16",
+          "hi": "-3/16"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q064",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(5x) + 6 cos(2x) during a continuity boundary test and evaluate f'(0).",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान f(x) = 6 sin(5x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q065",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 5x) / (3x) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में सीमा lim_{x→0} ln(1 + 5x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q066",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^2 − 9) / (x − 3) with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ lim_{x→3} (x^2 − 9) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q067",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(7x) / sin(5x) for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए lim_{x→0} sin(7x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q068",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (8x² + 5x + 5) / (3x² − 2x + 7) in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में lim_{x→∞} (8x² + 5x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q069",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 4x² + 6x − 9 during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान बहुपद f(x) = 4x³ + 4x² + 6x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "142",
+          "hi": "142"
+        },
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "138",
+          "hi": "138"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q070",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(7x) − 1) / (3x) for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए lim_{x→0} (e^(7x) − 1) / (3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q071",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a rate-of-change application, compute f'(0) for f(x) = (3x + 3) / (1x + 4).",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में भागफल नियम से f(x) = (3x + 3) / (1x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        },
+        {
+          "en": "-9/16",
+          "hi": "-9/16"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q072",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(5x) + 4 cos(2x) during a second-derivative test and evaluate f'(0).",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान f(x) = 4 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q073",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 8x) / (3x) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में सीमा lim_{x→0} ln(1 + 8x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q074",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^4 − 81) / (x − 3) for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए lim_{x→3} (x^4 − 81) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q075",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(3x) / sin(5x) in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में lim_{x→0} sin(3x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate lim_{x→∞} ((x + 3) / (x + 1))^{2x}.",
+        "hi": "सीमा lim_{x→∞} ((x + 3) / (x + 1))^{2x} का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^2",
+          "hi": "e^2"
+        },
+        {
+          "en": "e^-4",
+          "hi": "e^-4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "e^4",
+          "hi": "e^4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate lim_{x→0} (sin(2x) − 2x) / x³.",
+        "hi": "सीमा lim_{x→0} (sin(2x) − 2x) / x³ का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q078",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 3x + 5) / (3x² − 2x + 7) during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान lim_{x→∞} (4x² + 3x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q079",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 4x² + 4x − 9 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में बहुपद f(x) = 2x³ + 4x² + 4x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q080",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(5x) − 1) / (3x) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में lim_{x→0} (e^(5x) − 1) / (3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q081",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during an equivalence-class count, compute f'(0) for f(x) = (3x + 3) / (2x + 4).",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान भागफल नियम से f(x) = (3x + 3) / (2x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3/8",
+          "hi": "-3/8"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q082",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(5x) + 6 cos(2x) for a direction-cosine identity and evaluate f'(0).",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए f(x) = 2 sin(5x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q083",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (3x) in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में सीमा lim_{x→0} ln(1 + 4x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q084",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^2 − 9) / (x − 3) during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान lim_{x→3} (x^2 − 9) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q085",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(5x) in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में lim_{x→0} sin(6x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "11/5",
+          "hi": "11/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q086",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 5x + 5) / (3x² − 2x + 7) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए lim_{x→∞} (7x² + 5x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q087",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 4x² + 8x − 9 in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में बहुपद f(x) = 4x³ + 4x² + 8x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q088",
+      "difficulty": "Medium",
+      "topic": "Exponential Limits",
+      "subtopic": "Scaled Exponential Limit",
+      "question": {
+        "en": "Compute lim_{x→0} (e^(3x) − 1) / (3x) in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में lim_{x→0} (e^(3x) − 1) / (3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q089",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for an ellipse-focus calculation, compute f'(0) for f(x) = (3x + 3) / (3x + 4).",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए भागफल नियम से f(x) = (3x + 3) / (3x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3/16",
+          "hi": "-3/16"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q090",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(5x) + 4 cos(2x) during a domain-range evaluation and evaluate f'(0).",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान f(x) = 6 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q091",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (3x) in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में सीमा lim_{x→0} ln(1 + 7x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q092",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^4 − 81) / (x − 3) for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए lim_{x→3} (x^4 − 81) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q093",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(5x) in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में lim_{x→0} sin(2x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q094",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 3x + 5) / (3x² − 2x + 7) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान lim_{x→∞} (3x² + 3x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q095",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 4x² + 6x − 9 in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में बहुपद f(x) = 2x³ + 4x² + 6x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q096",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a calculus optimization drill, compute f'(0) for f(x) = (3x + 4) / (1x + 2).",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में भागफल नियम से f(x) = (3x + 4) / (1x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q097",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(6x) + 6 cos(2x) in a 3D spatial geometry model and evaluate f'(0).",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में f(x) = 4 sin(6x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q098",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (4x) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान सीमा lim_{x→0} ln(1 + 3x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q099",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^2 − 16) / (x − 4) for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए lim_{x→4} (x^2 − 16) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q100",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(5x) / sin(6x) in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में lim_{x→0} sin(5x) / sin(6x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q101",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (6x² + 5x + 5) / (4x² − 2x + 7) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर lim_{x→∞} (6x² + 5x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q102",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 4x³ + 5x² + 4x − 9 in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में बहुपद f(x) = 4x³ + 5x² + 4x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q103",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a vector-line intersection task, compute f'(0) for f(x) = (3x + 4) / (2x + 2).",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में भागफल नियम से f(x) = (3x + 4) / (2x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q104",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(6x) + 4 cos(2x) for a monotonicity sign check and evaluate f'(0).",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए f(x) = 2 sin(6x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q105",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 6x) / (4x) in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में सीमा lim_{x→0} ln(1 + 6x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q106",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^4 − 256) / (x − 4) during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान lim_{x→4} (x^4 − 256) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q107",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(8x) / sin(6x) in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में lim_{x→0} sin(8x) / sin(6x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q108",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (2x² + 3x + 5) / (4x² − 2x + 7) for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए lim_{x→∞} (2x² + 3x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q109",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 2x³ + 5x² + 8x − 9 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में बहुपद f(x) = 2x³ + 5x² + 8x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q110",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a parametric curve investigation, compute f'(0) for f(x) = (3x + 4) / (3x + 2).",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में भागफल नियम से f(x) = (3x + 4) / (3x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q111",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(6x) + 6 cos(2x) in a Rolle's theorem verification and evaluate f'(0).",
+        "hi": "एक रोले प्रमेय सत्यापन में f(x) = 6 sin(6x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q112",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 2x) / (4x) during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान सीमा lim_{x→0} ln(1 + 2x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q113",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^2 − 16) / (x − 4) in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में lim_{x→4} (x^2 − 16) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q114",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(6x) for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए lim_{x→0} sin(4x) / sin(6x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q115",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (5x² + 5x + 5) / (4x² − 2x + 7) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में lim_{x→∞} (5x² + 5x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q116",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 4x³ + 5x² + 6x − 9 during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान बहुपद f(x) = 4x³ + 5x² + 6x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q117",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a local-extremum problem, compute f'(0) for f(x) = (3x + 4) / (1x + 2).",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में भागफल नियम से f(x) = (3x + 4) / (1x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q118",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(6x) + 4 cos(2x) in an implicit differentiation task and evaluate f'(0).",
+        "hi": "एक अस्पष्ट अवकलन कार्य में f(x) = 4 sin(6x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q119",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 5x) / (4x) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए सीमा lim_{x→0} ln(1 + 5x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q120",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^4 − 256) / (x − 4) in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में lim_{x→4} (x^4 − 256) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q121",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(7x) / sin(6x) during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान lim_{x→0} sin(7x) / sin(6x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q122",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (8x² + 3x + 5) / (4x² − 2x + 7) in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में lim_{x→∞} (8x² + 3x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q123",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 2x³ + 5x² + 4x − 9 for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए बहुपद f(x) = 2x³ + 5x² + 4x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q124",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a normal-vector plane problem, compute f'(0) for f(x) = (3x + 4) / (2x + 2).",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में भागफल नियम से f(x) = (3x + 4) / (2x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q125",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(6x) + 6 cos(2x) in a concavity inflection check and evaluate f'(0).",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में f(x) = 2 sin(6x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q126",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 8x) / (4x) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान सीमा lim_{x→0} ln(1 + 8x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q127",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^2 − 16) / (x − 4) in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में lim_{x→4} (x^2 − 16) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q128",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(3x) / sin(7x) in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में lim_{x→0} sin(3x) / sin(7x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "10/7",
+          "hi": "10/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q129",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 5x + 5) / (5x² − 2x + 7) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए lim_{x→∞} (4x² + 5x + 5) / (5x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q130",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 6x² + 8x − 9 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में बहुपद f(x) = 4x³ + 6x² + 8x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q131",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a limit evaluation exercise, compute f'(0) for f(x) = (3x + 1) / (3x + 3).",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान भागफल नियम से f(x) = (3x + 1) / (3x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q132",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(7x) + 4 cos(2x) in a differential curve analysis and evaluate f'(0).",
+        "hi": "एक अवकल वक्र विश्लेषण में f(x) = 6 sin(7x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q133",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (5x) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर सीमा lim_{x→0} ln(1 + 4x) / (5x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q134",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→5} (x^4 − 625) / (x − 5) in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में lim_{x→5} (x^4 − 625) / (x − 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "505",
+          "hi": "505"
+        },
+        {
+          "en": "496",
+          "hi": "496"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q135",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(7x) for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए lim_{x→0} sin(6x) / sin(7x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "13/7",
+          "hi": "13/7"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q136",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 3x + 5) / (5x² − 2x + 7) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान lim_{x→∞} (7x² + 3x + 5) / (5x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q137",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 6x² + 6x − 9 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में बहुपद f(x) = 2x³ + 6x² + 6x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q138",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a discrete-set relation problem, compute f'(0) for f(x) = (3x + 1) / (1x + 3).",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में भागफल नियम से f(x) = (3x + 1) / (1x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-8/9",
+          "hi": "-8/9"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q139",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(7x) + 6 cos(2x) in a normal-line geometry problem and evaluate f'(0).",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में f(x) = 4 sin(7x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q140",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (5x) for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए सीमा lim_{x→0} ln(1 + 7x) / (5x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q141",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→5} (x^2 − 25) / (x − 5) in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में lim_{x→5} (x^2 − 25) / (x − 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q142",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(7x) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर lim_{x→0} sin(2x) / sin(7x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9/7",
+          "hi": "9/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q143",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 5x + 5) / (5x² − 2x + 7) during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान lim_{x→∞} (3x² + 5x + 5) / (5x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q144",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 6x² + 4x − 9 in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में बहुपद f(x) = 4x³ + 6x² + 4x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q145",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a focal-chord analysis, compute f'(0) for f(x) = (3x + 1) / (2x + 3).",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान भागफल नियम से f(x) = (3x + 1) / (2x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "-7/9",
+          "hi": "-7/9"
+        },
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q146",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(7x) + 4 cos(2x) for a skew-line geometry check and evaluate f'(0).",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए f(x) = 2 sin(7x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q147",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (5x) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में सीमा lim_{x→0} ln(1 + 3x) / (5x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q148",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→5} (x^4 − 625) / (x − 5) during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान lim_{x→5} (x^4 − 625) / (x − 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "505",
+          "hi": "505"
+        },
+        {
+          "en": "496",
+          "hi": "496"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q149",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(5x) / sin(7x) in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में lim_{x→0} sin(5x) / sin(7x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "12/7",
+          "hi": "12/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q150",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (6x² + 3x + 5) / (5x² − 2x + 7) for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए lim_{x→∞} (6x² + 3x + 5) / (5x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "11/5",
+          "hi": "11/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "At how many real points is the function f(x) = (x − 1) |x² − 1| NOT differentiable?",
+        "hi": "फलन f(x) = (x − 1) |x² − 1| कितने वास्तविक बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Let f(x) = (x + 1)(x + 2)···(x + 3). Find the value of f'(0).",
+        "hi": "यदि f(x) = (x + 1)(x + 2)···(x + 3) है, तो f'(0) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q153",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 6x² + 8x − 9 in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में बहुपद f(x) = 2x³ + 6x² + 8x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q154",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a composition-of-maps check, compute f'(0) for f(x) = (3x + 1) / (3x + 3).",
+        "hi": "एक फलन-संयोजन जाँच के लिए भागफल नियम से f(x) = (3x + 1) / (3x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q155",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(7x) + 6 cos(2x) during a differentiability corner test and evaluate f'(0).",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान f(x) = 6 sin(7x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q156",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 6x) / (5x) in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में सीमा lim_{x→0} ln(1 + 6x) / (5x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "11/5",
+          "hi": "11/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q157",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→5} (x^2 − 25) / (x − 5) for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए lim_{x→5} (x^2 − 25) / (x − 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q158",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(8x) / sin(7x) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में lim_{x→0} sin(8x) / sin(7x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "15/7",
+          "hi": "15/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q159",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (2x² + 5x + 5) / (5x² − 2x + 7) during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान lim_{x→∞} (2x² + 5x + 5) / (5x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q160",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 6x² + 6x − 9 in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में बहुपद f(x) = 4x³ + 6x² + 6x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q161",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a symmetric-relation audit, compute f'(0) for f(x) = (3x + 1) / (1x + 3).",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान भागफल नियम से f(x) = (3x + 1) / (1x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "-8/9",
+          "hi": "-8/9"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q162",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(3x) + 4 cos(2x) in a real-analysis problem and evaluate f'(0).",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में f(x) = 4 sin(3x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q163",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 2x) / (1x) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए सीमा lim_{x→0} ln(1 + 2x) / (1x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q164",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→1} (x^4 − 1) / (x − 1) in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में lim_{x→1} (x^4 − 1) / (x − 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q165",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(8x) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर lim_{x→0} sin(4x) / sin(8x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q166",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (5x² + 3x + 5) / (1x² − 2x + 7) in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में lim_{x→∞} (5x² + 3x + 5) / (1x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q167",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 2x² + 4x − 9 during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान बहुपद f(x) = 2x³ + 2x² + 4x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q168",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule across a restricted real domain, compute f'(0) for f(x) = (3x + 2) / (2x + 4).",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर भागफल नियम से f(x) = (3x + 2) / (2x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q169",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(3x) + 6 cos(2x) for an Olympiad algebra question and evaluate f'(0).",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए f(x) = 2 sin(3x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q170",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 5x) / (1x) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान सीमा lim_{x→0} ln(1 + 5x) / (1x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q171",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→1} (x^2 − 1) / (x − 1) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में lim_{x→1} (x^2 − 1) / (x − 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q172",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(7x) / sin(8x) with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ lim_{x→0} sin(7x) / sin(8x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q173",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (8x² + 5x + 5) / (1x² − 2x + 7) for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए lim_{x→∞} (8x² + 5x + 5) / (1x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q174",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 2x² + 8x − 9 in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में बहुपद f(x) = 4x³ + 2x² + 8x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q175",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(6x)) / x² during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान lim_{x→0} (1 − cos(6x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q176",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a bijective function check, compute f'(0) for f(x) = (3x + 2) / (3x + 4).",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए भागफल नियम से f(x) = (3x + 2) / (3x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "-3/8",
+          "hi": "-3/8"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q177",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(3x) + 4 cos(2x) within a standard Cartesian frame and evaluate f'(0).",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर f(x) = 6 sin(3x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q178",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 8x) / (1x) during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान सीमा lim_{x→0} ln(1 + 8x) / (1x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q179",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→1} (x^4 − 1) / (x − 1) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में lim_{x→1} (x^4 − 1) / (x − 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q180",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(3x) / sin(8x) for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए lim_{x→0} sin(3x) / sin(8x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "11/8",
+          "hi": "11/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q181",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 3x + 5) / (1x² − 2x + 7) in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में lim_{x→∞} (4x² + 3x + 5) / (1x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q182",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 2x² + 6x − 9 during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान बहुपद f(x) = 2x³ + 2x² + 6x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q183",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a tangent-slope computation, compute f'(0) for f(x) = (3x + 2) / (1x + 4).",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में भागफल नियम से f(x) = (3x + 2) / (1x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "-5/8",
+          "hi": "-5/8"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q184",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(3x) + 6 cos(2x) in a L'Hopital indeterminacy check and evaluate f'(0).",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में f(x) = 4 sin(3x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q185",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (1x) for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए सीमा lim_{x→0} ln(1 + 4x) / (1x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q186",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→1} (x^2 − 1) / (x − 1) in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में lim_{x→1} (x^2 − 1) / (x − 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q187",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(8x) during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान lim_{x→0} sin(6x) / sin(8x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q188",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 5x + 5) / (1x² − 2x + 7) in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में lim_{x→∞} (7x² + 5x + 5) / (1x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q189",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 2x² + 4x − 9 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए बहुपद f(x) = 4x³ + 2x² + 4x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "124",
+          "hi": "124"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q190",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Cosine Half-Angle Limit",
+      "question": {
+        "en": "Evaluate lim_{x→0} (1 − cos(2x)) / x² in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में lim_{x→0} (1 − cos(2x)) / x² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q191",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a foot-of-perpendicular problem, compute f'(0) for f(x) = (3x + 2) / (2x + 4).",
+        "hi": "एक लंब-पाद प्रश्न में भागफल नियम से f(x) = (3x + 2) / (2x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q192",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(3x) + 4 cos(2x) in a mean-value-theorem check and evaluate f'(0).",
+        "hi": "एक माध्य-मान प्रमेय जाँच में f(x) = 2 sin(3x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q193",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (1x) during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान सीमा lim_{x→0} ln(1 + 7x) / (1x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q194",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→1} (x^4 − 1) / (x − 1) in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में lim_{x→1} (x^4 − 1) / (x − 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q195",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(8x) for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए lim_{x→0} sin(2x) / sin(8x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q196",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 3x + 5) / (1x² − 2x + 7) in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में lim_{x→∞} (3x² + 3x + 5) / (1x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q197",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 2x² + 8x − 9 during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान बहुपद f(x) = 2x³ + 2x² + 8x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q198",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a coordinate-plane locus, compute f'(0) for f(x) = (3x + 3) / (3x + 2).",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए भागफल नियम से f(x) = (3x + 3) / (3x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q199",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(4x) + 6 cos(2x) within an algebraic mapping study and evaluate f'(0).",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर f(x) = 6 sin(4x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q200",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (2x) in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में सीमा lim_{x→0} ln(1 + 3x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q201",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q202",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(5x) / sin(3x) for a JEE Main calculus set.",
+        "hi": "एक JEE Main कलन सेट के लिए lim_{x→0} sin(5x) / sin(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q203",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (6x² + 5x + 5) / (2x² − 2x + 7) in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में lim_{x→∞} (6x² + 5x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q204",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 4x³ + 3x² + 6x − 9 across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर बहुपद f(x) = 4x³ + 3x² + 6x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q205",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a continuity boundary test, compute f'(0) for f(x) = (3x + 3) / (1x + 2).",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान भागफल नियम से f(x) = (3x + 3) / (1x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q206",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(4x) + 4 cos(2x) with a smooth polynomial curve and evaluate f'(0).",
+        "hi": "एक चिकने बहुपद वक्र के साथ f(x) = 4 sin(4x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q207",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 6x) / (2x) for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए सीमा lim_{x→0} ln(1 + 6x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q208",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^4 − 16) / (x − 2) in a discrete-set relation problem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में lim_{x→2} (x^4 − 16) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q209",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(8x) / sin(3x) during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान lim_{x→0} sin(8x) / sin(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q210",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (2x² + 3x + 5) / (2x² − 2x + 7) in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में lim_{x→∞} (2x² + 3x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q211",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 2x³ + 3x² + 4x − 9 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए बहुपद f(x) = 2x³ + 3x² + 4x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q212",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a second-derivative test, compute f'(0) for f(x) = (4x + 3) / (2x + 2).",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान भागफल नियम से f(x) = (4x + 3) / (2x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q213",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(4x) + 6 cos(2x) for a plane-distance computation and evaluate f'(0).",
+        "hi": "एक समतल-दूरी गणना के लिए f(x) = 2 sin(4x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q214",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 2x) / (2x) in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में सीमा lim_{x→0} ln(1 + 2x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q215",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q216",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(3x) in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में lim_{x→0} sin(4x) / sin(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q217",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 4x³ + 3x² + 8x − 9 in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में बहुपद f(x) = 4x³ + 3x² + 8x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q218",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a direction-cosine identity, compute f'(0) for f(x) = (3x + 3) / (3x + 2).",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए भागफल नियम से f(x) = (3x + 3) / (3x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q219",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(4x) + 4 cos(2x) during a parabolic-vertex study and evaluate f'(0).",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान f(x) = 6 sin(4x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q220",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 5x) / (2x) in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में सीमा lim_{x→0} ln(1 + 5x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q221",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^4 − 16) / (x − 2) for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए lim_{x→2} (x^4 − 16) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q222",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(7x) / sin(3x) in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में lim_{x→0} sin(7x) / sin(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q223",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (8x² + 3x + 5) / (2x² − 2x + 7) during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान lim_{x→∞} (8x² + 3x + 5) / (2x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q224",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 2x³ + 3x² + 6x − 9 in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में बहुपद f(x) = 2x³ + 3x² + 6x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q225",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a domain-range evaluation, compute f'(0) for f(x) = (3x + 3) / (1x + 2).",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान भागफल नियम से f(x) = (3x + 3) / (1x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Exponential limit): Evaluate lim_{x→0} (cos(2x))^{1/x²}.",
+        "hi": "ओलंपियाड स्तर: सीमा lim_{x→0} (cos(2x))^{1/x²} का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^{-2}",
+          "hi": "e^{-2}"
+        },
+        {
+          "en": "e^{2}",
+          "hi": "e^{2}"
+        },
+        {
+          "en": "e^{-4}",
+          "hi": "e^{-4}"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (First-principles calculus): A differentiable function f: ℝ → ℝ satisfies f(x + y) = f(x) + f(y) + x²y + xy² for all x, y and lim_{h→0} f(h)/h = 1. Find f(3).",
+        "hi": "ओलंपियाड स्तर: एक अवकलनीय फलन f: ℝ → ℝ समीकरण f(x + y) = f(x) + f(y) + x²y + xy² तथा lim_{h→0} f(h)/h = 1 को संतुष्ट करता है। f(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q228",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(4x) + 6 cos(2x) for a trigonometric-limit problem and evaluate f'(0).",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए f(x) = 4 sin(4x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q229",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 8x) / (2x) in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में सीमा lim_{x→0} ln(1 + 8x) / (2x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q230",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→2} (x^2 − 4) / (x − 2) during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान lim_{x→2} (x^2 − 4) / (x − 2) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q231",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(3x) in a standard NCERT mathematics drill.",
+        "hi": "एक मानक NCERT गणित अभ्यास में lim_{x→0} sin(4x) / sin(3x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q232",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 5x + 5) / (3x² − 2x + 7) in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में lim_{x→∞} (4x² + 5x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q233",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 4x² + 4x − 9 for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए बहुपद f(x) = 4x³ + 4x² + 4x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q234",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a 3D spatial geometry model, compute f'(0) for f(x) = (3x + 4) / (2x + 3).",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में भागफल नियम से f(x) = (3x + 4) / (2x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/9",
+          "hi": "-1/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q235",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(5x) + 4 cos(2x) for a JEE Main calculus set and evaluate f'(0).",
+        "hi": "एक JEE Main कलन सेट के लिए f(x) = 2 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q236",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (3x) in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में सीमा lim_{x→0} ln(1 + 4x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q237",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^4 − 81) / (x − 3) across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर lim_{x→3} (x^4 − 81) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q238",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(4x) in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में lim_{x→0} sin(6x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q239",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 3x + 5) / (3x² − 2x + 7) for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए lim_{x→∞} (7x² + 3x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q240",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 4x² + 8x − 9 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान बहुपद f(x) = 2x³ + 4x² + 8x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q241",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a monotonicity sign check, compute f'(0) for f(x) = (3x + 4) / (3x + 3).",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए भागफल नियम से f(x) = (3x + 4) / (3x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q242",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(5x) + 6 cos(2x) during an eccentricity calculation and evaluate f'(0).",
+        "hi": "एक उत्केंद्रता गणना के दौरान f(x) = 6 sin(5x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q243",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (3x) in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में सीमा lim_{x→0} ln(1 + 7x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q244",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^2 − 9) / (x − 3) for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए lim_{x→3} (x^2 − 9) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q245",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(4x) in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में lim_{x→0} sin(2x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q246",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 5x + 5) / (3x² − 2x + 7) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर lim_{x→∞} (3x² + 5x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q247",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 4x² + 6x − 9 during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान बहुपद f(x) = 4x³ + 4x² + 6x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q248",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a Rolle's theorem verification, compute f'(0) for f(x) = (3x + 4) / (1x + 3).",
+        "hi": "एक रोले प्रमेय सत्यापन में भागफल नियम से f(x) = (3x + 4) / (1x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "-5/9",
+          "hi": "-5/9"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q249",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(5x) + 4 cos(2x) in an inverse-mapping exercise and evaluate f'(0).",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में f(x) = 4 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q250",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (3x) for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए सीमा lim_{x→0} ln(1 + 3x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q251",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^4 − 81) / (x − 3) in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में lim_{x→3} (x^4 − 81) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q252",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(5x) / sin(4x) during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान lim_{x→0} sin(5x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q253",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (6x² + 3x + 5) / (3x² − 2x + 7) in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में lim_{x→∞} (6x² + 3x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q254",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 2x³ + 4x² + 4x − 9 for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए बहुपद f(x) = 2x³ + 4x² + 4x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q255",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in an implicit differentiation task, compute f'(0) for f(x) = (3x + 4) / (2x + 3).",
+        "hi": "एक अस्पष्ट अवकलन कार्य में भागफल नियम से f(x) = (3x + 4) / (2x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/9",
+          "hi": "-1/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q256",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(5x) + 6 cos(2x) in a hyperbolic-asymptote check and evaluate f'(0).",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में f(x) = 2 sin(5x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q257",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 6x) / (3x) during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान सीमा lim_{x→0} ln(1 + 6x) / (3x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q258",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→3} (x^2 − 9) / (x − 3) in a foot-of-perpendicular problem.",
+        "hi": "एक लंब-पाद प्रश्न में lim_{x→3} (x^2 − 9) / (x − 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q259",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(8x) / sin(4x) for an ellipse-focus calculation.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए lim_{x→0} sin(8x) / sin(4x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q260",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (2x² + 5x + 5) / (3x² − 2x + 7) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में lim_{x→∞} (2x² + 5x + 5) / (3x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q261",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(2) for the polynomial f(x) = 4x³ + 4x² + 8x − 9 during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान बहुपद f(x) = 4x³ + 4x² + 8x − 9 के लिए f'(2) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q262",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a concavity inflection check, compute f'(0) for f(x) = (3x + 4) / (3x + 3).",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में भागफल नियम से f(x) = (3x + 4) / (3x + 3) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q263",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(5x) + 4 cos(2x) in a standard NCERT mathematics drill and evaluate f'(0).",
+        "hi": "एक मानक NCERT गणित अभ्यास में f(x) = 6 sin(5x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q264",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 2x) / (4x) in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में सीमा lim_{x→0} ln(1 + 2x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q265",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^4 − 256) / (x − 4) for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए lim_{x→4} (x^4 − 256) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q266",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(4x) / sin(5x) in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में lim_{x→0} sin(4x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q267",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (5x² + 3x + 5) / (4x² − 2x + 7) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर lim_{x→∞} (5x² + 3x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q268",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 5x² + 6x − 9 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में बहुपद f(x) = 2x³ + 5x² + 6x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q269",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a differential curve analysis, compute f'(0) for f(x) = (3x + 1) / (1x + 4).",
+        "hi": "एक अवकल वक्र विश्लेषण में भागफल नियम से f(x) = (3x + 1) / (1x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-11/16",
+          "hi": "-11/16"
+        },
+        {
+          "en": "11/8",
+          "hi": "11/8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11/16",
+          "hi": "11/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q270",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(6x) + 6 cos(2x) in a conic-section tangent check and evaluate f'(0).",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में f(x) = 4 sin(6x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q271",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 5x) / (4x) for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए सीमा lim_{x→0} ln(1 + 5x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q272",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^2 − 16) / (x − 4) during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान lim_{x→4} (x^2 − 16) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q273",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(7x) / sin(5x) in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में lim_{x→0} sin(7x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q274",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (8x² + 5x + 5) / (4x² − 2x + 7) with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ lim_{x→∞} (8x² + 5x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q275",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 5x² + 4x − 9 for a monotonicity sign check.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए बहुपद f(x) = 4x³ + 5x² + 4x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "146",
+          "hi": "146"
+        },
+        {
+          "en": "139",
+          "hi": "139"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "142",
+          "hi": "142"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q276",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a normal-line geometry problem, compute f'(0) for f(x) = (3x + 1) / (2x + 4).",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में भागफल नियम से f(x) = (3x + 1) / (2x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "-5/8",
+          "hi": "-5/8"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q277",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(6x) + 4 cos(2x) in a rate-of-change application and evaluate f'(0).",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में f(x) = 2 sin(6x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q278",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 8x) / (4x) within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर सीमा lim_{x→0} ln(1 + 8x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q279",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^4 − 256) / (x − 4) during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान lim_{x→4} (x^4 − 256) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q280",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(3x) / sin(5x) in a parametric curve investigation.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में lim_{x→0} sin(3x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q281",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (4x² + 3x + 5) / (4x² − 2x + 7) for a plane-distance computation.",
+        "hi": "एक समतल-दूरी गणना के लिए lim_{x→∞} (4x² + 3x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q282",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 5x² + 8x − 9 in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में बहुपद f(x) = 2x³ + 5x² + 8x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q283",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule for a skew-line geometry check, compute f'(0) for f(x) = (3x + 1) / (3x + 4).",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए भागफल नियम से f(x) = (3x + 1) / (3x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-9/16",
+          "hi": "-9/16"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q284",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 6 sin(6x) + 6 cos(2x) during an equivalence-class count and evaluate f'(0).",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान f(x) = 6 sin(6x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q285",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 4x) / (4x) in a L'Hopital indeterminacy check.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में सीमा lim_{x→0} ln(1 + 4x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q286",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^2 − 16) / (x − 4) for a direction-cosine identity.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए lim_{x→4} (x^2 − 16) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q287",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(6x) / sin(5x) in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में lim_{x→0} sin(6x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "11/5",
+          "hi": "11/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q288",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (7x² + 5x + 5) / (4x² − 2x + 7) during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान lim_{x→∞} (7x² + 5x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q289",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 4x³ + 5x² + 6x − 9 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में बहुपद f(x) = 4x³ + 5x² + 6x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "148",
+          "hi": "148"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q290",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule during a differentiability corner test, compute f'(0) for f(x) = (3x + 1) / (1x + 4).",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान भागफल नियम से f(x) = (3x + 1) / (1x + 4) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11/16",
+          "hi": "11/16"
+        },
+        {
+          "en": "-11/16",
+          "hi": "-11/16"
+        },
+        {
+          "en": "11/8",
+          "hi": "11/8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q291",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 4 sin(6x) + 4 cos(2x) for an ellipse-focus calculation and evaluate f'(0).",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए f(x) = 4 sin(6x) + 4 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q292",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 7x) / (4x) in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में सीमा lim_{x→0} ln(1 + 7x) / (4x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q293",
+      "difficulty": "Easy",
+      "topic": "Algebraic Limits",
+      "subtopic": "Standard Power Limit",
+      "question": {
+        "en": "Evaluate lim_{x→4} (x^4 − 256) / (x − 4) during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान lim_{x→4} (x^4 − 256) / (x − 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260",
+          "hi": "260"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q294",
+      "difficulty": "Easy",
+      "topic": "Trigonometric Limits",
+      "subtopic": "Sine Ratio Limit",
+      "question": {
+        "en": "Compute lim_{x→0} sin(2x) / sin(5x) in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में lim_{x→0} sin(2x) / sin(5x) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q295",
+      "difficulty": "Easy",
+      "topic": "Limits at Infinity",
+      "subtopic": "Rational Leading Ratio",
+      "question": {
+        "en": "Determine lim_{x→∞} (3x² + 3x + 5) / (4x² − 2x + 7) for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए lim_{x→∞} (3x² + 3x + 5) / (4x² − 2x + 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q296",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(3) for the polynomial f(x) = 2x³ + 5x² + 4x − 9 in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में बहुपद f(x) = 2x³ + 5x² + 4x − 9 के लिए f'(3) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q297",
+      "difficulty": "Hard",
+      "topic": "Differentiation",
+      "subtopic": "Quotient Rule at Origin",
+      "question": {
+        "en": "Using the quotient rule in a real-analysis problem, compute f'(0) for f(x) = (3x + 2) / (2x + 2).",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में भागफल नियम से f(x) = (3x + 2) / (2x + 2) के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q298",
+      "difficulty": "Medium",
+      "topic": "Trigonometric Derivatives",
+      "subtopic": "Derivative at Zero",
+      "question": {
+        "en": "Differentiate f(x) = 2 sin(7x) + 6 cos(2x) in a calculus optimization drill and evaluate f'(0).",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में f(x) = 2 sin(7x) + 6 cos(2x) का अवकलन कर f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q299",
+      "difficulty": "Medium",
+      "topic": "Logarithmic Limits",
+      "subtopic": "Logarithmic Scaling",
+      "question": {
+        "en": "Find the exact limit lim_{x→0} ln(1 + 3x) / (5x) within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर सीमा lim_{x→0} ln(1 + 3x) / (5x) का सटीक मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-limits-derivatives_Q300",
+      "difficulty": "Easy",
+      "topic": "Differentiation",
+      "subtopic": "Polynomial Derivative",
+      "question": {
+        "en": "Find f'(1) for the polynomial f(x) = 4x³ + 6x² + 8x − 9 in a differential curve analysis.",
+        "hi": "एक अवकल वक्र विश्लेषण में बहुपद f(x) = 4x³ + 6x² + 8x − 9 के लिए f'(1) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-limits-derivatives_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 − cos(2x) = 2 sin²(2x/2) ~ 2(2x/2)² = (4/2)x². Dividing by x² gives 2.",
+        "hi": "1 − cos(2x) = 2 sin²(2x/2) से सीमा का मान 2²/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Use 1 − cos θ = 2 sin²(θ/2).",
+          "Limit = 2²/2 = 2."
+        ],
+        "hi": [
+          "1 − cos θ = 2 sin²(θ/2) लागू करें।",
+          "सीमा = 2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By quotient rule, f'(x) = (2·2 − 1·1) / (1x + 2)². At x = 0, f'(0) = 3/4 = 3/4.",
+        "hi": "भागफल नियम से f'(0) = (2×2 − 1×1) / 2² = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "Apply quotient rule (u'v − uv')/v².",
+          "Evaluate at x = 0 ⇒ 3/4."
+        ],
+        "hi": [
+          "भागफल नियम लागू करें।",
+          "f'(0) = 3/4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By squeeze theorem (or Maclaurin series sin x = x − x³/6 + ...), (sin x)/x → 1 as x → 0 in radians.",
+        "hi": "सैंडविच प्रमेय से रेडियन में x → 0 पर (sin x)/x → 1 होता है।"
+      },
+      "steps": {
+        "en": [
+          "By squeeze theorem (or Maclaurin series sin x = x − x³/6 + ...), (sin x)/x → 1 as x → 0 in radians."
+        ],
+        "hi": [
+          "सैंडविच प्रमेय से रेडियन में x → 0 पर (sin x)/x → 1 होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using eˣ = 1 + x + x²/2! + ..., (eˣ − 1)/x = 1 + x/2! + ... → 1 as x → 0.",
+        "hi": "eˣ के प्रसार से (eˣ − 1)/x → 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using eˣ = 1 + x + x²/2! + ..., (eˣ − 1)/x = 1 + x/2! + ... → 1 as x → 0."
+        ],
+        "hi": [
+          "eˣ के प्रसार से (eˣ − 1)/x → 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Existence of a limit at x = a depends on LHL = RHL = L regardless of whether f(a) is defined.",
+        "hi": "x = a पर सीमा के अस्तित्व के लिए LHL = RHL = L होना आवश्यक और पर्याप्त है।"
+      },
+      "steps": {
+        "en": [
+          "Existence of a limit at x = a depends on LHL = RHL = L regardless of whether f(a) is defined."
+        ],
+        "hi": [
+          "x = a पर सीमा के अस्तित्व के लिए LHL = RHL = L होना आवश्यक और पर्याप्त है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Taking the natural log gives n ln(1 + 1/n) → 1 as n → ∞, so the limit is e¹ = e.",
+        "hi": "लघुगणक लेने पर n ln(1 + 1/n) → 1 मिलता है, अतः सीमा e होती है।"
+      },
+      "steps": {
+        "en": [
+          "Taking the natural log gives n ln(1 + 1/n) → 1 as n → ∞, so the limit is e¹ = e."
+        ],
+        "hi": [
+          "लघुगणक लेने पर n ln(1 + 1/n) → 1 मिलता है, अतः सीमा e होती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "LHD = lim_{h→0⁻} |h|/h = −1 whereas RHD = lim_{h→0⁺} |h|/h = +1, creating a sharp corner at x = 0.",
+        "hi": "x = 0 पर बायाँ अवकलज −1 तथा दायाँ अवकलज +1 होने से एक नुकीला कोना बनता है और अवकलज अस्तित्व में नहीं रहता।"
+      },
+      "steps": {
+        "en": [
+          "LHD = lim_{h→0⁻} |h|/h = −1 whereas RHD = lim_{h→0⁺} |h|/h = +1, creating a sharp corner at x = 0."
+        ],
+        "hi": [
+          "x = 0 पर बायाँ अवकलज −1 तथा दायाँ अवकलज +1 होने से एक नुकीला कोना बनता है और अवकलज अस्तित्व में नहीं रहता।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying the product rule to u · v⁻¹ gives u' v⁻¹ − u v⁻² v' = (v u' − u v') / v².",
+        "hi": "गुणन नियम को u · v⁻¹ पर लगाने से (v u' − u v') / v² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Applying the product rule to u · v⁻¹ gives u' v⁻¹ − u v⁻² v' = (v u' − u v') / v²."
+        ],
+        "hi": [
+          "गुणन नियम को u · v⁻¹ पर लगाने से (v u' − u v') / v² प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (3·1)/(4·1) = 3/4.",
+        "hi": "अंश व हर को x से भाग देने पर 3/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (3·1)/(4·1) = 3/4."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q011": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/2 = 2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/2 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/2 = 2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/2 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 12x² + 6x + 6; at x = 2, f'(2) = 66.",
+        "hi": "f'(x) = 12x² + 6x + 6 में x = 2 रखने पर 66 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 6x + 6; at x = 2, f'(2) = 66."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 6x + 6 में x = 2 रखने पर 66 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18.",
+        "hi": "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18."
+        ],
+        "hi": [
+          "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing (7/2) · (e^(7x) − 1)/(7x) yields (7/2)×1 = 7/2.",
+        "hi": "मानक घातांकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (7/2) · (e^(7x) − 1)/(7x) yields (7/2)×1 = 7/2."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 2·1) / 3² = 7/9 = 7/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 2·1)/3² = 7/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 2·1) / 3² = 7/9 = 7/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 2·1)/3² = 7/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9.",
+        "hi": "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9."
+        ],
+        "hi": [
+          "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 16 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 16.",
+        "hi": "f'(x) = 16 cos(4x) − 8 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 16 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 16."
+        ],
+        "hi": [
+          "f'(x) = 16 cos(4x) − 8 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/2)×1 = 2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/2)×1 = 2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(4·1) = 3/2.",
+        "hi": "अंश व हर को x से भाग देने पर 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(4·1) = 3/2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/2 = 7/2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/2 = 7/2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/2 = 7/2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/2 = 7/2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 6x + 4; at x = 2, f'(2) = 40.",
+        "hi": "f'(x) = 6x² + 6x + 4 में x = 2 रखने पर 40 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 6x + 4; at x = 2, f'(2) = 40."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 6x + 4 में x = 2 रखने पर 40 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 − cos(8x) = 2 sin²(8x/2), so the limit equals 2·(8/2)² = 8²/2 = 32.",
+        "hi": "1 − cos(8x) = 2 sin²(8x/2) से सीमा 8²/2 = 32 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(8x) = 2 sin²(8x/2), so the limit equals 2·(8/2)² = 8²/2 = 32."
+        ],
+        "hi": [
+          "1 − cos(8x) = 2 sin²(8x/2) से सीमा 8²/2 = 32 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q024": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing (5/2) · (e^(5x) − 1)/(5x) yields (5/2)×1 = 5/2.",
+        "hi": "मानक घातांकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (5/2) · (e^(5x) − 1)/(5x) yields (5/2)×1 = 5/2."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 2·2) / 3² = 5/9 = 5/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 2·2)/3² = 5/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 2·2) / 3² = 5/9 = 5/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 2·2)/3² = 5/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9.",
+        "hi": "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9."
+        ],
+        "hi": [
+          "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 8 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 8.",
+        "hi": "f'(x) = 8 cos(4x) − 12 sin(2x) में x = 0 रखने पर 8 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 8 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 8."
+        ],
+        "hi": [
+          "f'(x) = 8 cos(4x) − 12 sin(2x) में x = 0 रखने पर 8 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/2)×1 = 7/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/2)×1 = 7/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(4·1) = 1/2.",
+        "hi": "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(4·1) = 1/2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/2 = 3/2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/2 = 3/2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/2 = 3/2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/2 = 3/2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 12x² + 6x + 8; at x = 2, f'(2) = 68.",
+        "hi": "f'(x) = 12x² + 6x + 8 में x = 2 रखने पर 68 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 6x + 8; at x = 2, f'(2) = 68."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 6x + 8 में x = 2 रखने पर 68 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 − cos(2x) = 2 sin²(2x/2), so the limit equals 2·(2/2)² = 2²/2 = 2.",
+        "hi": "1 − cos(2x) = 2 sin²(2x/2) से सीमा 2²/2 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(2x) = 2 sin²(2x/2), so the limit equals 2·(2/2)² = 2²/2 = 2."
+        ],
+        "hi": [
+          "1 − cos(2x) = 2 sin²(2x/2) से सीमा 2²/2 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing (3/2) · (e^(3x) − 1)/(3x) yields (3/2)×1 = 3/2.",
+        "hi": "मानक घातांकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (3/2) · (e^(3x) − 1)/(3x) yields (3/2)×1 = 3/2."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 2·3) / 3² = 3/9 = 1/3.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 2·3)/3² = 1/3।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 2·3) / 3² = 3/9 = 1/3."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 2·3)/3² = 1/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9.",
+        "hi": "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9."
+        ],
+        "hi": [
+          "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 24 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(4x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(4x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/2)×1 = 3/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/2)×1 = 3/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (5·1)/(4·1) = 5/4.",
+        "hi": "अंश व हर को x से भाग देने पर 5/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (5·1)/(4·1) = 5/4."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 5/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/2 = 3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/2 = 3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/2 = 3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/2 = 3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 6x + 6; at x = 2, f'(2) = 42.",
+        "hi": "f'(x) = 6x² + 6x + 6 में x = 2 रखने पर 42 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 6x + 6; at x = 2, f'(2) = 42."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 6x + 6 में x = 2 रखने पर 42 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 − cos(4x) = 2 sin²(4x/2), so the limit equals 2·(4/2)² = 4²/2 = 8.",
+        "hi": "1 − cos(4x) = 2 sin²(4x/2) से सीमा 4²/2 = 8 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(4x) = 2 sin²(4x/2), so the limit equals 2·(4/2)² = 4²/2 = 8."
+        ],
+        "hi": [
+          "1 − cos(4x) = 2 sin²(4x/2) से सीमा 4²/2 = 8 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing (7/2) · (e^(7x) − 1)/(7x) yields (7/2)×1 = 7/2.",
+        "hi": "मानक घातांकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (7/2) · (e^(7x) − 1)/(7x) yields (7/2)×1 = 7/2."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 7/2 = 7/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 2·1) / 3² = 7/9 = 7/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 2·1)/3² = 7/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 2·1) / 3² = 7/9 = 7/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 2·1)/3² = 7/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9.",
+        "hi": "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→∞} (1 + a/x)^(bx) = e^(ab) gives e^(3×3) = e^9."
+        ],
+        "hi": [
+          "अनिर्धार्य रूप 1^∞ के सूत्र से मान e^(3×3) = e^9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 16 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 16.",
+        "hi": "f'(x) = 16 cos(4x) − 12 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 16 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 16."
+        ],
+        "hi": [
+          "f'(x) = 16 cos(4x) − 12 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/2)×1 = 3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 6/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/2)×1 = 3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 6/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (8·1)/(4·1) = 2.",
+        "hi": "अंश व हर को x से भाग देने पर 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (8·1)/(4·1) = 2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/2 = 1.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/2 = 1 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/2 = 1."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/2 = 1 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 12x² + 6x + 4; at x = 2, f'(2) = 64.",
+        "hi": "f'(x) = 12x² + 6x + 4 में x = 2 रखने पर 64 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 6x + 4; at x = 2, f'(2) = 64."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 6x + 4 में x = 2 रखने पर 64 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18.",
+        "hi": "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18."
+        ],
+        "hi": [
+          "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing (5/2) · (e^(5x) − 1)/(5x) yields (5/2)×1 = 5/2.",
+        "hi": "मानक घातांकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (5/2) · (e^(5x) − 1)/(5x) yields (5/2)×1 = 5/2."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 2·2) / 3² = 5/9 = 5/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 2·2)/3² = 5/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 2·2) / 3² = 5/9 = 5/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 2·2)/3² = 5/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 10 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 10.",
+        "hi": "f'(x) = 10 cos(5x) − 8 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 10 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 10."
+        ],
+        "hi": [
+          "f'(x) = 10 cos(5x) − 8 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/3)×1 = 2/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 2/3 = 2/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/3)×1 = 2/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 2/3 = 2/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(5·1) = 4/5.",
+        "hi": "अंश व हर को x से भाग देने पर 4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(5·1) = 4/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/3 = 5/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/3 = 5/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/3 = 5/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/3 = 5/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 6x² + 8x + 8; at x = 3, f'(3) = 86.",
+        "hi": "f'(x) = 6x² + 8x + 8 में x = 3 रखने पर 86 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 8x + 8; at x = 3, f'(3) = 86."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 8x + 8 में x = 3 रखने पर 86 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Writing (3/3) · (e^(3x) − 1)/(3x) yields (3/3)×1 = 1.",
+        "hi": "मानक घातांकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (3/3) · (e^(3x) − 1)/(3x) yields (3/3)×1 = 1."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 3·3) / 4² = 3/16 = 3/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 3·3)/4² = 3/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 3·3) / 4² = 3/16 = 3/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 3·3)/4² = 3/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 30 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 30.",
+        "hi": "f'(x) = 30 cos(5x) − 12 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 30 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 30."
+        ],
+        "hi": [
+          "f'(x) = 30 cos(5x) − 12 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/3)×1 = 5/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 5/3 = 5/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/3)×1 = 5/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 5/3 = 5/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (7·1)/(5·1) = 7/5.",
+        "hi": "अंश व हर को x से भाग देने पर 7/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (7·1)/(5·1) = 7/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 7/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/3 = 8/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/3 = 8/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/3 = 8/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/3 = 8/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 8x + 6; at x = 3, f'(3) = 138.",
+        "hi": "f'(x) = 12x² + 8x + 6 में x = 3 रखने पर 138 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 8x + 6; at x = 3, f'(3) = 138."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 8x + 6 में x = 3 रखने पर 138 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Writing (7/3) · (e^(7x) − 1)/(7x) yields (7/3)×1 = 7/3.",
+        "hi": "मानक घातांकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (7/3) · (e^(7x) − 1)/(7x) yields (7/3)×1 = 7/3."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 3·1) / 4² = 9/16 = 9/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 3·1)/4² = 9/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 3·1) / 4² = 9/16 = 9/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 3·1)/4² = 9/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 20 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 20.",
+        "hi": "f'(x) = 20 cos(5x) − 8 sin(2x) में x = 0 रखने पर 20 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 20 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 20."
+        ],
+        "hi": [
+          "f'(x) = 20 cos(5x) − 8 sin(2x) में x = 0 रखने पर 20 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/3)×1 = 8/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 8/3 = 8/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/3)×1 = 8/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 8/3 = 8/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (3·1)/(5·1) = 3/5.",
+        "hi": "अंश व हर को x से भाग देने पर 3/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (3·1)/(5·1) = 3/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "This is a 1^∞ indeterminate form: exp(lim_{x→∞} 2x · (3−1)/(x+1)) = e^{4}.",
+        "hi": "1^∞ अनिर्धार्य रूप का सूत्र exp(lim g(x)(f(x)−1)) लागू करने पर मान e^4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Recognize 1^∞ form.",
+          "Exponent = lim 2x(2)/(x+1) = 4 ⇒ e^4."
+        ],
+        "hi": [
+          "1^∞ रूप पहचानें।",
+          "मान = e^4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using Taylor series sin(2x) = 2x − (2x)³/6 + ..., the numerator is −(8/6)x³ + O(x⁵) ⇒ limit = -4/3.",
+        "hi": "टेलर श्रेणी sin(2x) = 2x − (2x)³/6 + ... से सीमा = -4/3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Expand sin(ax) up to x³ term.",
+          "Divide by x³ ⇒ −2³/6 = -4/3."
+        ],
+        "hi": [
+          "sin(ax) का x³ तक प्रसार करें।",
+          "सीमा = -4/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/3 = 4/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/3 = 4/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/3 = 4/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/3 = 4/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 8x + 4; at x = 3, f'(3) = 82.",
+        "hi": "f'(x) = 6x² + 8x + 4 में x = 3 रखने पर 82 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 8x + 4; at x = 3, f'(3) = 82."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 8x + 4 में x = 3 रखने पर 82 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Writing (5/3) · (e^(5x) − 1)/(5x) yields (5/3)×1 = 5/3.",
+        "hi": "मानक घातांकीय सीमा से मान 5/3 = 5/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (5/3) · (e^(5x) − 1)/(5x) yields (5/3)×1 = 5/3."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 5/3 = 5/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 3·2) / 4² = 6/16 = 3/8.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 3·2)/4² = 3/8।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 3·2) / 4² = 6/16 = 3/8."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 3·2)/4² = 3/8।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 10 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 10.",
+        "hi": "f'(x) = 10 cos(5x) − 12 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 10 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 10."
+        ],
+        "hi": [
+          "f'(x) = 10 cos(5x) − 12 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/3)×1 = 4/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/3 = 4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/3)×1 = 4/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/3 = 4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(5·1) = 6/5.",
+        "hi": "अंश व हर को x से भाग देने पर 6/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(5·1) = 6/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 6/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/3 = 7/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/3 = 7/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/3 = 7/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/3 = 7/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 8x + 8; at x = 3, f'(3) = 140.",
+        "hi": "f'(x) = 12x² + 8x + 8 में x = 3 रखने पर 140 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 8x + 8; at x = 3, f'(3) = 140."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 8x + 8 में x = 3 रखने पर 140 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Writing (3/3) · (e^(3x) − 1)/(3x) yields (3/3)×1 = 1.",
+        "hi": "मानक घातांकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Writing (3/3) · (e^(3x) − 1)/(3x) yields (3/3)×1 = 1."
+        ],
+        "hi": [
+          "मानक घातांकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 3·3) / 4² = 3/16 = 3/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 3·3)/4² = 3/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 3·3) / 4² = 3/16 = 3/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 3·3)/4² = 3/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 30 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 30.",
+        "hi": "f'(x) = 30 cos(5x) − 8 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 30 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 30."
+        ],
+        "hi": [
+          "f'(x) = 30 cos(5x) − 8 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/3)×1 = 7/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/3)×1 = 7/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(5·1) = 2/5.",
+        "hi": "अंश व हर को x से भाग देने पर 2/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(5·1) = 2/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/3 = 1.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/3 = 1 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/3 = 1."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/3 = 1 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 8x + 6; at x = 3, f'(3) = 84.",
+        "hi": "f'(x) = 6x² + 8x + 6 में x = 3 रखने पर 84 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 8x + 6; at x = 3, f'(3) = 84."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 8x + 6 में x = 3 रखने पर 84 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 4·1) / 2² = 2/4 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 4·1)/2² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 4·1) / 2² = 2/4 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 4·1)/2² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 24 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(6x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(6x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/4)×1 = 3/4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/4 = 3/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/4)×1 = 3/4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/4 = 3/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (5·1)/(6·1) = 5/6.",
+        "hi": "अंश व हर को x से भाग देने पर 5/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (5·1)/(6·1) = 5/6."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 5/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/4 = 3/2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/4 = 3/2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/4 = 3/2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/4 = 3/2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 10x + 4; at x = 1, f'(1) = 26.",
+        "hi": "f'(x) = 12x² + 10x + 4 में x = 1 रखने पर 26 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 10x + 4; at x = 1, f'(1) = 26."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 10x + 4 में x = 1 रखने पर 26 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 4·2) / 2² = -2/4 = -1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 4·2)/2² = -1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 4·2) / 2² = -2/4 = -1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 4·2)/2² = -1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 12 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 12.",
+        "hi": "f'(x) = 12 cos(6x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 12."
+        ],
+        "hi": [
+          "f'(x) = 12 cos(6x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/4)×1 = 3/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 6/4 = 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/4)×1 = 3/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 6/4 = 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (8·1)/(6·1) = 4/3.",
+        "hi": "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (8·1)/(6·1) = 4/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/4 = 1/2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/4 = 1/2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/4 = 1/2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/4 = 1/2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 10x + 8; at x = 1, f'(1) = 24.",
+        "hi": "f'(x) = 6x² + 10x + 8 में x = 1 रखने पर 24 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 10x + 8; at x = 1, f'(1) = 24."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 10x + 8 में x = 1 रखने पर 24 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 4·3) / 2² = -6/4 = -3/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 4·3)/2² = -3/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 4·3) / 2² = -6/4 = -3/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 4·3)/2² = -3/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 36 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 36.",
+        "hi": "f'(x) = 36 cos(6x) − 12 sin(2x) में x = 0 रखने पर 36 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 36 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 36."
+        ],
+        "hi": [
+          "f'(x) = 36 cos(6x) − 12 sin(2x) में x = 0 रखने पर 36 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/4)×1 = 1/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 2/4 = 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/4)×1 = 1/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 2/4 = 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(6·1) = 2/3.",
+        "hi": "अंश व हर को x से भाग देने पर 2/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(6·1) = 2/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/4 = 5/4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/4 = 5/4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/4 = 5/4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/4 = 5/4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 10x + 6; at x = 1, f'(1) = 28.",
+        "hi": "f'(x) = 12x² + 10x + 6 में x = 1 रखने पर 28 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 10x + 6; at x = 1, f'(1) = 28."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 10x + 6 में x = 1 रखने पर 28 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 4·1) / 2² = 2/4 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 4·1)/2² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 4·1) / 2² = 2/4 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 4·1)/2² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 24 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(6x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(6x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/4)×1 = 5/4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 5/4 = 5/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/4)×1 = 5/4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 5/4 = 5/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (7·1)/(6·1) = 7/6.",
+        "hi": "अंश व हर को x से भाग देने पर 7/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (7·1)/(6·1) = 7/6."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 7/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/4 = 2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/4 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/4 = 2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/4 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 10x + 4; at x = 1, f'(1) = 20.",
+        "hi": "f'(x) = 6x² + 10x + 4 में x = 1 रखने पर 20 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 10x + 4; at x = 1, f'(1) = 20."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 10x + 4 में x = 1 रखने पर 20 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 4·2) / 2² = -2/4 = -1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 4·2)/2² = -1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 4·2) / 2² = -2/4 = -1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 4·2)/2² = -1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 12.",
+        "hi": "f'(x) = 12 cos(6x) − 12 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 12."
+        ],
+        "hi": [
+          "f'(x) = 12 cos(6x) − 12 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/4)×1 = 2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 8/4 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/4)×1 = 2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 8/4 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (3·1)/(7·1) = 3/7.",
+        "hi": "अंश व हर को x से भाग देने पर 3/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (3·1)/(7·1) = 3/7."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/5 = 4/5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/5 = 4/5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/5 = 4/5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/5 = 4/5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 12x + 8; at x = 2, f'(2) = 80.",
+        "hi": "f'(x) = 12x² + 12x + 8 में x = 2 रखने पर 80 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 12x + 8; at x = 2, f'(2) = 80."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 12x + 8 में x = 2 रखने पर 80 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 1·3) / 3² = 6/9 = 2/3.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 1·3)/3² = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 1·3) / 3² = 6/9 = 2/3."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 1·3)/3² = 2/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 42 cos(7x) − 8 sin(2x); at x = 0, f'(0) = 42.",
+        "hi": "f'(x) = 42 cos(7x) − 8 sin(2x) में x = 0 रखने पर 42 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 42 cos(7x) − 8 sin(2x); at x = 0, f'(0) = 42."
+        ],
+        "hi": [
+          "f'(x) = 42 cos(7x) − 8 sin(2x) में x = 0 रखने पर 42 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/5)×1 = 4/5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/5 = 4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/5)×1 = 4/5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/5 = 4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 5^3 = 500.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 5^3 = 500 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 5^3 = 500."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 5^3 = 500 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(7·1) = 6/7.",
+        "hi": "अंश व हर को x से भाग देने पर 6/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(7·1) = 6/7."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 6/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/5 = 7/5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/5 = 7/5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/5 = 7/5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/5 = 7/5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 12x + 6; at x = 2, f'(2) = 54.",
+        "hi": "f'(x) = 6x² + 12x + 6 में x = 2 रखने पर 54 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 12x + 6; at x = 2, f'(2) = 54."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 12x + 6 में x = 2 रखने पर 54 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 1·1) / 3² = 8/9 = 8/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 1·1)/3² = 8/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 1·1) / 3² = 8/9 = 8/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 1·1)/3² = 8/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 28 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 28.",
+        "hi": "f'(x) = 28 cos(7x) − 12 sin(2x) में x = 0 रखने पर 28 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 28 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 28."
+        ],
+        "hi": [
+          "f'(x) = 28 cos(7x) − 12 sin(2x) में x = 0 रखने पर 28 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/5)×1 = 7/5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/5 = 7/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/5)×1 = 7/5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/5 = 7/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 5^1 = 10.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 5^1 = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 5^1 = 10."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 5^1 = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(7·1) = 2/7.",
+        "hi": "अंश व हर को x से भाग देने पर 2/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(7·1) = 2/7."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/5 = 3/5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/5 = 3/5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/5 = 3/5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/5 = 3/5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 12x + 4; at x = 2, f'(2) = 76.",
+        "hi": "f'(x) = 12x² + 12x + 4 में x = 2 रखने पर 76 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 12x + 4; at x = 2, f'(2) = 76."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 12x + 4 में x = 2 रखने पर 76 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 1·2) / 3² = 7/9 = 7/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 1·2)/3² = 7/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 1·2) / 3² = 7/9 = 7/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 1·2)/3² = 7/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 14 cos(7x) − 8 sin(2x); at x = 0, f'(0) = 14.",
+        "hi": "f'(x) = 14 cos(7x) − 8 sin(2x) में x = 0 रखने पर 14 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 14 cos(7x) − 8 sin(2x); at x = 0, f'(0) = 14."
+        ],
+        "hi": [
+          "f'(x) = 14 cos(7x) − 8 sin(2x) में x = 0 रखने पर 14 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/5)×1 = 3/5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/5 = 3/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/5)×1 = 3/5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/5 = 3/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 5^3 = 500.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 5^3 = 500 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 5^3 = 500."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 5^3 = 500 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (5·1)/(7·1) = 5/7.",
+        "hi": "अंश व हर को x से भाग देने पर 5/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (5·1)/(7·1) = 5/7."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 5/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/5 = 6/5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/5 = 6/5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/5 = 6/5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/5 = 6/5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f(x) = (x − 1)|x − 1||x + 1|. At x = 1, the factor (x − 1)² makes both left and right derivatives equal to 0 (differentiable). At x = −1, the kink remains, so only 1 non-differentiable point exists.",
+        "hi": "x = 1 पर गुणनखंड (x − 1)² के कारण बायाँ और दायाँ अवकलज दोनों 0 हैं, अतः केवल x = −1 (1 बिंदु) पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Factor |x²−1| = |x−1||x+1|.",
+          "Check derivatives at x = 1 (smooth) and x = −1 (corner) ⇒ 1 point."
+        ],
+        "hi": [
+          "गुणनखंड करके दोनों संदिग्ध बिंदुओं की जाँच करें।",
+          "अवकलनीय न होने वाले बिंदुओं की संख्या = 1।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using logarithmic differentiation, f'(0)/f(0) = 1/1 + 1/2 + ... + 1/3, and f(0) = 3!. Thus f'(0) = 11.",
+        "hi": "लघुगणकीय अवकलन से f'(0) = 3! (1 + 1/2 + ... + 1/3) = 11।"
+      },
+      "steps": {
+        "en": [
+          "Compute f'(0) = f(0) ∑_{k=1}^n 1/k.",
+          "f'(0) = 11."
+        ],
+        "hi": [
+          "f'(0) = f(0) ∑ 1/k का प्रयोग करें।",
+          "f'(0) = 11।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 6x² + 12x + 8; at x = 2, f'(2) = 56.",
+        "hi": "f'(x) = 6x² + 12x + 8 में x = 2 रखने पर 56 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 12x + 8; at x = 2, f'(2) = 56."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 12x + 8 में x = 2 रखने पर 56 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 1·3) / 3² = 6/9 = 2/3.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 1·3)/3² = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 1·3) / 3² = 6/9 = 2/3."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 1·3)/3² = 2/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 42 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 42.",
+        "hi": "f'(x) = 42 cos(7x) − 12 sin(2x) में x = 0 रखने पर 42 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 42 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 42."
+        ],
+        "hi": [
+          "f'(x) = 42 cos(7x) − 12 sin(2x) में x = 0 रखने पर 42 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/5)×1 = 6/5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 6/5 = 6/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/5)×1 = 6/5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 6/5 = 6/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 5^1 = 10.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 5^1 = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 5^1 = 10."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 5^1 = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (8·1)/(7·1) = 8/7.",
+        "hi": "अंश व हर को x से भाग देने पर 8/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (8·1)/(7·1) = 8/7."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 8/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/5 = 2/5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/5 = 2/5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/5 = 2/5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/5 = 2/5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 12x² + 12x + 6; at x = 2, f'(2) = 78.",
+        "hi": "f'(x) = 12x² + 12x + 6 में x = 2 रखने पर 78 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 12x + 6; at x = 2, f'(2) = 78."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 12x + 6 में x = 2 रखने पर 78 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 1·1) / 3² = 8/9 = 8/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 1·1)/3² = 8/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 1·1) / 3² = 8/9 = 8/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 1·1)/3² = 8/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 12.",
+        "hi": "f'(x) = 12 cos(3x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 12."
+        ],
+        "hi": [
+          "f'(x) = 12 cos(3x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/1)×1 = 2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 2/1 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/1)×1 = 2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 2/1 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(8·1) = 1/2.",
+        "hi": "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(8·1) = 1/2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/1 = 5.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/1 = 5 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/1 = 5."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/1 = 5 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 4x + 4; at x = 3, f'(3) = 70.",
+        "hi": "f'(x) = 6x² + 4x + 4 में x = 3 रखने पर 70 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 4x + 4; at x = 3, f'(3) = 70."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 4x + 4 में x = 3 रखने पर 70 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 2·2) / 4² = 8/16 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 2·2)/4² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 2·2) / 4² = 8/16 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 2·2)/4² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 6 cos(3x) − 12 sin(2x); at x = 0, f'(0) = 6.",
+        "hi": "f'(x) = 6 cos(3x) − 12 sin(2x) में x = 0 रखने पर 6 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6 cos(3x) − 12 sin(2x); at x = 0, f'(0) = 6."
+        ],
+        "hi": [
+          "f'(x) = 6 cos(3x) − 12 sin(2x) में x = 0 रखने पर 6 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/1)×1 = 5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 5/1 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/1)×1 = 5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 5/1 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 1^1 = 2.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 1^1 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 1^1 = 2."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 1^1 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (7·1)/(8·1) = 7/8.",
+        "hi": "अंश व हर को x से भाग देने पर 7/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (7·1)/(8·1) = 7/8."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 7/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/1 = 8.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/1 = 8 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/1 = 8."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/1 = 8 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 4x + 8; at x = 3, f'(3) = 128.",
+        "hi": "f'(x) = 12x² + 4x + 8 में x = 3 रखने पर 128 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 4x + 8; at x = 3, f'(3) = 128."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 4x + 8 में x = 3 रखने पर 128 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18.",
+        "hi": "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(6x) = 2 sin²(6x/2), so the limit equals 2·(6/2)² = 6²/2 = 18."
+        ],
+        "hi": [
+          "1 − cos(6x) = 2 sin²(6x/2) से सीमा 6²/2 = 18 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 2·3) / 4² = 6/16 = 3/8.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 2·3)/4² = 3/8।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 2·3) / 4² = 6/16 = 3/8."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 2·3)/4² = 3/8।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 18 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 18.",
+        "hi": "f'(x) = 18 cos(3x) − 8 sin(2x) में x = 0 रखने पर 18 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 18 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 18."
+        ],
+        "hi": [
+          "f'(x) = 18 cos(3x) − 8 sin(2x) में x = 0 रखने पर 18 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/1)×1 = 8.",
+        "hi": "मानक लघुगणकीय सीमा से मान 8/1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/1)×1 = 8."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 8/1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (3·1)/(8·1) = 3/8.",
+        "hi": "अंश व हर को x से भाग देने पर 3/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (3·1)/(8·1) = 3/8."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/1 = 4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/1 = 4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/1 = 4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/1 = 4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 4x + 6; at x = 3, f'(3) = 72.",
+        "hi": "f'(x) = 6x² + 4x + 6 में x = 3 रखने पर 72 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 4x + 6; at x = 3, f'(3) = 72."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 4x + 6 में x = 3 रखने पर 72 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 2·1) / 4² = 10/16 = 5/8.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 2·1)/4² = 5/8।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 2·1) / 4² = 10/16 = 5/8."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 2·1)/4² = 5/8।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12 cos(3x) − 12 sin(2x); at x = 0, f'(0) = 12.",
+        "hi": "f'(x) = 12 cos(3x) − 12 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12 cos(3x) − 12 sin(2x); at x = 0, f'(0) = 12."
+        ],
+        "hi": [
+          "f'(x) = 12 cos(3x) − 12 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/1)×1 = 4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/1)×1 = 4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 1^1 = 2.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 1^1 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 1^1 = 2."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 1^1 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(8·1) = 3/4.",
+        "hi": "अंश व हर को x से भाग देने पर 3/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(8·1) = 3/4."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/1 = 7.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/1 = 7 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/1 = 7."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/1 = 7 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 4x + 4; at x = 3, f'(3) = 124.",
+        "hi": "f'(x) = 12x² + 4x + 4 में x = 3 रखने पर 124 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 4x + 4; at x = 3, f'(3) = 124."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 4x + 4 में x = 3 रखने पर 124 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 − cos(2x) = 2 sin²(2x/2), so the limit equals 2·(2/2)² = 2²/2 = 2.",
+        "hi": "1 − cos(2x) = 2 sin²(2x/2) से सीमा 2²/2 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "1 − cos(2x) = 2 sin²(2x/2), so the limit equals 2·(2/2)² = 2²/2 = 2."
+        ],
+        "hi": [
+          "1 − cos(2x) = 2 sin²(2x/2) से सीमा 2²/2 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 2·2) / 4² = 8/16 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 2·2)/4² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 2·2) / 4² = 8/16 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 2·2)/4² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 6 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 6.",
+        "hi": "f'(x) = 6 cos(3x) − 8 sin(2x) में x = 0 रखने पर 6 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6 cos(3x) − 8 sin(2x); at x = 0, f'(0) = 6."
+        ],
+        "hi": [
+          "f'(x) = 6 cos(3x) − 8 sin(2x) में x = 0 रखने पर 6 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/1)×1 = 7.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/1 = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/1)×1 = 7."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/1 = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 1^3 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 1^3 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(8·1) = 1/4.",
+        "hi": "अंश व हर को x से भाग देने पर 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(8·1) = 1/4."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/1 = 3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/1 = 3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/1 = 3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/1 = 3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 4x + 8; at x = 3, f'(3) = 74.",
+        "hi": "f'(x) = 6x² + 4x + 8 में x = 3 रखने पर 74 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 4x + 8; at x = 3, f'(3) = 74."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 4x + 8 में x = 3 रखने पर 74 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 3·3) / 2² = -3/4 = -3/4.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 3·3)/2² = -3/4।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 3·3) / 2² = -3/4 = -3/4."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 3·3)/2² = -3/4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 24 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(4x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(4x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/2)×1 = 3/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/2)×1 = 3/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/2 = 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (5·1)/(3·1) = 5/3.",
+        "hi": "अंश व हर को x से भाग देने पर 5/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (5·1)/(3·1) = 5/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 5/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/2 = 3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/2 = 3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/2 = 3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/2 = 3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 12x² + 6x + 6; at x = 1, f'(1) = 24.",
+        "hi": "f'(x) = 12x² + 6x + 6 में x = 1 रखने पर 24 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 6x + 6; at x = 1, f'(1) = 24."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 6x + 6 में x = 1 रखने पर 24 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 3·1) / 2² = 3/4 = 3/4.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 3·1)/2² = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 3·1) / 2² = 3/4 = 3/4."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 3·1)/2² = 3/4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 16 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 16.",
+        "hi": "f'(x) = 16 cos(4x) − 8 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 16 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 16."
+        ],
+        "hi": [
+          "f'(x) = 16 cos(4x) − 8 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/2)×1 = 3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 6/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/2)×1 = 3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 6/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (8·1)/(3·1) = 8/3.",
+        "hi": "अंश व हर को x से भाग देने पर 8/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (8·1)/(3·1) = 8/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 8/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/2 = 1.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/2 = 1 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/2 = 1."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/2 = 1 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 6x + 4; at x = 1, f'(1) = 16.",
+        "hi": "f'(x) = 6x² + 6x + 4 में x = 1 रखने पर 16 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 6x + 4; at x = 1, f'(1) = 16."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 6x + 4 में x = 1 रखने पर 16 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (4·2 − 3·2) / 2² = 2/4 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (4·2 − 3·2)/2² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (4·2 − 3·2) / 2² = 2/4 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (4·2 − 3·2)/2² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 8 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 8.",
+        "hi": "f'(x) = 8 cos(4x) − 12 sin(2x) में x = 0 रखने पर 8 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 8 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 8."
+        ],
+        "hi": [
+          "f'(x) = 8 cos(4x) − 12 sin(2x) में x = 0 रखने पर 8 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/2)×1 = 1.",
+        "hi": "मानक लघुगणकीय सीमा से मान 2/2 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/2)×1 = 1."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 2/2 = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(3·1) = 4/3.",
+        "hi": "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(3·1) = 4/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 6x + 8; at x = 1, f'(1) = 26.",
+        "hi": "f'(x) = 12x² + 6x + 8 में x = 1 रखने पर 26 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 6x + 8; at x = 1, f'(1) = 26."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 6x + 8 में x = 1 रखने पर 26 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 3·3) / 2² = -3/4 = -3/4.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 3·3)/2² = -3/4।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 3·3) / 2² = -3/4 = -3/4."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 3·3)/2² = -3/4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 24 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(4x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(4x) − 8 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(4x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/2)×1 = 5/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/2)×1 = 5/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 5/2 = 5/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 2^3 = 32."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 2^3 = 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (7·1)/(3·1) = 7/3.",
+        "hi": "अंश व हर को x से भाग देने पर 7/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (7·1)/(3·1) = 7/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 7/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/2 = 4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/2 = 4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/2 = 4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/2 = 4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 6x + 6; at x = 1, f'(1) = 18.",
+        "hi": "f'(x) = 6x² + 6x + 6 में x = 1 रखने पर 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 6x + 6; at x = 1, f'(1) = 18."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 6x + 6 में x = 1 रखने पर 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 3·1) / 2² = 3/4 = 3/4.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 3·1)/2² = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 3·1) / 2² = 3/4 = 3/4."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 3·1)/2² = 3/4।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "This 1^∞ limit equals exp(lim_{x→0} (1/x²)(cos(2x) − 1)) = exp(1 × (−2²/2)) = e^{-2}.",
+        "hi": "1^∞ रूप से मान exp(lim (1/x²)(cos(2x) − 1)) = e^{-2} प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Take logarithm: ({b}/x²) ln(cos({a}x)).",
+          "Use cos(2x) − 1 ~ −2²x²/2 ⇒ e^{-2}."
+        ],
+        "hi": [
+          "लघुगणक लेकर सीमा का मूल्यांकन करें।",
+          "मान = e^{-2}।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = lim_{h→0} [f(x+h)−f(x)]/h = lim [f(h)/h + x² + xh] = 1 + x². Since f(0) = 0, f(x) = x + x³/3 ⇒ f(3) = 12.",
+        "hi": "प्रथम सिद्धांत से f'(x) = 1 + x² तथा f(0) = 0 से f(x) = x + x³/3 ⇒ f(3) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Compute f'(x) from first principles using lim f(h)/h = 1.",
+          "Integrate with f(0) = 0 ⇒ f(x) = x + x³/3 ⇒ f(3) = 12."
+        ],
+        "hi": [
+          "प्रथम सिद्धांत से f'(x) = 1 + x² निकालें।",
+          "f(3) = 12।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 16 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 16.",
+        "hi": "f'(x) = 16 cos(4x) − 12 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 16 cos(4x) − 12 sin(2x); at x = 0, f'(0) = 16."
+        ],
+        "hi": [
+          "f'(x) = 16 cos(4x) − 12 sin(2x) में x = 0 रखने पर 16 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/2)×1 = 4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 8/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/2)×1 = 4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 8/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 2^1 = 4."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 2^1 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(3·1) = 4/3.",
+        "hi": "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(3·1) = 4/3."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/3 = 4/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/3 = 4/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/3 = 4/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/3 = 4/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 8x + 4; at x = 2, f'(2) = 68.",
+        "hi": "f'(x) = 12x² + 8x + 4 में x = 2 रखने पर 68 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 8x + 4; at x = 2, f'(2) = 68."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 8x + 4 में x = 2 रखने पर 68 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 4·2) / 3² = 1/9 = 1/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 4·2)/3² = 1/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 4·2) / 3² = 1/9 = 1/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 4·2)/3² = 1/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 10 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 10.",
+        "hi": "f'(x) = 10 cos(5x) − 8 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 10 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 10."
+        ],
+        "hi": [
+          "f'(x) = 10 cos(5x) − 8 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/3)×1 = 4/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/3 = 4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/3)×1 = 4/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/3 = 4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(4·1) = 3/2.",
+        "hi": "अंश व हर को x से भाग देने पर 3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(4·1) = 3/2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/3 = 7/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/3 = 7/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/3 = 7/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/3 = 7/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 6x² + 8x + 8; at x = 2, f'(2) = 48.",
+        "hi": "f'(x) = 6x² + 8x + 8 में x = 2 रखने पर 48 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 8x + 8; at x = 2, f'(2) = 48."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 8x + 8 में x = 2 रखने पर 48 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 4·3) / 3² = -3/9 = -1/3.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 4·3)/3² = -1/3।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 4·3) / 3² = -3/9 = -1/3."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 4·3)/3² = -1/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 30 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 30.",
+        "hi": "f'(x) = 30 cos(5x) − 12 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 30 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 30."
+        ],
+        "hi": [
+          "f'(x) = 30 cos(5x) − 12 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/3)×1 = 7/3.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/3)×1 = 7/3."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/3 = 7/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(4·1) = 1/2.",
+        "hi": "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(4·1) = 1/2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/3 = 1.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/3 = 1 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/3 = 1."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/3 = 1 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 8x + 6; at x = 2, f'(2) = 70.",
+        "hi": "f'(x) = 12x² + 8x + 6 में x = 2 रखने पर 70 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 8x + 6; at x = 2, f'(2) = 70."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 8x + 6 में x = 2 रखने पर 70 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 4·1) / 3² = 5/9 = 5/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 4·1)/3² = 5/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 4·1) / 3² = 5/9 = 5/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 4·1)/3² = 5/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 20 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 20.",
+        "hi": "f'(x) = 20 cos(5x) − 8 sin(2x) में x = 0 रखने पर 20 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 20 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 20."
+        ],
+        "hi": [
+          "f'(x) = 20 cos(5x) − 8 sin(2x) में x = 0 रखने पर 20 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/3)×1 = 1.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/3)×1 = 1."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/3 = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 3^3 = 108."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 3^3 = 108 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (5·1)/(4·1) = 5/4.",
+        "hi": "अंश व हर को x से भाग देने पर 5/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (5·1)/(4·1) = 5/4."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 5/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/3 = 2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/3 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 6/3 = 2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 6/3 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 6x² + 8x + 4; at x = 2, f'(2) = 44.",
+        "hi": "f'(x) = 6x² + 8x + 4 में x = 2 रखने पर 44 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 8x + 4; at x = 2, f'(2) = 44."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 8x + 4 में x = 2 रखने पर 44 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 4·2) / 3² = 1/9 = 1/9.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 4·2)/3² = 1/9।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 4·2) / 3² = 1/9 = 1/9."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 4·2)/3² = 1/9।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 10 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 10.",
+        "hi": "f'(x) = 10 cos(5x) − 12 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 10 cos(5x) − 12 sin(2x); at x = 0, f'(0) = 10."
+        ],
+        "hi": [
+          "f'(x) = 10 cos(5x) − 12 sin(2x) में x = 0 रखने पर 10 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/3)×1 = 2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 6/3 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (6/3)×1 = 2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 6/3 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 3^1 = 6."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 3^1 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (8·1)/(4·1) = 2.",
+        "hi": "अंश व हर को x से भाग देने पर 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (8·1)/(4·1) = 2."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/3 = 2/3.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/3 = 2/3 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 2/3 = 2/3."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 2/3 = 2/3 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12x² + 8x + 8; at x = 2, f'(2) = 72.",
+        "hi": "f'(x) = 12x² + 8x + 8 में x = 2 रखने पर 72 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 8x + 8; at x = 2, f'(2) = 72."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 8x + 8 में x = 2 रखने पर 72 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·3 − 4·3) / 3² = -3/9 = -1/3.",
+        "hi": "भागफल नियम से f'(0) = (3·3 − 4·3)/3² = -1/3।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·3 − 4·3) / 3² = -3/9 = -1/3."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·3 − 4·3)/3² = -1/3।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 30 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 30.",
+        "hi": "f'(x) = 30 cos(5x) − 8 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 30 cos(5x) − 8 sin(2x); at x = 0, f'(0) = 30."
+        ],
+        "hi": [
+          "f'(x) = 30 cos(5x) − 8 sin(2x) में x = 0 रखने पर 30 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/4)×1 = 1/2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 2/4 = 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (2/4)×1 = 1/2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 2/4 = 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (4·1)/(5·1) = 4/5.",
+        "hi": "अंश व हर को x से भाग देने पर 4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (4·1)/(5·1) = 4/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/4 = 5/4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/4 = 5/4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 5/4 = 5/4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 5/4 = 5/4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 6x² + 10x + 6; at x = 3, f'(3) = 90.",
+        "hi": "f'(x) = 6x² + 10x + 6 में x = 3 रखने पर 90 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 10x + 6; at x = 3, f'(3) = 90."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 10x + 6 में x = 3 रखने पर 90 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 1·1) / 4² = 11/16 = 11/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 1·1)/4² = 11/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 1·1) / 4² = 11/16 = 11/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 1·1)/4² = 11/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 24 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(6x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(6x) − 12 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/4)×1 = 5/4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 5/4 = 5/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (5/4)×1 = 5/4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 5/4 = 5/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (7·1)/(5·1) = 7/5.",
+        "hi": "अंश व हर को x से भाग देने पर 7/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (7·1)/(5·1) = 7/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 7/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/4 = 2.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/4 = 2 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 8/4 = 2."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 8/4 = 2 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 10x + 4; at x = 3, f'(3) = 142.",
+        "hi": "f'(x) = 12x² + 10x + 4 में x = 3 रखने पर 142 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 10x + 4; at x = 3, f'(3) = 142."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 10x + 4 में x = 3 रखने पर 142 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 1·2) / 4² = 10/16 = 5/8.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 1·2)/4² = 5/8।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 1·2) / 4² = 10/16 = 5/8."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 1·2)/4² = 5/8।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 12 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 12.",
+        "hi": "f'(x) = 12 cos(6x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 12."
+        ],
+        "hi": [
+          "f'(x) = 12 cos(6x) − 8 sin(2x) में x = 0 रखने पर 12 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/4)×1 = 2.",
+        "hi": "मानक लघुगणकीय सीमा से मान 8/4 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (8/4)×1 = 2."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 8/4 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (3·1)/(5·1) = 3/5.",
+        "hi": "अंश व हर को x से भाग देने पर 3/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (3·1)/(5·1) = 3/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 3/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/4 = 1.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/4 = 1 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 4/4 = 1."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 4/4 = 1 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 6x² + 10x + 8; at x = 3, f'(3) = 92.",
+        "hi": "f'(x) = 6x² + 10x + 8 में x = 3 रखने पर 92 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 10x + 8; at x = 3, f'(3) = 92."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 10x + 8 में x = 3 रखने पर 92 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 1·3) / 4² = 9/16 = 9/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 1·3)/4² = 9/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 1·3) / 4² = 9/16 = 9/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 1·3)/4² = 9/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 36 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 36.",
+        "hi": "f'(x) = 36 cos(6x) − 12 sin(2x) में x = 0 रखने पर 36 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 36 cos(6x) − 12 sin(2x); at x = 0, f'(0) = 36."
+        ],
+        "hi": [
+          "f'(x) = 36 cos(6x) − 12 sin(2x) में x = 0 रखने पर 36 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/4)×1 = 1.",
+        "hi": "मानक लघुगणकीय सीमा से मान 4/4 = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (4/4)×1 = 1."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 4/4 = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8.",
+        "hi": "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 2 × 4^1 = 8."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 2 × 4^1 = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (6·1)/(5·1) = 6/5.",
+        "hi": "अंश व हर को x से भाग देने पर 6/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (6·1)/(5·1) = 6/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 6/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/4 = 7/4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/4 = 7/4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 7/4 = 7/4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 7/4 = 7/4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 12x² + 10x + 6; at x = 3, f'(3) = 144.",
+        "hi": "f'(x) = 12x² + 10x + 6 में x = 3 रखने पर 144 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 10x + 6; at x = 3, f'(3) = 144."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 10x + 6 में x = 3 रखने पर 144 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(0) = (3·4 − 1·1) / 4² = 11/16 = 11/16.",
+        "hi": "भागफल नियम से f'(0) = (3·4 − 1·1)/4² = 11/16।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·4 − 1·1) / 4² = 11/16 = 11/16."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·4 − 1·1)/4² = 11/16।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 24 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 24.",
+        "hi": "f'(x) = 24 cos(6x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 24 cos(6x) − 8 sin(2x); at x = 0, f'(0) = 24."
+        ],
+        "hi": [
+          "f'(x) = 24 cos(6x) − 8 sin(2x) में x = 0 रखने पर 24 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/4)×1 = 7/4.",
+        "hi": "मानक लघुगणकीय सीमा से मान 7/4 = 7/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (7/4)×1 = 7/4."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 7/4 = 7/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256.",
+        "hi": "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{x→a} (xⁿ − aⁿ)/(x − a) = n·a^(n−1) gives 4 × 4^3 = 256."
+        ],
+        "hi": [
+          "मानक सूत्र n·a^(n−1) से 4 × 4^3 = 256 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing numerator and denominator by x gives (2·1)/(5·1) = 2/5.",
+        "hi": "अंश व हर को x से भाग देने पर 2/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing numerator and denominator by x gives (2·1)/(5·1) = 2/5."
+        ],
+        "hi": [
+          "अंश व हर को x से भाग देने पर 2/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/4 = 3/4.",
+        "hi": "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/4 = 3/4 मिलती है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing top and bottom by x², lower-order terms vanish as x → ∞, leaving 3/4 = 3/4."
+        ],
+        "hi": [
+          "अंश व हर को x² से भाग देने पर x → ∞ पर सीमा 3/4 = 3/4 मिलती है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 6x² + 10x + 4; at x = 3, f'(3) = 88.",
+        "hi": "f'(x) = 6x² + 10x + 4 में x = 3 रखने पर 88 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 6x² + 10x + 4; at x = 3, f'(3) = 88."
+        ],
+        "hi": [
+          "f'(x) = 6x² + 10x + 4 में x = 3 रखने पर 88 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(0) = (3·2 − 2·2) / 2² = 2/4 = 1/2.",
+        "hi": "भागफल नियम से f'(0) = (3·2 − 2·2)/2² = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "f'(0) = (3·2 − 2·2) / 2² = 2/4 = 1/2."
+        ],
+        "hi": [
+          "भागफल नियम से f'(0) = (3·2 − 2·2)/2² = 1/2।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 14 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 14.",
+        "hi": "f'(x) = 14 cos(7x) − 12 sin(2x) में x = 0 रखने पर 14 मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 14 cos(7x) − 12 sin(2x); at x = 0, f'(0) = 14."
+        ],
+        "hi": [
+          "f'(x) = 14 cos(7x) − 12 sin(2x) में x = 0 रखने पर 14 मिलता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/5)×1 = 3/5.",
+        "hi": "मानक लघुगणकीय सीमा से मान 3/5 = 3/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using lim_{u→0} ln(1 + u)/u = 1 gives (3/5)×1 = 3/5."
+        ],
+        "hi": [
+          "मानक लघुगणकीय सीमा से मान 3/5 = 3/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-limits-derivatives_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 12x² + 12x + 8; at x = 1, f'(1) = 32.",
+        "hi": "f'(x) = 12x² + 12x + 8 में x = 1 रखने पर 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 12x² + 12x + 8; at x = 1, f'(1) = 32."
+        ],
+        "hi": [
+          "f'(x) = 12x² + 12x + 8 में x = 1 रखने पर 32 प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};

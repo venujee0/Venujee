@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-mole-concept"]={"questions": [{"id": "chemistry-mole-concept_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-mole-concept_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.41 and pK_a2 = 9.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.41 व pK_a2 = 9.3 है। विलयन का pH होगा:"}, "options": [{"en": "9.3", "hi": "9.3"}, {"en": "6.41", "hi": "6.41"}, {"en": "6.66", "hi": "6.66"}, {"en": "7.86", "hi": "7.86"}]}, {"id": "chemistry-mole-concept_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 447 K to 556 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 447 K से 556 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "3.541", "hi": "3.541"}, {"en": "1.02", "hi": "1.02"}, {"en": "2.041", "hi": "2.041"}]}, {"id": "chemistry-mole-concept_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.4", "hi": "5.4"}, {"en": "2.7", "hi": "2.7"}, {"en": "10.8", "hi": "10.8"}, {"en": "9.9", "hi": "9.9"}]}, {"id": "chemistry-mole-concept_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.15", "hi": "1.15"}, {"en": "2.1", "hi": "2.1"}, {"en": "1.55", "hi": "1.55"}]}, {"id": "chemistry-mole-concept_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 432 mL of 0.37 M HCl with 272 mL of 1.75 M HCl yields final molarity:", "hi": "[JEE Main] 432 mL, 0.37 M HCl को 272 mL, 1.75 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.06 M", "hi": "1.06 M"}, {"en": "1.153 M", "hi": "1.153 M"}, {"en": "0.903 M", "hi": "0.903 M"}, {"en": "0.542 M", "hi": "0.542 M"}]}, {"id": "chemistry-mole-concept_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}]}, {"id": "chemistry-mole-concept_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.76 and pK_a2 = 11.83. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.76 व pK_a2 = 11.83 है। विलयन का pH होगा:"}, "options": [{"en": "4.76", "hi": "4.76"}, {"en": "8.29", "hi": "8.29"}, {"en": "11.83", "hi": "11.83"}, {"en": "7.09", "hi": "7.09"}]}, {"id": "chemistry-mole-concept_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 445 K to 688 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 445 K से 688 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.599", "hi": "2.599"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.099", "hi": "4.099"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-mole-concept_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "18.6", "hi": "18.6"}, {"en": "14.1", "hi": "14.1"}, {"en": "28.2", "hi": "28.2"}]}, {"id": "chemistry-mole-concept_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.58", "hi": "2.58"}, {"en": "1.66", "hi": "1.66"}, {"en": "2.98", "hi": "2.98"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-mole-concept_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 64 mL of 1.97 M HCl with 166 mL of 0.73 M HCl yields final molarity:", "hi": "[JEE Main] 64 mL, 1.97 M HCl को 166 mL, 0.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.645 M", "hi": "0.645 M"}, {"en": "1.075 M", "hi": "1.075 M"}, {"en": "1.35 M", "hi": "1.35 M"}, {"en": "1.325 M", "hi": "1.325 M"}]}, {"id": "chemistry-mole-concept_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-mole-concept_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.32 and pK_a2 = 9.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.32 व pK_a2 = 9.42 है। विलयन का pH होगा:"}, "options": [{"en": "7.87", "hi": "7.87"}, {"en": "9.42", "hi": "9.42"}, {"en": "6.67", "hi": "6.67"}, {"en": "6.32", "hi": "6.32"}]}, {"id": "chemistry-mole-concept_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 433 K to 539 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 433 K से 539 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.204", "hi": "1.204"}, {"en": "2.408", "hi": "2.408"}, {"en": "3.908", "hi": "3.908"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-mole-concept_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "24.5", "hi": "24.5"}, {"en": "40.0", "hi": "40.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "chemistry-mole-concept_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.06", "hi": "1.06"}, {"en": "1.23", "hi": "1.23"}, {"en": "1.46", "hi": "1.46"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-mole-concept_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 471 mL of 2.03 M HCl with 223 mL of 2.14 M HCl yields final molarity:", "hi": "[JEE Main] 471 mL, 2.03 M HCl को 223 mL, 2.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.315 M", "hi": "2.315 M"}, {"en": "2.065 M", "hi": "2.065 M"}, {"en": "2.085 M", "hi": "2.085 M"}, {"en": "1.239 M", "hi": "1.239 M"}]}, {"id": "chemistry-mole-concept_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-mole-concept_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.55 and pK_a2 = 11.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.55 व pK_a2 = 11.27 है। विलयन का pH होगा:"}, "options": [{"en": "7.91", "hi": "7.91"}, {"en": "4.55", "hi": "4.55"}, {"en": "11.27", "hi": "11.27"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "chemistry-mole-concept_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 357 K to 857 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 357 K से 857 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "11.692", "hi": "11.692"}, {"en": "13.192", "hi": "13.192"}, {"en": "5.846", "hi": "5.846"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-mole-concept_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "1.9", "hi": "1.9"}, {"en": "7.8", "hi": "7.8"}, {"en": "3.9", "hi": "3.9"}]}, {"id": "chemistry-mole-concept_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "1.22", "hi": "1.22"}, {"en": "1.62", "hi": "1.62"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 65 mL of 1.39 M HCl with 391 mL of 0.8 M HCl yields final molarity:", "hi": "[JEE Main] 65 mL, 1.39 M HCl को 391 mL, 0.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.884 M", "hi": "0.884 M"}, {"en": "1.134 M", "hi": "1.134 M"}, {"en": "1.095 M", "hi": "1.095 M"}, {"en": "0.53 M", "hi": "0.53 M"}]}, {"id": "chemistry-mole-concept_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-mole-concept_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.6 and pK_a2 = 9.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.6 व pK_a2 = 9.67 है। विलयन का pH होगा:"}, "options": [{"en": "5.43", "hi": "5.43"}, {"en": "9.67", "hi": "9.67"}, {"en": "6.63", "hi": "6.63"}, {"en": "3.6", "hi": "3.6"}]}, {"id": "chemistry-mole-concept_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 305 K to 556 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 305 K से 556 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.499", "hi": "5.499"}, {"en": "2.197", "hi": "2.197"}, {"en": "2.0", "hi": "2.0"}, {"en": "3.999", "hi": "3.999"}]}, {"id": "chemistry-mole-concept_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "63.0", "hi": "63.0"}, {"en": "31.5", "hi": "31.5"}, {"en": "36.0", "hi": "36.0"}, {"en": "15.8", "hi": "15.8"}]}, {"id": "chemistry-mole-concept_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 27% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 27% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.87", "hi": "0.87"}, {"en": "1.27", "hi": "1.27"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.54", "hi": "1.54"}]}, {"id": "chemistry-mole-concept_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 91 mL of 0.21 M HCl with 248 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 91 mL, 0.21 M HCl को 248 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.257 M", "hi": "0.257 M"}, {"en": "0.679 M", "hi": "0.679 M"}, {"en": "0.429 M", "hi": "0.429 M"}, {"en": "0.36 M", "hi": "0.36 M"}]}, {"id": "chemistry-mole-concept_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-mole-concept_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.23 and pK_a2 = 8.45. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.23 व pK_a2 = 8.45 है। विलयन का pH होगा:"}, "options": [{"en": "3.23", "hi": "3.23"}, {"en": "5.84", "hi": "5.84"}, {"en": "8.45", "hi": "8.45"}, {"en": "4.64", "hi": "4.64"}]}, {"id": "chemistry-mole-concept_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 329 K to 548 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 329 K से 548 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.493", "hi": "5.493"}, {"en": "4.66", "hi": "4.66"}, {"en": "10.82", "hi": "10.82"}, {"en": "9.32", "hi": "9.32"}]}, {"id": "chemistry-mole-concept_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.9", "hi": "14.9"}, {"en": "34.3", "hi": "34.3"}, {"en": "59.6", "hi": "59.6"}, {"en": "29.8", "hi": "29.8"}]}, {"id": "chemistry-mole-concept_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "1.83", "hi": "1.83"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.23", "hi": "2.23"}]}, {"id": "chemistry-mole-concept_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 107 mL of 2.11 M HCl with 351 mL of 1.45 M HCl yields final molarity:", "hi": "[JEE Main] 107 mL, 2.11 M HCl को 351 mL, 1.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.604 M", "hi": "1.604 M"}, {"en": "1.854 M", "hi": "1.854 M"}, {"en": "0.962 M", "hi": "0.962 M"}, {"en": "1.78 M", "hi": "1.78 M"}]}, {"id": "chemistry-mole-concept_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}]}, {"id": "chemistry-mole-concept_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.45 and pK_a2 = 11.87. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.45 व pK_a2 = 11.87 है। विलयन का pH होगा:"}, "options": [{"en": "11.87", "hi": "11.87"}, {"en": "8.16", "hi": "8.16"}, {"en": "4.45", "hi": "4.45"}, {"en": "6.96", "hi": "6.96"}]}, {"id": "chemistry-mole-concept_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 422 K to 677 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 422 K से 677 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.423", "hi": "5.423"}, {"en": "10.846", "hi": "10.846"}, {"en": "6.592", "hi": "6.592"}, {"en": "12.346", "hi": "12.346"}]}, {"id": "chemistry-mole-concept_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.6", "hi": "25.6"}, {"en": "102.4", "hi": "102.4"}, {"en": "51.2", "hi": "51.2"}, {"en": "55.7", "hi": "55.7"}]}, {"id": "chemistry-mole-concept_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 56% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 56% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "2.68", "hi": "2.68"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.28", "hi": "2.28"}]}, {"id": "chemistry-mole-concept_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 198 mL of 1.72 M HCl with 354 mL of 1.19 M HCl yields final molarity:", "hi": "[JEE Main] 198 mL, 1.72 M HCl को 354 mL, 1.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.38 M", "hi": "1.38 M"}, {"en": "1.455 M", "hi": "1.455 M"}, {"en": "1.63 M", "hi": "1.63 M"}, {"en": "0.828 M", "hi": "0.828 M"}]}, {"id": "chemistry-mole-concept_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}]}, {"id": "chemistry-mole-concept_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.89 and pK_a2 = 9.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.89 व pK_a2 = 9.86 है। विलयन का pH होगा:"}, "options": [{"en": "5.18", "hi": "5.18"}, {"en": "6.38", "hi": "6.38"}, {"en": "9.86", "hi": "9.86"}, {"en": "2.89", "hi": "2.89"}]}, {"id": "chemistry-mole-concept_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 417 K to 713 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 417 K से 713 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "11.156", "hi": "11.156"}, {"en": "9.656", "hi": "9.656"}, {"en": "6.438", "hi": "6.438"}, {"en": "4.828", "hi": "4.828"}]}, {"id": "chemistry-mole-concept_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.2 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.2 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.7", "hi": "40.7"}, {"en": "45.2", "hi": "45.2"}, {"en": "81.4", "hi": "81.4"}, {"en": "20.4", "hi": "20.4"}]}, {"id": "chemistry-mole-concept_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "1.92", "hi": "1.92"}, {"en": "2.32", "hi": "2.32"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-mole-concept_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 312 mL of 1.59 M HCl with 444 mL of 1.89 M HCl yields final molarity:", "hi": "[JEE Main] 312 mL, 1.59 M HCl को 444 mL, 1.89 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.06 M", "hi": "1.06 M"}, {"en": "2.016 M", "hi": "2.016 M"}, {"en": "1.766 M", "hi": "1.766 M"}, {"en": "1.74 M", "hi": "1.74 M"}]}, {"id": "chemistry-mole-concept_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-mole-concept_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.57 and pK_a2 = 12.04. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.57 व pK_a2 = 12.04 है। विलयन का pH होगा:"}, "options": [{"en": "4.57", "hi": "4.57"}, {"en": "8.3", "hi": "8.3"}, {"en": "12.04", "hi": "12.04"}, {"en": "7.1", "hi": "7.1"}]}, {"id": "chemistry-mole-concept_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 263 K to 763 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 263 K से 763 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.087", "hi": "7.087"}, {"en": "3.543", "hi": "3.543"}, {"en": "8.587", "hi": "8.587"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-mole-concept_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.12 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.12 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "38.0", "hi": "38.0"}, {"en": "42.5", "hi": "42.5"}, {"en": "76.0", "hi": "76.0"}]}, {"id": "chemistry-mole-concept_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.16", "hi": "2.16"}, {"en": "1.58", "hi": "1.58"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.18", "hi": "1.18"}]}, {"id": "chemistry-mole-concept_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 304 mL of 1.05 M HCl with 237 mL of 2.34 M HCl yields final molarity:", "hi": "[JEE Main] 304 mL, 1.05 M HCl को 237 mL, 2.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.865 M", "hi": "1.865 M"}, {"en": "1.615 M", "hi": "1.615 M"}, {"en": "1.695 M", "hi": "1.695 M"}, {"en": "0.969 M", "hi": "0.969 M"}]}, {"id": "chemistry-mole-concept_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-mole-concept_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.31 and pK_a2 = 11.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.31 व pK_a2 = 11.68 है। विलयन का pH होगा:"}, "options": [{"en": "7.99", "hi": "7.99"}, {"en": "6.79", "hi": "6.79"}, {"en": "4.31", "hi": "4.31"}, {"en": "11.68", "hi": "11.68"}]}, {"id": "chemistry-mole-concept_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 310 K to 837 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 310 K से 837 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "2.876", "hi": "2.876"}, {"en": "4.376", "hi": "4.376"}, {"en": "1.438", "hi": "1.438"}]}, {"id": "chemistry-mole-concept_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.86 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.86 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.1", "hi": "19.1"}, {"en": "7.3", "hi": "7.3"}, {"en": "29.2", "hi": "29.2"}, {"en": "14.6", "hi": "14.6"}]}, {"id": "chemistry-mole-concept_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 218 mL of 1.34 M HCl with 446 mL of 0.75 M HCl yields final molarity:", "hi": "[JEE Main] 218 mL, 1.34 M HCl को 446 mL, 0.75 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.944 M", "hi": "0.944 M"}, {"en": "0.566 M", "hi": "0.566 M"}, {"en": "1.194 M", "hi": "1.194 M"}, {"en": "1.045 M", "hi": "1.045 M"}]}, {"id": "chemistry-mole-concept_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.63 and pK_a2 = 10.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.63 व pK_a2 = 10.61 है। विलयन का pH होगा:"}, "options": [{"en": "6.42", "hi": "6.42"}, {"en": "4.63", "hi": "4.63"}, {"en": "7.62", "hi": "7.62"}, {"en": "10.61", "hi": "10.61"}]}, {"id": "chemistry-mole-concept_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 254 K to 775 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 254 K से 775 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.179", "hi": "9.179"}, {"en": "10.679", "hi": "10.679"}, {"en": "4.59", "hi": "4.59"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-mole-concept_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.7", "hi": "2.7"}, {"en": "10.8", "hi": "10.8"}, {"en": "9.9", "hi": "9.9"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "chemistry-mole-concept_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 72% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 72% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.44", "hi": "2.44"}, {"en": "2.04", "hi": "2.04"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.72", "hi": "1.72"}]}, {"id": "chemistry-mole-concept_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 188 mL of 1.27 M HCl with 314 mL of 0.79 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 1.27 M HCl को 314 mL, 0.79 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.22 M", "hi": "1.22 M"}, {"en": "1.03 M", "hi": "1.03 M"}, {"en": "0.97 M", "hi": "0.97 M"}, {"en": "0.582 M", "hi": "0.582 M"}]}, {"id": "chemistry-mole-concept_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-mole-concept_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.31 and pK_a2 = 8.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.31 व pK_a2 = 8.33 है। विलयन का pH होगा:"}, "options": [{"en": "3.31", "hi": "3.31"}, {"en": "5.82", "hi": "5.82"}, {"en": "8.33", "hi": "8.33"}, {"en": "4.62", "hi": "4.62"}]}, {"id": "chemistry-mole-concept_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 274 K to 872 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 274 K से 872 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "7.632", "hi": "7.632"}, {"en": "15.264", "hi": "15.264"}, {"en": "16.764", "hi": "16.764"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-mole-concept_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.1", "hi": "9.1"}, {"en": "22.6", "hi": "22.6"}, {"en": "18.1", "hi": "18.1"}, {"en": "36.2", "hi": "36.2"}]}, {"id": "chemistry-mole-concept_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.19", "hi": "1.19"}, {"en": "1.59", "hi": "1.59"}, {"en": "2.18", "hi": "2.18"}]}, {"id": "chemistry-mole-concept_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 249 mL of 0.99 M HCl with 141 mL of 2.41 M HCl yields final molarity:", "hi": "[JEE Main] 249 mL, 0.99 M HCl को 141 mL, 2.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.902 M", "hi": "0.902 M"}, {"en": "1.503 M", "hi": "1.503 M"}, {"en": "1.753 M", "hi": "1.753 M"}, {"en": "1.7 M", "hi": "1.7 M"}]}, {"id": "chemistry-mole-concept_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.36 and pK_a2 = 12.44. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.36 व pK_a2 = 12.44 है। विलयन का pH होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "7.2", "hi": "7.2"}, {"en": "4.36", "hi": "4.36"}, {"en": "12.44", "hi": "12.44"}]}, {"id": "chemistry-mole-concept_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 422 K to 572 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 422 K से 572 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.555", "hi": "1.555"}, {"en": "0.777", "hi": "0.777"}, {"en": "1.099", "hi": "1.099"}, {"en": "3.055", "hi": "3.055"}]}, {"id": "chemistry-mole-concept_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.4", "hi": "22.4"}, {"en": "11.2", "hi": "11.2"}, {"en": "26.9", "hi": "26.9"}, {"en": "44.8", "hi": "44.8"}]}, {"id": "chemistry-mole-concept_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.5", "hi": "1.5"}, {"en": "1.9", "hi": "1.9"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-mole-concept_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 381 mL of 1.72 M HCl with 452 mL of 0.39 M HCl yields final molarity:", "hi": "[JEE Main] 381 mL, 1.72 M HCl को 452 mL, 0.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.998 M", "hi": "0.998 M"}, {"en": "1.248 M", "hi": "1.248 M"}, {"en": "1.055 M", "hi": "1.055 M"}, {"en": "0.599 M", "hi": "0.599 M"}]}, {"id": "chemistry-mole-concept_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}]}, {"id": "chemistry-mole-concept_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.67 and pK_a2 = 9.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.67 व pK_a2 = 9.92 है। विलयन का pH होगा:"}, "options": [{"en": "9.92", "hi": "9.92"}, {"en": "6.59", "hi": "6.59"}, {"en": "7.79", "hi": "7.79"}, {"en": "5.67", "hi": "5.67"}]}, {"id": "chemistry-mole-concept_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 259 K to 583 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 259 K से 583 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.316", "hi": "2.316"}, {"en": "3.816", "hi": "3.816"}, {"en": "1.099", "hi": "1.099"}, {"en": "1.158", "hi": "1.158"}]}, {"id": "chemistry-mole-concept_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "4.1", "hi": "4.1"}, {"en": "8.2", "hi": "8.2"}, {"en": "8.6", "hi": "8.6"}]}, {"id": "chemistry-mole-concept_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 64% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 64% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.52", "hi": "2.52"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.92", "hi": "2.92"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-mole-concept_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 294 mL of 0.48 M HCl with 54 mL of 0.56 M HCl yields final molarity:", "hi": "[JEE Main] 294 mL, 0.48 M HCl को 54 mL, 0.56 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.295 M", "hi": "0.295 M"}, {"en": "0.492 M", "hi": "0.492 M"}, {"en": "0.52 M", "hi": "0.52 M"}, {"en": "0.742 M", "hi": "0.742 M"}]}, {"id": "chemistry-mole-concept_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.13 and pK_a2 = 8.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.13 व pK_a2 = 8.67 है। विलयन का pH होगा:"}, "options": [{"en": "8.67", "hi": "8.67"}, {"en": "6.9", "hi": "6.9"}, {"en": "5.13", "hi": "5.13"}, {"en": "5.7", "hi": "5.7"}]}, {"id": "chemistry-mole-concept_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 261 K to 738 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 261 K से 738 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.675", "hi": "11.675"}, {"en": "10.515", "hi": "10.515"}, {"en": "21.03", "hi": "21.03"}, {"en": "22.53", "hi": "22.53"}]}, {"id": "chemistry-mole-concept_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "25.0", "hi": "25.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "chemistry-mole-concept_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.82", "hi": "1.82"}, {"en": "1.42", "hi": "1.42"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "chemistry-mole-concept_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 107 mL of 2.32 M HCl with 140 mL of 0.64 M HCl yields final molarity:", "hi": "[JEE Main] 107 mL, 2.32 M HCl को 140 mL, 0.64 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.368 M", "hi": "1.368 M"}, {"en": "1.48 M", "hi": "1.48 M"}, {"en": "1.618 M", "hi": "1.618 M"}, {"en": "0.821 M", "hi": "0.821 M"}]}, {"id": "chemistry-mole-concept_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}]}, {"id": "chemistry-mole-concept_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.65 and pK_a2 = 9.17. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.65 व pK_a2 = 9.17 है। विलयन का pH होगा:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "3.65", "hi": "3.65"}, {"en": "5.21", "hi": "5.21"}, {"en": "9.17", "hi": "9.17"}]}, {"id": "chemistry-mole-concept_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 359 K to 891 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 359 K से 891 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "15.272", "hi": "15.272"}, {"en": "8.318", "hi": "8.318"}, {"en": "6.886", "hi": "6.886"}, {"en": "13.772", "hi": "13.772"}]}, {"id": "chemistry-mole-concept_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "141.4", "hi": "141.4"}, {"en": "70.7", "hi": "70.7"}, {"en": "75.2", "hi": "75.2"}, {"en": "35.4", "hi": "35.4"}]}, {"id": "chemistry-mole-concept_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 434 mL of 1.44 M HCl with 189 mL of 0.3 M HCl yields final molarity:", "hi": "[JEE Main] 434 mL, 1.44 M HCl को 189 mL, 0.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.87 M", "hi": "0.87 M"}, {"en": "1.344 M", "hi": "1.344 M"}, {"en": "0.656 M", "hi": "0.656 M"}, {"en": "1.094 M", "hi": "1.094 M"}]}, {"id": "chemistry-mole-concept_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}]}, {"id": "chemistry-mole-concept_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.58 and pK_a2 = 11.56. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.58 व pK_a2 = 11.56 है। विलयन का pH होगा:"}, "options": [{"en": "5.58", "hi": "5.58"}, {"en": "7.37", "hi": "7.37"}, {"en": "8.57", "hi": "8.57"}, {"en": "11.56", "hi": "11.56"}]}, {"id": "chemistry-mole-concept_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 268 K to 595 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 268 K से 595 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "10.948", "hi": "10.948"}, {"en": "3.466", "hi": "3.466"}, {"en": "9.448", "hi": "9.448"}, {"en": "4.724", "hi": "4.724"}]}, {"id": "chemistry-mole-concept_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.8", "hi": "22.8"}, {"en": "36.6", "hi": "36.6"}, {"en": "9.2", "hi": "9.2"}, {"en": "18.3", "hi": "18.3"}]}, {"id": "chemistry-mole-concept_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.99", "hi": "1.99"}]}, {"id": "chemistry-mole-concept_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 422 mL of 0.64 M HCl with 253 mL of 1.76 M HCl yields final molarity:", "hi": "[JEE Main] 422 mL, 0.64 M HCl को 253 mL, 1.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.31 M", "hi": "1.31 M"}, {"en": "1.06 M", "hi": "1.06 M"}, {"en": "1.2 M", "hi": "1.2 M"}, {"en": "0.636 M", "hi": "0.636 M"}]}, {"id": "chemistry-mole-concept_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-mole-concept_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.69 and pK_a2 = 9.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.69 व pK_a2 = 9.91 है। विलयन का pH होगा:"}, "options": [{"en": "5.1", "hi": "5.1"}, {"en": "2.69", "hi": "2.69"}, {"en": "6.3", "hi": "6.3"}, {"en": "9.91", "hi": "9.91"}]}, {"id": "chemistry-mole-concept_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 449 K to 775 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 449 K से 775 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "1.609", "hi": "1.609"}, {"en": "2.428", "hi": "2.428"}, {"en": "3.928", "hi": "3.928"}, {"en": "1.214", "hi": "1.214"}]}, {"id": "chemistry-mole-concept_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.74 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.74 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "6.2", "hi": "6.2"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "chemistry-mole-concept_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.8", "hi": "2.8"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.4", "hi": "2.4"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-mole-concept_Q103", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 370 mL of 1.08 M HCl with 224 mL of 0.39 M HCl yields final molarity:", "hi": "[JEE Main] 370 mL, 1.08 M HCl को 224 mL, 0.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.492 M", "hi": "0.492 M"}, {"en": "0.82 M", "hi": "0.82 M"}, {"en": "1.07 M", "hi": "1.07 M"}, {"en": "0.735 M", "hi": "0.735 M"}]}, {"id": "chemistry-mole-concept_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.6 and pK_a2 = 11.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.6 व pK_a2 = 11.09 है। विलयन का pH होगा:"}, "options": [{"en": "11.09", "hi": "11.09"}, {"en": "3.6", "hi": "3.6"}, {"en": "6.14", "hi": "6.14"}, {"en": "7.34", "hi": "7.34"}]}, {"id": "chemistry-mole-concept_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 437 K to 842 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 437 K से 842 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "19.078", "hi": "19.078"}, {"en": "8.789", "hi": "8.789"}, {"en": "11.675", "hi": "11.675"}, {"en": "17.578", "hi": "17.578"}]}, {"id": "chemistry-mole-concept_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.8", "hi": "7.8"}, {"en": "15.6", "hi": "15.6"}, {"en": "12.3", "hi": "12.3"}, {"en": "3.9", "hi": "3.9"}]}, {"id": "chemistry-mole-concept_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.94", "hi": "0.94"}, {"en": "1.34", "hi": "1.34"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.68", "hi": "1.68"}]}, {"id": "chemistry-mole-concept_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 107 mL of 2.43 M HCl with 142 mL of 1.05 M HCl yields final molarity:", "hi": "[JEE Main] 107 mL, 2.43 M HCl को 142 mL, 1.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.74 M", "hi": "1.74 M"}, {"en": "1.893 M", "hi": "1.893 M"}, {"en": "0.986 M", "hi": "0.986 M"}, {"en": "1.643 M", "hi": "1.643 M"}]}, {"id": "chemistry-mole-concept_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.52 and pK_a2 = 11.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.52 व pK_a2 = 11.02 है। विलयन का pH होगा:"}, "options": [{"en": "5.52", "hi": "5.52"}, {"en": "11.02", "hi": "11.02"}, {"en": "8.27", "hi": "8.27"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "chemistry-mole-concept_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 435 K to 720 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 435 K से 720 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.397", "hi": "10.397"}, {"en": "14.176", "hi": "14.176"}, {"en": "7.088", "hi": "7.088"}, {"en": "15.676", "hi": "15.676"}]}, {"id": "chemistry-mole-concept_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.97 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.97 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.8", "hi": "32.8"}, {"en": "20.9", "hi": "20.9"}, {"en": "16.4", "hi": "16.4"}, {"en": "8.2", "hi": "8.2"}]}, {"id": "chemistry-mole-concept_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 70% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 70% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.4", "hi": "2.4"}, {"en": "1.7", "hi": "1.7"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 466 mL of 1.83 M HCl with 158 mL of 0.85 M HCl yields final molarity:", "hi": "[JEE Main] 466 mL, 1.83 M HCl को 158 mL, 0.85 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.949 M", "hi": "0.949 M"}, {"en": "1.582 M", "hi": "1.582 M"}, {"en": "1.34 M", "hi": "1.34 M"}, {"en": "1.832 M", "hi": "1.832 M"}]}, {"id": "chemistry-mole-concept_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.64 and pK_a2 = 10.18. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.64 व pK_a2 = 10.18 है। विलयन का pH होगा:"}, "options": [{"en": "10.18", "hi": "10.18"}, {"en": "8.41", "hi": "8.41"}, {"en": "6.64", "hi": "6.64"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "chemistry-mole-concept_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 436 K to 511 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 436 K से 511 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "12.42", "hi": "12.42"}, {"en": "9.73", "hi": "9.73"}, {"en": "5.46", "hi": "5.46"}, {"en": "10.92", "hi": "10.92"}]}, {"id": "chemistry-mole-concept_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "59.4", "hi": "59.4"}, {"en": "34.2", "hi": "34.2"}, {"en": "14.8", "hi": "14.8"}, {"en": "29.7", "hi": "29.7"}]}, {"id": "chemistry-mole-concept_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 180 mL of 1.21 M HCl with 353 mL of 1.72 M HCl yields final molarity:", "hi": "[JEE Main] 180 mL, 1.21 M HCl को 353 mL, 1.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.548 M", "hi": "1.548 M"}, {"en": "1.798 M", "hi": "1.798 M"}, {"en": "1.465 M", "hi": "1.465 M"}, {"en": "0.929 M", "hi": "0.929 M"}]}, {"id": "chemistry-mole-concept_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-mole-concept_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.64 and pK_a2 = 8.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.64 व pK_a2 = 8.22 है। विलयन का pH होगा:"}, "options": [{"en": "3.64", "hi": "3.64"}, {"en": "4.73", "hi": "4.73"}, {"en": "8.22", "hi": "8.22"}, {"en": "5.93", "hi": "5.93"}]}, {"id": "chemistry-mole-concept_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 399 K to 708 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 399 K से 708 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.545", "hi": "5.545"}, {"en": "8.986", "hi": "8.986"}, {"en": "4.493", "hi": "4.493"}, {"en": "10.486", "hi": "10.486"}]}, {"id": "chemistry-mole-concept_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.7", "hi": "19.7"}, {"en": "9.8", "hi": "9.8"}, {"en": "39.4", "hi": "39.4"}, {"en": "24.2", "hi": "24.2"}]}, {"id": "chemistry-mole-concept_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 93% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 93% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.53", "hi": "1.53"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.86", "hi": "2.86"}, {"en": "1.93", "hi": "1.93"}]}, {"id": "chemistry-mole-concept_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 432 mL of 0.85 M HCl with 335 mL of 2.02 M HCl yields final molarity:", "hi": "[JEE Main] 432 mL, 0.85 M HCl को 335 mL, 2.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.435 M", "hi": "1.435 M"}, {"en": "1.611 M", "hi": "1.611 M"}, {"en": "0.817 M", "hi": "0.817 M"}, {"en": "1.361 M", "hi": "1.361 M"}]}, {"id": "chemistry-mole-concept_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.12 and pK_a2 = 9.76. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.12 व pK_a2 = 9.76 है। विलयन का pH होगा:"}, "options": [{"en": "6.24", "hi": "6.24"}, {"en": "7.44", "hi": "7.44"}, {"en": "9.76", "hi": "9.76"}, {"en": "5.12", "hi": "5.12"}]}, {"id": "chemistry-mole-concept_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 429 K to 626 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 429 K से 626 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.78", "hi": "3.78"}, {"en": "5.28", "hi": "5.28"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-mole-concept_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.1", "hi": "5.1"}, {"en": "9.6", "hi": "9.6"}, {"en": "10.2", "hi": "10.2"}, {"en": "2.5", "hi": "2.5"}]}, {"id": "chemistry-mole-concept_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.94", "hi": "1.94"}, {"en": "1.47", "hi": "1.47"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.07", "hi": "1.07"}]}, {"id": "chemistry-mole-concept_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 152 mL of 0.29 M HCl with 475 mL of 1.48 M HCl yields final molarity:", "hi": "[JEE Main] 152 mL, 0.29 M HCl को 475 mL, 1.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.885 M", "hi": "0.885 M"}, {"en": "1.192 M", "hi": "1.192 M"}, {"en": "1.442 M", "hi": "1.442 M"}, {"en": "0.715 M", "hi": "0.715 M"}]}, {"id": "chemistry-mole-concept_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.98 and pK_a2 = 11.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.98 व pK_a2 = 11.41 है। विलयन का pH होगा:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "3.98", "hi": "3.98"}, {"en": "11.41", "hi": "11.41"}, {"en": "7.7", "hi": "7.7"}]}, {"id": "chemistry-mole-concept_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 270 K to 724 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 270 K से 724 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "10.098", "hi": "10.098"}, {"en": "4.299", "hi": "4.299"}, {"en": "8.598", "hi": "8.598"}]}, {"id": "chemistry-mole-concept_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.6", "hi": "61.6"}, {"en": "35.3", "hi": "35.3"}, {"en": "15.4", "hi": "15.4"}, {"en": "30.8", "hi": "30.8"}]}, {"id": "chemistry-mole-concept_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 31% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 31% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "0.91", "hi": "0.91"}, {"en": "1.31", "hi": "1.31"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 191 mL of 1.31 M HCl with 192 mL of 0.24 M HCl yields final molarity:", "hi": "[JEE Main] 191 mL, 1.31 M HCl को 192 mL, 0.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.774 M", "hi": "0.774 M"}, {"en": "0.775 M", "hi": "0.775 M"}, {"en": "1.024 M", "hi": "1.024 M"}, {"en": "0.464 M", "hi": "0.464 M"}]}, {"id": "chemistry-mole-concept_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.12 and pK_a2 = 11.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.12 व pK_a2 = 11.4 है। विलयन का pH होगा:"}, "options": [{"en": "8.26", "hi": "8.26"}, {"en": "7.06", "hi": "7.06"}, {"en": "5.12", "hi": "5.12"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "chemistry-mole-concept_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 432 K to 779 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 432 K से 779 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.234", "hi": "6.234"}, {"en": "12.469", "hi": "12.469"}, {"en": "13.969", "hi": "13.969"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-mole-concept_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "185.0", "hi": "185.0"}, {"en": "46.2", "hi": "46.2"}, {"en": "97.0", "hi": "97.0"}, {"en": "92.5", "hi": "92.5"}]}, {"id": "chemistry-mole-concept_Q137", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 67% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 67% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.67", "hi": "1.67"}, {"en": "3.01", "hi": "3.01"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.61", "hi": "2.61"}]}, {"id": "chemistry-mole-concept_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 437 mL of 2.31 M HCl with 83 mL of 0.25 M HCl yields final molarity:", "hi": "[JEE Main] 437 mL, 2.31 M HCl को 83 mL, 0.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.189 M", "hi": "1.189 M"}, {"en": "1.28 M", "hi": "1.28 M"}, {"en": "2.231 M", "hi": "2.231 M"}, {"en": "1.981 M", "hi": "1.981 M"}]}, {"id": "chemistry-mole-concept_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.15 and pK_a2 = 9.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.15 व pK_a2 = 9.58 है। विलयन का pH होगा:"}, "options": [{"en": "9.58", "hi": "9.58"}, {"en": "6.15", "hi": "6.15"}, {"en": "7.87", "hi": "7.87"}, {"en": "6.67", "hi": "6.67"}]}, {"id": "chemistry-mole-concept_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 449 K to 798 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 449 K से 798 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.944", "hi": "4.944"}, {"en": "6.444", "hi": "6.444"}, {"en": "3.219", "hi": "3.219"}, {"en": "2.472", "hi": "2.472"}]}, {"id": "chemistry-mole-concept_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "107.8", "hi": "107.8"}, {"en": "53.9", "hi": "53.9"}, {"en": "26.9", "hi": "26.9"}, {"en": "58.4", "hi": "58.4"}]}, {"id": "chemistry-mole-concept_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.9", "hi": "1.9"}, {"en": "3.3", "hi": "3.3"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.7", "hi": "3.7"}]}, {"id": "chemistry-mole-concept_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 467 mL of 1.12 M HCl with 295 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 1.12 M HCl को 295 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.7 M", "hi": "0.7 M"}, {"en": "0.477 M", "hi": "0.477 M"}, {"en": "1.045 M", "hi": "1.045 M"}, {"en": "0.795 M", "hi": "0.795 M"}]}, {"id": "chemistry-mole-concept_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.39 and pK_a2 = 11.97. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.39 व pK_a2 = 11.97 है। विलयन का pH होगा:"}, "options": [{"en": "11.97", "hi": "11.97"}, {"en": "7.48", "hi": "7.48"}, {"en": "5.39", "hi": "5.39"}, {"en": "8.68", "hi": "8.68"}]}, {"id": "chemistry-mole-concept_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 269 K to 671 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 269 K से 671 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "22.203", "hi": "22.203"}, {"en": "10.351", "hi": "10.351"}, {"en": "20.703", "hi": "20.703"}, {"en": "12.477", "hi": "12.477"}]}, {"id": "chemistry-mole-concept_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.9", "hi": "11.9"}, {"en": "16.4", "hi": "16.4"}, {"en": "23.8", "hi": "23.8"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "chemistry-mole-concept_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 42% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 42% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.42", "hi": "1.42"}]}, {"id": "chemistry-mole-concept_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 339 mL of 2.26 M HCl with 222 mL of 1.07 M HCl yields final molarity:", "hi": "[JEE Main] 339 mL, 2.26 M HCl को 222 mL, 1.07 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.789 M", "hi": "1.789 M"}, {"en": "1.073 M", "hi": "1.073 M"}, {"en": "2.039 M", "hi": "2.039 M"}, {"en": "1.665 M", "hi": "1.665 M"}]}, {"id": "chemistry-mole-concept_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-mole-concept_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.07 and pK_a2 = 9.95. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.07 व pK_a2 = 9.95 है। विलयन का pH होगा:"}, "options": [{"en": "8.01", "hi": "8.01"}, {"en": "9.95", "hi": "9.95"}, {"en": "6.07", "hi": "6.07"}, {"en": "6.81", "hi": "6.81"}]}, {"id": "chemistry-mole-concept_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 401 K to 848 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 401 K से 848 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.288", "hi": "7.288"}, {"en": "14.576", "hi": "14.576"}, {"en": "16.076", "hi": "16.076"}, {"en": "8.959", "hi": "8.959"}]}, {"id": "chemistry-mole-concept_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "113.2", "hi": "113.2"}, {"en": "61.1", "hi": "61.1"}, {"en": "56.6", "hi": "56.6"}, {"en": "28.3", "hi": "28.3"}]}, {"id": "chemistry-mole-concept_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.64", "hi": "1.64"}, {"en": "1.32", "hi": "1.32"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.24", "hi": "1.24"}]}, {"id": "chemistry-mole-concept_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 140 mL of 0.4 M HCl with 76 mL of 2.42 M HCl yields final molarity:", "hi": "[JEE Main] 140 mL, 0.4 M HCl को 76 mL, 2.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.111 M", "hi": "1.111 M"}, {"en": "1.361 M", "hi": "1.361 M"}, {"en": "1.41 M", "hi": "1.41 M"}, {"en": "0.667 M", "hi": "0.667 M"}]}, {"id": "chemistry-mole-concept_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-mole-concept_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.45 and pK_a2 = 9.2. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.45 व pK_a2 = 9.2 है। विलयन का pH होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "5.45", "hi": "5.45"}, {"en": "7.32", "hi": "7.32"}, {"en": "6.12", "hi": "6.12"}]}, {"id": "chemistry-mole-concept_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 290 K to 785 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 290 K से 785 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.071", "hi": "8.071"}, {"en": "3.584", "hi": "3.584"}, {"en": "6.571", "hi": "6.571"}, {"en": "3.285", "hi": "3.285"}]}, {"id": "chemistry-mole-concept_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.89 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.89 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.2", "hi": "30.2"}, {"en": "19.6", "hi": "19.6"}, {"en": "7.5", "hi": "7.5"}, {"en": "15.1", "hi": "15.1"}]}, {"id": "chemistry-mole-concept_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "0.94", "hi": "0.94"}]}, {"id": "chemistry-mole-concept_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 424 mL of 1.85 M HCl with 205 mL of 0.98 M HCl yields final molarity:", "hi": "[JEE Main] 424 mL, 1.85 M HCl को 205 mL, 0.98 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.415 M", "hi": "1.415 M"}, {"en": "0.94 M", "hi": "0.94 M"}, {"en": "1.566 M", "hi": "1.566 M"}, {"en": "1.816 M", "hi": "1.816 M"}]}, {"id": "chemistry-mole-concept_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}]}, {"id": "chemistry-mole-concept_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.88 and pK_a2 = 11.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.88 व pK_a2 = 11.85 है। विलयन का pH होगा:"}, "options": [{"en": "11.85", "hi": "11.85"}, {"en": "7.37", "hi": "7.37"}, {"en": "6.17", "hi": "6.17"}, {"en": "2.88", "hi": "2.88"}]}, {"id": "chemistry-mole-concept_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 323 K to 521 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 323 K से 521 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.197", "hi": "2.197"}, {"en": "5.132", "hi": "5.132"}, {"en": "3.632", "hi": "3.632"}, {"en": "1.816", "hi": "1.816"}]}, {"id": "chemistry-mole-concept_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.2 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.2 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.4", "hi": "20.4"}, {"en": "14.7", "hi": "14.7"}, {"en": "10.2", "hi": "10.2"}, {"en": "5.1", "hi": "5.1"}]}, {"id": "chemistry-mole-concept_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 46% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 46% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.06", "hi": "1.06"}, {"en": "1.46", "hi": "1.46"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.92", "hi": "1.92"}]}, {"id": "chemistry-mole-concept_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 400 mL of 0.83 M HCl with 73 mL of 2.45 M HCl yields final molarity:", "hi": "[JEE Main] 400 mL, 0.83 M HCl को 73 mL, 2.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.08 M", "hi": "1.08 M"}, {"en": "1.33 M", "hi": "1.33 M"}, {"en": "1.64 M", "hi": "1.64 M"}, {"en": "0.648 M", "hi": "0.648 M"}]}, {"id": "chemistry-mole-concept_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.88 and pK_a2 = 11.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.88 व pK_a2 = 11.79 है। विलयन का pH होगा:"}, "options": [{"en": "8.83", "hi": "8.83"}, {"en": "5.88", "hi": "5.88"}, {"en": "11.79", "hi": "11.79"}, {"en": "7.63", "hi": "7.63"}]}, {"id": "chemistry-mole-concept_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 375 K to 521 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 375 K से 521 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.859", "hi": "3.859"}, {"en": "6.238", "hi": "6.238"}, {"en": "7.718", "hi": "7.718"}, {"en": "9.218", "hi": "9.218"}]}, {"id": "chemistry-mole-concept_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 426 mL of 0.2 M HCl with 356 mL of 0.18 M HCl yields final molarity:", "hi": "[JEE Main] 426 mL, 0.2 M HCl को 356 mL, 0.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.19 M", "hi": "0.19 M"}, {"en": "0.115 M", "hi": "0.115 M"}, {"en": "0.191 M", "hi": "0.191 M"}, {"en": "0.441 M", "hi": "0.441 M"}]}, {"id": "chemistry-mole-concept_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.44 and pK_a2 = 11.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.44 व pK_a2 = 11.74 है। विलयन का pH होगा:"}, "options": [{"en": "7.59", "hi": "7.59"}, {"en": "11.74", "hi": "11.74"}, {"en": "6.39", "hi": "6.39"}, {"en": "3.44", "hi": "3.44"}]}, {"id": "chemistry-mole-concept_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 300 K to 880 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 300 K से 880 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "21.936", "hi": "21.936"}, {"en": "10.751", "hi": "10.751"}, {"en": "20.436", "hi": "20.436"}, {"en": "10.218", "hi": "10.218"}]}, {"id": "chemistry-mole-concept_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.6", "hi": "11.6"}, {"en": "27.7", "hi": "27.7"}, {"en": "23.2", "hi": "23.2"}, {"en": "46.4", "hi": "46.4"}]}, {"id": "chemistry-mole-concept_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.11", "hi": "1.11"}, {"en": "1.51", "hi": "1.51"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.02", "hi": "2.02"}]}, {"id": "chemistry-mole-concept_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 93 mL of 2.11 M HCl with 418 mL of 0.56 M HCl yields final molarity:", "hi": "[JEE Main] 93 mL, 2.11 M HCl को 418 mL, 0.56 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.505 M", "hi": "0.505 M"}, {"en": "0.842 M", "hi": "0.842 M"}, {"en": "1.335 M", "hi": "1.335 M"}, {"en": "1.092 M", "hi": "1.092 M"}]}, {"id": "chemistry-mole-concept_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-mole-concept_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.13 and pK_a2 = 9.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.13 व pK_a2 = 9.91 है। विलयन का pH होगा:"}, "options": [{"en": "9.91", "hi": "9.91"}, {"en": "6.13", "hi": "6.13"}, {"en": "8.02", "hi": "8.02"}, {"en": "6.82", "hi": "6.82"}]}, {"id": "chemistry-mole-concept_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 270 K to 747 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 270 K से 747 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "10.417", "hi": "10.417"}, {"en": "11.675", "hi": "11.675"}, {"en": "20.834", "hi": "20.834"}, {"en": "22.334", "hi": "22.334"}]}, {"id": "chemistry-mole-concept_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.12 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.12 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "38.0", "hi": "38.0"}, {"en": "23.5", "hi": "23.5"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "chemistry-mole-concept_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 275 mL of 1.21 M HCl with 442 mL of 0.59 M HCl yields final molarity:", "hi": "[JEE Main] 275 mL, 1.21 M HCl को 442 mL, 0.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.9 M", "hi": "0.9 M"}, {"en": "0.497 M", "hi": "0.497 M"}, {"en": "0.828 M", "hi": "0.828 M"}, {"en": "1.078 M", "hi": "1.078 M"}]}, {"id": "chemistry-mole-concept_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-mole-concept_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.4 and pK_a2 = 8.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.4 व pK_a2 = 8.72 है। विलयन का pH होगा:"}, "options": [{"en": "6.06", "hi": "6.06"}, {"en": "3.4", "hi": "3.4"}, {"en": "4.86", "hi": "4.86"}, {"en": "8.72", "hi": "8.72"}]}, {"id": "chemistry-mole-concept_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 409 K to 715 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 409 K से 715 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.068", "hi": "7.068"}, {"en": "2.784", "hi": "2.784"}, {"en": "5.568", "hi": "5.568"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-mole-concept_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "120.0", "hi": "120.0"}, {"en": "30.0", "hi": "30.0"}, {"en": "60.0", "hi": "60.0"}, {"en": "64.5", "hi": "64.5"}]}, {"id": "chemistry-mole-concept_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 74% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 74% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.74", "hi": "1.74"}, {"en": "2.08", "hi": "2.08"}, {"en": "2.48", "hi": "2.48"}]}, {"id": "chemistry-mole-concept_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 500 mL of 1.84 M HCl with 58 mL of 0.58 M HCl yields final molarity:", "hi": "[JEE Main] 500 mL, 1.84 M HCl को 58 mL, 0.58 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.959 M", "hi": "1.959 M"}, {"en": "1.21 M", "hi": "1.21 M"}, {"en": "1.709 M", "hi": "1.709 M"}, {"en": "1.025 M", "hi": "1.025 M"}]}, {"id": "chemistry-mole-concept_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.3 and pK_a2 = 10.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.3 व pK_a2 = 10.4 है। विलयन का pH होगा:"}, "options": [{"en": "5.3", "hi": "5.3"}, {"en": "10.4", "hi": "10.4"}, {"en": "7.85", "hi": "7.85"}, {"en": "6.65", "hi": "6.65"}]}, {"id": "chemistry-mole-concept_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 259 K to 725 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 259 K से 725 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "22.44", "hi": "22.44"}, {"en": "11.675", "hi": "11.675"}, {"en": "20.94", "hi": "20.94"}, {"en": "10.47", "hi": "10.47"}]}, {"id": "chemistry-mole-concept_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "1.4", "hi": "1.4"}, {"en": "2.7", "hi": "2.7"}, {"en": "5.4", "hi": "5.4"}, {"en": "7.2", "hi": "7.2"}]}, {"id": "chemistry-mole-concept_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.78", "hi": "1.78"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-mole-concept_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 90 mL of 0.77 M HCl with 108 mL of 0.11 M HCl yields final molarity:", "hi": "[JEE Main] 90 mL, 0.77 M HCl को 108 mL, 0.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.66 M", "hi": "0.66 M"}, {"en": "0.246 M", "hi": "0.246 M"}, {"en": "0.44 M", "hi": "0.44 M"}, {"en": "0.41 M", "hi": "0.41 M"}]}, {"id": "chemistry-mole-concept_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-mole-concept_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.61 and pK_a2 = 8.66. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.61 व pK_a2 = 8.66 है। विलयन का pH होगा:"}, "options": [{"en": "8.66", "hi": "8.66"}, {"en": "6.43", "hi": "6.43"}, {"en": "6.61", "hi": "6.61"}, {"en": "7.63", "hi": "7.63"}]}, {"id": "chemistry-mole-concept_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 342 K to 679 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 342 K से 679 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.477", "hi": "12.477"}, {"en": "18.649", "hi": "18.649"}, {"en": "9.325", "hi": "9.325"}, {"en": "20.149", "hi": "20.149"}]}, {"id": "chemistry-mole-concept_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.6", "hi": "17.6"}, {"en": "13.3", "hi": "13.3"}, {"en": "8.8", "hi": "8.8"}, {"en": "4.4", "hi": "4.4"}]}, {"id": "chemistry-mole-concept_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.53", "hi": "1.53"}, {"en": "2.59", "hi": "2.59"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.19", "hi": "2.19"}]}, {"id": "chemistry-mole-concept_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 183 mL of 1.27 M HCl with 234 mL of 0.3 M HCl yields final molarity:", "hi": "[JEE Main] 183 mL, 1.27 M HCl को 234 mL, 0.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.785 M", "hi": "0.785 M"}, {"en": "0.976 M", "hi": "0.976 M"}, {"en": "0.436 M", "hi": "0.436 M"}, {"en": "0.726 M", "hi": "0.726 M"}]}, {"id": "chemistry-mole-concept_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.26 and pK_a2 = 12.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.26 व pK_a2 = 12.19 है। विलयन का pH होगा:"}, "options": [{"en": "12.19", "hi": "12.19"}, {"en": "6.26", "hi": "6.26"}, {"en": "9.22", "hi": "9.22"}, {"en": "8.02", "hi": "8.02"}]}, {"id": "chemistry-mole-concept_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 316 K to 828 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 316 K से 828 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "10.69", "hi": "10.69"}, {"en": "12.19", "hi": "12.19"}, {"en": "3.466", "hi": "3.466"}, {"en": "5.345", "hi": "5.345"}]}, {"id": "chemistry-mole-concept_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "54.2", "hi": "54.2"}, {"en": "13.6", "hi": "13.6"}, {"en": "27.1", "hi": "27.1"}, {"en": "31.6", "hi": "31.6"}]}, {"id": "chemistry-mole-concept_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.68", "hi": "2.68"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.28", "hi": "2.28"}]}, {"id": "chemistry-mole-concept_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 159 mL of 1.84 M HCl with 427 mL of 0.22 M HCl yields final molarity:", "hi": "[JEE Main] 159 mL, 1.84 M HCl को 427 mL, 0.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.91 M", "hi": "0.91 M"}, {"en": "0.66 M", "hi": "0.66 M"}, {"en": "0.396 M", "hi": "0.396 M"}, {"en": "1.03 M", "hi": "1.03 M"}]}, {"id": "chemistry-mole-concept_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.23 and pK_a2 = 8.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.23 व pK_a2 = 8.3 है। विलयन का pH होगा:"}, "options": [{"en": "4.57", "hi": "4.57"}, {"en": "8.3", "hi": "8.3"}, {"en": "3.23", "hi": "3.23"}, {"en": "5.77", "hi": "5.77"}]}, {"id": "chemistry-mole-concept_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 345 K to 609 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 345 K से 609 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.386", "hi": "7.386"}, {"en": "4.828", "hi": "4.828"}, {"en": "8.886", "hi": "8.886"}, {"en": "3.693", "hi": "3.693"}]}, {"id": "chemistry-mole-concept_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.74 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.74 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.8", "hi": "14.8"}, {"en": "34.0", "hi": "34.0"}, {"en": "29.5", "hi": "29.5"}, {"en": "59.0", "hi": "59.0"}]}, {"id": "chemistry-mole-concept_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.35", "hi": "1.35"}, {"en": "1.75", "hi": "1.75"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.25", "hi": "1.25"}]}, {"id": "chemistry-mole-concept_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 356 mL of 0.59 M HCl with 238 mL of 1.53 M HCl yields final molarity:", "hi": "[JEE Main] 356 mL, 0.59 M HCl को 238 mL, 1.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.58 M", "hi": "0.58 M"}, {"en": "1.217 M", "hi": "1.217 M"}, {"en": "0.967 M", "hi": "0.967 M"}, {"en": "1.06 M", "hi": "1.06 M"}]}, {"id": "chemistry-mole-concept_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-mole-concept_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.67 and pK_a2 = 10.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.67 व pK_a2 = 10.08 है। विलयन का pH होगा:"}, "options": [{"en": "2.67", "hi": "2.67"}, {"en": "6.38", "hi": "6.38"}, {"en": "5.18", "hi": "5.18"}, {"en": "10.08", "hi": "10.08"}]}, {"id": "chemistry-mole-concept_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 295 K to 522 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 295 K से 522 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "6.197", "hi": "6.197"}, {"en": "2.773", "hi": "2.773"}, {"en": "7.697", "hi": "7.697"}, {"en": "3.099", "hi": "3.099"}]}, {"id": "chemistry-mole-concept_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.84 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.84 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.7", "hi": "42.7"}, {"en": "21.4", "hi": "21.4"}, {"en": "85.4", "hi": "85.4"}, {"en": "47.2", "hi": "47.2"}]}, {"id": "chemistry-mole-concept_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.2", "hi": "2.2"}, {"en": "1.2", "hi": "1.2"}, {"en": "1.6", "hi": "1.6"}]}, {"id": "chemistry-mole-concept_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 439 mL of 0.35 M HCl with 133 mL of 2.34 M HCl yields final molarity:", "hi": "[JEE Main] 439 mL, 0.35 M HCl को 133 mL, 2.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.345 M", "hi": "1.345 M"}, {"en": "0.813 M", "hi": "0.813 M"}, {"en": "0.488 M", "hi": "0.488 M"}, {"en": "1.063 M", "hi": "1.063 M"}]}, {"id": "chemistry-mole-concept_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.38 and pK_a2 = 10.9. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.38 व pK_a2 = 10.9 है। विलयन का pH होगा:"}, "options": [{"en": "10.9", "hi": "10.9"}, {"en": "7.14", "hi": "7.14"}, {"en": "5.94", "hi": "5.94"}, {"en": "3.38", "hi": "3.38"}]}, {"id": "chemistry-mole-concept_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 303 K to 585 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 303 K से 585 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.133", "hi": "6.133"}, {"en": "3.067", "hi": "3.067"}, {"en": "4.159", "hi": "4.159"}, {"en": "7.633", "hi": "7.633"}]}, {"id": "chemistry-mole-concept_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "60.0", "hi": "60.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "34.5", "hi": "34.5"}, {"en": "30.0", "hi": "30.0"}]}, {"id": "chemistry-mole-concept_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.21", "hi": "1.21"}, {"en": "0.81", "hi": "0.81"}, {"en": "1.42", "hi": "1.42"}]}, {"id": "chemistry-mole-concept_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 467 mL of 1.4 M HCl with 146 mL of 2.39 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 1.4 M HCl को 146 mL, 2.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.895 M", "hi": "1.895 M"}, {"en": "1.886 M", "hi": "1.886 M"}, {"en": "1.636 M", "hi": "1.636 M"}, {"en": "0.982 M", "hi": "0.982 M"}]}, {"id": "chemistry-mole-concept_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.0 and pK_a2 = 9.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.0 व pK_a2 = 9.13 है। विलयन का pH होगा:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "6.07", "hi": "6.07"}, {"en": "9.13", "hi": "9.13"}, {"en": "4.87", "hi": "4.87"}]}, {"id": "chemistry-mole-concept_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 403 K to 744 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 403 K से 744 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.134", "hi": "8.134"}, {"en": "4.067", "hi": "4.067"}, {"en": "9.634", "hi": "9.634"}, {"en": "5.375", "hi": "5.375"}]}, {"id": "chemistry-mole-concept_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.14 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.14 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.3", "hi": "19.3"}, {"en": "38.6", "hi": "38.6"}, {"en": "43.1", "hi": "43.1"}, {"en": "77.2", "hi": "77.2"}]}, {"id": "chemistry-mole-concept_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.43", "hi": "2.43"}, {"en": "2.83", "hi": "2.83"}, {"en": "1.61", "hi": "1.61"}]}, {"id": "chemistry-mole-concept_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 429 mL of 1.52 M HCl with 364 mL of 1.66 M HCl yields final molarity:", "hi": "[JEE Main] 429 mL, 1.52 M HCl को 364 mL, 1.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.95 M", "hi": "0.95 M"}, {"en": "1.584 M", "hi": "1.584 M"}, {"en": "1.59 M", "hi": "1.59 M"}, {"en": "1.834 M", "hi": "1.834 M"}]}, {"id": "chemistry-mole-concept_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.57 and pK_a2 = 11.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.57 व pK_a2 = 11.98 है। विलयन का pH होगा:"}, "options": [{"en": "2.57", "hi": "2.57"}, {"en": "11.98", "hi": "11.98"}, {"en": "6.08", "hi": "6.08"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "chemistry-mole-concept_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 442 K to 794 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 442 K से 794 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.325", "hi": "4.325"}, {"en": "2.825", "hi": "2.825"}, {"en": "1.946", "hi": "1.946"}, {"en": "1.413", "hi": "1.413"}]}, {"id": "chemistry-mole-concept_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "74.7", "hi": "74.7"}, {"en": "79.2", "hi": "79.2"}, {"en": "149.4", "hi": "149.4"}, {"en": "37.4", "hi": "37.4"}]}, {"id": "chemistry-mole-concept_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 64 mL of 0.79 M HCl with 141 mL of 1.08 M HCl yields final molarity:", "hi": "[JEE Main] 64 mL, 0.79 M HCl को 141 mL, 1.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.239 M", "hi": "1.239 M"}, {"en": "0.593 M", "hi": "0.593 M"}, {"en": "0.989 M", "hi": "0.989 M"}, {"en": "0.935 M", "hi": "0.935 M"}]}, {"id": "chemistry-mole-concept_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}]}, {"id": "chemistry-mole-concept_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.62 and pK_a2 = 9.5. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.62 व pK_a2 = 9.5 है। विलयन का pH होगा:"}, "options": [{"en": "4.62", "hi": "4.62"}, {"en": "7.06", "hi": "7.06"}, {"en": "5.86", "hi": "5.86"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "chemistry-mole-concept_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 297 K to 592 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 297 K से 592 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.219", "hi": "3.219"}, {"en": "2.644", "hi": "2.644"}, {"en": "5.288", "hi": "5.288"}, {"en": "6.788", "hi": "6.788"}]}, {"id": "chemistry-mole-concept_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.7", "hi": "21.7"}, {"en": "43.4", "hi": "43.4"}, {"en": "47.9", "hi": "47.9"}, {"en": "86.8", "hi": "86.8"}]}, {"id": "chemistry-mole-concept_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.78", "hi": "0.78"}, {"en": "1.18", "hi": "1.18"}, {"en": "1.36", "hi": "1.36"}]}, {"id": "chemistry-mole-concept_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 72 mL of 1.76 M HCl with 337 mL of 2.44 M HCl yields final molarity:", "hi": "[JEE Main] 72 mL, 1.76 M HCl को 337 mL, 2.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.392 M", "hi": "1.392 M"}, {"en": "2.1 M", "hi": "2.1 M"}, {"en": "2.32 M", "hi": "2.32 M"}, {"en": "2.57 M", "hi": "2.57 M"}]}, {"id": "chemistry-mole-concept_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 9.53. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 9.53 है। विलयन का pH होगा:"}, "options": [{"en": "7.91", "hi": "7.91"}, {"en": "6.71", "hi": "6.71"}, {"en": "6.29", "hi": "6.29"}, {"en": "9.53", "hi": "9.53"}]}, {"id": "chemistry-mole-concept_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 349 K to 503 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 349 K से 503 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "9.383", "hi": "9.383"}, {"en": "6.238", "hi": "6.238"}, {"en": "7.883", "hi": "7.883"}, {"en": "3.942", "hi": "3.942"}]}, {"id": "chemistry-mole-concept_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.71 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.71 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "91.4", "hi": "91.4"}, {"en": "86.9", "hi": "86.9"}, {"en": "173.8", "hi": "173.8"}, {"en": "43.5", "hi": "43.5"}]}, {"id": "chemistry-mole-concept_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.89", "hi": "1.89"}, {"en": "1.49", "hi": "1.49"}, {"en": "2.78", "hi": "2.78"}]}, {"id": "chemistry-mole-concept_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 152 mL of 1.62 M HCl with 249 mL of 2.34 M HCl yields final molarity:", "hi": "[JEE Main] 152 mL, 1.62 M HCl को 249 mL, 2.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.317 M", "hi": "2.317 M"}, {"en": "1.24 M", "hi": "1.24 M"}, {"en": "1.98 M", "hi": "1.98 M"}, {"en": "2.067 M", "hi": "2.067 M"}]}, {"id": "chemistry-mole-concept_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}]}, {"id": "chemistry-mole-concept_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.47 and pK_a2 = 9.83. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.47 व pK_a2 = 9.83 है। विलयन का pH होगा:"}, "options": [{"en": "9.83", "hi": "9.83"}, {"en": "6.95", "hi": "6.95"}, {"en": "6.47", "hi": "6.47"}, {"en": "8.15", "hi": "8.15"}]}, {"id": "chemistry-mole-concept_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 308 K to 581 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 308 K से 581 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "8.694", "hi": "8.694"}, {"en": "18.887", "hi": "18.887"}, {"en": "17.387", "hi": "17.387"}, {"en": "11.675", "hi": "11.675"}]}, {"id": "chemistry-mole-concept_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.6", "hi": "37.6"}, {"en": "9.4", "hi": "9.4"}, {"en": "18.8", "hi": "18.8"}, {"en": "23.3", "hi": "23.3"}]}, {"id": "chemistry-mole-concept_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "1.94", "hi": "1.94"}, {"en": "2.88", "hi": "2.88"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 107 mL of 0.77 M HCl with 60 mL of 1.53 M HCl yields final molarity:", "hi": "[JEE Main] 107 mL, 0.77 M HCl को 60 mL, 1.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.15 M", "hi": "1.15 M"}, {"en": "0.626 M", "hi": "0.626 M"}, {"en": "1.043 M", "hi": "1.043 M"}, {"en": "1.293 M", "hi": "1.293 M"}]}, {"id": "chemistry-mole-concept_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-mole-concept_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.49 and pK_a2 = 9.78. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.49 व pK_a2 = 9.78 है। विलयन का pH होगा:"}, "options": [{"en": "4.49", "hi": "4.49"}, {"en": "9.78", "hi": "9.78"}, {"en": "7.13", "hi": "7.13"}, {"en": "5.93", "hi": "5.93"}]}, {"id": "chemistry-mole-concept_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 326 K to 875 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 326 K से 875 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.828", "hi": "4.828"}, {"en": "9.271", "hi": "9.271"}, {"en": "10.771", "hi": "10.771"}, {"en": "4.636", "hi": "4.636"}]}, {"id": "chemistry-mole-concept_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.0 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.0 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.4", "hi": "25.4"}, {"en": "50.8", "hi": "50.8"}, {"en": "101.6", "hi": "101.6"}, {"en": "55.3", "hi": "55.3"}]}, {"id": "chemistry-mole-concept_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.35", "hi": "1.35"}, {"en": "1.7", "hi": "1.7"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-mole-concept_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 446 mL of 0.55 M HCl with 427 mL of 2.33 M HCl yields final molarity:", "hi": "[JEE Main] 446 mL, 0.55 M HCl को 427 mL, 2.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.671 M", "hi": "1.671 M"}, {"en": "0.853 M", "hi": "0.853 M"}, {"en": "1.421 M", "hi": "1.421 M"}, {"en": "1.44 M", "hi": "1.44 M"}]}, {"id": "chemistry-mole-concept_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.58 and pK_a2 = 10.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.58 व pK_a2 = 10.61 है। विलयन का pH होगा:"}, "options": [{"en": "10.61", "hi": "10.61"}, {"en": "7.39", "hi": "7.39"}, {"en": "6.58", "hi": "6.58"}, {"en": "8.59", "hi": "8.59"}]}, {"id": "chemistry-mole-concept_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 263 K to 786 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 263 K से 786 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.982", "hi": "6.982"}, {"en": "2.197", "hi": "2.197"}, {"en": "2.741", "hi": "2.741"}, {"en": "5.482", "hi": "5.482"}]}, {"id": "chemistry-mole-concept_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.42 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.42 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.1", "hi": "7.1"}, {"en": "18.7", "hi": "18.7"}, {"en": "14.2", "hi": "14.2"}, {"en": "28.4", "hi": "28.4"}]}, {"id": "chemistry-mole-concept_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.06", "hi": "2.06"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.53", "hi": "1.53"}, {"en": "1.66", "hi": "1.66"}]}, {"id": "chemistry-mole-concept_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 326 mL of 1.38 M HCl with 354 mL of 1.51 M HCl yields final molarity:", "hi": "[JEE Main] 326 mL, 1.38 M HCl को 354 mL, 1.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.698 M", "hi": "1.698 M"}, {"en": "1.445 M", "hi": "1.445 M"}, {"en": "1.448 M", "hi": "1.448 M"}, {"en": "0.869 M", "hi": "0.869 M"}]}, {"id": "chemistry-mole-concept_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.12 and pK_a2 = 10.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.12 व pK_a2 = 10.02 है। विलयन का pH होगा:"}, "options": [{"en": "4.12", "hi": "4.12"}, {"en": "7.07", "hi": "7.07"}, {"en": "10.02", "hi": "10.02"}, {"en": "5.87", "hi": "5.87"}]}, {"id": "chemistry-mole-concept_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 385 K to 707 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 385 K से 707 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "13.464", "hi": "13.464"}, {"en": "11.964", "hi": "11.964"}, {"en": "5.982", "hi": "5.982"}]}, {"id": "chemistry-mole-concept_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.05 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.05 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.8", "hi": "17.8"}, {"en": "40.1", "hi": "40.1"}, {"en": "35.6", "hi": "35.6"}, {"en": "71.2", "hi": "71.2"}]}, {"id": "chemistry-mole-concept_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.71", "hi": "1.71"}, {"en": "2.42", "hi": "2.42"}, {"en": "1.31", "hi": "1.31"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 121 mL of 1.37 M HCl with 388 mL of 0.88 M HCl yields final molarity:", "hi": "[JEE Main] 121 mL, 1.37 M HCl को 388 mL, 0.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.246 M", "hi": "1.246 M"}, {"en": "0.598 M", "hi": "0.598 M"}, {"en": "0.996 M", "hi": "0.996 M"}, {"en": "1.125 M", "hi": "1.125 M"}]}, {"id": "chemistry-mole-concept_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.81 and pK_a2 = 8.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.81 व pK_a2 = 8.23 है। विलयन का pH होगा:"}, "options": [{"en": "8.23", "hi": "8.23"}, {"en": "7.02", "hi": "7.02"}, {"en": "5.82", "hi": "5.82"}, {"en": "5.81", "hi": "5.81"}]}, {"id": "chemistry-mole-concept_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 390 K to 828 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 390 K से 828 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "10.612", "hi": "10.612"}, {"en": "4.556", "hi": "4.556"}, {"en": "9.112", "hi": "9.112"}, {"en": "3.466", "hi": "3.466"}]}, {"id": "chemistry-mole-concept_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.6", "hi": "42.6"}, {"en": "19.1", "hi": "19.1"}, {"en": "76.2", "hi": "76.2"}, {"en": "38.1", "hi": "38.1"}]}, {"id": "chemistry-mole-concept_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.74", "hi": "2.74"}, {"en": "2.34", "hi": "2.34"}, {"en": "1.58", "hi": "1.58"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-mole-concept_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 72 mL of 2.17 M HCl with 394 mL of 1.45 M HCl yields final molarity:", "hi": "[JEE Main] 72 mL, 2.17 M HCl को 394 mL, 1.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.811 M", "hi": "1.811 M"}, {"en": "0.937 M", "hi": "0.937 M"}, {"en": "1.561 M", "hi": "1.561 M"}, {"en": "1.81 M", "hi": "1.81 M"}]}, {"id": "chemistry-mole-concept_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}]}, {"id": "chemistry-mole-concept_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.51 and pK_a2 = 9.53. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.51 व pK_a2 = 9.53 है। विलयन का pH होगा:"}, "options": [{"en": "6.02", "hi": "6.02"}, {"en": "4.82", "hi": "4.82"}, {"en": "2.51", "hi": "2.51"}, {"en": "9.53", "hi": "9.53"}]}, {"id": "chemistry-mole-concept_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 445 K to 622 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 445 K से 622 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.224", "hi": "1.224"}, {"en": "2.448", "hi": "2.448"}, {"en": "1.946", "hi": "1.946"}, {"en": "3.948", "hi": "3.948"}]}, {"id": "chemistry-mole-concept_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.38 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.38 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.4", "hi": "23.4"}, {"en": "11.7", "hi": "11.7"}, {"en": "27.9", "hi": "27.9"}, {"en": "46.8", "hi": "46.8"}]}, {"id": "chemistry-mole-concept_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.77", "hi": "1.77"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.39", "hi": "1.39"}, {"en": "2.17", "hi": "2.17"}]}, {"id": "chemistry-mole-concept_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 150 mL of 1.2 M HCl with 218 mL of 2.4 M HCl yields final molarity:", "hi": "[JEE Main] 150 mL, 1.2 M HCl को 218 mL, 2.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.8 M", "hi": "1.8 M"}, {"en": "2.161 M", "hi": "2.161 M"}, {"en": "1.911 M", "hi": "1.911 M"}, {"en": "1.147 M", "hi": "1.147 M"}]}, {"id": "chemistry-mole-concept_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.14 and pK_a2 = 9.81. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.14 व pK_a2 = 9.81 है। विलयन का pH होगा:"}, "options": [{"en": "6.77", "hi": "6.77"}, {"en": "7.97", "hi": "7.97"}, {"en": "9.81", "hi": "9.81"}, {"en": "6.14", "hi": "6.14"}]}, {"id": "chemistry-mole-concept_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 436 K to 678 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 436 K से 678 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.219", "hi": "3.219"}, {"en": "6.043", "hi": "6.043"}, {"en": "2.272", "hi": "2.272"}, {"en": "4.543", "hi": "4.543"}]}, {"id": "chemistry-mole-concept_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.4", "hi": "7.4"}, {"en": "2.9", "hi": "2.9"}, {"en": "5.8", "hi": "5.8"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-mole-concept_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "2.26", "hi": "2.26"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.23", "hi": "1.23"}]}, {"id": "chemistry-mole-concept_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 440 mL of 0.22 M HCl with 126 mL of 0.92 M HCl yields final molarity:", "hi": "[JEE Main] 440 mL, 0.22 M HCl को 126 mL, 0.92 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.226 M", "hi": "0.226 M"}, {"en": "0.57 M", "hi": "0.57 M"}, {"en": "0.376 M", "hi": "0.376 M"}, {"en": "0.626 M", "hi": "0.626 M"}]}, {"id": "chemistry-mole-concept_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.9 and pK_a2 = 9.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.9 व pK_a2 = 9.55 है। विलयन का pH होगा:"}, "options": [{"en": "9.55", "hi": "9.55"}, {"en": "5.03", "hi": "5.03"}, {"en": "2.9", "hi": "2.9"}, {"en": "6.23", "hi": "6.23"}]}, {"id": "chemistry-mole-concept_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 413 K to 829 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 413 K से 829 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "11.93", "hi": "11.93"}, {"en": "5.215", "hi": "5.215"}, {"en": "10.43", "hi": "10.43"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-mole-concept_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.8", "hi": "4.8"}, {"en": "9.7", "hi": "9.7"}, {"en": "14.2", "hi": "14.2"}, {"en": "19.4", "hi": "19.4"}]}, {"id": "chemistry-mole-concept_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 404 mL of 1.43 M HCl with 221 mL of 0.69 M HCl yields final molarity:", "hi": "[JEE Main] 404 mL, 1.43 M HCl को 221 mL, 0.69 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.418 M", "hi": "1.418 M"}, {"en": "1.06 M", "hi": "1.06 M"}, {"en": "0.701 M", "hi": "0.701 M"}, {"en": "1.168 M", "hi": "1.168 M"}]}, {"id": "chemistry-mole-concept_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.48 and pK_a2 = 11.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.48 व pK_a2 = 11.3 है। विलयन का pH होगा:"}, "options": [{"en": "7.39", "hi": "7.39"}, {"en": "6.19", "hi": "6.19"}, {"en": "3.48", "hi": "3.48"}, {"en": "11.3", "hi": "11.3"}]}, {"id": "chemistry-mole-concept_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 429 K to 768 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 429 K से 768 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "13.559", "hi": "13.559"}, {"en": "8.318", "hi": "8.318"}, {"en": "6.779", "hi": "6.779"}, {"en": "15.059", "hi": "15.059"}]}, {"id": "chemistry-mole-concept_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.8", "hi": "5.8"}, {"en": "11.6", "hi": "11.6"}, {"en": "2.9", "hi": "2.9"}, {"en": "10.3", "hi": "10.3"}]}, {"id": "chemistry-mole-concept_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "1.16", "hi": "1.16"}, {"en": "1.56", "hi": "1.56"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-mole-concept_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 440 mL of 0.86 M HCl with 404 mL of 0.25 M HCl yields final molarity:", "hi": "[JEE Main] 440 mL, 0.86 M HCl को 404 mL, 0.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.341 M", "hi": "0.341 M"}, {"en": "0.818 M", "hi": "0.818 M"}, {"en": "0.568 M", "hi": "0.568 M"}, {"en": "0.555 M", "hi": "0.555 M"}]}, {"id": "chemistry-mole-concept_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}]}, {"id": "chemistry-mole-concept_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.21 and pK_a2 = 12.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.21 व pK_a2 = 12.13 है। विलयन का pH होगा:"}, "options": [{"en": "5.21", "hi": "5.21"}, {"en": "12.13", "hi": "12.13"}, {"en": "8.67", "hi": "8.67"}, {"en": "7.47", "hi": "7.47"}]}, {"id": "chemistry-mole-concept_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 347 K to 596 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 347 K से 596 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.446", "hi": "1.446"}, {"en": "4.391", "hi": "4.391"}, {"en": "2.079", "hi": "2.079"}, {"en": "2.891", "hi": "2.891"}]}, {"id": "chemistry-mole-concept_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.9", "hi": "52.9"}, {"en": "57.4", "hi": "57.4"}, {"en": "105.8", "hi": "105.8"}, {"en": "26.4", "hi": "26.4"}]}, {"id": "chemistry-mole-concept_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 192 mL of 2.18 M HCl with 181 mL of 0.62 M HCl yields final molarity:", "hi": "[JEE Main] 192 mL, 2.18 M HCl को 181 mL, 0.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.673 M", "hi": "1.673 M"}, {"en": "1.423 M", "hi": "1.423 M"}, {"en": "1.4 M", "hi": "1.4 M"}, {"en": "0.854 M", "hi": "0.854 M"}]}, {"id": "chemistry-mole-concept_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.41 and pK_a2 = 10.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.41 व pK_a2 = 10.32 है। विलयन का pH होगा:"}, "options": [{"en": "6.67", "hi": "6.67"}, {"en": "10.32", "hi": "10.32"}, {"en": "7.87", "hi": "7.87"}, {"en": "5.41", "hi": "5.41"}]}, {"id": "chemistry-mole-concept_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 320 K to 540 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 320 K से 540 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "7.161", "hi": "7.161"}, {"en": "15.822", "hi": "15.822"}, {"en": "10.397", "hi": "10.397"}, {"en": "14.322", "hi": "14.322"}]}, {"id": "chemistry-mole-concept_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.1", "hi": "46.1"}, {"en": "92.2", "hi": "92.2"}, {"en": "50.6", "hi": "50.6"}, {"en": "23.1", "hi": "23.1"}]}, {"id": "chemistry-mole-concept_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 91% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 91% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "2.82", "hi": "2.82"}, {"en": "1.91", "hi": "1.91"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-mole-concept_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 230 mL of 0.34 M HCl with 84 mL of 0.83 M HCl yields final molarity:", "hi": "[JEE Main] 230 mL, 0.34 M HCl को 84 mL, 0.83 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.283 M", "hi": "0.283 M"}, {"en": "0.471 M", "hi": "0.471 M"}, {"en": "0.721 M", "hi": "0.721 M"}, {"en": "0.585 M", "hi": "0.585 M"}]}, {"id": "chemistry-mole-concept_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.73 and pK_a2 = 11.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.73 व pK_a2 = 11.51 है। विलयन का pH होगा:"}, "options": [{"en": "7.62", "hi": "7.62"}, {"en": "11.51", "hi": "11.51"}, {"en": "6.42", "hi": "6.42"}, {"en": "3.73", "hi": "3.73"}]}, {"id": "chemistry-mole-concept_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 284 K to 854 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 284 K से 854 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.075", "hi": "6.075"}, {"en": "3.038", "hi": "3.038"}, {"en": "2.773", "hi": "2.773"}, {"en": "7.575", "hi": "7.575"}]}, {"id": "chemistry-mole-concept_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.2", "hi": "33.2"}, {"en": "8.3", "hi": "8.3"}, {"en": "16.6", "hi": "16.6"}, {"en": "21.1", "hi": "21.1"}]}, {"id": "chemistry-mole-concept_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 96 mL of 2.28 M HCl with 72 mL of 0.12 M HCl yields final molarity:", "hi": "[JEE Main] 96 mL, 2.28 M HCl को 72 mL, 0.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.2 M", "hi": "1.2 M"}, {"en": "1.354 M", "hi": "1.354 M"}, {"en": "0.812 M", "hi": "0.812 M"}, {"en": "1.604 M", "hi": "1.604 M"}]}, {"id": "chemistry-mole-concept_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.08 and pK_a2 = 12.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.08 व pK_a2 = 12.09 है। विलयन का pH होगा:"}, "options": [{"en": "12.09", "hi": "12.09"}, {"en": "6.38", "hi": "6.38"}, {"en": "7.58", "hi": "7.58"}, {"en": "3.08", "hi": "3.08"}]}, {"id": "chemistry-mole-concept_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 308 K to 792 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 308 K से 792 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.197", "hi": "2.197"}, {"en": "5.031", "hi": "5.031"}, {"en": "2.515", "hi": "2.515"}, {"en": "6.531", "hi": "6.531"}]}], "answerKeys": {"chemistry-mole-concept_Q001": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-mole-concept_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.86।"]}}, "chemistry-mole-concept_Q003": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.041.", "hi": "ΔS/R = 2.041।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.041."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.041।"]}}, "chemistry-mole-concept_Q004": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.4.", "hi": "log₁₀K = 5.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.4।"]}}, "chemistry-mole-concept_Q005": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.55 = 1.55.", "hi": "i = 1 + (2−1)×0.55 = 1.55।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.55."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.55।"]}}, "chemistry-mole-concept_Q006": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.903 M.", "hi": "M_mix = 0.903 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.903 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.903 M।"]}}, "chemistry-mole-concept_Q007": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-mole-concept_Q008": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.29।"]}}, "chemistry-mole-concept_Q009": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.599.", "hi": "ΔS/R = 2.599।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.599."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.599।"]}}, "chemistry-mole-concept_Q010": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.1.", "hi": "log₁₀K = 14.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.1।"]}}, "chemistry-mole-concept_Q011": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.66 = 2.98.", "hi": "i = 1 + (4−1)×0.66 = 2.98।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.98."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.98।"]}}, "chemistry-mole-concept_Q012": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.075 M.", "hi": "M_mix = 1.075 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.075 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.075 M।"]}}, "chemistry-mole-concept_Q013": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-mole-concept_Q014": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.87।"]}}, "chemistry-mole-concept_Q015": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.408.", "hi": "ΔS/R = 2.408।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.408."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.408।"]}}, "chemistry-mole-concept_Q016": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-mole-concept_Q017": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.23 = 1.46.", "hi": "i = 1 + (3−1)×0.23 = 1.46।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.46."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.46।"]}}, "chemistry-mole-concept_Q018": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.065 M.", "hi": "M_mix = 2.065 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.065 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.065 M।"]}}, "chemistry-mole-concept_Q019": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q020": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.91।"]}}, "chemistry-mole-concept_Q021": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.692.", "hi": "ΔS/R = 11.692।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.692."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.692।"]}}, "chemistry-mole-concept_Q022": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.9.", "hi": "log₁₀K = 3.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.9।"]}}, "chemistry-mole-concept_Q023": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.62 = 1.62.", "hi": "i = 1 + (2−1)×0.62 = 1.62।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.62."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-mole-concept_Q024": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.884 M.", "hi": "M_mix = 0.884 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.884 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.884 M।"]}}, "chemistry-mole-concept_Q025": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q026": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.63.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.63।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.63."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.63।"]}}, "chemistry-mole-concept_Q027": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 3.999.", "hi": "ΔS/R = 3.999।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.999."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.999।"]}}, "chemistry-mole-concept_Q028": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 31.5.", "hi": "log₁₀K = 31.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 31.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 31.5।"]}}, "chemistry-mole-concept_Q029": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.27 = 1.27.", "hi": "i = 1 + (2−1)×0.27 = 1.27।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.27."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.27।"]}}, "chemistry-mole-concept_Q030": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.429 M.", "hi": "M_mix = 0.429 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.429 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.429 M।"]}}, "chemistry-mole-concept_Q031": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-mole-concept_Q032": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.84।"]}}, "chemistry-mole-concept_Q033": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 9.32.", "hi": "ΔS/R = 9.32।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.32."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.32।"]}}, "chemistry-mole-concept_Q034": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.8.", "hi": "log₁₀K = 29.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.8।"]}}, "chemistry-mole-concept_Q035": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.41 = 2.23.", "hi": "i = 1 + (4−1)×0.41 = 2.23।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.23."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.23।"]}}, "chemistry-mole-concept_Q036": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.604 M.", "hi": "M_mix = 1.604 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.604 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.604 M।"]}}, "chemistry-mole-concept_Q037": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-mole-concept_Q038": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.16।"]}}, "chemistry-mole-concept_Q039": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.846.", "hi": "ΔS/R = 10.846।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.846."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.846।"]}}, "chemistry-mole-concept_Q040": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.2.", "hi": "log₁₀K = 51.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.2।"]}}, "chemistry-mole-concept_Q041": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.56 = 2.68.", "hi": "i = 1 + (4−1)×0.56 = 2.68।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.68."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-mole-concept_Q042": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.38 M.", "hi": "M_mix = 1.38 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.38 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.38 M।"]}}, "chemistry-mole-concept_Q043": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-mole-concept_Q044": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.38।"]}}, "chemistry-mole-concept_Q045": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.656.", "hi": "ΔS/R = 9.656।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.656."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.656।"]}}, "chemistry-mole-concept_Q046": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 40.7.", "hi": "log₁₀K = 40.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 40.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 40.7।"]}}, "chemistry-mole-concept_Q047": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.66 = 2.32.", "hi": "i = 1 + (3−1)×0.66 = 2.32।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.32."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.32।"]}}, "chemistry-mole-concept_Q048": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.766 M.", "hi": "M_mix = 1.766 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.766 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.766 M।"]}}, "chemistry-mole-concept_Q049": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-mole-concept_Q050": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.3।"]}}, "chemistry-mole-concept_Q051": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 7.087.", "hi": "ΔS/R = 7.087।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.087."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.087।"]}}, "chemistry-mole-concept_Q052": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.0.", "hi": "log₁₀K = 38.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.0।"]}}, "chemistry-mole-concept_Q053": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.58 = 1.58.", "hi": "i = 1 + (2−1)×0.58 = 1.58।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.58."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-mole-concept_Q054": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.615 M.", "hi": "M_mix = 1.615 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.615 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.615 M।"]}}, "chemistry-mole-concept_Q055": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-mole-concept_Q056": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.99।"]}}, "chemistry-mole-concept_Q057": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.876.", "hi": "ΔS/R = 2.876।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.876."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.876।"]}}, "chemistry-mole-concept_Q058": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.6.", "hi": "log₁₀K = 14.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.6।"]}}, "chemistry-mole-concept_Q059": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.944 M.", "hi": "M_mix = 0.944 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.944 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.944 M।"]}}, "chemistry-mole-concept_Q060": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.62।"]}}, "chemistry-mole-concept_Q061": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.179.", "hi": "ΔS/R = 9.179।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.179."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.179।"]}}, "chemistry-mole-concept_Q062": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.4.", "hi": "log₁₀K = 5.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.4।"]}}, "chemistry-mole-concept_Q063": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.72 = 2.44.", "hi": "i = 1 + (3−1)×0.72 = 2.44।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.44."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-mole-concept_Q064": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.97 M.", "hi": "M_mix = 0.97 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.97 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.97 M।"]}}, "chemistry-mole-concept_Q065": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q066": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.82.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.82।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.82."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.82।"]}}, "chemistry-mole-concept_Q067": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 15.264.", "hi": "ΔS/R = 15.264।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.264."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.264।"]}}, "chemistry-mole-concept_Q068": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.1.", "hi": "log₁₀K = 18.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.1।"]}}, "chemistry-mole-concept_Q069": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.59 = 1.59.", "hi": "i = 1 + (2−1)×0.59 = 1.59।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.59."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.59।"]}}, "chemistry-mole-concept_Q070": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.503 M.", "hi": "M_mix = 1.503 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.503 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.503 M।"]}}, "chemistry-mole-concept_Q071": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.4।"]}}, "chemistry-mole-concept_Q072": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.555.", "hi": "ΔS/R = 1.555।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.555."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.555।"]}}, "chemistry-mole-concept_Q073": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.4.", "hi": "log₁₀K = 22.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.4।"]}}, "chemistry-mole-concept_Q074": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.3 = 1.9.", "hi": "i = 1 + (4−1)×0.3 = 1.9।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.9."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-mole-concept_Q075": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.998 M.", "hi": "M_mix = 0.998 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.998 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.998 M।"]}}, "chemistry-mole-concept_Q076": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-mole-concept_Q077": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-mole-concept_Q078": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.316.", "hi": "ΔS/R = 2.316।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.316."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.316।"]}}, "chemistry-mole-concept_Q079": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.1.", "hi": "log₁₀K = 4.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.1।"]}}, "chemistry-mole-concept_Q080": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.64 = 2.92.", "hi": "i = 1 + (4−1)×0.64 = 2.92।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.92."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.92।"]}}, "chemistry-mole-concept_Q081": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.492 M.", "hi": "M_mix = 0.492 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.492 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.492 M।"]}}, "chemistry-mole-concept_Q082": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.9।"]}}, "chemistry-mole-concept_Q083": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 21.03.", "hi": "ΔS/R = 21.03।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 21.03."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 21.03।"]}}, "chemistry-mole-concept_Q084": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.5.", "hi": "log₁₀K = 12.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.5।"]}}, "chemistry-mole-concept_Q085": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.41 = 1.82.", "hi": "i = 1 + (3−1)×0.41 = 1.82।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.82."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.82।"]}}, "chemistry-mole-concept_Q086": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.368 M.", "hi": "M_mix = 1.368 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.368 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.368 M।"]}}, "chemistry-mole-concept_Q087": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q088": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.41।"]}}, "chemistry-mole-concept_Q089": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 13.772.", "hi": "ΔS/R = 13.772।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.772."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.772।"]}}, "chemistry-mole-concept_Q090": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 70.7.", "hi": "log₁₀K = 70.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 70.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 70.7।"]}}, "chemistry-mole-concept_Q091": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.094 M.", "hi": "M_mix = 1.094 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.094 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.094 M।"]}}, "chemistry-mole-concept_Q092": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-mole-concept_Q093": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.57।"]}}, "chemistry-mole-concept_Q094": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.448.", "hi": "ΔS/R = 9.448।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.448."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.448।"]}}, "chemistry-mole-concept_Q095": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.3.", "hi": "log₁₀K = 18.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.3।"]}}, "chemistry-mole-concept_Q096": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.33 = 1.99.", "hi": "i = 1 + (4−1)×0.33 = 1.99।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.99."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.99।"]}}, "chemistry-mole-concept_Q097": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.06 M.", "hi": "M_mix = 1.06 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.06 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.06 M।"]}}, "chemistry-mole-concept_Q098": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-mole-concept_Q099": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.3।"]}}, "chemistry-mole-concept_Q100": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.428.", "hi": "ΔS/R = 2.428।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.428."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.428।"]}}, "chemistry-mole-concept_Q101": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.5.", "hi": "log₁₀K = 12.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.5।"]}}, "chemistry-mole-concept_Q102": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.9 = 2.8.", "hi": "i = 1 + (3−1)×0.9 = 2.8।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.8."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.8।"]}}, "chemistry-mole-concept_Q103": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.82 M.", "hi": "M_mix = 0.82 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.82 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.82 M।"]}}, "chemistry-mole-concept_Q104": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.34।"]}}, "chemistry-mole-concept_Q105": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.578.", "hi": "ΔS/R = 17.578।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.578."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.578।"]}}, "chemistry-mole-concept_Q106": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-mole-concept_Q107": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.34 = 1.34.", "hi": "i = 1 + (2−1)×0.34 = 1.34।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.34."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-mole-concept_Q108": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.643 M.", "hi": "M_mix = 1.643 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.643 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.643 M।"]}}, "chemistry-mole-concept_Q109": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.27.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.27।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.27."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.27।"]}}, "chemistry-mole-concept_Q110": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.176.", "hi": "ΔS/R = 14.176।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.176."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.176।"]}}, "chemistry-mole-concept_Q111": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.4.", "hi": "log₁₀K = 16.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.4।"]}}, "chemistry-mole-concept_Q112": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.7 = 2.4.", "hi": "i = 1 + (3−1)×0.7 = 2.4।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.4."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.4।"]}}, "chemistry-mole-concept_Q113": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.582 M.", "hi": "M_mix = 1.582 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.582 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.582 M।"]}}, "chemistry-mole-concept_Q114": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.41।"]}}, "chemistry-mole-concept_Q115": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.92.", "hi": "ΔS/R = 10.92।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.92."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.92।"]}}, "chemistry-mole-concept_Q116": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.7.", "hi": "log₁₀K = 29.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.7।"]}}, "chemistry-mole-concept_Q117": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.548 M.", "hi": "M_mix = 1.548 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.548 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.548 M।"]}}, "chemistry-mole-concept_Q118": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q119": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.93।"]}}, "chemistry-mole-concept_Q120": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.986.", "hi": "ΔS/R = 8.986।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.986."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.986।"]}}, "chemistry-mole-concept_Q121": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.7.", "hi": "log₁₀K = 19.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.7।"]}}, "chemistry-mole-concept_Q122": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.93 = 1.93.", "hi": "i = 1 + (2−1)×0.93 = 1.93।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.93."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.93।"]}}, "chemistry-mole-concept_Q123": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.361 M.", "hi": "M_mix = 1.361 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.361 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.361 M।"]}}, "chemistry-mole-concept_Q124": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.44।"]}}, "chemistry-mole-concept_Q125": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.78.", "hi": "ΔS/R = 3.78।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.78."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.78।"]}}, "chemistry-mole-concept_Q126": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.1.", "hi": "log₁₀K = 5.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.1।"]}}, "chemistry-mole-concept_Q127": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.47 = 1.47.", "hi": "i = 1 + (2−1)×0.47 = 1.47।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.47."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.47।"]}}, "chemistry-mole-concept_Q128": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.192 M.", "hi": "M_mix = 1.192 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.192 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.192 M।"]}}, "chemistry-mole-concept_Q129": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.7.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.7।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.7."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.7।"]}}, "chemistry-mole-concept_Q130": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.598.", "hi": "ΔS/R = 8.598।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.598."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.598।"]}}, "chemistry-mole-concept_Q131": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.8.", "hi": "log₁₀K = 30.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.8।"]}}, "chemistry-mole-concept_Q132": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.31 = 1.31.", "hi": "i = 1 + (2−1)×0.31 = 1.31।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.31."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.31।"]}}, "chemistry-mole-concept_Q133": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.774 M.", "hi": "M_mix = 0.774 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.774 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.774 M।"]}}, "chemistry-mole-concept_Q134": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.26.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.26।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.26."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.26।"]}}, "chemistry-mole-concept_Q135": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.469.", "hi": "ΔS/R = 12.469।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.469."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.469।"]}}, "chemistry-mole-concept_Q136": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 92.5.", "hi": "log₁₀K = 92.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 92.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 92.5।"]}}, "chemistry-mole-concept_Q137": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.67 = 3.01.", "hi": "i = 1 + (4−1)×0.67 = 3.01।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.01."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.01।"]}}, "chemistry-mole-concept_Q138": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.981 M.", "hi": "M_mix = 1.981 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.981 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.981 M।"]}}, "chemistry-mole-concept_Q139": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.87।"]}}, "chemistry-mole-concept_Q140": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.944.", "hi": "ΔS/R = 4.944।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.944."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.944।"]}}, "chemistry-mole-concept_Q141": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-mole-concept_Q142": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.9 = 3.7.", "hi": "i = 1 + (4−1)×0.9 = 3.7।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.7."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.7।"]}}, "chemistry-mole-concept_Q143": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.795 M.", "hi": "M_mix = 0.795 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.795 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.795 M।"]}}, "chemistry-mole-concept_Q144": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.68.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.68।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.68."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.68।"]}}, "chemistry-mole-concept_Q145": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 20.703.", "hi": "ΔS/R = 20.703।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.703."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.703।"]}}, "chemistry-mole-concept_Q146": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.9.", "hi": "log₁₀K = 11.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.9।"]}}, "chemistry-mole-concept_Q147": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.42 = 1.84.", "hi": "i = 1 + (3−1)×0.42 = 1.84।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.84."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-mole-concept_Q148": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.789 M.", "hi": "M_mix = 1.789 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.789 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.789 M।"]}}, "chemistry-mole-concept_Q149": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-mole-concept_Q150": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.01।"]}}, "chemistry-mole-concept_Q151": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.576.", "hi": "ΔS/R = 14.576।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.576."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.576।"]}}, "chemistry-mole-concept_Q152": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.6.", "hi": "log₁₀K = 56.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.6।"]}}, "chemistry-mole-concept_Q153": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.32 = 1.64.", "hi": "i = 1 + (3−1)×0.32 = 1.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.64।"]}}, "chemistry-mole-concept_Q154": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.111 M.", "hi": "M_mix = 1.111 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.111 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.111 M।"]}}, "chemistry-mole-concept_Q155": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-mole-concept_Q156": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.32.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.32।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.32."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.32।"]}}, "chemistry-mole-concept_Q157": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 6.571.", "hi": "ΔS/R = 6.571।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.571."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.571।"]}}, "chemistry-mole-concept_Q158": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.1.", "hi": "log₁₀K = 15.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.1।"]}}, "chemistry-mole-concept_Q159": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.17 = 1.34.", "hi": "i = 1 + (3−1)×0.17 = 1.34।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.34."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-mole-concept_Q160": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.566 M.", "hi": "M_mix = 1.566 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.566 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.566 M।"]}}, "chemistry-mole-concept_Q161": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-mole-concept_Q162": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-mole-concept_Q163": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 3.632.", "hi": "ΔS/R = 3.632।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.632."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.632।"]}}, "chemistry-mole-concept_Q164": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.2.", "hi": "log₁₀K = 10.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.2।"]}}, "chemistry-mole-concept_Q165": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.46 = 1.46.", "hi": "i = 1 + (2−1)×0.46 = 1.46।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.46."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.46।"]}}, "chemistry-mole-concept_Q166": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.08 M.", "hi": "M_mix = 1.08 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.08 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.08 M।"]}}, "chemistry-mole-concept_Q167": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.83.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.83।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.83."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.83।"]}}, "chemistry-mole-concept_Q168": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 7.718.", "hi": "ΔS/R = 7.718।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.718."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.718।"]}}, "chemistry-mole-concept_Q169": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.191 M.", "hi": "M_mix = 0.191 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.191 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.191 M।"]}}, "chemistry-mole-concept_Q170": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-mole-concept_Q171": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 20.436.", "hi": "ΔS/R = 20.436।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.436."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.436।"]}}, "chemistry-mole-concept_Q172": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.2.", "hi": "log₁₀K = 23.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.2।"]}}, "chemistry-mole-concept_Q173": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.51 = 1.51.", "hi": "i = 1 + (2−1)×0.51 = 1.51।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.51."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.51।"]}}, "chemistry-mole-concept_Q174": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.842 M.", "hi": "M_mix = 0.842 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.842 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.842 M।"]}}, "chemistry-mole-concept_Q175": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-mole-concept_Q176": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.02।"]}}, "chemistry-mole-concept_Q177": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 20.834.", "hi": "ΔS/R = 20.834।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.834."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.834।"]}}, "chemistry-mole-concept_Q178": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.0.", "hi": "log₁₀K = 19.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.0।"]}}, "chemistry-mole-concept_Q179": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.828 M.", "hi": "M_mix = 0.828 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.828 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.828 M।"]}}, "chemistry-mole-concept_Q180": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-mole-concept_Q181": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.06।"]}}, "chemistry-mole-concept_Q182": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 5.568.", "hi": "ΔS/R = 5.568।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.568."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.568।"]}}, "chemistry-mole-concept_Q183": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.0.", "hi": "log₁₀K = 60.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.0।"]}}, "chemistry-mole-concept_Q184": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.74 = 2.48.", "hi": "i = 1 + (3−1)×0.74 = 2.48।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.48."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.48।"]}}, "chemistry-mole-concept_Q185": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.709 M.", "hi": "M_mix = 1.709 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.709 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.709 M।"]}}, "chemistry-mole-concept_Q186": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.85।"]}}, "chemistry-mole-concept_Q187": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 20.94.", "hi": "ΔS/R = 20.94।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.94."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.94।"]}}, "chemistry-mole-concept_Q188": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 2.7.", "hi": "log₁₀K = 2.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 2.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 2.7।"]}}, "chemistry-mole-concept_Q189": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-mole-concept_Q190": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.41 M.", "hi": "M_mix = 0.41 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.41 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.41 M।"]}}, "chemistry-mole-concept_Q191": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-mole-concept_Q192": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.63.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.63।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.63."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.63।"]}}, "chemistry-mole-concept_Q193": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 18.649.", "hi": "ΔS/R = 18.649।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.649."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.649।"]}}, "chemistry-mole-concept_Q194": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 8.8.", "hi": "log₁₀K = 8.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 8.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 8.8।"]}}, "chemistry-mole-concept_Q195": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.53 = 2.59.", "hi": "i = 1 + (4−1)×0.53 = 2.59।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.59."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.59।"]}}, "chemistry-mole-concept_Q196": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.726 M.", "hi": "M_mix = 0.726 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.726 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.726 M।"]}}, "chemistry-mole-concept_Q197": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.22।"]}}, "chemistry-mole-concept_Q198": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.69.", "hi": "ΔS/R = 10.69।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.69."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.69।"]}}, "chemistry-mole-concept_Q199": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.1.", "hi": "log₁₀K = 27.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.1।"]}}, "chemistry-mole-concept_Q200": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.84 = 2.68.", "hi": "i = 1 + (3−1)×0.84 = 2.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-mole-concept_Q201": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.66 M.", "hi": "M_mix = 0.66 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.66 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.66 M।"]}}, "chemistry-mole-concept_Q202": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.77।"]}}, "chemistry-mole-concept_Q203": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 7.386.", "hi": "ΔS/R = 7.386।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.386."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.386।"]}}, "chemistry-mole-concept_Q204": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.5.", "hi": "log₁₀K = 29.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.5।"]}}, "chemistry-mole-concept_Q205": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-mole-concept_Q206": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.967 M.", "hi": "M_mix = 0.967 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.967 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.967 M।"]}}, "chemistry-mole-concept_Q207": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-mole-concept_Q208": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.38।"]}}, "chemistry-mole-concept_Q209": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.197.", "hi": "ΔS/R = 6.197।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.197."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.197।"]}}, "chemistry-mole-concept_Q210": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 42.7.", "hi": "log₁₀K = 42.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 42.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 42.7।"]}}, "chemistry-mole-concept_Q211": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.6 = 1.6.", "hi": "i = 1 + (2−1)×0.6 = 1.6।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.6."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-mole-concept_Q212": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.813 M.", "hi": "M_mix = 0.813 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.813 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.813 M।"]}}, "chemistry-mole-concept_Q213": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-mole-concept_Q214": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.133.", "hi": "ΔS/R = 6.133।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.133."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.133।"]}}, "chemistry-mole-concept_Q215": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.0.", "hi": "log₁₀K = 30.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.0।"]}}, "chemistry-mole-concept_Q216": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.21 = 1.21.", "hi": "i = 1 + (2−1)×0.21 = 1.21।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.21."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.21।"]}}, "chemistry-mole-concept_Q217": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.636 M.", "hi": "M_mix = 1.636 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.636 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.636 M।"]}}, "chemistry-mole-concept_Q218": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.07।"]}}, "chemistry-mole-concept_Q219": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.134.", "hi": "ΔS/R = 8.134।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.134."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.134।"]}}, "chemistry-mole-concept_Q220": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.6.", "hi": "log₁₀K = 38.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.6।"]}}, "chemistry-mole-concept_Q221": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.61 = 2.83.", "hi": "i = 1 + (4−1)×0.61 = 2.83।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.83."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.83।"]}}, "chemistry-mole-concept_Q222": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.584 M.", "hi": "M_mix = 1.584 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.584 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.584 M।"]}}, "chemistry-mole-concept_Q223": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.28.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.28।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.28."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.28।"]}}, "chemistry-mole-concept_Q224": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.825.", "hi": "ΔS/R = 2.825।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.825."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.825।"]}}, "chemistry-mole-concept_Q225": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 74.7.", "hi": "log₁₀K = 74.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 74.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 74.7।"]}}, "chemistry-mole-concept_Q226": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.989 M.", "hi": "M_mix = 0.989 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.989 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.989 M।"]}}, "chemistry-mole-concept_Q227": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-mole-concept_Q228": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.06।"]}}, "chemistry-mole-concept_Q229": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.288.", "hi": "ΔS/R = 5.288।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.288."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.288।"]}}, "chemistry-mole-concept_Q230": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 43.4.", "hi": "log₁₀K = 43.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 43.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 43.4।"]}}, "chemistry-mole-concept_Q231": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.18 = 1.18.", "hi": "i = 1 + (2−1)×0.18 = 1.18।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.18."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.18।"]}}, "chemistry-mole-concept_Q232": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.32 M.", "hi": "M_mix = 2.32 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.32 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.32 M।"]}}, "chemistry-mole-concept_Q233": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.91।"]}}, "chemistry-mole-concept_Q234": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 7.883.", "hi": "ΔS/R = 7.883।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.883."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.883।"]}}, "chemistry-mole-concept_Q235": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 86.9.", "hi": "log₁₀K = 86.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 86.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 86.9।"]}}, "chemistry-mole-concept_Q236": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.89 = 1.89.", "hi": "i = 1 + (2−1)×0.89 = 1.89।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.89."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.89।"]}}, "chemistry-mole-concept_Q237": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.067 M.", "hi": "M_mix = 2.067 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.067 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.067 M।"]}}, "chemistry-mole-concept_Q238": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-mole-concept_Q239": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.15.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.15।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.15."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.15।"]}}, "chemistry-mole-concept_Q240": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.387.", "hi": "ΔS/R = 17.387।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.387."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.387।"]}}, "chemistry-mole-concept_Q241": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.8.", "hi": "log₁₀K = 18.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.8।"]}}, "chemistry-mole-concept_Q242": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.94 = 1.94.", "hi": "i = 1 + (2−1)×0.94 = 1.94।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.94."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.94।"]}}, "chemistry-mole-concept_Q243": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.043 M.", "hi": "M_mix = 1.043 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.043 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.043 M।"]}}, "chemistry-mole-concept_Q244": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-mole-concept_Q245": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.13।"]}}, "chemistry-mole-concept_Q246": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.271.", "hi": "ΔS/R = 9.271।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.271."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.271।"]}}, "chemistry-mole-concept_Q247": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.8.", "hi": "log₁₀K = 50.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.8।"]}}, "chemistry-mole-concept_Q248": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.35 = 1.7.", "hi": "i = 1 + (3−1)×0.35 = 1.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.7।"]}}, "chemistry-mole-concept_Q249": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.421 M.", "hi": "M_mix = 1.421 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.421 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.421 M।"]}}, "chemistry-mole-concept_Q250": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.59।"]}}, "chemistry-mole-concept_Q251": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.482.", "hi": "ΔS/R = 5.482।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.482."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.482।"]}}, "chemistry-mole-concept_Q252": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.2.", "hi": "log₁₀K = 14.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.2।"]}}, "chemistry-mole-concept_Q253": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.53 = 2.06.", "hi": "i = 1 + (3−1)×0.53 = 2.06।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.06."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.06।"]}}, "chemistry-mole-concept_Q254": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.448 M.", "hi": "M_mix = 1.448 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.448 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.448 M।"]}}, "chemistry-mole-concept_Q255": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.07।"]}}, "chemistry-mole-concept_Q256": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 11.964.", "hi": "ΔS/R = 11.964।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.964."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.964।"]}}, "chemistry-mole-concept_Q257": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.6.", "hi": "log₁₀K = 35.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.6।"]}}, "chemistry-mole-concept_Q258": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.71 = 1.71.", "hi": "i = 1 + (2−1)×0.71 = 1.71।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.71."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.71।"]}}, "chemistry-mole-concept_Q259": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.996 M.", "hi": "M_mix = 0.996 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.996 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.996 M।"]}}, "chemistry-mole-concept_Q260": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.02।"]}}, "chemistry-mole-concept_Q261": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.112.", "hi": "ΔS/R = 9.112।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.112."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.112।"]}}, "chemistry-mole-concept_Q262": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.1.", "hi": "log₁₀K = 38.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.1।"]}}, "chemistry-mole-concept_Q263": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.58 = 2.74.", "hi": "i = 1 + (4−1)×0.58 = 2.74।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.74."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.74।"]}}, "chemistry-mole-concept_Q264": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.561 M.", "hi": "M_mix = 1.561 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.561 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.561 M।"]}}, "chemistry-mole-concept_Q265": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-mole-concept_Q266": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.02।"]}}, "chemistry-mole-concept_Q267": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.448.", "hi": "ΔS/R = 2.448।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.448."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.448।"]}}, "chemistry-mole-concept_Q268": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.4.", "hi": "log₁₀K = 23.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.4।"]}}, "chemistry-mole-concept_Q269": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-mole-concept_Q270": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.911 M.", "hi": "M_mix = 1.911 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.911 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.911 M।"]}}, "chemistry-mole-concept_Q271": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.97।"]}}, "chemistry-mole-concept_Q272": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.543.", "hi": "ΔS/R = 4.543।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.543."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.543।"]}}, "chemistry-mole-concept_Q273": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 2.9.", "hi": "log₁₀K = 2.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 2.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 2.9।"]}}, "chemistry-mole-concept_Q274": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.63 = 1.63.", "hi": "i = 1 + (2−1)×0.63 = 1.63।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.63."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-mole-concept_Q275": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.376 M.", "hi": "M_mix = 0.376 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.376 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.376 M।"]}}, "chemistry-mole-concept_Q276": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.23।"]}}, "chemistry-mole-concept_Q277": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.43.", "hi": "ΔS/R = 10.43।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.43."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.43।"]}}, "chemistry-mole-concept_Q278": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.7.", "hi": "log₁₀K = 9.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.7।"]}}, "chemistry-mole-concept_Q279": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.168 M.", "hi": "M_mix = 1.168 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.168 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.168 M।"]}}, "chemistry-mole-concept_Q280": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.39।"]}}, "chemistry-mole-concept_Q281": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.559.", "hi": "ΔS/R = 13.559।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.559."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.559।"]}}, "chemistry-mole-concept_Q282": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.8.", "hi": "log₁₀K = 5.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.8।"]}}, "chemistry-mole-concept_Q283": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.28 = 1.56.", "hi": "i = 1 + (3−1)×0.28 = 1.56।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.56."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.56।"]}}, "chemistry-mole-concept_Q284": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.568 M.", "hi": "M_mix = 0.568 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.568 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.568 M।"]}}, "chemistry-mole-concept_Q285": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-mole-concept_Q286": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.67.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.67।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.67."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.67।"]}}, "chemistry-mole-concept_Q287": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.891.", "hi": "ΔS/R = 2.891।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.891."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.891।"]}}, "chemistry-mole-concept_Q288": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.9.", "hi": "log₁₀K = 52.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.9।"]}}, "chemistry-mole-concept_Q289": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.423 M.", "hi": "M_mix = 1.423 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.423 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.423 M।"]}}, "chemistry-mole-concept_Q290": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.87।"]}}, "chemistry-mole-concept_Q291": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.322.", "hi": "ΔS/R = 14.322।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.322."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.322।"]}}, "chemistry-mole-concept_Q292": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.1.", "hi": "log₁₀K = 46.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.1।"]}}, "chemistry-mole-concept_Q293": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.91 = 1.91.", "hi": "i = 1 + (2−1)×0.91 = 1.91।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.91."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.91।"]}}, "chemistry-mole-concept_Q294": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.471 M.", "hi": "M_mix = 0.471 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.471 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.471 M।"]}}, "chemistry-mole-concept_Q295": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.62।"]}}, "chemistry-mole-concept_Q296": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.075.", "hi": "ΔS/R = 6.075।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.075."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.075।"]}}, "chemistry-mole-concept_Q297": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.6.", "hi": "log₁₀K = 16.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.6।"]}}, "chemistry-mole-concept_Q298": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.354 M.", "hi": "M_mix = 1.354 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.354 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.354 M।"]}}, "chemistry-mole-concept_Q299": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.58।"]}}, "chemistry-mole-concept_Q300": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.031.", "hi": "ΔS/R = 5.031।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.031."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.031।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["chemistry-mole-concept"] = {
+  "questions": [
+    {
+      "id": "chemistry-mole-concept_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For the reaction 2A + 3B → C, 4 moles of A and 5 moles of B are mixed. Find the maximum moles of C formed.",
+        "hi": "अभिक्रिया 2A + 3B → C के लिए 4 मोल A और 5 मोल B मिलाए जाते हैं। बनने वाले C के अधिकतम मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 mol",
+          "hi": "8/3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "9/5 mol",
+          "hi": "9/5 mol"
+        },
+        {
+          "en": "5/3 mol",
+          "hi": "5/3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Haber's synthesis N₂ + 3H₂ → 2NH₃, 2 moles of N₂ react with excess H₂ at a 60% reaction yield. Find the moles of NH₃ actually obtained.",
+        "hi": "हेबर संश्लेषण N₂ + 3H₂ → 2NH₃ में 2 मोल N₂ आधिक्य H₂ से 60% लब्धि पर अभिक्रिया करता है। प्राप्त NH₃ के वास्तविक मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 mol",
+          "hi": "6/5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "17/5 mol",
+          "hi": "17/5 mol"
+        },
+        {
+          "en": "12/5 mol",
+          "hi": "12/5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q003",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask fluorite, 150 mL of 2 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क fluorite में 2 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "1/3 M",
+          "hi": "1/3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q004",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor halite, 4 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर halite में 4 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q005",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor fluorite, 2 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर fluorite में 2 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q006",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample halite is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना halite पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q007",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample fluorite is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना fluorite पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q008",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Stoichiometry Fundamentals",
+      "question": {
+        "en": "Which concentration term is completely independent of temperature changes?",
+        "hi": "कौन-सा सांद्रता पद ताप परिवर्तन से पूर्णतः स्वतंत्र होता है?"
+      },
+      "options": [
+        {
+          "en": "Molarity (M)",
+          "hi": "मोलरता (M)"
+        },
+        {
+          "en": "Normality (N)",
+          "hi": "नॉर्मलता (N)"
+        },
+        {
+          "en": "Formality (F)",
+          "hi": "फॉर्मलता (F)"
+        },
+        {
+          "en": "Molality (m)",
+          "hi": "मोललता (m)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q009",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample galena, calculate the number of moles present in 92 g of NO₂ (molar mass = 46 g/mol).",
+        "hi": "नमूना galena में 92 g NO₂ (मोलर द्रव्यमान = 46 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q010",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Stoichiometry Fundamentals",
+      "question": {
+        "en": "According to Avogadro's law, equal volumes of all ideal gases under identical temperature and pressure contain equal:",
+        "hi": "आवोगाद्रो के नियम के अनुसार समान ताप और दाब पर सभी आदर्श गैसों के समान आयतन में समान संख्या में क्या होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Number of atoms",
+          "hi": "परमाणुओं की संख्या"
+        },
+        {
+          "en": "Number of molecules",
+          "hi": "अणुओं की संख्या"
+        },
+        {
+          "en": "Total mass in grams",
+          "hi": "ग्राम में कुल द्रव्यमान"
+        },
+        {
+          "en": "Vapour density",
+          "hi": "वाष्प घनत्व"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q011",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution galena is prepared by dissolving 2 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन galena में 2 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q012",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Stoichiometry Fundamentals",
+      "question": {
+        "en": "What is the empirical formula of a compound whose molecular formula is C₆H₁₂O₆?",
+        "hi": "जिस यौगिक का अणुसूत्र C₆H₁₂O₆ है, उसका मूलानुपाती सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "C₂H₄O₂",
+          "hi": "C₂H₄O₂"
+        },
+        {
+          "en": "C₃H₆O₃",
+          "hi": "C₃H₆O₃"
+        },
+        {
+          "en": "CHO",
+          "hi": "CHO"
+        },
+        {
+          "en": "CH₂O",
+          "hi": "CH₂O"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q013",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask galena, 200 mL of 3 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क galena में 3 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "3/8 M",
+          "hi": "3/8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q014",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Stoichiometry Fundamentals",
+      "question": {
+        "en": "In a chemical reaction between two reactants A and B, the limiting reagent is the reactant that:",
+        "hi": "दो अभिकारकों A और B के बीच रासायनिक अभिक्रिया में सीमांत अभिकर्मक वह अभिकारक होता है जो:"
+      },
+      "options": [
+        {
+          "en": "Is present in the largest molar amount",
+          "hi": "सर्वाधिक मोलर मात्रा में उपस्थित रहता है"
+        },
+        {
+          "en": "Has the highest molar mass",
+          "hi": "सबसे अधिक मोलर द्रव्यमान रखता है"
+        },
+        {
+          "en": "Remains unreacted at the end",
+          "hi": "अंत में अनभिकृत बचा रहता है"
+        },
+        {
+          "en": "Is completely consumed first and determines maximum product yield",
+          "hi": "सबसे पहले पूर्णतः समाप्त हो जाता है और उत्पाद की अधिकतम मात्रा निर्धारित करता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q015",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor galena, 3 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर galena में 3 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q016",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample alpha, calculate the number of moles present in 8 g of CH₄ (molar mass = 16 g/mol).",
+        "hi": "नमूना alpha में 8 g CH₄ (मोलर द्रव्यमान = 16 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q017",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample galena is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना galena पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q018",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution alpha is prepared by dissolving 1 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन alpha में 1 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q019",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample halite, calculate the number of moles present in 85 g of H₂S (molar mass = 34 g/mol).",
+        "hi": "नमूना halite में 85 g H₂S (मोलर द्रव्यमान = 34 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q020",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask alpha, 100 mL of 2 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क alpha में 2 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q021",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution halite is prepared by dissolving 3 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन halite में 3 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q022",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor alpha, 2 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर alpha में 2 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q023",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask halite, 100 mL of 4 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क halite में 4 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample alpha is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना alpha पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q025",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample beta, calculate the number of moles present in 18 g of H₂O (molar mass = 18 g/mol).",
+        "hi": "नमूना beta में 18 g H₂O (मोलर द्रव्यमान = 18 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q026",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution beta is prepared by dissolving 2 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन beta में 2 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q027",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask beta, 150 mL of 3 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क beta में 3 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q028",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor beta, 3 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर beta में 3 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q029",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample beta is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना beta पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q030",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample gamma, calculate the number of moles present in 66 g of CO₂ (molar mass = 44 g/mol).",
+        "hi": "नमूना gamma में 66 g CO₂ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q031",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution gamma is prepared by dissolving 3 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन gamma में 3 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q032",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask gamma, 200 mL of 4 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क gamma में 4 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q033",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor gamma, 4 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर gamma में 4 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q034",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample gamma is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना gamma पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q035",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample delta, calculate the number of moles present in 34 g of NH₃ (molar mass = 17 g/mol).",
+        "hi": "नमूना delta में 34 g NH₃ (मोलर द्रव्यमान = 17 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q036",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution delta is prepared by dissolving 4 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन delta में 4 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "32 M",
+          "hi": "32 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "17 M",
+          "hi": "17 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q037",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask delta, 100 mL of 5 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क delta में 5 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "7/2 M",
+          "hi": "7/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q038",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor delta, 5 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर delta में 5 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q039",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample delta is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना delta पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q040",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample epsilon, calculate the number of moles present in 160 g of SO₂ (molar mass = 64 g/mol).",
+        "hi": "नमूना epsilon में 160 g SO₂ (मोलर द्रव्यमान = 64 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q041",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution epsilon is prepared by dissolving 1 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन epsilon में 1 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q042",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask epsilon, 150 mL of 2 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क epsilon में 2 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "1/3 M",
+          "hi": "1/3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q043",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor epsilon, 2 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर epsilon में 2 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample epsilon is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना epsilon पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q045",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample zeta, calculate the number of moles present in 16 g of O₂ (molar mass = 32 g/mol).",
+        "hi": "नमूना zeta में 16 g O₂ (मोलर द्रव्यमान = 32 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q046",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution zeta is prepared by dissolving 2 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन zeta में 2 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q047",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask zeta, 200 mL of 3 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क zeta में 3 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/8 M",
+          "hi": "3/8 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q048",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor zeta, 3 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर zeta में 3 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q049",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample zeta is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना zeta पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q050",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample eta, calculate the number of moles present in 28 g of N₂ (molar mass = 28 g/mol).",
+        "hi": "नमूना eta में 28 g N₂ (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q051",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution eta is prepared by dissolving 3 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन eta में 3 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q052",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask eta, 100 mL of 4 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क eta में 4 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q053",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor eta, 4 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर eta में 4 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q054",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample eta is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना eta पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q055",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample theta, calculate the number of moles present in 45 g of C₂H₆ (molar mass = 30 g/mol).",
+        "hi": "नमूना theta में 45 g C₂H₆ (मोलर द्रव्यमान = 30 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q056",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution theta is prepared by dissolving 4 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन theta में 4 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q057",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask theta, 150 mL of 5 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क theta में 5 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 M",
+          "hi": "5/3 M"
+        },
+        {
+          "en": "10/3 M",
+          "hi": "10/3 M"
+        },
+        {
+          "en": "5/6 M",
+          "hi": "5/6 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q058",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor theta, 5 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर theta में 5 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q059",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample theta is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना theta पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q060",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample iota, calculate the number of moles present in 92 g of NO₂ (molar mass = 46 g/mol).",
+        "hi": "नमूना iota में 92 g NO₂ (मोलर द्रव्यमान = 46 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q061",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution iota is prepared by dissolving 1 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन iota में 1 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "7/3 M",
+          "hi": "7/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q062",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask iota, 200 mL of 2 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क iota में 2 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/4 M",
+          "hi": "1/4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q063",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor iota, 2 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर iota में 2 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q064",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample iota is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना iota पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q065",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample kappa, calculate the number of moles present in 85 g of H₂S (molar mass = 34 g/mol).",
+        "hi": "नमूना kappa में 85 g H₂S (मोलर द्रव्यमान = 34 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q066",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution kappa is prepared by dissolving 2 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन kappa में 2 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "11/3 M",
+          "hi": "11/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q067",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask kappa, 100 mL of 3 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क kappa में 3 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q068",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor kappa, 3 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर kappa में 3 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q069",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample kappa is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना kappa पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q070",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample lambda, calculate the number of moles present in 22 g of C₃H₈ (molar mass = 44 g/mol).",
+        "hi": "नमूना lambda में 22 g C₃H₈ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q071",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution lambda is prepared by dissolving 3 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन lambda में 3 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q072",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask lambda, 150 mL of 4 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क lambda में 4 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q073",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor lambda, 4 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर lambda में 4 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q074",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample lambda is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना lambda पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q075",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample mu, calculate the number of moles present in 71 g of Cl₂ (molar mass = 71 g/mol).",
+        "hi": "नमूना mu में 71 g Cl₂ (मोलर द्रव्यमान = 71 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An aqueous solution of a non-volatile solute (molar mass 100 g/mol) has molarity 3 M and density 1.1 g/mL. Calculate its molality (in mol/kg).",
+        "hi": "एक अवाष्पशील विलेय (मोलर द्रव्यमान 100 g/mol) के जलीय विलयन की मोलरता 3 M और घनत्व 1.1 g/mL है। इसकी मोललता (mol/kg में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15/4 m",
+          "hi": "15/4 m"
+        },
+        {
+          "en": "30/11 m",
+          "hi": "30/11 m"
+        },
+        {
+          "en": "19/4 m",
+          "hi": "19/4 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An oleum sample is labeled '109%'. What is the percentage of free SO₃ (by mass) in this oleum sample?",
+        "hi": "एक ओलियम नमूने पर '109%' अंकित है। इस ओलियम नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत क्या है?"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q078",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample ilmenite, calculate the number of moles present in 22 g of C₃H₈ (molar mass = 44 g/mol).",
+        "hi": "नमूना ilmenite में 22 g C₃H₈ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q079",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask ilmenite, 150 mL of 5 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क ilmenite में 5 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 M",
+          "hi": "5/3 M"
+        },
+        {
+          "en": "10/3 M",
+          "hi": "10/3 M"
+        },
+        {
+          "en": "5/6 M",
+          "hi": "5/6 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q080",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution ilmenite is prepared by dissolving 4 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन ilmenite में 4 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q081",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor ilmenite, 5 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर ilmenite में 5 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q082",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution mu is prepared by dissolving 4 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन mu में 4 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "32/3 M",
+          "hi": "32/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "19/3 M",
+          "hi": "19/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q083",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask mu, 200 mL of 5 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क mu में 5 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5/8 M",
+          "hi": "5/8 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q084",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor mu, 5 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर mu में 5 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q085",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample mu is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना mu पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q086",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample nu, calculate the number of moles present in 120 g of SO₃ (molar mass = 80 g/mol).",
+        "hi": "नमूना nu में 120 g SO₃ (मोलर द्रव्यमान = 80 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q087",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution nu is prepared by dissolving 1 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन nu में 1 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q088",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask nu, 100 mL of 2 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क nu में 2 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q089",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor nu, 2 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर nu में 2 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q090",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample nu is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना nu पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q091",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample xi, calculate the number of moles present in 56 g of CO (molar mass = 28 g/mol).",
+        "hi": "नमूना xi में 56 g CO (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q092",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution xi is prepared by dissolving 2 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन xi में 2 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q093",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask xi, 150 mL of 3 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क xi में 3 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q094",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor xi, 3 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर xi में 3 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q095",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample xi is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना xi पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q096",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample omicron, calculate the number of moles present in 110 g of N₂O (molar mass = 44 g/mol).",
+        "hi": "नमूना omicron में 110 g N₂O (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q097",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution omicron is prepared by dissolving 3 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन omicron में 3 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q098",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask omicron, 200 mL of 4 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क omicron में 4 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q099",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor omicron, 4 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर omicron में 4 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q100",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample omicron is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना omicron पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q101",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample rho, calculate the number of moles present in 8 g of CH₄ (molar mass = 16 g/mol).",
+        "hi": "नमूना rho में 8 g CH₄ (मोलर द्रव्यमान = 16 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q102",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution rho is prepared by dissolving 4 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन rho में 4 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q103",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask rho, 100 mL of 5 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क rho में 5 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "7/2 M",
+          "hi": "7/2 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q104",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor rho, 5 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर rho में 5 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample rho is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना rho पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q106",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample sigma, calculate the number of moles present in 18 g of H₂O (molar mass = 18 g/mol).",
+        "hi": "नमूना sigma में 18 g H₂O (मोलर द्रव्यमान = 18 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q107",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution sigma is prepared by dissolving 1 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन sigma में 1 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q108",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask sigma, 150 mL of 2 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क sigma में 2 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "1/3 M",
+          "hi": "1/3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q109",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor sigma, 2 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर sigma में 2 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q110",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample sigma is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना sigma पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q111",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample tau, calculate the number of moles present in 66 g of CO₂ (molar mass = 44 g/mol).",
+        "hi": "नमूना tau में 66 g CO₂ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q112",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution tau is prepared by dissolving 2 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन tau में 2 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q113",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask tau, 200 mL of 3 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क tau में 3 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/8 M",
+          "hi": "3/8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q114",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor tau, 3 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर tau में 3 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q115",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample tau is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना tau पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q116",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample upsilon, calculate the number of moles present in 34 g of NH₃ (molar mass = 17 g/mol).",
+        "hi": "नमूना upsilon में 34 g NH₃ (मोलर द्रव्यमान = 17 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q117",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution upsilon is prepared by dissolving 3 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन upsilon में 3 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q118",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask upsilon, 100 mL of 4 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क upsilon में 4 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q119",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor upsilon, 4 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर upsilon में 4 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q120",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample upsilon is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना upsilon पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q121",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample phi, calculate the number of moles present in 160 g of SO₂ (molar mass = 64 g/mol).",
+        "hi": "नमूना phi में 160 g SO₂ (मोलर द्रव्यमान = 64 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q122",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution phi is prepared by dissolving 4 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन phi में 4 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "32 M",
+          "hi": "32 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "17 M",
+          "hi": "17 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q123",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask phi, 150 mL of 5 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क phi में 5 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 M",
+          "hi": "10/3 M"
+        },
+        {
+          "en": "5/6 M",
+          "hi": "5/6 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/3 M",
+          "hi": "5/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q124",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor phi, 5 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर phi में 5 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q125",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample phi is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना phi पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q126",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample chi, calculate the number of moles present in 16 g of O₂ (molar mass = 32 g/mol).",
+        "hi": "नमूना chi में 16 g O₂ (मोलर द्रव्यमान = 32 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q127",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution chi is prepared by dissolving 1 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन chi में 1 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q128",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask chi, 200 mL of 2 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क chi में 2 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/4 M",
+          "hi": "1/4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q129",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor chi, 2 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर chi में 2 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q130",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample chi is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना chi पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q131",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample psi, calculate the number of moles present in 28 g of N₂ (molar mass = 28 g/mol).",
+        "hi": "नमूना psi में 28 g N₂ (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q132",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution psi is prepared by dissolving 2 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन psi में 2 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q133",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask psi, 100 mL of 3 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क psi में 3 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q134",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor psi, 3 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर psi में 3 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q135",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample psi is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना psi पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q136",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample omega, calculate the number of moles present in 45 g of C₂H₆ (molar mass = 30 g/mol).",
+        "hi": "नमूना omega में 45 g C₂H₆ (मोलर द्रव्यमान = 30 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q137",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution omega is prepared by dissolving 3 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन omega में 3 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q138",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask omega, 150 mL of 4 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क omega में 4 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q139",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor omega, 4 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर omega में 4 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q140",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample omega is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना omega पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q141",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample acetal, calculate the number of moles present in 92 g of NO₂ (molar mass = 46 g/mol).",
+        "hi": "नमूना acetal में 92 g NO₂ (मोलर द्रव्यमान = 46 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q142",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution acetal is prepared by dissolving 4 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन acetal में 4 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q143",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask acetal, 200 mL of 5 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क acetal में 5 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5/8 M",
+          "hi": "5/8 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q144",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor acetal, 5 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर acetal में 5 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q145",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample acetal is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना acetal पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q146",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample benzyl, calculate the number of moles present in 85 g of H₂S (molar mass = 34 g/mol).",
+        "hi": "नमूना benzyl में 85 g H₂S (मोलर द्रव्यमान = 34 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q147",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution benzyl is prepared by dissolving 1 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन benzyl में 1 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "7/3 M",
+          "hi": "7/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q148",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask benzyl, 100 mL of 2 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क benzyl में 2 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q149",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor benzyl, 2 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर benzyl में 2 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q150",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample benzyl is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना benzyl पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "10 mL of a gaseous hydrocarbon C_xH_y is exploded with excess O₂. Cooling to room temperature produces a volume contraction of 25 mL, and subsequent absorption in KOH causes a further contraction of 20 mL. Identify the hydrocarbon.",
+        "hi": "10 mL गैसीय हाइड्रोकार्बन C_xH_y को आधिक्य O₂ के साथ विस्फोटित किया जाता है। कमरे के ताप पर ठंडा करने पर 25 mL का आयतन संकुचन और KOH में अवशोषण पर 20 mL का अतिरिक्त संकुचन होता है। हाइड्रोकार्बन की पहचान कीजिए।"
+      },
+      "options": [
+        {
+          "en": "C2H2",
+          "hi": "C2H2"
+        },
+        {
+          "en": "C3H6",
+          "hi": "C3H6"
+        },
+        {
+          "en": "C2H4",
+          "hi": "C2H4"
+        },
+        {
+          "en": "C2H6",
+          "hi": "C2H6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a three-step synthesis A → B (80% yield) → C (50% yield) → D (75% yield) with 1:1 stoichiometry at every step, starting with 10 moles of A, how many moles of D are obtained?",
+        "hi": "तीन-चरणीय संश्लेषण A → B (80% लब्धि) → C (50% लब्धि) → D (75% लब्धि) में प्रत्येक चरण की स्टॉइकियोमेट्री 1:1 है। 10 मोल A से प्रारंभ करने पर D के कितने मोल प्राप्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q153",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample ilmenite is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना ilmenite पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q154",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution jasper is prepared by dissolving 1 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन jasper में 1 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "7/3 M",
+          "hi": "7/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q155",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample jasper, calculate the number of moles present in 71 g of Cl₂ (molar mass = 71 g/mol).",
+        "hi": "नमूना jasper में 71 g Cl₂ (मोलर द्रव्यमान = 71 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q156",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask jasper, 200 mL of 2 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क jasper में 2 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/4 M",
+          "hi": "1/4 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q157",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample cumene, calculate the number of moles present in 22 g of C₃H₈ (molar mass = 44 g/mol).",
+        "hi": "नमूना cumene में 22 g C₃H₈ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q158",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution cumene is prepared by dissolving 2 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन cumene में 2 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "11/3 M",
+          "hi": "11/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q159",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask cumene, 150 mL of 3 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क cumene में 3 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q160",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor cumene, 3 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर cumene में 3 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q161",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample cumene is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना cumene पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q162",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample decane, calculate the number of moles present in 71 g of Cl₂ (molar mass = 71 g/mol).",
+        "hi": "नमूना decane में 71 g Cl₂ (मोलर द्रव्यमान = 71 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q163",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution decane is prepared by dissolving 3 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन decane में 3 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q164",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask decane, 200 mL of 4 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क decane में 4 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q165",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor decane, 4 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर decane में 4 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q166",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample decane is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना decane पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q167",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample ester, calculate the number of moles present in 120 g of SO₃ (molar mass = 80 g/mol).",
+        "hi": "नमूना ester में 120 g SO₃ (मोलर द्रव्यमान = 80 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q168",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution ester is prepared by dissolving 4 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन ester में 4 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "32/3 M",
+          "hi": "32/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "19/3 M",
+          "hi": "19/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q169",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask ester, 100 mL of 5 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क ester में 5 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "7/2 M",
+          "hi": "7/2 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q170",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor ester, 5 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर ester में 5 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q171",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample ester is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना ester पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q172",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample furan, calculate the number of moles present in 56 g of CO (molar mass = 28 g/mol).",
+        "hi": "नमूना furan में 56 g CO (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q173",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution furan is prepared by dissolving 1 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन furan में 1 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q174",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask furan, 150 mL of 2 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क furan में 2 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "1/3 M",
+          "hi": "1/3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q175",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor furan, 2 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर furan में 2 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q176",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample furan is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना furan पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q177",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample glycol, calculate the number of moles present in 110 g of N₂O (molar mass = 44 g/mol).",
+        "hi": "नमूना glycol में 110 g N₂O (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q178",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution glycol is prepared by dissolving 2 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन glycol में 2 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q179",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask glycol, 200 mL of 3 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क glycol में 3 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/8 M",
+          "hi": "3/8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q180",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor glycol, 3 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर glycol में 3 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q181",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample glycol is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना glycol पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q182",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample heptane, calculate the number of moles present in 8 g of CH₄ (molar mass = 16 g/mol).",
+        "hi": "नमूना heptane में 8 g CH₄ (मोलर द्रव्यमान = 16 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q183",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution heptane is prepared by dissolving 3 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन heptane में 3 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q184",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask heptane, 100 mL of 4 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क heptane में 4 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q185",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor heptane, 4 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर heptane में 4 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q186",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample heptane is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना heptane पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q187",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample indole, calculate the number of moles present in 18 g of H₂O (molar mass = 18 g/mol).",
+        "hi": "नमूना indole में 18 g H₂O (मोलर द्रव्यमान = 18 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q188",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution indole is prepared by dissolving 4 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन indole में 4 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q189",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask indole, 150 mL of 5 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क indole में 5 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 M",
+          "hi": "10/3 M"
+        },
+        {
+          "en": "5/3 M",
+          "hi": "5/3 M"
+        },
+        {
+          "en": "5/6 M",
+          "hi": "5/6 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q190",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor indole, 5 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर indole में 5 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q191",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample indole is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना indole पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q192",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample ketone, calculate the number of moles present in 66 g of CO₂ (molar mass = 44 g/mol).",
+        "hi": "नमूना ketone में 66 g CO₂ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q193",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution ketone is prepared by dissolving 1 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन ketone में 1 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q194",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask ketone, 200 mL of 2 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क ketone में 2 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/4 M",
+          "hi": "1/4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q195",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor ketone, 2 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर ketone में 2 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample ketone is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना ketone पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q197",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample lactone, calculate the number of moles present in 34 g of NH₃ (molar mass = 17 g/mol).",
+        "hi": "नमूना lactone में 34 g NH₃ (मोलर द्रव्यमान = 17 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q198",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution lactone is prepared by dissolving 2 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन lactone में 2 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q199",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask lactone, 100 mL of 3 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क lactone में 3 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q200",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor lactone, 3 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर lactone में 3 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q201",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample lactone is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना lactone पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q202",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample mesityl, calculate the number of moles present in 160 g of SO₂ (molar mass = 64 g/mol).",
+        "hi": "नमूना mesityl में 160 g SO₂ (मोलर द्रव्यमान = 64 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q203",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution mesityl is prepared by dissolving 3 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन mesityl में 3 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q204",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask mesityl, 150 mL of 4 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क mesityl में 4 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q205",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor mesityl, 4 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर mesityl में 4 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q206",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample mesityl is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना mesityl पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q207",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample nitrile, calculate the number of moles present in 16 g of O₂ (molar mass = 32 g/mol).",
+        "hi": "नमूना nitrile में 16 g O₂ (मोलर द्रव्यमान = 32 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q208",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution nitrile is prepared by dissolving 4 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन nitrile में 4 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "32 M",
+          "hi": "32 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "17 M",
+          "hi": "17 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q209",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask nitrile, 200 mL of 5 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क nitrile में 5 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5/8 M",
+          "hi": "5/8 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q210",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor nitrile, 5 mol of CH₄ is burned with 6 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर nitrile में 5 mol CH₄ को 6 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample nitrile is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना nitrile पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q212",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample octane, calculate the number of moles present in 28 g of N₂ (molar mass = 28 g/mol).",
+        "hi": "नमूना octane में 28 g N₂ (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q213",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution octane is prepared by dissolving 1 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन octane में 1 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q214",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask octane, 100 mL of 2 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क octane में 2 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q215",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor octane, 2 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर octane में 2 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q216",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample octane is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना octane पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q217",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample phenol, calculate the number of moles present in 45 g of C₂H₆ (molar mass = 30 g/mol).",
+        "hi": "नमूना phenol में 45 g C₂H₆ (मोलर द्रव्यमान = 30 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q218",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution phenol is prepared by dissolving 2 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन phenol में 2 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q219",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask phenol, 150 mL of 3 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क phenol में 3 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q220",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor phenol, 3 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर phenol में 3 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q221",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample phenol is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना phenol पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q222",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample quinone, calculate the number of moles present in 92 g of NO₂ (molar mass = 46 g/mol).",
+        "hi": "नमूना quinone में 92 g NO₂ (मोलर द्रव्यमान = 46 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q223",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution quinone is prepared by dissolving 3 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन quinone में 3 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q224",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask quinone, 200 mL of 4 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क quinone में 4 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q225",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor quinone, 4 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर quinone में 4 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: 1.24 g of white phosphorus P₄ (M = 124 g/mol) is completely converted through a series of reactions into Ca₃(PO₄)₂ (M = 310 g/mol). Applying POAC on phosphorus atoms, find the mass of Ca₃(PO₄)₂ formed.",
+        "hi": "ओलंपियाड स्तर: 1.24 g श्वेत फॉस्फोरस P₄ (M = 124 g/mol) को अभिक्रियाओं की श्रृंखला द्वारा पूर्णतः Ca₃(PO₄)₂ (M = 310 g/mol) में परिवर्तित किया जाता है। P पर POAC लागू कर प्राप्त Ca₃(PO₄)₂ का द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.4",
+          "hi": "12.4"
+        },
+        {
+          "en": "6.2 g",
+          "hi": "6.2 g"
+        },
+        {
+          "en": "3.1",
+          "hi": "3.1"
+        },
+        {
+          "en": "9.3",
+          "hi": "9.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A gaseous dimer A₂ (molar mass 200 g/mol) partially dissociates as A₂(g) ⇌ 2A(g), yielding an equilibrium vapor density of 80. Find the percentage dissociation α of A₂.",
+        "hi": "ओलंपियाड स्तर: एक गैसीय द्विलक A₂ (मोलर द्रव्यमान 200 g/mol) आंशिक रूप से A₂(g) ⇌ 2A(g) के रूप में वियोजित होकर साम्य पर वाष्प घनत्व 80 देता है। A₂ का प्रतिशत वियोजन α ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q228",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor jasper, 2 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर jasper में 2 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q229",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution kaolin is prepared by dissolving 2 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन kaolin में 2 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "11/3 M",
+          "hi": "11/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample jasper is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना jasper पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q231",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask kaolin, 100 mL of 3 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क kaolin में 3 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q232",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample kaolin, calculate the number of moles present in 120 g of SO₃ (molar mass = 80 g/mol).",
+        "hi": "नमूना kaolin में 120 g SO₃ (मोलर द्रव्यमान = 80 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q233",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample quinone is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना quinone पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q234",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample resorcin, calculate the number of moles present in 85 g of H₂S (molar mass = 34 g/mol).",
+        "hi": "नमूना resorcin में 85 g H₂S (मोलर द्रव्यमान = 34 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q235",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution resorcin is prepared by dissolving 4 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन resorcin में 4 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q236",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask resorcin, 100 mL of 5 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क resorcin में 5 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "7/2 M",
+          "hi": "7/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q237",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor resorcin, 5 mol of CH₄ is burned with 7 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर resorcin में 5 mol CH₄ को 7 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q238",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample resorcin is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना resorcin पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q239",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample styrene, calculate the number of moles present in 22 g of C₃H₈ (molar mass = 44 g/mol).",
+        "hi": "नमूना styrene में 22 g C₃H₈ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q240",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution styrene is prepared by dissolving 1 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन styrene में 1 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "7/3 M",
+          "hi": "7/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q241",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask styrene, 150 mL of 2 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क styrene में 2 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "1/3 M",
+          "hi": "1/3 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q242",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor styrene, 2 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर styrene में 2 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q243",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample styrene is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना styrene पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q244",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample toluene, calculate the number of moles present in 71 g of Cl₂ (molar mass = 71 g/mol).",
+        "hi": "नमूना toluene में 71 g Cl₂ (मोलर द्रव्यमान = 71 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q245",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution toluene is prepared by dissolving 2 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन toluene में 2 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "11/3 M",
+          "hi": "11/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q246",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask toluene, 200 mL of 3 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क toluene में 3 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "3/8 M",
+          "hi": "3/8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q247",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor toluene, 3 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर toluene में 3 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q248",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample toluene is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना toluene पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q249",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample urea, calculate the number of moles present in 120 g of SO₃ (molar mass = 80 g/mol).",
+        "hi": "नमूना urea में 120 g SO₃ (मोलर द्रव्यमान = 80 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q250",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution urea is prepared by dissolving 3 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन urea में 3 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q251",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask urea, 100 mL of 4 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क urea में 4 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q252",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor urea, 4 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर urea में 4 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q253",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample urea is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना urea पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q254",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample vinyl, calculate the number of moles present in 56 g of CO (molar mass = 28 g/mol).",
+        "hi": "नमूना vinyl में 56 g CO (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q255",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution vinyl is prepared by dissolving 4 mol of solute in water to make a total volume of 750 mL. What is its molarity?",
+        "hi": "विलयन vinyl में 4 mol विलेय को जल में घोलकर कुल आयतन 750 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "32/3 M",
+          "hi": "32/3 M"
+        },
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "16/3 M",
+          "hi": "16/3 M"
+        },
+        {
+          "en": "19/3 M",
+          "hi": "19/3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q256",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask vinyl, 150 mL of 5 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क vinyl में 5 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3 M",
+          "hi": "5/3 M"
+        },
+        {
+          "en": "10/3 M",
+          "hi": "10/3 M"
+        },
+        {
+          "en": "5/6 M",
+          "hi": "5/6 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q257",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor vinyl, 5 mol of CH₄ is burned with 3 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर vinyl में 5 mol CH₄ को 3 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q258",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample vinyl is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना vinyl पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q259",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample xylene, calculate the number of moles present in 110 g of N₂O (molar mass = 44 g/mol).",
+        "hi": "नमूना xylene में 110 g N₂O (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q260",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution xylene is prepared by dissolving 1 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन xylene में 1 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q261",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask xylene, 200 mL of 2 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क xylene में 2 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/4 M",
+          "hi": "1/4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q262",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor xylene, 2 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर xylene में 2 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q263",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample xylene is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना xylene पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q264",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample ylide, calculate the number of moles present in 8 g of CH₄ (molar mass = 16 g/mol).",
+        "hi": "नमूना ylide में 8 g CH₄ (मोलर द्रव्यमान = 16 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q265",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution ylide is prepared by dissolving 2 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन ylide में 2 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q266",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask ylide, 100 mL of 3 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क ylide में 3 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/4 M",
+          "hi": "3/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q267",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor ylide, 3 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर ylide में 3 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q268",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample ylide is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना ylide पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q269",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample zircon, calculate the number of moles present in 18 g of H₂O (molar mass = 18 g/mol).",
+        "hi": "नमूना zircon में 18 g H₂O (मोलर द्रव्यमान = 18 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q270",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution zircon is prepared by dissolving 3 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन zircon में 3 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "3/2 M",
+          "hi": "3/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q271",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask zircon, 150 mL of 4 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क zircon में 4 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/3 M",
+          "hi": "8/3 M"
+        },
+        {
+          "en": "4/3 M",
+          "hi": "4/3 M"
+        },
+        {
+          "en": "2/3 M",
+          "hi": "2/3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q272",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor zircon, 4 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर zircon में 4 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q273",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample zircon is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना zircon पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q274",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample alumina, calculate the number of moles present in 66 g of CO₂ (molar mass = 44 g/mol).",
+        "hi": "नमूना alumina में 66 g CO₂ (मोलर द्रव्यमान = 44 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q275",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution alumina is prepared by dissolving 4 mol of solute in water to make a total volume of 1000 mL. What is its molarity?",
+        "hi": "विलयन alumina में 4 mol विलेय को जल में घोलकर कुल आयतन 1000 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q276",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask alumina, 200 mL of 5 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क alumina में 5 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "5/8 M",
+          "hi": "5/8 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q277",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor alumina, 5 mol of CH₄ is burned with 4 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर alumina में 5 mol CH₄ को 4 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample alumina is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना alumina पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q279",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample baryta, calculate the number of moles present in 34 g of NH₃ (molar mass = 17 g/mol).",
+        "hi": "नमूना baryta में 34 g NH₃ (मोलर द्रव्यमान = 17 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q280",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution baryta is prepared by dissolving 1 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन baryta में 1 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q281",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask baryta, 100 mL of 2 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क baryta में 2 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q282",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor baryta, 2 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर baryta में 2 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q283",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample baryta is labeled '104.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना baryta पर '104.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q284",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample calcite, calculate the number of moles present in 160 g of SO₂ (molar mass = 64 g/mol).",
+        "hi": "नमूना calcite में 160 g SO₂ (मोलर द्रव्यमान = 64 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5/4 mol",
+          "hi": "5/4 mol"
+        },
+        {
+          "en": "7/2 mol",
+          "hi": "7/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q285",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution calcite is prepared by dissolving 2 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन calcite में 2 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q286",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask calcite, 150 mL of 3 M HCl is diluted with water to a final volume of 450 mL. Find the final molarity.",
+        "hi": "फ्लास्क calcite में 3 M HCl के 150 mL को जल मिलाकर अंतिम आयतन 450 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q287",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor calcite, 3 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर calcite में 3 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q288",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample calcite is labeled '109%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना calcite पर '109%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q289",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample dolomite, calculate the number of moles present in 16 g of O₂ (molar mass = 32 g/mol).",
+        "hi": "नमूना dolomite में 16 g O₂ (मोलर द्रव्यमान = 32 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "1/4 mol",
+          "hi": "1/4 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q290",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution dolomite is prepared by dissolving 3 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन dolomite में 3 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q291",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask dolomite, 200 mL of 4 M HCl is diluted with water to a final volume of 800 mL. Find the final molarity.",
+        "hi": "फ्लास्क dolomite में 4 M HCl के 200 mL को जल मिलाकर अंतिम आयतन 800 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "1/2 M",
+          "hi": "1/2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q292",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor dolomite, 4 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर dolomite में 4 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q293",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample dolomite is labeled '113.5%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना dolomite पर '113.5%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70%",
+          "hi": "70%"
+        },
+        {
+          "en": "30%",
+          "hi": "30%"
+        },
+        {
+          "en": "120%",
+          "hi": "120%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q294",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample epsom, calculate the number of moles present in 28 g of N₂ (molar mass = 28 g/mol).",
+        "hi": "नमूना epsom में 28 g N₂ (मोलर द्रव्यमान = 28 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "1/2 mol",
+          "hi": "1/2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q295",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution epsom is prepared by dissolving 4 mol of solute in water to make a total volume of 250 mL. What is its molarity?",
+        "hi": "विलयन epsom में 4 mol विलेय को जल में घोलकर कुल आयतन 250 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "32 M",
+          "hi": "32 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "17 M",
+          "hi": "17 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q296",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Dilution Law",
+      "question": {
+        "en": "In flask epsom, 100 mL of 5 M HCl is diluted with water to a final volume of 200 mL. Find the final molarity.",
+        "hi": "फ्लास्क epsom में 5 M HCl के 100 mL को जल मिलाकर अंतिम आयतन 200 mL किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "5/4 M",
+          "hi": "5/4 M"
+        },
+        {
+          "en": "5/2 M",
+          "hi": "5/2 M"
+        },
+        {
+          "en": "7/2 M",
+          "hi": "7/2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q297",
+      "difficulty": "Hard",
+      "topic": "Stoichiometry",
+      "subtopic": "Limiting Reagent in Combustion",
+      "question": {
+        "en": "In reactor epsom, 5 mol of CH₄ is burned with 5 mol of O₂ (CH₄ + 2O₂ → CO₂ + 2H₂O). How many moles of CO₂ are produced?",
+        "hi": "रिएक्टर epsom में 5 mol CH₄ को 5 mol O₂ के साथ जलाया जाता है (CH₄ + 2O₂ → CO₂ + 2H₂O)। कितने मोल CO₂ बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q298",
+      "difficulty": "Pro Max",
+      "topic": "Oleum & Equivalent Concept",
+      "subtopic": "Free SO₃ in Oleum",
+      "question": {
+        "en": "[Pro Max] Oleum sample epsom is labeled '118%'. Calculate the percentage by mass of free SO₃ in this sample.",
+        "hi": "[Pro Max] ओलियम नमूना epsom पर '118%' अंकित है। इस नमूने में मुक्त SO₃ का द्रव्यमान प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "80%",
+          "hi": "80%"
+        },
+        {
+          "en": "160%",
+          "hi": "160%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q299",
+      "difficulty": "Easy",
+      "topic": "Mole Concept",
+      "subtopic": "Moles from Mass",
+      "question": {
+        "en": "In sample fluorite, calculate the number of moles present in 45 g of C₂H₆ (molar mass = 30 g/mol).",
+        "hi": "नमूना fluorite में 45 g C₂H₆ (मोलर द्रव्यमान = 30 g/mol) में उपस्थित मोलों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "3/2 mol",
+          "hi": "3/2 mol"
+        },
+        {
+          "en": "3/4 mol",
+          "hi": "3/4 mol"
+        },
+        {
+          "en": "5/2 mol",
+          "hi": "5/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-mole-concept_Q300",
+      "difficulty": "Medium",
+      "topic": "Concentration Terms",
+      "subtopic": "Molarity Calculation",
+      "question": {
+        "en": "Solution fluorite is prepared by dissolving 1 mol of solute in water to make a total volume of 500 mL. What is its molarity?",
+        "hi": "विलयन fluorite में 1 mol विलेय को जल में घोलकर कुल आयतन 500 mL बनाया गया है। इसकी मोलरता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-mole-concept_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Stoichiometric ratios: n_A/2 = 2, n_B/3 = 5/3. The smaller value limits C to 5/3 mol.",
+        "hi": "स्टॉइकियोमेट्रिक अनुपात से सीमांत अभिकर्मक 5/3 मोल C बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare n_A/2 and n_B/3.",
+          "Max moles of C = 5/3 mol."
+        ],
+        "hi": [
+          "n_A/2 और n_B/3 की तुलना करें।",
+          "C के मोल = 5/3।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical yield = 2 × 2 = 4 mol. Actual yield = 4 × 60% = 12/5 mol.",
+        "hi": "सैद्धांतिक लब्धि = 4 मोल। वास्तविक लब्धि = 4 × 60% = 12/5 मोल।"
+      },
+      "steps": {
+        "en": [
+          "Compute theoretical NH₃ = 2 × n(N₂).",
+          "Multiply by 0.60 → 12/5 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक मोल = 2 × n(N₂) निकालें।",
+          "वास्तविक मोल = 12/5।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molality depends only on moles of solute and mass of solvent (kg), both of which are temperature-independent.",
+        "hi": "मोललता केवल विलेय के मोल और विलायक के द्रव्यमान (kg) पर निर्भर करती है, जो ताप से स्वतंत्र हैं।"
+      },
+      "steps": {
+        "en": [
+          "Molality depends only on moles of solute and mass of solvent (kg), both of which are temperature-independent."
+        ],
+        "hi": [
+          "मोललता केवल विलेय के मोल और विलायक के द्रव्यमान (kg) पर निर्भर करती है, जो ताप से स्वतंत्र हैं।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 92 / 46 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 92 / 46 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At fixed T and P, V ∝ n (number of moles), hence equal volumes hold equal numbers of molecules.",
+        "hi": "नियत T और P पर V ∝ n, अतः समान आयतन में अणुओं की संख्या समान होती है।"
+      },
+      "steps": {
+        "en": [
+          "At fixed T and P, V ∝ n (number of moles), hence equal volumes hold equal numbers of molecules."
+        ],
+        "hi": [
+          "नियत T और P पर V ∝ n, अतः समान आयतन में अणुओं की संख्या समान होती है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (500/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (500/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing subscripts 6, 12, 6 by their GCD 6 gives the simplest whole-number ratio CH₂O.",
+        "hi": "6, 12, 6 को उनके महत्तम समापवर्तक 6 से भाग देने पर मूलानुपाती सूत्र CH₂O मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing subscripts 6, 12, 6 by their GCD 6 gives the simplest whole-number ratio CH₂O."
+        ],
+        "hi": [
+          "6, 12, 6 को उनके महत्तम समापवर्तक 6 से भाग देने पर मूलानुपाती सूत्र CH₂O मिलता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The limiting reagent runs out first, halting further product formation.",
+        "hi": "सीमांत अभिकर्मक पहले समाप्त होकर उत्पाद की अधिकतम मात्रा तय करता है।"
+      },
+      "steps": {
+        "en": [
+          "The limiting reagent runs out first, halting further product formation."
+        ],
+        "hi": [
+          "सीमांत अभिकर्मक पहले समाप्त होकर उत्पाद की अधिकतम मात्रा तय करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (250/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (250/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (500/1000) = 6 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (500/1000) = 6 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 18 / 18 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 18 / 18 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (250/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (250/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (250/1000) = 12 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (250/1000) = 12 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 34 / 17 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 34 / 17 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (250/1000) = 16 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (250/1000) = 16 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (500/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (500/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (500/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (500/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 28 / 28 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 28 / 28 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (500/1000) = 6 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (500/1000) = 6 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (500/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (500/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 92 / 46 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 92 / 46 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (750/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (750/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 71 / 71 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 71 / 71 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In 1 L (1100 g) solution, solute mass = 3×100 = 300 g, so solvent mass = 800 g = 0.8 kg ⇒ m = 3/0.8 = 15/4 m.",
+        "hi": "1 L (1100 g) विलयन में विलेय = 300 g, अतः विलायक = 0.8 kg ⇒ मोललता = 3/0.8 = 15/4 m।"
+      },
+      "steps": {
+        "en": [
+          "Take 1 L solution: mass = 1000 × density.",
+          "Subtract solute mass 300 g to get 0.8 kg solvent; m = 15/4."
+        ],
+        "hi": [
+          "1 L विलयन का द्रव्यमान निकालें।",
+          "मोललता = 15/4 m।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "100 g oleum reacts with 9 g H₂O (moles = 9/18) via SO₃ + H₂O → H₂SO₄. Free SO₃ mass = (9/18)×80 = 40 g ⇒ 40%.",
+        "hi": "100 g ओलियम 9 g H₂O से अभिक्रिया करता है। मुक्त SO₃ = (9/18)×80 = 40%।"
+      },
+      "steps": {
+        "en": [
+          "Moles of H₂O needed per 100 g = 9/18.",
+          "Mass of free SO₃ = (9/18)×80 = 40%."
+        ],
+        "hi": [
+          "H₂O के मोल = 9/18।",
+          "मुक्त SO₃ = 40%।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (500/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (500/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 56 / 28 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 56 / 28 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 18 / 18 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 18 / 18 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (250/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (250/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (250/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (250/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 7/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 7/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 7/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 7/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 34 / 17 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 34 / 17 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (250/1000) = 12 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (250/1000) = 12 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 7/2) = 7/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 7/2) = 7/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 7/2) = 7/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 7/2) = 7/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (250/1000) = 16 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (250/1000) = 16 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 7/2) = 7/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 7/2) = 7/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 7/2) = 7/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 7/2) = 7/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (500/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (500/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 28 / 28 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 28 / 28 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (500/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (500/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (500/1000) = 6 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (500/1000) = 6 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 92 / 46 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 92 / 46 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (500/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (500/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "V(CO₂) = 20 = 10x ⇒ x = 2. First contraction = 10(1 + y/4) = 25 ⇒ y = 6. Formula: C2H6.",
+        "hi": "V(CO₂) = 10x = 20 ⇒ x = 2 तथा 10(1 + y/4) = 25 ⇒ y = 6। सूत्र: C2H6।"
+      },
+      "steps": {
+        "en": [
+          "From KOH absorption, x = 20/10 = 2.",
+          "From cooling contraction, 1 + y/4 = 2.5 ⇒ y = 6."
+        ],
+        "hi": [
+          "KOH अवशोषण से x = 2।",
+          "संकुचन से y = 6।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Overall yield = 0.80 × 0.50 × 0.75 = 0.30 (30%) ⇒ n_D = 10 × 0.30 = 3 mol.",
+        "hi": "कुल लब्धि = 0.80 × 0.50 × 0.75 = 30% ⇒ n_D = 3 मोल।"
+      },
+      "steps": {
+        "en": [
+          "Multiply step yields: 0.8 × 0.5 × 0.75 = 0.30.",
+          "n_D = 10 × 0.30 = 3 mol."
+        ],
+        "hi": [
+          "क्रमिक लब्धियों का गुणनफल 0.30 निकालें।",
+          "n_D = 3 मोल।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 71 / 71 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 71 / 71 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 71 / 71 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 71 / 71 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (750/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (750/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 56 / 28 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 56 / 28 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 18 / 18 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 18 / 18 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (250/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (250/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 6/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 6/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 34 / 17 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 34 / 17 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (250/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (250/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (250/1000) = 12 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (250/1000) = 12 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (250/1000) = 16 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (250/1000) = 16 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 6/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 6/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 28 / 28 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 28 / 28 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (500/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (500/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (500/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (500/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.5) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 7/2) = 3 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 7/2) = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 7/2) = 3 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 7/2) = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 92 / 46 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 92 / 46 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 92 / 46 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (500/1000) = 6 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (500/1000) = 6 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.5) = 6 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 7/2) = 7/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 7/2) = 7/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 7/2) = 7/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 7/2) = 7/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "4 × n(P₄) = 2 × n(Ca₃(PO₄)₂) ⇒ n(Ca₃(PO₄)₂) = 2 × (0.01) = 0.02 mol ⇒ mass = 0.02 × 310 = 6.20 g.",
+        "hi": "POAC से 4 n(P₄) = 2 n(Ca₃(PO₄)₂) ⇒ द्रव्यमान = 6.20 g।"
+      },
+      "steps": {
+        "en": [
+          "Conserve P atoms: 4 n(P₄) = 2 n(Ca₃(PO₄)₂).",
+          "Mass = 0.02 × 310 = 6.20 g."
+        ],
+        "hi": [
+          "P परमाणुओं का संरक्षण करें।",
+          "द्रव्यमान = 6.20 g।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical vapor density D = M/2 = 100. For n = 2 products, α = (D − d)/d = (100 − 80)/80 = 25%.",
+        "hi": "सैद्धांतिक वाष्प घनत्व D = 100 से α = (D − d)/d = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Compute D_theo = M/2 = 100.",
+          "α = (D − d)/[(n−1)d] = 25%."
+        ],
+        "hi": [
+          "D_theo = M/2 = 100 निकालें।",
+          "α = 25%।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 7/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 7/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 85 / 34 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 85 / 34 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (500/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (500/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.5) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 7/2) = 7/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 7/2) = 7/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 7/2) = 7/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 7/2) = 7/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 22 / 44 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 22 / 44 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (750/1000) = 4/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.75) = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 150) / 450 = 2/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 150) / 450 = 2/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 71 / 71 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 71 / 71 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 71 / 71 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (750/1000) = 8/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.75) = 8/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 200) / 800 = 3/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 200) / 800 = 3/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 120 / 80 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 120 / 80 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (750/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (750/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.75) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 100) / 200 = 2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 100) / 200 = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 56 / 28 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 56 / 28 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 56 / 28 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (750/1000) = 16/3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.75) = 16/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 150) / 450 = 5/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 150) / 450 = 5/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 3/2) = 3/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 3/2) = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 110 / 44 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 110 / 44 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (1000/1000) = 1 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (1) = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 200) / 800 = 1/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 200) / 800 = 1/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 8 / 16 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 8 / 16 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (1000/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (1) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 100) / 200 = 3/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 100) / 200 = 3/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 18 / 18 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 18 / 18 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 18 / 18 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (1000/1000) = 3 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (1) = 3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 150) / 450 = 4/3 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 150) / 450 = 4/3 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 66 / 44 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 66 / 44 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (1000/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (1) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 200) / 800 = 5/4 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 200) / 800 = 5/4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 4/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 4/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 34 / 17 = 2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 34 / 17 = 2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 34 / 17 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (250/1000) = 4 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (250/1000) = 4 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.25) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (2 × 100) / 200 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (2 × 100) / 200 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(2, 5/2) = 2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(2, 5/2) = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 4.5 g H₂O reacts with (80/18)×4.5 = 20% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 4.5 g H₂O, (80/18)×4.5 = 20% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 160 / 64 = 5/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 160 / 64 = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 2 / (250/1000) = 8 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 2 / (250/1000) = 8 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 2 / (0.25) = 8 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (3 × 150) / 450 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (3 × 150) / 450 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(3, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(3, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 9 g H₂O reacts with (80/18)×9 = 40% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 9 g H₂O, (80/18)×9 = 40% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 16 / 32 = 1/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 16 / 32 = 1/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 3 / (250/1000) = 12 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 3 / (250/1000) = 12 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 3 / (0.25) = 12 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (4 × 200) / 800 = 1 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (4 × 200) / 800 = 1 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(4, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(4, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 13.5 g H₂O reacts with (80/18)×13.5 = 60% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 13.5 g H₂O, (80/18)×13.5 = 60% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 28 / 28 = 1 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 28 / 28 = 1 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 28 / 28 = 1 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 4 / (250/1000) = 16 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 4 / (250/1000) = 16 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 4 / (0.25) = 16 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M.",
+        "hi": "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+      },
+      "steps": {
+        "en": [
+          "By M₁V₁ = M₂V₂, M₂ = (5 × 100) / 200 = 5/2 M."
+        ],
+        "hi": [
+          "M₁V₁ = M₂V₂ से M₂ = (5 × 100) / 200 = 5/2 M।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol.",
+        "hi": "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "1 mol CH₄ needs 2 mol O₂. Max CO₂ = min(5, 5/2) = 5/2 mol."
+        ],
+        "hi": [
+          "1 mol CH₄ के लिए 2 mol O₂ चाहिए। अतः निर्मित CO₂ = min(5, 5/2) = 5/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃.",
+        "hi": "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+      },
+      "steps": {
+        "en": [
+          "SO₃ + H₂O → H₂SO₄. 18 g H₂O reacts with (80/18)×18 = 80% free SO₃."
+        ],
+        "hi": [
+          "SO₃ + H₂O → H₂SO₄ से 18 g H₂O, (80/18)×18 = 80% मुक्त SO₃ से अभिक्रिया करता है।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol.",
+        "hi": "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Number of moles n = mass / molar mass = 45 / 30 = 3/2 mol."
+        ],
+        "hi": [
+          "मोलों की संख्या n = द्रव्यमान / मोलर द्रव्यमान = 45 / 30 = 3/2 mol।"
+        ]
+      }
+    },
+    "chemistry-mole-concept_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Molarity M = n / V(L) = 1 / (500/1000) = 2 M.",
+        "hi": "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Molarity M = n / V(L) = 1 / (500/1000) = 2 M."
+        ],
+        "hi": [
+          "मोलरता M = मोल / आयतन(L) = 1 / (0.5) = 2 M।"
+        ]
+      }
+    }
+  }
+};
+})(window);

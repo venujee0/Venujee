@@ -1,1 +1,12519 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-number-theory-olympiad"]={"questions": [{"id": "maths-number-theory-olympiad_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + 1i)| ≤ 2, maximum value of |z − (-9 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 1i)| ≤ 2 हो, तो |z − (-9 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "12.44", "hi": "12.44"}, {"en": "15.44", "hi": "15.44"}, {"en": "8.44", "hi": "8.44"}, {"en": "10.44", "hi": "10.44"}]}, {"id": "maths-number-theory-olympiad_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 12^116 is divided by prime 13:", "hi": "[ओलंपियाड] 12^116 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "3.5", "hi": "3.5"}, {"en": "57.17", "hi": "57.17"}, {"en": "343", "hi": "343"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-number-theory-olympiad_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}]}, {"id": "maths-number-theory-olympiad_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11433", "hi": "11433"}, {"en": "57657600", "hi": "57657600"}, {"en": "11456", "hi": "11456"}, {"en": "11440", "hi": "11440"}]}, {"id": "maths-number-theory-olympiad_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (2 + -4i)| ≤ 2, maximum value of |z − (-4 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -4i)| ≤ 2 हो, तो |z − (-4 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "14.22", "hi": "14.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "7.22", "hi": "7.22"}, {"en": "11.22", "hi": "11.22"}]}, {"id": "maths-number-theory-olympiad_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^228 is divided by prime 11:", "hi": "[ओलंपियाड] 10^228 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "9261", "hi": "9261"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "10.5", "hi": "10.5"}, {"en": "1543.5", "hi": "1543.5"}]}, {"id": "maths-number-theory-olympiad_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "74, (37, 0)", "hi": "74, (37, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}]}, {"id": "maths-number-theory-olympiad_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1365", "hi": "1365"}, {"en": "32760", "hi": "32760"}, {"en": "1361", "hi": "1361"}, {"en": "1380", "hi": "1380"}]}, {"id": "maths-number-theory-olympiad_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (4 + 4i)| ≤ 2, maximum value of |z − (5 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 4i)| ≤ 2 हो, तो |z − (5 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "12.04", "hi": "12.04"}, {"en": "14.04", "hi": "14.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "10.04", "hi": "10.04"}]}, {"id": "maths-number-theory-olympiad_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^456 is divided by prime 11:", "hi": "[ओलंपियाड] 9^456 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}]}, {"id": "maths-number-theory-olympiad_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}]}, {"id": "maths-number-theory-olympiad_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "171", "hi": "171"}, {"en": "306", "hi": "306"}, {"en": "153", "hi": "153"}, {"en": "151", "hi": "151"}]}, {"id": "maths-number-theory-olympiad_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + -2i)| ≤ 2, maximum value of |z − (-1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -2i)| ≤ 2 हो, तो |z − (-1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "10.25", "hi": "10.25"}, {"en": "13.25", "hi": "13.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "6.25", "hi": "6.25"}]}, {"id": "maths-number-theory-olympiad_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^733 is divided by prime 13:", "hi": "[ओलंपियाड] 9^733 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-number-theory-olympiad_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "8", "hi": "8"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-number-theory-olympiad_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}]}, {"id": "maths-number-theory-olympiad_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "720", "hi": "720"}]}, {"id": "maths-number-theory-olympiad_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + 4i)| ≤ 4, maximum value of |z − (12 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 4i)| ≤ 4 हो, तो |z − (12 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "13.46", "hi": "13.46"}, {"en": "21.46", "hi": "21.46"}, {"en": "24.46", "hi": "24.46"}, {"en": "17.46", "hi": "17.46"}]}, {"id": "maths-number-theory-olympiad_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^652 is divided by prime 17:", "hi": "[ओलंपियाड] 9^652 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "562.5", "hi": "562.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "3375", "hi": "3375"}]}, {"id": "maths-number-theory-olympiad_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}]}, {"id": "maths-number-theory-olympiad_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "91", "hi": "91"}, {"en": "76", "hi": "76"}, {"en": "156", "hi": "156"}]}, {"id": "maths-number-theory-olympiad_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (7 + 0i)| ≤ 1, maximum value of |z − (6 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 0i)| ≤ 1 हो, तो |z − (6 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "5.41", "hi": "5.41"}, {"en": "0.41", "hi": "0.41"}, {"en": "2.41", "hi": "2.41"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "maths-number-theory-olympiad_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^878 is divided by prime 13:", "hi": "[ओलंपियाड] 3^878 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-number-theory-olympiad_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}]}, {"id": "maths-number-theory-olympiad_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}, {"en": "787", "hi": "787"}, {"en": "95040", "hi": "95040"}]}, {"id": "maths-number-theory-olympiad_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (4 + 9i)| ≤ 4, maximum value of |z − (2 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 9i)| ≤ 4 हो, तो |z − (2 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "15.25", "hi": "15.25"}, {"en": "4.25", "hi": "4.25"}, {"en": "12.25", "hi": "12.25"}, {"en": "8.25", "hi": "8.25"}]}, {"id": "maths-number-theory-olympiad_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^766 is divided by prime 13:", "hi": "[ओलंपियाड] 5^766 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}]}, {"id": "maths-number-theory-olympiad_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-number-theory-olympiad_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}]}, {"id": "maths-number-theory-olympiad_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3024", "hi": "3024"}, {"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}, {"en": "122", "hi": "122"}]}, {"id": "maths-number-theory-olympiad_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 5i)| ≤ 2, maximum value of |z − (-2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 5i)| ≤ 2 हो, तो |z − (-2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "18.79", "hi": "18.79"}, {"en": "23.79", "hi": "23.79"}, {"en": "16.79", "hi": "16.79"}, {"en": "20.79", "hi": "20.79"}]}, {"id": "maths-number-theory-olympiad_Q042", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^738 is divided by prime 11:", "hi": "[ओलंपियाड] 2^738 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "6.5", "hi": "6.5"}, {"en": "2197", "hi": "2197"}]}, {"id": "maths-number-theory-olympiad_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}]}, {"id": "maths-number-theory-olympiad_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6435", "hi": "6435"}, {"en": "6428", "hi": "6428"}, {"en": "32432400", "hi": "32432400"}, {"en": "6450", "hi": "6450"}]}, {"id": "maths-number-theory-olympiad_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + 5i)| ≤ 6, maximum value of |z − (1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 5i)| ≤ 6 हो, तो |z − (1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "22.4", "hi": "22.4"}, {"en": "16.4", "hi": "16.4"}, {"en": "25.4", "hi": "25.4"}, {"en": "10.4", "hi": "10.4"}]}, {"id": "maths-number-theory-olympiad_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^111 is divided by prime 5:", "hi": "[ओलंपियाड] 4^111 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6188", "hi": "6188"}, {"en": "6183", "hi": "6183"}, {"en": "742560", "hi": "742560"}, {"en": "6205", "hi": "6205"}]}, {"id": "maths-number-theory-olympiad_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 5i)| ≤ 3, maximum value of |z − (-1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 5i)| ≤ 3 हो, तो |z − (-1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "23.0", "hi": "23.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "17.0", "hi": "17.0"}]}, {"id": "maths-number-theory-olympiad_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 18^1183 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1183 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "221.83", "hi": "221.83"}, {"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-number-theory-olympiad_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}]}, {"id": "maths-number-theory-olympiad_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q056", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "680", "hi": "680"}, {"en": "697", "hi": "697"}, {"en": "4080", "hi": "4080"}, {"en": "677", "hi": "677"}]}, {"id": "maths-number-theory-olympiad_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + -12i)| ≤ 6, maximum value of |z − (2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -12i)| ≤ 6 हो, तो |z − (2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "10.05", "hi": "10.05"}, {"en": "16.05", "hi": "16.05"}, {"en": "19.05", "hi": "19.05"}, {"en": "4.05", "hi": "4.05"}]}, {"id": "maths-number-theory-olympiad_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^81 is divided by prime 5:", "hi": "[ओलंपियाड] 2^81 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "10.67", "hi": "10.67"}, {"en": "64", "hi": "64"}, {"en": "32.0", "hi": "32.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-number-theory-olympiad_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}]}, {"id": "maths-number-theory-olympiad_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2002", "hi": "2002"}, {"en": "2016", "hi": "2016"}, {"en": "1997", "hi": "1997"}, {"en": "240240", "hi": "240240"}]}, {"id": "maths-number-theory-olympiad_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -6i)| ≤ 3, maximum value of |z − (7 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -6i)| ≤ 3 हो, तो |z − (7 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "8.24", "hi": "8.24"}, {"en": "5.24", "hi": "5.24"}, {"en": "0.76", "hi": "0.76"}]}, {"id": "maths-number-theory-olympiad_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^295 is divided by prime 17:", "hi": "[ओलंपियाड] 15^295 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-number-theory-olympiad_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "125", "hi": "125"}, {"en": "62.5", "hi": "62.5"}, {"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "maths-number-theory-olympiad_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}]}, {"id": "maths-number-theory-olympiad_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "473", "hi": "473"}, {"en": "332640", "hi": "332640"}, {"en": "456", "hi": "456"}, {"en": "462", "hi": "462"}]}, {"id": "maths-number-theory-olympiad_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 3i)| ≤ 4, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 3i)| ≤ 4 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "9.85", "hi": "9.85"}, {"en": "5.85", "hi": "5.85"}, {"en": "16.85", "hi": "16.85"}, {"en": "13.85", "hi": "13.85"}]}, {"id": "maths-number-theory-olympiad_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^273 is divided by prime 13:", "hi": "[ओलंपियाड] 9^273 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "10648", "hi": "10648"}]}, {"id": "maths-number-theory-olympiad_Q072", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}]}, {"id": "maths-number-theory-olympiad_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1001", "hi": "1001"}, {"en": "997", "hi": "997"}, {"en": "24024", "hi": "24024"}, {"en": "1015", "hi": "1015"}]}, {"id": "maths-number-theory-olympiad_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -9i)| ≤ 2, maximum value of |z − (-10 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -9i)| ≤ 2 हो, तो |z − (-10 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "4.08", "hi": "4.08"}, {"en": "11.08", "hi": "11.08"}, {"en": "8.08", "hi": "8.08"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "maths-number-theory-olympiad_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^1052 is divided by prime 17:", "hi": "[ओलंपियाड] 13^1052 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "13.5", "hi": "13.5"}, {"en": "27", "hi": "27"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-number-theory-olympiad_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}]}, {"id": "maths-number-theory-olympiad_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q079", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "90", "hi": "90"}, {"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}]}, {"id": "maths-number-theory-olympiad_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 10i)| ≤ 4, maximum value of |z − (8 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 10i)| ≤ 4 हो, तो |z − (8 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "26.87", "hi": "26.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "30.87", "hi": "30.87"}, {"en": "33.87", "hi": "33.87"}]}, {"id": "maths-number-theory-olympiad_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^1001 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1001 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-number-theory-olympiad_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}]}, {"id": "maths-number-theory-olympiad_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1235520", "hi": "1235520"}, {"en": "1710", "hi": "1710"}, {"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}]}, {"id": "maths-number-theory-olympiad_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -4i)| ≤ 3, maximum value of |z − (-3 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -4i)| ≤ 3 हो, तो |z − (-3 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "6.85", "hi": "6.85"}, {"en": "12.85", "hi": "12.85"}, {"en": "9.85", "hi": "9.85"}, {"en": "15.85", "hi": "15.85"}]}, {"id": "maths-number-theory-olympiad_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^646 is divided by prime 13:", "hi": "[ओलंपियाड] 7^646 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}]}, {"id": "maths-number-theory-olympiad_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "35", "hi": "35"}, {"en": "32", "hi": "32"}, {"en": "42", "hi": "42"}]}, {"id": "maths-number-theory-olympiad_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 3i)| ≤ 3, maximum value of |z − (-9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 3i)| ≤ 3 हो, तो |z − (-9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "23.02", "hi": "23.02"}, {"en": "26.02", "hi": "26.02"}, {"en": "29.02", "hi": "29.02"}, {"en": "20.02", "hi": "20.02"}]}, {"id": "maths-number-theory-olympiad_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^347 is divided by prime 13:", "hi": "[ओलंपियाड] 7^347 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}]}, {"id": "maths-number-theory-olympiad_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "507", "hi": "507"}, {"en": "491", "hi": "491"}, {"en": "11880", "hi": "11880"}, {"en": "495", "hi": "495"}]}, {"id": "maths-number-theory-olympiad_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 0i)| ≤ 6, maximum value of |z − (-8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 0i)| ≤ 6 हो, तो |z − (-8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "2.06", "hi": "2.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "17.06", "hi": "17.06"}]}, {"id": "maths-number-theory-olympiad_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^236 is divided by prime 7:", "hi": "[ओलंपियाड] 5^236 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}]}, {"id": "maths-number-theory-olympiad_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "60480", "hi": "60480"}, {"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}, {"en": "78", "hi": "78"}]}, {"id": "maths-number-theory-olympiad_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 11i)| ≤ 2, maximum value of |z − (-3 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 11i)| ≤ 2 हो, तो |z − (-3 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "12.14", "hi": "12.14"}, {"en": "16.14", "hi": "16.14"}, {"en": "14.14", "hi": "14.14"}, {"en": "19.14", "hi": "19.14"}]}, {"id": "maths-number-theory-olympiad_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^1016 is divided by prime 17:", "hi": "[ओलंपियाड] 2^1016 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "1000", "hi": "1000"}, {"en": "166.67", "hi": "166.67"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-number-theory-olympiad_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11", "hi": "11"}, {"en": "21", "hi": "21"}, {"en": "360", "hi": "360"}, {"en": "15", "hi": "15"}]}, {"id": "maths-number-theory-olympiad_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 8i)| ≤ 3, maximum value of |z − (-7 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 8i)| ≤ 3 हो, तो |z − (-7 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "14.46", "hi": "14.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "20.46", "hi": "20.46"}, {"en": "23.46", "hi": "23.46"}]}, {"id": "maths-number-theory-olympiad_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^540 is divided by prime 17:", "hi": "[ओलंपियाड] 3^540 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}]}, {"id": "maths-number-theory-olympiad_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 3i)| ≤ 3, maximum value of |z − (10 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 3i)| ≤ 3 हो, तो |z − (10 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "3.32", "hi": "3.32"}, {"en": "9.32", "hi": "9.32"}, {"en": "6.32", "hi": "6.32"}, {"en": "12.32", "hi": "12.32"}]}, {"id": "maths-number-theory-olympiad_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^183 is divided by prime 5:", "hi": "[ओलंपियाड] 3^183 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}, {"en": "36.0", "hi": "36.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-number-theory-olympiad_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}]}, {"id": "maths-number-theory-olympiad_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "29", "hi": "29"}, {"en": "45", "hi": "45"}, {"en": "36", "hi": "36"}, {"en": "181440", "hi": "181440"}]}, {"id": "maths-number-theory-olympiad_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 7i)| ≤ 6, maximum value of |z − (6 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 7i)| ≤ 6 हो, तो |z − (6 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "2.06", "hi": "2.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "14.06", "hi": "14.06"}]}, {"id": "maths-number-theory-olympiad_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^606 is divided by prime 11:", "hi": "[ओलंपियाड] 3^606 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "81", "hi": "81"}, {"en": "84", "hi": "84"}, {"en": "504", "hi": "504"}, {"en": "93", "hi": "93"}]}, {"id": "maths-number-theory-olympiad_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 5i)| ≤ 4, maximum value of |z − (-9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 5i)| ≤ 4 हो, तो |z − (-9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "14.03", "hi": "14.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "22.03", "hi": "22.03"}]}, {"id": "maths-number-theory-olympiad_Q120", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1292 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1292 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}]}, {"id": "maths-number-theory-olympiad_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19", "hi": "19"}, {"en": "28", "hi": "28"}, {"en": "42", "hi": "42"}, {"en": "21", "hi": "21"}]}, {"id": "maths-number-theory-olympiad_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 4i)| ≤ 3, maximum value of |z − (-11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 4i)| ≤ 3 हो, तो |z − (-11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "0.0", "hi": "0.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-number-theory-olympiad_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^298 is divided by prime 7:", "hi": "[ओलंपियाड] 5^298 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "604800", "hi": "604800"}, {"en": "130", "hi": "130"}, {"en": "113", "hi": "113"}, {"en": "120", "hi": "120"}]}, {"id": "maths-number-theory-olympiad_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 9i)| ≤ 6, maximum value of |z − (7 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 9i)| ≤ 6 हो, तो |z − (7 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "2.84", "hi": "2.84"}, {"en": "9.16", "hi": "9.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "12.16", "hi": "12.16"}]}, {"id": "maths-number-theory-olympiad_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^739 is divided by prime 13:", "hi": "[ओलंपियाड] 5^739 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-number-theory-olympiad_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}, {"en": "4.0", "hi": "4.0"}, {"en": "512", "hi": "512"}]}, {"id": "maths-number-theory-olympiad_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}]}, {"id": "maths-number-theory-olympiad_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4363", "hi": "4363"}, {"en": "524160", "hi": "524160"}, {"en": "4384", "hi": "4384"}, {"en": "4368", "hi": "4368"}]}, {"id": "maths-number-theory-olympiad_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 8i)| ≤ 1, maximum value of |z − (-8 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 8i)| ≤ 1 हो, तो |z − (-8 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "24.62", "hi": "24.62"}, {"en": "20.62", "hi": "20.62"}, {"en": "21.62", "hi": "21.62"}, {"en": "19.62", "hi": "19.62"}]}, {"id": "maths-number-theory-olympiad_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^747 is divided by prime 11:", "hi": "[ओलंपियाड] 2^747 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}]}, {"id": "maths-number-theory-olympiad_Q137", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -10i)| ≤ 2, maximum value of |z − (8 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -10i)| ≤ 2 हो, तो |z − (8 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "4.24", "hi": "4.24"}, {"en": "7.24", "hi": "7.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "0.24", "hi": "0.24"}]}, {"id": "maths-number-theory-olympiad_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^300 is divided by prime 17:", "hi": "[ओलंपियाड] 7^300 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}]}, {"id": "maths-number-theory-olympiad_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1820", "hi": "1820"}, {"en": "43680", "hi": "43680"}, {"en": "1816", "hi": "1816"}, {"en": "1836", "hi": "1836"}]}, {"id": "maths-number-theory-olympiad_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 12i)| ≤ 6, maximum value of |z − (6 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 12i)| ≤ 6 हो, तो |z − (6 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "7.89", "hi": "7.89"}, {"en": "19.89", "hi": "19.89"}, {"en": "13.89", "hi": "13.89"}, {"en": "22.89", "hi": "22.89"}]}, {"id": "maths-number-theory-olympiad_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^555 is divided by prime 17:", "hi": "[ओलंपियाड] 16^555 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -3i)| ≤ 4, maximum value of |z − (7 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -3i)| ≤ 4 हो, तो |z − (7 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "15.25", "hi": "15.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "12.25", "hi": "12.25"}, {"en": "4.25", "hi": "4.25"}]}, {"id": "maths-number-theory-olympiad_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^632 is divided by prime 11:", "hi": "[ओलंपियाड] 8^632 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}]}, {"id": "maths-number-theory-olympiad_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "21", "hi": "21"}, {"en": "30", "hi": "30"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-number-theory-olympiad_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 7i)| ≤ 3, maximum value of |z − (-10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 7i)| ≤ 3 हो, तो |z − (-10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "9.61", "hi": "9.61"}, {"en": "6.61", "hi": "6.61"}, {"en": "0.61", "hi": "0.61"}]}, {"id": "maths-number-theory-olympiad_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^728 is divided by prime 19:", "hi": "[ओलंपियाड] 15^728 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "336", "hi": "336"}, {"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}, {"en": "64", "hi": "64"}]}, {"id": "maths-number-theory-olympiad_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -2i)| ≤ 2, maximum value of |z − (10 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -2i)| ≤ 2 हो, तो |z − (10 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.03", "hi": "16.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "14.03", "hi": "14.03"}]}, {"id": "maths-number-theory-olympiad_Q154", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^1398 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1398 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}]}, {"id": "maths-number-theory-olympiad_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -12i)| ≤ 5, maximum value of |z − (-1 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -12i)| ≤ 5 हो, तो |z − (-1 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "27.1", "hi": "27.1"}, {"en": "19.1", "hi": "19.1"}, {"en": "14.1", "hi": "14.1"}, {"en": "24.1", "hi": "24.1"}]}, {"id": "maths-number-theory-olympiad_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^73 is divided by prime 13:", "hi": "[ओलंपियाड] 12^73 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}]}, {"id": "maths-number-theory-olympiad_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-number-theory-olympiad_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-number-theory-olympiad_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "452", "hi": "452"}, {"en": "470", "hi": "470"}, {"en": "455", "hi": "455"}, {"en": "2730", "hi": "2730"}]}, {"id": "maths-number-theory-olympiad_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 3i)| ≤ 6, maximum value of |z − (1 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 3i)| ≤ 6 हो, तो |z − (1 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-number-theory-olympiad_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^282 is divided by prime 11:", "hi": "[ओलंपियाड] 8^282 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-number-theory-olympiad_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "182", "hi": "182"}, {"en": "105", "hi": "105"}, {"en": "89", "hi": "89"}, {"en": "91", "hi": "91"}]}, {"id": "maths-number-theory-olympiad_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -12i)| ≤ 5, maximum value of |z − (10 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -12i)| ≤ 5 हो, तो |z − (10 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "21.38", "hi": "21.38"}, {"en": "16.38", "hi": "16.38"}, {"en": "29.38", "hi": "29.38"}, {"en": "26.38", "hi": "26.38"}]}, {"id": "maths-number-theory-olympiad_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^214 is divided by prime 19:", "hi": "[ओलंपियाड] 15^214 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-number-theory-olympiad_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-number-theory-olympiad_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}]}, {"id": "maths-number-theory-olympiad_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 4i)| ≤ 3, maximum value of |z − (12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 4i)| ≤ 3 हो, तो |z − (12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "24.03", "hi": "24.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "15.03", "hi": "15.03"}]}, {"id": "maths-number-theory-olympiad_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^727 is divided by prime 11:", "hi": "[ओलंपियाड] 7^727 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}]}, {"id": "maths-number-theory-olympiad_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2998", "hi": "2998"}, {"en": "360360", "hi": "360360"}, {"en": "3018", "hi": "3018"}, {"en": "3003", "hi": "3003"}]}, {"id": "maths-number-theory-olympiad_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 4i)| ≤ 1, maximum value of |z − (9 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 4i)| ≤ 1 हो, तो |z − (9 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "3.16", "hi": "3.16"}, {"en": "7.16", "hi": "7.16"}, {"en": "4.16", "hi": "4.16"}, {"en": "2.16", "hi": "2.16"}]}, {"id": "maths-number-theory-olympiad_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^257 is divided by prime 7:", "hi": "[ओलंपियाड] 5^257 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}]}, {"id": "maths-number-theory-olympiad_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 0i)| ≤ 1, maximum value of |z − (-10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 0i)| ≤ 1 हो, तो |z − (-10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "16.49", "hi": "16.49"}, {"en": "20.49", "hi": "20.49"}, {"en": "17.49", "hi": "17.49"}, {"en": "15.49", "hi": "15.49"}]}, {"id": "maths-number-theory-olympiad_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^89 is divided by prime 11:", "hi": "[ओलंपियाड] 10^89 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}]}, {"id": "maths-number-theory-olympiad_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5040", "hi": "5040"}, {"en": "220", "hi": "220"}, {"en": "206", "hi": "206"}, {"en": "210", "hi": "210"}]}, {"id": "maths-number-theory-olympiad_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 3i)| ≤ 6, maximum value of |z − (3 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 3i)| ≤ 6 हो, तो |z − (3 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "24.81", "hi": "24.81"}, {"en": "15.81", "hi": "15.81"}, {"en": "21.81", "hi": "21.81"}, {"en": "9.81", "hi": "9.81"}]}, {"id": "maths-number-theory-olympiad_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^46 is divided by prime 5:", "hi": "[ओलंपियाड] 4^46 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "7812.5", "hi": "7812.5"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "12.5", "hi": "12.5"}, {"en": "15625", "hi": "15625"}]}, {"id": "maths-number-theory-olympiad_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "136", "hi": "136"}, {"en": "134", "hi": "134"}, {"en": "272", "hi": "272"}, {"en": "153", "hi": "153"}]}, {"id": "maths-number-theory-olympiad_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 6i)| ≤ 6, maximum value of |z − (10 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 6i)| ≤ 6 हो, तो |z − (10 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "18.41", "hi": "18.41"}, {"en": "30.41", "hi": "30.41"}, {"en": "24.41", "hi": "24.41"}, {"en": "33.41", "hi": "33.41"}]}, {"id": "maths-number-theory-olympiad_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^797 is divided by prime 13:", "hi": "[ओलंपियाड] 11^797 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-number-theory-olympiad_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 1i)| ≤ 1, maximum value of |z − (2 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 1i)| ≤ 1 हो, तो |z − (2 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "11.62", "hi": "11.62"}, {"en": "6.62", "hi": "6.62"}, {"en": "8.62", "hi": "8.62"}, {"en": "7.62", "hi": "7.62"}]}, {"id": "maths-number-theory-olympiad_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^123 is divided by prime 5:", "hi": "[ओलंपियाड] 2^123 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4896", "hi": "4896"}, {"en": "834", "hi": "834"}, {"en": "813", "hi": "813"}, {"en": "816", "hi": "816"}]}, {"id": "maths-number-theory-olympiad_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -4i)| ≤ 4, maximum value of |z − (-11 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -4i)| ≤ 4 हो, तो |z − (-11 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "9.1", "hi": "9.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "12.1", "hi": "12.1"}, {"en": "1.1", "hi": "1.1"}]}, {"id": "maths-number-theory-olympiad_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1444 is divided by prime 19:", "hi": "[ओलंपियाड] 9^1444 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-number-theory-olympiad_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}]}, {"id": "maths-number-theory-olympiad_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 0i)| ≤ 1, maximum value of |z − (9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 0i)| ≤ 1 हो, तो |z − (9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "10.44", "hi": "10.44"}, {"en": "9.44", "hi": "9.44"}, {"en": "11.44", "hi": "11.44"}, {"en": "14.44", "hi": "14.44"}]}, {"id": "maths-number-theory-olympiad_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^327 is divided by prime 7:", "hi": "[ओलंपियाड] 6^327 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}]}, {"id": "maths-number-theory-olympiad_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}, {"en": "17297280", "hi": "17297280"}]}, {"id": "maths-number-theory-olympiad_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -12i)| ≤ 3, maximum value of |z − (-1 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -12i)| ≤ 3 हो, तो |z − (-1 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.46", "hi": "14.46"}, {"en": "23.46", "hi": "23.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "20.46", "hi": "20.46"}]}, {"id": "maths-number-theory-olympiad_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^166 is divided by prime 7:", "hi": "[ओलंपियाड] 5^166 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -4i)| ≤ 4, maximum value of |z − (10 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -4i)| ≤ 4 हो, तो |z − (10 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "3.16", "hi": "3.16"}, {"en": "10.16", "hi": "10.16"}, {"en": "0.84", "hi": "0.84"}, {"en": "7.16", "hi": "7.16"}]}, {"id": "maths-number-theory-olympiad_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^73 is divided by prime 7:", "hi": "[ओलंपियाड] 4^73 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19465", "hi": "19465"}, {"en": "19441", "hi": "19441"}, {"en": "19448", "hi": "19448"}, {"en": "98017920", "hi": "98017920"}]}, {"id": "maths-number-theory-olympiad_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 12i)| ≤ 6, maximum value of |z − (4 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 12i)| ≤ 6 हो, तो |z − (4 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "32.77", "hi": "32.77"}, {"en": "29.77", "hi": "29.77"}, {"en": "23.77", "hi": "23.77"}, {"en": "17.77", "hi": "17.77"}]}, {"id": "maths-number-theory-olympiad_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^617 is divided by prime 11:", "hi": "[ओलंपियाड] 5^617 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 2i)| ≤ 5, maximum value of |z − (-5 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 2i)| ≤ 5 हो, तो |z − (-5 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "14.87", "hi": "14.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "9.87", "hi": "9.87"}, {"en": "19.87", "hi": "19.87"}]}, {"id": "maths-number-theory-olympiad_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^721 is divided by prime 11:", "hi": "[ओलंपियाड] 7^721 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-number-theory-olympiad_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}]}, {"id": "maths-number-theory-olympiad_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1320", "hi": "1320"}, {"en": "217", "hi": "217"}, {"en": "232", "hi": "232"}, {"en": "220", "hi": "220"}]}, {"id": "maths-number-theory-olympiad_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 1, maximum value of |z − (-9 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 1 हो, तो |z − (-9 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "24.0", "hi": "24.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "19.0", "hi": "19.0"}]}, {"id": "maths-number-theory-olympiad_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^208 is divided by prime 11:", "hi": "[ओलंपियाड] 6^208 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7", "hi": "7"}, {"en": "14", "hi": "14"}, {"en": "1", "hi": "1"}, {"en": "5040", "hi": "5040"}]}, {"id": "maths-number-theory-olympiad_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -11i)| ≤ 3, maximum value of |z − (-3 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -11i)| ≤ 3 हो, तो |z − (-3 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "21.97", "hi": "21.97"}, {"en": "15.97", "hi": "15.97"}, {"en": "24.97", "hi": "24.97"}, {"en": "18.97", "hi": "18.97"}]}, {"id": "maths-number-theory-olympiad_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^196 is divided by prime 11:", "hi": "[ओलंपियाड] 8^196 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (0, 19)", "hi": "76, (0, 19)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}]}, {"id": "maths-number-theory-olympiad_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "247", "hi": "247"}, {"en": "30240", "hi": "30240"}, {"en": "252", "hi": "252"}, {"en": "262", "hi": "262"}]}, {"id": "maths-number-theory-olympiad_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -7i)| ≤ 1, maximum value of |z − (1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -7i)| ≤ 1 हो, तो |z − (1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "10.43", "hi": "10.43"}, {"en": "8.43", "hi": "8.43"}, {"en": "13.43", "hi": "13.43"}, {"en": "9.43", "hi": "9.43"}]}, {"id": "maths-number-theory-olympiad_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^640 is divided by prime 13:", "hi": "[ओलंपियाड] 12^640 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 12i)| ≤ 4, maximum value of |z − (-4 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 12i)| ≤ 4 हो, तो |z − (-4 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "21.87", "hi": "21.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "10.87", "hi": "10.87"}, {"en": "14.87", "hi": "14.87"}]}, {"id": "maths-number-theory-olympiad_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^115 is divided by prime 5:", "hi": "[ओलंपियाड] 4^115 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "1143.17", "hi": "1143.17"}, {"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}, {"en": "3429.5", "hi": "3429.5"}]}, {"id": "maths-number-theory-olympiad_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -7i)| ≤ 5, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -7i)| ≤ 5 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "17.09", "hi": "17.09"}, {"en": "25.09", "hi": "25.09"}, {"en": "12.09", "hi": "12.09"}, {"en": "22.09", "hi": "22.09"}]}, {"id": "maths-number-theory-olympiad_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^42 is divided by prime 5:", "hi": "[ओलंपियाड] 3^42 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "364.5", "hi": "364.5"}, {"en": "729", "hi": "729"}, {"en": "4.5", "hi": "4.5"}, {"en": "121.5", "hi": "121.5"}]}, {"id": "maths-number-theory-olympiad_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "323", "hi": "323"}, {"en": "330", "hi": "330"}, {"en": "1663200", "hi": "1663200"}, {"en": "341", "hi": "341"}]}, {"id": "maths-number-theory-olympiad_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -3i)| ≤ 6, maximum value of |z − (-1 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -3i)| ≤ 6 हो, तो |z − (-1 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "21.62", "hi": "21.62"}, {"en": "15.62", "hi": "15.62"}, {"en": "9.62", "hi": "9.62"}, {"en": "24.62", "hi": "24.62"}]}, {"id": "maths-number-theory-olympiad_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^99 is divided by prime 13:", "hi": "[ओलंपियाड] 3^99 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -2i)| ≤ 1, maximum value of |z − (-4 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -2i)| ≤ 1 हो, तो |z − (-4 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "6.39", "hi": "6.39"}, {"en": "9.39", "hi": "9.39"}, {"en": "5.39", "hi": "5.39"}, {"en": "4.39", "hi": "4.39"}]}, {"id": "maths-number-theory-olympiad_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^438 is divided by prime 11:", "hi": "[ओलंपियाड] 7^438 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}]}, {"id": "maths-number-theory-olympiad_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2997", "hi": "2997"}, {"en": "3003", "hi": "3003"}, {"en": "2162160", "hi": "2162160"}, {"en": "3017", "hi": "3017"}]}, {"id": "maths-number-theory-olympiad_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -6i)| ≤ 6, maximum value of |z − (9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -6i)| ≤ 6 हो, तो |z − (9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "18.44", "hi": "18.44"}, {"en": "24.44", "hi": "24.44"}, {"en": "12.44", "hi": "12.44"}, {"en": "27.44", "hi": "27.44"}]}, {"id": "maths-number-theory-olympiad_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^267 is divided by prime 5:", "hi": "[ओलंपियाड] 2^267 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "990", "hi": "990"}, {"en": "176", "hi": "176"}, {"en": "162", "hi": "162"}, {"en": "165", "hi": "165"}]}, {"id": "maths-number-theory-olympiad_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -3i)| ≤ 6, maximum value of |z − (-1 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -3i)| ≤ 6 हो, तो |z − (-1 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "7.62", "hi": "7.62"}, {"en": "13.62", "hi": "13.62"}, {"en": "16.62", "hi": "16.62"}]}, {"id": "maths-number-theory-olympiad_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^327 is divided by prime 7:", "hi": "[ओलंपियाड] 3^327 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 7i)| ≤ 6, maximum value of |z − (-7 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 7i)| ≤ 6 हो, तो |z − (-7 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "20.14", "hi": "20.14"}, {"en": "23.14", "hi": "23.14"}, {"en": "8.14", "hi": "8.14"}, {"en": "14.14", "hi": "14.14"}]}, {"id": "maths-number-theory-olympiad_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^211 is divided by prime 5:", "hi": "[ओलंपियाड] 4^211 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-number-theory-olympiad_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -6i)| ≤ 4, maximum value of |z − (-7 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -6i)| ≤ 4 हो, तो |z − (-7 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "16.85", "hi": "16.85"}, {"en": "13.85", "hi": "13.85"}, {"en": "5.85", "hi": "5.85"}, {"en": "9.85", "hi": "9.85"}]}, {"id": "maths-number-theory-olympiad_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 17^370 is divided by prime 19:", "hi": "[ओलंपियाड] 17^370 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "457", "hi": "457"}, {"en": "462", "hi": "462"}, {"en": "55440", "hi": "55440"}, {"en": "473", "hi": "473"}]}, {"id": "maths-number-theory-olympiad_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 6i)| ≤ 5, maximum value of |z − (2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 6i)| ≤ 5 हो, तो |z − (2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "17.85", "hi": "17.85"}, {"en": "9.85", "hi": "9.85"}, {"en": "4.85", "hi": "4.85"}, {"en": "14.85", "hi": "14.85"}]}, {"id": "maths-number-theory-olympiad_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^258 is divided by prime 13:", "hi": "[ओलंपियाड] 10^258 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "326", "hi": "326"}, {"en": "7920", "hi": "7920"}, {"en": "330", "hi": "330"}]}, {"id": "maths-number-theory-olympiad_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 8i)| ≤ 1, maximum value of |z − (-9 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 8i)| ≤ 1 हो, तो |z − (-9 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "4.61", "hi": "4.61"}, {"en": "2.61", "hi": "2.61"}, {"en": "7.61", "hi": "7.61"}]}, {"id": "maths-number-theory-olympiad_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^964 is divided by prime 13:", "hi": "[ओलंपियाड] 9^964 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-number-theory-olympiad_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}]}, {"id": "maths-number-theory-olympiad_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18564", "hi": "18564"}, {"en": "18582", "hi": "18582"}, {"en": "13366080", "hi": "13366080"}, {"en": "18558", "hi": "18558"}]}, {"id": "maths-number-theory-olympiad_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 10i)| ≤ 3, maximum value of |z − (6 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 10i)| ≤ 3 हो, तो |z − (6 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "22.8", "hi": "22.8"}, {"en": "28.8", "hi": "28.8"}, {"en": "19.8", "hi": "19.8"}, {"en": "25.8", "hi": "25.8"}]}, {"id": "maths-number-theory-olympiad_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^473 is divided by prime 11:", "hi": "[ओलंपियाड] 8^473 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 6i)| ≤ 4, maximum value of |z − (-8 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 6i)| ≤ 4 हो, तो |z − (-8 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "12.06", "hi": "12.06"}, {"en": "4.06", "hi": "4.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "15.06", "hi": "15.06"}]}, {"id": "maths-number-theory-olympiad_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^409 is divided by prime 13:", "hi": "[ओलंपियाड] 2^409 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -1i)| ≤ 5, maximum value of |z − (-9 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -1i)| ≤ 5 हो, तो |z − (-9 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "23.25", "hi": "23.25"}, {"en": "26.25", "hi": "26.25"}, {"en": "18.25", "hi": "18.25"}, {"en": "13.25", "hi": "13.25"}]}, {"id": "maths-number-theory-olympiad_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^655 is divided by prime 17:", "hi": "[ओलंपियाड] 3^655 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}]}, {"id": "maths-number-theory-olympiad_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "4913", "hi": "4913"}, {"en": "818.83", "hi": "818.83"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "8.5", "hi": "8.5"}]}, {"id": "maths-number-theory-olympiad_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + -12i)| ≤ 1, maximum value of |z − (1 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -12i)| ≤ 1 हो, तो |z − (1 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "2.61", "hi": "2.61"}, {"en": "4.61", "hi": "4.61"}, {"en": "7.61", "hi": "7.61"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "maths-number-theory-olympiad_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^904 is divided by prime 19:", "hi": "[ओलंपियाड] 14^904 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}]}, {"id": "maths-number-theory-olympiad_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2397", "hi": "2397"}, {"en": "2380", "hi": "2380"}, {"en": "57120", "hi": "57120"}, {"en": "2376", "hi": "2376"}]}, {"id": "maths-number-theory-olympiad_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -9i)| ≤ 3, maximum value of |z − (-4 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -9i)| ≤ 3 हो, तो |z − (-4 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "8.54", "hi": "8.54"}, {"en": "11.54", "hi": "11.54"}, {"en": "5.54", "hi": "5.54"}, {"en": "14.54", "hi": "14.54"}]}, {"id": "maths-number-theory-olympiad_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^687 is divided by prime 19:", "hi": "[ओलंपियाड] 16^687 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}]}, {"id": "maths-number-theory-olympiad_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -2i)| ≤ 3, maximum value of |z − (1 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -2i)| ≤ 3 हो, तो |z − (1 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-number-theory-olympiad_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}]}, {"id": "maths-number-theory-olympiad_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -10i)| ≤ 2, maximum value of |z − (-11 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -10i)| ≤ 2 हो, तो |z − (-11 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "16.38", "hi": "16.38"}, {"en": "23.38", "hi": "23.38"}, {"en": "18.38", "hi": "18.38"}, {"en": "20.38", "hi": "20.38"}]}, {"id": "maths-number-theory-olympiad_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^277 is divided by prime 7:", "hi": "[ओलंपियाड] 2^277 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -3i)| ≤ 2, maximum value of |z − (12 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -3i)| ≤ 2 हो, तो |z − (12 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "12.17", "hi": "12.17"}, {"en": "17.17", "hi": "17.17"}, {"en": "14.17", "hi": "14.17"}, {"en": "10.17", "hi": "10.17"}]}, {"id": "maths-number-theory-olympiad_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^904 is divided by prime 17:", "hi": "[ओलंपियाड] 9^904 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-number-theory-olympiad_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-number-theory-olympiad_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -9i)| ≤ 5, maximum value of |z − (3 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -9i)| ≤ 5 हो, तो |z − (3 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "18.93", "hi": "18.93"}, {"en": "13.93", "hi": "13.93"}, {"en": "8.93", "hi": "8.93"}, {"en": "21.93", "hi": "21.93"}]}, {"id": "maths-number-theory-olympiad_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^237 is divided by prime 5:", "hi": "[ओलंपियाड] 4^237 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-number-theory-olympiad_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "120", "hi": "120"}, {"en": "26", "hi": "26"}]}, {"id": "maths-number-theory-olympiad_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 2i)| ≤ 2, maximum value of |z − (6 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 2i)| ≤ 2 हो, तो |z − (6 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "9.07", "hi": "9.07"}, {"en": "5.07", "hi": "5.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "12.07", "hi": "12.07"}]}, {"id": "maths-number-theory-olympiad_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^1114 is divided by prime 19:", "hi": "[ओलंपियाड] 11^1114 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}]}, {"id": "maths-number-theory-olympiad_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + 6i)| ≤ 3, maximum value of |z − (8 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 6i)| ≤ 3 हो, तो |z − (8 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "11.05", "hi": "11.05"}, {"en": "8.05", "hi": "8.05"}, {"en": "17.05", "hi": "17.05"}, {"en": "14.05", "hi": "14.05"}]}, {"id": "maths-number-theory-olympiad_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^855 is divided by prime 13:", "hi": "[ओलंपियाड] 10^855 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}]}, {"id": "maths-number-theory-olympiad_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-number-theory-olympiad_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "110", "hi": "110"}, {"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}]}, {"id": "maths-number-theory-olympiad_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -8i)| ≤ 4, maximum value of |z − (-5 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -8i)| ≤ 4 हो, तो |z − (-5 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "0.47", "hi": "0.47"}, {"en": "8.47", "hi": "8.47"}, {"en": "11.47", "hi": "11.47"}, {"en": "4.47", "hi": "4.47"}]}, {"id": "maths-number-theory-olympiad_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^237 is divided by prime 19:", "hi": "[ओलंपियाड] 6^237 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-number-theory-olympiad_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}]}, {"id": "maths-number-theory-olympiad_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-number-theory-olympiad_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 0i)| ≤ 2, maximum value of |z − (4 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 0i)| ≤ 2 हो, तो |z − (4 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "22.0", "hi": "22.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "maths-number-theory-olympiad_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^388 is divided by prime 13:", "hi": "[ओलंपियाड] 11^388 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-number-theory-olympiad_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "286", "hi": "286"}, {"en": "299", "hi": "299"}, {"en": "283", "hi": "283"}]}, {"id": "maths-number-theory-olympiad_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 2, maximum value of |z − (10 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 2 हो, तो |z − (10 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "15.0", "hi": "15.0"}]}, {"id": "maths-number-theory-olympiad_Q300", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^756 is divided by prime 11:", "hi": "[ओलंपियाड] 3^756 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}], "answerKeys": {"maths-number-theory-olympiad_Q001": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.44 + 2 = 12.44.", "hi": "अधिकतम = 10.44 + 2 = 12.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.44।"]}}, "maths-number-theory-olympiad_Q002": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^116 ≡ 12^8 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^116 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q003": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-number-theory-olympiad_Q004": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-number-theory-olympiad_Q005": {"correctOption": 1, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q006": {"correctOption": 3, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-number-theory-olympiad_Q007": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.22 + 2 = 11.22.", "hi": "अधिकतम = 9.22 + 2 = 11.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.22।"]}}, "maths-number-theory-olympiad_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^228 ≡ 10^8 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^228 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q009": {"correctOption": 1, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-number-theory-olympiad_Q010": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-number-theory-olympiad_Q011": {"correctOption": 0, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q012": {"correctOption": 0, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-number-theory-olympiad_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.04 + 2 = 14.04.", "hi": "अधिकतम = 12.04 + 2 = 14.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.04।"]}}, "maths-number-theory-olympiad_Q014": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^456 ≡ 9^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 9^456 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q015": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-number-theory-olympiad_Q016": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-number-theory-olympiad_Q017": {"correctOption": 2, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q018": {"correctOption": 2, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-number-theory-olympiad_Q019": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.25 + 2 = 10.25.", "hi": "अधिकतम = 8.25 + 2 = 10.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.25।"]}}, "maths-number-theory-olympiad_Q020": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^733 ≡ 9^1 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^733 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q021": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-number-theory-olympiad_Q022": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-number-theory-olympiad_Q023": {"correctOption": 1, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q024": {"correctOption": 0, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-number-theory-olympiad_Q025": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-number-theory-olympiad_Q026": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^652 ≡ 9^12 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 9^652 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-number-theory-olympiad_Q027": {"correctOption": 2, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-number-theory-olympiad_Q028": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-number-theory-olympiad_Q029": {"correctOption": 0, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q030": {"correctOption": 0, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-number-theory-olympiad_Q031": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 1.41 + 1 = 2.41.", "hi": "अधिकतम = 1.41 + 1 = 2.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 2.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 2.41।"]}}, "maths-number-theory-olympiad_Q032": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^878 ≡ 3^2 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^878 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q033": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-number-theory-olympiad_Q034": {"correctOption": 0, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-number-theory-olympiad_Q035": {"correctOption": 1, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-number-theory-olympiad_Q036": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.25 + 4 = 12.25.", "hi": "अधिकतम = 8.25 + 4 = 12.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.25।"]}}, "maths-number-theory-olympiad_Q037": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^766 ≡ 5^10 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 5^766 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-number-theory-olympiad_Q038": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-number-theory-olympiad_Q039": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-number-theory-olympiad_Q040": {"correctOption": 2, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-number-theory-olympiad_Q041": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.79 + 2 = 20.79.", "hi": "अधिकतम = 18.79 + 2 = 20.79।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.79."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.79।"]}}, "maths-number-theory-olympiad_Q042": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^738 ≡ 2^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 2^738 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q043": {"correctOption": 1, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-number-theory-olympiad_Q044": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-number-theory-olympiad_Q045": {"correctOption": 2, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q046": {"correctOption": 0, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-number-theory-olympiad_Q047": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.4 + 6 = 22.4.", "hi": "अधिकतम = 16.4 + 6 = 22.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.4।"]}}, "maths-number-theory-olympiad_Q048": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^111 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^111 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q049": {"correctOption": 0, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q050": {"correctOption": 0, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-number-theory-olympiad_Q051": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.0 + 3 = 20.0.", "hi": "अधिकतम = 17.0 + 3 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-number-theory-olympiad_Q052": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1183 ≡ 18^13 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 18^1183 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-number-theory-olympiad_Q053": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-number-theory-olympiad_Q054": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-number-theory-olympiad_Q055": {"correctOption": 3, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q056": {"correctOption": 0, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-number-theory-olympiad_Q057": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.05 + 6 = 16.05.", "hi": "अधिकतम = 10.05 + 6 = 16.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.05।"]}}, "maths-number-theory-olympiad_Q058": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^81 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^81 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q059": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-number-theory-olympiad_Q060": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-number-theory-olympiad_Q061": {"correctOption": 1, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q062": {"correctOption": 0, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-number-theory-olympiad_Q063": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.24 + 3 = 5.24.", "hi": "अधिकतम = 2.24 + 3 = 5.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.24।"]}}, "maths-number-theory-olympiad_Q064": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^295 ≡ 15^7 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 15^295 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-number-theory-olympiad_Q065": {"correctOption": 1, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-number-theory-olympiad_Q066": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-number-theory-olympiad_Q067": {"correctOption": 1, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q068": {"correctOption": 3, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-number-theory-olympiad_Q069": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.85 + 4 = 13.85.", "hi": "अधिकतम = 9.85 + 4 = 13.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.85।"]}}, "maths-number-theory-olympiad_Q070": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^273 ≡ 9^9 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 9^273 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q071": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-number-theory-olympiad_Q072": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-number-theory-olympiad_Q073": {"correctOption": 0, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-number-theory-olympiad_Q074": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.08 + 2 = 8.08.", "hi": "अधिकतम = 6.08 + 2 = 8.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.08।"]}}, "maths-number-theory-olympiad_Q075": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^1052 ≡ 13^12 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 13^1052 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q076": {"correctOption": 1, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-number-theory-olympiad_Q077": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-number-theory-olympiad_Q078": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q079": {"correctOption": 2, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-number-theory-olympiad_Q080": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 26.87 + 4 = 30.87.", "hi": "अधिकतम = 26.87 + 4 = 30.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.87।"]}}, "maths-number-theory-olympiad_Q081": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1001 ≡ 4^9 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 4^1001 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q082": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-number-theory-olympiad_Q083": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-number-theory-olympiad_Q084": {"correctOption": 1, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q085": {"correctOption": 2, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-number-theory-olympiad_Q086": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.85 + 3 = 12.85.", "hi": "अधिकतम = 9.85 + 3 = 12.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.85।"]}}, "maths-number-theory-olympiad_Q087": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^646 ≡ 7^10 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 7^646 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q088": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-number-theory-olympiad_Q089": {"correctOption": 1, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q090": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-number-theory-olympiad_Q091": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 23.02 + 3 = 26.02.", "hi": "अधिकतम = 23.02 + 3 = 26.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.02।"]}}, "maths-number-theory-olympiad_Q092": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^347 ≡ 7^11 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 7^347 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q093": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-number-theory-olympiad_Q094": {"correctOption": 1, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q095": {"correctOption": 3, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-number-theory-olympiad_Q096": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-number-theory-olympiad_Q097": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^236 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^236 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q098": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-number-theory-olympiad_Q099": {"correctOption": 1, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q100": {"correctOption": 2, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-number-theory-olympiad_Q101": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.14 + 2 = 16.14.", "hi": "अधिकतम = 14.14 + 2 = 16.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.14।"]}}, "maths-number-theory-olympiad_Q102": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^1016 ≡ 2^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 2^1016 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q103": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-number-theory-olympiad_Q104": {"correctOption": 1, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q105": {"correctOption": 3, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-number-theory-olympiad_Q106": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 3 = 20.46.", "hi": "अधिकतम = 17.46 + 3 = 20.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.46।"]}}, "maths-number-theory-olympiad_Q107": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^540 ≡ 3^12 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 3^540 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q108": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-number-theory-olympiad_Q109": {"correctOption": 2, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q110": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.32 + 3 = 9.32.", "hi": "अधिकतम = 6.32 + 3 = 9.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.32।"]}}, "maths-number-theory-olympiad_Q111": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^183 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^183 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q112": {"correctOption": 0, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-number-theory-olympiad_Q113": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-number-theory-olympiad_Q114": {"correctOption": 2, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-number-theory-olympiad_Q115": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.06 + 6 = 14.06.", "hi": "अधिकतम = 8.06 + 6 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-number-theory-olympiad_Q116": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^606 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^606 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q117": {"correctOption": 1, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q118": {"correctOption": 1, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-number-theory-olympiad_Q119": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.03 + 4 = 22.03.", "hi": "अधिकतम = 18.03 + 4 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-number-theory-olympiad_Q120": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1292 ≡ 9^12 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 9^1292 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-number-theory-olympiad_Q121": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-number-theory-olympiad_Q122": {"correctOption": 1, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q123": {"correctOption": 3, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-number-theory-olympiad_Q124": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.0 + 3 = 6.0.", "hi": "अधिकतम = 3.0 + 3 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-number-theory-olympiad_Q125": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^298 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^298 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q126": {"correctOption": 2, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q127": {"correctOption": 3, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-number-theory-olympiad_Q128": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.16 + 6 = 9.16.", "hi": "अधिकतम = 3.16 + 6 = 9.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.16।"]}}, "maths-number-theory-olympiad_Q129": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^739 ≡ 5^7 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^739 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-number-theory-olympiad_Q130": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-number-theory-olympiad_Q131": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-number-theory-olympiad_Q132": {"correctOption": 1, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q133": {"correctOption": 3, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-number-theory-olympiad_Q134": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.62 + 1 = 21.62.", "hi": "अधिकतम = 20.62 + 1 = 21.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.62।"]}}, "maths-number-theory-olympiad_Q135": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^747 ≡ 2^7 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 2^747 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-number-theory-olympiad_Q136": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-number-theory-olympiad_Q137": {"correctOption": 3, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q138": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 2 = 4.24.", "hi": "अधिकतम = 2.24 + 2 = 4.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.24।"]}}, "maths-number-theory-olympiad_Q139": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^300 ≡ 7^12 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 7^300 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-number-theory-olympiad_Q140": {"correctOption": 3, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q141": {"correctOption": 0, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-number-theory-olympiad_Q142": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.89 + 6 = 19.89.", "hi": "अधिकतम = 13.89 + 6 = 19.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.89।"]}}, "maths-number-theory-olympiad_Q143": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^555 ≡ 16^11 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^555 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-number-theory-olympiad_Q144": {"correctOption": 3, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q145": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.25 + 4 = 12.25.", "hi": "अधिकतम = 8.25 + 4 = 12.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.25।"]}}, "maths-number-theory-olympiad_Q146": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^632 ≡ 8^2 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 8^632 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q147": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-number-theory-olympiad_Q148": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-number-theory-olympiad_Q149": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.61 + 3 = 6.61.", "hi": "अधिकतम = 3.61 + 3 = 6.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.61।"]}}, "maths-number-theory-olympiad_Q150": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^728 ≡ 15^8 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 15^728 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-number-theory-olympiad_Q151": {"correctOption": 0, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q152": {"correctOption": 2, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-number-theory-olympiad_Q153": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.03 + 2 = 18.03.", "hi": "अधिकतम = 16.03 + 2 = 18.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.03।"]}}, "maths-number-theory-olympiad_Q154": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1398 ≡ 5^12 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 5^1398 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-number-theory-olympiad_Q155": {"correctOption": 0, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q156": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.1 + 5 = 24.1.", "hi": "अधिकतम = 19.1 + 5 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-number-theory-olympiad_Q157": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^73 ≡ 12^1 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^73 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-number-theory-olympiad_Q158": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-number-theory-olympiad_Q159": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-number-theory-olympiad_Q160": {"correctOption": 2, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-number-theory-olympiad_Q161": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.0 + 6 = 13.0.", "hi": "अधिकतम = 7.0 + 6 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-number-theory-olympiad_Q162": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^282 ≡ 8^2 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 8^282 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q163": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-number-theory-olympiad_Q164": {"correctOption": 3, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q165": {"correctOption": 3, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-number-theory-olympiad_Q166": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.38 + 5 = 26.38.", "hi": "अधिकतम = 21.38 + 5 = 26.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.38।"]}}, "maths-number-theory-olympiad_Q167": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^214 ≡ 15^16 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 15^214 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q168": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-number-theory-olympiad_Q169": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-number-theory-olympiad_Q170": {"correctOption": 3, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q171": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.03 + 3 = 21.03.", "hi": "अधिकतम = 18.03 + 3 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-number-theory-olympiad_Q172": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^727 ≡ 7^7 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 7^727 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q173": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-number-theory-olympiad_Q174": {"correctOption": 2, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q175": {"correctOption": 3, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-number-theory-olympiad_Q176": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.16 + 1 = 4.16.", "hi": "अधिकतम = 3.16 + 1 = 4.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.16।"]}}, "maths-number-theory-olympiad_Q177": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^257 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^257 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q178": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-number-theory-olympiad_Q179": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.49 + 1 = 17.49.", "hi": "अधिकतम = 16.49 + 1 = 17.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.49।"]}}, "maths-number-theory-olympiad_Q180": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^89 ≡ 10^9 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^89 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-number-theory-olympiad_Q181": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-number-theory-olympiad_Q182": {"correctOption": 3, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-number-theory-olympiad_Q183": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.81 + 6 = 21.81.", "hi": "अधिकतम = 15.81 + 6 = 21.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.81।"]}}, "maths-number-theory-olympiad_Q184": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^46 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^46 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q185": {"correctOption": 0, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-number-theory-olympiad_Q186": {"correctOption": 3, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q187": {"correctOption": 0, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-number-theory-olympiad_Q188": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.41 + 6 = 30.41.", "hi": "अधिकतम = 24.41 + 6 = 30.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.41।"]}}, "maths-number-theory-olympiad_Q189": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^797 ≡ 11^5 ≡ 7 (mod 13).", "hi": "फर्मा प्रमेय से 11^797 ≡ 7 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-number-theory-olympiad_Q190": {"correctOption": 1, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q191": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-number-theory-olympiad_Q192": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 1 = 8.62.", "hi": "अधिकतम = 7.62 + 1 = 8.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.62।"]}}, "maths-number-theory-olympiad_Q193": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^123 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^123 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q194": {"correctOption": 1, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q195": {"correctOption": 3, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-number-theory-olympiad_Q196": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.1 + 4 = 9.1.", "hi": "अधिकतम = 5.1 + 4 = 9.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.1।"]}}, "maths-number-theory-olympiad_Q197": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^1444 ≡ 9^4 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 9^1444 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q198": {"correctOption": 3, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-number-theory-olympiad_Q199": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.44 + 1 = 11.44.", "hi": "अधिकतम = 10.44 + 1 = 11.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.44।"]}}, "maths-number-theory-olympiad_Q200": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^327 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^327 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q201": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-number-theory-olympiad_Q202": {"correctOption": 2, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-number-theory-olympiad_Q203": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.46 + 3 = 20.46.", "hi": "अधिकतम = 17.46 + 3 = 20.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.46।"]}}, "maths-number-theory-olympiad_Q204": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^166 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^166 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q205": {"correctOption": 2, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q206": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.16 + 4 = 7.16.", "hi": "अधिकतम = 3.16 + 4 = 7.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.16।"]}}, "maths-number-theory-olympiad_Q207": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^73 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^73 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q208": {"correctOption": 2, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-number-theory-olympiad_Q209": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 23.77 + 6 = 29.77.", "hi": "अधिकतम = 23.77 + 6 = 29.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.77।"]}}, "maths-number-theory-olympiad_Q210": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^617 ≡ 5^7 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^617 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q211": {"correctOption": 3, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q212": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.87 + 5 = 19.87.", "hi": "अधिकतम = 14.87 + 5 = 19.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.87।"]}}, "maths-number-theory-olympiad_Q213": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^721 ≡ 7^1 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 7^721 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-number-theory-olympiad_Q214": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-number-theory-olympiad_Q215": {"correctOption": 3, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-number-theory-olympiad_Q216": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.0 + 1 = 21.0.", "hi": "अधिकतम = 20.0 + 1 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-number-theory-olympiad_Q217": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^208 ≡ 6^8 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 6^208 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q218": {"correctOption": 2, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q219": {"correctOption": 0, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-number-theory-olympiad_Q220": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.97 + 3 = 21.97.", "hi": "अधिकतम = 18.97 + 3 = 21.97।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.97."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.97।"]}}, "maths-number-theory-olympiad_Q221": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^196 ≡ 8^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 8^196 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q222": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-number-theory-olympiad_Q223": {"correctOption": 1, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-number-theory-olympiad_Q224": {"correctOption": 2, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-number-theory-olympiad_Q225": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.43 + 1 = 10.43.", "hi": "अधिकतम = 9.43 + 1 = 10.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.43।"]}}, "maths-number-theory-olympiad_Q226": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^640 ≡ 12^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^640 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q227": {"correctOption": 2, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q228": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.87 + 4 = 18.87.", "hi": "अधिकतम = 14.87 + 4 = 18.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.87।"]}}, "maths-number-theory-olympiad_Q229": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^115 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^115 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q230": {"correctOption": 3, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-number-theory-olympiad_Q231": {"correctOption": 1, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q232": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.09 + 5 = 22.09.", "hi": "अधिकतम = 17.09 + 5 = 22.09।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.09."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.09।"]}}, "maths-number-theory-olympiad_Q233": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^42 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^42 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q234": {"correctOption": 0, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-number-theory-olympiad_Q235": {"correctOption": 1, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-number-theory-olympiad_Q236": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.62 + 6 = 21.62.", "hi": "अधिकतम = 15.62 + 6 = 21.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.62।"]}}, "maths-number-theory-olympiad_Q237": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^99 ≡ 3^3 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 3^99 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q238": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.39 + 1 = 6.39.", "hi": "अधिकतम = 5.39 + 1 = 6.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.39।"]}}, "maths-number-theory-olympiad_Q239": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^438 ≡ 7^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 7^438 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q240": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-number-theory-olympiad_Q241": {"correctOption": 2, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q242": {"correctOption": 1, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-number-theory-olympiad_Q243": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.44 + 6 = 24.44.", "hi": "अधिकतम = 18.44 + 6 = 24.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.44।"]}}, "maths-number-theory-olympiad_Q244": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^267 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^267 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q245": {"correctOption": 3, "explanation": {"en": "C(11, 3) = 165.", "hi": "C(11, 3) = 165।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,3) = 165."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 165।"]}}, "maths-number-theory-olympiad_Q246": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 6 = 13.62.", "hi": "अधिकतम = 7.62 + 6 = 13.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.62।"]}}, "maths-number-theory-olympiad_Q247": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^327 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^327 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q248": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.14 + 6 = 20.14.", "hi": "अधिकतम = 14.14 + 6 = 20.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.14।"]}}, "maths-number-theory-olympiad_Q249": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^211 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^211 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q250": {"correctOption": 2, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q251": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.85 + 4 = 13.85.", "hi": "अधिकतम = 9.85 + 4 = 13.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.85।"]}}, "maths-number-theory-olympiad_Q252": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^370 ≡ 17^10 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 17^370 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-number-theory-olympiad_Q253": {"correctOption": 1, "explanation": {"en": "C(11, 5) = 462.", "hi": "C(11, 5) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,5) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-number-theory-olympiad_Q254": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.85 + 5 = 14.85.", "hi": "अधिकतम = 9.85 + 5 = 14.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.85।"]}}, "maths-number-theory-olympiad_Q255": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^258 ≡ 10^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 10^258 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q256": {"correctOption": 3, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-number-theory-olympiad_Q257": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.61 + 1 = 4.61.", "hi": "अधिकतम = 3.61 + 1 = 4.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.61।"]}}, "maths-number-theory-olympiad_Q258": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^964 ≡ 9^4 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^964 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-number-theory-olympiad_Q259": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-number-theory-olympiad_Q260": {"correctOption": 0, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-number-theory-olympiad_Q261": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 22.8 + 3 = 25.8.", "hi": "अधिकतम = 22.8 + 3 = 25.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.8।"]}}, "maths-number-theory-olympiad_Q262": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^473 ≡ 8^3 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 8^473 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q263": {"correctOption": 2, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q264": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.06 + 4 = 12.06.", "hi": "अधिकतम = 8.06 + 4 = 12.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.06।"]}}, "maths-number-theory-olympiad_Q265": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^409 ≡ 2^1 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 2^409 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q266": {"correctOption": 2, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q267": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.25 + 5 = 23.25.", "hi": "अधिकतम = 18.25 + 5 = 23.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.25।"]}}, "maths-number-theory-olympiad_Q268": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^655 ≡ 3^15 ≡ 6 (mod 17).", "hi": "फर्मा प्रमेय से 3^655 ≡ 6 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-number-theory-olympiad_Q269": {"correctOption": 2, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-number-theory-olympiad_Q270": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q271": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.61 + 1 = 4.61.", "hi": "अधिकतम = 3.61 + 1 = 4.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.61।"]}}, "maths-number-theory-olympiad_Q272": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^904 ≡ 14^4 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 14^904 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-number-theory-olympiad_Q273": {"correctOption": 1, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-number-theory-olympiad_Q274": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.54 + 3 = 11.54.", "hi": "अधिकतम = 8.54 + 3 = 11.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.54।"]}}, "maths-number-theory-olympiad_Q275": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^687 ≡ 16^3 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 16^687 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-number-theory-olympiad_Q276": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.0 + 3 = 8.0.", "hi": "अधिकतम = 5.0 + 3 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-number-theory-olympiad_Q277": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-number-theory-olympiad_Q278": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.38 + 2 = 20.38.", "hi": "अधिकतम = 18.38 + 2 = 20.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.38।"]}}, "maths-number-theory-olympiad_Q279": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^277 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^277 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-number-theory-olympiad_Q280": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.17 + 2 = 14.17.", "hi": "अधिकतम = 12.17 + 2 = 14.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.17।"]}}, "maths-number-theory-olympiad_Q281": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^904 ≡ 9^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 9^904 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-number-theory-olympiad_Q282": {"correctOption": 3, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-number-theory-olympiad_Q283": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.93 + 5 = 18.93.", "hi": "अधिकतम = 13.93 + 5 = 18.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.93।"]}}, "maths-number-theory-olympiad_Q284": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^237 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^237 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-number-theory-olympiad_Q285": {"correctOption": 0, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-number-theory-olympiad_Q286": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.07 + 2 = 9.07.", "hi": "अधिकतम = 7.07 + 2 = 9.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.07।"]}}, "maths-number-theory-olympiad_Q287": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^1114 ≡ 11^16 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 11^1114 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-number-theory-olympiad_Q288": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.05 + 3 = 14.05.", "hi": "अधिकतम = 11.05 + 3 = 14.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.05।"]}}, "maths-number-theory-olympiad_Q289": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^855 ≡ 10^3 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 10^855 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-number-theory-olympiad_Q290": {"correctOption": 3, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-number-theory-olympiad_Q291": {"correctOption": 3, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-number-theory-olympiad_Q292": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.47 + 4 = 8.47.", "hi": "अधिकतम = 4.47 + 4 = 8.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.47।"]}}, "maths-number-theory-olympiad_Q293": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^237 ≡ 6^3 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 6^237 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-number-theory-olympiad_Q294": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-number-theory-olympiad_Q295": {"correctOption": 3, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-number-theory-olympiad_Q296": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.0 + 2 = 22.0.", "hi": "अधिकतम = 20.0 + 2 = 22.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.0।"]}}, "maths-number-theory-olympiad_Q297": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^388 ≡ 11^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 11^388 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-number-theory-olympiad_Q298": {"correctOption": 1, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-number-theory-olympiad_Q299": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.0 + 2 = 15.0.", "hi": "अधिकतम = 13.0 + 2 = 15.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.0।"]}}, "maths-number-theory-olympiad_Q300": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^756 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^756 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-number-theory-olympiad"] = {
+  "questions": [
+    {
+      "id": "maths-number-theory-olympiad_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the total number of positive divisors of N = 60.",
+        "hi": "संख्या N = 60 के कुल धनात्मक भाजकों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the remainder when 2^{100} is divided by 7.",
+        "hi": "2^{100} को 7 से विभाजित करने पर शेषफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the total number of positive divisors of N = 360.",
+        "hi": "संख्या N = 360 के कुल धनात्मक भाजकों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the remainder when 2^{101} is divided by 7.",
+        "hi": "2^{101} को 7 से विभाजित करने पर शेषफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q005",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2461), if α and β are roots of x² − 16x + 4 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2461) में यदि α और β समीकरण x² − 16x + 4 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "248",
+          "hi": "248"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q006",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2462), compute the determinant det([[18, 6], [1, 6]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2462) के लिए सारणिक det([[18, 6], [1, 6]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q007",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2463), evaluate the definite integral ∫₀^7 (3x² + 32x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2463) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 32x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1111",
+          "hi": "1111"
+        },
+        {
+          "en": "371",
+          "hi": "371"
+        },
+        {
+          "en": "1127",
+          "hi": "1127"
+        },
+        {
+          "en": "1134",
+          "hi": "1134"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q008",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate LCM(a,b) (LCM) when GCD(a,b) is 2 and coprime product (a/g)(b/g) is 6:",
+        "hi": "जब म.स.प. GCD(a,b) 2 और सह-अभाज्य गुणनफल 6 हो, तो ल.स.प. LCM(a,b) (LCM) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q009",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2464), find the value of C(21, 2) + 4.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2464) में C(21, 2) + 4 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "424",
+          "hi": "424"
+        },
+        {
+          "en": "218",
+          "hi": "218"
+        },
+        {
+          "en": "211",
+          "hi": "211"
+        },
+        {
+          "en": "214",
+          "hi": "214"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q010",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate LCM(a,b) (LCM) when GCD(a,b) is 3 and coprime product (a/g)(b/g) is 10:",
+        "hi": "जब म.स.प. GCD(a,b) 3 और सह-अभाज्य गुणनफल 10 हो, तो ल.स.प. LCM(a,b) (LCM) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q011",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2465), if α and β are roots of x² − 20x + 4 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2465) में यदि α और β समीकरण x² − 20x + 4 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "392",
+          "hi": "392"
+        },
+        {
+          "en": "408",
+          "hi": "408"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "394",
+          "hi": "394"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q012",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What GCD(a,b) (g_cd) yields LCM(a,b) of 30 if coprime product (a/g)(b/g) is 6?",
+        "hi": "यदि सह-अभाज्य गुणनफल 6 हो, तो 30 ल.स.प. LCM(a,b) प्राप्त करने के लिए म.स.प. GCD(a,b) (g_cd) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q013",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What GCD(a,b) (g_cd) yields LCM(a,b) of 60 if coprime product (a/g)(b/g) is 10?",
+        "hi": "यदि सह-अभाज्य गुणनफल 10 हो, तो 60 ल.स.प. LCM(a,b) प्राप्त करने के लिए म.स.प. GCD(a,b) (g_cd) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q014",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2466), compute the determinant det([[5, 6], [1, 7]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2466) के लिए सारणिक det([[5, 6], [1, 7]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q015",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine coprime product (a/g)(b/g) (ab_g) needed for LCM(a,b) = 42 at GCD(a,b) = 3:",
+        "hi": "म.स.प. GCD(a,b) = 3 पर ल.स.प. LCM(a,b) = 42 के लिए आवश्यक सह-अभाज्य गुणनफल (ab_g) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q016",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine coprime product (a/g)(b/g) (ab_g) needed for LCM(a,b) = 84 at GCD(a,b) = 4:",
+        "hi": "म.स.प. GCD(a,b) = 4 पर ल.स.प. LCM(a,b) = 84 के लिए आवश्यक सह-अभाज्य गुणनफल (ab_g) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q017",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2467), evaluate the definite integral ∫₀^7 (3x² + 6x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2467) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 6x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "487",
+          "hi": "487"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "490",
+          "hi": "490"
+        },
+        {
+          "en": "497",
+          "hi": "497"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in LCM(a,b) when GCD(a,b) rises from 6 to 8 at coprime product (a/g)(b/g) = 15:",
+        "hi": "सह-अभाज्य गुणनफल = 15 पर म.स.प. GCD(a,b) के 6 से 8 तक बढ़ने पर ल.स.प. LCM(a,b) में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in LCM(a,b) when GCD(a,b) rises from 7 to 9 at coprime product (a/g)(b/g) = 6:",
+        "hi": "सह-अभाज्य गुणनफल = 6 पर म.स.प. GCD(a,b) के 7 से 9 तक बढ़ने पर ल.स.प. LCM(a,b) में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q020",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2468), find the value of C(8, 2) + 5.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2468) में C(8, 2) + 5 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have GCD(a,b) values 9 and 10 with common coprime product (a/g)(b/g) 10. Find total LCM(a,b):",
+        "hi": "दो व्यवस्थाओं में म.स.प. GCD(a,b) के मान 9 और 10 तथा उभयनिष्ठ सह-अभाज्य गुणनफल 10 है। कुल ल.स.प. LCM(a,b) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "190",
+          "hi": "190"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have GCD(a,b) values 2 and 3 with common coprime product (a/g)(b/g) 21. Find total LCM(a,b):",
+        "hi": "दो व्यवस्थाओं में म.स.प. GCD(a,b) के मान 2 और 3 तथा उभयनिष्ठ सह-अभाज्य गुणनफल 21 है। कुल ल.स.प. LCM(a,b) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q023",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2469), if α and β are roots of x² − 7x + 5 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2469) में यदि α और β समीकरण x² − 7x + 5 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q024",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If GCD(a,b) is scaled by 2 and coprime product (a/g)(b/g) by 3, by what factor does LCM(a,b) multiply?",
+        "hi": "यदि म.स.प. GCD(a,b) को 2 गुना और सह-अभाज्य गुणनफल को 3 गुना कर दिया जाए, तो ल.स.प. LCM(a,b) कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q025",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If GCD(a,b) is scaled by 3 and coprime product (a/g)(b/g) by 4, by what factor does LCM(a,b) multiply?",
+        "hi": "यदि म.स.प. GCD(a,b) को 3 गुना और सह-अभाज्य गुणनफल को 4 गुना कर दिया जाए, तो ल.स.प. LCM(a,b) कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q026",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2470), compute the determinant det([[9, 6], [1, 7]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2470) के लिए सारणिक det([[9, 6], [1, 7]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q027",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding coprime product (a/g)(b/g) constant, GCD(a,b) grows by 15%. What percentage rise occurs in LCM(a,b)?",
+        "hi": "सह-अभाज्य गुणनफल को नियत रखते हुए म.स.प. GCD(a,b) में 15% वृद्धि होने पर ल.स.प. LCM(a,b) में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q028",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding coprime product (a/g)(b/g) constant, GCD(a,b) grows by 25%. What percentage rise occurs in LCM(a,b)?",
+        "hi": "सह-अभाज्य गुणनफल को नियत रखते हुए म.स.प. GCD(a,b) में 25% वृद्धि होने पर ल.स.प. LCM(a,b) में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q029",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2471), evaluate the definite integral ∫₀^7 (3x² + 14x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2471) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 14x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "679",
+          "hi": "679"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "686",
+          "hi": "686"
+        },
+        {
+          "en": "693",
+          "hi": "693"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has GCD(a,b)=2, coprime product (a/g)(b/g)=6; State 2 has 4, 18. Find LCM(a,b) gain:",
+        "hi": "अवस्था 1 में म.स.प. GCD(a,b)=2, सह-अभाज्य गुणनफल=6 तथा अवस्था 2 में 4, 18 है। ल.स.प. LCM(a,b) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has GCD(a,b)=3, coprime product (a/g)(b/g)=10; State 2 has 6, 30. Find LCM(a,b) gain:",
+        "hi": "अवस्था 1 में म.स.प. GCD(a,b)=3, सह-अभाज्य गुणनफल=10 तथा अवस्था 2 में 6, 30 है। ल.स.प. LCM(a,b) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q032",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2472), find the value of C(12, 2) + 5.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2472) में C(12, 2) + 5 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q033",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate φ(p·q) for distinct primes (phi_n) when (p-1) factor is 2 and (q-1) factor is 4:",
+        "hi": "जब (p-1) गुणक 2 और (q-1) गुणक 4 हो, तो भिन्न अभाज्यों हेतु φ(p·q) (phi_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q034",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate φ(p·q) for distinct primes (phi_n) when (p-1) factor is 2 and (q-1) factor is 6:",
+        "hi": "जब (p-1) गुणक 2 और (q-1) गुणक 6 हो, तो भिन्न अभाज्यों हेतु φ(p·q) (phi_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q035",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2473), if α and β are roots of x² − 11x + 5 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2473) में यदि α और β समीकरण x² − 11x + 5 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "131",
+          "hi": "131"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q036",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What (p-1) factor (p1_m) yields φ(p·q) for distinct primes of 24 if (q-1) factor is 6?",
+        "hi": "यदि (q-1) गुणक 6 हो, तो 24 भिन्न अभाज्यों हेतु φ(p·q) प्राप्त करने के लिए (p-1) गुणक (p1_m) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q037",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What (p-1) factor (p1_m) yields φ(p·q) for distinct primes of 40 if (q-1) factor is 10?",
+        "hi": "यदि (q-1) गुणक 10 हो, तो 40 भिन्न अभाज्यों हेतु φ(p·q) प्राप्त करने के लिए (p-1) गुणक (p1_m) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q038",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2474), compute the determinant det([[13, 6], [1, 7]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2474) के लिए सारणिक det([[13, 6], [1, 7]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q039",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine (q-1) factor (p2_m) needed for φ(p·q) for distinct primes = 24 at (p-1) factor = 2:",
+        "hi": "(p-1) गुणक = 2 पर भिन्न अभाज्यों हेतु φ(p·q) = 24 के लिए आवश्यक (q-1) गुणक (p2_m) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q040",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine (q-1) factor (p2_m) needed for φ(p·q) for distinct primes = 48 at (p-1) factor = 4:",
+        "hi": "(p-1) गुणक = 4 पर भिन्न अभाज्यों हेतु φ(p·q) = 48 के लिए आवश्यक (q-1) गुणक (p2_m) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q041",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2475), evaluate the definite integral ∫₀^7 (3x² + 22x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2475) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 22x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "871",
+          "hi": "871"
+        },
+        {
+          "en": "301",
+          "hi": "301"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        },
+        {
+          "en": "889",
+          "hi": "889"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in φ(p·q) for distinct primes when (p-1) factor rises from 10 to 12 at (q-1) factor = 12:",
+        "hi": "(q-1) गुणक = 12 पर (p-1) गुणक के 10 से 12 तक बढ़ने पर भिन्न अभाज्यों हेतु φ(p·q) में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q043",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in φ(p·q) for distinct primes when (p-1) factor rises from 2 to 4 at (q-1) factor = 16:",
+        "hi": "(q-1) गुणक = 16 पर (p-1) गुणक के 2 से 4 तक बढ़ने पर भिन्न अभाज्यों हेतु φ(p·q) में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q044",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2476), find the value of C(16, 2) + 5.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2476) में C(16, 2) + 5 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "122",
+          "hi": "122"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have (p-1) factor values 6 and 7 with common (q-1) factor 16. Find total φ(p·q) for distinct primes:",
+        "hi": "दो व्यवस्थाओं में (p-1) गुणक के मान 6 और 7 तथा उभयनिष्ठ (q-1) गुणक 16 है। कुल भिन्न अभाज्यों हेतु φ(p·q) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "112",
+          "hi": "112"
+        },
+        {
+          "en": "224",
+          "hi": "224"
+        },
+        {
+          "en": "208",
+          "hi": "208"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have (p-1) factor values 10 and 11 with common (q-1) factor 16. Find total φ(p·q) for distinct primes:",
+        "hi": "दो व्यवस्थाओं में (p-1) गुणक के मान 10 और 11 तथा उभयनिष्ठ (q-1) गुणक 16 है। कुल भिन्न अभाज्यों हेतु φ(p·q) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "336",
+          "hi": "336"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "176",
+          "hi": "176"
+        },
+        {
+          "en": "352",
+          "hi": "352"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q047",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2477), if α and β are roots of x² − 15x + 5 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2477) में यदि α और β समीकरण x² − 15x + 5 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "215",
+          "hi": "215"
+        },
+        {
+          "en": "235",
+          "hi": "235"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "217",
+          "hi": "217"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q048",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If (p-1) factor is scaled by 2 and (q-1) factor by 3, by what factor does φ(p·q) for distinct primes multiply?",
+        "hi": "यदि (p-1) गुणक को 2 गुना और (q-1) गुणक को 3 गुना कर दिया जाए, तो भिन्न अभाज्यों हेतु φ(p·q) कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q049",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If (p-1) factor is scaled by 3 and (q-1) factor by 4, by what factor does φ(p·q) for distinct primes multiply?",
+        "hi": "यदि (p-1) गुणक को 3 गुना और (q-1) गुणक को 4 गुना कर दिया जाए, तो भिन्न अभाज्यों हेतु φ(p·q) कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q050",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2478), compute the determinant det([[17, 6], [1, 7]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2478) के लिए सारणिक det([[17, 6], [1, 7]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q051",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding (q-1) factor constant, (p-1) factor grows by 15%. What percentage rise occurs in φ(p·q) for distinct primes?",
+        "hi": "(q-1) गुणक को नियत रखते हुए (p-1) गुणक में 15% वृद्धि होने पर भिन्न अभाज्यों हेतु φ(p·q) में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q052",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding (q-1) factor constant, (p-1) factor grows by 25%. What percentage rise occurs in φ(p·q) for distinct primes?",
+        "hi": "(q-1) गुणक को नियत रखते हुए (p-1) गुणक में 25% वृद्धि होने पर भिन्न अभाज्यों हेतु φ(p·q) में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q053",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2479), evaluate the definite integral ∫₀^7 (3x² + 30x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2479) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 30x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1063",
+          "hi": "1063"
+        },
+        {
+          "en": "357",
+          "hi": "357"
+        },
+        {
+          "en": "1078",
+          "hi": "1078"
+        },
+        {
+          "en": "1085",
+          "hi": "1085"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has (p-1) factor=2, (q-1) factor=4; State 2 has 4, 12. Find φ(p·q) for distinct primes gain:",
+        "hi": "अवस्था 1 में (p-1) गुणक=2, (q-1) गुणक=4 तथा अवस्था 2 में 4, 12 है। भिन्न अभाज्यों हेतु φ(p·q) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has (p-1) factor=2, (q-1) factor=6; State 2 has 4, 18. Find φ(p·q) for distinct primes gain:",
+        "hi": "अवस्था 1 में (p-1) गुणक=2, (q-1) गुणक=6 तथा अवस्था 2 में 4, 18 है। भिन्न अभाज्यों हेतु φ(p·q) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q056",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2480), find the value of C(20, 2) + 5.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2480) में C(20, 2) + 5 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "199",
+          "hi": "199"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "195",
+          "hi": "195"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q057",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate number of positive divisors (tau_n) when (a+1) exponent factor is 2 and (b+1) exponent factor is 3:",
+        "hi": "जब (a+1) घातांक गुणक 2 और (b+1) घातांक गुणक 3 हो, तो धनात्मक भाजकों की संख्या (tau_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7 divisors",
+          "hi": "7 भाजक"
+        },
+        {
+          "en": "6 divisors",
+          "hi": "6 भाजक"
+        },
+        {
+          "en": "9 divisors",
+          "hi": "9 भाजक"
+        },
+        {
+          "en": "8 divisors",
+          "hi": "8 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q058",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate number of positive divisors (tau_n) when (a+1) exponent factor is 3 and (b+1) exponent factor is 4:",
+        "hi": "जब (a+1) घातांक गुणक 3 और (b+1) घातांक गुणक 4 हो, तो धनात्मक भाजकों की संख्या (tau_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 divisors",
+          "hi": "12 भाजक"
+        },
+        {
+          "en": "16 divisors",
+          "hi": "16 भाजक"
+        },
+        {
+          "en": "15 divisors",
+          "hi": "15 भाजक"
+        },
+        {
+          "en": "14 divisors",
+          "hi": "14 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q059",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2481), if α and β are roots of x² − 19x + 5 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2481) में यदि α और β समीकरण x² − 19x + 5 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "351",
+          "hi": "351"
+        },
+        {
+          "en": "371",
+          "hi": "371"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "353",
+          "hi": "353"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q060",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What (a+1) exponent factor (e1_p) yields number of positive divisors of 10 divisors if (b+1) exponent factor is 2?",
+        "hi": "यदि (b+1) घातांक गुणक 2 हो, तो 10 divisors धनात्मक भाजकों की संख्या प्राप्त करने के लिए (a+1) घातांक गुणक (e1_p) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q061",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What (a+1) exponent factor (e1_p) yields number of positive divisors of 18 divisors if (b+1) exponent factor is 3?",
+        "hi": "यदि (b+1) घातांक गुणक 3 हो, तो 18 divisors धनात्मक भाजकों की संख्या प्राप्त करने के लिए (a+1) घातांक गुणक (e1_p) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q062",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2482), compute the determinant det([[21, 6], [1, 7]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2482) के लिए सारणिक det([[21, 6], [1, 7]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "139",
+          "hi": "139"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "153",
+          "hi": "153"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q063",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine (b+1) exponent factor (e2_p) needed for number of positive divisors = 18 divisors at (a+1) exponent factor = 3:",
+        "hi": "(a+1) घातांक गुणक = 3 पर धनात्मक भाजकों की संख्या = 18 divisors के लिए आवश्यक (b+1) घातांक गुणक (e2_p) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q064",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine (b+1) exponent factor (e2_p) needed for number of positive divisors = 12 divisors at (a+1) exponent factor = 4:",
+        "hi": "(a+1) घातांक गुणक = 4 पर धनात्मक भाजकों की संख्या = 12 divisors के लिए आवश्यक (b+1) घातांक गुणक (e2_p) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q065",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2483), evaluate the definite integral ∫₀^7 (3x² + 4x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2483) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 4x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "439",
+          "hi": "439"
+        },
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "448",
+          "hi": "448"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in number of positive divisors when (a+1) exponent factor rises from 6 to 8 at (b+1) exponent factor = 2:",
+        "hi": "(b+1) घातांक गुणक = 2 पर (a+1) घातांक गुणक के 6 से 8 तक बढ़ने पर धनात्मक भाजकों की संख्या में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 divisors",
+          "hi": "2 भाजक"
+        },
+        {
+          "en": "6 divisors",
+          "hi": "6 भाजक"
+        },
+        {
+          "en": "8 divisors",
+          "hi": "8 भाजक"
+        },
+        {
+          "en": "4 divisors",
+          "hi": "4 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in number of positive divisors when (a+1) exponent factor rises from 7 to 9 at (b+1) exponent factor = 3:",
+        "hi": "(b+1) घातांक गुणक = 3 पर (a+1) घातांक गुणक के 7 से 9 तक बढ़ने पर धनात्मक भाजकों की संख्या में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9 divisors",
+          "hi": "9 भाजक"
+        },
+        {
+          "en": "12 divisors",
+          "hi": "12 भाजक"
+        },
+        {
+          "en": "6 divisors",
+          "hi": "6 भाजक"
+        },
+        {
+          "en": "3 divisors",
+          "hi": "3 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q068",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2484), find the value of C(7, 2) + 6.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2484) में C(7, 2) + 6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have (a+1) exponent factor values 9 and 10 with common (b+1) exponent factor 2. Find total number of positive divisors:",
+        "hi": "दो व्यवस्थाओं में (a+1) घातांक गुणक के मान 9 और 10 तथा उभयनिष्ठ (b+1) घातांक गुणक 2 है। कुल धनात्मक भाजकों की संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 divisors",
+          "hi": "20 भाजक"
+        },
+        {
+          "en": "40 divisors",
+          "hi": "40 भाजक"
+        },
+        {
+          "en": "38 divisors",
+          "hi": "38 भाजक"
+        },
+        {
+          "en": "18 divisors",
+          "hi": "18 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have (a+1) exponent factor values 2 and 3 with common (b+1) exponent factor 9. Find total number of positive divisors:",
+        "hi": "दो व्यवस्थाओं में (a+1) घातांक गुणक के मान 2 और 3 तथा उभयनिष्ठ (b+1) घातांक गुणक 9 है। कुल धनात्मक भाजकों की संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "27 divisors",
+          "hi": "27 भाजक"
+        },
+        {
+          "en": "54 divisors",
+          "hi": "54 भाजक"
+        },
+        {
+          "en": "45 divisors",
+          "hi": "45 भाजक"
+        },
+        {
+          "en": "18 divisors",
+          "hi": "18 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q071",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2485), if α and β are roots of x² − 6x + 6 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2485) में यदि α और β समीकरण x² − 6x + 6 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q072",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If (a+1) exponent factor is scaled by 2 and (b+1) exponent factor by 3, by what factor does number of positive divisors multiply?",
+        "hi": "यदि (a+1) घातांक गुणक को 2 गुना और (b+1) घातांक गुणक को 3 गुना कर दिया जाए, तो धनात्मक भाजकों की संख्या कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q073",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If (a+1) exponent factor is scaled by 3 and (b+1) exponent factor by 4, by what factor does number of positive divisors multiply?",
+        "hi": "यदि (a+1) घातांक गुणक को 3 गुना और (b+1) घातांक गुणक को 4 गुना कर दिया जाए, तो धनात्मक भाजकों की संख्या कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q074",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2486), compute the determinant det([[8, 6], [1, 8]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2486) के लिए सारणिक det([[8, 6], [1, 8]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q075",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding (b+1) exponent factor constant, (a+1) exponent factor grows by 15%. What percentage rise occurs in number of positive divisors?",
+        "hi": "(b+1) घातांक गुणक को नियत रखते हुए (a+1) घातांक गुणक में 15% वृद्धि होने पर धनात्मक भाजकों की संख्या में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q076",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding (b+1) exponent factor constant, (a+1) exponent factor grows by 25%. What percentage rise occurs in number of positive divisors?",
+        "hi": "(b+1) घातांक गुणक को नियत रखते हुए (a+1) घातांक गुणक में 25% वृद्धि होने पर धनात्मक भाजकों की संख्या में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q077",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2487), evaluate the definite integral ∫₀^7 (3x² + 12x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2487) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 12x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "631",
+          "hi": "631"
+        },
+        {
+          "en": "231",
+          "hi": "231"
+        },
+        {
+          "en": "637",
+          "hi": "637"
+        },
+        {
+          "en": "644",
+          "hi": "644"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has (a+1) exponent factor=2, (b+1) exponent factor=3; State 2 has 4, 9. Find number of positive divisors gain:",
+        "hi": "अवस्था 1 में (a+1) घातांक गुणक=2, (b+1) घातांक गुणक=3 तथा अवस्था 2 में 4, 9 है। धनात्मक भाजकों की संख्या में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 divisors",
+          "hi": "6 भाजक"
+        },
+        {
+          "en": "12 divisors",
+          "hi": "12 भाजक"
+        },
+        {
+          "en": "36 divisors",
+          "hi": "36 भाजक"
+        },
+        {
+          "en": "30 divisors",
+          "hi": "30 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has (a+1) exponent factor=3, (b+1) exponent factor=4; State 2 has 6, 12. Find number of positive divisors gain:",
+        "hi": "अवस्था 1 में (a+1) घातांक गुणक=3, (b+1) घातांक गुणक=4 तथा अवस्था 2 में 6, 12 है। धनात्मक भाजकों की संख्या में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 divisors",
+          "hi": "12 भाजक"
+        },
+        {
+          "en": "24 divisors",
+          "hi": "24 भाजक"
+        },
+        {
+          "en": "72 divisors",
+          "hi": "72 भाजक"
+        },
+        {
+          "en": "60 divisors",
+          "hi": "60 भाजक"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q080",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2488), find the value of C(11, 2) + 6.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2488) में C(11, 2) + 6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116",
+          "hi": "116"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q081",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product residue (small) (rem_p) when first residue is 2 and second residue is 3:",
+        "hi": "जब प्रथम अवशेष 2 और द्वितीय अवशेष 3 हो, तो गुणनफल अवशेष (rem_p) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q082",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product residue (small) (rem_p) when first residue is 3 and second residue is 4:",
+        "hi": "जब प्रथम अवशेष 3 और द्वितीय अवशेष 4 हो, तो गुणनफल अवशेष (rem_p) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q083",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2489), if α and β are roots of x² − 10x + 6 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2489) में यदि α और β समीकरण x² − 10x + 6 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What first residue (r1) yields product residue (small) of 15 if second residue is 3?",
+        "hi": "यदि द्वितीय अवशेष 3 हो, तो 15 गुणनफल अवशेष प्राप्त करने के लिए प्रथम अवशेष (r1) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q085",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What first residue (r1) yields product residue (small) of 10 if second residue is 5?",
+        "hi": "यदि द्वितीय अवशेष 5 हो, तो 10 गुणनफल अवशेष प्राप्त करने के लिए प्रथम अवशेष (r1) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q086",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2490), compute the determinant det([[12, 6], [1, 8]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2490) के लिए सारणिक det([[12, 6], [1, 8]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q087",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine second residue (r2) needed for product residue (small) = 12 at first residue = 4:",
+        "hi": "प्रथम अवशेष = 4 पर गुणनफल अवशेष = 12 के लिए आवश्यक द्वितीय अवशेष (r2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q088",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine second residue (r2) needed for product residue (small) = 10 at first residue = 5:",
+        "hi": "प्रथम अवशेष = 5 पर गुणनफल अवशेष = 10 के लिए आवश्यक द्वितीय अवशेष (r2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q089",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2491), evaluate the definite integral ∫₀^7 (3x² + 20x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2491) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 20x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "823",
+          "hi": "823"
+        },
+        {
+          "en": "287",
+          "hi": "287"
+        },
+        {
+          "en": "833",
+          "hi": "833"
+        },
+        {
+          "en": "840",
+          "hi": "840"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q090",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in product residue (small) when first residue rises from 7 to 9 at second residue = 2:",
+        "hi": "द्वितीय अवशेष = 2 पर प्रथम अवशेष के 7 से 9 तक बढ़ने पर गुणनफल अवशेष में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q091",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in product residue (small) when first residue rises from 2 to 4 at second residue = 7:",
+        "hi": "द्वितीय अवशेष = 7 पर प्रथम अवशेष के 2 से 4 तक बढ़ने पर गुणनफल अवशेष में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q092",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2492), find the value of C(15, 2) + 6.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2492) में C(15, 2) + 6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "111",
+          "hi": "111"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have first residue values 4 and 5 with common second residue 4. Find total product residue (small):",
+        "hi": "दो व्यवस्थाओं में प्रथम अवशेष के मान 4 और 5 तथा उभयनिष्ठ द्वितीय अवशेष 4 है। कुल गुणनफल अवशेष ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have first residue values 5 and 6 with common second residue 4. Find total product residue (small):",
+        "hi": "दो व्यवस्थाओं में प्रथम अवशेष के मान 5 और 6 तथा उभयनिष्ठ द्वितीय अवशेष 4 है। कुल गुणनफल अवशेष ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q095",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2493), if α and β are roots of x² − 14x + 6 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2493) में यदि α और β समीकरण x² − 14x + 6 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "184",
+          "hi": "184"
+        },
+        {
+          "en": "208",
+          "hi": "208"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q096",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If first residue is scaled by 2 and second residue by 3, by what factor does product residue (small) multiply?",
+        "hi": "यदि प्रथम अवशेष को 2 गुना और द्वितीय अवशेष को 3 गुना कर दिया जाए, तो गुणनफल अवशेष कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q097",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If first residue is scaled by 3 and second residue by 4, by what factor does product residue (small) multiply?",
+        "hi": "यदि प्रथम अवशेष को 3 गुना और द्वितीय अवशेष को 4 गुना कर दिया जाए, तो गुणनफल अवशेष कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q098",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2494), compute the determinant det([[16, 6], [1, 8]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2494) के लिए सारणिक det([[16, 6], [1, 8]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "122",
+          "hi": "122"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q099",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding second residue constant, first residue grows by 15%. What percentage rise occurs in product residue (small)?",
+        "hi": "द्वितीय अवशेष को नियत रखते हुए प्रथम अवशेष में 15% वृद्धि होने पर गुणनफल अवशेष में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q100",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding second residue constant, first residue grows by 25%. What percentage rise occurs in product residue (small)?",
+        "hi": "द्वितीय अवशेष को नियत रखते हुए प्रथम अवशेष में 25% वृद्धि होने पर गुणनफल अवशेष में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q101",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2495), evaluate the definite integral ∫₀^7 (3x² + 28x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2495) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 28x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1015",
+          "hi": "1015"
+        },
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "1029",
+          "hi": "1029"
+        },
+        {
+          "en": "1036",
+          "hi": "1036"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q102",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has first residue=2, second residue=3; State 2 has 4, 9. Find product residue (small) gain:",
+        "hi": "अवस्था 1 में प्रथम अवशेष=2, द्वितीय अवशेष=3 तथा अवस्था 2 में 4, 9 है। गुणनफल अवशेष में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has first residue=3, second residue=4; State 2 has 6, 12. Find product residue (small) gain:",
+        "hi": "अवस्था 1 में प्रथम अवशेष=3, द्वितीय अवशेष=4 तथा अवस्था 2 में 6, 12 है। गुणनफल अवशेष में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q104",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2496), find the value of C(19, 2) + 6.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2496) में C(19, 2) + 6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "348",
+          "hi": "348"
+        },
+        {
+          "en": "181",
+          "hi": "181"
+        },
+        {
+          "en": "174",
+          "hi": "174"
+        },
+        {
+          "en": "177",
+          "hi": "177"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q105",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate sum of k consecutive integers (S_con) when odd count k is 3 and middle integer m is 5:",
+        "hi": "जब विषम संख्या k 3 और मध्य पूर्णांक m 5 हो, तो k क्रमागत पूर्णांकों का योग (S_con) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q106",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate sum of k consecutive integers (S_con) when odd count k is 3 and middle integer m is 7:",
+        "hi": "जब विषम संख्या k 3 और मध्य पूर्णांक m 7 हो, तो k क्रमागत पूर्णांकों का योग (S_con) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q107",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2497), if α and β are roots of x² − 18x + 6 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2497) में यदि α और β समीकरण x² − 18x + 6 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "312",
+          "hi": "312"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "314",
+          "hi": "314"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q108",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What odd count k (k_n) yields sum of k consecutive integers of 20 if middle integer m is 4?",
+        "hi": "यदि मध्य पूर्णांक m 4 हो, तो 20 k क्रमागत पूर्णांकों का योग प्राप्त करने के लिए विषम संख्या k (k_n) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q109",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What odd count k (k_n) yields sum of k consecutive integers of 30 if middle integer m is 6?",
+        "hi": "यदि मध्य पूर्णांक m 6 हो, तो 30 k क्रमागत पूर्णांकों का योग प्राप्त करने के लिए विषम संख्या k (k_n) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q110",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2498), compute the determinant det([[20, 6], [1, 8]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2498) के लिए सारणिक det([[20, 6], [1, 8]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "152",
+          "hi": "152"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        },
+        {
+          "en": "166",
+          "hi": "166"
+        },
+        {
+          "en": "157",
+          "hi": "157"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q111",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine middle integer m (m_mid) needed for sum of k consecutive integers = 35 at odd count k = 7:",
+        "hi": "विषम संख्या k = 7 पर k क्रमागत पूर्णांकों का योग = 35 के लिए आवश्यक मध्य पूर्णांक m (m_mid) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q112",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine middle integer m (m_mid) needed for sum of k consecutive integers = 49 at odd count k = 7:",
+        "hi": "विषम संख्या k = 7 पर k क्रमागत पूर्णांकों का योग = 49 के लिए आवश्यक मध्य पूर्णांक m (m_mid) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q113",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2499), evaluate the definite integral ∫₀^7 (3x² + 36x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2499) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 36x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1207",
+          "hi": "1207"
+        },
+        {
+          "en": "399",
+          "hi": "399"
+        },
+        {
+          "en": "1225",
+          "hi": "1225"
+        },
+        {
+          "en": "1232",
+          "hi": "1232"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q114",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in sum of k consecutive integers when odd count k rises from 9 to 11 at middle integer m = 4:",
+        "hi": "मध्य पूर्णांक m = 4 पर विषम संख्या k के 9 से 11 तक बढ़ने पर k क्रमागत पूर्णांकों का योग में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q115",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in sum of k consecutive integers when odd count k rises from 9 to 11 at middle integer m = 6:",
+        "hi": "मध्य पूर्णांक m = 6 पर विषम संख्या k के 9 से 11 तक बढ़ने पर k क्रमागत पूर्णांकों का योग में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q116",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2500), find the value of C(6, 2) + 7.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2500) में C(6, 2) + 7 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have odd count k values 11 and 12 with common middle integer m 3. Find total sum of k consecutive integers:",
+        "hi": "दो व्यवस्थाओं में विषम संख्या k के मान 11 और 12 तथा उभयनिष्ठ मध्य पूर्णांक m 3 है। कुल k क्रमागत पूर्णांकों का योग ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have odd count k values 11 and 12 with common middle integer m 5. Find total sum of k consecutive integers:",
+        "hi": "दो व्यवस्थाओं में विषम संख्या k के मान 11 और 12 तथा उभयनिष्ठ मध्य पूर्णांक m 5 है। कुल k क्रमागत पूर्णांकों का योग ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q119",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2501), if α and β are roots of x² − 5x + 7 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2501) में यदि α और β समीकरण x² − 5x + 7 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q120",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If odd count k is scaled by 2 and middle integer m by 3, by what factor does sum of k consecutive integers multiply?",
+        "hi": "यदि विषम संख्या k को 2 गुना और मध्य पूर्णांक m को 3 गुना कर दिया जाए, तो k क्रमागत पूर्णांकों का योग कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q121",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If odd count k is scaled by 3 and middle integer m by 4, by what factor does sum of k consecutive integers multiply?",
+        "hi": "यदि विषम संख्या k को 3 गुना और मध्य पूर्णांक m को 4 गुना कर दिया जाए, तो k क्रमागत पूर्णांकों का योग कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q122",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2502), compute the determinant det([[7, 6], [1, 9]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2502) के लिए सारणिक det([[7, 6], [1, 9]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q123",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding middle integer m constant, odd count k grows by 15%. What percentage rise occurs in sum of k consecutive integers?",
+        "hi": "मध्य पूर्णांक m को नियत रखते हुए विषम संख्या k में 15% वृद्धि होने पर k क्रमागत पूर्णांकों का योग में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q124",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding middle integer m constant, odd count k grows by 25%. What percentage rise occurs in sum of k consecutive integers?",
+        "hi": "मध्य पूर्णांक m को नियत रखते हुए विषम संख्या k में 25% वृद्धि होने पर k क्रमागत पूर्णांकों का योग में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q125",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2503), evaluate the definite integral ∫₀^7 (3x² + 10x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2503) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 10x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "583",
+          "hi": "583"
+        },
+        {
+          "en": "217",
+          "hi": "217"
+        },
+        {
+          "en": "588",
+          "hi": "588"
+        },
+        {
+          "en": "595",
+          "hi": "595"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has odd count k=3, middle integer m=5; State 2 has 6, 15. Find sum of k consecutive integers gain:",
+        "hi": "अवस्था 1 में विषम संख्या k=3, मध्य पूर्णांक m=5 तथा अवस्था 2 में 6, 15 है। k क्रमागत पूर्णांकों का योग में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has odd count k=3, middle integer m=7; State 2 has 6, 21. Find sum of k consecutive integers gain:",
+        "hi": "अवस्था 1 में विषम संख्या k=3, मध्य पूर्णांक m=7 तथा अवस्था 2 में 6, 21 है। k क्रमागत पूर्णांकों का योग में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q128",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2504), find the value of C(10, 2) + 7.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2504) में C(10, 2) + 7 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute sum of first n odd integers (sum_odd) for count n = 3  and unit factor = 1 :",
+        "hi": "संख्या n = 3  और इकाई गुणक = 1  के लिए प्रथम n विषम पूर्णांकों का योग (sum_odd) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute sum of first n odd integers (sum_odd) for count n = 4  and unit factor = 1 :",
+        "hi": "संख्या n = 4  और इकाई गुणक = 1  के लिए प्रथम n विषम पूर्णांकों का योग (sum_odd) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q131",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2505), if α and β are roots of x² − 9x + 7 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2505) में यदि α और β समीकरण x² − 9x + 7 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find count n (n_odd) if sum of first n odd integers = 36  and unit factor = 1 :",
+        "hi": "यदि प्रथम n विषम पूर्णांकों का योग = 36  और इकाई गुणक = 1  हो, तो संख्या n (n_odd) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find count n (n_odd) if sum of first n odd integers = 49  and unit factor = 1 :",
+        "hi": "यदि प्रथम n विषम पूर्णांकों का योग = 49  और इकाई गुणक = 1  हो, तो संख्या n (n_odd) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q134",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2506), compute the determinant det([[11, 6], [1, 9]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2506) के लिए सारणिक det([[11, 6], [1, 9]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91",
+          "hi": "91"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What unit factor (k_1) corresponds to sum of first n odd integers = 81  when count n is 9 ?",
+        "hi": "जब संख्या n 9  हो, तो प्रथम n विषम पूर्णांकों का योग = 81  के संगत इकाई गुणक (k_1) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q136",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What unit factor (k_1) corresponds to sum of first n odd integers = 100  when count n is 10 ?",
+        "hi": "जब संख्या n 10  हो, तो प्रथम n विषम पूर्णांकों का योग = 100  के संगत इकाई गुणक (k_1) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q137",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2507), evaluate the definite integral ∫₀^7 (3x² + 18x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2507) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 18x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "775",
+          "hi": "775"
+        },
+        {
+          "en": "273",
+          "hi": "273"
+        },
+        {
+          "en": "784",
+          "hi": "784"
+        },
+        {
+          "en": "791",
+          "hi": "791"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q138",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When count n becomes 2 times its initial value at fixed unit factor, by what factor does sum of first n odd integers grow?",
+        "hi": "नियत इकाई गुणक पर संख्या n को प्रारंभिक मान का 2 गुना करने पर प्रथम n विषम पूर्णांकों का योग कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q139",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When count n becomes 3 times its initial value at fixed unit factor, by what factor does sum of first n odd integers grow?",
+        "hi": "नियत इकाई गुणक पर संख्या n को प्रारंभिक मान का 3 गुना करने पर प्रथम n विषम पूर्णांकों का योग कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q140",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2508), find the value of C(14, 2) + 7.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2508) में C(14, 2) + 7 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If count n increases by 10% while unit factor remains unchanged, find the percentage increase in sum of first n odd integers:",
+        "hi": "यदि इकाई गुणक अपरिवर्तित रहे और संख्या n में 10% की वृद्धि हो, तो प्रथम n विषम पूर्णांकों का योग में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        },
+        {
+          "en": "100 %",
+          "hi": "100 %"
+        },
+        {
+          "en": "21 %",
+          "hi": "21 %"
+        },
+        {
+          "en": "10 %",
+          "hi": "10 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If count n increases by 20% while unit factor remains unchanged, find the percentage increase in sum of first n odd integers:",
+        "hi": "यदि इकाई गुणक अपरिवर्तित रहे और संख्या n में 20% की वृद्धि हो, तो प्रथम n विषम पूर्णांकों का योग में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 %",
+          "hi": "40 %"
+        },
+        {
+          "en": "400 %",
+          "hi": "400 %"
+        },
+        {
+          "en": "44 %",
+          "hi": "44 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q143",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2509), if α and β are roots of x² − 13x + 7 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2509) में यदि α और β समीकरण x² − 13x + 7 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "155",
+          "hi": "155"
+        },
+        {
+          "en": "183",
+          "hi": "183"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "157",
+          "hi": "157"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q144",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product p·k² (N_sq) when odd-power prime is 2 and square factor is 4:",
+        "hi": "जब विषम-घात अभाज्य 2 और वर्ग गुणक 4 हो, तो गुणनफल p·k² (N_sq) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q145",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product p·k² (N_sq) when odd-power prime is 3 and square factor is 4:",
+        "hi": "जब विषम-घात अभाज्य 3 और वर्ग गुणक 4 हो, तो गुणनफल p·k² (N_sq) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q146",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2510), compute the determinant det([[15, 6], [1, 9]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2510) के लिए सारणिक det([[15, 6], [1, 9]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "127",
+          "hi": "127"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q147",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What odd-power prime (p_f) yields product p·k² of 28 if square factor is 4?",
+        "hi": "यदि वर्ग गुणक 4 हो, तो 28 गुणनफल p·k² प्राप्त करने के लिए विषम-घात अभाज्य (p_f) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q148",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What odd-power prime (p_f) yields product p·k² of 18 if square factor is 9?",
+        "hi": "यदि वर्ग गुणक 9 हो, तो 18 गुणनफल p·k² प्राप्त करने के लिए विषम-घात अभाज्य (p_f) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q149",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2511), evaluate the definite integral ∫₀^7 (3x² + 26x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2511) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 26x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "967",
+          "hi": "967"
+        },
+        {
+          "en": "329",
+          "hi": "329"
+        },
+        {
+          "en": "980",
+          "hi": "980"
+        },
+        {
+          "en": "987",
+          "hi": "987"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q150",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine square factor (sq_f) needed for product p·k² = 45 at odd-power prime = 5:",
+        "hi": "विषम-घात अभाज्य = 5 पर गुणनफल p·k² = 45 के लिए आवश्यक वर्ग गुणक (sq_f) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q151",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine square factor (sq_f) needed for product p·k² = 63 at odd-power prime = 7:",
+        "hi": "विषम-घात अभाज्य = 7 पर गुणनफल p·k² = 63 के लिए आवश्यक वर्ग गुणक (sq_f) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q152",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2512), find the value of C(18, 2) + 7.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2512) में C(18, 2) + 7 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "313",
+          "hi": "313"
+        },
+        {
+          "en": "164",
+          "hi": "164"
+        },
+        {
+          "en": "157",
+          "hi": "157"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q153",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in product p·k² when odd-power prime rises from 3 to 5 at square factor = 16:",
+        "hi": "वर्ग गुणक = 16 पर विषम-घात अभाज्य के 3 से 5 तक बढ़ने पर गुणनफल p·k² में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in product p·k² when odd-power prime rises from 5 to 7 at square factor = 16:",
+        "hi": "वर्ग गुणक = 16 पर विषम-घात अभाज्य के 5 से 7 तक बढ़ने पर गुणनफल p·k² में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q155",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2513), if α and β are roots of x² − 17x + 7 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2513) में यदि α और β समीकरण x² − 17x + 7 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "275",
+          "hi": "275"
+        },
+        {
+          "en": "303",
+          "hi": "303"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "277",
+          "hi": "277"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have odd-power prime values 2 and 3 with common square factor 25. Find total product p·k²:",
+        "hi": "दो व्यवस्थाओं में विषम-घात अभाज्य के मान 2 और 3 तथा उभयनिष्ठ वर्ग गुणक 25 है। कुल गुणनफल p·k² ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have odd-power prime values 3 and 4 with common square factor 25. Find total product p·k²:",
+        "hi": "दो व्यवस्थाओं में विषम-घात अभाज्य के मान 3 और 4 तथा उभयनिष्ठ वर्ग गुणक 25 है। कुल गुणनफल p·k² ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q158",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2514), compute the determinant det([[19, 6], [1, 9]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2514) के लिए सारणिक det([[19, 6], [1, 9]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "163",
+          "hi": "163"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "177",
+          "hi": "177"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q159",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If odd-power prime is scaled by 2 and square factor by 3, by what factor does product p·k² multiply?",
+        "hi": "यदि विषम-घात अभाज्य को 2 गुना और वर्ग गुणक को 3 गुना कर दिया जाए, तो गुणनफल p·k² कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q160",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If odd-power prime is scaled by 3 and square factor by 4, by what factor does product p·k² multiply?",
+        "hi": "यदि विषम-घात अभाज्य को 3 गुना और वर्ग गुणक को 4 गुना कर दिया जाए, तो गुणनफल p·k² कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q161",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2515), evaluate the definite integral ∫₀^7 (3x² + 34x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2515) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 34x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1159",
+          "hi": "1159"
+        },
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "1176",
+          "hi": "1176"
+        },
+        {
+          "en": "1183",
+          "hi": "1183"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q162",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding square factor constant, odd-power prime grows by 15%. What percentage rise occurs in product p·k²?",
+        "hi": "वर्ग गुणक को नियत रखते हुए विषम-घात अभाज्य में 15% वृद्धि होने पर गुणनफल p·k² में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q163",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding square factor constant, odd-power prime grows by 25%. What percentage rise occurs in product p·k²?",
+        "hi": "वर्ग गुणक को नियत रखते हुए विषम-घात अभाज्य में 25% वृद्धि होने पर गुणनफल p·k² में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q164",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2516), find the value of C(22, 2) + 7.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2516) में C(22, 2) + 7 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "469",
+          "hi": "469"
+        },
+        {
+          "en": "242",
+          "hi": "242"
+        },
+        {
+          "en": "235",
+          "hi": "235"
+        },
+        {
+          "en": "238",
+          "hi": "238"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has odd-power prime=2, square factor=4; State 2 has 4, 12. Find product p·k² gain:",
+        "hi": "अवस्था 1 में विषम-घात अभाज्य=2, वर्ग गुणक=4 तथा अवस्था 2 में 4, 12 है। गुणनफल p·k² में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has odd-power prime=3, square factor=4; State 2 has 6, 12. Find product p·k² gain:",
+        "hi": "अवस्था 1 में विषम-घात अभाज्य=3, वर्ग गुणक=4 तथा अवस्था 2 में 6, 12 है। गुणनफल p·k² में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q167",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2517), if α and β are roots of x² − 4x + 8 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2517) में यदि α और β समीकरण x² − 4x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q168",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find multiples up to N (k_mult) when upper limit N is 20 and divisor d is 2:",
+        "hi": "जब उच्च सीमा N 20 और भाजक d 2 हो, तो N तक गुणज संख्या (k_mult) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q169",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find multiples up to N (k_mult) when upper limit N is 30 and divisor d is 3:",
+        "hi": "जब उच्च सीमा N 30 और भाजक d 3 हो, तो N तक गुणज संख्या (k_mult) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q170",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2518), compute the determinant det([[6, 6], [1, 10]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2518) के लिए सारणिक det([[6, 6], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q171",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate upper limit N (N_lim) required to produce multiples up to N = 12 with divisor d = 2:",
+        "hi": "भाजक d = 2 के साथ N तक गुणज संख्या = 12 प्राप्त करने के लिए आवश्यक उच्च सीमा N (N_lim) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q172",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate upper limit N (N_lim) required to produce multiples up to N = 12 with divisor d = 3:",
+        "hi": "भाजक d = 3 के साथ N तक गुणज संख्या = 12 प्राप्त करने के लिए आवश्यक उच्च सीमा N (N_lim) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q173",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2519), evaluate the definite integral ∫₀^7 (3x² + 8x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2519) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 8x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "535",
+          "hi": "535"
+        },
+        {
+          "en": "203",
+          "hi": "203"
+        },
+        {
+          "en": "539",
+          "hi": "539"
+        },
+        {
+          "en": "546",
+          "hi": "546"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q174",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For upper limit N = 30 and multiples up to N = 15, determine divisor d (d_div):",
+        "hi": "उच्च सीमा N = 30 और N तक गुणज संख्या = 15 के लिए भाजक d (d_div) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q175",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For upper limit N = 45 and multiples up to N = 15, determine divisor d (d_div):",
+        "hi": "उच्च सीमा N = 45 और N तक गुणज संख्या = 15 के लिए भाजक d (d_div) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q176",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2520), find the value of C(9, 2) + 8.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2520) में C(9, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial multiples up to N is 40. If divisor d increases 2-fold at constant upper limit N, find new multiples up to N:",
+        "hi": "प्रारंभिक N तक गुणज संख्या 40 है। यदि नियत उच्च सीमा N पर भाजक d 2 गुना हो जाए, तो नया N तक गुणज संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial multiples up to N is 60. If divisor d increases 3-fold at constant upper limit N, find new multiples up to N:",
+        "hi": "प्रारंभिक N तक गुणज संख्या 60 है। यदि नियत उच्च सीमा N पर भाजक d 3 गुना हो जाए, तो नया N तक गुणज संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q179",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2521), if α and β are roots of x² − 8x + 8 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2521) में यदि α और β समीकरण x² − 8x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q180",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given multiples up to N = 10, what happens to multiples up to N if upper limit N becomes 2 times larger at fixed divisor d?",
+        "hi": "दिया गया N तक गुणज संख्या = 10 है। नियत भाजक d पर उच्च सीमा N 2 गुना होने पर नया N तक गुणज संख्या क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q181",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given multiples up to N = 15, what happens to multiples up to N if upper limit N becomes 3 times larger at fixed divisor d?",
+        "hi": "दिया गया N तक गुणज संख्या = 15 है। नियत भाजक d पर उच्च सीमा N 3 गुना होने पर नया N तक गुणज संख्या क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q182",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2522), compute the determinant det([[10, 6], [1, 10]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2522) के लिए सारणिक det([[10, 6], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92",
+          "hi": "92"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When upper limit N doubles from 20 to 40 at divisor d=2, find the rise in multiples up to N:",
+        "hi": "भाजक d=2 पर उच्च सीमा N के 20 से 40 तक दोगुना होने पर N तक गुणज संख्या में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When upper limit N doubles from 30 to 60 at divisor d=3, find the rise in multiples up to N:",
+        "hi": "भाजक d=3 पर उच्च सीमा N के 30 से 60 तक दोगुना होने पर N तक गुणज संख्या में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q185",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2523), evaluate the definite integral ∫₀^7 (3x² + 16x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2523) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 16x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "727",
+          "hi": "727"
+        },
+        {
+          "en": "259",
+          "hi": "259"
+        },
+        {
+          "en": "735",
+          "hi": "735"
+        },
+        {
+          "en": "742",
+          "hi": "742"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q186",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate exact exponent of p in n! (v_p) when floor(n/p) + floor(n/p²) is 6 and unit factor is 1:",
+        "hi": "जब floor(n/p) + floor(n/p²) 6 और इकाई गुणक 1 हो, तो n! में p का यथार्थ घातांक (v_p) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q187",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate exact exponent of p in n! (v_p) when floor(n/p) + floor(n/p²) is 8 and unit factor is 1:",
+        "hi": "जब floor(n/p) + floor(n/p²) 8 और इकाई गुणक 1 हो, तो n! में p का यथार्थ घातांक (v_p) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q188",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2524), find the value of C(13, 2) + 8.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2524) में C(13, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "164",
+          "hi": "164"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q189",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What floor(n/p) + floor(n/p²) (k_b) yields exact exponent of p in n! of 12 if unit factor is 1?",
+        "hi": "यदि इकाई गुणक 1 हो, तो 12 n! में p का यथार्थ घातांक प्राप्त करने के लिए floor(n/p) + floor(n/p²) (k_b) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q190",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What floor(n/p) + floor(n/p²) (k_b) yields exact exponent of p in n! of 14 if unit factor is 1?",
+        "hi": "यदि इकाई गुणक 1 हो, तो 14 n! में p का यथार्थ घातांक प्राप्त करने के लिए floor(n/p) + floor(n/p²) (k_b) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q191",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2525), if α and β are roots of x² − 12x + 8 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2525) में यदि α और β समीकरण x² − 12x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "130",
+          "hi": "130"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q192",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine unit factor (1) needed for exact exponent of p in n! = 18 at floor(n/p) + floor(n/p²) = 18:",
+        "hi": "floor(n/p) + floor(n/p²) = 18 पर n! में p का यथार्थ घातांक = 18 के लिए आवश्यक इकाई गुणक (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q193",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine unit factor (1) needed for exact exponent of p in n! = 20 at floor(n/p) + floor(n/p²) = 20:",
+        "hi": "floor(n/p) + floor(n/p²) = 20 पर n! में p का यथार्थ घातांक = 20 के लिए आवश्यक इकाई गुणक (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q194",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2526), compute the determinant det([[14, 6], [1, 10]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2526) के लिए सारणिक det([[14, 6], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "146",
+          "hi": "146"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in exact exponent of p in n! when floor(n/p) + floor(n/p²) rises from 24 to 26 at unit factor = 1:",
+        "hi": "इकाई गुणक = 1 पर floor(n/p) + floor(n/p²) के 24 से 26 तक बढ़ने पर n! में p का यथार्थ घातांक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in exact exponent of p in n! when floor(n/p) + floor(n/p²) rises from 26 to 28 at unit factor = 1:",
+        "hi": "इकाई गुणक = 1 पर floor(n/p) + floor(n/p²) के 26 से 28 तक बढ़ने पर n! में p का यथार्थ घातांक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q197",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2527), evaluate the definite integral ∫₀^7 (3x² + 24x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2527) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 24x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "919",
+          "hi": "919"
+        },
+        {
+          "en": "315",
+          "hi": "315"
+        },
+        {
+          "en": "931",
+          "hi": "931"
+        },
+        {
+          "en": "938",
+          "hi": "938"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q198",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have floor(n/p) + floor(n/p²) values 30 and 31 with common unit factor 1. Find total exact exponent of p in n!:",
+        "hi": "दो व्यवस्थाओं में floor(n/p) + floor(n/p²) के मान 30 और 31 तथा उभयनिष्ठ इकाई गुणक 1 है। कुल n! में p का यथार्थ घातांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q199",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have floor(n/p) + floor(n/p²) values 32 and 33 with common unit factor 1. Find total exact exponent of p in n!:",
+        "hi": "दो व्यवस्थाओं में floor(n/p) + floor(n/p²) के मान 32 और 33 तथा उभयनिष्ठ इकाई गुणक 1 है। कुल n! में p का यथार्थ घातांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q200",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2528), find the value of C(17, 2) + 8.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2528) में C(17, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q201",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If floor(n/p) + floor(n/p²) is scaled by 2 and unit factor by 3, by what factor does exact exponent of p in n! multiply?",
+        "hi": "यदि floor(n/p) + floor(n/p²) को 2 गुना और इकाई गुणक को 3 गुना कर दिया जाए, तो n! में p का यथार्थ घातांक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q202",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If floor(n/p) + floor(n/p²) is scaled by 3 and unit factor by 4, by what factor does exact exponent of p in n! multiply?",
+        "hi": "यदि floor(n/p) + floor(n/p²) को 3 गुना और इकाई गुणक को 4 गुना कर दिया जाए, तो n! में p का यथार्थ घातांक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q203",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2529), if α and β are roots of x² − 16x + 8 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2529) में यदि α और β समीकरण x² − 16x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "272",
+          "hi": "272"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "242",
+          "hi": "242"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q204",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding unit factor constant, floor(n/p) + floor(n/p²) grows by 15%. What percentage rise occurs in exact exponent of p in n!?",
+        "hi": "इकाई गुणक को नियत रखते हुए floor(n/p) + floor(n/p²) में 15% वृद्धि होने पर n! में p का यथार्थ घातांक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q205",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding unit factor constant, floor(n/p) + floor(n/p²) grows by 25%. What percentage rise occurs in exact exponent of p in n!?",
+        "hi": "इकाई गुणक को नियत रखते हुए floor(n/p) + floor(n/p²) में 25% वृद्धि होने पर n! में p का यथार्थ घातांक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q206",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2530), compute the determinant det([[18, 6], [1, 10]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2530) के लिए सारणिक det([[18, 6], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "172",
+          "hi": "172"
+        },
+        {
+          "en": "174",
+          "hi": "174"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        },
+        {
+          "en": "177",
+          "hi": "177"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has floor(n/p) + floor(n/p²)=6, unit factor=1; State 2 has 12, 3. Find exact exponent of p in n! gain:",
+        "hi": "अवस्था 1 में floor(n/p) + floor(n/p²)=6, इकाई गुणक=1 तथा अवस्था 2 में 12, 3 है। n! में p का यथार्थ घातांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has floor(n/p) + floor(n/p²)=8, unit factor=1; State 2 has 16, 3. Find exact exponent of p in n! gain:",
+        "hi": "अवस्था 1 में floor(n/p) + floor(n/p²)=8, इकाई गुणक=1 तथा अवस्था 2 में 16, 3 है। n! में p का यथार्थ घातांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q209",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2531), evaluate the definite integral ∫₀^7 (3x² + 32x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2531) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 32x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1111",
+          "hi": "1111"
+        },
+        {
+          "en": "371",
+          "hi": "371"
+        },
+        {
+          "en": "1127",
+          "hi": "1127"
+        },
+        {
+          "en": "1134",
+          "hi": "1134"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q210",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate solution shift Δx (dx_sol) when coeff b/gcd is 2 and parameter step t is 3:",
+        "hi": "जब गुणांक b/gcd 2 और प्राचल चरण t 3 हो, तो हल विस्थापन Δx (dx_sol) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q211",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate solution shift Δx (dx_sol) when coeff b/gcd is 3 and parameter step t is 4:",
+        "hi": "जब गुणांक b/gcd 3 और प्राचल चरण t 4 हो, तो हल विस्थापन Δx (dx_sol) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q212",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2532), find the value of C(21, 2) + 8.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2532) में C(21, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "428",
+          "hi": "428"
+        },
+        {
+          "en": "222",
+          "hi": "222"
+        },
+        {
+          "en": "215",
+          "hi": "215"
+        },
+        {
+          "en": "218",
+          "hi": "218"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q213",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coeff b/gcd (b_c) yields solution shift Δx of 10 if parameter step t is 2?",
+        "hi": "यदि प्राचल चरण t 2 हो, तो 10 हल विस्थापन Δx प्राप्त करने के लिए गुणांक b/gcd (b_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q214",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coeff b/gcd (b_c) yields solution shift Δx of 18 if parameter step t is 3?",
+        "hi": "यदि प्राचल चरण t 3 हो, तो 18 हल विस्थापन Δx प्राप्त करने के लिए गुणांक b/gcd (b_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q215",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2533), if α and β are roots of x² − 20x + 8 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2533) में यदि α और β समीकरण x² − 20x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "384",
+          "hi": "384"
+        },
+        {
+          "en": "416",
+          "hi": "416"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "386",
+          "hi": "386"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q216",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine parameter step t (t_step) needed for solution shift Δx = 18 at coeff b/gcd = 3:",
+        "hi": "गुणांक b/gcd = 3 पर हल विस्थापन Δx = 18 के लिए आवश्यक प्राचल चरण t (t_step) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q217",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine parameter step t (t_step) needed for solution shift Δx = 12 at coeff b/gcd = 4:",
+        "hi": "गुणांक b/gcd = 4 पर हल विस्थापन Δx = 12 के लिए आवश्यक प्राचल चरण t (t_step) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q218",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2534), compute the determinant det([[5, 6], [1, 11]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2534) के लिए सारणिक det([[5, 6], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in solution shift Δx when coeff b/gcd rises from 6 to 8 at parameter step t = 2:",
+        "hi": "प्राचल चरण t = 2 पर गुणांक b/gcd के 6 से 8 तक बढ़ने पर हल विस्थापन Δx में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in solution shift Δx when coeff b/gcd rises from 7 to 9 at parameter step t = 3:",
+        "hi": "प्राचल चरण t = 3 पर गुणांक b/gcd के 7 से 9 तक बढ़ने पर हल विस्थापन Δx में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q221",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2535), evaluate the definite integral ∫₀^7 (3x² + 6x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2535) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 6x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "487",
+          "hi": "487"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "490",
+          "hi": "490"
+        },
+        {
+          "en": "497",
+          "hi": "497"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q222",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coeff b/gcd values 9 and 10 with common parameter step t 2. Find total solution shift Δx:",
+        "hi": "दो व्यवस्थाओं में गुणांक b/gcd के मान 9 और 10 तथा उभयनिष्ठ प्राचल चरण t 2 है। कुल हल विस्थापन Δx ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coeff b/gcd values 2 and 3 with common parameter step t 9. Find total solution shift Δx:",
+        "hi": "दो व्यवस्थाओं में गुणांक b/gcd के मान 2 और 3 तथा उभयनिष्ठ प्राचल चरण t 9 है। कुल हल विस्थापन Δx ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q224",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2536), find the value of C(8, 2) + 9.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2536) में C(8, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q225",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coeff b/gcd is scaled by 2 and parameter step t by 3, by what factor does solution shift Δx multiply?",
+        "hi": "यदि गुणांक b/gcd को 2 गुना और प्राचल चरण t को 3 गुना कर दिया जाए, तो हल विस्थापन Δx कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q226",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coeff b/gcd is scaled by 3 and parameter step t by 4, by what factor does solution shift Δx multiply?",
+        "hi": "यदि गुणांक b/gcd को 3 गुना और प्राचल चरण t को 4 गुना कर दिया जाए, तो हल विस्थापन Δx कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q227",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2537), if α and β are roots of x² − 7x + 9 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2537) में यदि α और β समीकरण x² − 7x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q228",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding parameter step t constant, coeff b/gcd grows by 15%. What percentage rise occurs in solution shift Δx?",
+        "hi": "प्राचल चरण t को नियत रखते हुए गुणांक b/gcd में 15% वृद्धि होने पर हल विस्थापन Δx में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q229",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding parameter step t constant, coeff b/gcd grows by 25%. What percentage rise occurs in solution shift Δx?",
+        "hi": "प्राचल चरण t को नियत रखते हुए गुणांक b/gcd में 25% वृद्धि होने पर हल विस्थापन Δx में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q230",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2538), compute the determinant det([[9, 6], [1, 11]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2538) के लिए सारणिक det([[9, 6], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91",
+          "hi": "91"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coeff b/gcd=2, parameter step t=3; State 2 has 4, 9. Find solution shift Δx gain:",
+        "hi": "अवस्था 1 में गुणांक b/gcd=2, प्राचल चरण t=3 तथा अवस्था 2 में 4, 9 है। हल विस्थापन Δx में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coeff b/gcd=3, parameter step t=4; State 2 has 6, 12. Find solution shift Δx gain:",
+        "hi": "अवस्था 1 में गुणांक b/gcd=3, प्राचल चरण t=4 तथा अवस्था 2 में 6, 12 है। हल विस्थापन Δx में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q233",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2539), evaluate the definite integral ∫₀^7 (3x² + 14x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2539) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 14x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "679",
+          "hi": "679"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "686",
+          "hi": "686"
+        },
+        {
+          "en": "693",
+          "hi": "693"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q234",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate congruent integer k·a^(p-1) mod p (r_flt) when multiplier k is 2 and a^(p-1) ≡ 1 (mod p) is 1:",
+        "hi": "जब गुणक k 2 और a^(p-1) ≡ 1 (mod p) 1 हो, तो सर्वांगसम मान (r_flt) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q235",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate congruent integer k·a^(p-1) mod p (r_flt) when multiplier k is 3 and a^(p-1) ≡ 1 (mod p) is 1:",
+        "hi": "जब गुणक k 3 और a^(p-1) ≡ 1 (mod p) 1 हो, तो सर्वांगसम मान (r_flt) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q236",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2540), find the value of C(12, 2) + 9.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2540) में C(12, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q237",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What multiplier k (k_c) yields congruent integer k·a^(p-1) mod p of 5 if a^(p-1) ≡ 1 (mod p) is 1?",
+        "hi": "यदि a^(p-1) ≡ 1 (mod p) 1 हो, तो 5 सर्वांगसम मान प्राप्त करने के लिए गुणक k (k_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q238",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What multiplier k (k_c) yields congruent integer k·a^(p-1) mod p of 6 if a^(p-1) ≡ 1 (mod p) is 1?",
+        "hi": "यदि a^(p-1) ≡ 1 (mod p) 1 हो, तो 6 सर्वांगसम मान प्राप्त करने के लिए गुणक k (k_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q239",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2541), if α and β are roots of x² − 11x + 9 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2541) में यदि α और β समीकरण x² − 11x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "139",
+          "hi": "139"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q240",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine a^(p-1) ≡ 1 (mod p) (1) needed for congruent integer k·a^(p-1) mod p = 8 at multiplier k = 8:",
+        "hi": "गुणक k = 8 पर सर्वांगसम मान = 8 के लिए आवश्यक a^(p-1) ≡ 1 (mod p) (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q241",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine a^(p-1) ≡ 1 (mod p) (1) needed for congruent integer k·a^(p-1) mod p = 9 at multiplier k = 9:",
+        "hi": "गुणक k = 9 पर सर्वांगसम मान = 9 के लिए आवश्यक a^(p-1) ≡ 1 (mod p) (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q242",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2542), compute the determinant det([[13, 6], [1, 11]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2542) के लिए सारणिक det([[13, 6], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in congruent integer k·a^(p-1) mod p when multiplier k rises from 11 to 13 at a^(p-1) ≡ 1 (mod p) = 1:",
+        "hi": "a^(p-1) ≡ 1 (mod p) = 1 पर गुणक k के 11 से 13 तक बढ़ने पर सर्वांगसम मान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in congruent integer k·a^(p-1) mod p when multiplier k rises from 12 to 14 at a^(p-1) ≡ 1 (mod p) = 1:",
+        "hi": "a^(p-1) ≡ 1 (mod p) = 1 पर गुणक k के 12 से 14 तक बढ़ने पर सर्वांगसम मान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q245",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2543), evaluate the definite integral ∫₀^7 (3x² + 22x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2543) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 22x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "871",
+          "hi": "871"
+        },
+        {
+          "en": "301",
+          "hi": "301"
+        },
+        {
+          "en": "882",
+          "hi": "882"
+        },
+        {
+          "en": "889",
+          "hi": "889"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have multiplier k values 14 and 15 with common a^(p-1) ≡ 1 (mod p) 1. Find total congruent integer k·a^(p-1) mod p:",
+        "hi": "दो व्यवस्थाओं में गुणक k के मान 14 और 15 तथा उभयनिष्ठ a^(p-1) ≡ 1 (mod p) 1 है। कुल सर्वांगसम मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have multiplier k values 15 and 16 with common a^(p-1) ≡ 1 (mod p) 1. Find total congruent integer k·a^(p-1) mod p:",
+        "hi": "दो व्यवस्थाओं में गुणक k के मान 15 और 16 तथा उभयनिष्ठ a^(p-1) ≡ 1 (mod p) 1 है। कुल सर्वांगसम मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q248",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2544), find the value of C(16, 2) + 9.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2544) में C(16, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "249",
+          "hi": "249"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q249",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If multiplier k is scaled by 2 and a^(p-1) ≡ 1 (mod p) by 3, by what factor does congruent integer k·a^(p-1) mod p multiply?",
+        "hi": "यदि गुणक k को 2 गुना और a^(p-1) ≡ 1 (mod p) को 3 गुना कर दिया जाए, तो सर्वांगसम मान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q250",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If multiplier k is scaled by 3 and a^(p-1) ≡ 1 (mod p) by 4, by what factor does congruent integer k·a^(p-1) mod p multiply?",
+        "hi": "यदि गुणक k को 3 गुना और a^(p-1) ≡ 1 (mod p) को 4 गुना कर दिया जाए, तो सर्वांगसम मान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q251",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2545), if α and β are roots of x² − 15x + 9 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2545) में यदि α और β समीकरण x² − 15x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "207",
+          "hi": "207"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "209",
+          "hi": "209"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q252",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding a^(p-1) ≡ 1 (mod p) constant, multiplier k grows by 15%. What percentage rise occurs in congruent integer k·a^(p-1) mod p?",
+        "hi": "a^(p-1) ≡ 1 (mod p) को नियत रखते हुए गुणक k में 15% वृद्धि होने पर सर्वांगसम मान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q253",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding a^(p-1) ≡ 1 (mod p) constant, multiplier k grows by 25%. What percentage rise occurs in congruent integer k·a^(p-1) mod p?",
+        "hi": "a^(p-1) ≡ 1 (mod p) को नियत रखते हुए गुणक k में 25% वृद्धि होने पर सर्वांगसम मान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q254",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2546), compute the determinant det([[17, 6], [1, 11]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2546) के लिए सारणिक det([[17, 6], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "179",
+          "hi": "179"
+        },
+        {
+          "en": "181",
+          "hi": "181"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "184",
+          "hi": "184"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has multiplier k=2, a^(p-1) ≡ 1 (mod p)=1; State 2 has 4, 3. Find congruent integer k·a^(p-1) mod p gain:",
+        "hi": "अवस्था 1 में गुणक k=2, a^(p-1) ≡ 1 (mod p)=1 तथा अवस्था 2 में 4, 3 है। सर्वांगसम मान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has multiplier k=3, a^(p-1) ≡ 1 (mod p)=1; State 2 has 6, 3. Find congruent integer k·a^(p-1) mod p gain:",
+        "hi": "अवस्था 1 में गुणक k=3, a^(p-1) ≡ 1 (mod p)=1 तथा अवस्था 2 में 6, 3 है। सर्वांगसम मान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q257",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2547), evaluate the definite integral ∫₀^7 (3x² + 30x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2547) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 30x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1063",
+          "hi": "1063"
+        },
+        {
+          "en": "357",
+          "hi": "357"
+        },
+        {
+          "en": "1078",
+          "hi": "1078"
+        },
+        {
+          "en": "1085",
+          "hi": "1085"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q258",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate k·(p-1)! mod p value (W_val) when multiplier is 1 and modulus p-1 residue is 4:",
+        "hi": "जब गुणक 1 और मापांक p-1 अवशेष 4 हो, तो k·(p-1)! mod p मान (W_val) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q259",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate k·(p-1)! mod p value (W_val) when multiplier is 1 and modulus p-1 residue is 6:",
+        "hi": "जब गुणक 1 और मापांक p-1 अवशेष 6 हो, तो k·(p-1)! mod p मान (W_val) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q260",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2548), find the value of C(20, 2) + 9.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2548) में C(20, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "389",
+          "hi": "389"
+        },
+        {
+          "en": "203",
+          "hi": "203"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "199",
+          "hi": "199"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q261",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What multiplier (k_m) yields k·(p-1)! mod p value of 12 if modulus p-1 residue is 12?",
+        "hi": "यदि मापांक p-1 अवशेष 12 हो, तो 12 k·(p-1)! mod p मान प्राप्त करने के लिए गुणक (k_m) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q262",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What multiplier (k_m) yields k·(p-1)! mod p value of 16 if modulus p-1 residue is 16?",
+        "hi": "यदि मापांक p-1 अवशेष 16 हो, तो 16 k·(p-1)! mod p मान प्राप्त करने के लिए गुणक (k_m) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q263",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2549), if α and β are roots of x² − 19x + 9 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2549) में यदि α और β समीकरण x² − 19x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "379",
+          "hi": "379"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "345",
+          "hi": "345"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q264",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine modulus p-1 residue (p_m1) needed for k·(p-1)! mod p value = 12 at multiplier = 2:",
+        "hi": "गुणक = 2 पर k·(p-1)! mod p मान = 12 के लिए आवश्यक मापांक p-1 अवशेष (p_m1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q265",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine modulus p-1 residue (p_m1) needed for k·(p-1)! mod p value = 20 at multiplier = 2:",
+        "hi": "गुणक = 2 पर k·(p-1)! mod p मान = 20 के लिए आवश्यक मापांक p-1 अवशेष (p_m1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q266",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2550), compute the determinant det([[21, 6], [1, 11]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2550) के लिए सारणिक det([[21, 6], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "223",
+          "hi": "223"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "237",
+          "hi": "237"
+        },
+        {
+          "en": "228",
+          "hi": "228"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in k·(p-1)! mod p value when multiplier rises from 2 to 4 at modulus p-1 residue = 16:",
+        "hi": "मापांक p-1 अवशेष = 16 पर गुणक के 2 से 4 तक बढ़ने पर k·(p-1)! mod p मान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in k·(p-1)! mod p value when multiplier rises from 3 to 5 at modulus p-1 residue = 4:",
+        "hi": "मापांक p-1 अवशेष = 4 पर गुणक के 3 से 5 तक बढ़ने पर k·(p-1)! mod p मान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q269",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2551), evaluate the definite integral ∫₀^7 (3x² + 4x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2551) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 4x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "439",
+          "hi": "439"
+        },
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "441",
+          "hi": "441"
+        },
+        {
+          "en": "448",
+          "hi": "448"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have multiplier values 3 and 4 with common modulus p-1 residue 10. Find total k·(p-1)! mod p value:",
+        "hi": "दो व्यवस्थाओं में गुणक के मान 3 और 4 तथा उभयनिष्ठ मापांक p-1 अवशेष 10 है। कुल k·(p-1)! mod p मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have multiplier values 3 and 4 with common modulus p-1 residue 12. Find total k·(p-1)! mod p value:",
+        "hi": "दो व्यवस्थाओं में गुणक के मान 3 और 4 तथा उभयनिष्ठ मापांक p-1 अवशेष 12 है। कुल k·(p-1)! mod p मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q272",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2552), find the value of C(7, 2) + 10.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2552) में C(7, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q273",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If multiplier is scaled by 2 and modulus p-1 residue by 3, by what factor does k·(p-1)! mod p value multiply?",
+        "hi": "यदि गुणक को 2 गुना और मापांक p-1 अवशेष को 3 गुना कर दिया जाए, तो k·(p-1)! mod p मान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q274",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If multiplier is scaled by 3 and modulus p-1 residue by 4, by what factor does k·(p-1)! mod p value multiply?",
+        "hi": "यदि गुणक को 3 गुना और मापांक p-1 अवशेष को 4 गुना कर दिया जाए, तो k·(p-1)! mod p मान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q275",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2553), if α and β are roots of x² − 6x + 10 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2553) में यदि α और β समीकरण x² − 6x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q276",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding modulus p-1 residue constant, multiplier grows by 15%. What percentage rise occurs in k·(p-1)! mod p value?",
+        "hi": "मापांक p-1 अवशेष को नियत रखते हुए गुणक में 15% वृद्धि होने पर k·(p-1)! mod p मान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q277",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding modulus p-1 residue constant, multiplier grows by 25%. What percentage rise occurs in k·(p-1)! mod p value?",
+        "hi": "मापांक p-1 अवशेष को नियत रखते हुए गुणक में 25% वृद्धि होने पर k·(p-1)! mod p मान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q278",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2554), compute the determinant det([[8, 6], [1, 12]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2554) के लिए सारणिक det([[8, 6], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has multiplier=1, modulus p-1 residue=4; State 2 has 2, 12. Find k·(p-1)! mod p value gain:",
+        "hi": "अवस्था 1 में गुणक=1, मापांक p-1 अवशेष=4 तथा अवस्था 2 में 2, 12 है। k·(p-1)! mod p मान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has multiplier=1, modulus p-1 residue=6; State 2 has 2, 18. Find k·(p-1)! mod p value gain:",
+        "hi": "अवस्था 1 में गुणक=1, मापांक p-1 अवशेष=6 तथा अवस्था 2 में 2, 18 है। k·(p-1)! mod p मान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q281",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2555), evaluate the definite integral ∫₀^7 (3x² + 12x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2555) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 12x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "631",
+          "hi": "631"
+        },
+        {
+          "en": "231",
+          "hi": "231"
+        },
+        {
+          "en": "637",
+          "hi": "637"
+        },
+        {
+          "en": "644",
+          "hi": "644"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q282",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find GCD(a, b) (g_ab) when product a·b is 20 and LCM(a, b) is 10:",
+        "hi": "जब गुणनफल a·b 20 और ल.स.प. LCM(a, b) 10 हो, तो म.स.प. GCD(a, b) (g_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q283",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find GCD(a, b) (g_ab) when product a·b is 30 and LCM(a, b) is 15:",
+        "hi": "जब गुणनफल a·b 30 और ल.स.प. LCM(a, b) 15 हो, तो म.स.प. GCD(a, b) (g_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q284",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2556), find the value of C(11, 2) + 10.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2556) में C(11, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q285",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product a·b (prod_ab) required to produce GCD(a, b) = 3 with LCM(a, b) = 10:",
+        "hi": "ल.स.प. LCM(a, b) = 10 के साथ म.स.प. GCD(a, b) = 3 प्राप्त करने के लिए आवश्यक गुणनफल a·b (prod_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q286",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate product a·b (prod_ab) required to produce GCD(a, b) = 3 with LCM(a, b) = 15:",
+        "hi": "ल.स.प. LCM(a, b) = 15 के साथ म.स.प. GCD(a, b) = 3 प्राप्त करने के लिए आवश्यक गुणनफल a·b (prod_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q287",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2557), if α and β are roots of x² − 10x + 10 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2557) में यदि α और β समीकरण x² − 10x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q288",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For product a·b = 40 and GCD(a, b) = 4, determine LCM(a, b) (lcm_ab):",
+        "hi": "गुणनफल a·b = 40 और म.स.प. GCD(a, b) = 4 के लिए ल.स.प. LCM(a, b) (lcm_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q289",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For product a·b = 60 and GCD(a, b) = 4, determine LCM(a, b) (lcm_ab):",
+        "hi": "गुणनफल a·b = 60 और म.स.प. GCD(a, b) = 4 के लिए ल.स.प. LCM(a, b) (lcm_ab) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q290",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2558), compute the determinant det([[12, 6], [1, 12]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2558) के लिए सारणिक det([[12, 6], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "136",
+          "hi": "136"
+        },
+        {
+          "en": "138",
+          "hi": "138"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial GCD(a, b) is 10. If LCM(a, b) increases 2-fold at constant product a·b, find new GCD(a, b):",
+        "hi": "प्रारंभिक म.स.प. GCD(a, b) 10 है। यदि नियत गुणनफल a·b पर ल.स.प. LCM(a, b) 2 गुना हो जाए, तो नया म.स.प. GCD(a, b) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial GCD(a, b) is 15. If LCM(a, b) increases 3-fold at constant product a·b, find new GCD(a, b):",
+        "hi": "प्रारंभिक म.स.प. GCD(a, b) 15 है। यदि नियत गुणनफल a·b पर ल.स.प. LCM(a, b) 3 गुना हो जाए, तो नया म.स.प. GCD(a, b) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q293",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2559), evaluate the definite integral ∫₀^7 (3x² + 20x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2559) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 20x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "823",
+          "hi": "823"
+        },
+        {
+          "en": "287",
+          "hi": "287"
+        },
+        {
+          "en": "833",
+          "hi": "833"
+        },
+        {
+          "en": "840",
+          "hi": "840"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q294",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given GCD(a, b) = 2, what happens to GCD(a, b) if product a·b becomes 2 times larger at fixed LCM(a, b)?",
+        "hi": "दिया गया म.स.प. GCD(a, b) = 2 है। नियत ल.स.प. LCM(a, b) पर गुणनफल a·b 2 गुना होने पर नया म.स.प. GCD(a, b) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q295",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given GCD(a, b) = 3, what happens to GCD(a, b) if product a·b becomes 3 times larger at fixed LCM(a, b)?",
+        "hi": "दिया गया म.स.प. GCD(a, b) = 3 है। नियत ल.स.प. LCM(a, b) पर गुणनफल a·b 3 गुना होने पर नया म.स.प. GCD(a, b) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q296",
+      "difficulty": "Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2560), find the value of C(15, 2) + 10.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2560) में C(15, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "220",
+          "hi": "220"
+        },
+        {
+          "en": "119",
+          "hi": "119"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When product a·b doubles from 20 to 40 at LCM(a, b)=10, find the rise in GCD(a, b):",
+        "hi": "ल.स.प. LCM(a, b)=10 पर गुणनफल a·b के 20 से 40 तक दोगुना होने पर म.स.प. GCD(a, b) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When product a·b doubles from 30 to 60 at LCM(a, b)=15, find the rise in GCD(a, b):",
+        "hi": "ल.स.प. LCM(a, b)=15 पर गुणनफल a·b के 30 से 60 तक दोगुना होने पर म.स.प. GCD(a, b) में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q299",
+      "difficulty": "Very Hard",
+      "topic": "Maths Number Theory Olympiad",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2561), if α and β are roots of x² − 14x + 10 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2561) में यदि α और β समीकरण x² − 14x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "176",
+          "hi": "176"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "178",
+          "hi": "178"
+        }
+      ]
+    },
+    {
+      "id": "maths-number-theory-olympiad_Q300",
+      "difficulty": "Easy",
+      "question": {
+        "en": "By Fermat's Little Theorem, if p is prime and gcd(a, p) = 1, then a^(p-1) ≡? (mod p):",
+        "hi": "फर्मा के लघु प्रमेय के अनुसार, यदि p अभाज्य है और gcd(a, p) = 1, तो a^(p-1) ≡? (mod p):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "p - 1",
+          "hi": "p - 1"
+        },
+        {
+          "en": "a",
+          "hi": "a"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-number-theory-olympiad_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Prime factorization: 60 = 2^2 · 3^1 · 5^1. Number of divisors = (2+1)(1+1)(1+1) = 12.",
+        "hi": "अभाज्य गुणनखंड 60 = 2^2 · 3^1 · 5^1 से भाजकों की संख्या = 12।"
+      },
+      "steps": {
+        "en": [
+          "Factor 60 into primes.",
+          "τ(N) = ∏(eᵢ + 1) = 12."
+        ],
+        "hi": [
+          "60 के अभाज्य गुणनखंड करें।",
+          "भाजक = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since 2³ = 8 ≡ 1 (mod 7), 2^{100} = (2³)^{33} · 2^{1} ≡ 2 (mod 7).",
+        "hi": "2³ ≡ 1 (mod 7) के प्रयोग से 2^{100} ≡ 2 (mod 7)।"
+      },
+      "steps": {
+        "en": [
+          "Reduce 2³ ≡ 1 (mod 7).",
+          "Compute 2^{1} mod 7 = 2."
+        ],
+        "hi": [
+          "2³ ≡ 1 (mod 7) का प्रयोग करें।",
+          "शेषफल = 2।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Prime factorization: 360 = 2^3 · 3^2 · 5^1. Number of divisors = (3+1)(2+1)(1+1) = 24.",
+        "hi": "अभाज्य गुणनखंड 360 = 2^3 · 3^2 · 5^1 से भाजकों की संख्या = 24।"
+      },
+      "steps": {
+        "en": [
+          "Factor 360 into primes.",
+          "τ(N) = ∏(eᵢ + 1) = 24."
+        ],
+        "hi": [
+          "360 के अभाज्य गुणनखंड करें।",
+          "भाजक = 24।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since 2³ = 8 ≡ 1 (mod 7), 2^{101} = (2³)^{33} · 2^{2} ≡ 4 (mod 7).",
+        "hi": "2³ ≡ 1 (mod 7) के प्रयोग से 2^{101} ≡ 4 (mod 7)।"
+      },
+      "steps": {
+        "en": [
+          "Reduce 2³ ≡ 1 (mod 7).",
+          "Compute 2^{2} mod 7 = 4."
+        ],
+        "hi": [
+          "2³ ≡ 1 (mod 7) का प्रयोग करें।",
+          "शेषफल = 4।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 16 and αβ = 4. Thus α² + β² = (16)² − 2(4) = 248.",
+        "hi": "यहाँ α + β = 16 तथा αβ = 4 है। अतः α² + β² = (16)² − 2(4) = 248।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 16 and αβ = 4. Thus α² + β² = (16)² − 2(4) = 248."
+        ],
+        "hi": [
+          "यहाँ α + β = 16 तथा αβ = 4 है। अतः α² + β² = (16)² − 2(4) = 248।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (18)(6) − (6)(1) = 108 − 6 = 102.",
+        "hi": "सारणिक = (18)(6) − (6)(1) = 108 − 6 = 102।"
+      },
+      "steps": {
+        "en": [
+          "det = (18)(6) − (6)(1) = 108 − 6 = 102."
+        ],
+        "hi": [
+          "सारणिक = (18)(6) − (6)(1) = 108 − 6 = 102।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 16x². Evaluating from 0 to 7 gives 7³ + 16(7)² = 1127.",
+        "hi": "प्रतिअवकलज x³ + 16x² है। 0 से 7 तक मान रखने पर 7³ + 16(7)² = 1127 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 16x². Evaluating from 0 to 7 gives 7³ + 16(7)² = 1127."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 16x² है। 0 से 7 तक मान रखने पर 7³ + 16(7)² = 1127 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using LCM = 1·g_cd·ab_g = 1×2×6 = 12.",
+        "hi": "सूत्र LCM = 1·g_cd·ab_g से LCM = 1×2×6 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Using LCM = 1·g_cd·ab_g = 1×2×6 = 12 ."
+        ],
+        "hi": [
+          "सूत्र LCM = 1·g_cd·ab_g से LCM = 1×2×6 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(21, 2) = 21×20/2 = 210. Adding 4 gives 214.",
+        "hi": "C(21, 2) = 21×20/2 = 210। इसमें 4 जोड़ने पर 214 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(21, 2) = 21×20/2 = 210. Adding 4 gives 214."
+        ],
+        "hi": [
+          "C(21, 2) = 21×20/2 = 210। इसमें 4 जोड़ने पर 214 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using LCM = 1·g_cd·ab_g = 1×3×10 = 30.",
+        "hi": "सूत्र LCM = 1·g_cd·ab_g से LCM = 1×3×10 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Using LCM = 1·g_cd·ab_g = 1×3×10 = 30 ."
+        ],
+        "hi": [
+          "सूत्र LCM = 1·g_cd·ab_g से LCM = 1×3×10 = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 20 and αβ = 4. Thus α² + β² = (20)² − 2(4) = 392.",
+        "hi": "यहाँ α + β = 20 तथा αβ = 4 है। अतः α² + β² = (20)² − 2(4) = 392।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 20 and αβ = 4. Thus α² + β² = (20)² − 2(4) = 392."
+        ],
+        "hi": [
+          "यहाँ α + β = 20 तथा αβ = 4 है। अतः α² + β² = (20)² − 2(4) = 392।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives g_cd = LCM/(1·ab_g) = 30/(1×6) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर g_cd = LCM/(1·ab_g) = 30/(1×6) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives g_cd = LCM/(1·ab_g) = 30/(1×6) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर g_cd = LCM/(1·ab_g) = 30/(1×6) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives g_cd = LCM/(1·ab_g) = 60/(1×10) = 6.",
+        "hi": "पुनर्व्यवस्थित करने पर g_cd = LCM/(1·ab_g) = 60/(1×10) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives g_cd = LCM/(1·ab_g) = 60/(1×10) = 6 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर g_cd = LCM/(1·ab_g) = 60/(1×10) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(7) − (6)(1) = 35 − 6 = 29.",
+        "hi": "सारणिक = (5)(7) − (6)(1) = 35 − 6 = 29।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(7) − (6)(1) = 35 − 6 = 29."
+        ],
+        "hi": [
+          "सारणिक = (5)(7) − (6)(1) = 35 − 6 = 29।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving ab_g = LCM/(1·g_cd) = 42/(1×3) = 14.",
+        "hi": "हल करने पर ab_g = LCM/(1·g_cd) = 42/(1×3) = 14।"
+      },
+      "steps": {
+        "en": [
+          "Solving ab_g = LCM/(1·g_cd) = 42/(1×3) = 14 ."
+        ],
+        "hi": [
+          "हल करने पर ab_g = LCM/(1·g_cd) = 42/(1×3) = 14 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving ab_g = LCM/(1·g_cd) = 84/(1×4) = 21.",
+        "hi": "हल करने पर ab_g = LCM/(1·g_cd) = 84/(1×4) = 21।"
+      },
+      "steps": {
+        "en": [
+          "Solving ab_g = LCM/(1·g_cd) = 84/(1×4) = 21 ."
+        ],
+        "hi": [
+          "हल करने पर ab_g = LCM/(1·g_cd) = 84/(1×4) = 21 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 3x². Evaluating from 0 to 7 gives 7³ + 3(7)² = 490.",
+        "hi": "प्रतिअवकलज x³ + 3x² है। 0 से 7 तक मान रखने पर 7³ + 3(7)² = 490 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 3x². Evaluating from 0 to 7 gives 7³ + 3(7)² = 490."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 3x² है। 0 से 7 तक मान रखने पर 7³ + 3(7)² = 490 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔLCM = 1·(8 - 6)·15 = 30.",
+        "hi": "ΔLCM = 1·(8 - 6)·15 = 30।"
+      },
+      "steps": {
+        "en": [
+          "ΔLCM = 1·(8 - 6)·15 = 30 ."
+        ],
+        "hi": [
+          "ΔLCM = 1·(8 - 6)·15 = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔLCM = 1·(9 - 7)·6 = 12.",
+        "hi": "ΔLCM = 1·(9 - 7)·6 = 12।"
+      },
+      "steps": {
+        "en": [
+          "ΔLCM = 1·(9 - 7)·6 = 12 ."
+        ],
+        "hi": [
+          "ΔLCM = 1·(9 - 7)·6 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(8, 2) = 8×7/2 = 28. Adding 5 gives 33.",
+        "hi": "C(8, 2) = 8×7/2 = 28। इसमें 5 जोड़ने पर 33 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(8, 2) = 8×7/2 = 28. Adding 5 gives 33."
+        ],
+        "hi": [
+          "C(8, 2) = 8×7/2 = 28। इसमें 5 जोड़ने पर 33 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum LCM_total = 1·(9 + 10)·10 = 190.",
+        "hi": "कुल LCM_total = 1·(9 + 10)·10 = 190।"
+      },
+      "steps": {
+        "en": [
+          "Sum LCM_total = 1·(9 + 10)·10 = 190 ."
+        ],
+        "hi": [
+          "कुल LCM_total = 1·(9 + 10)·10 = 190 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum LCM_total = 1·(2 + 3)·21 = 105.",
+        "hi": "कुल LCM_total = 1·(2 + 3)·21 = 105।"
+      },
+      "steps": {
+        "en": [
+          "Sum LCM_total = 1·(2 + 3)·21 = 105 ."
+        ],
+        "hi": [
+          "कुल LCM_total = 1·(2 + 3)·21 = 105 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 7 and αβ = 5. Thus α² + β² = (7)² − 2(5) = 39.",
+        "hi": "यहाँ α + β = 7 तथा αβ = 5 है। अतः α² + β² = (7)² − 2(5) = 39।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 7 and αβ = 5. Thus α² + β² = (7)² − 2(5) = 39."
+        ],
+        "hi": [
+          "यहाँ α + β = 7 तथा αβ = 5 है। अतः α² + β² = (7)² − 2(5) = 39।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio LCM'/LCM = 2 × 3 = 6.",
+        "hi": "अनुपात LCM'/LCM = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio LCM'/LCM = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात LCM'/LCM = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio LCM'/LCM = 3 × 4 = 12.",
+        "hi": "अनुपात LCM'/LCM = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio LCM'/LCM = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात LCM'/LCM = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (9)(7) − (6)(1) = 63 − 6 = 57.",
+        "hi": "सारणिक = (9)(7) − (6)(1) = 63 − 6 = 57।"
+      },
+      "steps": {
+        "en": [
+          "det = (9)(7) − (6)(1) = 63 − 6 = 57."
+        ],
+        "hi": [
+          "सारणिक = (9)(7) − (6)(1) = 63 − 6 = 57।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence LCM ∝ g_cd gives ΔLCM/LCM = 15%.",
+        "hi": "रेखीय निर्भरता LCM ∝ g_cd से ΔLCM/LCM = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence LCM ∝ g_cd gives ΔLCM/LCM = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता LCM ∝ g_cd से ΔLCM/LCM = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence LCM ∝ g_cd gives ΔLCM/LCM = 25%.",
+        "hi": "रेखीय निर्भरता LCM ∝ g_cd से ΔLCM/LCM = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence LCM ∝ g_cd gives ΔLCM/LCM = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता LCM ∝ g_cd से ΔLCM/LCM = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 7x². Evaluating from 0 to 7 gives 7³ + 7(7)² = 686.",
+        "hi": "प्रतिअवकलज x³ + 7x² है। 0 से 7 तक मान रखने पर 7³ + 7(7)² = 686 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 7x². Evaluating from 0 to 7 gives 7³ + 7(7)² = 686."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 7x² है। 0 से 7 तक मान रखने पर 7³ + 7(7)² = 686 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "LCM₂ - LCM₁ = 1·(4·18 - 2·6) = 60.",
+        "hi": "LCM₂ - LCM₁ = 60।"
+      },
+      "steps": {
+        "en": [
+          "LCM₂ - LCM₁ = 1·(4·18 - 2·6) = 60 ."
+        ],
+        "hi": [
+          "LCM₂ - LCM₁ = 60 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "LCM₂ - LCM₁ = 1·(6·30 - 3·10) = 150.",
+        "hi": "LCM₂ - LCM₁ = 150।"
+      },
+      "steps": {
+        "en": [
+          "LCM₂ - LCM₁ = 1·(6·30 - 3·10) = 150 ."
+        ],
+        "hi": [
+          "LCM₂ - LCM₁ = 150 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(12, 2) = 12×11/2 = 66. Adding 5 gives 71.",
+        "hi": "C(12, 2) = 12×11/2 = 66। इसमें 5 जोड़ने पर 71 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(12, 2) = 12×11/2 = 66. Adding 5 gives 71."
+        ],
+        "hi": [
+          "C(12, 2) = 12×11/2 = 66। इसमें 5 जोड़ने पर 71 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using phi_n = 1·p1_m·p2_m = 1×2×4 = 8.",
+        "hi": "सूत्र phi_n = 1·p1_m·p2_m से phi_n = 1×2×4 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Using phi_n = 1·p1_m·p2_m = 1×2×4 = 8 ."
+        ],
+        "hi": [
+          "सूत्र phi_n = 1·p1_m·p2_m से phi_n = 1×2×4 = 8 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using phi_n = 1·p1_m·p2_m = 1×2×6 = 12.",
+        "hi": "सूत्र phi_n = 1·p1_m·p2_m से phi_n = 1×2×6 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Using phi_n = 1·p1_m·p2_m = 1×2×6 = 12 ."
+        ],
+        "hi": [
+          "सूत्र phi_n = 1·p1_m·p2_m से phi_n = 1×2×6 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 11 and αβ = 5. Thus α² + β² = (11)² − 2(5) = 111.",
+        "hi": "यहाँ α + β = 11 तथा αβ = 5 है। अतः α² + β² = (11)² − 2(5) = 111।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 11 and αβ = 5. Thus α² + β² = (11)² − 2(5) = 111."
+        ],
+        "hi": [
+          "यहाँ α + β = 11 तथा αβ = 5 है। अतः α² + β² = (11)² − 2(5) = 111।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives p1_m = phi_n/(1·p2_m) = 24/(1×6) = 4.",
+        "hi": "पुनर्व्यवस्थित करने पर p1_m = phi_n/(1·p2_m) = 24/(1×6) = 4।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p1_m = phi_n/(1·p2_m) = 24/(1×6) = 4 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p1_m = phi_n/(1·p2_m) = 24/(1×6) = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives p1_m = phi_n/(1·p2_m) = 40/(1×10) = 4.",
+        "hi": "पुनर्व्यवस्थित करने पर p1_m = phi_n/(1·p2_m) = 40/(1×10) = 4।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p1_m = phi_n/(1·p2_m) = 40/(1×10) = 4 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p1_m = phi_n/(1·p2_m) = 40/(1×10) = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (13)(7) − (6)(1) = 91 − 6 = 85.",
+        "hi": "सारणिक = (13)(7) − (6)(1) = 91 − 6 = 85।"
+      },
+      "steps": {
+        "en": [
+          "det = (13)(7) − (6)(1) = 91 − 6 = 85."
+        ],
+        "hi": [
+          "सारणिक = (13)(7) − (6)(1) = 91 − 6 = 85।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving p2_m = phi_n/(1·p1_m) = 24/(1×2) = 12.",
+        "hi": "हल करने पर p2_m = phi_n/(1·p1_m) = 24/(1×2) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Solving p2_m = phi_n/(1·p1_m) = 24/(1×2) = 12 ."
+        ],
+        "hi": [
+          "हल करने पर p2_m = phi_n/(1·p1_m) = 24/(1×2) = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving p2_m = phi_n/(1·p1_m) = 48/(1×4) = 12.",
+        "hi": "हल करने पर p2_m = phi_n/(1·p1_m) = 48/(1×4) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Solving p2_m = phi_n/(1·p1_m) = 48/(1×4) = 12 ."
+        ],
+        "hi": [
+          "हल करने पर p2_m = phi_n/(1·p1_m) = 48/(1×4) = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 11x². Evaluating from 0 to 7 gives 7³ + 11(7)² = 882.",
+        "hi": "प्रतिअवकलज x³ + 11x² है। 0 से 7 तक मान रखने पर 7³ + 11(7)² = 882 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 11x². Evaluating from 0 to 7 gives 7³ + 11(7)² = 882."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 11x² है। 0 से 7 तक मान रखने पर 7³ + 11(7)² = 882 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δphi_n = 1·(12 - 10)·12 = 24.",
+        "hi": "Δphi_n = 1·(12 - 10)·12 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Δphi_n = 1·(12 - 10)·12 = 24 ."
+        ],
+        "hi": [
+          "Δphi_n = 1·(12 - 10)·12 = 24 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δphi_n = 1·(4 - 2)·16 = 32.",
+        "hi": "Δphi_n = 1·(4 - 2)·16 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Δphi_n = 1·(4 - 2)·16 = 32 ."
+        ],
+        "hi": [
+          "Δphi_n = 1·(4 - 2)·16 = 32 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(16, 2) = 16×15/2 = 120. Adding 5 gives 125.",
+        "hi": "C(16, 2) = 16×15/2 = 120। इसमें 5 जोड़ने पर 125 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(16, 2) = 16×15/2 = 120. Adding 5 gives 125."
+        ],
+        "hi": [
+          "C(16, 2) = 16×15/2 = 120। इसमें 5 जोड़ने पर 125 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum phi_n_total = 1·(6 + 7)·16 = 208.",
+        "hi": "कुल phi_n_total = 1·(6 + 7)·16 = 208।"
+      },
+      "steps": {
+        "en": [
+          "Sum phi_n_total = 1·(6 + 7)·16 = 208 ."
+        ],
+        "hi": [
+          "कुल phi_n_total = 1·(6 + 7)·16 = 208 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum phi_n_total = 1·(10 + 11)·16 = 336.",
+        "hi": "कुल phi_n_total = 1·(10 + 11)·16 = 336।"
+      },
+      "steps": {
+        "en": [
+          "Sum phi_n_total = 1·(10 + 11)·16 = 336 ."
+        ],
+        "hi": [
+          "कुल phi_n_total = 1·(10 + 11)·16 = 336 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 15 and αβ = 5. Thus α² + β² = (15)² − 2(5) = 215.",
+        "hi": "यहाँ α + β = 15 तथा αβ = 5 है। अतः α² + β² = (15)² − 2(5) = 215।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 15 and αβ = 5. Thus α² + β² = (15)² − 2(5) = 215."
+        ],
+        "hi": [
+          "यहाँ α + β = 15 तथा αβ = 5 है। अतः α² + β² = (15)² − 2(5) = 215।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio phi_n'/phi_n = 2 × 3 = 6.",
+        "hi": "अनुपात phi_n'/phi_n = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio phi_n'/phi_n = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात phi_n'/phi_n = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio phi_n'/phi_n = 3 × 4 = 12.",
+        "hi": "अनुपात phi_n'/phi_n = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio phi_n'/phi_n = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात phi_n'/phi_n = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (17)(7) − (6)(1) = 119 − 6 = 113.",
+        "hi": "सारणिक = (17)(7) − (6)(1) = 119 − 6 = 113।"
+      },
+      "steps": {
+        "en": [
+          "det = (17)(7) − (6)(1) = 119 − 6 = 113."
+        ],
+        "hi": [
+          "सारणिक = (17)(7) − (6)(1) = 119 − 6 = 113।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence phi_n ∝ p1_m gives Δphi_n/phi_n = 15%.",
+        "hi": "रेखीय निर्भरता phi_n ∝ p1_m से Δphi_n/phi_n = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence phi_n ∝ p1_m gives Δphi_n/phi_n = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता phi_n ∝ p1_m से Δphi_n/phi_n = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence phi_n ∝ p1_m gives Δphi_n/phi_n = 25%.",
+        "hi": "रेखीय निर्भरता phi_n ∝ p1_m से Δphi_n/phi_n = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence phi_n ∝ p1_m gives Δphi_n/phi_n = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता phi_n ∝ p1_m से Δphi_n/phi_n = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 15x². Evaluating from 0 to 7 gives 7³ + 15(7)² = 1078.",
+        "hi": "प्रतिअवकलज x³ + 15x² है। 0 से 7 तक मान रखने पर 7³ + 15(7)² = 1078 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 15x². Evaluating from 0 to 7 gives 7³ + 15(7)² = 1078."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 15x² है। 0 से 7 तक मान रखने पर 7³ + 15(7)² = 1078 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "phi_n₂ - phi_n₁ = 1·(4·12 - 2·4) = 40.",
+        "hi": "phi_n₂ - phi_n₁ = 40।"
+      },
+      "steps": {
+        "en": [
+          "phi_n₂ - phi_n₁ = 1·(4·12 - 2·4) = 40 ."
+        ],
+        "hi": [
+          "phi_n₂ - phi_n₁ = 40 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "phi_n₂ - phi_n₁ = 1·(4·18 - 2·6) = 60.",
+        "hi": "phi_n₂ - phi_n₁ = 60।"
+      },
+      "steps": {
+        "en": [
+          "phi_n₂ - phi_n₁ = 1·(4·18 - 2·6) = 60 ."
+        ],
+        "hi": [
+          "phi_n₂ - phi_n₁ = 60 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(20, 2) = 20×19/2 = 190. Adding 5 gives 195.",
+        "hi": "C(20, 2) = 20×19/2 = 190। इसमें 5 जोड़ने पर 195 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(20, 2) = 20×19/2 = 190. Adding 5 gives 195."
+        ],
+        "hi": [
+          "C(20, 2) = 20×19/2 = 190। इसमें 5 जोड़ने पर 195 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using tau_n = 1·e1_p·e2_p = 1×2×3 = 6 divisors.",
+        "hi": "सूत्र tau_n = 1·e1_p·e2_p से tau_n = 1×2×3 = 6 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Using tau_n = 1·e1_p·e2_p = 1×2×3 = 6 divisors."
+        ],
+        "hi": [
+          "सूत्र tau_n = 1·e1_p·e2_p से tau_n = 1×2×3 = 6 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using tau_n = 1·e1_p·e2_p = 1×3×4 = 12 divisors.",
+        "hi": "सूत्र tau_n = 1·e1_p·e2_p से tau_n = 1×3×4 = 12 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Using tau_n = 1·e1_p·e2_p = 1×3×4 = 12 divisors."
+        ],
+        "hi": [
+          "सूत्र tau_n = 1·e1_p·e2_p से tau_n = 1×3×4 = 12 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 19 and αβ = 5. Thus α² + β² = (19)² − 2(5) = 351.",
+        "hi": "यहाँ α + β = 19 तथा αβ = 5 है। अतः α² + β² = (19)² − 2(5) = 351।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 19 and αβ = 5. Thus α² + β² = (19)² − 2(5) = 351."
+        ],
+        "hi": [
+          "यहाँ α + β = 19 तथा αβ = 5 है। अतः α² + β² = (19)² − 2(5) = 351।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives e1_p = tau_n/(1·e2_p) = 10/(1×2) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर e1_p = tau_n/(1·e2_p) = 10/(1×2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives e1_p = tau_n/(1·e2_p) = 10/(1×2) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर e1_p = tau_n/(1·e2_p) = 10/(1×2) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives e1_p = tau_n/(1·e2_p) = 18/(1×3) = 6.",
+        "hi": "पुनर्व्यवस्थित करने पर e1_p = tau_n/(1·e2_p) = 18/(1×3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives e1_p = tau_n/(1·e2_p) = 18/(1×3) = 6 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर e1_p = tau_n/(1·e2_p) = 18/(1×3) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (21)(7) − (6)(1) = 147 − 6 = 141.",
+        "hi": "सारणिक = (21)(7) − (6)(1) = 147 − 6 = 141।"
+      },
+      "steps": {
+        "en": [
+          "det = (21)(7) − (6)(1) = 147 − 6 = 141."
+        ],
+        "hi": [
+          "सारणिक = (21)(7) − (6)(1) = 147 − 6 = 141।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving e2_p = tau_n/(1·e1_p) = 18/(1×3) = 6.",
+        "hi": "हल करने पर e2_p = tau_n/(1·e1_p) = 18/(1×3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Solving e2_p = tau_n/(1·e1_p) = 18/(1×3) = 6 ."
+        ],
+        "hi": [
+          "हल करने पर e2_p = tau_n/(1·e1_p) = 18/(1×3) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving e2_p = tau_n/(1·e1_p) = 12/(1×4) = 3.",
+        "hi": "हल करने पर e2_p = tau_n/(1·e1_p) = 12/(1×4) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Solving e2_p = tau_n/(1·e1_p) = 12/(1×4) = 3 ."
+        ],
+        "hi": [
+          "हल करने पर e2_p = tau_n/(1·e1_p) = 12/(1×4) = 3 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 2x². Evaluating from 0 to 7 gives 7³ + 2(7)² = 441.",
+        "hi": "प्रतिअवकलज x³ + 2x² है। 0 से 7 तक मान रखने पर 7³ + 2(7)² = 441 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 2x². Evaluating from 0 to 7 gives 7³ + 2(7)² = 441."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 2x² है। 0 से 7 तक मान रखने पर 7³ + 2(7)² = 441 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δtau_n = 1·(8 - 6)·2 = 4 divisors.",
+        "hi": "Δtau_n = 1·(8 - 6)·2 = 4 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Δtau_n = 1·(8 - 6)·2 = 4 divisors."
+        ],
+        "hi": [
+          "Δtau_n = 1·(8 - 6)·2 = 4 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δtau_n = 1·(9 - 7)·3 = 6 divisors.",
+        "hi": "Δtau_n = 1·(9 - 7)·3 = 6 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Δtau_n = 1·(9 - 7)·3 = 6 divisors."
+        ],
+        "hi": [
+          "Δtau_n = 1·(9 - 7)·3 = 6 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(7, 2) = 7×6/2 = 21. Adding 6 gives 27.",
+        "hi": "C(7, 2) = 7×6/2 = 21। इसमें 6 जोड़ने पर 27 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(7, 2) = 7×6/2 = 21. Adding 6 gives 27."
+        ],
+        "hi": [
+          "C(7, 2) = 7×6/2 = 21। इसमें 6 जोड़ने पर 27 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum tau_n_total = 1·(9 + 10)·2 = 38 divisors.",
+        "hi": "कुल tau_n_total = 1·(9 + 10)·2 = 38 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Sum tau_n_total = 1·(9 + 10)·2 = 38 divisors."
+        ],
+        "hi": [
+          "कुल tau_n_total = 1·(9 + 10)·2 = 38 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum tau_n_total = 1·(2 + 3)·9 = 45 divisors.",
+        "hi": "कुल tau_n_total = 1·(2 + 3)·9 = 45 divisors।"
+      },
+      "steps": {
+        "en": [
+          "Sum tau_n_total = 1·(2 + 3)·9 = 45 divisors."
+        ],
+        "hi": [
+          "कुल tau_n_total = 1·(2 + 3)·9 = 45 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 6 and αβ = 6. Thus α² + β² = (6)² − 2(6) = 24.",
+        "hi": "यहाँ α + β = 6 तथा αβ = 6 है। अतः α² + β² = (6)² − 2(6) = 24।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 6 and αβ = 6. Thus α² + β² = (6)² − 2(6) = 24."
+        ],
+        "hi": [
+          "यहाँ α + β = 6 तथा αβ = 6 है। अतः α² + β² = (6)² − 2(6) = 24।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio tau_n'/tau_n = 2 × 3 = 6.",
+        "hi": "अनुपात tau_n'/tau_n = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio tau_n'/tau_n = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात tau_n'/tau_n = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio tau_n'/tau_n = 3 × 4 = 12.",
+        "hi": "अनुपात tau_n'/tau_n = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio tau_n'/tau_n = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात tau_n'/tau_n = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (8)(8) − (6)(1) = 64 − 6 = 58.",
+        "hi": "सारणिक = (8)(8) − (6)(1) = 64 − 6 = 58।"
+      },
+      "steps": {
+        "en": [
+          "det = (8)(8) − (6)(1) = 64 − 6 = 58."
+        ],
+        "hi": [
+          "सारणिक = (8)(8) − (6)(1) = 64 − 6 = 58।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence tau_n ∝ e1_p gives Δtau_n/tau_n = 15%.",
+        "hi": "रेखीय निर्भरता tau_n ∝ e1_p से Δtau_n/tau_n = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence tau_n ∝ e1_p gives Δtau_n/tau_n = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता tau_n ∝ e1_p से Δtau_n/tau_n = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence tau_n ∝ e1_p gives Δtau_n/tau_n = 25%.",
+        "hi": "रेखीय निर्भरता tau_n ∝ e1_p से Δtau_n/tau_n = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence tau_n ∝ e1_p gives Δtau_n/tau_n = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता tau_n ∝ e1_p से Δtau_n/tau_n = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 6x². Evaluating from 0 to 7 gives 7³ + 6(7)² = 637.",
+        "hi": "प्रतिअवकलज x³ + 6x² है। 0 से 7 तक मान रखने पर 7³ + 6(7)² = 637 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 6x². Evaluating from 0 to 7 gives 7³ + 6(7)² = 637."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 6x² है। 0 से 7 तक मान रखने पर 7³ + 6(7)² = 637 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tau_n₂ - tau_n₁ = 1·(4·9 - 2·3) = 30 divisors.",
+        "hi": "tau_n₂ - tau_n₁ = 30 divisors।"
+      },
+      "steps": {
+        "en": [
+          "tau_n₂ - tau_n₁ = 1·(4·9 - 2·3) = 30 divisors."
+        ],
+        "hi": [
+          "tau_n₂ - tau_n₁ = 30 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tau_n₂ - tau_n₁ = 1·(6·12 - 3·4) = 60 divisors.",
+        "hi": "tau_n₂ - tau_n₁ = 60 divisors।"
+      },
+      "steps": {
+        "en": [
+          "tau_n₂ - tau_n₁ = 1·(6·12 - 3·4) = 60 divisors."
+        ],
+        "hi": [
+          "tau_n₂ - tau_n₁ = 60 divisors।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(11, 2) = 11×10/2 = 55. Adding 6 gives 61.",
+        "hi": "C(11, 2) = 11×10/2 = 55। इसमें 6 जोड़ने पर 61 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(11, 2) = 11×10/2 = 55. Adding 6 gives 61."
+        ],
+        "hi": [
+          "C(11, 2) = 11×10/2 = 55। इसमें 6 जोड़ने पर 61 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using rem_p = 1·r1·r2 = 1×2×3 = 6.",
+        "hi": "सूत्र rem_p = 1·r1·r2 से rem_p = 1×2×3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Using rem_p = 1·r1·r2 = 1×2×3 = 6 ."
+        ],
+        "hi": [
+          "सूत्र rem_p = 1·r1·r2 से rem_p = 1×2×3 = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using rem_p = 1·r1·r2 = 1×3×4 = 12.",
+        "hi": "सूत्र rem_p = 1·r1·r2 से rem_p = 1×3×4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Using rem_p = 1·r1·r2 = 1×3×4 = 12 ."
+        ],
+        "hi": [
+          "सूत्र rem_p = 1·r1·r2 से rem_p = 1×3×4 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 10 and αβ = 6. Thus α² + β² = (10)² − 2(6) = 88.",
+        "hi": "यहाँ α + β = 10 तथा αβ = 6 है। अतः α² + β² = (10)² − 2(6) = 88।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 10 and αβ = 6. Thus α² + β² = (10)² − 2(6) = 88."
+        ],
+        "hi": [
+          "यहाँ α + β = 10 तथा αβ = 6 है। अतः α² + β² = (10)² − 2(6) = 88।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives r1 = rem_p/(1·r2) = 15/(1×3) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर r1 = rem_p/(1·r2) = 15/(1×3) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives r1 = rem_p/(1·r2) = 15/(1×3) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर r1 = rem_p/(1·r2) = 15/(1×3) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives r1 = rem_p/(1·r2) = 10/(1×5) = 2.",
+        "hi": "पुनर्व्यवस्थित करने पर r1 = rem_p/(1·r2) = 10/(1×5) = 2।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives r1 = rem_p/(1·r2) = 10/(1×5) = 2 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर r1 = rem_p/(1·r2) = 10/(1×5) = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (12)(8) − (6)(1) = 96 − 6 = 90.",
+        "hi": "सारणिक = (12)(8) − (6)(1) = 96 − 6 = 90।"
+      },
+      "steps": {
+        "en": [
+          "det = (12)(8) − (6)(1) = 96 − 6 = 90."
+        ],
+        "hi": [
+          "सारणिक = (12)(8) − (6)(1) = 96 − 6 = 90।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving r2 = rem_p/(1·r1) = 12/(1×4) = 3.",
+        "hi": "हल करने पर r2 = rem_p/(1·r1) = 12/(1×4) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Solving r2 = rem_p/(1·r1) = 12/(1×4) = 3 ."
+        ],
+        "hi": [
+          "हल करने पर r2 = rem_p/(1·r1) = 12/(1×4) = 3 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving r2 = rem_p/(1·r1) = 10/(1×5) = 2.",
+        "hi": "हल करने पर r2 = rem_p/(1·r1) = 10/(1×5) = 2।"
+      },
+      "steps": {
+        "en": [
+          "Solving r2 = rem_p/(1·r1) = 10/(1×5) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर r2 = rem_p/(1·r1) = 10/(1×5) = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 10x². Evaluating from 0 to 7 gives 7³ + 10(7)² = 833.",
+        "hi": "प्रतिअवकलज x³ + 10x² है। 0 से 7 तक मान रखने पर 7³ + 10(7)² = 833 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 10x². Evaluating from 0 to 7 gives 7³ + 10(7)² = 833."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 10x² है। 0 से 7 तक मान रखने पर 7³ + 10(7)² = 833 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δrem_p = 1·(9 - 7)·2 = 4.",
+        "hi": "Δrem_p = 1·(9 - 7)·2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Δrem_p = 1·(9 - 7)·2 = 4 ."
+        ],
+        "hi": [
+          "Δrem_p = 1·(9 - 7)·2 = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δrem_p = 1·(4 - 2)·7 = 14.",
+        "hi": "Δrem_p = 1·(4 - 2)·7 = 14।"
+      },
+      "steps": {
+        "en": [
+          "Δrem_p = 1·(4 - 2)·7 = 14 ."
+        ],
+        "hi": [
+          "Δrem_p = 1·(4 - 2)·7 = 14 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(15, 2) = 15×14/2 = 105. Adding 6 gives 111.",
+        "hi": "C(15, 2) = 15×14/2 = 105। इसमें 6 जोड़ने पर 111 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(15, 2) = 15×14/2 = 105. Adding 6 gives 111."
+        ],
+        "hi": [
+          "C(15, 2) = 15×14/2 = 105। इसमें 6 जोड़ने पर 111 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum rem_p_total = 1·(4 + 5)·4 = 36.",
+        "hi": "कुल rem_p_total = 1·(4 + 5)·4 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Sum rem_p_total = 1·(4 + 5)·4 = 36 ."
+        ],
+        "hi": [
+          "कुल rem_p_total = 1·(4 + 5)·4 = 36 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum rem_p_total = 1·(5 + 6)·4 = 44.",
+        "hi": "कुल rem_p_total = 1·(5 + 6)·4 = 44।"
+      },
+      "steps": {
+        "en": [
+          "Sum rem_p_total = 1·(5 + 6)·4 = 44 ."
+        ],
+        "hi": [
+          "कुल rem_p_total = 1·(5 + 6)·4 = 44 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 14 and αβ = 6. Thus α² + β² = (14)² − 2(6) = 184.",
+        "hi": "यहाँ α + β = 14 तथा αβ = 6 है। अतः α² + β² = (14)² − 2(6) = 184।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 14 and αβ = 6. Thus α² + β² = (14)² − 2(6) = 184."
+        ],
+        "hi": [
+          "यहाँ α + β = 14 तथा αβ = 6 है। अतः α² + β² = (14)² − 2(6) = 184।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio rem_p'/rem_p = 2 × 3 = 6.",
+        "hi": "अनुपात rem_p'/rem_p = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio rem_p'/rem_p = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात rem_p'/rem_p = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio rem_p'/rem_p = 3 × 4 = 12.",
+        "hi": "अनुपात rem_p'/rem_p = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio rem_p'/rem_p = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात rem_p'/rem_p = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (16)(8) − (6)(1) = 128 − 6 = 122.",
+        "hi": "सारणिक = (16)(8) − (6)(1) = 128 − 6 = 122।"
+      },
+      "steps": {
+        "en": [
+          "det = (16)(8) − (6)(1) = 128 − 6 = 122."
+        ],
+        "hi": [
+          "सारणिक = (16)(8) − (6)(1) = 128 − 6 = 122।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence rem_p ∝ r1 gives Δrem_p/rem_p = 15%.",
+        "hi": "रेखीय निर्भरता rem_p ∝ r1 से Δrem_p/rem_p = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence rem_p ∝ r1 gives Δrem_p/rem_p = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता rem_p ∝ r1 से Δrem_p/rem_p = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence rem_p ∝ r1 gives Δrem_p/rem_p = 25%.",
+        "hi": "रेखीय निर्भरता rem_p ∝ r1 से Δrem_p/rem_p = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence rem_p ∝ r1 gives Δrem_p/rem_p = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता rem_p ∝ r1 से Δrem_p/rem_p = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 14x². Evaluating from 0 to 7 gives 7³ + 14(7)² = 1029.",
+        "hi": "प्रतिअवकलज x³ + 14x² है। 0 से 7 तक मान रखने पर 7³ + 14(7)² = 1029 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 14x². Evaluating from 0 to 7 gives 7³ + 14(7)² = 1029."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 14x² है। 0 से 7 तक मान रखने पर 7³ + 14(7)² = 1029 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "rem_p₂ - rem_p₁ = 1·(4·9 - 2·3) = 30.",
+        "hi": "rem_p₂ - rem_p₁ = 30।"
+      },
+      "steps": {
+        "en": [
+          "rem_p₂ - rem_p₁ = 1·(4·9 - 2·3) = 30 ."
+        ],
+        "hi": [
+          "rem_p₂ - rem_p₁ = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "rem_p₂ - rem_p₁ = 1·(6·12 - 3·4) = 60.",
+        "hi": "rem_p₂ - rem_p₁ = 60।"
+      },
+      "steps": {
+        "en": [
+          "rem_p₂ - rem_p₁ = 1·(6·12 - 3·4) = 60 ."
+        ],
+        "hi": [
+          "rem_p₂ - rem_p₁ = 60 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(19, 2) = 19×18/2 = 171. Adding 6 gives 177.",
+        "hi": "C(19, 2) = 19×18/2 = 171। इसमें 6 जोड़ने पर 177 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(19, 2) = 19×18/2 = 171. Adding 6 gives 177."
+        ],
+        "hi": [
+          "C(19, 2) = 19×18/2 = 171। इसमें 6 जोड़ने पर 177 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using S_con = 1·k_n·m_mid = 1×3×5 = 15.",
+        "hi": "सूत्र S_con = 1·k_n·m_mid से S_con = 1×3×5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Using S_con = 1·k_n·m_mid = 1×3×5 = 15 ."
+        ],
+        "hi": [
+          "सूत्र S_con = 1·k_n·m_mid से S_con = 1×3×5 = 15 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using S_con = 1·k_n·m_mid = 1×3×7 = 21.",
+        "hi": "सूत्र S_con = 1·k_n·m_mid से S_con = 1×3×7 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Using S_con = 1·k_n·m_mid = 1×3×7 = 21 ."
+        ],
+        "hi": [
+          "सूत्र S_con = 1·k_n·m_mid से S_con = 1×3×7 = 21 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 18 and αβ = 6. Thus α² + β² = (18)² − 2(6) = 312.",
+        "hi": "यहाँ α + β = 18 तथा αβ = 6 है। अतः α² + β² = (18)² − 2(6) = 312।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 18 and αβ = 6. Thus α² + β² = (18)² − 2(6) = 312."
+        ],
+        "hi": [
+          "यहाँ α + β = 18 तथा αβ = 6 है। अतः α² + β² = (18)² − 2(6) = 312।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives k_n = S_con/(1·m_mid) = 20/(1×4) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर k_n = S_con/(1·m_mid) = 20/(1×4) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_n = S_con/(1·m_mid) = 20/(1×4) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_n = S_con/(1·m_mid) = 20/(1×4) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives k_n = S_con/(1·m_mid) = 30/(1×6) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर k_n = S_con/(1·m_mid) = 30/(1×6) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_n = S_con/(1·m_mid) = 30/(1×6) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_n = S_con/(1·m_mid) = 30/(1×6) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (20)(8) − (6)(1) = 160 − 6 = 154.",
+        "hi": "सारणिक = (20)(8) − (6)(1) = 160 − 6 = 154।"
+      },
+      "steps": {
+        "en": [
+          "det = (20)(8) − (6)(1) = 160 − 6 = 154."
+        ],
+        "hi": [
+          "सारणिक = (20)(8) − (6)(1) = 160 − 6 = 154।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving m_mid = S_con/(1·k_n) = 35/(1×7) = 5.",
+        "hi": "हल करने पर m_mid = S_con/(1·k_n) = 35/(1×7) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Solving m_mid = S_con/(1·k_n) = 35/(1×7) = 5 ."
+        ],
+        "hi": [
+          "हल करने पर m_mid = S_con/(1·k_n) = 35/(1×7) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving m_mid = S_con/(1·k_n) = 49/(1×7) = 7.",
+        "hi": "हल करने पर m_mid = S_con/(1·k_n) = 49/(1×7) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Solving m_mid = S_con/(1·k_n) = 49/(1×7) = 7 ."
+        ],
+        "hi": [
+          "हल करने पर m_mid = S_con/(1·k_n) = 49/(1×7) = 7 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 18x². Evaluating from 0 to 7 gives 7³ + 18(7)² = 1225.",
+        "hi": "प्रतिअवकलज x³ + 18x² है। 0 से 7 तक मान रखने पर 7³ + 18(7)² = 1225 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 18x². Evaluating from 0 to 7 gives 7³ + 18(7)² = 1225."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 18x² है। 0 से 7 तक मान रखने पर 7³ + 18(7)² = 1225 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔS_con = 1·(11 - 9)·4 = 8.",
+        "hi": "ΔS_con = 1·(11 - 9)·4 = 8।"
+      },
+      "steps": {
+        "en": [
+          "ΔS_con = 1·(11 - 9)·4 = 8 ."
+        ],
+        "hi": [
+          "ΔS_con = 1·(11 - 9)·4 = 8 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔS_con = 1·(11 - 9)·6 = 12.",
+        "hi": "ΔS_con = 1·(11 - 9)·6 = 12।"
+      },
+      "steps": {
+        "en": [
+          "ΔS_con = 1·(11 - 9)·6 = 12 ."
+        ],
+        "hi": [
+          "ΔS_con = 1·(11 - 9)·6 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(6, 2) = 6×5/2 = 15. Adding 7 gives 22.",
+        "hi": "C(6, 2) = 6×5/2 = 15। इसमें 7 जोड़ने पर 22 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(6, 2) = 6×5/2 = 15. Adding 7 gives 22."
+        ],
+        "hi": [
+          "C(6, 2) = 6×5/2 = 15। इसमें 7 जोड़ने पर 22 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum S_con_total = 1·(11 + 12)·3 = 69.",
+        "hi": "कुल S_con_total = 1·(11 + 12)·3 = 69।"
+      },
+      "steps": {
+        "en": [
+          "Sum S_con_total = 1·(11 + 12)·3 = 69 ."
+        ],
+        "hi": [
+          "कुल S_con_total = 1·(11 + 12)·3 = 69 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum S_con_total = 1·(11 + 12)·5 = 115.",
+        "hi": "कुल S_con_total = 1·(11 + 12)·5 = 115।"
+      },
+      "steps": {
+        "en": [
+          "Sum S_con_total = 1·(11 + 12)·5 = 115 ."
+        ],
+        "hi": [
+          "कुल S_con_total = 1·(11 + 12)·5 = 115 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 5 and αβ = 7. Thus α² + β² = (5)² − 2(7) = 11.",
+        "hi": "यहाँ α + β = 5 तथा αβ = 7 है। अतः α² + β² = (5)² − 2(7) = 11।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 5 and αβ = 7. Thus α² + β² = (5)² − 2(7) = 11."
+        ],
+        "hi": [
+          "यहाँ α + β = 5 तथा αβ = 7 है। अतः α² + β² = (5)² − 2(7) = 11।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio S_con'/S_con = 2 × 3 = 6.",
+        "hi": "अनुपात S_con'/S_con = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio S_con'/S_con = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात S_con'/S_con = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio S_con'/S_con = 3 × 4 = 12.",
+        "hi": "अनुपात S_con'/S_con = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio S_con'/S_con = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात S_con'/S_con = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (7)(9) − (6)(1) = 63 − 6 = 57.",
+        "hi": "सारणिक = (7)(9) − (6)(1) = 63 − 6 = 57।"
+      },
+      "steps": {
+        "en": [
+          "det = (7)(9) − (6)(1) = 63 − 6 = 57."
+        ],
+        "hi": [
+          "सारणिक = (7)(9) − (6)(1) = 63 − 6 = 57।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence S_con ∝ k_n gives ΔS_con/S_con = 15%.",
+        "hi": "रेखीय निर्भरता S_con ∝ k_n से ΔS_con/S_con = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence S_con ∝ k_n gives ΔS_con/S_con = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता S_con ∝ k_n से ΔS_con/S_con = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence S_con ∝ k_n gives ΔS_con/S_con = 25%.",
+        "hi": "रेखीय निर्भरता S_con ∝ k_n से ΔS_con/S_con = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence S_con ∝ k_n gives ΔS_con/S_con = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता S_con ∝ k_n से ΔS_con/S_con = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 5x². Evaluating from 0 to 7 gives 7³ + 5(7)² = 588.",
+        "hi": "प्रतिअवकलज x³ + 5x² है। 0 से 7 तक मान रखने पर 7³ + 5(7)² = 588 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 5x². Evaluating from 0 to 7 gives 7³ + 5(7)² = 588."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 5x² है। 0 से 7 तक मान रखने पर 7³ + 5(7)² = 588 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_con₂ - S_con₁ = 1·(6·15 - 3·5) = 75.",
+        "hi": "S_con₂ - S_con₁ = 75।"
+      },
+      "steps": {
+        "en": [
+          "S_con₂ - S_con₁ = 1·(6·15 - 3·5) = 75 ."
+        ],
+        "hi": [
+          "S_con₂ - S_con₁ = 75 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S_con₂ - S_con₁ = 1·(6·21 - 3·7) = 105.",
+        "hi": "S_con₂ - S_con₁ = 105।"
+      },
+      "steps": {
+        "en": [
+          "S_con₂ - S_con₁ = 1·(6·21 - 3·7) = 105 ."
+        ],
+        "hi": [
+          "S_con₂ - S_con₁ = 105 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(10, 2) = 10×9/2 = 45. Adding 7 gives 52.",
+        "hi": "C(10, 2) = 10×9/2 = 45। इसमें 7 जोड़ने पर 52 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(10, 2) = 10×9/2 = 45. Adding 7 gives 52."
+        ],
+        "hi": [
+          "C(10, 2) = 10×9/2 = 45। इसमें 7 जोड़ने पर 52 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Formula sum_odd = 1·n_odd²·k_1 = 1×3²×1 = 9 .",
+        "hi": "सूत्र sum_odd = 1·n_odd²·k_1 = 9 ।"
+      },
+      "steps": {
+        "en": [
+          "Formula sum_odd = 1·n_odd²·k_1 = 1×3²×1 = 9 ."
+        ],
+        "hi": [
+          "सूत्र sum_odd = 1·n_odd²·k_1 = 9 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Formula sum_odd = 1·n_odd²·k_1 = 1×4²×1 = 16 .",
+        "hi": "सूत्र sum_odd = 1·n_odd²·k_1 = 16 ।"
+      },
+      "steps": {
+        "en": [
+          "Formula sum_odd = 1·n_odd²·k_1 = 1×4²×1 = 16 ."
+        ],
+        "hi": [
+          "सूत्र sum_odd = 1·n_odd²·k_1 = 16 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 9 and αβ = 7. Thus α² + β² = (9)² − 2(7) = 67.",
+        "hi": "यहाँ α + β = 9 तथा αβ = 7 है। अतः α² + β² = (9)² − 2(7) = 67।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 9 and αβ = 7. Thus α² + β² = (9)² − 2(7) = 67."
+        ],
+        "hi": [
+          "यहाँ α + β = 9 तथा αβ = 7 है। अतः α² + β² = (9)² − 2(7) = 67।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Taking square root: n_odd = √(sum_odd/(1·k_1)) = 6 .",
+        "hi": "वर्गमूल लेने पर: n_odd = √(sum_odd/(1·k_1)) = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: n_odd = √(sum_odd/(1·k_1)) = 6 ."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: n_odd = √(sum_odd/(1·k_1)) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: n_odd = √(sum_odd/(1·k_1)) = 7 .",
+        "hi": "वर्गमूल लेने पर: n_odd = √(sum_odd/(1·k_1)) = 7 ।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: n_odd = √(sum_odd/(1·k_1)) = 7 ."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: n_odd = √(sum_odd/(1·k_1)) = 7 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (11)(9) − (6)(1) = 99 − 6 = 93.",
+        "hi": "सारणिक = (11)(9) − (6)(1) = 99 − 6 = 93।"
+      },
+      "steps": {
+        "en": [
+          "det = (11)(9) − (6)(1) = 99 − 6 = 93."
+        ],
+        "hi": [
+          "सारणिक = (11)(9) − (6)(1) = 99 − 6 = 93।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing gives k_1 = sum_odd/(1·n_odd²) = 1 .",
+        "hi": "भाग देने पर k_1 = sum_odd/(1·n_odd²) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_1 = sum_odd/(1·n_odd²) = 1 ."
+        ],
+        "hi": [
+          "भाग देने पर k_1 = sum_odd/(1·n_odd²) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing gives k_1 = sum_odd/(1·n_odd²) = 1 .",
+        "hi": "भाग देने पर k_1 = sum_odd/(1·n_odd²) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_1 = sum_odd/(1·n_odd²) = 1 ."
+        ],
+        "hi": [
+          "भाग देने पर k_1 = sum_odd/(1·n_odd²) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 9x². Evaluating from 0 to 7 gives 7³ + 9(7)² = 784.",
+        "hi": "प्रतिअवकलज x³ + 9x² है। 0 से 7 तक मान रखने पर 7³ + 9(7)² = 784 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 9x². Evaluating from 0 to 7 gives 7³ + 9(7)² = 784."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 9x² है। 0 से 7 तक मान रखने पर 7³ + 9(7)² = 784 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Quadratic dependence sum_odd ∝ n_odd² gives factor 2² = 4.",
+        "hi": "द्विघात निर्भरता sum_odd ∝ n_odd² से गुणक 2² = 4।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence sum_odd ∝ n_odd² gives factor 2² = 4."
+        ],
+        "hi": [
+          "द्विघात निर्भरता sum_odd ∝ n_odd² से गुणक 2² = 4।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Quadratic dependence sum_odd ∝ n_odd² gives factor 3² = 9.",
+        "hi": "द्विघात निर्भरता sum_odd ∝ n_odd² से गुणक 3² = 9।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence sum_odd ∝ n_odd² gives factor 3² = 9."
+        ],
+        "hi": [
+          "द्विघात निर्भरता sum_odd ∝ n_odd² से गुणक 3² = 9।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(14, 2) = 14×13/2 = 91. Adding 7 gives 98.",
+        "hi": "C(14, 2) = 14×13/2 = 91। इसमें 7 जोड़ने पर 98 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(14, 2) = 14×13/2 = 91. Adding 7 gives 98."
+        ],
+        "hi": [
+          "C(14, 2) = 14×13/2 = 91। इसमें 7 जोड़ने पर 98 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Percentage change = (1 + 10/100)²×100 - 100 = 21%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 10/100)²×100 - 100 = 21%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Percentage change = (1 + 20/100)²×100 - 100 = 44%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 20/100)²×100 - 100 = 44%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 13 and αβ = 7. Thus α² + β² = (13)² − 2(7) = 155.",
+        "hi": "यहाँ α + β = 13 तथा αβ = 7 है। अतः α² + β² = (13)² − 2(7) = 155।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 13 and αβ = 7. Thus α² + β² = (13)² − 2(7) = 155."
+        ],
+        "hi": [
+          "यहाँ α + β = 13 तथा αβ = 7 है। अतः α² + β² = (13)² − 2(7) = 155।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using N_sq = 1·p_f·sq_f = 1×2×4 = 8.",
+        "hi": "सूत्र N_sq = 1·p_f·sq_f से N_sq = 1×2×4 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Using N_sq = 1·p_f·sq_f = 1×2×4 = 8 ."
+        ],
+        "hi": [
+          "सूत्र N_sq = 1·p_f·sq_f से N_sq = 1×2×4 = 8 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using N_sq = 1·p_f·sq_f = 1×3×4 = 12.",
+        "hi": "सूत्र N_sq = 1·p_f·sq_f से N_sq = 1×3×4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Using N_sq = 1·p_f·sq_f = 1×3×4 = 12 ."
+        ],
+        "hi": [
+          "सूत्र N_sq = 1·p_f·sq_f से N_sq = 1×3×4 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (15)(9) − (6)(1) = 135 − 6 = 129.",
+        "hi": "सारणिक = (15)(9) − (6)(1) = 135 − 6 = 129।"
+      },
+      "steps": {
+        "en": [
+          "det = (15)(9) − (6)(1) = 135 − 6 = 129."
+        ],
+        "hi": [
+          "सारणिक = (15)(9) − (6)(1) = 135 − 6 = 129।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives p_f = N_sq/(1·sq_f) = 28/(1×4) = 7.",
+        "hi": "पुनर्व्यवस्थित करने पर p_f = N_sq/(1·sq_f) = 28/(1×4) = 7।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p_f = N_sq/(1·sq_f) = 28/(1×4) = 7 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p_f = N_sq/(1·sq_f) = 28/(1×4) = 7 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives p_f = N_sq/(1·sq_f) = 18/(1×9) = 2.",
+        "hi": "पुनर्व्यवस्थित करने पर p_f = N_sq/(1·sq_f) = 18/(1×9) = 2।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p_f = N_sq/(1·sq_f) = 18/(1×9) = 2 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p_f = N_sq/(1·sq_f) = 18/(1×9) = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 13x². Evaluating from 0 to 7 gives 7³ + 13(7)² = 980.",
+        "hi": "प्रतिअवकलज x³ + 13x² है। 0 से 7 तक मान रखने पर 7³ + 13(7)² = 980 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 13x². Evaluating from 0 to 7 gives 7³ + 13(7)² = 980."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 13x² है। 0 से 7 तक मान रखने पर 7³ + 13(7)² = 980 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving sq_f = N_sq/(1·p_f) = 45/(1×5) = 9.",
+        "hi": "हल करने पर sq_f = N_sq/(1·p_f) = 45/(1×5) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Solving sq_f = N_sq/(1·p_f) = 45/(1×5) = 9 ."
+        ],
+        "hi": [
+          "हल करने पर sq_f = N_sq/(1·p_f) = 45/(1×5) = 9 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving sq_f = N_sq/(1·p_f) = 63/(1×7) = 9.",
+        "hi": "हल करने पर sq_f = N_sq/(1·p_f) = 63/(1×7) = 9।"
+      },
+      "steps": {
+        "en": [
+          "Solving sq_f = N_sq/(1·p_f) = 63/(1×7) = 9 ."
+        ],
+        "hi": [
+          "हल करने पर sq_f = N_sq/(1·p_f) = 63/(1×7) = 9 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(18, 2) = 18×17/2 = 153. Adding 7 gives 160.",
+        "hi": "C(18, 2) = 18×17/2 = 153। इसमें 7 जोड़ने पर 160 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(18, 2) = 18×17/2 = 153. Adding 7 gives 160."
+        ],
+        "hi": [
+          "C(18, 2) = 18×17/2 = 153। इसमें 7 जोड़ने पर 160 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔN_sq = 1·(5 - 3)·16 = 32.",
+        "hi": "ΔN_sq = 1·(5 - 3)·16 = 32।"
+      },
+      "steps": {
+        "en": [
+          "ΔN_sq = 1·(5 - 3)·16 = 32 ."
+        ],
+        "hi": [
+          "ΔN_sq = 1·(5 - 3)·16 = 32 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔN_sq = 1·(7 - 5)·16 = 32.",
+        "hi": "ΔN_sq = 1·(7 - 5)·16 = 32।"
+      },
+      "steps": {
+        "en": [
+          "ΔN_sq = 1·(7 - 5)·16 = 32 ."
+        ],
+        "hi": [
+          "ΔN_sq = 1·(7 - 5)·16 = 32 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 17 and αβ = 7. Thus α² + β² = (17)² − 2(7) = 275.",
+        "hi": "यहाँ α + β = 17 तथा αβ = 7 है। अतः α² + β² = (17)² − 2(7) = 275।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 17 and αβ = 7. Thus α² + β² = (17)² − 2(7) = 275."
+        ],
+        "hi": [
+          "यहाँ α + β = 17 तथा αβ = 7 है। अतः α² + β² = (17)² − 2(7) = 275।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum N_sq_total = 1·(2 + 3)·25 = 125.",
+        "hi": "कुल N_sq_total = 1·(2 + 3)·25 = 125।"
+      },
+      "steps": {
+        "en": [
+          "Sum N_sq_total = 1·(2 + 3)·25 = 125 ."
+        ],
+        "hi": [
+          "कुल N_sq_total = 1·(2 + 3)·25 = 125 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum N_sq_total = 1·(3 + 4)·25 = 175.",
+        "hi": "कुल N_sq_total = 1·(3 + 4)·25 = 175।"
+      },
+      "steps": {
+        "en": [
+          "Sum N_sq_total = 1·(3 + 4)·25 = 175 ."
+        ],
+        "hi": [
+          "कुल N_sq_total = 1·(3 + 4)·25 = 175 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (19)(9) − (6)(1) = 171 − 6 = 165.",
+        "hi": "सारणिक = (19)(9) − (6)(1) = 171 − 6 = 165।"
+      },
+      "steps": {
+        "en": [
+          "det = (19)(9) − (6)(1) = 171 − 6 = 165."
+        ],
+        "hi": [
+          "सारणिक = (19)(9) − (6)(1) = 171 − 6 = 165।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio N_sq'/N_sq = 2 × 3 = 6.",
+        "hi": "अनुपात N_sq'/N_sq = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio N_sq'/N_sq = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात N_sq'/N_sq = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio N_sq'/N_sq = 3 × 4 = 12.",
+        "hi": "अनुपात N_sq'/N_sq = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio N_sq'/N_sq = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात N_sq'/N_sq = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 17x². Evaluating from 0 to 7 gives 7³ + 17(7)² = 1176.",
+        "hi": "प्रतिअवकलज x³ + 17x² है। 0 से 7 तक मान रखने पर 7³ + 17(7)² = 1176 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 17x². Evaluating from 0 to 7 gives 7³ + 17(7)² = 1176."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 17x² है। 0 से 7 तक मान रखने पर 7³ + 17(7)² = 1176 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence N_sq ∝ p_f gives ΔN_sq/N_sq = 15%.",
+        "hi": "रेखीय निर्भरता N_sq ∝ p_f से ΔN_sq/N_sq = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence N_sq ∝ p_f gives ΔN_sq/N_sq = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता N_sq ∝ p_f से ΔN_sq/N_sq = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence N_sq ∝ p_f gives ΔN_sq/N_sq = 25%.",
+        "hi": "रेखीय निर्भरता N_sq ∝ p_f से ΔN_sq/N_sq = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence N_sq ∝ p_f gives ΔN_sq/N_sq = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता N_sq ∝ p_f से ΔN_sq/N_sq = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(22, 2) = 22×21/2 = 231. Adding 7 gives 238.",
+        "hi": "C(22, 2) = 22×21/2 = 231। इसमें 7 जोड़ने पर 238 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(22, 2) = 22×21/2 = 231. Adding 7 gives 238."
+        ],
+        "hi": [
+          "C(22, 2) = 22×21/2 = 231। इसमें 7 जोड़ने पर 238 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "N_sq₂ - N_sq₁ = 1·(4·12 - 2·4) = 40.",
+        "hi": "N_sq₂ - N_sq₁ = 40।"
+      },
+      "steps": {
+        "en": [
+          "N_sq₂ - N_sq₁ = 1·(4·12 - 2·4) = 40 ."
+        ],
+        "hi": [
+          "N_sq₂ - N_sq₁ = 40 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "N_sq₂ - N_sq₁ = 1·(6·12 - 3·4) = 60.",
+        "hi": "N_sq₂ - N_sq₁ = 60।"
+      },
+      "steps": {
+        "en": [
+          "N_sq₂ - N_sq₁ = 1·(6·12 - 3·4) = 60 ."
+        ],
+        "hi": [
+          "N_sq₂ - N_sq₁ = 60 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 4 and αβ = 8. Thus α² + β² = (4)² − 2(8) = 0.",
+        "hi": "यहाँ α + β = 4 तथा αβ = 8 है। अतः α² + β² = (4)² − 2(8) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 4 and αβ = 8. Thus α² + β² = (4)² − 2(8) = 0."
+        ],
+        "hi": [
+          "यहाँ α + β = 4 तथा αβ = 8 है। अतः α² + β² = (4)² − 2(8) = 0।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "k_mult = 20/2 = 10.",
+        "hi": "k_mult = 20/2 = 10।"
+      },
+      "steps": {
+        "en": [
+          "k_mult = 20/2 = 10 ."
+        ],
+        "hi": [
+          "k_mult = 20/2 = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "k_mult = 30/3 = 10.",
+        "hi": "k_mult = 30/3 = 10।"
+      },
+      "steps": {
+        "en": [
+          "k_mult = 30/3 = 10 ."
+        ],
+        "hi": [
+          "k_mult = 30/3 = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (6)(10) − (6)(1) = 60 − 6 = 54.",
+        "hi": "सारणिक = (6)(10) − (6)(1) = 60 − 6 = 54।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(10) − (6)(1) = 60 − 6 = 54."
+        ],
+        "hi": [
+          "सारणिक = (6)(10) − (6)(1) = 60 − 6 = 54।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From N_lim = k_mult·d_div = 12×2 = 24.",
+        "hi": "N_lim = k_mult·d_div = 24।"
+      },
+      "steps": {
+        "en": [
+          "From N_lim = k_mult·d_div = 12×2 = 24 ."
+        ],
+        "hi": [
+          "N_lim = k_mult·d_div = 24 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From N_lim = k_mult·d_div = 12×3 = 36.",
+        "hi": "N_lim = k_mult·d_div = 36।"
+      },
+      "steps": {
+        "en": [
+          "From N_lim = k_mult·d_div = 12×3 = 36 ."
+        ],
+        "hi": [
+          "N_lim = k_mult·d_div = 36 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 4x². Evaluating from 0 to 7 gives 7³ + 4(7)² = 539.",
+        "hi": "प्रतिअवकलज x³ + 4x² है। 0 से 7 तक मान रखने पर 7³ + 4(7)² = 539 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 4x². Evaluating from 0 to 7 gives 7³ + 4(7)² = 539."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 4x² है। 0 से 7 तक मान रखने पर 7³ + 4(7)² = 539 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives d_div = N_lim/k_mult = 30/15 = 2.",
+        "hi": "व्युत्क्रम से d_div = 2।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives d_div = N_lim/k_mult = 30/15 = 2 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से d_div = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting gives d_div = N_lim/k_mult = 45/15 = 3.",
+        "hi": "व्युत्क्रम से d_div = 3।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives d_div = N_lim/k_mult = 45/15 = 3 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से d_div = 3 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(9, 2) = 9×8/2 = 36. Adding 8 gives 44.",
+        "hi": "C(9, 2) = 9×8/2 = 36। इसमें 8 जोड़ने पर 44 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(9, 2) = 9×8/2 = 36. Adding 8 gives 44."
+        ],
+        "hi": [
+          "C(9, 2) = 9×8/2 = 36। इसमें 8 जोड़ने पर 44 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since k_mult ∝ 1/d_div, k_mult' = 40/2 = 20.",
+        "hi": "चूँकि k_mult ∝ 1/d_div, k_mult' = 40/2 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Since k_mult ∝ 1/d_div, k_mult' = 40/2 = 20 ."
+        ],
+        "hi": [
+          "चूँकि k_mult ∝ 1/d_div, k_mult' = 40/2 = 20 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since k_mult ∝ 1/d_div, k_mult' = 60/3 = 20.",
+        "hi": "चूँकि k_mult ∝ 1/d_div, k_mult' = 60/3 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Since k_mult ∝ 1/d_div, k_mult' = 60/3 = 20 ."
+        ],
+        "hi": [
+          "चूँकि k_mult ∝ 1/d_div, k_mult' = 60/3 = 20 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 8 and αβ = 8. Thus α² + β² = (8)² − 2(8) = 48.",
+        "hi": "यहाँ α + β = 8 तथा αβ = 8 है। अतः α² + β² = (8)² − 2(8) = 48।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 8 and αβ = 8. Thus α² + β² = (8)² − 2(8) = 48."
+        ],
+        "hi": [
+          "यहाँ α + β = 8 तथा αβ = 8 है। अतः α² + β² = (8)² − 2(8) = 48।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality k_mult ∝ N_lim gives k_mult' = 2×10 = 20.",
+        "hi": "समानुपातिता k_mult ∝ N_lim से k_mult' = 2×10 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality k_mult ∝ N_lim gives k_mult' = 2×10 = 20 ."
+        ],
+        "hi": [
+          "समानुपातिता k_mult ∝ N_lim से k_mult' = 2×10 = 20 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direct proportionality k_mult ∝ N_lim gives k_mult' = 3×15 = 45.",
+        "hi": "समानुपातिता k_mult ∝ N_lim से k_mult' = 3×15 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality k_mult ∝ N_lim gives k_mult' = 3×15 = 45 ."
+        ],
+        "hi": [
+          "समानुपातिता k_mult ∝ N_lim से k_mult' = 3×15 = 45 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (10)(10) − (6)(1) = 100 − 6 = 94.",
+        "hi": "सारणिक = (10)(10) − (6)(1) = 100 − 6 = 94।"
+      },
+      "steps": {
+        "en": [
+          "det = (10)(10) − (6)(1) = 100 − 6 = 94."
+        ],
+        "hi": [
+          "सारणिक = (10)(10) − (6)(1) = 100 − 6 = 94।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δk_mult = 1·(40-20)/2 = 10.",
+        "hi": "Δk_mult = 10।"
+      },
+      "steps": {
+        "en": [
+          "Δk_mult = 1·(40-20)/2 = 10 ."
+        ],
+        "hi": [
+          "Δk_mult = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δk_mult = 1·(60-30)/3 = 10.",
+        "hi": "Δk_mult = 10।"
+      },
+      "steps": {
+        "en": [
+          "Δk_mult = 1·(60-30)/3 = 10 ."
+        ],
+        "hi": [
+          "Δk_mult = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 8x². Evaluating from 0 to 7 gives 7³ + 8(7)² = 735.",
+        "hi": "प्रतिअवकलज x³ + 8x² है। 0 से 7 तक मान रखने पर 7³ + 8(7)² = 735 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 8x². Evaluating from 0 to 7 gives 7³ + 8(7)² = 735."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 8x² है। 0 से 7 तक मान रखने पर 7³ + 8(7)² = 735 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v_p = 1·k_b·1 = 1×6×1 = 6.",
+        "hi": "सूत्र v_p = 1·k_b·1 से v_p = 1×6×1 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Using v_p = 1·k_b·1 = 1×6×1 = 6 ."
+        ],
+        "hi": [
+          "सूत्र v_p = 1·k_b·1 से v_p = 1×6×1 = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v_p = 1·k_b·1 = 1×8×1 = 8.",
+        "hi": "सूत्र v_p = 1·k_b·1 से v_p = 1×8×1 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Using v_p = 1·k_b·1 = 1×8×1 = 8 ."
+        ],
+        "hi": [
+          "सूत्र v_p = 1·k_b·1 से v_p = 1×8×1 = 8 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(13, 2) = 13×12/2 = 78. Adding 8 gives 86.",
+        "hi": "C(13, 2) = 13×12/2 = 78। इसमें 8 जोड़ने पर 86 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(13, 2) = 13×12/2 = 78. Adding 8 gives 86."
+        ],
+        "hi": [
+          "C(13, 2) = 13×12/2 = 78। इसमें 8 जोड़ने पर 86 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives k_b = v_p/(1·1) = 12/(1×1) = 12.",
+        "hi": "पुनर्व्यवस्थित करने पर k_b = v_p/(1·1) = 12/(1×1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_b = v_p/(1·1) = 12/(1×1) = 12 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_b = v_p/(1·1) = 12/(1×1) = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives k_b = v_p/(1·1) = 14/(1×1) = 14.",
+        "hi": "पुनर्व्यवस्थित करने पर k_b = v_p/(1·1) = 14/(1×1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_b = v_p/(1·1) = 14/(1×1) = 14 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_b = v_p/(1·1) = 14/(1×1) = 14 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 12 and αβ = 8. Thus α² + β² = (12)² − 2(8) = 128.",
+        "hi": "यहाँ α + β = 12 तथा αβ = 8 है। अतः α² + β² = (12)² − 2(8) = 128।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 12 and αβ = 8. Thus α² + β² = (12)² − 2(8) = 128."
+        ],
+        "hi": [
+          "यहाँ α + β = 12 तथा αβ = 8 है। अतः α² + β² = (12)² − 2(8) = 128।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 1 = v_p/(1·k_b) = 18/(1×18) = 1.",
+        "hi": "हल करने पर 1 = v_p/(1·k_b) = 18/(1×18) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = v_p/(1·k_b) = 18/(1×18) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = v_p/(1·k_b) = 18/(1×18) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 1 = v_p/(1·k_b) = 20/(1×20) = 1.",
+        "hi": "हल करने पर 1 = v_p/(1·k_b) = 20/(1×20) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = v_p/(1·k_b) = 20/(1×20) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = v_p/(1·k_b) = 20/(1×20) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (14)(10) − (6)(1) = 140 − 6 = 134.",
+        "hi": "सारणिक = (14)(10) − (6)(1) = 140 − 6 = 134।"
+      },
+      "steps": {
+        "en": [
+          "det = (14)(10) − (6)(1) = 140 − 6 = 134."
+        ],
+        "hi": [
+          "सारणिक = (14)(10) − (6)(1) = 140 − 6 = 134।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δv_p = 1·(26 - 24)·1 = 2.",
+        "hi": "Δv_p = 1·(26 - 24)·1 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δv_p = 1·(26 - 24)·1 = 2 ."
+        ],
+        "hi": [
+          "Δv_p = 1·(26 - 24)·1 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δv_p = 1·(28 - 26)·1 = 2.",
+        "hi": "Δv_p = 1·(28 - 26)·1 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δv_p = 1·(28 - 26)·1 = 2 ."
+        ],
+        "hi": [
+          "Δv_p = 1·(28 - 26)·1 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 12x². Evaluating from 0 to 7 gives 7³ + 12(7)² = 931.",
+        "hi": "प्रतिअवकलज x³ + 12x² है। 0 से 7 तक मान रखने पर 7³ + 12(7)² = 931 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 12x². Evaluating from 0 to 7 gives 7³ + 12(7)² = 931."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 12x² है। 0 से 7 तक मान रखने पर 7³ + 12(7)² = 931 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum v_p_total = 1·(30 + 31)·1 = 61.",
+        "hi": "कुल v_p_total = 1·(30 + 31)·1 = 61।"
+      },
+      "steps": {
+        "en": [
+          "Sum v_p_total = 1·(30 + 31)·1 = 61 ."
+        ],
+        "hi": [
+          "कुल v_p_total = 1·(30 + 31)·1 = 61 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum v_p_total = 1·(32 + 33)·1 = 65.",
+        "hi": "कुल v_p_total = 1·(32 + 33)·1 = 65।"
+      },
+      "steps": {
+        "en": [
+          "Sum v_p_total = 1·(32 + 33)·1 = 65 ."
+        ],
+        "hi": [
+          "कुल v_p_total = 1·(32 + 33)·1 = 65 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q200": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(17, 2) = 17×16/2 = 136. Adding 8 gives 144.",
+        "hi": "C(17, 2) = 17×16/2 = 136। इसमें 8 जोड़ने पर 144 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(17, 2) = 17×16/2 = 136. Adding 8 gives 144."
+        ],
+        "hi": [
+          "C(17, 2) = 17×16/2 = 136। इसमें 8 जोड़ने पर 144 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio v_p'/v_p = 2 × 3 = 6.",
+        "hi": "अनुपात v_p'/v_p = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio v_p'/v_p = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात v_p'/v_p = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio v_p'/v_p = 3 × 4 = 12.",
+        "hi": "अनुपात v_p'/v_p = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio v_p'/v_p = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात v_p'/v_p = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 16 and αβ = 8. Thus α² + β² = (16)² − 2(8) = 240.",
+        "hi": "यहाँ α + β = 16 तथा αβ = 8 है। अतः α² + β² = (16)² − 2(8) = 240।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 16 and αβ = 8. Thus α² + β² = (16)² − 2(8) = 240."
+        ],
+        "hi": [
+          "यहाँ α + β = 16 तथा αβ = 8 है। अतः α² + β² = (16)² − 2(8) = 240।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence v_p ∝ k_b gives Δv_p/v_p = 15%.",
+        "hi": "रेखीय निर्भरता v_p ∝ k_b से Δv_p/v_p = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence v_p ∝ k_b gives Δv_p/v_p = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता v_p ∝ k_b से Δv_p/v_p = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence v_p ∝ k_b gives Δv_p/v_p = 25%.",
+        "hi": "रेखीय निर्भरता v_p ∝ k_b से Δv_p/v_p = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence v_p ∝ k_b gives Δv_p/v_p = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता v_p ∝ k_b से Δv_p/v_p = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (18)(10) − (6)(1) = 180 − 6 = 174.",
+        "hi": "सारणिक = (18)(10) − (6)(1) = 180 − 6 = 174।"
+      },
+      "steps": {
+        "en": [
+          "det = (18)(10) − (6)(1) = 180 − 6 = 174."
+        ],
+        "hi": [
+          "सारणिक = (18)(10) − (6)(1) = 180 − 6 = 174।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v_p₂ - v_p₁ = 1·(12·3 - 6·1) = 30.",
+        "hi": "v_p₂ - v_p₁ = 30।"
+      },
+      "steps": {
+        "en": [
+          "v_p₂ - v_p₁ = 1·(12·3 - 6·1) = 30 ."
+        ],
+        "hi": [
+          "v_p₂ - v_p₁ = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v_p₂ - v_p₁ = 1·(16·3 - 8·1) = 40.",
+        "hi": "v_p₂ - v_p₁ = 40।"
+      },
+      "steps": {
+        "en": [
+          "v_p₂ - v_p₁ = 1·(16·3 - 8·1) = 40 ."
+        ],
+        "hi": [
+          "v_p₂ - v_p₁ = 40 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 16x². Evaluating from 0 to 7 gives 7³ + 16(7)² = 1127.",
+        "hi": "प्रतिअवकलज x³ + 16x² है। 0 से 7 तक मान रखने पर 7³ + 16(7)² = 1127 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 16x². Evaluating from 0 to 7 gives 7³ + 16(7)² = 1127."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 16x² है। 0 से 7 तक मान रखने पर 7³ + 16(7)² = 1127 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using dx_sol = 1·b_c·t_step = 1×2×3 = 6.",
+        "hi": "सूत्र dx_sol = 1·b_c·t_step से dx_sol = 1×2×3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Using dx_sol = 1·b_c·t_step = 1×2×3 = 6 ."
+        ],
+        "hi": [
+          "सूत्र dx_sol = 1·b_c·t_step से dx_sol = 1×2×3 = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using dx_sol = 1·b_c·t_step = 1×3×4 = 12.",
+        "hi": "सूत्र dx_sol = 1·b_c·t_step से dx_sol = 1×3×4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Using dx_sol = 1·b_c·t_step = 1×3×4 = 12 ."
+        ],
+        "hi": [
+          "सूत्र dx_sol = 1·b_c·t_step से dx_sol = 1×3×4 = 12 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(21, 2) = 21×20/2 = 210. Adding 8 gives 218.",
+        "hi": "C(21, 2) = 21×20/2 = 210। इसमें 8 जोड़ने पर 218 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(21, 2) = 21×20/2 = 210. Adding 8 gives 218."
+        ],
+        "hi": [
+          "C(21, 2) = 21×20/2 = 210। इसमें 8 जोड़ने पर 218 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives b_c = dx_sol/(1·t_step) = 10/(1×2) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर b_c = dx_sol/(1·t_step) = 10/(1×2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives b_c = dx_sol/(1·t_step) = 10/(1×2) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर b_c = dx_sol/(1·t_step) = 10/(1×2) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives b_c = dx_sol/(1·t_step) = 18/(1×3) = 6.",
+        "hi": "पुनर्व्यवस्थित करने पर b_c = dx_sol/(1·t_step) = 18/(1×3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives b_c = dx_sol/(1·t_step) = 18/(1×3) = 6 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर b_c = dx_sol/(1·t_step) = 18/(1×3) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 20 and αβ = 8. Thus α² + β² = (20)² − 2(8) = 384.",
+        "hi": "यहाँ α + β = 20 तथा αβ = 8 है। अतः α² + β² = (20)² − 2(8) = 384।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 20 and αβ = 8. Thus α² + β² = (20)² − 2(8) = 384."
+        ],
+        "hi": [
+          "यहाँ α + β = 20 तथा αβ = 8 है। अतः α² + β² = (20)² − 2(8) = 384।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving t_step = dx_sol/(1·b_c) = 18/(1×3) = 6.",
+        "hi": "हल करने पर t_step = dx_sol/(1·b_c) = 18/(1×3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Solving t_step = dx_sol/(1·b_c) = 18/(1×3) = 6 ."
+        ],
+        "hi": [
+          "हल करने पर t_step = dx_sol/(1·b_c) = 18/(1×3) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving t_step = dx_sol/(1·b_c) = 12/(1×4) = 3.",
+        "hi": "हल करने पर t_step = dx_sol/(1·b_c) = 12/(1×4) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Solving t_step = dx_sol/(1·b_c) = 12/(1×4) = 3 ."
+        ],
+        "hi": [
+          "हल करने पर t_step = dx_sol/(1·b_c) = 12/(1×4) = 3 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(11) − (6)(1) = 55 − 6 = 49.",
+        "hi": "सारणिक = (5)(11) − (6)(1) = 55 − 6 = 49।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(11) − (6)(1) = 55 − 6 = 49."
+        ],
+        "hi": [
+          "सारणिक = (5)(11) − (6)(1) = 55 − 6 = 49।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δdx_sol = 1·(8 - 6)·2 = 4.",
+        "hi": "Δdx_sol = 1·(8 - 6)·2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Δdx_sol = 1·(8 - 6)·2 = 4 ."
+        ],
+        "hi": [
+          "Δdx_sol = 1·(8 - 6)·2 = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δdx_sol = 1·(9 - 7)·3 = 6.",
+        "hi": "Δdx_sol = 1·(9 - 7)·3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Δdx_sol = 1·(9 - 7)·3 = 6 ."
+        ],
+        "hi": [
+          "Δdx_sol = 1·(9 - 7)·3 = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 3x². Evaluating from 0 to 7 gives 7³ + 3(7)² = 490.",
+        "hi": "प्रतिअवकलज x³ + 3x² है। 0 से 7 तक मान रखने पर 7³ + 3(7)² = 490 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 3x². Evaluating from 0 to 7 gives 7³ + 3(7)² = 490."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 3x² है। 0 से 7 तक मान रखने पर 7³ + 3(7)² = 490 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum dx_sol_total = 1·(9 + 10)·2 = 38.",
+        "hi": "कुल dx_sol_total = 1·(9 + 10)·2 = 38।"
+      },
+      "steps": {
+        "en": [
+          "Sum dx_sol_total = 1·(9 + 10)·2 = 38 ."
+        ],
+        "hi": [
+          "कुल dx_sol_total = 1·(9 + 10)·2 = 38 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum dx_sol_total = 1·(2 + 3)·9 = 45.",
+        "hi": "कुल dx_sol_total = 1·(2 + 3)·9 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Sum dx_sol_total = 1·(2 + 3)·9 = 45 ."
+        ],
+        "hi": [
+          "कुल dx_sol_total = 1·(2 + 3)·9 = 45 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(8, 2) = 8×7/2 = 28. Adding 9 gives 37.",
+        "hi": "C(8, 2) = 8×7/2 = 28। इसमें 9 जोड़ने पर 37 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(8, 2) = 8×7/2 = 28. Adding 9 gives 37."
+        ],
+        "hi": [
+          "C(8, 2) = 8×7/2 = 28। इसमें 9 जोड़ने पर 37 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio dx_sol'/dx_sol = 2 × 3 = 6.",
+        "hi": "अनुपात dx_sol'/dx_sol = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio dx_sol'/dx_sol = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात dx_sol'/dx_sol = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio dx_sol'/dx_sol = 3 × 4 = 12.",
+        "hi": "अनुपात dx_sol'/dx_sol = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio dx_sol'/dx_sol = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात dx_sol'/dx_sol = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 7 and αβ = 9. Thus α² + β² = (7)² − 2(9) = 31.",
+        "hi": "यहाँ α + β = 7 तथा αβ = 9 है। अतः α² + β² = (7)² − 2(9) = 31।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 7 and αβ = 9. Thus α² + β² = (7)² − 2(9) = 31."
+        ],
+        "hi": [
+          "यहाँ α + β = 7 तथा αβ = 9 है। अतः α² + β² = (7)² − 2(9) = 31।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence dx_sol ∝ b_c gives Δdx_sol/dx_sol = 15%.",
+        "hi": "रेखीय निर्भरता dx_sol ∝ b_c से Δdx_sol/dx_sol = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence dx_sol ∝ b_c gives Δdx_sol/dx_sol = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता dx_sol ∝ b_c से Δdx_sol/dx_sol = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence dx_sol ∝ b_c gives Δdx_sol/dx_sol = 25%.",
+        "hi": "रेखीय निर्भरता dx_sol ∝ b_c से Δdx_sol/dx_sol = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence dx_sol ∝ b_c gives Δdx_sol/dx_sol = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता dx_sol ∝ b_c से Δdx_sol/dx_sol = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (9)(11) − (6)(1) = 99 − 6 = 93.",
+        "hi": "सारणिक = (9)(11) − (6)(1) = 99 − 6 = 93।"
+      },
+      "steps": {
+        "en": [
+          "det = (9)(11) − (6)(1) = 99 − 6 = 93."
+        ],
+        "hi": [
+          "सारणिक = (9)(11) − (6)(1) = 99 − 6 = 93।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx_sol₂ - dx_sol₁ = 1·(4·9 - 2·3) = 30.",
+        "hi": "dx_sol₂ - dx_sol₁ = 30।"
+      },
+      "steps": {
+        "en": [
+          "dx_sol₂ - dx_sol₁ = 1·(4·9 - 2·3) = 30 ."
+        ],
+        "hi": [
+          "dx_sol₂ - dx_sol₁ = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx_sol₂ - dx_sol₁ = 1·(6·12 - 3·4) = 60.",
+        "hi": "dx_sol₂ - dx_sol₁ = 60।"
+      },
+      "steps": {
+        "en": [
+          "dx_sol₂ - dx_sol₁ = 1·(6·12 - 3·4) = 60 ."
+        ],
+        "hi": [
+          "dx_sol₂ - dx_sol₁ = 60 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 7x². Evaluating from 0 to 7 gives 7³ + 7(7)² = 686.",
+        "hi": "प्रतिअवकलज x³ + 7x² है। 0 से 7 तक मान रखने पर 7³ + 7(7)² = 686 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 7x². Evaluating from 0 to 7 gives 7³ + 7(7)² = 686."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 7x² है। 0 से 7 तक मान रखने पर 7³ + 7(7)² = 686 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using r_flt = 1·k_c·1 = 1×2×1 = 2.",
+        "hi": "सूत्र r_flt = 1·k_c·1 से r_flt = 1×2×1 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using r_flt = 1·k_c·1 = 1×2×1 = 2 ."
+        ],
+        "hi": [
+          "सूत्र r_flt = 1·k_c·1 से r_flt = 1×2×1 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using r_flt = 1·k_c·1 = 1×3×1 = 3.",
+        "hi": "सूत्र r_flt = 1·k_c·1 से r_flt = 1×3×1 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Using r_flt = 1·k_c·1 = 1×3×1 = 3 ."
+        ],
+        "hi": [
+          "सूत्र r_flt = 1·k_c·1 से r_flt = 1×3×1 = 3 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(12, 2) = 12×11/2 = 66. Adding 9 gives 75.",
+        "hi": "C(12, 2) = 12×11/2 = 66। इसमें 9 जोड़ने पर 75 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(12, 2) = 12×11/2 = 66. Adding 9 gives 75."
+        ],
+        "hi": [
+          "C(12, 2) = 12×11/2 = 66। इसमें 9 जोड़ने पर 75 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives k_c = r_flt/(1·1) = 5/(1×1) = 5.",
+        "hi": "पुनर्व्यवस्थित करने पर k_c = r_flt/(1·1) = 5/(1×1) = 5।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_c = r_flt/(1·1) = 5/(1×1) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_c = r_flt/(1·1) = 5/(1×1) = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives k_c = r_flt/(1·1) = 6/(1×1) = 6.",
+        "hi": "पुनर्व्यवस्थित करने पर k_c = r_flt/(1·1) = 6/(1×1) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_c = r_flt/(1·1) = 6/(1×1) = 6 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_c = r_flt/(1·1) = 6/(1×1) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 11 and αβ = 9. Thus α² + β² = (11)² − 2(9) = 103.",
+        "hi": "यहाँ α + β = 11 तथा αβ = 9 है। अतः α² + β² = (11)² − 2(9) = 103।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 11 and αβ = 9. Thus α² + β² = (11)² − 2(9) = 103."
+        ],
+        "hi": [
+          "यहाँ α + β = 11 तथा αβ = 9 है। अतः α² + β² = (11)² − 2(9) = 103।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = r_flt/(1·k_c) = 8/(1×8) = 1.",
+        "hi": "हल करने पर 1 = r_flt/(1·k_c) = 8/(1×8) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = r_flt/(1·k_c) = 8/(1×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = r_flt/(1·k_c) = 8/(1×8) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 1 = r_flt/(1·k_c) = 9/(1×9) = 1.",
+        "hi": "हल करने पर 1 = r_flt/(1·k_c) = 9/(1×9) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = r_flt/(1·k_c) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = r_flt/(1·k_c) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (13)(11) − (6)(1) = 143 − 6 = 137.",
+        "hi": "सारणिक = (13)(11) − (6)(1) = 143 − 6 = 137।"
+      },
+      "steps": {
+        "en": [
+          "det = (13)(11) − (6)(1) = 143 − 6 = 137."
+        ],
+        "hi": [
+          "सारणिक = (13)(11) − (6)(1) = 143 − 6 = 137।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δr_flt = 1·(13 - 11)·1 = 2.",
+        "hi": "Δr_flt = 1·(13 - 11)·1 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δr_flt = 1·(13 - 11)·1 = 2 ."
+        ],
+        "hi": [
+          "Δr_flt = 1·(13 - 11)·1 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δr_flt = 1·(14 - 12)·1 = 2.",
+        "hi": "Δr_flt = 1·(14 - 12)·1 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δr_flt = 1·(14 - 12)·1 = 2 ."
+        ],
+        "hi": [
+          "Δr_flt = 1·(14 - 12)·1 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 11x². Evaluating from 0 to 7 gives 7³ + 11(7)² = 882.",
+        "hi": "प्रतिअवकलज x³ + 11x² है। 0 से 7 तक मान रखने पर 7³ + 11(7)² = 882 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 11x². Evaluating from 0 to 7 gives 7³ + 11(7)² = 882."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 11x² है। 0 से 7 तक मान रखने पर 7³ + 11(7)² = 882 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum r_flt_total = 1·(14 + 15)·1 = 29.",
+        "hi": "कुल r_flt_total = 1·(14 + 15)·1 = 29।"
+      },
+      "steps": {
+        "en": [
+          "Sum r_flt_total = 1·(14 + 15)·1 = 29 ."
+        ],
+        "hi": [
+          "कुल r_flt_total = 1·(14 + 15)·1 = 29 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum r_flt_total = 1·(15 + 16)·1 = 31.",
+        "hi": "कुल r_flt_total = 1·(15 + 16)·1 = 31।"
+      },
+      "steps": {
+        "en": [
+          "Sum r_flt_total = 1·(15 + 16)·1 = 31 ."
+        ],
+        "hi": [
+          "कुल r_flt_total = 1·(15 + 16)·1 = 31 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(16, 2) = 16×15/2 = 120. Adding 9 gives 129.",
+        "hi": "C(16, 2) = 16×15/2 = 120। इसमें 9 जोड़ने पर 129 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(16, 2) = 16×15/2 = 120. Adding 9 gives 129."
+        ],
+        "hi": [
+          "C(16, 2) = 16×15/2 = 120। इसमें 9 जोड़ने पर 129 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio r_flt'/r_flt = 2 × 3 = 6.",
+        "hi": "अनुपात r_flt'/r_flt = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio r_flt'/r_flt = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात r_flt'/r_flt = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio r_flt'/r_flt = 3 × 4 = 12.",
+        "hi": "अनुपात r_flt'/r_flt = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio r_flt'/r_flt = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात r_flt'/r_flt = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 15 and αβ = 9. Thus α² + β² = (15)² − 2(9) = 207.",
+        "hi": "यहाँ α + β = 15 तथा αβ = 9 है। अतः α² + β² = (15)² − 2(9) = 207।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 15 and αβ = 9. Thus α² + β² = (15)² − 2(9) = 207."
+        ],
+        "hi": [
+          "यहाँ α + β = 15 तथा αβ = 9 है। अतः α² + β² = (15)² − 2(9) = 207।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence r_flt ∝ k_c gives Δr_flt/r_flt = 15%.",
+        "hi": "रेखीय निर्भरता r_flt ∝ k_c से Δr_flt/r_flt = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence r_flt ∝ k_c gives Δr_flt/r_flt = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता r_flt ∝ k_c से Δr_flt/r_flt = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence r_flt ∝ k_c gives Δr_flt/r_flt = 25%.",
+        "hi": "रेखीय निर्भरता r_flt ∝ k_c से Δr_flt/r_flt = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence r_flt ∝ k_c gives Δr_flt/r_flt = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता r_flt ∝ k_c से Δr_flt/r_flt = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (17)(11) − (6)(1) = 187 − 6 = 181.",
+        "hi": "सारणिक = (17)(11) − (6)(1) = 187 − 6 = 181।"
+      },
+      "steps": {
+        "en": [
+          "det = (17)(11) − (6)(1) = 187 − 6 = 181."
+        ],
+        "hi": [
+          "सारणिक = (17)(11) − (6)(1) = 187 − 6 = 181।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "r_flt₂ - r_flt₁ = 1·(4·3 - 2·1) = 10.",
+        "hi": "r_flt₂ - r_flt₁ = 10।"
+      },
+      "steps": {
+        "en": [
+          "r_flt₂ - r_flt₁ = 1·(4·3 - 2·1) = 10 ."
+        ],
+        "hi": [
+          "r_flt₂ - r_flt₁ = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "r_flt₂ - r_flt₁ = 1·(6·3 - 3·1) = 15.",
+        "hi": "r_flt₂ - r_flt₁ = 15।"
+      },
+      "steps": {
+        "en": [
+          "r_flt₂ - r_flt₁ = 1·(6·3 - 3·1) = 15 ."
+        ],
+        "hi": [
+          "r_flt₂ - r_flt₁ = 15 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 15x². Evaluating from 0 to 7 gives 7³ + 15(7)² = 1078.",
+        "hi": "प्रतिअवकलज x³ + 15x² है। 0 से 7 तक मान रखने पर 7³ + 15(7)² = 1078 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 15x². Evaluating from 0 to 7 gives 7³ + 15(7)² = 1078."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 15x² है। 0 से 7 तक मान रखने पर 7³ + 15(7)² = 1078 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using W_val = 1·k_m·p_m1 = 1×1×4 = 4.",
+        "hi": "सूत्र W_val = 1·k_m·p_m1 से W_val = 1×1×4 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Using W_val = 1·k_m·p_m1 = 1×1×4 = 4 ."
+        ],
+        "hi": [
+          "सूत्र W_val = 1·k_m·p_m1 से W_val = 1×1×4 = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using W_val = 1·k_m·p_m1 = 1×1×6 = 6.",
+        "hi": "सूत्र W_val = 1·k_m·p_m1 से W_val = 1×1×6 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Using W_val = 1·k_m·p_m1 = 1×1×6 = 6 ."
+        ],
+        "hi": [
+          "सूत्र W_val = 1·k_m·p_m1 से W_val = 1×1×6 = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(20, 2) = 20×19/2 = 190. Adding 9 gives 199.",
+        "hi": "C(20, 2) = 20×19/2 = 190। इसमें 9 जोड़ने पर 199 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(20, 2) = 20×19/2 = 190. Adding 9 gives 199."
+        ],
+        "hi": [
+          "C(20, 2) = 20×19/2 = 190। इसमें 9 जोड़ने पर 199 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives k_m = W_val/(1·p_m1) = 12/(1×12) = 1.",
+        "hi": "पुनर्व्यवस्थित करने पर k_m = W_val/(1·p_m1) = 12/(1×12) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_m = W_val/(1·p_m1) = 12/(1×12) = 1 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_m = W_val/(1·p_m1) = 12/(1×12) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives k_m = W_val/(1·p_m1) = 16/(1×16) = 1.",
+        "hi": "पुनर्व्यवस्थित करने पर k_m = W_val/(1·p_m1) = 16/(1×16) = 1।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_m = W_val/(1·p_m1) = 16/(1×16) = 1 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_m = W_val/(1·p_m1) = 16/(1×16) = 1 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 19 and αβ = 9. Thus α² + β² = (19)² − 2(9) = 343.",
+        "hi": "यहाँ α + β = 19 तथा αβ = 9 है। अतः α² + β² = (19)² − 2(9) = 343।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 19 and αβ = 9. Thus α² + β² = (19)² − 2(9) = 343."
+        ],
+        "hi": [
+          "यहाँ α + β = 19 तथा αβ = 9 है। अतः α² + β² = (19)² − 2(9) = 343।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving p_m1 = W_val/(1·k_m) = 12/(1×2) = 6.",
+        "hi": "हल करने पर p_m1 = W_val/(1·k_m) = 12/(1×2) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Solving p_m1 = W_val/(1·k_m) = 12/(1×2) = 6 ."
+        ],
+        "hi": [
+          "हल करने पर p_m1 = W_val/(1·k_m) = 12/(1×2) = 6 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving p_m1 = W_val/(1·k_m) = 20/(1×2) = 10.",
+        "hi": "हल करने पर p_m1 = W_val/(1·k_m) = 20/(1×2) = 10।"
+      },
+      "steps": {
+        "en": [
+          "Solving p_m1 = W_val/(1·k_m) = 20/(1×2) = 10 ."
+        ],
+        "hi": [
+          "हल करने पर p_m1 = W_val/(1·k_m) = 20/(1×2) = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (21)(11) − (6)(1) = 231 − 6 = 225.",
+        "hi": "सारणिक = (21)(11) − (6)(1) = 231 − 6 = 225।"
+      },
+      "steps": {
+        "en": [
+          "det = (21)(11) − (6)(1) = 231 − 6 = 225."
+        ],
+        "hi": [
+          "सारणिक = (21)(11) − (6)(1) = 231 − 6 = 225।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔW_val = 1·(4 - 2)·16 = 32.",
+        "hi": "ΔW_val = 1·(4 - 2)·16 = 32।"
+      },
+      "steps": {
+        "en": [
+          "ΔW_val = 1·(4 - 2)·16 = 32 ."
+        ],
+        "hi": [
+          "ΔW_val = 1·(4 - 2)·16 = 32 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔW_val = 1·(5 - 3)·4 = 8.",
+        "hi": "ΔW_val = 1·(5 - 3)·4 = 8।"
+      },
+      "steps": {
+        "en": [
+          "ΔW_val = 1·(5 - 3)·4 = 8 ."
+        ],
+        "hi": [
+          "ΔW_val = 1·(5 - 3)·4 = 8 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 2x². Evaluating from 0 to 7 gives 7³ + 2(7)² = 441.",
+        "hi": "प्रतिअवकलज x³ + 2x² है। 0 से 7 तक मान रखने पर 7³ + 2(7)² = 441 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 2x². Evaluating from 0 to 7 gives 7³ + 2(7)² = 441."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 2x² है। 0 से 7 तक मान रखने पर 7³ + 2(7)² = 441 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum W_val_total = 1·(3 + 4)·10 = 70.",
+        "hi": "कुल W_val_total = 1·(3 + 4)·10 = 70।"
+      },
+      "steps": {
+        "en": [
+          "Sum W_val_total = 1·(3 + 4)·10 = 70 ."
+        ],
+        "hi": [
+          "कुल W_val_total = 1·(3 + 4)·10 = 70 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum W_val_total = 1·(3 + 4)·12 = 84.",
+        "hi": "कुल W_val_total = 1·(3 + 4)·12 = 84।"
+      },
+      "steps": {
+        "en": [
+          "Sum W_val_total = 1·(3 + 4)·12 = 84 ."
+        ],
+        "hi": [
+          "कुल W_val_total = 1·(3 + 4)·12 = 84 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(7, 2) = 7×6/2 = 21. Adding 10 gives 31.",
+        "hi": "C(7, 2) = 7×6/2 = 21। इसमें 10 जोड़ने पर 31 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(7, 2) = 7×6/2 = 21. Adding 10 gives 31."
+        ],
+        "hi": [
+          "C(7, 2) = 7×6/2 = 21। इसमें 10 जोड़ने पर 31 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio W_val'/W_val = 2 × 3 = 6.",
+        "hi": "अनुपात W_val'/W_val = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio W_val'/W_val = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात W_val'/W_val = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio W_val'/W_val = 3 × 4 = 12.",
+        "hi": "अनुपात W_val'/W_val = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio W_val'/W_val = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात W_val'/W_val = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 6 and αβ = 10. Thus α² + β² = (6)² − 2(10) = 16.",
+        "hi": "यहाँ α + β = 6 तथा αβ = 10 है। अतः α² + β² = (6)² − 2(10) = 16।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 6 and αβ = 10. Thus α² + β² = (6)² − 2(10) = 16."
+        ],
+        "hi": [
+          "यहाँ α + β = 6 तथा αβ = 10 है। अतः α² + β² = (6)² − 2(10) = 16।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence W_val ∝ k_m gives ΔW_val/W_val = 15%.",
+        "hi": "रेखीय निर्भरता W_val ∝ k_m से ΔW_val/W_val = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence W_val ∝ k_m gives ΔW_val/W_val = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता W_val ∝ k_m से ΔW_val/W_val = 15%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence W_val ∝ k_m gives ΔW_val/W_val = 25%.",
+        "hi": "रेखीय निर्भरता W_val ∝ k_m से ΔW_val/W_val = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence W_val ∝ k_m gives ΔW_val/W_val = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता W_val ∝ k_m से ΔW_val/W_val = 25%।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (8)(12) − (6)(1) = 96 − 6 = 90.",
+        "hi": "सारणिक = (8)(12) − (6)(1) = 96 − 6 = 90।"
+      },
+      "steps": {
+        "en": [
+          "det = (8)(12) − (6)(1) = 96 − 6 = 90."
+        ],
+        "hi": [
+          "सारणिक = (8)(12) − (6)(1) = 96 − 6 = 90।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W_val₂ - W_val₁ = 1·(2·12 - 1·4) = 20.",
+        "hi": "W_val₂ - W_val₁ = 20।"
+      },
+      "steps": {
+        "en": [
+          "W_val₂ - W_val₁ = 1·(2·12 - 1·4) = 20 ."
+        ],
+        "hi": [
+          "W_val₂ - W_val₁ = 20 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W_val₂ - W_val₁ = 1·(2·18 - 1·6) = 30.",
+        "hi": "W_val₂ - W_val₁ = 30।"
+      },
+      "steps": {
+        "en": [
+          "W_val₂ - W_val₁ = 1·(2·18 - 1·6) = 30 ."
+        ],
+        "hi": [
+          "W_val₂ - W_val₁ = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 6x². Evaluating from 0 to 7 gives 7³ + 6(7)² = 637.",
+        "hi": "प्रतिअवकलज x³ + 6x² है। 0 से 7 तक मान रखने पर 7³ + 6(7)² = 637 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 6x². Evaluating from 0 to 7 gives 7³ + 6(7)² = 637."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 6x² है। 0 से 7 तक मान रखने पर 7³ + 6(7)² = 637 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "g_ab = 20/10 = 2.",
+        "hi": "g_ab = 20/10 = 2।"
+      },
+      "steps": {
+        "en": [
+          "g_ab = 20/10 = 2 ."
+        ],
+        "hi": [
+          "g_ab = 20/10 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "g_ab = 30/15 = 2.",
+        "hi": "g_ab = 30/15 = 2।"
+      },
+      "steps": {
+        "en": [
+          "g_ab = 30/15 = 2 ."
+        ],
+        "hi": [
+          "g_ab = 30/15 = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(11, 2) = 11×10/2 = 55. Adding 10 gives 65.",
+        "hi": "C(11, 2) = 11×10/2 = 55। इसमें 10 जोड़ने पर 65 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(11, 2) = 11×10/2 = 55. Adding 10 gives 65."
+        ],
+        "hi": [
+          "C(11, 2) = 11×10/2 = 55। इसमें 10 जोड़ने पर 65 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From prod_ab = g_ab·lcm_ab = 3×10 = 30.",
+        "hi": "prod_ab = g_ab·lcm_ab = 30।"
+      },
+      "steps": {
+        "en": [
+          "From prod_ab = g_ab·lcm_ab = 3×10 = 30 ."
+        ],
+        "hi": [
+          "prod_ab = g_ab·lcm_ab = 30 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From prod_ab = g_ab·lcm_ab = 3×15 = 45.",
+        "hi": "prod_ab = g_ab·lcm_ab = 45।"
+      },
+      "steps": {
+        "en": [
+          "From prod_ab = g_ab·lcm_ab = 3×15 = 45 ."
+        ],
+        "hi": [
+          "prod_ab = g_ab·lcm_ab = 45 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 10 and αβ = 10. Thus α² + β² = (10)² − 2(10) = 80.",
+        "hi": "यहाँ α + β = 10 तथा αβ = 10 है। अतः α² + β² = (10)² − 2(10) = 80।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 10 and αβ = 10. Thus α² + β² = (10)² − 2(10) = 80."
+        ],
+        "hi": [
+          "यहाँ α + β = 10 तथा αβ = 10 है। अतः α² + β² = (10)² − 2(10) = 80।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives lcm_ab = prod_ab/g_ab = 40/4 = 10.",
+        "hi": "व्युत्क्रम से lcm_ab = 10।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives lcm_ab = prod_ab/g_ab = 40/4 = 10 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से lcm_ab = 10 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting gives lcm_ab = prod_ab/g_ab = 60/4 = 15.",
+        "hi": "व्युत्क्रम से lcm_ab = 15।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives lcm_ab = prod_ab/g_ab = 60/4 = 15 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से lcm_ab = 15 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (12)(12) − (6)(1) = 144 − 6 = 138.",
+        "hi": "सारणिक = (12)(12) − (6)(1) = 144 − 6 = 138।"
+      },
+      "steps": {
+        "en": [
+          "det = (12)(12) − (6)(1) = 144 − 6 = 138."
+        ],
+        "hi": [
+          "सारणिक = (12)(12) − (6)(1) = 144 − 6 = 138।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since g_ab ∝ 1/lcm_ab, g_ab' = 10/2 = 5.",
+        "hi": "चूँकि g_ab ∝ 1/lcm_ab, g_ab' = 10/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Since g_ab ∝ 1/lcm_ab, g_ab' = 10/2 = 5 ."
+        ],
+        "hi": [
+          "चूँकि g_ab ∝ 1/lcm_ab, g_ab' = 10/2 = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since g_ab ∝ 1/lcm_ab, g_ab' = 15/3 = 5.",
+        "hi": "चूँकि g_ab ∝ 1/lcm_ab, g_ab' = 15/3 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Since g_ab ∝ 1/lcm_ab, g_ab' = 15/3 = 5 ."
+        ],
+        "hi": [
+          "चूँकि g_ab ∝ 1/lcm_ab, g_ab' = 15/3 = 5 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 10x². Evaluating from 0 to 7 gives 7³ + 10(7)² = 833.",
+        "hi": "प्रतिअवकलज x³ + 10x² है। 0 से 7 तक मान रखने पर 7³ + 10(7)² = 833 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 10x². Evaluating from 0 to 7 gives 7³ + 10(7)² = 833."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 10x² है। 0 से 7 तक मान रखने पर 7³ + 10(7)² = 833 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality g_ab ∝ prod_ab gives g_ab' = 2×2 = 4.",
+        "hi": "समानुपातिता g_ab ∝ prod_ab से g_ab' = 2×2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality g_ab ∝ prod_ab gives g_ab' = 2×2 = 4 ."
+        ],
+        "hi": [
+          "समानुपातिता g_ab ∝ prod_ab से g_ab' = 2×2 = 4 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direct proportionality g_ab ∝ prod_ab gives g_ab' = 3×3 = 9.",
+        "hi": "समानुपातिता g_ab ∝ prod_ab से g_ab' = 3×3 = 9।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality g_ab ∝ prod_ab gives g_ab' = 3×3 = 9 ."
+        ],
+        "hi": [
+          "समानुपातिता g_ab ∝ prod_ab से g_ab' = 3×3 = 9 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(15, 2) = 15×14/2 = 105. Adding 10 gives 115.",
+        "hi": "C(15, 2) = 15×14/2 = 105। इसमें 10 जोड़ने पर 115 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(15, 2) = 15×14/2 = 105. Adding 10 gives 115."
+        ],
+        "hi": [
+          "C(15, 2) = 15×14/2 = 105। इसमें 10 जोड़ने पर 115 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δg_ab = 1·(40-20)/10 = 2.",
+        "hi": "Δg_ab = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δg_ab = 1·(40-20)/10 = 2 ."
+        ],
+        "hi": [
+          "Δg_ab = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δg_ab = 1·(60-30)/15 = 2.",
+        "hi": "Δg_ab = 2।"
+      },
+      "steps": {
+        "en": [
+          "Δg_ab = 1·(60-30)/15 = 2 ."
+        ],
+        "hi": [
+          "Δg_ab = 2 ।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 14 and αβ = 10. Thus α² + β² = (14)² − 2(10) = 176.",
+        "hi": "यहाँ α + β = 14 तथा αβ = 10 है। अतः α² + β² = (14)² − 2(10) = 176।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 14 and αβ = 10. Thus α² + β² = (14)² − 2(10) = 176."
+        ],
+        "hi": [
+          "यहाँ α + β = 14 तथा αβ = 10 है। अतः α² + β² = (14)² − 2(10) = 176।"
+        ]
+      }
+    },
+    "maths-number-theory-olympiad_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Fermat's Little Theorem states a^(p-1) ≡ 1 (mod p).",
+        "hi": "फर्मा के लघु प्रमेय से a^(p-1) ≡ 1 (mod p) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Fermat's Little Theorem states a^(p-1) ≡ 1 (mod p)."
+        ],
+        "hi": [
+          "फर्मा के लघु प्रमेय से a^(p-1) ≡ 1 (mod p) होता है।"
+        ]
+      }
+    }
+  }
+};
+})(window);

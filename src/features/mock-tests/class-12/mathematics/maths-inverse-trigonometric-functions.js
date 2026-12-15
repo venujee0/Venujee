@@ -1,1 +1,12449 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-inverse-trigonometric-functions"]={"questions": [{"id": "maths-inverse-trigonometric-functions_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -1i)| ≤ 5, maximum value of |z − (12 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -1i)| ≤ 5 हो, तो |z − (12 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "23.03", "hi": "23.03"}, {"en": "13.03", "hi": "13.03"}, {"en": "26.03", "hi": "26.03"}, {"en": "18.03", "hi": "18.03"}]}, {"id": "maths-inverse-trigonometric-functions_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 12^1017 is divided by prime 17:", "hi": "[ओलंपियाड] 12^1017 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "3375", "hi": "3375"}, {"en": "7.5", "hi": "7.5"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "562.5", "hi": "562.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "136", "hi": "136"}, {"en": "272", "hi": "272"}, {"en": "134", "hi": "134"}, {"en": "153", "hi": "153"}]}, {"id": "maths-inverse-trigonometric-functions_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + 10i)| ≤ 3, maximum value of |z − (-9 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 10i)| ≤ 3 हो, तो |z − (-9 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "6.85", "hi": "6.85"}, {"en": "9.85", "hi": "9.85"}, {"en": "15.85", "hi": "15.85"}, {"en": "12.85", "hi": "12.85"}]}, {"id": "maths-inverse-trigonometric-functions_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^39 is divided by prime 7:", "hi": "[ओलंपियाड] 3^39 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "1774.67", "hi": "1774.67"}]}, {"id": "maths-inverse-trigonometric-functions_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}]}, {"id": "maths-inverse-trigonometric-functions_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151200", "hi": "151200"}, {"en": "220", "hi": "220"}, {"en": "204", "hi": "204"}, {"en": "210", "hi": "210"}]}, {"id": "maths-inverse-trigonometric-functions_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (8 + -11i)| ≤ 3, maximum value of |z − (-4 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -11i)| ≤ 3 हो, तो |z − (-4 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "10.42", "hi": "10.42"}, {"en": "13.42", "hi": "13.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "16.42", "hi": "16.42"}]}, {"id": "maths-inverse-trigonometric-functions_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^465 is divided by prime 7:", "hi": "[ओलंपियाड] 2^465 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q015", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q016", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-inverse-trigonometric-functions_Q017", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "90", "hi": "90"}, {"en": "55", "hi": "55"}, {"en": "43", "hi": "43"}]}, {"id": "maths-inverse-trigonometric-functions_Q018", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (2 + -6i)| ≤ 6, maximum value of |z − (-10 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -6i)| ≤ 6 हो, तो |z − (-10 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "11.69", "hi": "11.69"}, {"en": "17.69", "hi": "17.69"}, {"en": "23.69", "hi": "23.69"}, {"en": "26.69", "hi": "26.69"}]}, {"id": "maths-inverse-trigonometric-functions_Q019", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^257 is divided by prime 19:", "hi": "[ओलंपियाड] 8^257 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}]}, {"id": "maths-inverse-trigonometric-functions_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "125", "hi": "125"}, {"en": "20.83", "hi": "20.83"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q021", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}]}, {"id": "maths-inverse-trigonometric-functions_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2380", "hi": "2380"}, {"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}, {"en": "57120", "hi": "57120"}]}, {"id": "maths-inverse-trigonometric-functions_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 0i)| ≤ 3, maximum value of |z − (0 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 0i)| ≤ 3 हो, तो |z − (0 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "14.49", "hi": "14.49"}, {"en": "11.49", "hi": "11.49"}, {"en": "5.49", "hi": "5.49"}, {"en": "8.49", "hi": "8.49"}]}, {"id": "maths-inverse-trigonometric-functions_Q025", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^483 is divided by prime 13:", "hi": "[ओलंपियाड] 3^483 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "1728", "hi": "1728"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}]}, {"id": "maths-inverse-trigonometric-functions_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "557", "hi": "557"}, {"en": "560", "hi": "560"}, {"en": "3360", "hi": "3360"}, {"en": "576", "hi": "576"}]}, {"id": "maths-inverse-trigonometric-functions_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-7 + 10i)| ≤ 3, maximum value of |z − (-2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 10i)| ≤ 3 हो, तो |z − (-2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "15.81", "hi": "15.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "21.81", "hi": "21.81"}, {"en": "18.81", "hi": "18.81"}]}, {"id": "maths-inverse-trigonometric-functions_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^946 is divided by prime 13:", "hi": "[ओलंपियाड] 9^946 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-inverse-trigonometric-functions_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}]}, {"id": "maths-inverse-trigonometric-functions_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "11", "hi": "11"}, {"en": "360", "hi": "360"}, {"en": "21", "hi": "21"}]}, {"id": "maths-inverse-trigonometric-functions_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 2, maximum value of |z − (0 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 2 हो, तो |z − (0 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "3.39", "hi": "3.39"}, {"en": "5.39", "hi": "5.39"}, {"en": "7.39", "hi": "7.39"}, {"en": "10.39", "hi": "10.39"}]}, {"id": "maths-inverse-trigonometric-functions_Q037", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^309 is divided by prime 7:", "hi": "[ओलंपियाड] 5^309 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "711", "hi": "711"}, {"en": "17160", "hi": "17160"}, {"en": "715", "hi": "715"}, {"en": "728", "hi": "728"}]}, {"id": "maths-inverse-trigonometric-functions_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 6, maximum value of |z − (10 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 6 हो, तो |z − (10 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "18.36", "hi": "18.36"}, {"en": "24.36", "hi": "24.36"}, {"en": "27.36", "hi": "27.36"}, {"en": "12.36", "hi": "12.36"}]}, {"id": "maths-inverse-trigonometric-functions_Q042", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^453 is divided by prime 11:", "hi": "[ओलंपियाड] 10^453 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}]}, {"id": "maths-inverse-trigonometric-functions_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}]}, {"id": "maths-inverse-trigonometric-functions_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "13", "hi": "13"}, {"en": "30", "hi": "30"}, {"en": "15", "hi": "15"}, {"en": "21", "hi": "21"}]}, {"id": "maths-inverse-trigonometric-functions_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 3i)| ≤ 6, maximum value of |z − (-1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 3i)| ≤ 6 हो, तो |z − (-1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "18.17", "hi": "18.17"}, {"en": "12.17", "hi": "12.17"}, {"en": "6.17", "hi": "6.17"}, {"en": "21.17", "hi": "21.17"}]}, {"id": "maths-inverse-trigonometric-functions_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^930 is divided by prime 17:", "hi": "[ओलंपियाड] 3^930 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-inverse-trigonometric-functions_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "3429.5", "hi": "3429.5"}, {"en": "9.5", "hi": "9.5"}, {"en": "6859", "hi": "6859"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-inverse-trigonometric-functions_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3017", "hi": "3017"}, {"en": "2997", "hi": "2997"}, {"en": "3003", "hi": "3003"}, {"en": "2162160", "hi": "2162160"}]}, {"id": "maths-inverse-trigonometric-functions_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + -8i)| ≤ 2, maximum value of |z − (11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -8i)| ≤ 2 हो, तो |z − (11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "17.21", "hi": "17.21"}, {"en": "21.21", "hi": "21.21"}, {"en": "24.21", "hi": "24.21"}, {"en": "19.21", "hi": "19.21"}]}, {"id": "maths-inverse-trigonometric-functions_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 14^1397 is divided by prime 19:", "hi": "[ओलंपियाड] 14^1397 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}]}, {"id": "maths-inverse-trigonometric-functions_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}]}, {"id": "maths-inverse-trigonometric-functions_Q056", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}, {"en": "1709", "hi": "1709"}, {"en": "8648640", "hi": "8648640"}]}, {"id": "maths-inverse-trigonometric-functions_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-12 + -9i)| ≤ 1, maximum value of |z − (9 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -9i)| ≤ 1 हो, तो |z − (9 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "24.81", "hi": "24.81"}, {"en": "29.81", "hi": "29.81"}, {"en": "25.81", "hi": "25.81"}, {"en": "26.81", "hi": "26.81"}]}, {"id": "maths-inverse-trigonometric-functions_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^566 is divided by prime 13:", "hi": "[ओलंपियाड] 7^566 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "121.5", "hi": "121.5"}, {"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "336", "hi": "336"}, {"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}, {"en": "64", "hi": "64"}]}, {"id": "maths-inverse-trigonometric-functions_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 12i)| ≤ 5, maximum value of |z − (-7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 12i)| ≤ 5 हो, तो |z − (-7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "29.19", "hi": "29.19"}, {"en": "32.19", "hi": "32.19"}, {"en": "19.19", "hi": "19.19"}, {"en": "24.19", "hi": "24.19"}]}, {"id": "maths-inverse-trigonometric-functions_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^711 is divided by prime 11:", "hi": "[ओलंपियाड] 8^711 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}]}, {"id": "maths-inverse-trigonometric-functions_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "51", "hi": "51"}, {"en": "6720", "hi": "6720"}, {"en": "56", "hi": "56"}]}, {"id": "maths-inverse-trigonometric-functions_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 5i)| ≤ 2, maximum value of |z − (12 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 5i)| ≤ 2 हो, तो |z − (12 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.49", "hi": "9.49"}, {"en": "11.49", "hi": "11.49"}, {"en": "7.49", "hi": "7.49"}, {"en": "14.49", "hi": "14.49"}]}, {"id": "maths-inverse-trigonometric-functions_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^170 is divided by prime 7:", "hi": "[ओलंपियाड] 6^170 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "25, (100, 0)", "hi": "25, (100, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q072", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "470", "hi": "470"}, {"en": "455", "hi": "455"}, {"en": "452", "hi": "452"}, {"en": "2730", "hi": "2730"}]}, {"id": "maths-inverse-trigonometric-functions_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -2i)| ≤ 5, maximum value of |z − (-10 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -2i)| ≤ 5 हो, तो |z − (-10 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "11.18", "hi": "11.18"}, {"en": "6.18", "hi": "6.18"}, {"en": "19.18", "hi": "19.18"}, {"en": "16.18", "hi": "16.18"}]}, {"id": "maths-inverse-trigonometric-functions_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^801 is divided by prime 11:", "hi": "[ओलंपियाड] 10^801 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}]}, {"id": "maths-inverse-trigonometric-functions_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "22", "hi": "22"}, {"en": "36", "hi": "36"}, {"en": "20160", "hi": "20160"}]}, {"id": "maths-inverse-trigonometric-functions_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 0i)| ≤ 3, maximum value of |z − (-11 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 0i)| ≤ 3 हो, तो |z − (-11 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "26.35", "hi": "26.35"}, {"en": "20.35", "hi": "20.35"}, {"en": "29.35", "hi": "29.35"}, {"en": "23.35", "hi": "23.35"}]}, {"id": "maths-inverse-trigonometric-functions_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^1032 is divided by prime 17:", "hi": "[ओलंपियाड] 6^1032 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q082", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "121", "hi": "121"}, {"en": "126", "hi": "126"}, {"en": "135", "hi": "135"}, {"en": "15120", "hi": "15120"}]}, {"id": "maths-inverse-trigonometric-functions_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -3i)| ≤ 5, maximum value of |z − (-8 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -3i)| ≤ 5 हो, तो |z − (-8 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "18.77", "hi": "18.77"}, {"en": "10.77", "hi": "10.77"}, {"en": "15.77", "hi": "15.77"}, {"en": "5.77", "hi": "5.77"}]}, {"id": "maths-inverse-trigonometric-functions_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^803 is divided by prime 17:", "hi": "[ओलंपियाड] 13^803 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}]}, {"id": "maths-inverse-trigonometric-functions_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}, {"en": "210", "hi": "210"}, {"en": "32", "hi": "32"}]}, {"id": "maths-inverse-trigonometric-functions_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 10i)| ≤ 1, maximum value of |z − (-1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 10i)| ≤ 1 हो, तो |z − (-1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "17.45", "hi": "17.45"}, {"en": "13.45", "hi": "13.45"}, {"en": "12.45", "hi": "12.45"}, {"en": "14.45", "hi": "14.45"}]}, {"id": "maths-inverse-trigonometric-functions_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^556 is divided by prime 11:", "hi": "[ओलंपियाड] 5^556 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "64", "hi": "64"}, {"en": "10.67", "hi": "10.67"}, {"en": "32.0", "hi": "32.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}]}, {"id": "maths-inverse-trigonometric-functions_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31842", "hi": "31842"}, {"en": "160392960", "hi": "160392960"}, {"en": "31817", "hi": "31817"}, {"en": "31824", "hi": "31824"}]}, {"id": "maths-inverse-trigonometric-functions_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 9i)| ≤ 4, maximum value of |z − (-1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 9i)| ≤ 4 हो, तो |z − (-1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "15.18", "hi": "15.18"}, {"en": "18.18", "hi": "18.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "7.18", "hi": "7.18"}]}, {"id": "maths-inverse-trigonometric-functions_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^699 is divided by prime 13:", "hi": "[ओलंपियाड] 3^699 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "8.5", "hi": "8.5"}, {"en": "818.83", "hi": "818.83"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "4913", "hi": "4913"}]}, {"id": "maths-inverse-trigonometric-functions_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-inverse-trigonometric-functions_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "110", "hi": "110"}, {"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}]}, {"id": "maths-inverse-trigonometric-functions_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 8i)| ≤ 3, maximum value of |z − (-8 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 8i)| ≤ 3 हो, तो |z − (-8 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "19.12", "hi": "19.12"}, {"en": "13.12", "hi": "13.12"}, {"en": "22.12", "hi": "22.12"}, {"en": "16.12", "hi": "16.12"}]}, {"id": "maths-inverse-trigonometric-functions_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^411 is divided by prime 7:", "hi": "[ओलंपियाड] 2^411 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "6912.0", "hi": "6912.0"}, {"en": "13824", "hi": "13824"}, {"en": "12.0", "hi": "12.0"}, {"en": "2304.0", "hi": "2304.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q103", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -8i)| ≤ 1, maximum value of |z − (4 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -8i)| ≤ 1 हो, तो |z − (4 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "18.87", "hi": "18.87"}, {"en": "17.87", "hi": "17.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "19.87", "hi": "19.87"}]}, {"id": "maths-inverse-trigonometric-functions_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^429 is divided by prime 17:", "hi": "[ओलंपियाड] 16^429 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "1680", "hi": "1680"}, {"en": "78", "hi": "78"}, {"en": "70", "hi": "70"}]}, {"id": "maths-inverse-trigonometric-functions_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -6i)| ≤ 1, maximum value of |z − (4 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -6i)| ≤ 1 हो, तो |z − (4 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "12.18", "hi": "12.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "15.18", "hi": "15.18"}, {"en": "10.18", "hi": "10.18"}]}, {"id": "maths-inverse-trigonometric-functions_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^155 is divided by prime 19:", "hi": "[ओलंपियाड] 15^155 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "3.5", "hi": "3.5"}, {"en": "343", "hi": "343"}, {"en": "171.5", "hi": "171.5"}, {"en": "57.17", "hi": "57.17"}]}, {"id": "maths-inverse-trigonometric-functions_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-inverse-trigonometric-functions_Q113", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "24024", "hi": "24024"}, {"en": "997", "hi": "997"}, {"en": "1001", "hi": "1001"}, {"en": "1015", "hi": "1015"}]}, {"id": "maths-inverse-trigonometric-functions_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 8i)| ≤ 1, maximum value of |z − (1 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 8i)| ≤ 1 हो, तो |z − (1 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "16.26", "hi": "16.26"}, {"en": "17.26", "hi": "17.26"}, {"en": "18.26", "hi": "18.26"}, {"en": "21.26", "hi": "21.26"}]}, {"id": "maths-inverse-trigonometric-functions_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^1217 is divided by prime 17:", "hi": "[ओलंपियाड] 10^1217 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}]}, {"id": "maths-inverse-trigonometric-functions_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "1333.33", "hi": "1333.33"}, {"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}]}, {"id": "maths-inverse-trigonometric-functions_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 4i)| ≤ 1, maximum value of |z − (12 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 4i)| ≤ 1 हो, तो |z − (12 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "2.61", "hi": "2.61"}, {"en": "3.61", "hi": "3.61"}, {"en": "7.61", "hi": "7.61"}, {"en": "4.61", "hi": "4.61"}]}, {"id": "maths-inverse-trigonometric-functions_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^86 is divided by prime 5:", "hi": "[ओलंपियाड] 4^86 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4368", "hi": "4368"}, {"en": "524160", "hi": "524160"}, {"en": "4384", "hi": "4384"}, {"en": "4363", "hi": "4363"}]}, {"id": "maths-inverse-trigonometric-functions_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 0i)| ≤ 3, maximum value of |z − (-12 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 0i)| ≤ 3 हो, तो |z − (-12 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "11.83", "hi": "11.83"}, {"en": "8.83", "hi": "8.83"}, {"en": "2.83", "hi": "2.83"}, {"en": "5.83", "hi": "5.83"}]}, {"id": "maths-inverse-trigonometric-functions_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^413 is divided by prime 17:", "hi": "[ओलंपियाड] 16^413 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "2027.83", "hi": "2027.83"}, {"en": "12167", "hi": "12167"}, {"en": "11.5", "hi": "11.5"}, {"en": "6083.5", "hi": "6083.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8910720", "hi": "8910720"}, {"en": "12393", "hi": "12393"}, {"en": "12370", "hi": "12370"}, {"en": "12376", "hi": "12376"}]}, {"id": "maths-inverse-trigonometric-functions_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 4i)| ≤ 3, maximum value of |z − (12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 4i)| ≤ 3 हो, तो |z − (12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "20.87", "hi": "20.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "17.87", "hi": "17.87"}, {"en": "11.87", "hi": "11.87"}]}, {"id": "maths-inverse-trigonometric-functions_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^595 is divided by prime 13:", "hi": "[ओलंपियाड] 8^595 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 11i)| ≤ 5, maximum value of |z − (-9 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 11i)| ≤ 5 हो, तो |z − (-9 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "11.18", "hi": "11.18"}, {"en": "16.18", "hi": "16.18"}, {"en": "6.18", "hi": "6.18"}, {"en": "19.18", "hi": "19.18"}]}, {"id": "maths-inverse-trigonometric-functions_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^715 is divided by prime 19:", "hi": "[ओलंपियाड] 13^715 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}]}, {"id": "maths-inverse-trigonometric-functions_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "93", "hi": "93"}, {"en": "81", "hi": "81"}, {"en": "84", "hi": "84"}, {"en": "504", "hi": "504"}]}, {"id": "maths-inverse-trigonometric-functions_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -10i)| ≤ 1, maximum value of |z − (-7 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -10i)| ≤ 1 हो, तो |z − (-7 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "15.18", "hi": "15.18"}, {"en": "10.18", "hi": "10.18"}, {"en": "12.18", "hi": "12.18"}, {"en": "11.18", "hi": "11.18"}]}, {"id": "maths-inverse-trigonometric-functions_Q137", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^581 is divided by prime 13:", "hi": "[ओलंपियाड] 6^581 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "816", "hi": "816"}, {"en": "813", "hi": "813"}, {"en": "834", "hi": "834"}, {"en": "4896", "hi": "4896"}]}, {"id": "maths-inverse-trigonometric-functions_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -8i)| ≤ 6, maximum value of |z − (9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -8i)| ≤ 6 हो, तो |z − (9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "36.59", "hi": "36.59"}, {"en": "33.59", "hi": "33.59"}, {"en": "27.59", "hi": "27.59"}, {"en": "21.59", "hi": "21.59"}]}, {"id": "maths-inverse-trigonometric-functions_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^1338 is divided by prime 19:", "hi": "[ओलंपियाड] 7^1338 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5040", "hi": "5040"}, {"en": "14", "hi": "14"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -12i)| ≤ 1, maximum value of |z − (12 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -12i)| ≤ 1 हो, तो |z − (12 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "26.61", "hi": "26.61"}, {"en": "29.61", "hi": "29.61"}, {"en": "24.61", "hi": "24.61"}, {"en": "25.61", "hi": "25.61"}]}, {"id": "maths-inverse-trigonometric-functions_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^370 is divided by prime 17:", "hi": "[ओलंपियाड] 10^370 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}]}, {"id": "maths-inverse-trigonometric-functions_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1816", "hi": "1816"}, {"en": "1836", "hi": "1836"}, {"en": "43680", "hi": "43680"}, {"en": "1820", "hi": "1820"}]}, {"id": "maths-inverse-trigonometric-functions_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -3i)| ≤ 6, maximum value of |z − (7 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -3i)| ≤ 6 हो, तो |z − (7 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "4.24", "hi": "4.24"}, {"en": "10.24", "hi": "10.24"}, {"en": "13.24", "hi": "13.24"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "maths-inverse-trigonometric-functions_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^296 is divided by prime 13:", "hi": "[ओलंपियाड] 10^296 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}]}, {"id": "maths-inverse-trigonometric-functions_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -1i)| ≤ 4, maximum value of |z − (9 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -1i)| ≤ 4 हो, तो |z − (9 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "12.03", "hi": "12.03"}, {"en": "20.03", "hi": "20.03"}, {"en": "23.03", "hi": "23.03"}, {"en": "16.03", "hi": "16.03"}]}, {"id": "maths-inverse-trigonometric-functions_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^299 is divided by prime 17:", "hi": "[ओलंपियाड] 12^299 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q154", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 10i)| ≤ 5, maximum value of |z − (-11 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 10i)| ≤ 5 हो, तो |z − (-11 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "28.35", "hi": "28.35"}, {"en": "31.35", "hi": "31.35"}, {"en": "23.35", "hi": "23.35"}, {"en": "18.35", "hi": "18.35"}]}, {"id": "maths-inverse-trigonometric-functions_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^559 is divided by prime 11:", "hi": "[ओलंपियाड] 9^559 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "9261", "hi": "9261"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -2i)| ≤ 4, maximum value of |z − (8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -2i)| ≤ 4 हो, तो |z − (8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "19.81", "hi": "19.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "16.81", "hi": "16.81"}, {"en": "8.81", "hi": "8.81"}]}, {"id": "maths-inverse-trigonometric-functions_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^401 is divided by prime 13:", "hi": "[ओलंपियाड] 7^401 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3603600", "hi": "3603600"}, {"en": "5020", "hi": "5020"}, {"en": "4999", "hi": "4999"}, {"en": "5005", "hi": "5005"}]}, {"id": "maths-inverse-trigonometric-functions_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -2i)| ≤ 4, maximum value of |z − (10 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -2i)| ≤ 4 हो, तो |z − (10 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "15.6", "hi": "15.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "4.6", "hi": "4.6"}, {"en": "12.6", "hi": "12.6"}]}, {"id": "maths-inverse-trigonometric-functions_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^551 is divided by prime 19:", "hi": "[ओलंपियाड] 13^551 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "221.83", "hi": "221.83"}, {"en": "5.5", "hi": "5.5"}, {"en": "1331", "hi": "1331"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "785", "hi": "785"}, {"en": "3991680", "hi": "3991680"}, {"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}]}, {"id": "maths-inverse-trigonometric-functions_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -11i)| ≤ 4, maximum value of |z − (12 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -11i)| ≤ 4 हो, तो |z − (12 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "24.03", "hi": "24.03"}, {"en": "13.03", "hi": "13.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "17.03", "hi": "17.03"}]}, {"id": "maths-inverse-trigonometric-functions_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^281 is divided by prime 13:", "hi": "[ओलंपियाड] 2^281 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}]}, {"id": "maths-inverse-trigonometric-functions_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -12i)| ≤ 6, maximum value of |z − (6 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -12i)| ≤ 6 हो, तो |z − (6 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "11.24", "hi": "11.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "3.76", "hi": "3.76"}, {"en": "8.24", "hi": "8.24"}]}, {"id": "maths-inverse-trigonometric-functions_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^53 is divided by prime 5:", "hi": "[ओलंपियाड] 2^53 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "720", "hi": "720"}, {"en": "120", "hi": "120"}, {"en": "117", "hi": "117"}, {"en": "130", "hi": "130"}]}, {"id": "maths-inverse-trigonometric-functions_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 3i)| ≤ 4, maximum value of |z − (-4 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 3i)| ≤ 4 हो, तो |z − (-4 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "15.25", "hi": "15.25"}, {"en": "12.25", "hi": "12.25"}, {"en": "4.25", "hi": "4.25"}, {"en": "8.25", "hi": "8.25"}]}, {"id": "maths-inverse-trigonometric-functions_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^1016 is divided by prime 17:", "hi": "[ओलंपियाड] 2^1016 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}]}, {"id": "maths-inverse-trigonometric-functions_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-inverse-trigonometric-functions_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 1i)| ≤ 1, maximum value of |z − (5 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 1i)| ≤ 1 हो, तो |z − (5 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^386 is divided by prime 11:", "hi": "[ओलंपियाड] 10^386 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}]}, {"id": "maths-inverse-trigonometric-functions_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -11i)| ≤ 6, maximum value of |z − (2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -11i)| ≤ 6 हो, तो |z − (2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "18.22", "hi": "18.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "3.22", "hi": "3.22"}, {"en": "15.22", "hi": "15.22"}]}, {"id": "maths-inverse-trigonometric-functions_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^773 is divided by prime 19:", "hi": "[ओलंपियाड] 3^773 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}]}, {"id": "maths-inverse-trigonometric-functions_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 10i)| ≤ 2, maximum value of |z − (4 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 10i)| ≤ 2 हो, तो |z − (4 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "23.95", "hi": "23.95"}, {"en": "26.95", "hi": "26.95"}, {"en": "21.95", "hi": "21.95"}, {"en": "19.95", "hi": "19.95"}]}, {"id": "maths-inverse-trigonometric-functions_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^1070 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1070 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1282", "hi": "1282"}, {"en": "1287", "hi": "1287"}, {"en": "1300", "hi": "1300"}, {"en": "154440", "hi": "154440"}]}, {"id": "maths-inverse-trigonometric-functions_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 3i)| ≤ 4, maximum value of |z − (1 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 3i)| ≤ 4 हो, तो |z − (1 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "15.31", "hi": "15.31"}, {"en": "7.31", "hi": "7.31"}, {"en": "18.31", "hi": "18.31"}, {"en": "11.31", "hi": "11.31"}]}, {"id": "maths-inverse-trigonometric-functions_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^233 is divided by prime 7:", "hi": "[ओलंपियाड] 6^233 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1365", "hi": "1365"}, {"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}, {"en": "1380", "hi": "1380"}]}, {"id": "maths-inverse-trigonometric-functions_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -4i)| ≤ 3, maximum value of |z − (-1 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -4i)| ≤ 3 हो, तो |z − (-1 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "9.08", "hi": "9.08"}, {"en": "3.08", "hi": "3.08"}, {"en": "6.08", "hi": "6.08"}, {"en": "12.08", "hi": "12.08"}]}, {"id": "maths-inverse-trigonometric-functions_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^788 is divided by prime 19:", "hi": "[ओलंपियाड] 3^788 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}, {"en": "3.0", "hi": "3.0"}, {"en": "36.0", "hi": "36.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "93", "hi": "93"}, {"en": "60480", "hi": "60480"}, {"en": "84", "hi": "84"}]}, {"id": "maths-inverse-trigonometric-functions_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -11i)| ≤ 1, maximum value of |z − (5 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -11i)| ≤ 1 हो, तो |z − (5 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "28.6", "hi": "28.6"}, {"en": "29.6", "hi": "29.6"}, {"en": "32.6", "hi": "32.6"}, {"en": "27.6", "hi": "27.6"}]}, {"id": "maths-inverse-trigonometric-functions_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^203 is divided by prime 5:", "hi": "[ओलंपियाड] 4^203 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -8i)| ≤ 2, maximum value of |z − (-5 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -8i)| ≤ 2 हो, तो |z − (-5 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "6.12", "hi": "6.12"}, {"en": "4.12", "hi": "4.12"}, {"en": "2.12", "hi": "2.12"}, {"en": "9.12", "hi": "9.12"}]}, {"id": "maths-inverse-trigonometric-functions_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^921 is divided by prime 19:", "hi": "[ओलंपियाड] 6^921 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "473", "hi": "473"}, {"en": "55440", "hi": "55440"}, {"en": "462", "hi": "462"}, {"en": "457", "hi": "457"}]}, {"id": "maths-inverse-trigonometric-functions_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -1i)| ≤ 6, maximum value of |z − (-3 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -1i)| ≤ 6 हो, तो |z − (-3 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "17.25", "hi": "17.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "2.25", "hi": "2.25"}, {"en": "14.25", "hi": "14.25"}]}, {"id": "maths-inverse-trigonometric-functions_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^748 is divided by prime 13:", "hi": "[ओलंपियाड] 9^748 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-inverse-trigonometric-functions_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6428", "hi": "6428"}, {"en": "6435", "hi": "6435"}, {"en": "6450", "hi": "6450"}, {"en": "32432400", "hi": "32432400"}]}, {"id": "maths-inverse-trigonometric-functions_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 12i)| ≤ 3, maximum value of |z − (4 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 12i)| ≤ 3 हो, तो |z − (4 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "27.6", "hi": "27.6"}, {"en": "21.6", "hi": "21.6"}, {"en": "30.6", "hi": "30.6"}, {"en": "24.6", "hi": "24.6"}]}, {"id": "maths-inverse-trigonometric-functions_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^315 is divided by prime 5:", "hi": "[ओलंपियाड] 3^315 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-inverse-trigonometric-functions_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + 8i)| ≤ 3, maximum value of |z − (-4 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 8i)| ≤ 3 हो, तो |z − (-4 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "10.6", "hi": "10.6"}, {"en": "16.6", "hi": "16.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "19.6", "hi": "19.6"}]}, {"id": "maths-inverse-trigonometric-functions_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^350 is divided by prime 17:", "hi": "[ओलंपियाड] 12^350 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -3i)| ≤ 5, maximum value of |z − (-12 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -3i)| ≤ 5 हो, तो |z − (-12 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "20.26", "hi": "20.26"}, {"en": "15.26", "hi": "15.26"}, {"en": "10.26", "hi": "10.26"}, {"en": "23.26", "hi": "23.26"}]}, {"id": "maths-inverse-trigonometric-functions_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^218 is divided by prime 7:", "hi": "[ओलंपियाड] 2^218 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "27", "hi": "27"}, {"en": "4.5", "hi": "4.5"}, {"en": "13.5", "hi": "13.5"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31", "hi": "31"}, {"en": "840", "hi": "840"}, {"en": "35", "hi": "35"}, {"en": "42", "hi": "42"}]}, {"id": "maths-inverse-trigonometric-functions_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 11i)| ≤ 5, maximum value of |z − (1 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 11i)| ≤ 5 हो, तो |z − (1 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "12.12", "hi": "12.12"}, {"en": "0.88", "hi": "0.88"}, {"en": "4.12", "hi": "4.12"}, {"en": "9.12", "hi": "9.12"}]}, {"id": "maths-inverse-trigonometric-functions_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^301 is divided by prime 7:", "hi": "[ओलंपियाड] 5^301 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}]}, {"id": "maths-inverse-trigonometric-functions_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -2i)| ≤ 2, maximum value of |z − (5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -2i)| ≤ 2 हो, तो |z − (5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "15.04", "hi": "15.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "18.04", "hi": "18.04"}, {"en": "11.04", "hi": "11.04"}]}, {"id": "maths-inverse-trigonometric-functions_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^1132 is divided by prime 19:", "hi": "[ओलंपियाड] 16^1132 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 7i)| ≤ 4, maximum value of |z − (3 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 7i)| ≤ 4 हो, तो |z − (3 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "9.24", "hi": "9.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "1.76", "hi": "1.76"}, {"en": "6.24", "hi": "6.24"}]}, {"id": "maths-inverse-trigonometric-functions_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^949 is divided by prime 19:", "hi": "[ओलंपियाड] 10^949 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-inverse-trigonometric-functions_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 6, maximum value of |z − (-1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 6 हो, तो |z − (-1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "20.56", "hi": "20.56"}, {"en": "8.56", "hi": "8.56"}, {"en": "23.56", "hi": "23.56"}, {"en": "14.56", "hi": "14.56"}]}, {"id": "maths-inverse-trigonometric-functions_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^550 is divided by prime 13:", "hi": "[ओलंपियाड] 7^550 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-inverse-trigonometric-functions_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "720", "hi": "720"}]}, {"id": "maths-inverse-trigonometric-functions_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -3i)| ≤ 5, maximum value of |z − (11 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -3i)| ≤ 5 हो, तो |z − (11 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "13.83", "hi": "13.83"}, {"en": "10.83", "hi": "10.83"}, {"en": "0.83", "hi": "0.83"}, {"en": "5.83", "hi": "5.83"}]}, {"id": "maths-inverse-trigonometric-functions_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^85 is divided by prime 17:", "hi": "[ओलंपियाड] 9^85 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "330", "hi": "330"}, {"en": "341", "hi": "341"}, {"en": "1663200", "hi": "1663200"}, {"en": "323", "hi": "323"}]}, {"id": "maths-inverse-trigonometric-functions_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 1i)| ≤ 4, maximum value of |z − (-9 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 1i)| ≤ 4 हो, तो |z − (-9 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "13.0", "hi": "13.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "17.0", "hi": "17.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^173 is divided by prime 13:", "hi": "[ओलंपियाड] 4^173 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}]}, {"id": "maths-inverse-trigonometric-functions_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 7i)| ≤ 2, maximum value of |z − (1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 7i)| ≤ 2 हो, तो |z − (1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "0.59", "hi": "0.59"}, {"en": "6.41", "hi": "6.41"}, {"en": "1.41", "hi": "1.41"}, {"en": "3.41", "hi": "3.41"}]}, {"id": "maths-inverse-trigonometric-functions_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^1261 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1261 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "742560", "hi": "742560"}, {"en": "6205", "hi": "6205"}, {"en": "6183", "hi": "6183"}, {"en": "6188", "hi": "6188"}]}, {"id": "maths-inverse-trigonometric-functions_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 12i)| ≤ 6, maximum value of |z − (3 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 12i)| ≤ 6 हो, तो |z − (3 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "9.85", "hi": "9.85"}, {"en": "15.85", "hi": "15.85"}, {"en": "3.85", "hi": "3.85"}, {"en": "18.85", "hi": "18.85"}]}, {"id": "maths-inverse-trigonometric-functions_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^303 is divided by prime 7:", "hi": "[ओलंपियाड] 3^303 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}]}, {"id": "maths-inverse-trigonometric-functions_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "787", "hi": "787"}, {"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}, {"en": "95040", "hi": "95040"}]}, {"id": "maths-inverse-trigonometric-functions_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 5i)| ≤ 6, maximum value of |z − (-4 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 5i)| ≤ 6 हो, तो |z − (-4 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "23.0", "hi": "23.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^853 is divided by prime 13:", "hi": "[ओलंपियाड] 6^853 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + -7i)| ≤ 4, maximum value of |z − (-12 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -7i)| ≤ 4 हो, तो |z − (-12 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "10.61", "hi": "10.61"}, {"en": "3.61", "hi": "3.61"}, {"en": "0.39", "hi": "0.39"}, {"en": "7.61", "hi": "7.61"}]}, {"id": "maths-inverse-trigonometric-functions_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^827 is divided by prime 13:", "hi": "[ओलंपियाड] 9^827 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "247", "hi": "247"}, {"en": "252", "hi": "252"}, {"en": "30240", "hi": "30240"}, {"en": "262", "hi": "262"}]}, {"id": "maths-inverse-trigonometric-functions_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 0i)| ≤ 6, maximum value of |z − (-5 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 0i)| ≤ 6 हो, तो |z − (-5 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "22.12", "hi": "22.12"}, {"en": "25.12", "hi": "25.12"}, {"en": "10.12", "hi": "10.12"}, {"en": "16.12", "hi": "16.12"}]}, {"id": "maths-inverse-trigonometric-functions_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^381 is divided by prime 7:", "hi": "[ओलंपियाड] 2^381 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-inverse-trigonometric-functions_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "2520", "hi": "2520"}, {"en": "21", "hi": "21"}, {"en": "16", "hi": "16"}]}, {"id": "maths-inverse-trigonometric-functions_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -11i)| ≤ 2, maximum value of |z − (8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -11i)| ≤ 2 हो, तो |z − (8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "8.94", "hi": "8.94"}, {"en": "6.94", "hi": "6.94"}, {"en": "10.94", "hi": "10.94"}, {"en": "13.94", "hi": "13.94"}]}, {"id": "maths-inverse-trigonometric-functions_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 13^337 is divided by prime 19:", "hi": "[ओलंपियाड] 13^337 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-inverse-trigonometric-functions_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -9i)| ≤ 6, maximum value of |z − (7 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -9i)| ≤ 6 हो, तो |z − (7 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "20.56", "hi": "20.56"}, {"en": "8.56", "hi": "8.56"}, {"en": "14.56", "hi": "14.56"}, {"en": "23.56", "hi": "23.56"}]}, {"id": "maths-inverse-trigonometric-functions_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^508 is divided by prime 11:", "hi": "[ओलंपियाड] 6^508 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -11i)| ≤ 3, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -11i)| ≤ 3 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "3.4", "hi": "3.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "9.4", "hi": "9.4"}, {"en": "12.4", "hi": "12.4"}]}, {"id": "maths-inverse-trigonometric-functions_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^113 is divided by prime 7:", "hi": "[ओलंपियाड] 4^113 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-inverse-trigonometric-functions_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -9i)| ≤ 2, maximum value of |z − (0 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -9i)| ≤ 2 हो, तो |z − (0 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.07", "hi": "9.07"}, {"en": "5.07", "hi": "5.07"}, {"en": "12.07", "hi": "12.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-inverse-trigonometric-functions_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^739 is divided by prime 17:", "hi": "[ओलंपियाड] 5^739 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + 0i)| ≤ 3, maximum value of |z − (6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 0i)| ≤ 3 हो, तो |z − (6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "6.49", "hi": "6.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "15.49", "hi": "15.49"}, {"en": "12.49", "hi": "12.49"}]}, {"id": "maths-inverse-trigonometric-functions_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^788 is divided by prime 19:", "hi": "[ओलंपियाड] 14^788 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-inverse-trigonometric-functions_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -4i)| ≤ 5, maximum value of |z − (-12 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -4i)| ≤ 5 हो, तो |z − (-12 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "19.21", "hi": "19.21"}, {"en": "14.21", "hi": "14.21"}, {"en": "27.21", "hi": "27.21"}, {"en": "24.21", "hi": "24.21"}]}, {"id": "maths-inverse-trigonometric-functions_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^553 is divided by prime 13:", "hi": "[ओलंपियाड] 11^553 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-inverse-trigonometric-functions_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3432", "hi": "3432"}, {"en": "3425", "hi": "3425"}, {"en": "3446", "hi": "3446"}]}, {"id": "maths-inverse-trigonometric-functions_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -12i)| ≤ 1, maximum value of |z − (11 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -12i)| ≤ 1 हो, तो |z − (11 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "11.21", "hi": "11.21"}, {"en": "16.21", "hi": "16.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "13.21", "hi": "13.21"}]}, {"id": "maths-inverse-trigonometric-functions_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^796 is divided by prime 19:", "hi": "[ओलंपियाड] 3^796 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 11i)| ≤ 2, maximum value of |z − (-8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 11i)| ≤ 2 हो, तो |z − (-8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "25.71", "hi": "25.71"}, {"en": "23.71", "hi": "23.71"}, {"en": "28.71", "hi": "28.71"}, {"en": "21.71", "hi": "21.71"}]}, {"id": "maths-inverse-trigonometric-functions_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^22 is divided by prime 5:", "hi": "[ओलंपियाड] 4^22 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-inverse-trigonometric-functions_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + 2i)| ≤ 6, maximum value of |z − (-7 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 2i)| ≤ 6 हो, तो |z − (-7 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "25.12", "hi": "25.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "10.12", "hi": "10.12"}, {"en": "22.12", "hi": "22.12"}]}, {"id": "maths-inverse-trigonometric-functions_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 15^744 is divided by prime 19:", "hi": "[ओलंपियाड] 15^744 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}]}, {"id": "maths-inverse-trigonometric-functions_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}]}, {"id": "maths-inverse-trigonometric-functions_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "232", "hi": "232"}, {"en": "220", "hi": "220"}, {"en": "1320", "hi": "1320"}, {"en": "217", "hi": "217"}]}, {"id": "maths-inverse-trigonometric-functions_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + -3i)| ≤ 4, maximum value of |z − (5 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -3i)| ≤ 4 हो, तो |z − (5 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "13.71", "hi": "13.71"}, {"en": "10.71", "hi": "10.71"}, {"en": "6.71", "hi": "6.71"}, {"en": "2.71", "hi": "2.71"}]}, {"id": "maths-inverse-trigonometric-functions_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^644 is divided by prime 11:", "hi": "[ओलंपियाड] 2^644 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}]}, {"id": "maths-inverse-trigonometric-functions_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 12i)| ≤ 6, maximum value of |z − (-3 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 12i)| ≤ 6 हो, तो |z − (-3 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "29.77", "hi": "29.77"}, {"en": "23.77", "hi": "23.77"}, {"en": "17.77", "hi": "17.77"}, {"en": "32.77", "hi": "32.77"}]}, {"id": "maths-inverse-trigonometric-functions_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^112 is divided by prime 7:", "hi": "[ओलंपियाड] 3^112 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "2604.17", "hi": "2604.17"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-inverse-trigonometric-functions_Q292", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-inverse-trigonometric-functions_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 11i)| ≤ 6, maximum value of |z − (-9 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 11i)| ≤ 6 हो, तो |z − (-9 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "28.0", "hi": "28.0"}, {"en": "22.0", "hi": "22.0"}, {"en": "31.0", "hi": "31.0"}]}, {"id": "maths-inverse-trigonometric-functions_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^66 is divided by prime 5:", "hi": "[ओलंपियाड] 2^66 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-inverse-trigonometric-functions_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 8i)| ≤ 2, maximum value of |z − (-8 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 8i)| ≤ 2 हो, तो |z − (-8 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "6.24", "hi": "6.24"}, {"en": "9.24", "hi": "9.24"}, {"en": "4.24", "hi": "4.24"}]}, {"id": "maths-inverse-trigonometric-functions_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^385 is divided by prime 7:", "hi": "[ओलंपियाड] 6^385 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-inverse-trigonometric-functions_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "103", "hi": "103"}, {"en": "120", "hi": "120"}, {"en": "105", "hi": "105"}]}, {"id": "maths-inverse-trigonometric-functions_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -10i)| ≤ 5, maximum value of |z − (-3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -10i)| ≤ 5 हो, तो |z − (-3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "28.22", "hi": "28.22"}, {"en": "25.22", "hi": "25.22"}, {"en": "20.22", "hi": "20.22"}, {"en": "15.22", "hi": "15.22"}]}, {"id": "maths-inverse-trigonometric-functions_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^335 is divided by prime 7:", "hi": "[ओलंपियाड] 3^335 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-inverse-trigonometric-functions_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + 12i)| ≤ 2, maximum value of |z − (-9 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 12i)| ≤ 2 हो, तो |z − (-9 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "18.25", "hi": "18.25"}, {"en": "16.25", "hi": "16.25"}, {"en": "23.25", "hi": "23.25"}, {"en": "20.25", "hi": "20.25"}]}], "answerKeys": {"maths-inverse-trigonometric-functions_Q001": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.03 + 5 = 23.03.", "hi": "अधिकतम = 18.03 + 5 = 23.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.03।"]}}, "maths-inverse-trigonometric-functions_Q002": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^1017 ≡ 12^9 ≡ 5 (mod 17).", "hi": "फर्मा प्रमेय से 12^1017 ≡ 5 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q003": {"correctOption": 2, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-inverse-trigonometric-functions_Q004": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-inverse-trigonometric-functions_Q005": {"correctOption": 2, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q006": {"correctOption": 0, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-inverse-trigonometric-functions_Q007": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.85 + 3 = 12.85.", "hi": "अधिकतम = 9.85 + 3 = 12.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.85।"]}}, "maths-inverse-trigonometric-functions_Q008": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^39 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^39 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q009": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-inverse-trigonometric-functions_Q010": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-inverse-trigonometric-functions_Q011": {"correctOption": 3, "explanation": {"en": "v_5(11^25−1) = v_5(10) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q012": {"correctOption": 3, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-inverse-trigonometric-functions_Q013": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.42 + 3 = 16.42.", "hi": "अधिकतम = 13.42 + 3 = 16.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.42।"]}}, "maths-inverse-trigonometric-functions_Q014": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^465 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^465 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q015": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-inverse-trigonometric-functions_Q016": {"correctOption": 2, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q017": {"correctOption": 0, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-inverse-trigonometric-functions_Q018": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.69 + 6 = 23.69.", "hi": "अधिकतम = 17.69 + 6 = 23.69।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.69."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.69।"]}}, "maths-inverse-trigonometric-functions_Q019": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^257 ≡ 8^5 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 8^257 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-inverse-trigonometric-functions_Q020": {"correctOption": 3, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-inverse-trigonometric-functions_Q021": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-inverse-trigonometric-functions_Q022": {"correctOption": 3, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q023": {"correctOption": 0, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-inverse-trigonometric-functions_Q024": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.49 + 3 = 11.49.", "hi": "अधिकतम = 8.49 + 3 = 11.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.49।"]}}, "maths-inverse-trigonometric-functions_Q025": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^483 ≡ 3^3 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 3^483 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q026": {"correctOption": 0, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-inverse-trigonometric-functions_Q027": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-inverse-trigonometric-functions_Q028": {"correctOption": 1, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q029": {"correctOption": 1, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-inverse-trigonometric-functions_Q030": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.81 + 3 = 18.81.", "hi": "अधिकतम = 15.81 + 3 = 18.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.81।"]}}, "maths-inverse-trigonometric-functions_Q031": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^946 ≡ 9^10 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^946 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-inverse-trigonometric-functions_Q032": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-inverse-trigonometric-functions_Q033": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-inverse-trigonometric-functions_Q034": {"correctOption": 0, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q035": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-inverse-trigonometric-functions_Q036": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.39 + 2 = 7.39.", "hi": "अधिकतम = 5.39 + 2 = 7.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.39।"]}}, "maths-inverse-trigonometric-functions_Q037": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^309 ≡ 5^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 5^309 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q038": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-inverse-trigonometric-functions_Q039": {"correctOption": 3, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q040": {"correctOption": 2, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-inverse-trigonometric-functions_Q041": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.36 + 6 = 24.36.", "hi": "अधिकतम = 18.36 + 6 = 24.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.36।"]}}, "maths-inverse-trigonometric-functions_Q042": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^453 ≡ 10^3 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^453 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-inverse-trigonometric-functions_Q043": {"correctOption": 2, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-inverse-trigonometric-functions_Q044": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-inverse-trigonometric-functions_Q045": {"correctOption": 0, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q046": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-inverse-trigonometric-functions_Q047": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.17 + 6 = 18.17.", "hi": "अधिकतम = 12.17 + 6 = 18.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.17।"]}}, "maths-inverse-trigonometric-functions_Q048": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^930 ≡ 3^2 ≡ 9 (mod 17).", "hi": "फर्मा प्रमेय से 3^930 ≡ 9 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-inverse-trigonometric-functions_Q049": {"correctOption": 0, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-inverse-trigonometric-functions_Q050": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-inverse-trigonometric-functions_Q051": {"correctOption": 0, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q052": {"correctOption": 2, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-inverse-trigonometric-functions_Q053": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.21 + 2 = 21.21.", "hi": "अधिकतम = 19.21 + 2 = 21.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.21।"]}}, "maths-inverse-trigonometric-functions_Q054": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^1397 ≡ 14^11 ≡ 13 (mod 19).", "hi": "फर्मा प्रमेय से 14^1397 ≡ 13 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-inverse-trigonometric-functions_Q055": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-inverse-trigonometric-functions_Q056": {"correctOption": 0, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-inverse-trigonometric-functions_Q057": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 25.81 + 1 = 26.81.", "hi": "अधिकतम = 25.81 + 1 = 26.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.81।"]}}, "maths-inverse-trigonometric-functions_Q058": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^566 ≡ 7^2 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 7^566 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-inverse-trigonometric-functions_Q059": {"correctOption": 2, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-inverse-trigonometric-functions_Q060": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-inverse-trigonometric-functions_Q061": {"correctOption": 1, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q062": {"correctOption": 2, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-inverse-trigonometric-functions_Q063": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.19 + 5 = 29.19.", "hi": "अधिकतम = 24.19 + 5 = 29.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.19।"]}}, "maths-inverse-trigonometric-functions_Q064": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^711 ≡ 8^1 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 8^711 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-inverse-trigonometric-functions_Q065": {"correctOption": 1, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q066": {"correctOption": 3, "explanation": {"en": "C(8, 5) = 56.", "hi": "C(8, 5) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,5) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-inverse-trigonometric-functions_Q067": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.49 + 2 = 11.49.", "hi": "अधिकतम = 9.49 + 2 = 11.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.49।"]}}, "maths-inverse-trigonometric-functions_Q068": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^170 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^170 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q069": {"correctOption": 2, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-inverse-trigonometric-functions_Q070": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-inverse-trigonometric-functions_Q071": {"correctOption": 3, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q072": {"correctOption": 1, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-inverse-trigonometric-functions_Q073": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.18 + 5 = 16.18.", "hi": "अधिकतम = 11.18 + 5 = 16.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.18।"]}}, "maths-inverse-trigonometric-functions_Q074": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^801 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^801 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-inverse-trigonometric-functions_Q075": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-inverse-trigonometric-functions_Q076": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-inverse-trigonometric-functions_Q077": {"correctOption": 0, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q078": {"correctOption": 0, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-inverse-trigonometric-functions_Q079": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.35 + 3 = 26.35.", "hi": "अधिकतम = 23.35 + 3 = 26.35।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.35."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.35।"]}}, "maths-inverse-trigonometric-functions_Q080": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^1032 ≡ 6^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 6^1032 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-inverse-trigonometric-functions_Q081": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-inverse-trigonometric-functions_Q082": {"correctOption": 3, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q083": {"correctOption": 1, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-inverse-trigonometric-functions_Q084": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.77 + 5 = 15.77.", "hi": "अधिकतम = 10.77 + 5 = 15.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.77।"]}}, "maths-inverse-trigonometric-functions_Q085": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^803 ≡ 13^3 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 13^803 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q086": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-inverse-trigonometric-functions_Q087": {"correctOption": 3, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q088": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-inverse-trigonometric-functions_Q089": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.45 + 1 = 14.45.", "hi": "अधिकतम = 13.45 + 1 = 14.45।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.45."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.45।"]}}, "maths-inverse-trigonometric-functions_Q090": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^556 ≡ 5^6 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 5^556 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q091": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-inverse-trigonometric-functions_Q092": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-inverse-trigonometric-functions_Q093": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q094": {"correctOption": 3, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-inverse-trigonometric-functions_Q095": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.18 + 4 = 15.18.", "hi": "अधिकतम = 11.18 + 4 = 15.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.18।"]}}, "maths-inverse-trigonometric-functions_Q096": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^699 ≡ 3^3 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 3^699 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q097": {"correctOption": 2, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-inverse-trigonometric-functions_Q098": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-inverse-trigonometric-functions_Q099": {"correctOption": 3, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-inverse-trigonometric-functions_Q100": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.12 + 3 = 19.12.", "hi": "अधिकतम = 16.12 + 3 = 19.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.12।"]}}, "maths-inverse-trigonometric-functions_Q101": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^411 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^411 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q102": {"correctOption": 0, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-inverse-trigonometric-functions_Q103": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-inverse-trigonometric-functions_Q104": {"correctOption": 2, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q105": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.87 + 1 = 19.87.", "hi": "अधिकतम = 18.87 + 1 = 19.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.87।"]}}, "maths-inverse-trigonometric-functions_Q106": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^429 ≡ 16^13 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^429 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-inverse-trigonometric-functions_Q107": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q108": {"correctOption": 3, "explanation": {"en": "C(8, 4) = 70.", "hi": "C(8, 4) = 70।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,4) = 70."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 70।"]}}, "maths-inverse-trigonometric-functions_Q109": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.18 + 1 = 12.18.", "hi": "अधिकतम = 11.18 + 1 = 12.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.18।"]}}, "maths-inverse-trigonometric-functions_Q110": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^155 ≡ 15^11 ≡ 3 (mod 19).", "hi": "फर्मा प्रमेय से 15^155 ≡ 3 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-inverse-trigonometric-functions_Q111": {"correctOption": 2, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-inverse-trigonometric-functions_Q112": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-inverse-trigonometric-functions_Q113": {"correctOption": 2, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q114": {"correctOption": 2, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-inverse-trigonometric-functions_Q115": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.26 + 1 = 18.26.", "hi": "अधिकतम = 17.26 + 1 = 18.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.26।"]}}, "maths-inverse-trigonometric-functions_Q116": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^1217 ≡ 10^1 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 10^1217 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-inverse-trigonometric-functions_Q117": {"correctOption": 3, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-inverse-trigonometric-functions_Q118": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-inverse-trigonometric-functions_Q119": {"correctOption": 0, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q120": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.61 + 1 = 4.61.", "hi": "अधिकतम = 3.61 + 1 = 4.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.61।"]}}, "maths-inverse-trigonometric-functions_Q121": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^86 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^86 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q122": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-inverse-trigonometric-functions_Q123": {"correctOption": 3, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q124": {"correctOption": 0, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-inverse-trigonometric-functions_Q125": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.83 + 3 = 8.83.", "hi": "अधिकतम = 5.83 + 3 = 8.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.83।"]}}, "maths-inverse-trigonometric-functions_Q126": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^413 ≡ 16^13 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^413 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-inverse-trigonometric-functions_Q127": {"correctOption": 3, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-inverse-trigonometric-functions_Q128": {"correctOption": 3, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-inverse-trigonometric-functions_Q129": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.87 + 3 = 17.87.", "hi": "अधिकतम = 14.87 + 3 = 17.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.87।"]}}, "maths-inverse-trigonometric-functions_Q130": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^595 ≡ 8^7 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 8^595 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q131": {"correctOption": 0, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q132": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.18 + 5 = 16.18.", "hi": "अधिकतम = 11.18 + 5 = 16.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.18।"]}}, "maths-inverse-trigonometric-functions_Q133": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^715 ≡ 13^13 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 13^715 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-inverse-trigonometric-functions_Q134": {"correctOption": 0, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q135": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-inverse-trigonometric-functions_Q136": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.18 + 1 = 12.18.", "hi": "अधिकतम = 11.18 + 1 = 12.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.18।"]}}, "maths-inverse-trigonometric-functions_Q137": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^581 ≡ 6^5 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 6^581 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-inverse-trigonometric-functions_Q138": {"correctOption": 1, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q139": {"correctOption": 0, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-inverse-trigonometric-functions_Q140": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 27.59 + 6 = 33.59.", "hi": "अधिकतम = 27.59 + 6 = 33.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 33.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 33.59।"]}}, "maths-inverse-trigonometric-functions_Q141": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^1338 ≡ 7^6 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 7^1338 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q142": {"correctOption": 1, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q143": {"correctOption": 0, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-inverse-trigonometric-functions_Q144": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 25.61 + 1 = 26.61.", "hi": "अधिकतम = 25.61 + 1 = 26.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.61।"]}}, "maths-inverse-trigonometric-functions_Q145": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^370 ≡ 10^2 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 10^370 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-inverse-trigonometric-functions_Q146": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-inverse-trigonometric-functions_Q147": {"correctOption": 3, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-inverse-trigonometric-functions_Q148": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 6 = 10.24.", "hi": "अधिकतम = 4.24 + 6 = 10.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.24।"]}}, "maths-inverse-trigonometric-functions_Q149": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^296 ≡ 10^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 10^296 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-inverse-trigonometric-functions_Q150": {"correctOption": 1, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q151": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.03 + 4 = 20.03.", "hi": "अधिकतम = 16.03 + 4 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-inverse-trigonometric-functions_Q152": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^299 ≡ 12^11 ≡ 6 (mod 17).", "hi": "फर्मा प्रमेय से 12^299 ≡ 6 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q153": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-inverse-trigonometric-functions_Q154": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q155": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.35 + 5 = 28.35.", "hi": "अधिकतम = 23.35 + 5 = 28.35।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.35."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.35।"]}}, "maths-inverse-trigonometric-functions_Q156": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^559 ≡ 9^9 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 9^559 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q157": {"correctOption": 1, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-inverse-trigonometric-functions_Q158": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-inverse-trigonometric-functions_Q159": {"correctOption": 0, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q160": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.81 + 4 = 16.81.", "hi": "अधिकतम = 12.81 + 4 = 16.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.81।"]}}, "maths-inverse-trigonometric-functions_Q161": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^401 ≡ 7^5 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 7^401 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-inverse-trigonometric-functions_Q162": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-inverse-trigonometric-functions_Q163": {"correctOption": 3, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-inverse-trigonometric-functions_Q164": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.6 + 4 = 12.6.", "hi": "अधिकतम = 8.6 + 4 = 12.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.6।"]}}, "maths-inverse-trigonometric-functions_Q165": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^551 ≡ 13^11 ≡ 2 (mod 19).", "hi": "फर्मा प्रमेय से 13^551 ≡ 2 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-inverse-trigonometric-functions_Q166": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-inverse-trigonometric-functions_Q167": {"correctOption": 2, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q168": {"correctOption": 3, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-inverse-trigonometric-functions_Q169": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.03 + 4 = 21.03.", "hi": "अधिकतम = 17.03 + 4 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-inverse-trigonometric-functions_Q170": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^281 ≡ 2^5 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 2^281 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q171": {"correctOption": 2, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q172": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.24 + 6 = 8.24.", "hi": "अधिकतम = 2.24 + 6 = 8.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.24।"]}}, "maths-inverse-trigonometric-functions_Q173": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^53 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^53 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-inverse-trigonometric-functions_Q174": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-inverse-trigonometric-functions_Q175": {"correctOption": 1, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q176": {"correctOption": 1, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-inverse-trigonometric-functions_Q177": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.25 + 4 = 12.25.", "hi": "अधिकतम = 8.25 + 4 = 12.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.25।"]}}, "maths-inverse-trigonometric-functions_Q178": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^1016 ≡ 2^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 2^1016 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q179": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-inverse-trigonometric-functions_Q180": {"correctOption": 2, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q181": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.0 + 1 = 11.0.", "hi": "अधिकतम = 10.0 + 1 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-inverse-trigonometric-functions_Q182": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^386 ≡ 10^6 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^386 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q183": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-inverse-trigonometric-functions_Q184": {"correctOption": 1, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q185": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.22 + 6 = 15.22.", "hi": "अधिकतम = 9.22 + 6 = 15.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.22।"]}}, "maths-inverse-trigonometric-functions_Q186": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^773 ≡ 3^17 ≡ 13 (mod 19).", "hi": "फर्मा प्रमेय से 3^773 ≡ 13 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-inverse-trigonometric-functions_Q187": {"correctOption": 3, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-inverse-trigonometric-functions_Q188": {"correctOption": 2, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q189": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.95 + 2 = 23.95.", "hi": "अधिकतम = 21.95 + 2 = 23.95।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.95."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.95।"]}}, "maths-inverse-trigonometric-functions_Q190": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1070 ≡ 4^14 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 4^1070 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-inverse-trigonometric-functions_Q191": {"correctOption": 2, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q192": {"correctOption": 1, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-inverse-trigonometric-functions_Q193": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.31 + 4 = 15.31.", "hi": "अधिकतम = 11.31 + 4 = 15.31।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.31."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.31।"]}}, "maths-inverse-trigonometric-functions_Q194": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^233 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^233 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q195": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-inverse-trigonometric-functions_Q196": {"correctOption": 0, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q197": {"correctOption": 0, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-inverse-trigonometric-functions_Q198": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.08 + 3 = 9.08.", "hi": "अधिकतम = 6.08 + 3 = 9.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.08।"]}}, "maths-inverse-trigonometric-functions_Q199": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^788 ≡ 3^14 ≡ 4 (mod 19).", "hi": "फर्मा प्रमेय से 3^788 ≡ 4 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q200": {"correctOption": 0, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-inverse-trigonometric-functions_Q201": {"correctOption": 2, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q202": {"correctOption": 3, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-inverse-trigonometric-functions_Q203": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 28.6 + 1 = 29.6.", "hi": "अधिकतम = 28.6 + 1 = 29.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.6।"]}}, "maths-inverse-trigonometric-functions_Q204": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^203 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^203 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q205": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.12 + 2 = 6.12.", "hi": "अधिकतम = 4.12 + 2 = 6.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.12।"]}}, "maths-inverse-trigonometric-functions_Q206": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^921 ≡ 6^3 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 6^921 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-inverse-trigonometric-functions_Q207": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-inverse-trigonometric-functions_Q208": {"correctOption": 2, "explanation": {"en": "C(11, 5) = 462.", "hi": "C(11, 5) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,5) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-inverse-trigonometric-functions_Q209": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.25 + 6 = 14.25.", "hi": "अधिकतम = 8.25 + 6 = 14.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.25।"]}}, "maths-inverse-trigonometric-functions_Q210": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^748 ≡ 9^4 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^748 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-inverse-trigonometric-functions_Q211": {"correctOption": 1, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-inverse-trigonometric-functions_Q212": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.6 + 3 = 27.6.", "hi": "अधिकतम = 24.6 + 3 = 27.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.6।"]}}, "maths-inverse-trigonometric-functions_Q213": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^315 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^315 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-inverse-trigonometric-functions_Q214": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-inverse-trigonometric-functions_Q215": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.6 + 3 = 16.6.", "hi": "अधिकतम = 13.6 + 3 = 16.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.6।"]}}, "maths-inverse-trigonometric-functions_Q216": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^350 ≡ 12^14 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 12^350 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-inverse-trigonometric-functions_Q217": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-inverse-trigonometric-functions_Q218": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.26 + 5 = 20.26.", "hi": "अधिकतम = 15.26 + 5 = 20.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.26।"]}}, "maths-inverse-trigonometric-functions_Q219": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^218 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^218 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q220": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-inverse-trigonometric-functions_Q221": {"correctOption": 2, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-inverse-trigonometric-functions_Q222": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.12 + 5 = 9.12.", "hi": "अधिकतम = 4.12 + 5 = 9.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.12।"]}}, "maths-inverse-trigonometric-functions_Q223": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^301 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^301 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q224": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-inverse-trigonometric-functions_Q225": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.04 + 2 = 15.04.", "hi": "अधिकतम = 13.04 + 2 = 15.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.04।"]}}, "maths-inverse-trigonometric-functions_Q226": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^1132 ≡ 16^16 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 16^1132 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-inverse-trigonometric-functions_Q227": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.24 + 4 = 6.24.", "hi": "अधिकतम = 2.24 + 4 = 6.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.24।"]}}, "maths-inverse-trigonometric-functions_Q228": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^949 ≡ 10^13 ≡ 13 (mod 19).", "hi": "फर्मा प्रमेय से 10^949 ≡ 13 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-inverse-trigonometric-functions_Q229": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-inverse-trigonometric-functions_Q230": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.56 + 6 = 20.56.", "hi": "अधिकतम = 14.56 + 6 = 20.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.56।"]}}, "maths-inverse-trigonometric-functions_Q231": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^550 ≡ 7^10 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 7^550 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q232": {"correctOption": 2, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-inverse-trigonometric-functions_Q233": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.83 + 5 = 10.83.", "hi": "अधिकतम = 5.83 + 5 = 10.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.83।"]}}, "maths-inverse-trigonometric-functions_Q234": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^85 ≡ 9^5 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 9^85 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-inverse-trigonometric-functions_Q235": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-inverse-trigonometric-functions_Q236": {"correctOption": 0, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-inverse-trigonometric-functions_Q237": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.0 + 4 = 21.0.", "hi": "अधिकतम = 17.0 + 4 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-inverse-trigonometric-functions_Q238": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^173 ≡ 4^5 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 4^173 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-inverse-trigonometric-functions_Q239": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-inverse-trigonometric-functions_Q240": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q241": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 1.41 + 2 = 3.41.", "hi": "अधिकतम = 1.41 + 2 = 3.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.41।"]}}, "maths-inverse-trigonometric-functions_Q242": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1261 ≡ 18^1 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 18^1261 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-inverse-trigonometric-functions_Q243": {"correctOption": 3, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-inverse-trigonometric-functions_Q244": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.85 + 6 = 15.85.", "hi": "अधिकतम = 9.85 + 6 = 15.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.85।"]}}, "maths-inverse-trigonometric-functions_Q245": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^303 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^303 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q246": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-inverse-trigonometric-functions_Q247": {"correctOption": 0, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q248": {"correctOption": 2, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-inverse-trigonometric-functions_Q249": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.0 + 6 = 20.0.", "hi": "अधिकतम = 14.0 + 6 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-inverse-trigonometric-functions_Q250": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^853 ≡ 6^1 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 6^853 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q251": {"correctOption": 3, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q252": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.61 + 4 = 7.61.", "hi": "अधिकतम = 3.61 + 4 = 7.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.61।"]}}, "maths-inverse-trigonometric-functions_Q253": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^827 ≡ 9^11 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^827 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-inverse-trigonometric-functions_Q254": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-inverse-trigonometric-functions_Q255": {"correctOption": 1, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-inverse-trigonometric-functions_Q256": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.12 + 6 = 22.12.", "hi": "अधिकतम = 16.12 + 6 = 22.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.12।"]}}, "maths-inverse-trigonometric-functions_Q257": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^381 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^381 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q258": {"correctOption": 0, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q259": {"correctOption": 2, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-inverse-trigonometric-functions_Q260": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.94 + 2 = 10.94.", "hi": "अधिकतम = 8.94 + 2 = 10.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.94।"]}}, "maths-inverse-trigonometric-functions_Q261": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^337 ≡ 13^13 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 13^337 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-inverse-trigonometric-functions_Q262": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.56 + 6 = 20.56.", "hi": "अधिकतम = 14.56 + 6 = 20.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.56।"]}}, "maths-inverse-trigonometric-functions_Q263": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^508 ≡ 6^8 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 6^508 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q264": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.4 + 3 = 9.4.", "hi": "अधिकतम = 6.4 + 3 = 9.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.4।"]}}, "maths-inverse-trigonometric-functions_Q265": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^113 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^113 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-inverse-trigonometric-functions_Q266": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-inverse-trigonometric-functions_Q267": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.07 + 2 = 9.07.", "hi": "अधिकतम = 7.07 + 2 = 9.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.07।"]}}, "maths-inverse-trigonometric-functions_Q268": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^739 ≡ 5^3 ≡ 6 (mod 17).", "hi": "फर्मा प्रमेय से 5^739 ≡ 6 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q269": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.49 + 3 = 12.49.", "hi": "अधिकतम = 9.49 + 3 = 12.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.49।"]}}, "maths-inverse-trigonometric-functions_Q270": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^788 ≡ 14^14 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 14^788 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-inverse-trigonometric-functions_Q271": {"correctOption": 2, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-inverse-trigonometric-functions_Q272": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.21 + 5 = 24.21.", "hi": "अधिकतम = 19.21 + 5 = 24.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.21।"]}}, "maths-inverse-trigonometric-functions_Q273": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^553 ≡ 11^1 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 11^553 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-inverse-trigonometric-functions_Q274": {"correctOption": 3, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-inverse-trigonometric-functions_Q275": {"correctOption": 1, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-inverse-trigonometric-functions_Q276": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.21 + 1 = 13.21.", "hi": "अधिकतम = 12.21 + 1 = 13.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.21।"]}}, "maths-inverse-trigonometric-functions_Q277": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^796 ≡ 3^4 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 3^796 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q278": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-inverse-trigonometric-functions_Q279": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.71 + 2 = 25.71.", "hi": "अधिकतम = 23.71 + 2 = 25.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.71।"]}}, "maths-inverse-trigonometric-functions_Q280": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^22 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^22 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-inverse-trigonometric-functions_Q281": {"correctOption": 0, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-inverse-trigonometric-functions_Q282": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.12 + 6 = 22.12.", "hi": "अधिकतम = 16.12 + 6 = 22.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.12।"]}}, "maths-inverse-trigonometric-functions_Q283": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^744 ≡ 15^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 15^744 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-inverse-trigonometric-functions_Q284": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-inverse-trigonometric-functions_Q285": {"correctOption": 2, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q286": {"correctOption": 1, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-inverse-trigonometric-functions_Q287": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.71 + 4 = 10.71.", "hi": "अधिकतम = 6.71 + 4 = 10.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.71।"]}}, "maths-inverse-trigonometric-functions_Q288": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^644 ≡ 2^4 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 2^644 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q289": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.77 + 6 = 29.77.", "hi": "अधिकतम = 23.77 + 6 = 29.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.77।"]}}, "maths-inverse-trigonometric-functions_Q290": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^112 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^112 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q291": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-inverse-trigonometric-functions_Q292": {"correctOption": 1, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-inverse-trigonometric-functions_Q293": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.0 + 6 = 28.0.", "hi": "अधिकतम = 22.0 + 6 = 28.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.0।"]}}, "maths-inverse-trigonometric-functions_Q294": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^66 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^66 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-inverse-trigonometric-functions_Q295": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 2 = 6.24.", "hi": "अधिकतम = 4.24 + 2 = 6.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.24।"]}}, "maths-inverse-trigonometric-functions_Q296": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^385 ≡ 6^1 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^385 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-inverse-trigonometric-functions_Q297": {"correctOption": 3, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-inverse-trigonometric-functions_Q298": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.22 + 5 = 25.22.", "hi": "अधिकतम = 20.22 + 5 = 25.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.22।"]}}, "maths-inverse-trigonometric-functions_Q299": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^335 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^335 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-inverse-trigonometric-functions_Q300": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.25 + 2 = 20.25.", "hi": "अधिकतम = 18.25 + 2 = 20.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.25।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-inverse-trigonometric-functions"] = {
+  "questions": [
+    {
+      "id": "maths-inverse-trigonometric-functions_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(2π/3)).",
+        "hi": "arcsin(sin(2π/3)) का मुख्य मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "2π/3",
+          "hi": "2π/3"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "-π/3",
+          "hi": "-π/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate arctan(1/2) + arctan(1/3).",
+        "hi": "arctan(1/2) + arctan(1/3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arccos(cos(7π/6)).",
+        "hi": "arccos(cos(7π/6)) का मुख्य मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7π/6",
+          "hi": "7π/6"
+        },
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "5π/6",
+          "hi": "5π/6"
+        },
+        {
+          "en": "-5π/6",
+          "hi": "-5π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate arcsin(3/5) + arcsin(4/5).",
+        "hi": "arcsin(3/5) + arcsin(4/5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arctan(tan(3π/4)).",
+        "hi": "arctan(tan(3π/4)) का मुख्य मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-π/4",
+          "hi": "-π/4"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "-3π/4",
+          "hi": "-3π/4"
+        },
+        {
+          "en": "3π/4",
+          "hi": "3π/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate 2 arctan(1/3) + arctan(1/7).",
+        "hi": "2 arctan(1/3) + arctan(1/7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "3π/4",
+          "hi": "3π/4"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sine-arcsine value sin(arcsin(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(arcsin(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sine-arcsine value sin(arcsin(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(arcsin(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sine-arcsine value sin(arcsin(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(arcsin(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sine-arcsine value sin(arcsin(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(arcsin(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arccos(3/5)):",
+        "hi": "sin(arccos(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q012",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arcsin(3/5)):",
+        "hi": "cos(arcsin(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "29/30",
+          "hi": "29/30"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q013",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arcsin(3/5)):",
+        "hi": "tan(arcsin(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arctan(3/4)):",
+        "hi": "sec(arctan(3/4)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arccot(4/3)):",
+        "hi": "csc(arccot(4/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arccos(3/5)):",
+        "hi": "cot(arccos(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arcsin(3/5)):",
+        "hi": "sin(2·arcsin(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12/25",
+          "hi": "12/25"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "16/25",
+          "hi": "16/25"
+        },
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arcsin(3/5)):",
+        "hi": "cos(2·arcsin(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16/25",
+          "hi": "16/25"
+        },
+        {
+          "en": "207/650",
+          "hi": "207/650"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "18/25",
+          "hi": "18/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(2·arctan(3/4)):",
+        "hi": "tan(2·arctan(3/4)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "31/7",
+          "hi": "31/7"
+        },
+        {
+          "en": "24/7",
+          "hi": "24/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arccos(5/13)):",
+        "hi": "sin(arccos(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8/13",
+          "hi": "8/13"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arcsin(5/13)):",
+        "hi": "cos(arcsin(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cosine-arccos value cos(arccos(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos(arccos(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q023",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cosine-arccos value cos(arccos(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos(arccos(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q024",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cosine-arccos value cos(arccos(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos(arccos(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cosine-arccos value cos(arccos(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos(arccos(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arcsin(5/13)):",
+        "hi": "tan(arcsin(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arctan(5/12)):",
+        "hi": "sec(arctan(5/12)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "13/5",
+          "hi": "13/5"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q028",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arccot(12/5)):",
+        "hi": "csc(arccot(12/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        },
+        {
+          "en": "13/5",
+          "hi": "13/5"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q029",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arccos(5/13)):",
+        "hi": "cot(arccos(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        },
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arcsin(5/13)):",
+        "hi": "sin(2·arcsin(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10/13",
+          "hi": "10/13"
+        },
+        {
+          "en": "144/169",
+          "hi": "144/169"
+        },
+        {
+          "en": "120/169",
+          "hi": "120/169"
+        },
+        {
+          "en": "60/169",
+          "hi": "60/169"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arcsin(5/13)):",
+        "hi": "cos(2·arcsin(5/13)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20399/28730",
+          "hi": "20399/28730"
+        },
+        {
+          "en": "119/169",
+          "hi": "119/169"
+        },
+        {
+          "en": "50/169",
+          "hi": "50/169"
+        },
+        {
+          "en": "144/169",
+          "hi": "144/169"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q032",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(2·arctan(5/12)):",
+        "hi": "tan(2·arctan(5/12)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "239/119",
+          "hi": "239/119"
+        },
+        {
+          "en": "120/119",
+          "hi": "120/119"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q033",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2304), find the value of C(14, 2) + 8.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2304) में C(14, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "190",
+          "hi": "190"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q034",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2305), if α and β are roots of x² − 13x + 8 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2305) में यदि α और β समीकरण x² − 13x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "153",
+          "hi": "153"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "155",
+          "hi": "155"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q035",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2306), compute the determinant det([[15, 5], [1, 10]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2306) के लिए सारणिक det([[15, 5], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "143",
+          "hi": "143"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        },
+        {
+          "en": "155",
+          "hi": "155"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q036",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2307), evaluate the definite integral ∫₀^6 (3x² + 26x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2307) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 26x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "671",
+          "hi": "671"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        },
+        {
+          "en": "684",
+          "hi": "684"
+        },
+        {
+          "en": "690",
+          "hi": "690"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q037",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tangent-arctan value tan(arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए tan(arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q038",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tangent-arctan value tan(arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए tan(arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tangent-arctan value tan(arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए tan(arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tangent-arctan value tan(arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए tan(arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q041",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2308), find the value of C(18, 2) + 8.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2308) में C(18, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "314",
+          "hi": "314"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "158",
+          "hi": "158"
+        },
+        {
+          "en": "161",
+          "hi": "161"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q042",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2309), if α and β are roots of x² − 17x + 8 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2309) में यदि α और β समीकरण x² − 17x + 8 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "273",
+          "hi": "273"
+        },
+        {
+          "en": "305",
+          "hi": "305"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "275",
+          "hi": "275"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q043",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2310), compute the determinant det([[19, 5], [1, 10]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2310) के लिए सारणिक det([[19, 5], [1, 10]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "183",
+          "hi": "183"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        },
+        {
+          "en": "195",
+          "hi": "195"
+        },
+        {
+          "en": "188",
+          "hi": "188"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q044",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2311), evaluate the definite integral ∫₀^6 (3x² + 34x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2311) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 34x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "811",
+          "hi": "811"
+        },
+        {
+          "en": "312",
+          "hi": "312"
+        },
+        {
+          "en": "828",
+          "hi": "828"
+        },
+        {
+          "en": "834",
+          "hi": "834"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q045",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2312), find the value of C(22, 2) + 8.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2312) में C(22, 2) + 8 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "470",
+          "hi": "470"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "236",
+          "hi": "236"
+        },
+        {
+          "en": "239",
+          "hi": "239"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the maximum integer x in the domain of arcsin((x - 2)/2):",
+        "hi": "arcsin((x - 2)/2) के प्रांत में अधिकतम पूर्णांक x ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q047",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the minimum integer x in the domain of arccos((x + 2)/3):",
+        "hi": "arccos((x + 2)/3) के प्रांत में न्यूनतम पूर्णांक x ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arctan(2) + arccot(2)):",
+        "hi": "sin(arctan(2) + arccot(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arcsin(1/2) + arccos(1/2)):",
+        "hi": "cos(arcsin(1/2) + arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2/2",
+          "hi": "2/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arctan(3) - arctan(2)):",
+        "hi": "tan(arctan(3) - arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec²(arctan(2)) + csc²(arccot(3)):",
+        "hi": "sec²(arctan(2)) + csc²(arccot(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared sine-arccos value sin^2(arccos(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin^2(arccos(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q053",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared sine-arccos value sin^2(arccos(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin^2(arccos(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-9/25",
+          "hi": "-9/25"
+        },
+        {
+          "en": "73/75",
+          "hi": "73/75"
+        },
+        {
+          "en": "16/25",
+          "hi": "16/25"
+        },
+        {
+          "en": "41/25",
+          "hi": "41/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared sine-arccos value sin^2(arccos(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin^2(arccos(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared sine-arccos value sin^2(arccos(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin^2(arccos(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "-4/9",
+          "hi": "-4/9"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q056",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate tan(∑_{j=1}^{2} arctan(1 / (1 + j + j²))):",
+        "hi": "tan(∑_{j=1}^{2} arctan(1 / (1 + j + j²))) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Solve for positive x: arcsin(x) + arcsin(1/2) = π/2:",
+        "hi": "धनात्मक x के लिए हल करें: arcsin(x) + arcsin(1/2) = π/2:"
+      },
+      "options": [
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "√(3)/2",
+          "hi": "√(3)/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q058",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2313), if α and β are roots of x² − 4x + 9 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2313) में यदि α और β समीकरण x² − 4x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q059",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arccos(cos(7π/4)):",
+        "hi": "arccos(cos(7π/4)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3π/4",
+          "hi": "3π/4"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "-π/4",
+          "hi": "-π/4"
+        },
+        {
+          "en": "2π/4",
+          "hi": "2π/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q060",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2314), compute the determinant det([[6, 5], [1, 11]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2314) के लिए सारणिक det([[6, 5], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q061",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Express arctan(2) + arctan(2) as π + arctan(m); find m:",
+        "hi": "arctan(2) + arctan(2) को π + arctan(m) के रूप में लिखें; m ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q062",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the minimum value of (arcsin x)² + (arccos x)² + 2:",
+        "hi": "(arcsin x)² + (arccos x)² + 2 का न्यूनतम मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π²/2 + 2",
+          "hi": "π²/2 + 2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "π²/8 + 2",
+          "hi": "π²/8 + 2"
+        },
+        {
+          "en": "π²/4 + 2",
+          "hi": "π²/4 + 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q063",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate 2·arccos(1/2) + arcsin(0):",
+        "hi": "2·arccos(1/2) + arcsin(0) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3π",
+          "hi": "2/3π"
+        },
+        {
+          "en": "1/3π",
+          "hi": "1/3π"
+        },
+        {
+          "en": "1π",
+          "hi": "1π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the derivative of f(x) = arctan(2x) at x = 0:",
+        "hi": "x = 0 पर f(x) = arctan(2x) का अवकलज ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate ∫₀¹ 2/(1 + x²) dx:",
+        "hi": "∫₀¹ 2/(1 + x²) dx का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2π",
+          "hi": "1/2π"
+        },
+        {
+          "en": "1π",
+          "hi": "1π"
+        },
+        {
+          "en": "2/3π",
+          "hi": "2/3π"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arctan(2)):",
+        "hi": "cos(arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        },
+        {
+          "en": "1/√(5)",
+          "hi": "1/√(5)"
+        },
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosine-arcsin value cos^2(arcsin(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos^2(arcsin(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q068",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosine-arcsin value cos^2(arcsin(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos^2(arcsin(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "73/75",
+          "hi": "73/75"
+        },
+        {
+          "en": "16/25",
+          "hi": "16/25"
+        },
+        {
+          "en": "41/25",
+          "hi": "41/25"
+        },
+        {
+          "en": "-9/25",
+          "hi": "-9/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosine-arcsin value cos^2(arcsin(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos^2(arcsin(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosine-arcsin value cos^2(arcsin(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos^2(arcsin(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "-4/9",
+          "hi": "-4/9"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arctan(2)):",
+        "hi": "sin(arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(5)",
+          "hi": "1/√(5)"
+        },
+        {
+          "en": "2/√(3)",
+          "hi": "2/√(3)"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate 2·(arccos(1/3) + arccos(-1/3)):",
+        "hi": "2·(arccos(1/3) + arccos(-1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4π",
+          "hi": "4π"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        },
+        {
+          "en": "2π/2",
+          "hi": "2π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q073",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arctan(1/2)):",
+        "hi": "sin(2·arctan(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arctan(1/2)):",
+        "hi": "cos(2·arctan(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "23/30",
+          "hi": "23/30"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arcsin(1/2) + arccos(1/2)):",
+        "hi": "cot(arcsin(1/2) + arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Solve for real x: arctan(2x) + arctan(3x) = π/4.",
+        "hi": "वास्तविक x के लिए हल कीजिए: arctan(2x) + arctan(3x) = π/4।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1/6 and −1",
+          "hi": "1/6 और −1"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate sin(2 arctan(3/4)).",
+        "hi": "sin(2 arctan(3/4)) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24/25",
+          "hi": "24/25"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "12/25",
+          "hi": "12/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arcsin(1/2)):",
+        "hi": "sec(arcsin(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(3)/2",
+          "hi": "√(3)/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        },
+        {
+          "en": "2/√(3)",
+          "hi": "2/√(3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arccos(1/2)):",
+        "hi": "csc(arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/√(3)",
+          "hi": "2/√(3)"
+        },
+        {
+          "en": "√(3)/2",
+          "hi": "√(3)/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q080",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arcsin(1/2)):",
+        "hi": "cot(arcsin(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(3)",
+          "hi": "√(3)"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q081",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arccos(1/2)):",
+        "hi": "tan(arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        },
+        {
+          "en": "√(3)",
+          "hi": "√(3)"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arccot(2)):",
+        "hi": "sin(arccot(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(5)",
+          "hi": "1/√(5)"
+        },
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arccot(2)):",
+        "hi": "cos(arccot(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        },
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        },
+        {
+          "en": "1/√(5)",
+          "hi": "1/√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q084",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared secant-arctan value sec^2(arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sec^2(arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q085",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared secant-arctan value sec^2(arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sec^2(arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "34/25",
+          "hi": "34/25"
+        },
+        {
+          "en": "59/25",
+          "hi": "59/25"
+        },
+        {
+          "en": "9/25",
+          "hi": "9/25"
+        },
+        {
+          "en": "127/75",
+          "hi": "127/75"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q086",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared secant-arctan value sec^2(arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sec^2(arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared secant-arctan value sec^2(arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sec^2(arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "13/9",
+          "hi": "13/9"
+        },
+        {
+          "en": "22/9",
+          "hi": "22/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arccot(2)):",
+        "hi": "sec(arccot(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        },
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q089",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arctan(2)):",
+        "hi": "csc(arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/√(5)",
+          "hi": "2/√(5)"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q090",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arcsec(2)):",
+        "hi": "tan(arcsec(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(3)",
+          "hi": "√(3)"
+        },
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q091",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arcsec(2)):",
+        "hi": "sin(arcsec(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/√(3)",
+          "hi": "2/√(3)"
+        },
+        {
+          "en": "√(3)/2",
+          "hi": "√(3)/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arccsc(2)):",
+        "hi": "cos(arccsc(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/√(3)",
+          "hi": "2/√(3)"
+        },
+        {
+          "en": "√(3)/2",
+          "hi": "√(3)/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "√(5)/2",
+          "hi": "√(5)/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(3·arccos(1/2)):",
+        "hi": "cos(3·arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arctan(2)):",
+        "hi": "cos(2·arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q095",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arctan(2)):",
+        "hi": "sin(2·arctan(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q096",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate arctan(2) - arctan((2-1)/(2+1)):",
+        "hi": "arctan(2) - arctan((2-1)/(2+1)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q097",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arcsin(x/2)] at x = 0:",
+        "hi": "x = 0 पर d/dx [arcsin(x/2)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q098",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arccos(x/2)] at x = 0:",
+        "hi": "x = 0 पर d/dx [arccos(x/2)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosecant-arccot value csc^2(arccot(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए csc^2(arccot(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosecant-arccot value csc^2(arccot(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए csc^2(arccot(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "59/25",
+          "hi": "59/25"
+        },
+        {
+          "en": "9/25",
+          "hi": "9/25"
+        },
+        {
+          "en": "127/75",
+          "hi": "127/75"
+        },
+        {
+          "en": "34/25",
+          "hi": "34/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q101",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosecant-arccot value csc^2(arccot(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए csc^2(arccot(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q102",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Squared cosecant-arccot value csc^2(arccot(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए csc^2(arccot(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "13/9",
+          "hi": "13/9"
+        },
+        {
+          "en": "22/9",
+          "hi": "22/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arctan(x/2)] at x = 2:",
+        "hi": "x = 2 पर d/dx [arctan(x/2)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate ∫₀^2 1/(4 + x²) dx:",
+        "hi": "∫₀^2 1/(4 + x²) dx का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "2π/4",
+          "hi": "2π/4"
+        },
+        {
+          "en": "π/8",
+          "hi": "π/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q105",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arcsin(2x) / x:",
+        "hi": "lim_{x→0} arcsin(2x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q106",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arctan(2x) / x:",
+        "hi": "lim_{x→0} arctan(2x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q107",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate lim_{x→∞} x · arccot(2x):",
+        "hi": "lim_{x→∞} x · arccot(2x) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "∞",
+          "hi": "∞"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q108",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(2π)):",
+        "hi": "arcsin(sin(2π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "-π",
+          "hi": "-π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q109",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arccos(cos(4π)):",
+        "hi": "arccos(cos(4π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q110",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arccsc(2)):",
+        "hi": "cot(arccsc(2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(5)",
+          "hi": "√(5)"
+        },
+        {
+          "en": "√(3)",
+          "hi": "√(3)"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q111",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec²(arcsin(1/2)):",
+        "hi": "sec²(arcsin(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q112",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc²(arccos(1/2)):",
+        "hi": "csc²(arccos(1/2)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q113",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate tan²(arcsec(2)) + 1:",
+        "hi": "tan²(arcsec(2)) + 1 का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q114",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos(2·arcsin(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q115",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos(2·arcsin(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-18/25",
+          "hi": "-18/25"
+        },
+        {
+          "en": "46/75",
+          "hi": "46/75"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "32/25",
+          "hi": "32/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos(2·arcsin(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos(2·arcsin(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "-8/9",
+          "hi": "-8/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q118",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate cot²(arccsc(2)) + 1:",
+        "hi": "cot²(arccsc(2)) + 1 का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q119",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(√(1 - 9/25))) (Pythagorean radical):",
+        "hi": "पाइथागोरियन करणी के लिए cos(2·arcsin(√(1 - 9/25))) का मान:"
+      },
+      "options": [
+        {
+          "en": "-32/25",
+          "hi": "-32/25"
+        },
+        {
+          "en": "4/75",
+          "hi": "4/75"
+        },
+        {
+          "en": "-7/25",
+          "hi": "-7/25"
+        },
+        {
+          "en": "18/25",
+          "hi": "18/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate d/dx [arcsec(x)] at x = 2:",
+        "hi": "x = 2 पर d/dx [arcsec(x)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-1/(2√(3))",
+          "hi": "-1/(2√(3))"
+        },
+        {
+          "en": "1/(2√(3))",
+          "hi": "1/(2√(3))"
+        },
+        {
+          "en": "1/√(3)",
+          "hi": "1/√(3)"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate d/dx [arccsc(x)] at x = 2:",
+        "hi": "x = 2 पर d/dx [arccsc(x)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-1/(2√(3))",
+          "hi": "-1/(2√(3))"
+        },
+        {
+          "en": "1/(2√(3))",
+          "hi": "1/(2√(3))"
+        },
+        {
+          "en": "-1/√(3)",
+          "hi": "-1/√(3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q122",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2315), evaluate the definite integral ∫₀^6 (3x² + 8x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2315) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 8x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "356",
+          "hi": "356"
+        },
+        {
+          "en": "156",
+          "hi": "156"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "366",
+          "hi": "366"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arcsin value cos(2·arcsin(0.8 + 0.0)) (offset decimal):",
+        "hi": "विस्थापित दशमलव के लिए cos(2·arcsin(0.8 + 0.0)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-32/25",
+          "hi": "-32/25"
+        },
+        {
+          "en": "4/75",
+          "hi": "4/75"
+        },
+        {
+          "en": "-7/25",
+          "hi": "-7/25"
+        },
+        {
+          "en": "18/25",
+          "hi": "18/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q124",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the value of 2·(arctan(1/2) + arctan(1/3)):",
+        "hi": "2·(arctan(1/2) + arctan(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2π/3",
+          "hi": "2π/3"
+        },
+        {
+          "en": "2π/6",
+          "hi": "2π/6"
+        },
+        {
+          "en": "2π/4",
+          "hi": "2π/4"
+        },
+        {
+          "en": "2π/2",
+          "hi": "2π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q125",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the value of 2·(arctan(1/4) + arctan(3/5)):",
+        "hi": "2·(arctan(1/4) + arctan(3/5)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2π/4",
+          "hi": "2π/4"
+        },
+        {
+          "en": "2π/2",
+          "hi": "2π/2"
+        },
+        {
+          "en": "2π/3",
+          "hi": "2π/3"
+        },
+        {
+          "en": "2π/6",
+          "hi": "2π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the maximum integer x in the domain of arcsin((x - 3)/2):",
+        "hi": "arcsin((x - 3)/2) के प्रांत में अधिकतम पूर्णांक x ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the minimum integer x in the domain of arccos((x + 3)/3):",
+        "hi": "arccos((x + 3)/3) के प्रांत में न्यूनतम पूर्णांक x ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-7",
+          "hi": "-7"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arctan(3) + arccot(3)):",
+        "hi": "sin(arctan(3) + arccot(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos(2·arccos(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos(2·arccos(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "4/75",
+          "hi": "4/75"
+        },
+        {
+          "en": "-7/25",
+          "hi": "-7/25"
+        },
+        {
+          "en": "18/25",
+          "hi": "18/25"
+        },
+        {
+          "en": "-32/25",
+          "hi": "-32/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q131",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos(2·arccos(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos(2·arccos(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "-10/9",
+          "hi": "-10/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "-1/9",
+          "hi": "-1/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arcsin(1/3) + arccos(1/3)):",
+        "hi": "cos(arcsin(1/3) + arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(√(1 - 9/25))) (Pythagorean radical):",
+        "hi": "पाइथागोरियन करणी के लिए cos(2·arccos(√(1 - 9/25))) का मान:"
+      },
+      "options": [
+        {
+          "en": "46/75",
+          "hi": "46/75"
+        },
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "32/25",
+          "hi": "32/25"
+        },
+        {
+          "en": "-18/25",
+          "hi": "-18/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arctan(4) - arctan(3)):",
+        "hi": "tan(arctan(4) - arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q136",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec²(arctan(3)) + csc²(arccot(4)):",
+        "hi": "sec²(arctan(3)) + csc²(arccot(4)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q137",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arccos value cos(2·arccos(0.8 + 0.0)) (offset decimal):",
+        "hi": "विस्थापित दशमलव के लिए cos(2·arccos(0.8 + 0.0)) का मान:"
+      },
+      "options": [
+        {
+          "en": "7/25",
+          "hi": "7/25"
+        },
+        {
+          "en": "32/25",
+          "hi": "32/25"
+        },
+        {
+          "en": "-18/25",
+          "hi": "-18/25"
+        },
+        {
+          "en": "46/75",
+          "hi": "46/75"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q138",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate tan(∑_{j=1}^{3} arctan(1 / (1 + j + j²))):",
+        "hi": "tan(∑_{j=1}^{3} arctan(1 / (1 + j + j²))) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q139",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Solve for positive x: arcsin(x) + arcsin(1/3) = π/2:",
+        "hi": "धनात्मक x के लिए हल करें: arcsin(x) + arcsin(1/3) = π/2:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "√(8)/3",
+          "hi": "√(8)/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(6π/5)):",
+        "hi": "arcsin(sin(6π/5)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/5",
+          "hi": "π/5"
+        },
+        {
+          "en": "2π/5",
+          "hi": "2π/5"
+        },
+        {
+          "en": "-2π/5",
+          "hi": "-2π/5"
+        },
+        {
+          "en": "-π/5",
+          "hi": "-π/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arccos(cos(9π/5)):",
+        "hi": "arccos(cos(9π/5)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/5",
+          "hi": "π/5"
+        },
+        {
+          "en": "-π/5",
+          "hi": "-π/5"
+        },
+        {
+          "en": "2π/5",
+          "hi": "2π/5"
+        },
+        {
+          "en": "4π/5",
+          "hi": "4π/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arctan(tan(4π/5)):",
+        "hi": "arctan(tan(4π/5)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2π/5",
+          "hi": "2π/5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-π/5",
+          "hi": "-π/5"
+        },
+        {
+          "en": "π/5",
+          "hi": "π/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q143",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle sine-arctan value sin(2·arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(2·arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/5",
+          "hi": "-1/5"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle sine-arctan value sin(2·arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(2·arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "32/17",
+          "hi": "32/17"
+        },
+        {
+          "en": "-2/17",
+          "hi": "-2/17"
+        },
+        {
+          "en": "62/51",
+          "hi": "62/51"
+        },
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle sine-arctan value sin(2·arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(2·arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "-9/5",
+          "hi": "-9/5"
+        },
+        {
+          "en": "-7/15",
+          "hi": "-7/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle sine-arctan value sin(2·arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(2·arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "49/39",
+          "hi": "49/39"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "25/13",
+          "hi": "25/13"
+        },
+        {
+          "en": "-1/13",
+          "hi": "-1/13"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q147",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Express arctan(2) + arctan(3) as π + arctan(m); find m:",
+        "hi": "arctan(2) + arctan(3) को π + arctan(m) के रूप में लिखें; m ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q148",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the minimum value of (arcsin x)² + (arccos x)² + 3:",
+        "hi": "(arcsin x)² + (arccos x)² + 3 का न्यूनतम मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π²/4 + 3",
+          "hi": "π²/4 + 3"
+        },
+        {
+          "en": "π²/2 + 3",
+          "hi": "π²/2 + 3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "π²/8 + 3",
+          "hi": "π²/8 + 3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q149",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate 3·arccos(1/2) + arcsin(0):",
+        "hi": "3·arccos(1/2) + arcsin(0) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1π",
+          "hi": "1π"
+        },
+        {
+          "en": "1/2π",
+          "hi": "1/2π"
+        },
+        {
+          "en": "3/2π",
+          "hi": "3/2π"
+        },
+        {
+          "en": "4/3π",
+          "hi": "4/3π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q150",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the derivative of f(x) = arctan(3x) at x = 0:",
+        "hi": "x = 0 पर f(x) = arctan(3x) का अवकलज ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the minimum value of f(x) = (arcsin x)² + (arccos x)² for x ∈ [−1, 1].",
+        "hi": "x ∈ [−1, 1] के लिए f(x) = (arcsin x)² + (arccos x)² का न्यूनतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5π²/4",
+          "hi": "5π²/4"
+        },
+        {
+          "en": "π²/4",
+          "hi": "π²/4"
+        },
+        {
+          "en": "π²/8",
+          "hi": "π²/8"
+        },
+        {
+          "en": "π²/2",
+          "hi": "π²/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{6} arccot(2k²).",
+        "hi": "योग ∑_{k=1}^{6} arccot(2k²) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "arctan(6/7)",
+          "hi": "arctan(6/7)"
+        },
+        {
+          "en": "arctan(6/8)",
+          "hi": "arctan(6/8)"
+        },
+        {
+          "en": "arctan(7/6)",
+          "hi": "arctan(7/6)"
+        },
+        {
+          "en": "arctan(1/6)",
+          "hi": "arctan(1/6)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the maximum value of f(x) = (arcsin x)² + (arccos x)² for x ∈ [−1, 1].",
+        "hi": "x ∈ [−1, 1] के लिए f(x) = (arcsin x)² + (arccos x)² का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π²/8",
+          "hi": "π²/8"
+        },
+        {
+          "en": "π²/2",
+          "hi": "π²/2"
+        },
+        {
+          "en": "5π²/4",
+          "hi": "5π²/4"
+        },
+        {
+          "en": "π²/4",
+          "hi": "π²/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate ∫₀¹ 3/(1 + x²) dx:",
+        "hi": "∫₀¹ 3/(1 + x²) dx का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4π",
+          "hi": "3/4π"
+        },
+        {
+          "en": "3/2π",
+          "hi": "3/2π"
+        },
+        {
+          "en": "1π",
+          "hi": "1π"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arctan(3)):",
+        "hi": "cos(arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "1/√(10)",
+          "hi": "1/√(10)"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arctan(3)):",
+        "hi": "sin(arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(10)",
+          "hi": "1/√(10)"
+        },
+        {
+          "en": "3/√(8)",
+          "hi": "3/√(8)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate 3·(arccos(1/4) + arccos(-1/4)):",
+        "hi": "3·(arccos(1/4) + arccos(-1/4)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3π/2",
+          "hi": "3π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "6π",
+          "hi": "6π"
+        },
+        {
+          "en": "3π",
+          "hi": "3π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q158",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arctan(1/3)):",
+        "hi": "sin(2·arctan(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arctan(1/3)):",
+        "hi": "cos(2·arctan(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arcsin(1/3) + arccos(1/3)):",
+        "hi": "cot(arcsin(1/3) + arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q161",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arctan value cos(2·arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos(2·arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q162",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arctan value cos(2·arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos(2·arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-9/17",
+          "hi": "-9/17"
+        },
+        {
+          "en": "41/51",
+          "hi": "41/51"
+        },
+        {
+          "en": "8/17",
+          "hi": "8/17"
+        },
+        {
+          "en": "25/17",
+          "hi": "25/17"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arctan value cos(2·arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos(2·arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle cosine-arctan value cos(2·arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos(2·arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/13",
+          "hi": "5/13"
+        },
+        {
+          "en": "18/13",
+          "hi": "18/13"
+        },
+        {
+          "en": "-8/13",
+          "hi": "-8/13"
+        },
+        {
+          "en": "28/39",
+          "hi": "28/39"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arcsin(1/3)):",
+        "hi": "sec(arcsin(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/√(8)",
+          "hi": "3/√(8)"
+        },
+        {
+          "en": "√(8)/3",
+          "hi": "√(8)/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arccos(1/3)):",
+        "hi": "csc(arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "3/√(8)",
+          "hi": "3/√(8)"
+        },
+        {
+          "en": "√(8)/3",
+          "hi": "√(8)/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arcsin(1/3)):",
+        "hi": "cot(arcsin(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "√(8)",
+          "hi": "√(8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arccos(1/3)):",
+        "hi": "tan(arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(8)",
+          "hi": "√(8)"
+        },
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arccot(3)):",
+        "hi": "sin(arccot(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "1/√(10)",
+          "hi": "1/√(10)"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q170",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arccot(3)):",
+        "hi": "cos(arccot(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        },
+        {
+          "en": "1/√(10)",
+          "hi": "1/√(10)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec(arccot(3)):",
+        "hi": "sec(arccot(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc(arctan(3)):",
+        "hi": "csc(arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "3/√(10)",
+          "hi": "3/√(10)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q173",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate tan(arcsec(3)):",
+        "hi": "tan(arcsec(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "√(8)",
+          "hi": "√(8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q174",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle tangent-arctan value tan(2·arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए tan(2·arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle tangent-arctan value tan(2·arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए tan(2·arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "23/8",
+          "hi": "23/8"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "53/24",
+          "hi": "53/24"
+        },
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q176",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle tangent-arctan value tan(2·arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए tan(2·arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-7/3",
+          "hi": "-7/3"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Double-angle tangent-arctan value tan(2·arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए tan(2·arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "41/15",
+          "hi": "41/15"
+        },
+        {
+          "en": "12/5",
+          "hi": "12/5"
+        },
+        {
+          "en": "17/5",
+          "hi": "17/5"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(arcsec(3)):",
+        "hi": "sin(arcsec(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        },
+        {
+          "en": "3/√(8)",
+          "hi": "3/√(8)"
+        },
+        {
+          "en": "√(8)/3",
+          "hi": "√(8)/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(arccsc(3)):",
+        "hi": "cos(arccsc(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "√(10)/3",
+          "hi": "√(10)/3"
+        },
+        {
+          "en": "3/√(8)",
+          "hi": "3/√(8)"
+        },
+        {
+          "en": "√(8)/3",
+          "hi": "√(8)/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(3·arccos(1/3)):",
+        "hi": "cos(3·arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "23/27",
+          "hi": "23/27"
+        },
+        {
+          "en": "31/27",
+          "hi": "31/27"
+        },
+        {
+          "en": "-23/27",
+          "hi": "-23/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q181",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cos(2·arctan(3)):",
+        "hi": "cos(2·arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sin(2·arctan(3)):",
+        "hi": "sin(2·arctan(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q183",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate arctan(3) - arctan((3-1)/(3+1)):",
+        "hi": "arctan(3) - arctan((3-1)/(3+1)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arcsin(x/3)] at x = 0:",
+        "hi": "x = 0 पर d/dx [arcsin(x/3)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q185",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arccos(x/3)] at x = 0:",
+        "hi": "x = 0 पर d/dx [arccos(x/3)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find d/dx [arctan(x/3)] at x = 3:",
+        "hi": "x = 3 पर d/dx [arctan(x/3)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(3·arcsin(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q188",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(3·arcsin(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "117/125",
+          "hi": "117/125"
+        },
+        {
+          "en": "242/125",
+          "hi": "242/125"
+        },
+        {
+          "en": "-8/125",
+          "hi": "-8/125"
+        },
+        {
+          "en": "476/375",
+          "hi": "476/375"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(3·arcsin(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(3·arcsin(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-5/27",
+          "hi": "-5/27"
+        },
+        {
+          "en": "31/27",
+          "hi": "31/27"
+        },
+        {
+          "en": "22/27",
+          "hi": "22/27"
+        },
+        {
+          "en": "49/27",
+          "hi": "49/27"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(2·(1/5))) (scaled fifth):",
+        "hi": "मापित पंचमांश के लिए sin(3·arcsin(2·(1/5))) का मान:"
+      },
+      "options": [
+        {
+          "en": "243/125",
+          "hi": "243/125"
+        },
+        {
+          "en": "-7/125",
+          "hi": "-7/125"
+        },
+        {
+          "en": "479/375",
+          "hi": "479/375"
+        },
+        {
+          "en": "118/125",
+          "hi": "118/125"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate ∫₀^3 1/(9 + x²) dx:",
+        "hi": "∫₀^3 1/(9 + x²) dx का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/12",
+          "hi": "π/12"
+        },
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "3π/4",
+          "hi": "3π/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(sin(π/6))) (sixth-pi sine):",
+        "hi": "षष्ठ-पाई ज्या के लिए sin(3·arcsin(sin(π/6))) का मान:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q194",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Triple-angle sine-arcsin value sin(3·arcsin(cos(π/3))) (third-pi cosine):",
+        "hi": "तृतीय-पाई कोज्या के लिए sin(3·arcsin(cos(π/3))) का मान:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q195",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arcsin(3x) / x:",
+        "hi": "lim_{x→0} arcsin(3x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q196",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arctan(3x) / x:",
+        "hi": "lim_{x→0} arctan(3x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q197",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate lim_{x→∞} x · arccot(3x):",
+        "hi": "lim_{x→∞} x · arccot(3x) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "∞",
+          "hi": "∞"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q198",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(3π)):",
+        "hi": "arcsin(sin(3π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-π",
+          "hi": "-π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "π",
+          "hi": "π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q199",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arccos(cos(6π)):",
+        "hi": "arccos(cos(6π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate cot(arccsc(3)):",
+        "hi": "cot(arccsc(3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "√(10)",
+          "hi": "√(10)"
+        },
+        {
+          "en": "√(8)",
+          "hi": "√(8)"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate sec²(arcsin(1/3)):",
+        "hi": "sec²(arcsin(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q202",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary tangent shift value tan(arcsin(1/2) + arccos(1/2) - π/4) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए tan(arcsin(1/2) + arccos(1/2) - π/4) का मान:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary tangent shift value tan(arcsin(0.6) + arccos(0.6) - π/4) (tenths decimal):",
+        "hi": "दशांश मान के लिए tan(arcsin(0.6) + arccos(0.6) - π/4) का मान:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary tangent shift value tan(arcsin(-1/2) + arccos(-1/2) - π/4) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए tan(arcsin(-1/2) + arccos(-1/2) - π/4) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary tangent shift value tan(arcsin(1 - 1/3) + arccos(1 - 1/3) - π/4) (complement difference):",
+        "hi": "पूरक अंतर के लिए tan(arcsin(1 - 1/3) + arccos(1 - 1/3) - π/4) का मान:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q206",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate csc²(arccos(1/3)):",
+        "hi": "csc²(arccos(1/3)) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q207",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate tan²(arcsec(3)) + 1:",
+        "hi": "tan²(arcsec(3)) + 1 का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q208",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate cot²(arccsc(3)) + 1:",
+        "hi": "cot²(arccsc(3)) + 1 का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate d/dx [arcsec(x)] at x = 3:",
+        "hi": "x = 3 पर d/dx [arcsec(x)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/(3√(8))",
+          "hi": "1/(3√(8))"
+        },
+        {
+          "en": "1/√(8)",
+          "hi": "1/√(8)"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "-1/(3√(8))",
+          "hi": "-1/(3√(8))"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluate d/dx [arccsc(x)] at x = 3:",
+        "hi": "x = 3 पर d/dx [arccsc(x)] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/(3√(8))",
+          "hi": "1/(3√(8))"
+        },
+        {
+          "en": "-1/√(8)",
+          "hi": "-1/√(8)"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-1/(3√(8))",
+          "hi": "-1/(3√(8))"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q211",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2316), find the value of C(9, 2) + 9.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2316) में C(9, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q212",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2317), if α and β are roots of x² − 8x + 9 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2317) में यदि α और β समीकरण x² − 8x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary sine sum value sin(arctan(1/2) + arccot(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(arctan(1/2) + arccot(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary sine sum value sin(arctan(0.6) + arccot(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(arctan(0.6) + arccot(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary sine sum value sin(arctan(-1/2) + arccot(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(arctan(-1/2) + arccot(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary sine sum value sin(arctan(1 - 1/3) + arccot(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(arctan(1 - 1/3) + arccot(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q217",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2318), compute the determinant det([[10, 5], [1, 11]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2318) के लिए सारणिक det([[10, 5], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q218",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2319), evaluate the definite integral ∫₀^6 (3x² + 16x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2319) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 16x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "496",
+          "hi": "496"
+        },
+        {
+          "en": "204",
+          "hi": "204"
+        },
+        {
+          "en": "504",
+          "hi": "504"
+        },
+        {
+          "en": "510",
+          "hi": "510"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q219",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2320), find the value of C(13, 2) + 9.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2320) में C(13, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "91",
+          "hi": "91"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q220",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2321), if α and β are roots of x² − 12x + 9 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2321) में यदि α और β समीकरण x² − 12x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q221",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2322), compute the determinant det([[14, 5], [1, 11]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2322) के लिए सारणिक det([[14, 5], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "159",
+          "hi": "159"
+        },
+        {
+          "en": "152",
+          "hi": "152"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q222",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2323), evaluate the definite integral ∫₀^6 (3x² + 24x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2323) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 24x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "636",
+          "hi": "636"
+        },
+        {
+          "en": "252",
+          "hi": "252"
+        },
+        {
+          "en": "648",
+          "hi": "648"
+        },
+        {
+          "en": "654",
+          "hi": "654"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q223",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2324), find the value of C(17, 2) + 9.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2324) में C(17, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "281",
+          "hi": "281"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "142",
+          "hi": "142"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary cosine sum value cos(arcsin(1/2) + arccos(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cos(arcsin(1/2) + arccos(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary cosine sum value cos(arcsin(0.6) + arccos(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cos(arcsin(0.6) + arccos(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Machin's Identity): What is the exact value of 4 arctan(1/5) − arctan(1/239)?",
+        "hi": "ओलंपियाड स्तर (मैकिन सर्वसमिका): 4 arctan(1/5) − arctan(1/239) का सटीक मान क्या है?"
+      },
+      "options": [
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "π/3",
+          "hi": "π/3"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Infinite telescoping series): Evaluate ∑_{n=1}^∞ arctan(2 / n²).",
+        "hi": "ओलंपियाड स्तर (अनंत श्रेणी): ∑_{n=1}^∞ arctan(2 / n²) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "3π/4",
+          "hi": "3π/4"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary cosine sum value cos(arcsin(-1/2) + arccos(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cos(arcsin(-1/2) + arccos(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complementary cosine sum value cos(arcsin(1 - 1/3) + arccos(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cos(arcsin(1 - 1/3) + arccos(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q230",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2325), if α and β are roots of x² − 16x + 9 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2325) में यदि α और β समीकरण x² − 16x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "238",
+          "hi": "238"
+        },
+        {
+          "en": "274",
+          "hi": "274"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(7π/6)):",
+        "hi": "arcsin(sin(7π/6)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-π/6",
+          "hi": "-π/6"
+        },
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "2π/6",
+          "hi": "2π/6"
+        },
+        {
+          "en": "-2π/6",
+          "hi": "-2π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arccos(cos(11π/6)):",
+        "hi": "arccos(cos(11π/6)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "-π/6",
+          "hi": "-π/6"
+        },
+        {
+          "en": "2π/6",
+          "hi": "2π/6"
+        },
+        {
+          "en": "5π/6",
+          "hi": "5π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the principal value of arctan(tan(5π/6)):",
+        "hi": "arctan(tan(5π/6)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/6",
+          "hi": "π/6"
+        },
+        {
+          "en": "2π/6",
+          "hi": "2π/6"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-π/6",
+          "hi": "-π/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q234",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2326), compute the determinant det([[18, 5], [1, 11]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2326) के लिए सारणिक det([[18, 5], [1, 11]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "191",
+          "hi": "191"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "203",
+          "hi": "203"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q235",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2327), evaluate the definite integral ∫₀^6 (3x² + 32x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2327) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 32x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "776",
+          "hi": "776"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        },
+        {
+          "en": "792",
+          "hi": "792"
+        },
+        {
+          "en": "798",
+          "hi": "798"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q236",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2328), find the value of C(21, 2) + 9.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2328) में C(21, 2) + 9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "429",
+          "hi": "429"
+        },
+        {
+          "en": "223",
+          "hi": "223"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "219",
+          "hi": "219"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए cot(arctan(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए cot(arctan(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए cot(arctan(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-5/3",
+          "hi": "-5/3"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए cot(arctan(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(2·(1/5))) (scaled fifth):",
+        "hi": "मापित पंचमांश के लिए cot(arctan(2·(1/5))) का मान:"
+      },
+      "options": [
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the derivative of f(x) = arctan(4x) at x = 0:",
+        "hi": "x = 0 पर f(x) = arctan(4x) का अवकलज ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(sin(π/6))) (sixth-pi sine):",
+        "hi": "षष्ठ-पाई ज्या के लिए cot(arctan(sin(π/6))) का मान:"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cotangent-arctan reciprocal value cot(arctan(cos(π/3))) (third-pi cosine):",
+        "hi": "तृतीय-पाई कोज्या के लिए cot(arctan(cos(π/3))) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q245",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2329), if α and β are roots of x² − 20x + 9 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2329) में यदि α और β समीकरण x² − 20x + 9 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "382",
+          "hi": "382"
+        },
+        {
+          "en": "418",
+          "hi": "418"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q246",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2330), compute the determinant det([[5, 5], [1, 12]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2330) के लिए सारणिक det([[5, 5], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q247",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2331), evaluate the definite integral ∫₀^6 (3x² + 6x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2331) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 6x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "321",
+          "hi": "321"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "330",
+          "hi": "330"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q248",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2332), find the value of C(8, 2) + 10.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2332) में C(8, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q249",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2333), if α and β are roots of x² − 7x + 10 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2333) में यदि α और β समीकरण x² − 7x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q250",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2334), compute the determinant det([[9, 5], [1, 12]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2334) के लिए सारणिक det([[9, 5], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q251",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2335), evaluate the definite integral ∫₀^6 (3x² + 14x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2335) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 14x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "461",
+          "hi": "461"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "468",
+          "hi": "468"
+        },
+        {
+          "en": "474",
+          "hi": "474"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Product of radical trig value sin(arccos(1/2)) · cos(arcsin(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(arccos(1/2)) · cos(arcsin(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Product of radical trig value sin(arccos(0.6)) · cos(arcsin(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(arccos(0.6)) · cos(arcsin(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "41/25",
+          "hi": "41/25"
+        },
+        {
+          "en": "-9/25",
+          "hi": "-9/25"
+        },
+        {
+          "en": "73/75",
+          "hi": "73/75"
+        },
+        {
+          "en": "16/25",
+          "hi": "16/25"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Product of radical trig value sin(arccos(-1/2)) · cos(arcsin(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(arccos(-1/2)) · cos(arcsin(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Product of radical trig value sin(arccos(1 - 1/3)) · cos(arcsin(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(arccos(1 - 1/3)) · cos(arcsin(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "14/9",
+          "hi": "14/9"
+        },
+        {
+          "en": "-4/9",
+          "hi": "-4/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q256",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2336), find the value of C(12, 2) + 10.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2336) में C(12, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "142",
+          "hi": "142"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q257",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2337), if α and β are roots of x² − 11x + 10 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2337) में यदि α और β समीकरण x² − 11x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q258",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2338), compute the determinant det([[13, 5], [1, 12]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2338) के लिए सारणिक det([[13, 5], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "151",
+          "hi": "151"
+        },
+        {
+          "en": "161",
+          "hi": "161"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q259",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2339), evaluate the definite integral ∫₀^6 (3x² + 22x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2339) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 22x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "601",
+          "hi": "601"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "612",
+          "hi": "612"
+        },
+        {
+          "en": "618",
+          "hi": "618"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q260",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2340), find the value of C(16, 2) + 10.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2340) में C(16, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "127",
+          "hi": "127"
+        },
+        {
+          "en": "130",
+          "hi": "130"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q261",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2341), if α and β are roots of x² − 15x + 10 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2341) में यदि α और β समीकरण x² − 15x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "205",
+          "hi": "205"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "207",
+          "hi": "207"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q262",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2342), compute the determinant det([[17, 5], [1, 12]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2342) के लिए सारणिक det([[17, 5], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "197",
+          "hi": "197"
+        },
+        {
+          "en": "199",
+          "hi": "199"
+        },
+        {
+          "en": "209",
+          "hi": "209"
+        },
+        {
+          "en": "202",
+          "hi": "202"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(1/2))) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए tan^2(arcsec(1/(1/2))) का मान:"
+      },
+      "options": [
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(0.6))) (tenths decimal):",
+        "hi": "दशांश मान के लिए tan^2(arcsec(1/(0.6))) का मान:"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "19/9",
+          "hi": "19/9"
+        },
+        {
+          "en": "16/9",
+          "hi": "16/9"
+        },
+        {
+          "en": "25/9",
+          "hi": "25/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(-1/2))) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए tan^2(arcsec(1/(-1/2))) का मान:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(1 - 1/3))) (complement difference):",
+        "hi": "पूरक अंतर के लिए tan^2(arcsec(1/(1 - 1/3))) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(2·(1/5)))) (scaled fifth):",
+        "hi": "मापित पंचमांश के लिए tan^2(arcsec(1/(2·(1/5)))) का मान:"
+      },
+      "options": [
+        {
+          "en": "67/12",
+          "hi": "67/12"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "17/4",
+          "hi": "17/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q268",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2343), evaluate the definite integral ∫₀^6 (3x² + 30x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2343) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 30x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "741",
+          "hi": "741"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        },
+        {
+          "en": "756",
+          "hi": "756"
+        },
+        {
+          "en": "762",
+          "hi": "762"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(sin(π/6)))) (sixth-pi sine):",
+        "hi": "षष्ठ-पाई ज्या के लिए tan^2(arcsec(1/(sin(π/6)))) का मान:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Secant-identity tangent value tan^2(arcsec(1/(cos(π/3)))) (third-pi cosine):",
+        "hi": "तृतीय-पाई कोज्या के लिए tan^2(arcsec(1/(cos(π/3)))) का मान:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q271",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2344), find the value of C(20, 2) + 10.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2344) में C(20, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "390",
+          "hi": "390"
+        },
+        {
+          "en": "204",
+          "hi": "204"
+        },
+        {
+          "en": "197",
+          "hi": "197"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q272",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2345), if α and β are roots of x² − 19x + 10 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2345) में यदि α और β समीकरण x² − 19x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "341",
+          "hi": "341"
+        },
+        {
+          "en": "381",
+          "hi": "381"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "343",
+          "hi": "343"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q273",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2346), compute the determinant det([[21, 5], [1, 12]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2346) के लिए सारणिक det([[21, 5], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "247",
+          "hi": "247"
+        },
+        {
+          "en": "257",
+          "hi": "257"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q274",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2347), evaluate the definite integral ∫₀^6 (3x² + 4x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2347) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 4x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "286",
+          "hi": "286"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "288",
+          "hi": "288"
+        },
+        {
+          "en": "294",
+          "hi": "294"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q275",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2348), find the value of C(7, 2) + 11.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2348) में C(7, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q276",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2349), if α and β are roots of x² − 6x + 11 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2349) में यदि α और β समीकरण x² − 6x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q277",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2350), compute the determinant det([[8, 5], [1, 13]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2350) के लिए सारणिक det([[8, 5], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "109",
+          "hi": "109"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q278",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction sine reduction value sin(π/2 - arccos(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए sin(π/2 - arccos(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction sine reduction value sin(π/2 - arccos(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए sin(π/2 - arccos(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction sine reduction value sin(π/2 - arccos(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए sin(π/2 - arccos(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction sine reduction value sin(π/2 - arccos(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए sin(π/2 - arccos(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q282",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2351), evaluate the definite integral ∫₀^6 (3x² + 12x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2351) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 12x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "426",
+          "hi": "426"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "432",
+          "hi": "432"
+        },
+        {
+          "en": "438",
+          "hi": "438"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q283",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2352), find the value of C(11, 2) + 11.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2352) में C(11, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q284",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2353), if α and β are roots of x² − 10x + 11 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2353) में यदि α और β समीकरण x² − 10x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "122",
+          "hi": "122"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q285",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2354), compute the determinant det([[12, 5], [1, 13]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2354) के लिए सारणिक det([[12, 5], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "151",
+          "hi": "151"
+        },
+        {
+          "en": "161",
+          "hi": "161"
+        },
+        {
+          "en": "154",
+          "hi": "154"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q286",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arcsin(4x) / x:",
+        "hi": "lim_{x→0} arcsin(4x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q287",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Evaluate lim_{x→0} arctan(4x) / x:",
+        "hi": "lim_{x→0} arctan(4x) / x का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q288",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate lim_{x→∞} x · arccot(4x):",
+        "hi": "lim_{x→∞} x · arccot(4x) का मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "∞",
+          "hi": "∞"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q289",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arcsin(sin(4π)):",
+        "hi": "arcsin(sin(4π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-π",
+          "hi": "-π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "π",
+          "hi": "π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q290",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the principal value of arccos(cos(8π)):",
+        "hi": "arccos(cos(8π)) का मुख्य मान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "π/2",
+          "hi": "π/2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q291",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2355), evaluate the definite integral ∫₀^6 (3x² + 20x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2355) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 20x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "566",
+          "hi": "566"
+        },
+        {
+          "en": "228",
+          "hi": "228"
+        },
+        {
+          "en": "576",
+          "hi": "576"
+        },
+        {
+          "en": "582",
+          "hi": "582"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q292",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2356), find the value of C(15, 2) + 11.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2356) में C(15, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "221",
+          "hi": "221"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction tangent reduction value tan(π/2 - arccot(1/2)) (binary fraction):",
+        "hi": "द्विआधारी भिन्न के लिए tan(π/2 - arccot(1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction tangent reduction value tan(π/2 - arccot(0.6)) (tenths decimal):",
+        "hi": "दशांश मान के लिए tan(π/2 - arccot(0.6)) का मान:"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q295",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction tangent reduction value tan(π/2 - arccot(-1/2)) (signed reciprocal):",
+        "hi": "चिह्नित व्युत्क्रम के लिए tan(π/2 - arccot(-1/2)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cofunction tangent reduction value tan(π/2 - arccot(1 - 1/3)) (complement difference):",
+        "hi": "पूरक अंतर के लिए tan(π/2 - arccot(1 - 1/3)) का मान:"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q297",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2357), if α and β are roots of x² − 14x + 11 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2357) में यदि α और β समीकरण x² − 14x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "174",
+          "hi": "174"
+        },
+        {
+          "en": "218",
+          "hi": "218"
+        },
+        {
+          "en": "196",
+          "hi": "196"
+        },
+        {
+          "en": "176",
+          "hi": "176"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q298",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2358), compute the determinant det([[16, 5], [1, 13]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2358) के लिए सारणिक det([[16, 5], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "201",
+          "hi": "201"
+        },
+        {
+          "en": "203",
+          "hi": "203"
+        },
+        {
+          "en": "213",
+          "hi": "213"
+        },
+        {
+          "en": "206",
+          "hi": "206"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q299",
+      "difficulty": "Very Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2359), evaluate the definite integral ∫₀^6 (3x² + 28x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2359) का उपयोग करते हुए निश्चित समाकलन ∫₀^6 (3x² + 28x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "706",
+          "hi": "706"
+        },
+        {
+          "en": "276",
+          "hi": "276"
+        },
+        {
+          "en": "720",
+          "hi": "720"
+        },
+        {
+          "en": "726",
+          "hi": "726"
+        }
+      ]
+    },
+    {
+      "id": "maths-inverse-trigonometric-functions_Q300",
+      "difficulty": "Hard",
+      "topic": "Maths Inverse Trigonometric Functions",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2360), find the value of C(19, 2) + 11.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2360) में C(19, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "353",
+          "hi": "353"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        },
+        {
+          "en": "179",
+          "hi": "179"
+        },
+        {
+          "en": "182",
+          "hi": "182"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-inverse-trigonometric-functions_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduce the angle into the principal value branch ([−π/2, π/2] for arcsin, [0, π] for arccos, (−π/2, π/2) for arctan): π/3.",
+        "hi": "मुख्य मान शाखा में कोण को समायोजित करने पर मान π/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal value range.",
+          "Map angle into range ⇒ π/3."
+        ],
+        "hi": [
+          "मुख्य मान शाखा पहचानें।",
+          "मुख्य मान = π/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using inverse trigonometric addition formulas gives π/4.",
+        "hi": "प्रतिलोम त्रिकोणमितीय योग सूत्रों से मान π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply arctan(x)+arctan(y) or complementary angle identity.",
+          "Value = π/4."
+        ],
+        "hi": [
+          "योग सूत्र लागू करें।",
+          "मान = π/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduce the angle into the principal value branch ([−π/2, π/2] for arcsin, [0, π] for arccos, (−π/2, π/2) for arctan): 5π/6.",
+        "hi": "मुख्य मान शाखा में कोण को समायोजित करने पर मान 5π/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal value range.",
+          "Map angle into range ⇒ 5π/6."
+        ],
+        "hi": [
+          "मुख्य मान शाखा पहचानें।",
+          "मुख्य मान = 5π/6।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using inverse trigonometric addition formulas gives π/2.",
+        "hi": "प्रतिलोम त्रिकोणमितीय योग सूत्रों से मान π/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply arctan(x)+arctan(y) or complementary angle identity.",
+          "Value = π/2."
+        ],
+        "hi": [
+          "योग सूत्र लागू करें।",
+          "मान = π/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reduce the angle into the principal value branch ([−π/2, π/2] for arcsin, [0, π] for arccos, (−π/2, π/2) for arctan): -π/4.",
+        "hi": "मुख्य मान शाखा में कोण को समायोजित करने पर मान -π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal value range.",
+          "Map angle into range ⇒ -π/4."
+        ],
+        "hi": [
+          "मुख्य मान शाखा पहचानें।",
+          "मुख्य मान = -π/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using inverse trigonometric addition formulas gives π/4.",
+        "hi": "प्रतिलोम त्रिकोणमितीय योग सूत्रों से मान π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply arctan(x)+arctan(y) or complementary angle identity.",
+          "Value = π/4."
+        ],
+        "hi": [
+          "योग सूत्र लागू करें।",
+          "मान = π/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Sine-arcsine | binary fraction] sin(arcsin(x)) = x at x = 1/2 gives 1/2.",
+        "hi": "[Sine-arcsine | binary fraction] sin(arcsin(x)) = x at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Sine-arcsine | binary fraction] sin(arcsin(x)) = x at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Sine-arcsine | binary fraction] sin(arcsin(x)) = x at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Sine-arcsine | tenths decimal] sin(arcsin(x)) = x at x = 3/5 gives 3/5.",
+        "hi": "[Sine-arcsine | tenths decimal] sin(arcsin(x)) = x at x = 3/5 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Sine-arcsine | tenths decimal] sin(arcsin(x)) = x at x = 3/5 gives 3/5."
+        ],
+        "hi": [
+          "[Sine-arcsine | tenths decimal] sin(arcsin(x)) = x at x = 3/5 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Sine-arcsine | signed reciprocal] sin(arcsin(x)) = x at x = -1/2 gives -1/2.",
+        "hi": "[Sine-arcsine | signed reciprocal] sin(arcsin(x)) = x at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Sine-arcsine | signed reciprocal] sin(arcsin(x)) = x at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Sine-arcsine | signed reciprocal] sin(arcsin(x)) = x at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Sine-arcsine | complement difference] sin(arcsin(x)) = x at x = 2/3 gives 2/3.",
+        "hi": "[Sine-arcsine | complement difference] sin(arcsin(x)) = x at x = 2/3 देता है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[Sine-arcsine | complement difference] sin(arcsin(x)) = x at x = 2/3 gives 2/3."
+        ],
+        "hi": [
+          "[Sine-arcsine | complement difference] sin(arcsin(x)) = x at x = 2/3 देता है 2/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By right-triangle opposite/hypotenuse ratio: √(1 - (3/5)²) = 4/5.",
+        "hi": "समकोण त्रिभुज लंब/कर्ण अनुपात से मान 4/5 है।"
+      },
+      "steps": {
+        "en": [
+          "By right-triangle opposite/hypotenuse ratio: √(1 - (3/5)²) = 4/5."
+        ],
+        "hi": [
+          "समकोण त्रिभुज लंब/कर्ण अनुपात से मान 4/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cosine-sine complement via √(1 - (3/5)²) gives 4/5 (right-triangle opposite/hypotenuse ratio).",
+        "hi": "समकोण त्रिभुज लंब/कर्ण अनुपात से मान 4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Cosine-sine complement via √(1 - (3/5)²) gives 4/5 (right-triangle opposite/hypotenuse ratio)."
+        ],
+        "hi": [
+          "समकोण त्रिभुज लंब/कर्ण अनुपात से मान 4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Opposite 3 over adjacent √(5²-3²)=4 yields 3/4.",
+        "hi": "लंब 3 व आधार 4 से मान 3/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Opposite 3 over adjacent √(5²-3²)=4 yields 3/4."
+        ],
+        "hi": [
+          "लंब 3 व आधार 4 से मान 3/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Secant squared identity 1 + (3/4)² = (5/4)² gives 5/4.",
+        "hi": "sec²θ = 1+tan²θ से मान 5/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Secant squared identity 1 + (3/4)² = (5/4)² gives 5/4."
+        ],
+        "hi": [
+          "sec²θ = 1+tan²θ से मान 5/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Cosecant identity √(1 + (4/3)²) simplifies to 5/3.",
+        "hi": "csc²θ = 1+cot²θ से मान 5/3 है।"
+      },
+      "steps": {
+        "en": [
+          "Cosecant identity √(1 + (4/3)²) simplifies to 5/3."
+        ],
+        "hi": [
+          "csc²θ = 1+cot²θ से मान 5/3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adjacent 3 over opposite 4 gives cotangent ratio 3/4.",
+        "hi": "आधार 3 व लंब 4 से cot मान 3/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent 3 over opposite 4 gives cotangent ratio 3/4."
+        ],
+        "hi": [
+          "आधार 3 व लंब 4 से cot मान 3/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Double-angle sine 2(3/5)(4/5) = 24/25.",
+        "hi": "द्विगुण कोण सूत्र से 2(3/5)(4/5) = 24/25।"
+      },
+      "steps": {
+        "en": [
+          "Double-angle sine 2(3/5)(4/5) = 24/25."
+        ],
+        "hi": [
+          "द्विगुण कोण सूत्र से 2(3/5)(4/5) = 24/25।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Double-angle cosine 1 - 2(3/5)² = 7/25.",
+        "hi": "cos 2θ = 1-2sin²θ से मान 7/25।"
+      },
+      "steps": {
+        "en": [
+          "Double-angle cosine 1 - 2(3/5)² = 7/25."
+        ],
+        "hi": [
+          "cos 2θ = 1-2sin²θ से मान 7/25।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Tangent double-angle 2(3/4)/(1-(3/4)²) = 24/7.",
+        "hi": "tan 2θ सूत्र से मान 24/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Tangent double-angle 2(3/4)/(1-(3/4)²) = 24/7."
+        ],
+        "hi": [
+          "tan 2θ सूत्र से मान 24/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Pythagorean complement identity: √(1 - (5/13)²) = 12/13.",
+        "hi": "पाइथागोरस पूरक सर्वसमिका से मान 12/13 है।"
+      },
+      "steps": {
+        "en": [
+          "By Pythagorean complement identity: √(1 - (5/13)²) = 12/13."
+        ],
+        "hi": [
+          "पाइथागोरस पूरक सर्वसमिका से मान 12/13 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Cosine-sine complement via √(1 - (5/13)²) gives 12/13 (Pythagorean complement identity).",
+        "hi": "पाइथागोरस पूरक सर्वसमिका से मान 12/13 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Cosine-sine complement via √(1 - (5/13)²) gives 12/13 (Pythagorean complement identity)."
+        ],
+        "hi": [
+          "पाइथागोरस पूरक सर्वसमिका से मान 12/13 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Cosine-arccos | binary fraction] cos(arccos(x)) = x at x = 1/2 gives 1/2.",
+        "hi": "[Cosine-arccos | binary fraction] cos(arccos(x)) = x at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cosine-arccos | binary fraction] cos(arccos(x)) = x at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Cosine-arccos | binary fraction] cos(arccos(x)) = x at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Cosine-arccos | tenths decimal] cos(arccos(x)) = x at x = 3/5 gives 3/5.",
+        "hi": "[Cosine-arccos | tenths decimal] cos(arccos(x)) = x at x = 3/5 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Cosine-arccos | tenths decimal] cos(arccos(x)) = x at x = 3/5 gives 3/5."
+        ],
+        "hi": [
+          "[Cosine-arccos | tenths decimal] cos(arccos(x)) = x at x = 3/5 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Cosine-arccos | signed reciprocal] cos(arccos(x)) = x at x = -1/2 gives -1/2.",
+        "hi": "[Cosine-arccos | signed reciprocal] cos(arccos(x)) = x at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cosine-arccos | signed reciprocal] cos(arccos(x)) = x at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Cosine-arccos | signed reciprocal] cos(arccos(x)) = x at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Cosine-arccos | complement difference] cos(arccos(x)) = x at x = 2/3 gives 2/3.",
+        "hi": "[Cosine-arccos | complement difference] cos(arccos(x)) = x at x = 2/3 देता है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[Cosine-arccos | complement difference] cos(arccos(x)) = x at x = 2/3 gives 2/3."
+        ],
+        "hi": [
+          "[Cosine-arccos | complement difference] cos(arccos(x)) = x at x = 2/3 देता है 2/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Opposite 5 over adjacent √(13²-5²)=12 yields 5/12.",
+        "hi": "लंब 5 व आधार 12 से मान 5/12 है।"
+      },
+      "steps": {
+        "en": [
+          "Opposite 5 over adjacent √(13²-5²)=12 yields 5/12."
+        ],
+        "hi": [
+          "लंब 5 व आधार 12 से मान 5/12 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Secant squared identity 1 + (5/12)² = (13/12)² gives 13/12.",
+        "hi": "sec²θ = 1+tan²θ से मान 13/12 है।"
+      },
+      "steps": {
+        "en": [
+          "Secant squared identity 1 + (5/12)² = (13/12)² gives 13/12."
+        ],
+        "hi": [
+          "sec²θ = 1+tan²θ से मान 13/12 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cosecant identity √(1 + (12/5)²) simplifies to 13/5.",
+        "hi": "csc²θ = 1+cot²θ से मान 13/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Cosecant identity √(1 + (12/5)²) simplifies to 13/5."
+        ],
+        "hi": [
+          "csc²θ = 1+cot²θ से मान 13/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adjacent 5 over opposite 12 gives cotangent ratio 5/12.",
+        "hi": "आधार 5 व लंब 12 से cot मान 5/12 है।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent 5 over opposite 12 gives cotangent ratio 5/12."
+        ],
+        "hi": [
+          "आधार 5 व लंब 12 से cot मान 5/12 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Double-angle sine 2(5/13)(12/13) = 120/169.",
+        "hi": "द्विगुण कोण सूत्र से 2(5/13)(12/13) = 120/169।"
+      },
+      "steps": {
+        "en": [
+          "Double-angle sine 2(5/13)(12/13) = 120/169."
+        ],
+        "hi": [
+          "द्विगुण कोण सूत्र से 2(5/13)(12/13) = 120/169।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Double-angle cosine 1 - 2(5/13)² = 119/169.",
+        "hi": "cos 2θ = 1-2sin²θ से मान 119/169।"
+      },
+      "steps": {
+        "en": [
+          "Double-angle cosine 1 - 2(5/13)² = 119/169."
+        ],
+        "hi": [
+          "cos 2θ = 1-2sin²θ से मान 119/169।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Tangent double-angle 2(5/12)/(1-(5/12)²) = 120/119.",
+        "hi": "tan 2θ सूत्र से मान 120/119 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Tangent double-angle 2(5/12)/(1-(5/12)²) = 120/119."
+        ],
+        "hi": [
+          "tan 2θ सूत्र से मान 120/119 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(14, 2) = 14×13/2 = 91. Adding 8 gives 99.",
+        "hi": "C(14, 2) = 14×13/2 = 91। इसमें 8 जोड़ने पर 99 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(14, 2) = 14×13/2 = 91. Adding 8 gives 99."
+        ],
+        "hi": [
+          "C(14, 2) = 14×13/2 = 91। इसमें 8 जोड़ने पर 99 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 13 and αβ = 8. Thus α² + β² = (13)² − 2(8) = 153.",
+        "hi": "यहाँ α + β = 13 तथा αβ = 8 है। अतः α² + β² = (13)² − 2(8) = 153।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 13 and αβ = 8. Thus α² + β² = (13)² − 2(8) = 153."
+        ],
+        "hi": [
+          "यहाँ α + β = 13 तथा αβ = 8 है। अतः α² + β² = (13)² − 2(8) = 153।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (15)(10) − (5)(1) = 150 − 5 = 145.",
+        "hi": "सारणिक = (15)(10) − (5)(1) = 150 − 5 = 145।"
+      },
+      "steps": {
+        "en": [
+          "det = (15)(10) − (5)(1) = 150 − 5 = 145."
+        ],
+        "hi": [
+          "सारणिक = (15)(10) − (5)(1) = 150 − 5 = 145।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 13x². Evaluating from 0 to 6 gives 6³ + 13(6)² = 684.",
+        "hi": "प्रतिअवकलज x³ + 13x² है। 0 से 6 तक मान रखने पर 6³ + 13(6)² = 684 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 13x². Evaluating from 0 to 6 gives 6³ + 13(6)² = 684."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 13x² है। 0 से 6 तक मान रखने पर 6³ + 13(6)² = 684 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Tangent-arctan | binary fraction] tan(arctan(x)) = x at x = 1/2 gives 1/2.",
+        "hi": "[Tangent-arctan | binary fraction] tan(arctan(x)) = x at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Tangent-arctan | binary fraction] tan(arctan(x)) = x at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Tangent-arctan | binary fraction] tan(arctan(x)) = x at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Tangent-arctan | tenths decimal] tan(arctan(x)) = x at x = 3/5 gives 3/5.",
+        "hi": "[Tangent-arctan | tenths decimal] tan(arctan(x)) = x at x = 3/5 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Tangent-arctan | tenths decimal] tan(arctan(x)) = x at x = 3/5 gives 3/5."
+        ],
+        "hi": [
+          "[Tangent-arctan | tenths decimal] tan(arctan(x)) = x at x = 3/5 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Tangent-arctan | signed reciprocal] tan(arctan(x)) = x at x = -1/2 gives -1/2.",
+        "hi": "[Tangent-arctan | signed reciprocal] tan(arctan(x)) = x at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Tangent-arctan | signed reciprocal] tan(arctan(x)) = x at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Tangent-arctan | signed reciprocal] tan(arctan(x)) = x at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Tangent-arctan | complement difference] tan(arctan(x)) = x at x = 2/3 gives 2/3.",
+        "hi": "[Tangent-arctan | complement difference] tan(arctan(x)) = x at x = 2/3 देता है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[Tangent-arctan | complement difference] tan(arctan(x)) = x at x = 2/3 gives 2/3."
+        ],
+        "hi": [
+          "[Tangent-arctan | complement difference] tan(arctan(x)) = x at x = 2/3 देता है 2/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(18, 2) = 18×17/2 = 153. Adding 8 gives 161.",
+        "hi": "C(18, 2) = 18×17/2 = 153। इसमें 8 जोड़ने पर 161 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(18, 2) = 18×17/2 = 153. Adding 8 gives 161."
+        ],
+        "hi": [
+          "C(18, 2) = 18×17/2 = 153। इसमें 8 जोड़ने पर 161 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 17 and αβ = 8. Thus α² + β² = (17)² − 2(8) = 273.",
+        "hi": "यहाँ α + β = 17 तथा αβ = 8 है। अतः α² + β² = (17)² − 2(8) = 273।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 17 and αβ = 8. Thus α² + β² = (17)² − 2(8) = 273."
+        ],
+        "hi": [
+          "यहाँ α + β = 17 तथा αβ = 8 है। अतः α² + β² = (17)² − 2(8) = 273।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (19)(10) − (5)(1) = 190 − 5 = 185.",
+        "hi": "सारणिक = (19)(10) − (5)(1) = 190 − 5 = 185।"
+      },
+      "steps": {
+        "en": [
+          "det = (19)(10) − (5)(1) = 190 − 5 = 185."
+        ],
+        "hi": [
+          "सारणिक = (19)(10) − (5)(1) = 190 − 5 = 185।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 17x². Evaluating from 0 to 6 gives 6³ + 17(6)² = 828.",
+        "hi": "प्रतिअवकलज x³ + 17x² है। 0 से 6 तक मान रखने पर 6³ + 17(6)² = 828 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 17x². Evaluating from 0 to 6 gives 6³ + 17(6)² = 828."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 17x² है। 0 से 6 तक मान रखने पर 6³ + 17(6)² = 828 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(22, 2) = 22×21/2 = 231. Adding 8 gives 239.",
+        "hi": "C(22, 2) = 22×21/2 = 231। इसमें 8 जोड़ने पर 239 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(22, 2) = 22×21/2 = 231. Adding 8 gives 239."
+        ],
+        "hi": [
+          "C(22, 2) = 22×21/2 = 231। इसमें 8 जोड़ने पर 239 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Boundedness -1 ≤ (x-2)/2 ≤ 1 gives x ≤ 4.",
+        "hi": "प्रांत -1 ≤ (x-2)/2 ≤ 1 से x ≤ 4।"
+      },
+      "steps": {
+        "en": [
+          "Boundedness -1 ≤ (x-2)/2 ≤ 1 gives x ≤ 4."
+        ],
+        "hi": [
+          "प्रांत -1 ≤ (x-2)/2 ≤ 1 से x ≤ 4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Condition -1 ≤ (x+2)/3 ≤ 1 yields lower endpoint x ≥ -5.",
+        "hi": "शर्त -1 ≤ (x+2)/3 ≤ 1 से न्यूनतम पूर्णांक -5 है।"
+      },
+      "steps": {
+        "en": [
+          "Condition -1 ≤ (x+2)/3 ≤ 1 yields lower endpoint x ≥ -5."
+        ],
+        "hi": [
+          "शर्त -1 ≤ (x+2)/3 ≤ 1 से न्यूनतम पूर्णांक -5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Cofunction sum arctan(2) + arccot(2) = π/2 implies sine is 1.",
+        "hi": "arctan(2)+arccot(2)=π/2 से sin(π/2)=1।"
+      },
+      "steps": {
+        "en": [
+          "Cofunction sum arctan(2) + arccot(2) = π/2 implies sine is 1."
+        ],
+        "hi": [
+          "arctan(2)+arccot(2)=π/2 से sin(π/2)=1।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Complementary arcsin(1/2) + arccos(1/2) = π/2 gives cos(π/2) = 0.",
+        "hi": "पूरक योग π/2 होने से cos(π/2) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Complementary arcsin(1/2) + arccos(1/2) = π/2 gives cos(π/2) = 0."
+        ],
+        "hi": [
+          "पूरक योग π/2 होने से cos(π/2) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tangent subtraction formula gives (3-2)/(1+2·3) = 1/7.",
+        "hi": "tan(A-B) से मान 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Tangent subtraction formula gives (3-2)/(1+2·3) = 1/7."
+        ],
+        "hi": [
+          "tan(A-B) से मान 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Pythagorean sec²/csc² identities yield (1+2²) + (1+3²) = 15.",
+        "hi": "sec² व csc² सर्वसमिका से मान 15 है।"
+      },
+      "steps": {
+        "en": [
+          "Pythagorean sec²/csc² identities yield (1+2²) + (1+3²) = 15."
+        ],
+        "hi": [
+          "sec² व csc² सर्वसमिका से मान 15 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Squared sine-arccos | binary fraction] sin^2(arccos(x)) = 1 - x^2 at x = 1/2 gives 3/4.",
+        "hi": "[Squared sine-arccos | binary fraction] sin^2(arccos(x)) = 1 - x^2 at x = 1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared sine-arccos | binary fraction] sin^2(arccos(x)) = 1 - x^2 at x = 1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Squared sine-arccos | binary fraction] sin^2(arccos(x)) = 1 - x^2 at x = 1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Squared sine-arccos | tenths decimal] sin^2(arccos(x)) = 1 - x^2 at x = 3/5 gives 16/25.",
+        "hi": "[Squared sine-arccos | tenths decimal] sin^2(arccos(x)) = 1 - x^2 at x = 3/5 देता है 16/25."
+      },
+      "steps": {
+        "en": [
+          "[Squared sine-arccos | tenths decimal] sin^2(arccos(x)) = 1 - x^2 at x = 3/5 gives 16/25."
+        ],
+        "hi": [
+          "[Squared sine-arccos | tenths decimal] sin^2(arccos(x)) = 1 - x^2 at x = 3/5 देता है 16/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Squared sine-arccos | signed reciprocal] sin^2(arccos(x)) = 1 - x^2 at x = -1/2 gives 3/4.",
+        "hi": "[Squared sine-arccos | signed reciprocal] sin^2(arccos(x)) = 1 - x^2 at x = -1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared sine-arccos | signed reciprocal] sin^2(arccos(x)) = 1 - x^2 at x = -1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Squared sine-arccos | signed reciprocal] sin^2(arccos(x)) = 1 - x^2 at x = -1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Squared sine-arccos | complement difference] sin^2(arccos(x)) = 1 - x^2 at x = 2/3 gives 5/9.",
+        "hi": "[Squared sine-arccos | complement difference] sin^2(arccos(x)) = 1 - x^2 at x = 2/3 देता है 5/9."
+      },
+      "steps": {
+        "en": [
+          "[Squared sine-arccos | complement difference] sin^2(arccos(x)) = 1 - x^2 at x = 2/3 gives 5/9."
+        ],
+        "hi": [
+          "[Squared sine-arccos | complement difference] sin^2(arccos(x)) = 1 - x^2 at x = 2/3 देता है 5/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Telescoping sum ∑(arctan(j+1)-arctan(j)) leaves arctan(3)-π/4 = arctan(1/2).",
+        "hi": "टेलिस्कोपिंग योग से मान 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Telescoping sum ∑(arctan(j+1)-arctan(j)) leaves arctan(3)-π/4 = arctan(1/2)."
+        ],
+        "hi": [
+          "टेलिस्कोपिंग योग से मान 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rewriting arcsin(x) = arccos(1/2) gives x = sin(arccos(1/2)) = √(3)/2.",
+        "hi": "arcsin(x)=arccos(1/2) से x = √(3)/2।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting arcsin(x) = arccos(1/2) gives x = sin(arccos(1/2)) = √(3)/2."
+        ],
+        "hi": [
+          "arcsin(x)=arccos(1/2) से x = √(3)/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 4 and αβ = 9. Thus α² + β² = (4)² − 2(9) = -2.",
+        "hi": "यहाँ α + β = 4 तथा αβ = 9 है। अतः α² + β² = (4)² − 2(9) = -2।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 4 and αβ = 9. Thus α² + β² = (4)² − 2(9) = -2."
+        ],
+        "hi": [
+          "यहाँ α + β = 4 तथा αβ = 9 है। अतः α² + β² = (4)² − 2(9) = -2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reducing modulo 2π: cos(2π - π/4) = cos(π/4), so arccos gives π/4.",
+        "hi": "2π घटाने पर मुख्य मान π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Reducing modulo 2π: cos(2π - π/4) = cos(π/4), so arccos gives π/4."
+        ],
+        "hi": [
+          "2π घटाने पर मुख्य मान π/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (6)(11) − (5)(1) = 66 − 5 = 61.",
+        "hi": "सारणिक = (6)(11) − (5)(1) = 66 − 5 = 61।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(11) − (5)(1) = 66 − 5 = 61."
+        ],
+        "hi": [
+          "सारणिक = (6)(11) − (5)(1) = 66 − 5 = 61।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Because 2·2 > 1, π-shift branch gives m = (2+2)/(1-2·2) = -4/3.",
+        "hi": "2·2 > 1 होने से m = -4/3।"
+      },
+      "steps": {
+        "en": [
+          "Because 2·2 > 1, π-shift branch gives m = (2+2)/(1-2·2) = -4/3."
+        ],
+        "hi": [
+          "2·2 > 1 होने से m = -4/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Minimizing u² + (π/2-u)² + 2 at u=π/4 yields π²/8 + 2.",
+        "hi": "u=π/4 पर न्यूनतम मान π²/8 + 2 है।"
+      },
+      "steps": {
+        "en": [
+          "Minimizing u² + (π/2-u)² + 2 at u=π/4 yields π²/8 + 2."
+        ],
+        "hi": [
+          "u=π/4 पर न्यूनतम मान π²/8 + 2 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Standard principal angle arccos(1/2) = π/3 scaled by 2 gives 2/3π.",
+        "hi": "arccos(1/2)=π/3 से मान 2/3π है।"
+      },
+      "steps": {
+        "en": [
+          "Standard principal angle arccos(1/2) = π/3 scaled by 2 gives 2/3π."
+        ],
+        "hi": [
+          "arccos(1/2)=π/3 से मान 2/3π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives f'(x) = 2/(1 + 2²x²), so f'(0) = 2.",
+        "hi": "अवकलन से f'(0) = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives f'(x) = 2/(1 + 2²x²), so f'(0) = 2."
+        ],
+        "hi": [
+          "अवकलन से f'(0) = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Antiderivative 2·arctan(x) from 0 to 1 evaluates to 1/2π.",
+        "hi": "प्रतिअवकलज 2·arctan(x) से मान 1/2π है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative 2·arctan(x) from 0 to 1 evaluates to 1/2π."
+        ],
+        "hi": [
+          "प्रतिअवकलज 2·arctan(x) से मान 1/2π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adjacent 1 over hypotenuse √(1+2²) gives 1/√(5).",
+        "hi": "आधार/कर्ण से मान 1/√(5) है।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent 1 over hypotenuse √(1+2²) gives 1/√(5)."
+        ],
+        "hi": [
+          "आधार/कर्ण से मान 1/√(5) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Squared cosine-arcsin | binary fraction] cos^2(arcsin(x)) = 1 - x^2 at x = 1/2 gives 3/4.",
+        "hi": "[Squared cosine-arcsin | binary fraction] cos^2(arcsin(x)) = 1 - x^2 at x = 1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosine-arcsin | binary fraction] cos^2(arcsin(x)) = 1 - x^2 at x = 1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Squared cosine-arcsin | binary fraction] cos^2(arcsin(x)) = 1 - x^2 at x = 1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Squared cosine-arcsin | tenths decimal] cos^2(arcsin(x)) = 1 - x^2 at x = 3/5 gives 16/25.",
+        "hi": "[Squared cosine-arcsin | tenths decimal] cos^2(arcsin(x)) = 1 - x^2 at x = 3/5 देता है 16/25."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosine-arcsin | tenths decimal] cos^2(arcsin(x)) = 1 - x^2 at x = 3/5 gives 16/25."
+        ],
+        "hi": [
+          "[Squared cosine-arcsin | tenths decimal] cos^2(arcsin(x)) = 1 - x^2 at x = 3/5 देता है 16/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Squared cosine-arcsin | signed reciprocal] cos^2(arcsin(x)) = 1 - x^2 at x = -1/2 gives 3/4.",
+        "hi": "[Squared cosine-arcsin | signed reciprocal] cos^2(arcsin(x)) = 1 - x^2 at x = -1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosine-arcsin | signed reciprocal] cos^2(arcsin(x)) = 1 - x^2 at x = -1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Squared cosine-arcsin | signed reciprocal] cos^2(arcsin(x)) = 1 - x^2 at x = -1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Squared cosine-arcsin | complement difference] cos^2(arcsin(x)) = 1 - x^2 at x = 2/3 gives 5/9.",
+        "hi": "[Squared cosine-arcsin | complement difference] cos^2(arcsin(x)) = 1 - x^2 at x = 2/3 देता है 5/9."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosine-arcsin | complement difference] cos^2(arcsin(x)) = 1 - x^2 at x = 2/3 gives 5/9."
+        ],
+        "hi": [
+          "[Squared cosine-arcsin | complement difference] cos^2(arcsin(x)) = 1 - x^2 at x = 2/3 देता है 5/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Opposite 2 over hypotenuse √(1+2²) gives 2/√(5).",
+        "hi": "लंब/कर्ण से मान 2/√(5) है।"
+      },
+      "steps": {
+        "en": [
+          "Opposite 2 over hypotenuse √(1+2²) gives 2/√(5)."
+        ],
+        "hi": [
+          "लंब/कर्ण से मान 2/√(5) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reflection identity arccos(u) + arccos(-u) = π scales by 2 to 2π.",
+        "hi": "arccos(u)+arccos(-u)=π से मान 2π है।"
+      },
+      "steps": {
+        "en": [
+          "Reflection identity arccos(u) + arccos(-u) = π scales by 2 to 2π."
+        ],
+        "hi": [
+          "arccos(u)+arccos(-u)=π से मान 2π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Weierstrass sine 2t/(1+t²) at t=1/2 equals 4/5.",
+        "hi": "2t/(1+t²) सूत्र से मान 4/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Weierstrass sine 2t/(1+t²) at t=1/2 equals 4/5."
+        ],
+        "hi": [
+          "2t/(1+t²) सूत्र से मान 4/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Weierstrass cosine (1-t²)/(1+t²) at t=1/2 equals 3/5.",
+        "hi": "(1-t²)/(1+t²) सूत्र से मान 3/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Weierstrass cosine (1-t²)/(1+t²) at t=1/2 equals 3/5."
+        ],
+        "hi": [
+          "(1-t²)/(1+t²) सूत्र से मान 3/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Cotangent of complementary sum π/2 equals 0 for argument 1/2.",
+        "hi": "cot(π/2) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Cotangent of complementary sum π/2 equals 0 for argument 1/2."
+        ],
+        "hi": [
+          "cot(π/2) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "tan(LHS) = 5x/(1 − 6x²) = 1 ⇒ 6x² + 5x − 1 = 0 ⇒ x = 1/6 or −1. Since x = −1 makes LHS negative, only x = 1/6 is valid.",
+        "hi": "5x/(1 − 6x²) = 1 ⇒ x = 1/6 या −1। x = −1 पर बायाँ पक्ष ऋणात्मक है, अतः केवल x = 1/6 मान्य है।"
+      },
+      "steps": {
+        "en": [
+          "Solve 5x/(1−6x²) = 1 ⇒ x = 1/6, −1.",
+          "Verify sign of LHS ⇒ x = 1/6."
+        ],
+        "hi": [
+          "समीकरण हल करें और चिह्न जाँचें।",
+          "सही हल: 1/6।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Let θ = arctan(3/4). Using sin(2θ) = 2 tan θ / (1 + tan² θ) = 2(3/4) / (1 + 9/16) = 24/25 = 24/25.",
+        "hi": "sin(2θ) = 2 tan θ / (1 + tan² θ) से मान 24/25 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substitute tan θ = p/b into sin(2θ) = 2 tan θ/(1+tan²θ).",
+          "Result = 24/25."
+        ],
+        "hi": [
+          "sin(2θ) का सूत्र लगाएँ।",
+          "मान = 24/25।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reciprocal cosine sec(arcsin(1/2)) = 1/√(1-1/2²) = 2/√(3).",
+        "hi": "sec(arcsin(1/2)) = 2/√(3)।"
+      },
+      "steps": {
+        "en": [
+          "Reciprocal cosine sec(arcsin(1/2)) = 1/√(1-1/2²) = 2/√(3)."
+        ],
+        "hi": [
+          "sec(arcsin(1/2)) = 2/√(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reciprocal sine csc(arccos(1/2)) = 2/√(3).",
+        "hi": "csc(arccos(1/2)) = 2/√(3)।"
+      },
+      "steps": {
+        "en": [
+          "Reciprocal sine csc(arccos(1/2)) = 2/√(3)."
+        ],
+        "hi": [
+          "csc(arccos(1/2)) = 2/√(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adjacent √(2²-1) over opposite 1 gives √(3).",
+        "hi": "cot(arcsin(1/2)) = √(3)।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent √(2²-1) over opposite 1 gives √(3)."
+        ],
+        "hi": [
+          "cot(arcsin(1/2)) = √(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio √(1 - 1/2²)/(1/2) simplifies to √(3).",
+        "hi": "tan(arccos(1/2)) = √(3)।"
+      },
+      "steps": {
+        "en": [
+          "Ratio √(1 - 1/2²)/(1/2) simplifies to √(3)."
+        ],
+        "hi": [
+          "tan(arccos(1/2)) = √(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From cot θ = 2, sin θ = 1/√(2²+1) = 1/√(5).",
+        "hi": "sin(arccot(2)) = 1/√(5)।"
+      },
+      "steps": {
+        "en": [
+          "From cot θ = 2, sin θ = 1/√(2²+1) = 1/√(5)."
+        ],
+        "hi": [
+          "sin(arccot(2)) = 1/√(5)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From cot θ = 2, cos θ = 2/√(2²+1) = 2/√(5).",
+        "hi": "cos(arccot(2)) = 2/√(5)।"
+      },
+      "steps": {
+        "en": [
+          "From cot θ = 2, cos θ = 2/√(2²+1) = 2/√(5)."
+        ],
+        "hi": [
+          "cos(arccot(2)) = 2/√(5)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Squared secant-arctan | binary fraction] sec^2(arctan(x)) = 1 + x^2 at x = 1/2 gives 5/4.",
+        "hi": "[Squared secant-arctan | binary fraction] sec^2(arctan(x)) = 1 + x^2 at x = 1/2 देता है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared secant-arctan | binary fraction] sec^2(arctan(x)) = 1 + x^2 at x = 1/2 gives 5/4."
+        ],
+        "hi": [
+          "[Squared secant-arctan | binary fraction] sec^2(arctan(x)) = 1 + x^2 at x = 1/2 देता है 5/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Squared secant-arctan | tenths decimal] sec^2(arctan(x)) = 1 + x^2 at x = 3/5 gives 34/25.",
+        "hi": "[Squared secant-arctan | tenths decimal] sec^2(arctan(x)) = 1 + x^2 at x = 3/5 देता है 34/25."
+      },
+      "steps": {
+        "en": [
+          "[Squared secant-arctan | tenths decimal] sec^2(arctan(x)) = 1 + x^2 at x = 3/5 gives 34/25."
+        ],
+        "hi": [
+          "[Squared secant-arctan | tenths decimal] sec^2(arctan(x)) = 1 + x^2 at x = 3/5 देता है 34/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Squared secant-arctan | signed reciprocal] sec^2(arctan(x)) = 1 + x^2 at x = -1/2 gives 5/4.",
+        "hi": "[Squared secant-arctan | signed reciprocal] sec^2(arctan(x)) = 1 + x^2 at x = -1/2 देता है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared secant-arctan | signed reciprocal] sec^2(arctan(x)) = 1 + x^2 at x = -1/2 gives 5/4."
+        ],
+        "hi": [
+          "[Squared secant-arctan | signed reciprocal] sec^2(arctan(x)) = 1 + x^2 at x = -1/2 देता है 5/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Squared secant-arctan | complement difference] sec^2(arctan(x)) = 1 + x^2 at x = 2/3 gives 13/9.",
+        "hi": "[Squared secant-arctan | complement difference] sec^2(arctan(x)) = 1 + x^2 at x = 2/3 देता है 13/9."
+      },
+      "steps": {
+        "en": [
+          "[Squared secant-arctan | complement difference] sec^2(arctan(x)) = 1 + x^2 at x = 2/3 gives 13/9."
+        ],
+        "hi": [
+          "[Squared secant-arctan | complement difference] sec^2(arctan(x)) = 1 + x^2 at x = 2/3 देता है 13/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Hypotenuse √(2²+1) over adjacent 2 gives √(5)/2.",
+        "hi": "sec(arccot(2)) = √(5)/2।"
+      },
+      "steps": {
+        "en": [
+          "Hypotenuse √(2²+1) over adjacent 2 gives √(5)/2."
+        ],
+        "hi": [
+          "sec(arccot(2)) = √(5)/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Hypotenuse √(2²+1) over opposite 2 gives √(5)/2.",
+        "hi": "csc(arctan(2)) = √(5)/2।"
+      },
+      "steps": {
+        "en": [
+          "Hypotenuse √(2²+1) over opposite 2 gives √(5)/2."
+        ],
+        "hi": [
+          "csc(arctan(2)) = √(5)/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using tan²θ = sec²θ - 1 gives √(2² - 1) = √(3).",
+        "hi": "tan(arcsec(2)) = √(3)।"
+      },
+      "steps": {
+        "en": [
+          "Using tan²θ = sec²θ - 1 gives √(2² - 1) = √(3)."
+        ],
+        "hi": [
+          "tan(arcsec(2)) = √(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q091": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With cos θ = 1/2, positive sine is √(3)/2.",
+        "hi": "sin(arcsec(2)) = √(3)/2।"
+      },
+      "steps": {
+        "en": [
+          "With cos θ = 1/2, positive sine is √(3)/2."
+        ],
+        "hi": [
+          "sin(arcsec(2)) = √(3)/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With sin θ = 1/2, positive cosine is √(3)/2.",
+        "hi": "cos(arccsc(2)) = √(3)/2।"
+      },
+      "steps": {
+        "en": [
+          "With sin θ = 1/2, positive cosine is √(3)/2."
+        ],
+        "hi": [
+          "cos(arccsc(2)) = √(3)/2।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Triple-cosine formula 4x³ - 3x at x=1/2 evaluates to -1.",
+        "hi": "cos(3θ)=4cos³θ-3cosθ से मान -1।"
+      },
+      "steps": {
+        "en": [
+          "Triple-cosine formula 4x³ - 3x at x=1/2 evaluates to -1."
+        ],
+        "hi": [
+          "cos(3θ)=4cos³θ-3cosθ से मान -1।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rational cosine (1 - 2²)/(1 + 2²) gives -3/5.",
+        "hi": "(1-t²)/(1+t²) से मान -3/5।"
+      },
+      "steps": {
+        "en": [
+          "Rational cosine (1 - 2²)/(1 + 2²) gives -3/5."
+        ],
+        "hi": [
+          "(1-t²)/(1+t²) से मान -3/5।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rational sine 2(2)/(1 + 2²) gives 4/5.",
+        "hi": "2t/(1+t²) से मान 4/5।"
+      },
+      "steps": {
+        "en": [
+          "Rational sine 2(2)/(1 + 2²) gives 4/5."
+        ],
+        "hi": [
+          "2t/(1+t²) से मान 4/5।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Machin difference (2 - (2-1)/(2+1))/(1 + 2(2-1)/(2+1)) reduces to 1, giving π/4.",
+        "hi": "Machin अंतर सूत्र से मान π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Machin difference (2 - (2-1)/(2+1))/(1 + 2(2-1)/(2+1)) reduces to 1, giving π/4."
+        ],
+        "hi": [
+          "Machin अंतर सूत्र से मान π/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Derivative 1/√(2² - x²) evaluated at x=0 equals 1/2.",
+        "hi": "अवकलज 1/√(2²-x²) का x=0 पर मान 1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 1/√(2² - x²) evaluated at x=0 equals 1/2."
+        ],
+        "hi": [
+          "अवकलज 1/√(2²-x²) का x=0 पर मान 1/2 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Negative derivative -1/√(2² - x²) at x=0 equals -1/2.",
+        "hi": "अवकलज -1/√(2²-x²) का x=0 पर मान -1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Negative derivative -1/√(2² - x²) at x=0 equals -1/2."
+        ],
+        "hi": [
+          "अवकलज -1/√(2²-x²) का x=0 पर मान -1/2 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Squared cosecant-arccot | binary fraction] csc^2(arccot(x)) = 1 + x^2 at x = 1/2 gives 5/4.",
+        "hi": "[Squared cosecant-arccot | binary fraction] csc^2(arccot(x)) = 1 + x^2 at x = 1/2 देता है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosecant-arccot | binary fraction] csc^2(arccot(x)) = 1 + x^2 at x = 1/2 gives 5/4."
+        ],
+        "hi": [
+          "[Squared cosecant-arccot | binary fraction] csc^2(arccot(x)) = 1 + x^2 at x = 1/2 देता है 5/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Squared cosecant-arccot | tenths decimal] csc^2(arccot(x)) = 1 + x^2 at x = 3/5 gives 34/25.",
+        "hi": "[Squared cosecant-arccot | tenths decimal] csc^2(arccot(x)) = 1 + x^2 at x = 3/5 देता है 34/25."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosecant-arccot | tenths decimal] csc^2(arccot(x)) = 1 + x^2 at x = 3/5 gives 34/25."
+        ],
+        "hi": [
+          "[Squared cosecant-arccot | tenths decimal] csc^2(arccot(x)) = 1 + x^2 at x = 3/5 देता है 34/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Squared cosecant-arccot | signed reciprocal] csc^2(arccot(x)) = 1 + x^2 at x = -1/2 gives 5/4.",
+        "hi": "[Squared cosecant-arccot | signed reciprocal] csc^2(arccot(x)) = 1 + x^2 at x = -1/2 देता है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosecant-arccot | signed reciprocal] csc^2(arccot(x)) = 1 + x^2 at x = -1/2 gives 5/4."
+        ],
+        "hi": [
+          "[Squared cosecant-arccot | signed reciprocal] csc^2(arccot(x)) = 1 + x^2 at x = -1/2 देता है 5/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Squared cosecant-arccot | complement difference] csc^2(arccot(x)) = 1 + x^2 at x = 2/3 gives 13/9.",
+        "hi": "[Squared cosecant-arccot | complement difference] csc^2(arccot(x)) = 1 + x^2 at x = 2/3 देता है 13/9."
+      },
+      "steps": {
+        "en": [
+          "[Squared cosecant-arccot | complement difference] csc^2(arccot(x)) = 1 + x^2 at x = 2/3 gives 13/9."
+        ],
+        "hi": [
+          "[Squared cosecant-arccot | complement difference] csc^2(arccot(x)) = 1 + x^2 at x = 2/3 देता है 13/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Derivative 2/(2² + x²) at x=2 equals 2/(22²) = 1/4.",
+        "hi": "अवकलज का x=2 पर मान 1/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 2/(2² + x²) at x=2 equals 2/(22²) = 1/4."
+        ],
+        "hi": [
+          "अवकलज का x=2 पर मान 1/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Standard integral (1/2)arctan(x/2) from 0 to 2 equals π/8.",
+        "hi": "समाकलन (1/2)arctan(x/2) से मान π/8 है।"
+      },
+      "steps": {
+        "en": [
+          "Standard integral (1/2)arctan(x/2) from 0 to 2 equals π/8."
+        ],
+        "hi": [
+          "समाकलन (1/2)arctan(x/2) से मान π/8 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Small-angle limit (arcsin(2x)/(2x))·2 approaches 2.",
+        "hi": "सीमा मान 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Small-angle limit (arcsin(2x)/(2x))·2 approaches 2."
+        ],
+        "hi": [
+          "सीमा मान 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q106": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "As x→0, arctan(2x) ~ 2x, so the limit ratio is 2.",
+        "hi": "x→0 पर सीमा अनुपात 2 है।"
+      },
+      "steps": {
+        "en": [
+          "As x→0, arctan(2x) ~ 2x, so the limit ratio is 2."
+        ],
+        "hi": [
+          "x→0 पर सीमा अनुपात 2 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rewriting arccot(2x) = arctan(1/(2x)) ~ 1/(2x) yields limit 1/2.",
+        "hi": "arccot(2x) ~ 1/(2x) से सीमा 1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting arccot(2x) = arctan(1/(2x)) ~ 1/(2x) yields limit 1/2."
+        ],
+        "hi": [
+          "arccot(2x) ~ 1/(2x) से सीमा 1/2 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Because sin(2π) = 0, its principal inverse sine is 0.",
+        "hi": "sin(2π) = 0 होने से मुख्य मान 0 है।"
+      },
+      "steps": {
+        "en": [
+          "Because sin(2π) = 0, its principal inverse sine is 0."
+        ],
+        "hi": [
+          "sin(2π) = 0 होने से मुख्य मान 0 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because cos(4π) = 1, arccos(1) = 0.",
+        "hi": "cos(4π) = 1 होने से arccos(1) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Because cos(4π) = 1, arccos(1) = 0."
+        ],
+        "hi": [
+          "cos(4π) = 1 होने से arccos(1) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From csc θ = 2, cot θ = √(2² - 1) = √(3).",
+        "hi": "cot(arccsc(2)) = √(3)।"
+      },
+      "steps": {
+        "en": [
+          "From csc θ = 2, cot θ = √(2² - 1) = √(3)."
+        ],
+        "hi": [
+          "cot(arccsc(2)) = √(3)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1/(1 - sin²θ) = 1/(1 - 1/2²) = 4/3.",
+        "hi": "sec²(arcsin(1/2)) = 4/3।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/(1 - sin²θ) = 1/(1 - 1/2²) = 4/3."
+        ],
+        "hi": [
+          "sec²(arcsin(1/2)) = 4/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/(1 - cos²θ) = 4/3.",
+        "hi": "csc²(arccos(1/2)) = 4/3।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/(1 - cos²θ) = 4/3."
+        ],
+        "hi": [
+          "csc²(arccos(1/2)) = 4/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Identity tan²θ + 1 = sec²θ gives 2² = 4.",
+        "hi": "tan²θ + 1 = sec²θ से मान 4 है।"
+      },
+      "steps": {
+        "en": [
+          "Identity tan²θ + 1 = sec²θ gives 2² = 4."
+        ],
+        "hi": [
+          "tan²θ + 1 = sec²θ से मान 4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | binary fraction] cos(2·arcsin(x)) = 1 - 2x^2 at x = 1/2 gives 1/2.",
+        "hi": "[Double-angle cosine-arcsin | binary fraction] cos(2·arcsin(x)) = 1 - 2x^2 at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | binary fraction] cos(2·arcsin(x)) = 1 - 2x^2 at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | binary fraction] cos(2·arcsin(x)) = 1 - 2x^2 at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | tenths decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 3/5 gives 7/25.",
+        "hi": "[Double-angle cosine-arcsin | tenths decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 3/5 देता है 7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | tenths decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 3/5 gives 7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | tenths decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 3/5 देता है 7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | signed reciprocal] cos(2·arcsin(x)) = 1 - 2x^2 at x = -1/2 gives 1/2.",
+        "hi": "[Double-angle cosine-arcsin | signed reciprocal] cos(2·arcsin(x)) = 1 - 2x^2 at x = -1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | signed reciprocal] cos(2·arcsin(x)) = 1 - 2x^2 at x = -1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | signed reciprocal] cos(2·arcsin(x)) = 1 - 2x^2 at x = -1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | complement difference] cos(2·arcsin(x)) = 1 - 2x^2 at x = 2/3 gives 1/9.",
+        "hi": "[Double-angle cosine-arcsin | complement difference] cos(2·arcsin(x)) = 1 - 2x^2 at x = 2/3 देता है 1/9."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | complement difference] cos(2·arcsin(x)) = 1 - 2x^2 at x = 2/3 gives 1/9."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | complement difference] cos(2·arcsin(x)) = 1 - 2x^2 at x = 2/3 देता है 1/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Identity cot²θ + 1 = csc²θ gives 2² = 4.",
+        "hi": "cot²θ + 1 = csc²θ से मान 4 है।"
+      },
+      "steps": {
+        "en": [
+          "Identity cot²θ + 1 = csc²θ gives 2² = 4."
+        ],
+        "hi": [
+          "cot²θ + 1 = csc²θ से मान 4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | Pythagorean radical] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 gives -7/25.",
+        "hi": "[Double-angle cosine-arcsin | Pythagorean radical] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 देता है -7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | Pythagorean radical] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 gives -7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | Pythagorean radical] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 देता है -7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Derivative 1/(|x|√(x²-1)) at x=2 equals 1/(2√(3)).",
+        "hi": "x=2 पर अवकलज 1/(2√(3)) है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 1/(|x|√(x²-1)) at x=2 equals 1/(2√(3))."
+        ],
+        "hi": [
+          "x=2 पर अवकलज 1/(2√(3)) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Derivative -1/(|x|√(x²-1)) at x=2 equals -1/(2√(3)).",
+        "hi": "x=2 पर अवकलज -1/(2√(3)) है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative -1/(|x|√(x²-1)) at x=2 equals -1/(2√(3))."
+        ],
+        "hi": [
+          "x=2 पर अवकलज -1/(2√(3)) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 4x². Evaluating from 0 to 6 gives 6³ + 4(6)² = 360.",
+        "hi": "प्रतिअवकलज x³ + 4x² है। 0 से 6 तक मान रखने पर 6³ + 4(6)² = 360 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 4x². Evaluating from 0 to 6 gives 6³ + 4(6)² = 360."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 4x² है। 0 से 6 तक मान रखने पर 6³ + 4(6)² = 360 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle cosine-arcsin | offset decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 gives -7/25.",
+        "hi": "[Double-angle cosine-arcsin | offset decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 देता है -7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arcsin | offset decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 gives -7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arcsin | offset decimal] cos(2·arcsin(x)) = 1 - 2x^2 at x = 4/5 देता है -7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since arctan(1/2)+arctan(1/3) = arctan(1) = π/4, scaling by 2 gives 2π/4.",
+        "hi": "arctan(1/2)+arctan(1/3)=π/4 से मान 2π/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Since arctan(1/2)+arctan(1/3) = arctan(1) = π/4, scaling by 2 gives 2π/4."
+        ],
+        "hi": [
+          "arctan(1/2)+arctan(1/3)=π/4 से मान 2π/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Addition formula (1/4 + 3/5)/(1 - 3/20) = (17/20)/(17/20) = 1 gives 2·(π/4) = 2π/4.",
+        "hi": "योग सूत्र से मान 2π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Addition formula (1/4 + 3/5)/(1 - 3/20) = (17/20)/(17/20) = 1 gives 2·(π/4) = 2π/4."
+        ],
+        "hi": [
+          "योग सूत्र से मान 2π/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Boundedness -1 ≤ (x-3)/2 ≤ 1 gives x ≤ 5.",
+        "hi": "प्रांत -1 ≤ (x-3)/2 ≤ 1 से x ≤ 5।"
+      },
+      "steps": {
+        "en": [
+          "Boundedness -1 ≤ (x-3)/2 ≤ 1 gives x ≤ 5."
+        ],
+        "hi": [
+          "प्रांत -1 ≤ (x-3)/2 ≤ 1 से x ≤ 5।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Condition -1 ≤ (x+3)/3 ≤ 1 yields lower endpoint x ≥ -6.",
+        "hi": "शर्त -1 ≤ (x+3)/3 ≤ 1 से न्यूनतम पूर्णांक -6 है।"
+      },
+      "steps": {
+        "en": [
+          "Condition -1 ≤ (x+3)/3 ≤ 1 yields lower endpoint x ≥ -6."
+        ],
+        "hi": [
+          "शर्त -1 ≤ (x+3)/3 ≤ 1 से न्यूनतम पूर्णांक -6 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cofunction sum arctan(3) + arccot(3) = π/2 implies sine is 1.",
+        "hi": "arctan(3)+arccot(3)=π/2 से sin(π/2)=1।"
+      },
+      "steps": {
+        "en": [
+          "Cofunction sum arctan(3) + arccot(3) = π/2 implies sine is 1."
+        ],
+        "hi": [
+          "arctan(3)+arccot(3)=π/2 से sin(π/2)=1।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | binary fraction] cos(2·arccos(x)) = 2x^2 - 1 at x = 1/2 gives -1/2.",
+        "hi": "[Double-angle cosine-arccos | binary fraction] cos(2·arccos(x)) = 2x^2 - 1 at x = 1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | binary fraction] cos(2·arccos(x)) = 2x^2 - 1 at x = 1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | binary fraction] cos(2·arccos(x)) = 2x^2 - 1 at x = 1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | tenths decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 3/5 gives -7/25.",
+        "hi": "[Double-angle cosine-arccos | tenths decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 3/5 देता है -7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | tenths decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 3/5 gives -7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | tenths decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 3/5 देता है -7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | signed reciprocal] cos(2·arccos(x)) = 2x^2 - 1 at x = -1/2 gives -1/2.",
+        "hi": "[Double-angle cosine-arccos | signed reciprocal] cos(2·arccos(x)) = 2x^2 - 1 at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | signed reciprocal] cos(2·arccos(x)) = 2x^2 - 1 at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | signed reciprocal] cos(2·arccos(x)) = 2x^2 - 1 at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | complement difference] cos(2·arccos(x)) = 2x^2 - 1 at x = 2/3 gives -1/9.",
+        "hi": "[Double-angle cosine-arccos | complement difference] cos(2·arccos(x)) = 2x^2 - 1 at x = 2/3 देता है -1/9."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | complement difference] cos(2·arccos(x)) = 2x^2 - 1 at x = 2/3 gives -1/9."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | complement difference] cos(2·arccos(x)) = 2x^2 - 1 at x = 2/3 देता है -1/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Complementary arcsin(1/3) + arccos(1/3) = π/2 gives cos(π/2) = 0.",
+        "hi": "पूरक योग π/2 होने से cos(π/2) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Complementary arcsin(1/3) + arccos(1/3) = π/2 gives cos(π/2) = 0."
+        ],
+        "hi": [
+          "पूरक योग π/2 होने से cos(π/2) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | Pythagorean radical] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 gives 7/25.",
+        "hi": "[Double-angle cosine-arccos | Pythagorean radical] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 देता है 7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | Pythagorean radical] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 gives 7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | Pythagorean radical] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 देता है 7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Tangent subtraction formula gives (4-3)/(1+3·4) = 1/13.",
+        "hi": "tan(A-B) से मान 1/13 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Tangent subtraction formula gives (4-3)/(1+3·4) = 1/13."
+        ],
+        "hi": [
+          "tan(A-B) से मान 1/13 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Pythagorean sec²/csc² identities yield (1+3²) + (1+4²) = 27.",
+        "hi": "sec² व csc² सर्वसमिका से मान 27 है।"
+      },
+      "steps": {
+        "en": [
+          "Pythagorean sec²/csc² identities yield (1+3²) + (1+4²) = 27."
+        ],
+        "hi": [
+          "sec² व csc² सर्वसमिका से मान 27 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle cosine-arccos | offset decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 gives 7/25.",
+        "hi": "[Double-angle cosine-arccos | offset decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 देता है 7/25."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arccos | offset decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 gives 7/25."
+        ],
+        "hi": [
+          "[Double-angle cosine-arccos | offset decimal] cos(2·arccos(x)) = 2x^2 - 1 at x = 4/5 देता है 7/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Telescoping sum ∑(arctan(j+1)-arctan(j)) leaves arctan(4)-π/4 = arctan(3/5).",
+        "hi": "टेलिस्कोपिंग योग से मान 3/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Telescoping sum ∑(arctan(j+1)-arctan(j)) leaves arctan(4)-π/4 = arctan(3/5)."
+        ],
+        "hi": [
+          "टेलिस्कोपिंग योग से मान 3/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q139": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rewriting arcsin(x) = arccos(1/3) gives x = sin(arccos(1/3)) = √(8)/3.",
+        "hi": "arcsin(x)=arccos(1/3) से x = √(8)/3।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting arcsin(x) = arccos(1/3) gives x = sin(arccos(1/3)) = √(8)/3."
+        ],
+        "hi": [
+          "arcsin(x)=arccos(1/3) से x = √(8)/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since sin(π + π/5) = -sin(π/5), principal value in [-π/2, π/2] is -π/5.",
+        "hi": "sin(π+θ) = -sinθ से मुख्य मान -π/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since sin(π + π/5) = -sin(π/5), principal value in [-π/2, π/2] is -π/5."
+        ],
+        "hi": [
+          "sin(π+θ) = -sinθ से मुख्य मान -π/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reducing modulo 2π: cos(2π - π/5) = cos(π/5), so arccos gives π/5.",
+        "hi": "2π घटाने पर मुख्य मान π/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Reducing modulo 2π: cos(2π - π/5) = cos(π/5), so arccos gives π/5."
+        ],
+        "hi": [
+          "2π घटाने पर मुख्य मान π/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Subtracting period π from 4π/5 lands in (-π/2, π/2) at -π/5.",
+        "hi": "आवर्त π घटाने पर मुख्य मान -π/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Subtracting period π from 4π/5 lands in (-π/2, π/2) at -π/5."
+        ],
+        "hi": [
+          "आवर्त π घटाने पर मुख्य मान -π/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle sine-arctan | binary fraction] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 1/2 gives 4/5.",
+        "hi": "[Double-angle sine-arctan | binary fraction] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 1/2 देता है 4/5."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle sine-arctan | binary fraction] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 1/2 gives 4/5."
+        ],
+        "hi": [
+          "[Double-angle sine-arctan | binary fraction] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 1/2 देता है 4/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Double-angle sine-arctan | tenths decimal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 3/5 gives 15/17.",
+        "hi": "[Double-angle sine-arctan | tenths decimal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 3/5 देता है 15/17."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle sine-arctan | tenths decimal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 3/5 gives 15/17."
+        ],
+        "hi": [
+          "[Double-angle sine-arctan | tenths decimal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 3/5 देता है 15/17."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle sine-arctan | signed reciprocal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = -1/2 gives -4/5.",
+        "hi": "[Double-angle sine-arctan | signed reciprocal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = -1/2 देता है -4/5."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle sine-arctan | signed reciprocal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = -1/2 gives -4/5."
+        ],
+        "hi": [
+          "[Double-angle sine-arctan | signed reciprocal] sin(2·arctan(x)) = 2x/(1 + x^2) at x = -1/2 देता है -4/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle sine-arctan | complement difference] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 2/3 gives 12/13.",
+        "hi": "[Double-angle sine-arctan | complement difference] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 2/3 देता है 12/13."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle sine-arctan | complement difference] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 2/3 gives 12/13."
+        ],
+        "hi": [
+          "[Double-angle sine-arctan | complement difference] sin(2·arctan(x)) = 2x/(1 + x^2) at x = 2/3 देता है 12/13."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Because 2·3 > 1, π-shift branch gives m = (2+3)/(1-2·3) = -1.",
+        "hi": "2·3 > 1 होने से m = -1।"
+      },
+      "steps": {
+        "en": [
+          "Because 2·3 > 1, π-shift branch gives m = (2+3)/(1-2·3) = -1."
+        ],
+        "hi": [
+          "2·3 > 1 होने से m = -1।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Minimizing u² + (π/2-u)² + 3 at u=π/4 yields π²/8 + 3.",
+        "hi": "u=π/4 पर न्यूनतम मान π²/8 + 3 है।"
+      },
+      "steps": {
+        "en": [
+          "Minimizing u² + (π/2-u)² + 3 at u=π/4 yields π²/8 + 3."
+        ],
+        "hi": [
+          "u=π/4 पर न्यूनतम मान π²/8 + 3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Standard principal angle arccos(1/2) = π/3 scaled by 3 gives 1π.",
+        "hi": "arccos(1/2)=π/3 से मान 1π है।"
+      },
+      "steps": {
+        "en": [
+          "Standard principal angle arccos(1/2) = π/3 scaled by 3 gives 1π."
+        ],
+        "hi": [
+          "arccos(1/2)=π/3 से मान 1π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives f'(x) = 3/(1 + 3²x²), so f'(0) = 3.",
+        "hi": "अवकलन से f'(0) = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives f'(x) = 3/(1 + 3²x²), so f'(0) = 3."
+        ],
+        "hi": [
+          "अवकलन से f'(0) = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using arccos x = π/2 − arcsin x, f(x) = 2(arcsin x − π/4)² + π²/8. Minimum is π²/8 (at x = 1/√2); maximum is 5π²/4 (at x = −1).",
+        "hi": "arccos x = π/2 − arcsin x रखने पर f(x) = 2(arcsin x − π/4)² + π²/8। न्यूनतम = π²/8, अधिकतम = 5π²/4।"
+      },
+      "steps": {
+        "en": [
+          "Express in terms of t = arcsin x ∈ [−π/2, π/2].",
+          "Complete the square ⇒ π²/8."
+        ],
+        "hi": [
+          "t = arcsin x के पदों में पूर्ण वर्ग बनाएँ।",
+          "मान = π²/8।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "arccot(2k²) = arctan(2/(4k²)) = arctan([(2k+1)−(2k−1)] / [1 + (2k+1)(2k−1)]) = arctan(2k+1) − arctan(2k−1). Telescoping gives arctan(13) − arctan(1) = arctan(6/7).",
+        "hi": "arccot(2k²) = arctan(2k+1) − arctan(2k−1) से दूरबीन योग arctan(6/7) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Rewrite 1/(2k²) = 2 / (1 + (2k+1)(2k−1)).",
+          "Telescope to arctan(13) − π/4 = arctan(6/7)."
+        ],
+        "hi": [
+          "पद को arctan(2k+1) − arctan(2k−1) में तोड़ें।",
+          "मान = arctan(6/7)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using arccos x = π/2 − arcsin x, f(x) = 2(arcsin x − π/4)² + π²/8. Minimum is π²/8 (at x = 1/√2); maximum is 5π²/4 (at x = −1).",
+        "hi": "arccos x = π/2 − arcsin x रखने पर f(x) = 2(arcsin x − π/4)² + π²/8। न्यूनतम = π²/8, अधिकतम = 5π²/4।"
+      },
+      "steps": {
+        "en": [
+          "Express in terms of t = arcsin x ∈ [−π/2, π/2].",
+          "Complete the square ⇒ 5π²/4."
+        ],
+        "hi": [
+          "t = arcsin x के पदों में पूर्ण वर्ग बनाएँ।",
+          "मान = 5π²/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Antiderivative 3·arctan(x) from 0 to 1 evaluates to 3/4π.",
+        "hi": "प्रतिअवकलज 3·arctan(x) से मान 3/4π है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative 3·arctan(x) from 0 to 1 evaluates to 3/4π."
+        ],
+        "hi": [
+          "प्रतिअवकलज 3·arctan(x) से मान 3/4π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adjacent 1 over hypotenuse √(1+3²) gives 1/√(10).",
+        "hi": "आधार/कर्ण से मान 1/√(10) है।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent 1 over hypotenuse √(1+3²) gives 1/√(10)."
+        ],
+        "hi": [
+          "आधार/कर्ण से मान 1/√(10) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Opposite 3 over hypotenuse √(1+3²) gives 3/√(10).",
+        "hi": "लंब/कर्ण से मान 3/√(10) है।"
+      },
+      "steps": {
+        "en": [
+          "Opposite 3 over hypotenuse √(1+3²) gives 3/√(10)."
+        ],
+        "hi": [
+          "लंब/कर्ण से मान 3/√(10) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reflection identity arccos(u) + arccos(-u) = π scales by 3 to 3π.",
+        "hi": "arccos(u)+arccos(-u)=π से मान 3π है।"
+      },
+      "steps": {
+        "en": [
+          "Reflection identity arccos(u) + arccos(-u) = π scales by 3 to 3π."
+        ],
+        "hi": [
+          "arccos(u)+arccos(-u)=π से मान 3π है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Weierstrass sine 2t/(1+t²) at t=1/3 equals 3/5.",
+        "hi": "2t/(1+t²) सूत्र से मान 3/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Weierstrass sine 2t/(1+t²) at t=1/3 equals 3/5."
+        ],
+        "hi": [
+          "2t/(1+t²) सूत्र से मान 3/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Weierstrass cosine (1-t²)/(1+t²) at t=1/3 equals 4/5.",
+        "hi": "(1-t²)/(1+t²) सूत्र से मान 4/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Weierstrass cosine (1-t²)/(1+t²) at t=1/3 equals 4/5."
+        ],
+        "hi": [
+          "(1-t²)/(1+t²) सूत्र से मान 4/5 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cotangent of complementary sum π/2 equals 0 for argument 1/3.",
+        "hi": "cot(π/2) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Cotangent of complementary sum π/2 equals 0 for argument 1/3."
+        ],
+        "hi": [
+          "cot(π/2) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle cosine-arctan | binary fraction] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 1/2 gives 3/5.",
+        "hi": "[Double-angle cosine-arctan | binary fraction] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 1/2 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arctan | binary fraction] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 1/2 gives 3/5."
+        ],
+        "hi": [
+          "[Double-angle cosine-arctan | binary fraction] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 1/2 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle cosine-arctan | tenths decimal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 3/5 gives 8/17.",
+        "hi": "[Double-angle cosine-arctan | tenths decimal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 3/5 देता है 8/17."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arctan | tenths decimal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 3/5 gives 8/17."
+        ],
+        "hi": [
+          "[Double-angle cosine-arctan | tenths decimal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 3/5 देता है 8/17."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Double-angle cosine-arctan | signed reciprocal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = -1/2 gives 3/5.",
+        "hi": "[Double-angle cosine-arctan | signed reciprocal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = -1/2 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arctan | signed reciprocal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = -1/2 gives 3/5."
+        ],
+        "hi": [
+          "[Double-angle cosine-arctan | signed reciprocal] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = -1/2 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle cosine-arctan | complement difference] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 2/3 gives 5/13.",
+        "hi": "[Double-angle cosine-arctan | complement difference] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 2/3 देता है 5/13."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle cosine-arctan | complement difference] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 2/3 gives 5/13."
+        ],
+        "hi": [
+          "[Double-angle cosine-arctan | complement difference] cos(2·arctan(x)) = (1 - x^2)/(1 + x^2) at x = 2/3 देता है 5/13."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reciprocal cosine sec(arcsin(1/3)) = 1/√(1-1/3²) = 3/√(8).",
+        "hi": "sec(arcsin(1/3)) = 3/√(8)।"
+      },
+      "steps": {
+        "en": [
+          "Reciprocal cosine sec(arcsin(1/3)) = 1/√(1-1/3²) = 3/√(8)."
+        ],
+        "hi": [
+          "sec(arcsin(1/3)) = 3/√(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reciprocal sine csc(arccos(1/3)) = 3/√(8).",
+        "hi": "csc(arccos(1/3)) = 3/√(8)।"
+      },
+      "steps": {
+        "en": [
+          "Reciprocal sine csc(arccos(1/3)) = 3/√(8)."
+        ],
+        "hi": [
+          "csc(arccos(1/3)) = 3/√(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adjacent √(3²-1) over opposite 1 gives √(8).",
+        "hi": "cot(arcsin(1/3)) = √(8)।"
+      },
+      "steps": {
+        "en": [
+          "Adjacent √(3²-1) over opposite 1 gives √(8)."
+        ],
+        "hi": [
+          "cot(arcsin(1/3)) = √(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio √(1 - 1/3²)/(1/3) simplifies to √(8).",
+        "hi": "tan(arccos(1/3)) = √(8)।"
+      },
+      "steps": {
+        "en": [
+          "Ratio √(1 - 1/3²)/(1/3) simplifies to √(8)."
+        ],
+        "hi": [
+          "tan(arccos(1/3)) = √(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From cot θ = 3, sin θ = 1/√(3²+1) = 1/√(10).",
+        "hi": "sin(arccot(3)) = 1/√(10)।"
+      },
+      "steps": {
+        "en": [
+          "From cot θ = 3, sin θ = 1/√(3²+1) = 1/√(10)."
+        ],
+        "hi": [
+          "sin(arccot(3)) = 1/√(10)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From cot θ = 3, cos θ = 3/√(3²+1) = 3/√(10).",
+        "hi": "cos(arccot(3)) = 3/√(10)।"
+      },
+      "steps": {
+        "en": [
+          "From cot θ = 3, cos θ = 3/√(3²+1) = 3/√(10)."
+        ],
+        "hi": [
+          "cos(arccot(3)) = 3/√(10)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Hypotenuse √(3²+1) over adjacent 3 gives √(10)/3.",
+        "hi": "sec(arccot(3)) = √(10)/3।"
+      },
+      "steps": {
+        "en": [
+          "Hypotenuse √(3²+1) over adjacent 3 gives √(10)/3."
+        ],
+        "hi": [
+          "sec(arccot(3)) = √(10)/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Hypotenuse √(3²+1) over opposite 3 gives √(10)/3.",
+        "hi": "csc(arctan(3)) = √(10)/3।"
+      },
+      "steps": {
+        "en": [
+          "Hypotenuse √(3²+1) over opposite 3 gives √(10)/3."
+        ],
+        "hi": [
+          "csc(arctan(3)) = √(10)/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using tan²θ = sec²θ - 1 gives √(3² - 1) = √(8).",
+        "hi": "tan(arcsec(3)) = √(8)।"
+      },
+      "steps": {
+        "en": [
+          "Using tan²θ = sec²θ - 1 gives √(3² - 1) = √(8)."
+        ],
+        "hi": [
+          "tan(arcsec(3)) = √(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Double-angle tangent-arctan | binary fraction] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 1/2 gives 4/3.",
+        "hi": "[Double-angle tangent-arctan | binary fraction] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 1/2 देता है 4/3."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle tangent-arctan | binary fraction] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 1/2 gives 4/3."
+        ],
+        "hi": [
+          "[Double-angle tangent-arctan | binary fraction] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 1/2 देता है 4/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Double-angle tangent-arctan | tenths decimal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 3/5 gives 15/8.",
+        "hi": "[Double-angle tangent-arctan | tenths decimal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 3/5 देता है 15/8."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle tangent-arctan | tenths decimal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 3/5 gives 15/8."
+        ],
+        "hi": [
+          "[Double-angle tangent-arctan | tenths decimal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 3/5 देता है 15/8."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Double-angle tangent-arctan | signed reciprocal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = -1/2 gives -4/3.",
+        "hi": "[Double-angle tangent-arctan | signed reciprocal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = -1/2 देता है -4/3."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle tangent-arctan | signed reciprocal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = -1/2 gives -4/3."
+        ],
+        "hi": [
+          "[Double-angle tangent-arctan | signed reciprocal] tan(2·arctan(x)) = 2x/(1 - x^2) at x = -1/2 देता है -4/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Double-angle tangent-arctan | complement difference] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 2/3 gives 12/5.",
+        "hi": "[Double-angle tangent-arctan | complement difference] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 2/3 देता है 12/5."
+      },
+      "steps": {
+        "en": [
+          "[Double-angle tangent-arctan | complement difference] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 2/3 gives 12/5."
+        ],
+        "hi": [
+          "[Double-angle tangent-arctan | complement difference] tan(2·arctan(x)) = 2x/(1 - x^2) at x = 2/3 देता है 12/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With cos θ = 1/3, positive sine is √(8)/3.",
+        "hi": "sin(arcsec(3)) = √(8)/3।"
+      },
+      "steps": {
+        "en": [
+          "With cos θ = 1/3, positive sine is √(8)/3."
+        ],
+        "hi": [
+          "sin(arcsec(3)) = √(8)/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With sin θ = 1/3, positive cosine is √(8)/3.",
+        "hi": "cos(arccsc(3)) = √(8)/3।"
+      },
+      "steps": {
+        "en": [
+          "With sin θ = 1/3, positive cosine is √(8)/3."
+        ],
+        "hi": [
+          "cos(arccsc(3)) = √(8)/3।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Triple-cosine formula 4x³ - 3x at x=1/3 evaluates to -23/27.",
+        "hi": "cos(3θ)=4cos³θ-3cosθ से मान -23/27।"
+      },
+      "steps": {
+        "en": [
+          "Triple-cosine formula 4x³ - 3x at x=1/3 evaluates to -23/27."
+        ],
+        "hi": [
+          "cos(3θ)=4cos³θ-3cosθ से मान -23/27।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rational cosine (1 - 3²)/(1 + 3²) gives -4/5.",
+        "hi": "(1-t²)/(1+t²) से मान -4/5।"
+      },
+      "steps": {
+        "en": [
+          "Rational cosine (1 - 3²)/(1 + 3²) gives -4/5."
+        ],
+        "hi": [
+          "(1-t²)/(1+t²) से मान -4/5।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rational sine 2(3)/(1 + 3²) gives 3/5.",
+        "hi": "2t/(1+t²) से मान 3/5।"
+      },
+      "steps": {
+        "en": [
+          "Rational sine 2(3)/(1 + 3²) gives 3/5."
+        ],
+        "hi": [
+          "2t/(1+t²) से मान 3/5।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Machin difference (3 - (3-1)/(3+1))/(1 + 3(3-1)/(3+1)) reduces to 1, giving π/4.",
+        "hi": "Machin अंतर सूत्र से मान π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Machin difference (3 - (3-1)/(3+1))/(1 + 3(3-1)/(3+1)) reduces to 1, giving π/4."
+        ],
+        "hi": [
+          "Machin अंतर सूत्र से मान π/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Derivative 1/√(3² - x²) evaluated at x=0 equals 1/3.",
+        "hi": "अवकलज 1/√(3²-x²) का x=0 पर मान 1/3 है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 1/√(3² - x²) evaluated at x=0 equals 1/3."
+        ],
+        "hi": [
+          "अवकलज 1/√(3²-x²) का x=0 पर मान 1/3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Negative derivative -1/√(3² - x²) at x=0 equals -1/3.",
+        "hi": "अवकलज -1/√(3²-x²) का x=0 पर मान -1/3 है।"
+      },
+      "steps": {
+        "en": [
+          "Negative derivative -1/√(3² - x²) at x=0 equals -1/3."
+        ],
+        "hi": [
+          "अवकलज -1/√(3²-x²) का x=0 पर मान -1/3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Derivative 3/(3² + x²) at x=3 equals 3/(23²) = 1/6.",
+        "hi": "अवकलज का x=3 पर मान 1/6 है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 3/(3² + x²) at x=3 equals 3/(23²) = 1/6."
+        ],
+        "hi": [
+          "अवकलज का x=3 पर मान 1/6 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | binary fraction] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1.",
+        "hi": "[Triple-angle sine-arcsin | binary fraction] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | binary fraction] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | binary fraction] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | tenths decimal] sin(3·arcsin(x)) = 3x - 4x^3 at x = 3/5 gives 117/125.",
+        "hi": "[Triple-angle sine-arcsin | tenths decimal] sin(3·arcsin(x)) = 3x - 4x^3 at x = 3/5 देता है 117/125."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | tenths decimal] sin(3·arcsin(x)) = 3x - 4x^3 at x = 3/5 gives 117/125."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | tenths decimal] sin(3·arcsin(x)) = 3x - 4x^3 at x = 3/5 देता है 117/125."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | signed reciprocal] sin(3·arcsin(x)) = 3x - 4x^3 at x = -1/2 gives -1.",
+        "hi": "[Triple-angle sine-arcsin | signed reciprocal] sin(3·arcsin(x)) = 3x - 4x^3 at x = -1/2 देता है -1."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | signed reciprocal] sin(3·arcsin(x)) = 3x - 4x^3 at x = -1/2 gives -1."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | signed reciprocal] sin(3·arcsin(x)) = 3x - 4x^3 at x = -1/2 देता है -1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | complement difference] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/3 gives 22/27.",
+        "hi": "[Triple-angle sine-arcsin | complement difference] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/3 देता है 22/27."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | complement difference] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/3 gives 22/27."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | complement difference] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/3 देता है 22/27."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | scaled fifth] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/5 gives 118/125.",
+        "hi": "[Triple-angle sine-arcsin | scaled fifth] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/5 देता है 118/125."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | scaled fifth] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/5 gives 118/125."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | scaled fifth] sin(3·arcsin(x)) = 3x - 4x^3 at x = 2/5 देता है 118/125."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Standard integral (1/3)arctan(x/3) from 0 to 3 equals π/12.",
+        "hi": "समाकलन (1/3)arctan(x/3) से मान π/12 है।"
+      },
+      "steps": {
+        "en": [
+          "Standard integral (1/3)arctan(x/3) from 0 to 3 equals π/12."
+        ],
+        "hi": [
+          "समाकलन (1/3)arctan(x/3) से मान π/12 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | sixth-pi sine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1.",
+        "hi": "[Triple-angle sine-arcsin | sixth-pi sine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | sixth-pi sine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | sixth-pi sine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Triple-angle sine-arcsin | third-pi cosine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1.",
+        "hi": "[Triple-angle sine-arcsin | third-pi cosine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Triple-angle sine-arcsin | third-pi cosine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 gives 1."
+        ],
+        "hi": [
+          "[Triple-angle sine-arcsin | third-pi cosine] sin(3·arcsin(x)) = 3x - 4x^3 at x = 1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Small-angle limit (arcsin(3x)/(3x))·3 approaches 3.",
+        "hi": "सीमा मान 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Small-angle limit (arcsin(3x)/(3x))·3 approaches 3."
+        ],
+        "hi": [
+          "सीमा मान 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "As x→0, arctan(3x) ~ 3x, so the limit ratio is 3.",
+        "hi": "x→0 पर सीमा अनुपात 3 है।"
+      },
+      "steps": {
+        "en": [
+          "As x→0, arctan(3x) ~ 3x, so the limit ratio is 3."
+        ],
+        "hi": [
+          "x→0 पर सीमा अनुपात 3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rewriting arccot(3x) = arctan(1/(3x)) ~ 1/(3x) yields limit 1/3.",
+        "hi": "arccot(3x) ~ 1/(3x) से सीमा 1/3 है।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting arccot(3x) = arctan(1/(3x)) ~ 1/(3x) yields limit 1/3."
+        ],
+        "hi": [
+          "arccot(3x) ~ 1/(3x) से सीमा 1/3 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because sin(3π) = 0, its principal inverse sine is 0.",
+        "hi": "sin(3π) = 0 होने से मुख्य मान 0 है।"
+      },
+      "steps": {
+        "en": [
+          "Because sin(3π) = 0, its principal inverse sine is 0."
+        ],
+        "hi": [
+          "sin(3π) = 0 होने से मुख्य मान 0 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because cos(6π) = 1, arccos(1) = 0.",
+        "hi": "cos(6π) = 1 होने से arccos(1) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Because cos(6π) = 1, arccos(1) = 0."
+        ],
+        "hi": [
+          "cos(6π) = 1 होने से arccos(1) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q200": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From csc θ = 3, cot θ = √(3² - 1) = √(8).",
+        "hi": "cot(arccsc(3)) = √(8)।"
+      },
+      "steps": {
+        "en": [
+          "From csc θ = 3, cot θ = √(3² - 1) = √(8)."
+        ],
+        "hi": [
+          "cot(arccsc(3)) = √(8)।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1/(1 - sin²θ) = 1/(1 - 1/3²) = 9/8.",
+        "hi": "sec²(arcsin(1/3)) = 9/8।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/(1 - sin²θ) = 1/(1 - 1/3²) = 9/8."
+        ],
+        "hi": [
+          "sec²(arcsin(1/3)) = 9/8।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Complementary tangent shift | binary fraction] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 1/2 gives 1.",
+        "hi": "[Complementary tangent shift | binary fraction] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary tangent shift | binary fraction] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 1/2 gives 1."
+        ],
+        "hi": [
+          "[Complementary tangent shift | binary fraction] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Complementary tangent shift | tenths decimal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 3/5 gives 1.",
+        "hi": "[Complementary tangent shift | tenths decimal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 3/5 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary tangent shift | tenths decimal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 3/5 gives 1."
+        ],
+        "hi": [
+          "[Complementary tangent shift | tenths decimal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 3/5 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Complementary tangent shift | signed reciprocal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = -1/2 gives 1.",
+        "hi": "[Complementary tangent shift | signed reciprocal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = -1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary tangent shift | signed reciprocal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = -1/2 gives 1."
+        ],
+        "hi": [
+          "[Complementary tangent shift | signed reciprocal] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = -1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Complementary tangent shift | complement difference] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 2/3 gives 1.",
+        "hi": "[Complementary tangent shift | complement difference] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 2/3 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary tangent shift | complement difference] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 2/3 gives 1."
+        ],
+        "hi": [
+          "[Complementary tangent shift | complement difference] arcsin(x)+arccos(x) = π/2 => tan(π/4) = 1 at x = 2/3 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1/(1 - cos²θ) = 9/8.",
+        "hi": "csc²(arccos(1/3)) = 9/8।"
+      },
+      "steps": {
+        "en": [
+          "Using 1/(1 - cos²θ) = 9/8."
+        ],
+        "hi": [
+          "csc²(arccos(1/3)) = 9/8।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Identity tan²θ + 1 = sec²θ gives 3² = 9.",
+        "hi": "tan²θ + 1 = sec²θ से मान 9 है।"
+      },
+      "steps": {
+        "en": [
+          "Identity tan²θ + 1 = sec²θ gives 3² = 9."
+        ],
+        "hi": [
+          "tan²θ + 1 = sec²θ से मान 9 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Identity cot²θ + 1 = csc²θ gives 3² = 9.",
+        "hi": "cot²θ + 1 = csc²θ से मान 9 है।"
+      },
+      "steps": {
+        "en": [
+          "Identity cot²θ + 1 = csc²θ gives 3² = 9."
+        ],
+        "hi": [
+          "cot²θ + 1 = csc²θ से मान 9 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Derivative 1/(|x|√(x²-1)) at x=3 equals 1/(3√(8)).",
+        "hi": "x=3 पर अवकलज 1/(3√(8)) है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative 1/(|x|√(x²-1)) at x=3 equals 1/(3√(8))."
+        ],
+        "hi": [
+          "x=3 पर अवकलज 1/(3√(8)) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Derivative -1/(|x|√(x²-1)) at x=3 equals -1/(3√(8)).",
+        "hi": "x=3 पर अवकलज -1/(3√(8)) है।"
+      },
+      "steps": {
+        "en": [
+          "Derivative -1/(|x|√(x²-1)) at x=3 equals -1/(3√(8))."
+        ],
+        "hi": [
+          "x=3 पर अवकलज -1/(3√(8)) है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(9, 2) = 9×8/2 = 36. Adding 9 gives 45.",
+        "hi": "C(9, 2) = 9×8/2 = 36। इसमें 9 जोड़ने पर 45 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(9, 2) = 9×8/2 = 36. Adding 9 gives 45."
+        ],
+        "hi": [
+          "C(9, 2) = 9×8/2 = 36। इसमें 9 जोड़ने पर 45 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 8 and αβ = 9. Thus α² + β² = (8)² − 2(9) = 46.",
+        "hi": "यहाँ α + β = 8 तथा αβ = 9 है। अतः α² + β² = (8)² − 2(9) = 46।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 8 and αβ = 9. Thus α² + β² = (8)² − 2(9) = 46."
+        ],
+        "hi": [
+          "यहाँ α + β = 8 तथा αβ = 9 है। अतः α² + β² = (8)² − 2(9) = 46।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Complementary sine sum | binary fraction] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 1/2 gives 1.",
+        "hi": "[Complementary sine sum | binary fraction] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary sine sum | binary fraction] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 1/2 gives 1."
+        ],
+        "hi": [
+          "[Complementary sine sum | binary fraction] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Complementary sine sum | tenths decimal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 3/5 gives 1.",
+        "hi": "[Complementary sine sum | tenths decimal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 3/5 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary sine sum | tenths decimal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 3/5 gives 1."
+        ],
+        "hi": [
+          "[Complementary sine sum | tenths decimal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 3/5 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Complementary sine sum | signed reciprocal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = -1/2 gives 1.",
+        "hi": "[Complementary sine sum | signed reciprocal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = -1/2 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary sine sum | signed reciprocal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = -1/2 gives 1."
+        ],
+        "hi": [
+          "[Complementary sine sum | signed reciprocal] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = -1/2 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Complementary sine sum | complement difference] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 2/3 gives 1.",
+        "hi": "[Complementary sine sum | complement difference] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 2/3 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "[Complementary sine sum | complement difference] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 2/3 gives 1."
+        ],
+        "hi": [
+          "[Complementary sine sum | complement difference] arctan(x)+arccot(x) = π/2 => sin(π/2) = 1 at x = 2/3 देता है 1."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q217": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (10)(11) − (5)(1) = 110 − 5 = 105.",
+        "hi": "सारणिक = (10)(11) − (5)(1) = 110 − 5 = 105।"
+      },
+      "steps": {
+        "en": [
+          "det = (10)(11) − (5)(1) = 110 − 5 = 105."
+        ],
+        "hi": [
+          "सारणिक = (10)(11) − (5)(1) = 110 − 5 = 105।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 8x². Evaluating from 0 to 6 gives 6³ + 8(6)² = 504.",
+        "hi": "प्रतिअवकलज x³ + 8x² है। 0 से 6 तक मान रखने पर 6³ + 8(6)² = 504 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 8x². Evaluating from 0 to 6 gives 6³ + 8(6)² = 504."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 8x² है। 0 से 6 तक मान रखने पर 6³ + 8(6)² = 504 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(13, 2) = 13×12/2 = 78. Adding 9 gives 87.",
+        "hi": "C(13, 2) = 13×12/2 = 78। इसमें 9 जोड़ने पर 87 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(13, 2) = 13×12/2 = 78. Adding 9 gives 87."
+        ],
+        "hi": [
+          "C(13, 2) = 13×12/2 = 78। इसमें 9 जोड़ने पर 87 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 12 and αβ = 9. Thus α² + β² = (12)² − 2(9) = 126.",
+        "hi": "यहाँ α + β = 12 तथा αβ = 9 है। अतः α² + β² = (12)² − 2(9) = 126।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 12 and αβ = 9. Thus α² + β² = (12)² − 2(9) = 126."
+        ],
+        "hi": [
+          "यहाँ α + β = 12 तथा αβ = 9 है। अतः α² + β² = (12)² − 2(9) = 126।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (14)(11) − (5)(1) = 154 − 5 = 149.",
+        "hi": "सारणिक = (14)(11) − (5)(1) = 154 − 5 = 149।"
+      },
+      "steps": {
+        "en": [
+          "det = (14)(11) − (5)(1) = 154 − 5 = 149."
+        ],
+        "hi": [
+          "सारणिक = (14)(11) − (5)(1) = 154 − 5 = 149।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 12x². Evaluating from 0 to 6 gives 6³ + 12(6)² = 648.",
+        "hi": "प्रतिअवकलज x³ + 12x² है। 0 से 6 तक मान रखने पर 6³ + 12(6)² = 648 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 12x². Evaluating from 0 to 6 gives 6³ + 12(6)² = 648."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 12x² है। 0 से 6 तक मान रखने पर 6³ + 12(6)² = 648 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(17, 2) = 17×16/2 = 136. Adding 9 gives 145.",
+        "hi": "C(17, 2) = 17×16/2 = 136। इसमें 9 जोड़ने पर 145 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(17, 2) = 17×16/2 = 136. Adding 9 gives 145."
+        ],
+        "hi": [
+          "C(17, 2) = 17×16/2 = 136। इसमें 9 जोड़ने पर 145 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Complementary cosine sum | binary fraction] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 1/2 gives 0.",
+        "hi": "[Complementary cosine sum | binary fraction] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 1/2 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "[Complementary cosine sum | binary fraction] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 1/2 gives 0."
+        ],
+        "hi": [
+          "[Complementary cosine sum | binary fraction] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 1/2 देता है 0."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Complementary cosine sum | tenths decimal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 3/5 gives 0.",
+        "hi": "[Complementary cosine sum | tenths decimal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 3/5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "[Complementary cosine sum | tenths decimal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 3/5 gives 0."
+        ],
+        "hi": [
+          "[Complementary cosine sum | tenths decimal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 3/5 देता है 0."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 arctan(1/5) = arctan(5/12); 4 arctan(1/5) = arctan(120/119). Then arctan(120/119) − arctan(1/239) = arctan((28680−119)/(28441+120)) = arctan(1) = π/4.",
+        "hi": "2 arctan(1/5) = arctan(5/12) तथा 4 arctan(1/5) = arctan(120/119)। फिर arctan(120/119) − arctan(1/239) = arctan(1) = π/4।"
+      },
+      "steps": {
+        "en": [
+          "Double arctan(1/5) twice to get arctan(120/119).",
+          "Subtract arctan(1/239) ⇒ arctan(1) = π/4."
+        ],
+        "hi": [
+          "arctan(1/5) को दो बार दोगुना करें।",
+          "मान = π/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "arctan(2/n²) = arctan((n+1)−(n−1))/(1+(n+1)(n−1)) = arctan(n+1) − arctan(n−1). Partial sum is arctan(N+1) + arctan(N) − arctan(1) − arctan(0) → π/2 + π/2 − π/4 = 3π/4.",
+        "hi": "arctan(2/n²) = arctan(n+1) − arctan(n−1) से अनंत योग π/2 + π/2 − π/4 = 3π/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Split arctan(2/n²) = arctan(n+1) − arctan(n−1).",
+          "Take limit N → ∞ ⇒ 3π/4."
+        ],
+        "hi": [
+          "arctan(n+1) − arctan(n−1) में तोड़ें।",
+          "योग = 3π/4।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Complementary cosine sum | signed reciprocal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = -1/2 gives 0.",
+        "hi": "[Complementary cosine sum | signed reciprocal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = -1/2 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "[Complementary cosine sum | signed reciprocal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = -1/2 gives 0."
+        ],
+        "hi": [
+          "[Complementary cosine sum | signed reciprocal] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = -1/2 देता है 0."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Complementary cosine sum | complement difference] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 2/3 gives 0.",
+        "hi": "[Complementary cosine sum | complement difference] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 2/3 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "[Complementary cosine sum | complement difference] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 2/3 gives 0."
+        ],
+        "hi": [
+          "[Complementary cosine sum | complement difference] arcsin(x)+arccos(x) = π/2 => cos(π/2) = 0 at x = 2/3 देता है 0."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 16 and αβ = 9. Thus α² + β² = (16)² − 2(9) = 238.",
+        "hi": "यहाँ α + β = 16 तथा αβ = 9 है। अतः α² + β² = (16)² − 2(9) = 238।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 16 and αβ = 9. Thus α² + β² = (16)² − 2(9) = 238."
+        ],
+        "hi": [
+          "यहाँ α + β = 16 तथा αβ = 9 है। अतः α² + β² = (16)² − 2(9) = 238।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since sin(π + π/6) = -sin(π/6), principal value in [-π/2, π/2] is -π/6.",
+        "hi": "sin(π+θ) = -sinθ से मुख्य मान -π/6 है।"
+      },
+      "steps": {
+        "en": [
+          "Since sin(π + π/6) = -sin(π/6), principal value in [-π/2, π/2] is -π/6."
+        ],
+        "hi": [
+          "sin(π+θ) = -sinθ से मुख्य मान -π/6 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reducing modulo 2π: cos(2π - π/6) = cos(π/6), so arccos gives π/6.",
+        "hi": "2π घटाने पर मुख्य मान π/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Reducing modulo 2π: cos(2π - π/6) = cos(π/6), so arccos gives π/6."
+        ],
+        "hi": [
+          "2π घटाने पर मुख्य मान π/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Subtracting period π from 5π/6 lands in (-π/2, π/2) at -π/6.",
+        "hi": "आवर्त π घटाने पर मुख्य मान -π/6 है।"
+      },
+      "steps": {
+        "en": [
+          "Subtracting period π from 5π/6 lands in (-π/2, π/2) at -π/6."
+        ],
+        "hi": [
+          "आवर्त π घटाने पर मुख्य मान -π/6 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (18)(11) − (5)(1) = 198 − 5 = 193.",
+        "hi": "सारणिक = (18)(11) − (5)(1) = 198 − 5 = 193।"
+      },
+      "steps": {
+        "en": [
+          "det = (18)(11) − (5)(1) = 198 − 5 = 193."
+        ],
+        "hi": [
+          "सारणिक = (18)(11) − (5)(1) = 198 − 5 = 193।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 16x². Evaluating from 0 to 6 gives 6³ + 16(6)² = 792.",
+        "hi": "प्रतिअवकलज x³ + 16x² है। 0 से 6 तक मान रखने पर 6³ + 16(6)² = 792 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 16x². Evaluating from 0 to 6 gives 6³ + 16(6)² = 792."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 16x² है। 0 से 6 तक मान रखने पर 6³ + 16(6)² = 792 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(21, 2) = 21×20/2 = 210. Adding 9 gives 219.",
+        "hi": "C(21, 2) = 21×20/2 = 210। इसमें 9 जोड़ने पर 219 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(21, 2) = 21×20/2 = 210. Adding 9 gives 219."
+        ],
+        "hi": [
+          "C(21, 2) = 21×20/2 = 210। इसमें 9 जोड़ने पर 219 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | binary fraction] cot(arctan(x)) = 1/x at x = 1/2 gives 2.",
+        "hi": "[Cotangent-arctan reciprocal | binary fraction] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | binary fraction] cot(arctan(x)) = 1/x at x = 1/2 gives 2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | binary fraction] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | tenths decimal] cot(arctan(x)) = 1/x at x = 3/5 gives 5/3.",
+        "hi": "[Cotangent-arctan reciprocal | tenths decimal] cot(arctan(x)) = 1/x at x = 3/5 देता है 5/3."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | tenths decimal] cot(arctan(x)) = 1/x at x = 3/5 gives 5/3."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | tenths decimal] cot(arctan(x)) = 1/x at x = 3/5 देता है 5/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | signed reciprocal] cot(arctan(x)) = 1/x at x = -1/2 gives -2.",
+        "hi": "[Cotangent-arctan reciprocal | signed reciprocal] cot(arctan(x)) = 1/x at x = -1/2 देता है -2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | signed reciprocal] cot(arctan(x)) = 1/x at x = -1/2 gives -2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | signed reciprocal] cot(arctan(x)) = 1/x at x = -1/2 देता है -2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | complement difference] cot(arctan(x)) = 1/x at x = 2/3 gives 3/2.",
+        "hi": "[Cotangent-arctan reciprocal | complement difference] cot(arctan(x)) = 1/x at x = 2/3 देता है 3/2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | complement difference] cot(arctan(x)) = 1/x at x = 2/3 gives 3/2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | complement difference] cot(arctan(x)) = 1/x at x = 2/3 देता है 3/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | scaled fifth] cot(arctan(x)) = 1/x at x = 2/5 gives 5/2.",
+        "hi": "[Cotangent-arctan reciprocal | scaled fifth] cot(arctan(x)) = 1/x at x = 2/5 देता है 5/2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | scaled fifth] cot(arctan(x)) = 1/x at x = 2/5 gives 5/2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | scaled fifth] cot(arctan(x)) = 1/x at x = 2/5 देता है 5/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives f'(x) = 4/(1 + 4²x²), so f'(0) = 4.",
+        "hi": "अवकलन से f'(0) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives f'(x) = 4/(1 + 4²x²), so f'(0) = 4."
+        ],
+        "hi": [
+          "अवकलन से f'(0) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | sixth-pi sine] cot(arctan(x)) = 1/x at x = 1/2 gives 2.",
+        "hi": "[Cotangent-arctan reciprocal | sixth-pi sine] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | sixth-pi sine] cot(arctan(x)) = 1/x at x = 1/2 gives 2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | sixth-pi sine] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Cotangent-arctan reciprocal | third-pi cosine] cot(arctan(x)) = 1/x at x = 1/2 gives 2.",
+        "hi": "[Cotangent-arctan reciprocal | third-pi cosine] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+      },
+      "steps": {
+        "en": [
+          "[Cotangent-arctan reciprocal | third-pi cosine] cot(arctan(x)) = 1/x at x = 1/2 gives 2."
+        ],
+        "hi": [
+          "[Cotangent-arctan reciprocal | third-pi cosine] cot(arctan(x)) = 1/x at x = 1/2 देता है 2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 20 and αβ = 9. Thus α² + β² = (20)² − 2(9) = 382.",
+        "hi": "यहाँ α + β = 20 तथा αβ = 9 है। अतः α² + β² = (20)² − 2(9) = 382।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 20 and αβ = 9. Thus α² + β² = (20)² − 2(9) = 382."
+        ],
+        "hi": [
+          "यहाँ α + β = 20 तथा αβ = 9 है। अतः α² + β² = (20)² − 2(9) = 382।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(12) − (5)(1) = 60 − 5 = 55.",
+        "hi": "सारणिक = (5)(12) − (5)(1) = 60 − 5 = 55।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(12) − (5)(1) = 60 − 5 = 55."
+        ],
+        "hi": [
+          "सारणिक = (5)(12) − (5)(1) = 60 − 5 = 55।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 3x². Evaluating from 0 to 6 gives 6³ + 3(6)² = 324.",
+        "hi": "प्रतिअवकलज x³ + 3x² है। 0 से 6 तक मान रखने पर 6³ + 3(6)² = 324 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 3x². Evaluating from 0 to 6 gives 6³ + 3(6)² = 324."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 3x² है। 0 से 6 तक मान रखने पर 6³ + 3(6)² = 324 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(8, 2) = 8×7/2 = 28. Adding 10 gives 38.",
+        "hi": "C(8, 2) = 8×7/2 = 28। इसमें 10 जोड़ने पर 38 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(8, 2) = 8×7/2 = 28. Adding 10 gives 38."
+        ],
+        "hi": [
+          "C(8, 2) = 8×7/2 = 28। इसमें 10 जोड़ने पर 38 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 7 and αβ = 10. Thus α² + β² = (7)² − 2(10) = 29.",
+        "hi": "यहाँ α + β = 7 तथा αβ = 10 है। अतः α² + β² = (7)² − 2(10) = 29।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 7 and αβ = 10. Thus α² + β² = (7)² − 2(10) = 29."
+        ],
+        "hi": [
+          "यहाँ α + β = 7 तथा αβ = 10 है। अतः α² + β² = (7)² − 2(10) = 29।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (9)(12) − (5)(1) = 108 − 5 = 103.",
+        "hi": "सारणिक = (9)(12) − (5)(1) = 108 − 5 = 103।"
+      },
+      "steps": {
+        "en": [
+          "det = (9)(12) − (5)(1) = 108 − 5 = 103."
+        ],
+        "hi": [
+          "सारणिक = (9)(12) − (5)(1) = 108 − 5 = 103।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 7x². Evaluating from 0 to 6 gives 6³ + 7(6)² = 468.",
+        "hi": "प्रतिअवकलज x³ + 7x² है। 0 से 6 तक मान रखने पर 6³ + 7(6)² = 468 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 7x². Evaluating from 0 to 6 gives 6³ + 7(6)² = 468."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 7x² है। 0 से 6 तक मान रखने पर 6³ + 7(6)² = 468 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Product of radical trig | binary fraction] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 1/2 gives 3/4.",
+        "hi": "[Product of radical trig | binary fraction] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Product of radical trig | binary fraction] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Product of radical trig | binary fraction] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Product of radical trig | tenths decimal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 3/5 gives 16/25.",
+        "hi": "[Product of radical trig | tenths decimal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 3/5 देता है 16/25."
+      },
+      "steps": {
+        "en": [
+          "[Product of radical trig | tenths decimal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 3/5 gives 16/25."
+        ],
+        "hi": [
+          "[Product of radical trig | tenths decimal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 3/5 देता है 16/25."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Product of radical trig | signed reciprocal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = -1/2 gives 3/4.",
+        "hi": "[Product of radical trig | signed reciprocal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = -1/2 देता है 3/4."
+      },
+      "steps": {
+        "en": [
+          "[Product of radical trig | signed reciprocal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = -1/2 gives 3/4."
+        ],
+        "hi": [
+          "[Product of radical trig | signed reciprocal] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = -1/2 देता है 3/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Product of radical trig | complement difference] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 2/3 gives 5/9.",
+        "hi": "[Product of radical trig | complement difference] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 2/3 देता है 5/9."
+      },
+      "steps": {
+        "en": [
+          "[Product of radical trig | complement difference] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 2/3 gives 5/9."
+        ],
+        "hi": [
+          "[Product of radical trig | complement difference] √(1-x^2)·√(1-x^2) = 1 - x^2 at x = 2/3 देता है 5/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(12, 2) = 12×11/2 = 66. Adding 10 gives 76.",
+        "hi": "C(12, 2) = 12×11/2 = 66। इसमें 10 जोड़ने पर 76 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(12, 2) = 12×11/2 = 66. Adding 10 gives 76."
+        ],
+        "hi": [
+          "C(12, 2) = 12×11/2 = 66। इसमें 10 जोड़ने पर 76 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 11 and αβ = 10. Thus α² + β² = (11)² − 2(10) = 101.",
+        "hi": "यहाँ α + β = 11 तथा αβ = 10 है। अतः α² + β² = (11)² − 2(10) = 101।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 11 and αβ = 10. Thus α² + β² = (11)² − 2(10) = 101."
+        ],
+        "hi": [
+          "यहाँ α + β = 11 तथा αβ = 10 है। अतः α² + β² = (11)² − 2(10) = 101।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (13)(12) − (5)(1) = 156 − 5 = 151.",
+        "hi": "सारणिक = (13)(12) − (5)(1) = 156 − 5 = 151।"
+      },
+      "steps": {
+        "en": [
+          "det = (13)(12) − (5)(1) = 156 − 5 = 151."
+        ],
+        "hi": [
+          "सारणिक = (13)(12) − (5)(1) = 156 − 5 = 151।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 11x². Evaluating from 0 to 6 gives 6³ + 11(6)² = 612.",
+        "hi": "प्रतिअवकलज x³ + 11x² है। 0 से 6 तक मान रखने पर 6³ + 11(6)² = 612 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 11x². Evaluating from 0 to 6 gives 6³ + 11(6)² = 612."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 11x² है। 0 से 6 तक मान रखने पर 6³ + 11(6)² = 612 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(16, 2) = 16×15/2 = 120. Adding 10 gives 130.",
+        "hi": "C(16, 2) = 16×15/2 = 120। इसमें 10 जोड़ने पर 130 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(16, 2) = 16×15/2 = 120. Adding 10 gives 130."
+        ],
+        "hi": [
+          "C(16, 2) = 16×15/2 = 120। इसमें 10 जोड़ने पर 130 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 15 and αβ = 10. Thus α² + β² = (15)² − 2(10) = 205.",
+        "hi": "यहाँ α + β = 15 तथा αβ = 10 है। अतः α² + β² = (15)² − 2(10) = 205।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 15 and αβ = 10. Thus α² + β² = (15)² − 2(10) = 205."
+        ],
+        "hi": [
+          "यहाँ α + β = 15 तथा αβ = 10 है। अतः α² + β² = (15)² − 2(10) = 205।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (17)(12) − (5)(1) = 204 − 5 = 199.",
+        "hi": "सारणिक = (17)(12) − (5)(1) = 204 − 5 = 199।"
+      },
+      "steps": {
+        "en": [
+          "det = (17)(12) − (5)(1) = 204 − 5 = 199."
+        ],
+        "hi": [
+          "सारणिक = (17)(12) − (5)(1) = 204 − 5 = 199।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Secant-identity tangent | binary fraction] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3.",
+        "hi": "[Secant-identity tangent | binary fraction] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | binary fraction] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3."
+        ],
+        "hi": [
+          "[Secant-identity tangent | binary fraction] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Secant-identity tangent | tenths decimal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 3/5 gives 16/9.",
+        "hi": "[Secant-identity tangent | tenths decimal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 3/5 देता है 16/9."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | tenths decimal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 3/5 gives 16/9."
+        ],
+        "hi": [
+          "[Secant-identity tangent | tenths decimal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 3/5 देता है 16/9."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Secant-identity tangent | signed reciprocal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = -1/2 gives 3.",
+        "hi": "[Secant-identity tangent | signed reciprocal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = -1/2 देता है 3."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | signed reciprocal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = -1/2 gives 3."
+        ],
+        "hi": [
+          "[Secant-identity tangent | signed reciprocal] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = -1/2 देता है 3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Secant-identity tangent | complement difference] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/3 gives 5/4.",
+        "hi": "[Secant-identity tangent | complement difference] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/3 देता है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | complement difference] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/3 gives 5/4."
+        ],
+        "hi": [
+          "[Secant-identity tangent | complement difference] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/3 देता है 5/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Secant-identity tangent | scaled fifth] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/5 gives 21/4.",
+        "hi": "[Secant-identity tangent | scaled fifth] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/5 देता है 21/4."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | scaled fifth] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/5 gives 21/4."
+        ],
+        "hi": [
+          "[Secant-identity tangent | scaled fifth] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 2/5 देता है 21/4."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 15x². Evaluating from 0 to 6 gives 6³ + 15(6)² = 756.",
+        "hi": "प्रतिअवकलज x³ + 15x² है। 0 से 6 तक मान रखने पर 6³ + 15(6)² = 756 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 15x². Evaluating from 0 to 6 gives 6³ + 15(6)² = 756."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 15x² है। 0 से 6 तक मान रखने पर 6³ + 15(6)² = 756 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Secant-identity tangent | sixth-pi sine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3.",
+        "hi": "[Secant-identity tangent | sixth-pi sine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | sixth-pi sine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3."
+        ],
+        "hi": [
+          "[Secant-identity tangent | sixth-pi sine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Secant-identity tangent | third-pi cosine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3.",
+        "hi": "[Secant-identity tangent | third-pi cosine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+      },
+      "steps": {
+        "en": [
+          "[Secant-identity tangent | third-pi cosine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 gives 3."
+        ],
+        "hi": [
+          "[Secant-identity tangent | third-pi cosine] sec^2(arcsec(1/x)) - 1 = (1/x)^2 - 1 at x = 1/2 देता है 3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(20, 2) = 20×19/2 = 190. Adding 10 gives 200.",
+        "hi": "C(20, 2) = 20×19/2 = 190। इसमें 10 जोड़ने पर 200 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(20, 2) = 20×19/2 = 190. Adding 10 gives 200."
+        ],
+        "hi": [
+          "C(20, 2) = 20×19/2 = 190। इसमें 10 जोड़ने पर 200 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 19 and αβ = 10. Thus α² + β² = (19)² − 2(10) = 341.",
+        "hi": "यहाँ α + β = 19 तथा αβ = 10 है। अतः α² + β² = (19)² − 2(10) = 341।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 19 and αβ = 10. Thus α² + β² = (19)² − 2(10) = 341."
+        ],
+        "hi": [
+          "यहाँ α + β = 19 तथा αβ = 10 है। अतः α² + β² = (19)² − 2(10) = 341।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (21)(12) − (5)(1) = 252 − 5 = 247.",
+        "hi": "सारणिक = (21)(12) − (5)(1) = 252 − 5 = 247।"
+      },
+      "steps": {
+        "en": [
+          "det = (21)(12) − (5)(1) = 252 − 5 = 247."
+        ],
+        "hi": [
+          "सारणिक = (21)(12) − (5)(1) = 252 − 5 = 247।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 2x². Evaluating from 0 to 6 gives 6³ + 2(6)² = 288.",
+        "hi": "प्रतिअवकलज x³ + 2x² है। 0 से 6 तक मान रखने पर 6³ + 2(6)² = 288 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 2x². Evaluating from 0 to 6 gives 6³ + 2(6)² = 288."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 2x² है। 0 से 6 तक मान रखने पर 6³ + 2(6)² = 288 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(7, 2) = 7×6/2 = 21. Adding 11 gives 32.",
+        "hi": "C(7, 2) = 7×6/2 = 21। इसमें 11 जोड़ने पर 32 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(7, 2) = 7×6/2 = 21. Adding 11 gives 32."
+        ],
+        "hi": [
+          "C(7, 2) = 7×6/2 = 21। इसमें 11 जोड़ने पर 32 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 6 and αβ = 11. Thus α² + β² = (6)² − 2(11) = 14.",
+        "hi": "यहाँ α + β = 6 तथा αβ = 11 है। अतः α² + β² = (6)² − 2(11) = 14।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 6 and αβ = 11. Thus α² + β² = (6)² − 2(11) = 14."
+        ],
+        "hi": [
+          "यहाँ α + β = 6 तथा αβ = 11 है। अतः α² + β² = (6)² − 2(11) = 14।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (8)(13) − (5)(1) = 104 − 5 = 99.",
+        "hi": "सारणिक = (8)(13) − (5)(1) = 104 − 5 = 99।"
+      },
+      "steps": {
+        "en": [
+          "det = (8)(13) − (5)(1) = 104 − 5 = 99."
+        ],
+        "hi": [
+          "सारणिक = (8)(13) − (5)(1) = 104 − 5 = 99।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Cofunction sine reduction | binary fraction] sin(π/2 - arccos(x)) = x at x = 1/2 gives 1/2.",
+        "hi": "[Cofunction sine reduction | binary fraction] sin(π/2 - arccos(x)) = x at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction sine reduction | binary fraction] sin(π/2 - arccos(x)) = x at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Cofunction sine reduction | binary fraction] sin(π/2 - arccos(x)) = x at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Cofunction sine reduction | tenths decimal] sin(π/2 - arccos(x)) = x at x = 3/5 gives 3/5.",
+        "hi": "[Cofunction sine reduction | tenths decimal] sin(π/2 - arccos(x)) = x at x = 3/5 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction sine reduction | tenths decimal] sin(π/2 - arccos(x)) = x at x = 3/5 gives 3/5."
+        ],
+        "hi": [
+          "[Cofunction sine reduction | tenths decimal] sin(π/2 - arccos(x)) = x at x = 3/5 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Cofunction sine reduction | signed reciprocal] sin(π/2 - arccos(x)) = x at x = -1/2 gives -1/2.",
+        "hi": "[Cofunction sine reduction | signed reciprocal] sin(π/2 - arccos(x)) = x at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction sine reduction | signed reciprocal] sin(π/2 - arccos(x)) = x at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Cofunction sine reduction | signed reciprocal] sin(π/2 - arccos(x)) = x at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Cofunction sine reduction | complement difference] sin(π/2 - arccos(x)) = x at x = 2/3 gives 2/3.",
+        "hi": "[Cofunction sine reduction | complement difference] sin(π/2 - arccos(x)) = x at x = 2/3 देता है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction sine reduction | complement difference] sin(π/2 - arccos(x)) = x at x = 2/3 gives 2/3."
+        ],
+        "hi": [
+          "[Cofunction sine reduction | complement difference] sin(π/2 - arccos(x)) = x at x = 2/3 देता है 2/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q282": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 6x². Evaluating from 0 to 6 gives 6³ + 6(6)² = 432.",
+        "hi": "प्रतिअवकलज x³ + 6x² है। 0 से 6 तक मान रखने पर 6³ + 6(6)² = 432 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 6x². Evaluating from 0 to 6 gives 6³ + 6(6)² = 432."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 6x² है। 0 से 6 तक मान रखने पर 6³ + 6(6)² = 432 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(11, 2) = 11×10/2 = 55. Adding 11 gives 66.",
+        "hi": "C(11, 2) = 11×10/2 = 55। इसमें 11 जोड़ने पर 66 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(11, 2) = 11×10/2 = 55. Adding 11 gives 66."
+        ],
+        "hi": [
+          "C(11, 2) = 11×10/2 = 55। इसमें 11 जोड़ने पर 66 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 10 and αβ = 11. Thus α² + β² = (10)² − 2(11) = 78.",
+        "hi": "यहाँ α + β = 10 तथा αβ = 11 है। अतः α² + β² = (10)² − 2(11) = 78।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 10 and αβ = 11. Thus α² + β² = (10)² − 2(11) = 78."
+        ],
+        "hi": [
+          "यहाँ α + β = 10 तथा αβ = 11 है। अतः α² + β² = (10)² − 2(11) = 78।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (12)(13) − (5)(1) = 156 − 5 = 151.",
+        "hi": "सारणिक = (12)(13) − (5)(1) = 156 − 5 = 151।"
+      },
+      "steps": {
+        "en": [
+          "det = (12)(13) − (5)(1) = 156 − 5 = 151."
+        ],
+        "hi": [
+          "सारणिक = (12)(13) − (5)(1) = 156 − 5 = 151।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Small-angle limit (arcsin(4x)/(4x))·4 approaches 4.",
+        "hi": "सीमा मान 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Small-angle limit (arcsin(4x)/(4x))·4 approaches 4."
+        ],
+        "hi": [
+          "सीमा मान 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "As x→0, arctan(4x) ~ 4x, so the limit ratio is 4.",
+        "hi": "x→0 पर सीमा अनुपात 4 है।"
+      },
+      "steps": {
+        "en": [
+          "As x→0, arctan(4x) ~ 4x, so the limit ratio is 4."
+        ],
+        "hi": [
+          "x→0 पर सीमा अनुपात 4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rewriting arccot(4x) = arctan(1/(4x)) ~ 1/(4x) yields limit 1/4.",
+        "hi": "arccot(4x) ~ 1/(4x) से सीमा 1/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Rewriting arccot(4x) = arctan(1/(4x)) ~ 1/(4x) yields limit 1/4."
+        ],
+        "hi": [
+          "arccot(4x) ~ 1/(4x) से सीमा 1/4 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because sin(4π) = 0, its principal inverse sine is 0.",
+        "hi": "sin(4π) = 0 होने से मुख्य मान 0 है।"
+      },
+      "steps": {
+        "en": [
+          "Because sin(4π) = 0, its principal inverse sine is 0."
+        ],
+        "hi": [
+          "sin(4π) = 0 होने से मुख्य मान 0 है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because cos(8π) = 1, arccos(1) = 0.",
+        "hi": "cos(8π) = 1 होने से arccos(1) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Because cos(8π) = 1, arccos(1) = 0."
+        ],
+        "hi": [
+          "cos(8π) = 1 होने से arccos(1) = 0।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 10x². Evaluating from 0 to 6 gives 6³ + 10(6)² = 576.",
+        "hi": "प्रतिअवकलज x³ + 10x² है। 0 से 6 तक मान रखने पर 6³ + 10(6)² = 576 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 10x². Evaluating from 0 to 6 gives 6³ + 10(6)² = 576."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 10x² है। 0 से 6 तक मान रखने पर 6³ + 10(6)² = 576 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(15, 2) = 15×14/2 = 105. Adding 11 gives 116.",
+        "hi": "C(15, 2) = 15×14/2 = 105। इसमें 11 जोड़ने पर 116 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(15, 2) = 15×14/2 = 105. Adding 11 gives 116."
+        ],
+        "hi": [
+          "C(15, 2) = 15×14/2 = 105। इसमें 11 जोड़ने पर 116 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Cofunction tangent reduction | binary fraction] tan(π/2 - arccot(x)) = x at x = 1/2 gives 1/2.",
+        "hi": "[Cofunction tangent reduction | binary fraction] tan(π/2 - arccot(x)) = x at x = 1/2 देता है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction tangent reduction | binary fraction] tan(π/2 - arccot(x)) = x at x = 1/2 gives 1/2."
+        ],
+        "hi": [
+          "[Cofunction tangent reduction | binary fraction] tan(π/2 - arccot(x)) = x at x = 1/2 देता है 1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Cofunction tangent reduction | tenths decimal] tan(π/2 - arccot(x)) = x at x = 3/5 gives 3/5.",
+        "hi": "[Cofunction tangent reduction | tenths decimal] tan(π/2 - arccot(x)) = x at x = 3/5 देता है 3/5."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction tangent reduction | tenths decimal] tan(π/2 - arccot(x)) = x at x = 3/5 gives 3/5."
+        ],
+        "hi": [
+          "[Cofunction tangent reduction | tenths decimal] tan(π/2 - arccot(x)) = x at x = 3/5 देता है 3/5."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Cofunction tangent reduction | signed reciprocal] tan(π/2 - arccot(x)) = x at x = -1/2 gives -1/2.",
+        "hi": "[Cofunction tangent reduction | signed reciprocal] tan(π/2 - arccot(x)) = x at x = -1/2 देता है -1/2."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction tangent reduction | signed reciprocal] tan(π/2 - arccot(x)) = x at x = -1/2 gives -1/2."
+        ],
+        "hi": [
+          "[Cofunction tangent reduction | signed reciprocal] tan(π/2 - arccot(x)) = x at x = -1/2 देता है -1/2."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Cofunction tangent reduction | complement difference] tan(π/2 - arccot(x)) = x at x = 2/3 gives 2/3.",
+        "hi": "[Cofunction tangent reduction | complement difference] tan(π/2 - arccot(x)) = x at x = 2/3 देता है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[Cofunction tangent reduction | complement difference] tan(π/2 - arccot(x)) = x at x = 2/3 gives 2/3."
+        ],
+        "hi": [
+          "[Cofunction tangent reduction | complement difference] tan(π/2 - arccot(x)) = x at x = 2/3 देता है 2/3."
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 14 and αβ = 11. Thus α² + β² = (14)² − 2(11) = 174.",
+        "hi": "यहाँ α + β = 14 तथा αβ = 11 है। अतः α² + β² = (14)² − 2(11) = 174।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 14 and αβ = 11. Thus α² + β² = (14)² − 2(11) = 174."
+        ],
+        "hi": [
+          "यहाँ α + β = 14 तथा αβ = 11 है। अतः α² + β² = (14)² − 2(11) = 174।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (16)(13) − (5)(1) = 208 − 5 = 203.",
+        "hi": "सारणिक = (16)(13) − (5)(1) = 208 − 5 = 203।"
+      },
+      "steps": {
+        "en": [
+          "det = (16)(13) − (5)(1) = 208 − 5 = 203."
+        ],
+        "hi": [
+          "सारणिक = (16)(13) − (5)(1) = 208 − 5 = 203।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 14x². Evaluating from 0 to 6 gives 6³ + 14(6)² = 720.",
+        "hi": "प्रतिअवकलज x³ + 14x² है। 0 से 6 तक मान रखने पर 6³ + 14(6)² = 720 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 14x². Evaluating from 0 to 6 gives 6³ + 14(6)² = 720."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 14x² है। 0 से 6 तक मान रखने पर 6³ + 14(6)² = 720 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-inverse-trigonometric-functions_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(19, 2) = 19×18/2 = 171. Adding 11 gives 182.",
+        "hi": "C(19, 2) = 19×18/2 = 171। इसमें 11 जोड़ने पर 182 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(19, 2) = 19×18/2 = 171. Adding 11 gives 182."
+        ],
+        "hi": [
+          "C(19, 2) = 19×18/2 = 171। इसमें 11 जोड़ने पर 182 प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};
+})(window);

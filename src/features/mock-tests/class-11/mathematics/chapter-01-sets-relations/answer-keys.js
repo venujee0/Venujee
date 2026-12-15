@@ -929,7 +929,7 @@
   "Q139": {
     "correctOption": 0,
     "explanation": {
-      "en": "n(A∪B)=n(B)+n(A\\B)=326+47=373. Wait: the correct calculation is 373, so option (a) is correct.",
+      "en": "n(A∪B)=n(B)+n(A\\B)=326+47=373, so option (a) is correct.",
       "hi": "n(A∪B)=n(B)+n(A\\B)=326+47=373। इसलिए सही उत्तर 373, विकल्प (a) है।"
     },
     "sourceKeyAudit": "The PDF answer key marks option (b), but direct calculation gives 373, option (a)."
@@ -1397,514 +1397,514 @@
     }
   },
   "Q216": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 6, giving C(6, 2) = 15.",
+      "hi": "6 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(6, 2) = 15।"
     }
   },
   "Q217": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 6, giving C(6, 3) = 20.",
+      "hi": "6 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(6, 3) = 20।"
     }
   },
   "Q218": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 6, giving C(6, 4) = 15.",
+      "hi": "6 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(6, 4) = 15।"
     }
   },
   "Q219": {
     "correctOption": 0,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 6, giving C(6, 5) = 6.",
+      "hi": "6 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(6, 5) = 6।"
     }
   },
   "Q220": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 7, giving C(7, 2) = 21.",
+      "hi": "7 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(7, 2) = 21।"
     }
   },
   "Q221": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 7, giving C(7, 3) = 35.",
+      "hi": "7 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(7, 3) = 35।"
     }
   },
   "Q222": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 7, giving C(7, 4) = 35.",
+      "hi": "7 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(7, 4) = 35।"
     }
   },
   "Q223": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 7, giving C(7, 5) = 21.",
+      "hi": "7 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(7, 5) = 21।"
     }
   },
   "Q224": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 8, giving C(8, 2) = 28.",
+      "hi": "8 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(8, 2) = 28।"
     }
   },
   "Q225": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 8, giving C(8, 3) = 56.",
+      "hi": "8 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(8, 3) = 56।"
     }
   },
   "Q226": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 8, giving C(8, 4) = 70.",
+      "hi": "8 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(8, 4) = 70।"
     }
   },
   "Q227": {
     "correctOption": 0,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 8, giving C(8, 5) = 56.",
+      "hi": "8 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(8, 5) = 56।"
     }
   },
   "Q228": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 9, giving C(9, 2) = 36.",
+      "hi": "9 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(9, 2) = 36।"
     }
   },
   "Q229": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 9, giving C(9, 3) = 84.",
+      "hi": "9 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(9, 3) = 84।"
     }
   },
   "Q230": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 9, giving C(9, 4) = 126.",
+      "hi": "9 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(9, 4) = 126।"
     }
   },
   "Q231": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 9, giving C(9, 5) = 126.",
+      "hi": "9 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(9, 5) = 126।"
     }
   },
   "Q232": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 10, giving C(10, 2) = 45.",
+      "hi": "10 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(10, 2) = 45।"
     }
   },
   "Q233": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 10, giving C(10, 3) = 120.",
+      "hi": "10 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(10, 3) = 120।"
     }
   },
   "Q234": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 10, giving C(10, 4) = 210.",
+      "hi": "10 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(10, 4) = 210।"
     }
   },
   "Q235": {
     "correctOption": 0,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 10, giving C(10, 5) = 252.",
+      "hi": "10 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(10, 5) = 252।"
     }
   },
   "Q236": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 11, giving C(11, 2) = 55.",
+      "hi": "11 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(11, 2) = 55।"
     }
   },
   "Q237": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 11, giving C(11, 3) = 165.",
+      "hi": "11 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(11, 3) = 165।"
     }
   },
   "Q238": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 11, giving C(11, 4) = 330.",
+      "hi": "11 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(11, 4) = 330।"
     }
   },
   "Q239": {
     "correctOption": 0,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 11, giving C(11, 5) = 462.",
+      "hi": "11 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(11, 5) = 462।"
     }
   },
   "Q240": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 12, giving C(12, 2) = 66.",
+      "hi": "12 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(12, 2) = 66।"
     }
   },
   "Q241": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 12, giving C(12, 3) = 220.",
+      "hi": "12 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(12, 3) = 220।"
     }
   },
   "Q242": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 12, giving C(12, 4) = 495.",
+      "hi": "12 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(12, 4) = 495।"
     }
   },
   "Q243": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 12, giving C(12, 5) = 792.",
+      "hi": "12 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(12, 5) = 792।"
     }
   },
   "Q244": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 13, giving C(13, 2) = 78.",
+      "hi": "13 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(13, 2) = 78।"
     }
   },
   "Q245": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 13, giving C(13, 3) = 286.",
+      "hi": "13 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(13, 3) = 286।"
     }
   },
   "Q246": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 13, giving C(13, 4) = 715.",
+      "hi": "13 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(13, 4) = 715।"
     }
   },
   "Q247": {
     "correctOption": 0,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 13, giving C(13, 5) = 1287.",
+      "hi": "13 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(13, 5) = 1287।"
     }
   },
   "Q248": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 14, giving C(14, 2) = 91.",
+      "hi": "14 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(14, 2) = 91।"
     }
   },
   "Q249": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 14, giving C(14, 3) = 364.",
+      "hi": "14 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(14, 3) = 364।"
     }
   },
   "Q250": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 14, giving C(14, 4) = 1001.",
+      "hi": "14 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(14, 4) = 1001।"
     }
   },
   "Q251": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 14, giving C(14, 5) = 2002.",
+      "hi": "14 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(14, 5) = 2002।"
     }
   },
   "Q252": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 2 distinct values from 15, giving C(15, 2) = 105.",
+      "hi": "15 में से 2 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(15, 2) = 105।"
     }
   },
   "Q253": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "A strictly increasing function is uniquely determined by choosing 3 distinct values from 15, giving C(15, 3) = 455.",
+      "hi": "15 में से 3 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(15, 3) = 455।"
     }
   },
   "Q254": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "A strictly increasing function is uniquely determined by choosing 4 distinct values from 15, giving C(15, 4) = 1365.",
+      "hi": "15 में से 4 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(15, 4) = 1365।"
     }
   },
   "Q255": {
     "correctOption": 0,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "A strictly increasing function is uniquely determined by choosing 5 distinct values from 15, giving C(15, 5) = 3003.",
+      "hi": "15 में से 5 भिन्न मान चुनने पर निरंतर वर्धमान फलन अद्वितीय रूप से तय होता है: C(15, 5) = 3003।"
     }
   },
   "Q256": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 4 elements equal C(4+2−1, 2) = C(5, 2) = 10.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(5, 2) = 10 है।"
     }
   },
   "Q257": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 4 elements equal C(4+3−1, 3) = C(6, 3) = 20.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(6, 3) = 20 है।"
     }
   },
   "Q258": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 4 elements equal C(4+4−1, 4) = C(7, 4) = 35.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(7, 4) = 35 है।"
     }
   },
   "Q259": {
     "correctOption": 0,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 4 elements equal C(4+5−1, 5) = C(8, 5) = 56.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(8, 5) = 56 है।"
     }
   },
   "Q260": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 4 elements equal C(4+6−1, 6) = C(9, 6) = 84.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(9, 6) = 84 है।"
     }
   },
   "Q261": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 5 elements equal C(5+2−1, 2) = C(6, 2) = 15.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(6, 2) = 15 है।"
     }
   },
   "Q262": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 5 elements equal C(5+3−1, 3) = C(7, 3) = 35.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(7, 3) = 35 है।"
     }
   },
   "Q263": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 5 elements equal C(5+4−1, 4) = C(8, 4) = 70.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(8, 4) = 70 है।"
     }
   },
   "Q264": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 5 elements equal C(5+5−1, 5) = C(9, 5) = 126.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(9, 5) = 126 है।"
     }
   },
   "Q265": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 5 elements equal C(5+6−1, 6) = C(10, 6) = 210.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(10, 6) = 210 है।"
     }
   },
   "Q266": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 6 elements equal C(6+2−1, 2) = C(7, 2) = 21.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(7, 2) = 21 है।"
     }
   },
   "Q267": {
     "correctOption": 0,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 6 elements equal C(6+3−1, 3) = C(8, 3) = 56.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(8, 3) = 56 है।"
     }
   },
   "Q268": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 6 elements equal C(6+4−1, 4) = C(9, 4) = 126.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(9, 4) = 126 है।"
     }
   },
   "Q269": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 6 elements equal C(6+5−1, 5) = C(10, 5) = 252.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(10, 5) = 252 है।"
     }
   },
   "Q270": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 6 elements equal C(6+6−1, 6) = C(11, 6) = 462.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(11, 6) = 462 है।"
     }
   },
   "Q271": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 7 elements equal C(7+2−1, 2) = C(8, 2) = 28.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(8, 2) = 28 है।"
     }
   },
   "Q272": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 7 elements equal C(7+3−1, 3) = C(9, 3) = 84.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(9, 3) = 84 है।"
     }
   },
   "Q273": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 7 elements equal C(7+4−1, 4) = C(10, 4) = 210.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(10, 4) = 210 है।"
     }
   },
   "Q274": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 7 elements equal C(7+5−1, 5) = C(11, 5) = 462.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(11, 5) = 462 है।"
     }
   },
   "Q275": {
     "correctOption": 0,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 7 elements equal C(7+6−1, 6) = C(12, 6) = 924.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(12, 6) = 924 है।"
     }
   },
   "Q276": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 8 elements equal C(8+2−1, 2) = C(9, 2) = 36.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(9, 2) = 36 है।"
     }
   },
   "Q277": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 8 elements equal C(8+3−1, 3) = C(10, 3) = 120.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(10, 3) = 120 है।"
     }
   },
   "Q278": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 8 elements equal C(8+4−1, 4) = C(11, 4) = 330.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(11, 4) = 330 है।"
     }
   },
   "Q279": {
     "correctOption": 0,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 8 elements equal C(8+5−1, 5) = C(12, 5) = 792.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(12, 5) = 792 है।"
     }
   },
   "Q280": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 8 elements equal C(8+6−1, 6) = C(13, 6) = 1716.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(13, 6) = 1716 है।"
     }
   },
   "Q281": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "By stars and bars, non-decreasing maps from 2 elements to 9 elements equal C(9+2−1, 2) = C(10, 2) = 45.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(10, 2) = 45 है।"
     }
   },
   "Q282": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "By stars and bars, non-decreasing maps from 3 elements to 9 elements equal C(9+3−1, 3) = C(11, 3) = 165.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(11, 3) = 165 है।"
     }
   },
   "Q283": {
     "correctOption": 0,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "By stars and bars, non-decreasing maps from 4 elements to 9 elements equal C(9+4−1, 4) = C(12, 4) = 495.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(12, 4) = 495 है।"
     }
   },
   "Q284": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "By stars and bars, non-decreasing maps from 5 elements to 9 elements equal C(9+5−1, 5) = C(13, 5) = 1287.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(13, 5) = 1287 है।"
     }
   },
   "Q285": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "By stars and bars, non-decreasing maps from 6 elements to 9 elements equal C(9+6−1, 6) = C(14, 6) = 3003.",
+      "hi": "स्टार्स-एंड-बार्स से अ-ह्रासमान फलनों की संख्या C(14, 6) = 3003 है।"
     }
   },
   "Q286": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,7} with sum ≡ 0 (mod 3) is 44.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,7} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 44 है।"
     }
   },
   "Q287": {
     "correctOption": 0,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,8} with sum ≡ 0 (mod 3) is 88.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,8} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 88 है।"
     }
   },
   "Q288": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,9} with sum ≡ 0 (mod 3) is 176.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,9} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 176 है।"
     }
   },
   "Q289": {
@@ -1915,80 +1915,80 @@
     }
   },
   "Q290": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,10} with sum ≡ 0 (mod 3) is 344.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,10} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 344 है।"
     }
   },
   "Q291": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Each element is either included or excluded, giving 2^2=4.",
-      "hi": "प्रत्येक अवयव शामिल या बाहर हो सकता है, इसलिए 2^2=4।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,11} with sum ≡ 0 (mod 3) is 688.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,11} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 688 है।"
     }
   },
   "Q292": {
     "correctOption": 0,
     "explanation": {
-      "en": "All 3 diagonal ordered pairs are compulsory; the remaining 6 pairs are optional.",
-      "hi": "सभी 3 विकर्ण क्रमित युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,12} with sum ≡ 0 (mod 3) is 1376.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,12} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 1376 है।"
     }
   },
   "Q293": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Each diagonal pair is optional, and each unordered distinct pair is selected in both directions or neither: 2^[n(n+1)/2].",
-      "hi": "प्रत्येक विकर्ण युग्म वैकल्पिक है और प्रत्येक अलग अव्यवस्थित युग्म दोनों दिशाओं में साथ चुना जाता है: 2^[n(n+1)/2]।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,13} with sum ≡ 0 (mod 3) is 2736.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,13} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 2736 है।"
     }
   },
   "Q294": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "All diagonal pairs are forbidden, leaving 20 independently selectable ordered pairs.",
-      "hi": "सभी विकर्ण युग्म निषिद्ध हैं; 20 क्रमित युग्म स्वतंत्र रूप से चुने जा सकते हैं।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,14} with sum ≡ 0 (mod 3) is 5472.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,14} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 5472 है।"
     }
   },
   "Q295": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Equivalence relations correspond one-to-one with set partitions; the Bell number B_6 gives the count.",
-      "hi": "तुल्यता संबंध समुच्चय के विभाजनों के साथ एक-एक अनुरूप होते हैं; बेल संख्या B_6 यही संख्या देती है।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,15} with sum ≡ 0 (mod 3) is 10944.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,15} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 10944 है।"
     }
   },
   "Q296": {
     "correctOption": 0,
     "explanation": {
-      "en": "There are five numbers in each residue class mod 3. Count triples with residues (0,0,0), (1,1,1), (2,2,2), or (0,1,2): 3C(5,3)+5³=155.",
-      "hi": "प्रत्येक modulo-3 वर्ग में 5 संख्याएँ हैं। तीन समान अवशेष या एक-एक 0,1,2 वाले त्रिक गिनने पर 3C(5,3)+5³=155।"
+      "en": "Using cube roots of unity (1 + ω^j), the exact count of subsets of {1,...,16} with sum ≡ 0 (mod 3) is 21856.",
+      "hi": "इकाई के घनमूलों द्वारा {1,...,16} के 3 से विभाज्य योग वाले उपसमुच्चयों की सटीक संख्या 21856 है।"
     }
   },
   "Q297": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "The established count of labelled partial orders on five elements is 4231.",
-      "hi": "पाँच लेबल वाले अवयवों पर आंशिक क्रमों की ज्ञात संख्या 4231 है।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 15 unordered distinct pairs: 2^15 − 1 = 32767.",
+      "hi": "6 अवयवों में 15 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^15 − 1 = 32767।"
     }
   },
   "Q298": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Modulo 3, there are two elements in each residue class; coefficient counting gives 22 subsets.",
-      "hi": "Modulo 3 प्रत्येक अवशेष वर्ग में दो अवयव हैं; गुणांक गणना से 22 उपसमुच्चय मिलते हैं।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 21 unordered distinct pairs: 2^21 − 1 = 2097151.",
+      "hi": "7 अवयवों में 21 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^21 − 1 = 2097151।"
     }
   },
   "Q299": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "There are C(5,2)=10 optional unordered off-diagonal pairs. Excluding the empty relation gives 2¹⁰−1=1023.",
-      "hi": "C(5,2)=10 वैकल्पिक अव्यवस्थित विकर्णेतर युग्म हैं। रिक्त संबंध हटाने पर 2¹⁰−1=1023।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 28 unordered distinct pairs: 2^28 − 1 = 268435455.",
+      "hi": "8 अवयवों में 28 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^28 − 1 = 268435455।"
     }
   },
   "Q300": {
     "correctOption": 0,
     "explanation": {
-      "en": "Choose the five distinct image values in increasing order: C(8,5)=56.",
-      "hi": "वृद्धिमान क्रम में पाँच अलग प्रतिबिंब मान चुनें: C(8,5)=56।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 36 unordered distinct pairs: 2^36 − 1 = 68719476735.",
+      "hi": "9 अवयवों में 36 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^36 − 1 = 68719476735।"
     }
   },
   "Q501": {
@@ -2482,87 +2482,87 @@
     }
   },
   "Q356": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "The 2 diagonal pairs are compulsory; the other 2 ordered pairs are optional, giving 2^2=4.",
-      "hi": " 2 विकर्ण युग्म अनिवार्य हैं; शेष 2 युग्म वैकल्पिक हैं, इसलिए 2^2=4।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 45 unordered distinct pairs: 2^45 − 1 = 35184372088831.",
+      "hi": "10 अवयवों में 45 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^45 − 1 = 35184372088831।"
     }
   },
   "Q357": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The 3 diagonal pairs are compulsory; the other 6 ordered pairs are optional, giving 2^6=64.",
-      "hi": " 3 विकर्ण युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं, इसलिए 2^6=64।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 55 unordered distinct pairs: 2^55 − 1 = 36028797018963970.",
+      "hi": "11 अवयवों में 55 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^55 − 1 = 36028797018963970।"
     }
   },
   "Q358": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "The 4 diagonal pairs are compulsory; the other 12 ordered pairs are optional, giving 2^12=4096.",
-      "hi": " 4 विकर्ण युग्म अनिवार्य हैं; शेष 12 युग्म वैकल्पिक हैं, इसलिए 2^12=4096।"
+      "en": "An irreflexive symmetric relation chooses any non-empty subset of the 66 unordered distinct pairs: 2^66 − 1 = 73786976294838210000.",
+      "hi": "12 अवयवों में 66 असंबंधित युग्म होते हैं; अरिक्त सममित व अस्वतुल्य संबंध = 2^66 − 1 = 73786976294838210000।"
     }
   },
   "Q359": {
     "correctOption": 0,
     "explanation": {
-      "en": "The 5 diagonal pairs are compulsory; the other 20 ordered pairs are optional, giving 2^20=1048576.",
-      "hi": " 5 विकर्ण युग्म अनिवार्य हैं; शेष 20 युग्म वैकल्पिक हैं, इसलिए 2^20=1048576।"
+      "en": "All 4 diagonal pairs (a,a) are fixed; among 6 off-diagonal unordered pairs each can be included or excluded: 2^6 = 64.",
+      "hi": "सभी 4 विकर्ण युग्म आवश्यक हैं तथा 6 अविकर्ण युग्मों से 2^6 = 64 संबंध बनते हैं।"
     }
   },
   "Q360": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "The 6 diagonal pairs are compulsory; the other 30 ordered pairs are optional, giving 2^30=1073741824.",
-      "hi": " 6 विकर्ण युग्म अनिवार्य हैं; शेष 30 युग्म वैकल्पिक हैं, इसलिए 2^30=1073741824।"
+      "en": "All 5 diagonal pairs (a,a) are fixed; among 10 off-diagonal unordered pairs each can be included or excluded: 2^10 = 1024.",
+      "hi": "सभी 5 विकर्ण युग्म आवश्यक हैं तथा 10 अविकर्ण युग्मों से 2^10 = 1024 संबंध बनते हैं।"
     }
   },
   "Q361": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The 7 diagonal pairs are compulsory; the other 42 ordered pairs are optional, giving 2^42=4398046511104.",
-      "hi": " 7 विकर्ण युग्म अनिवार्य हैं; शेष 42 युग्म वैकल्पिक हैं, इसलिए 2^42=4398046511104।"
+      "en": "All 6 diagonal pairs (a,a) are fixed; among 15 off-diagonal unordered pairs each can be included or excluded: 2^15 = 32768.",
+      "hi": "सभी 6 विकर्ण युग्म आवश्यक हैं तथा 15 अविकर्ण युग्मों से 2^15 = 32768 संबंध बनते हैं।"
     }
   },
   "Q362": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "The 8 diagonal pairs are compulsory; the other 56 ordered pairs are optional, giving 2^56=72057594037927940.",
-      "hi": " 8 विकर्ण युग्म अनिवार्य हैं; शेष 56 युग्म वैकल्पिक हैं, इसलिए 2^56=72057594037927940।"
+      "en": "All 7 diagonal pairs (a,a) are fixed; among 21 off-diagonal unordered pairs each can be included or excluded: 2^21 = 2097152.",
+      "hi": "सभी 7 विकर्ण युग्म आवश्यक हैं तथा 21 अविकर्ण युग्मों से 2^21 = 2097152 संबंध बनते हैं।"
     }
   },
   "Q363": {
     "correctOption": 0,
     "explanation": {
-      "en": "The 2 diagonal pairs are compulsory; the other 2 ordered pairs are optional, giving 2^2=4.",
-      "hi": " 2 विकर्ण युग्म अनिवार्य हैं; शेष 2 युग्म वैकल्पिक हैं, इसलिए 2^2=4।"
+      "en": "All 8 diagonal pairs (a,a) are fixed; among 28 off-diagonal unordered pairs each can be included or excluded: 2^28 = 268435456.",
+      "hi": "सभी 8 विकर्ण युग्म आवश्यक हैं तथा 28 अविकर्ण युग्मों से 2^28 = 268435456 संबंध बनते हैं।"
     }
   },
   "Q364": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "The 3 diagonal pairs are compulsory; the other 6 ordered pairs are optional, giving 2^6=64.",
-      "hi": " 3 विकर्ण युग्म अनिवार्य हैं; शेष 6 युग्म वैकल्पिक हैं, इसलिए 2^6=64।"
+      "en": "All 9 diagonal pairs (a,a) are fixed; among 36 off-diagonal unordered pairs each can be included or excluded: 2^36 = 68719476736.",
+      "hi": "सभी 9 विकर्ण युग्म आवश्यक हैं तथा 36 अविकर्ण युग्मों से 2^36 = 68719476736 संबंध बनते हैं।"
     }
   },
   "Q365": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "The 4 diagonal pairs are compulsory; the other 12 ordered pairs are optional, giving 2^12=4096.",
-      "hi": " 4 विकर्ण युग्म अनिवार्य हैं; शेष 12 युग्म वैकल्पिक हैं, इसलिए 2^12=4096।"
+      "en": "All 10 diagonal pairs (a,a) are fixed; among 45 off-diagonal unordered pairs each can be included or excluded: 2^45 = 35184372088832.",
+      "hi": "सभी 10 विकर्ण युग्म आवश्यक हैं तथा 45 अविकर्ण युग्मों से 2^45 = 35184372088832 संबंध बनते हैं।"
     }
   },
   "Q366": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "The 5 diagonal pairs are compulsory; the other 20 ordered pairs are optional, giving 2^20=1048576.",
-      "hi": " 5 विकर्ण युग्म अनिवार्य हैं; शेष 20 युग्म वैकल्पिक हैं, इसलिए 2^20=1048576।"
+      "en": "All 11 diagonal pairs (a,a) are fixed; among 55 off-diagonal unordered pairs each can be included or excluded: 2^55 = 36028797018963970.",
+      "hi": "सभी 11 विकर्ण युग्म आवश्यक हैं तथा 55 अविकर्ण युग्मों से 2^55 = 36028797018963970 संबंध बनते हैं।"
     }
   },
   "Q367": {
     "correctOption": 0,
     "explanation": {
-      "en": "The 6 diagonal pairs are compulsory; the other 30 ordered pairs are optional, giving 2^30=1073741824.",
-      "hi": " 6 विकर्ण युग्म अनिवार्य हैं; शेष 30 युग्म वैकल्पिक हैं, इसलिए 2^30=1073741824।"
+      "en": "Each of 2 diagonal pairs has 2 choices, and each of 1 unordered distinct pairs {a,b} has 3 choices (neither, (a,b), or (b,a)): 2^2 × 3^1 = 12.",
+      "hi": "2 विकर्ण युग्मों के 2 विकल्प व 1 युग्मों के 3 विकल्प: 2^2 × 3^1 = 12।"
     }
   },
   "Q368": {
@@ -2615,87 +2615,87 @@
     }
   },
   "Q375": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose each of 2 diagonal pairs and C(2,2) off-diagonal pair-blocks independently: 2^3=8.",
-      "hi": " 2 विकर्ण युग्म और C(2,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^3=8।"
+      "en": "Each of 3 diagonal pairs has 2 choices, and each of 3 unordered distinct pairs {a,b} has 3 choices (neither, (a,b), or (b,a)): 2^3 × 3^3 = 216.",
+      "hi": "3 विकर्ण युग्मों के 2 विकल्प व 3 युग्मों के 3 विकल्प: 2^3 × 3^3 = 216।"
     }
   },
   "Q376": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Choose each of 3 diagonal pairs and C(3,2) off-diagonal pair-blocks independently: 2^6=64.",
-      "hi": " 3 विकर्ण युग्म और C(3,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^6=64।"
+      "en": "Each of 4 diagonal pairs has 2 choices, and each of 6 unordered distinct pairs {a,b} has 3 choices (neither, (a,b), or (b,a)): 2^4 × 3^6 = 11664.",
+      "hi": "4 विकर्ण युग्मों के 2 विकल्प व 6 युग्मों के 3 विकल्प: 2^4 × 3^6 = 11664।"
     }
   },
   "Q377": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose each of 4 diagonal pairs and C(4,2) off-diagonal pair-blocks independently: 2^10=1024.",
-      "hi": " 4 विकर्ण युग्म और C(4,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^10=1024।"
+      "en": "Each of 5 diagonal pairs has 2 choices, and each of 10 unordered distinct pairs {a,b} has 3 choices (neither, (a,b), or (b,a)): 2^5 × 3^10 = 1889568.",
+      "hi": "5 विकर्ण युग्मों के 2 विकल्प व 10 युग्मों के 3 विकल्प: 2^5 × 3^10 = 1889568।"
     }
   },
   "Q378": {
     "correctOption": 0,
     "explanation": {
-      "en": "Choose each of 5 diagonal pairs and C(5,2) off-diagonal pair-blocks independently: 2^15=32768.",
-      "hi": " 5 विकर्ण युग्म और C(5,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^15=32768।"
+      "en": "Each of 6 diagonal pairs has 2 choices, and each of 15 unordered distinct pairs {a,b} has 3 choices (neither, (a,b), or (b,a)): 2^6 × 3^15 = 918330048.",
+      "hi": "6 विकर्ण युग्मों के 2 विकल्प व 15 युग्मों के 3 विकल्प: 2^6 × 3^15 = 918330048।"
     }
   },
   "Q379": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose each of 6 diagonal pairs and C(6,2) off-diagonal pair-blocks independently: 2^21=2097152.",
-      "hi": " 6 विकर्ण युग्म और C(6,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^21=2097152।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^2 (−1)^k C(2,k)(2−k)^4 = 14.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 14 है।"
     }
   },
   "Q380": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Choose each of 7 diagonal pairs and C(7,2) off-diagonal pair-blocks independently: 2^28=268435456.",
-      "hi": " 7 विकर्ण युग्म और C(7,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^28=268435456।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^3 (−1)^k C(3,k)(3−k)^4 = 36.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 36 है।"
     }
   },
   "Q381": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose each of 8 diagonal pairs and C(8,2) off-diagonal pair-blocks independently: 2^36=68719476736.",
-      "hi": " 8 विकर्ण युग्म और C(8,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^36=68719476736।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^4 (−1)^k C(4,k)(4−k)^4 = 24.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 24 है।"
     }
   },
   "Q382": {
     "correctOption": 0,
     "explanation": {
-      "en": "Choose each of 2 diagonal pairs and C(2,2) off-diagonal pair-blocks independently: 2^3=8.",
-      "hi": " 2 विकर्ण युग्म और C(2,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^3=8।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^2 (−1)^k C(2,k)(2−k)^5 = 30.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 30 है।"
     }
   },
   "Q383": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose each of 3 diagonal pairs and C(3,2) off-diagonal pair-blocks independently: 2^6=64.",
-      "hi": " 3 विकर्ण युग्म और C(3,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^6=64।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^3 (−1)^k C(3,k)(3−k)^5 = 150.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 150 है।"
     }
   },
   "Q384": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Choose each of 4 diagonal pairs and C(4,2) off-diagonal pair-blocks independently: 2^10=1024.",
-      "hi": " 4 विकर्ण युग्म और C(4,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^10=1024।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^4 (−1)^k C(4,k)(4−k)^5 = 240.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 240 है।"
     }
   },
   "Q385": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose each of 5 diagonal pairs and C(5,2) off-diagonal pair-blocks independently: 2^15=32768.",
-      "hi": " 5 विकर्ण युग्म और C(5,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^15=32768।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^2 (−1)^k C(2,k)(2−k)^6 = 62.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 62 है।"
     }
   },
   "Q386": {
     "correctOption": 0,
     "explanation": {
-      "en": "Choose each of 6 diagonal pairs and C(6,2) off-diagonal pair-blocks independently: 2^21=2097152.",
-      "hi": " 6 विकर्ण युग्म और C(6,2) गैर-विकर्ण युग्म-समूह स्वतंत्र चुनें: 2^21=2097152।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^3 (−1)^k C(3,k)(3−k)^6 = 540.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 540 है।"
     }
   },
   "Q387": {
@@ -2783,52 +2783,52 @@
     }
   },
   "Q399": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "A×B has 2 ordered pairs; its subsets number 2^2=4.",
-      "hi": "A×B में 2 क्रमित युग्म हैं; इसके उपसमुच्चय 2^2=4 हैं।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^4 (−1)^k C(4,k)(4−k)^6 = 1560.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 1560 है।"
     }
   },
   "Q400": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
-      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^2 (−1)^k C(2,k)(2−k)^7 = 126.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 126 है।"
     }
   },
   "Q401": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "A×B has 12 ordered pairs; its subsets number 2^12=4096.",
-      "hi": "A×B में 12 क्रमित युग्म हैं; इसके उपसमुच्चय 2^12=4096 हैं।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^3 (−1)^k C(3,k)(3−k)^7 = 1806.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 1806 है।"
     }
   },
   "Q402": {
     "correctOption": 0,
     "explanation": {
-      "en": "A×B has 20 ordered pairs; its subsets number 2^20=1048576.",
-      "hi": "A×B में 20 क्रमित युग्म हैं; इसके उपसमुच्चय 2^20=1048576 हैं।"
+      "en": "By inclusion-exclusion, onto functions = Σ_{k=0}^4 (−1)^k C(4,k)(4−k)^7 = 8400.",
+      "hi": "सम्मिलन-अपवर्जन सिद्धांत से आच्छादक फलनों की संख्या 8400 है।"
     }
   },
   "Q403": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
-      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 79.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 79।"
     }
   },
   "Q404": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "A×B has 14 ordered pairs; its subsets number 2^14=16384.",
-      "hi": "A×B में 14 क्रमित युग्म हैं; इसके उपसमुच्चय 2^14=16384 हैं।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 82.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 82।"
     }
   },
   "Q405": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "A×B has 6 ordered pairs; its subsets number 2^6=64.",
-      "hi": "A×B में 6 क्रमित युग्म हैं; इसके उपसमुच्चय 2^6=64 हैं।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 85.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 85।"
     }
   },
   "Q406": {
@@ -2939,29 +2939,29 @@
   "Q421": {
     "correctOption": 0,
     "explanation": {
-      "en": "Choose distinct images successively: 3×2=6.",
-      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 3×2=6।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 88.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 88।"
     }
   },
   "Q422": {
-    "correctOption": 0,
+    "correctOption": 1,
     "explanation": {
-      "en": "Choose distinct images successively: 5×4×3=60.",
-      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 5×4×3=60।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 95.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 95।"
     }
   },
   "Q423": {
-    "correctOption": 0,
+    "correctOption": 2,
     "explanation": {
-      "en": "Choose distinct images successively: 7×6×5×4=840.",
-      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 7×6×5×4=840।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 103.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 103।"
     }
   },
   "Q424": {
-    "correctOption": 0,
+    "correctOption": 3,
     "explanation": {
-      "en": "Choose distinct images successively: 6×5×4×3×2=720.",
-      "hi": "क्रमशः अलग-अलग प्रतिबिम्ब चुनें: 6×5×4×3×2=720।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 106.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 106।"
     }
   },
   "Q425": {
@@ -3135,8 +3135,8 @@
   "Q449": {
     "correctOption": 0,
     "explanation": {
-      "en": "The count satisfies f(n)=f(n−1)+f(n−2), with f(1)=2, f(2)=3; hence f(8)=89.",
-      "hi": "संख्या f(n)=f(n−1)+f(n−2), f(1)=2, f(2)=3 का पालन करती है; अतः f(8)=89।"
+      "en": "n(A∪B∪C) = n(A)+n(B)+n(C)−n(A∩B)−n(B∩C)−n(C∩A)+n(A∩B∩C) = 109.",
+      "hi": "तीन समुच्चयों के सम्मिलन सूत्र से n(A∪B∪C) = 109।"
     }
   },
   "Q450": {
@@ -3496,4 +3496,4 @@
       "hi": "दो खंडों वाला विभाजन एक गैर-रिक्त उचित उपसमुच्चय और उसके पूरक से बनता है; (2^21−2)/2=1048575।"
     }
   }
-};if(typeof module!=='undefined'&&module.exports)module.exports=keys;else root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=='undefined'?globalThis:this);
+};if(typeof module!=="undefined"&&module.exports)module.exports=keys;root.VenuJEEAnswerKeys=keys;})(typeof globalThis!=="undefined"?globalThis:this);

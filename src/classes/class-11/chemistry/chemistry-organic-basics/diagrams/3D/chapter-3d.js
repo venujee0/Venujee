@@ -1,0 +1,22 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s18",{"en":"3D · Tetravalency and hybridisation of carbon","hi":"3D · कार्बन की चतुःसंयोजकता एवं संकरण","baseKind":"vsepr3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s24",{"en":"3D · Stereoisomerism and chirality foundations","hi":"3D · त्रिविम समावयवता एवं काइरैलिटी की आधारभूत बातें","baseKind":"organic3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s25",{"en":"3D · Conformations and Newman projections","hi":"3D · संरूपण एवं न्यूमैन प्रक्षेप","baseKind":"organic3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s53",{"en":"3D · Tetravalency and hybridisation of carbon — definition, scope and key terminology","hi":"3D · कार्बन की चतुःसंयोजकता एवं संकरण — परिभाषा, क्षेत्र एवं प्रमुख शब्दावली","baseKind":"vsepr3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s59",{"en":"3D · Stereoisomerism and chirality foundations — definition, scope and key terminology","hi":"3D · त्रिविम समावयवता एवं काइरैलिटी की आधारभूत बातें — परिभाषा, क्षेत्र एवं प्रमुख शब्दावली","baseKind":"organic3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s60",{"en":"3D · Conformations and Newman projections — definition, scope and key terminology","hi":"3D · संरूपण एवं न्यूमैन प्रक्षेप — परिभाषा, क्षेत्र एवं प्रमुख शब्दावली","baseKind":"organic3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s88",{"en":"3D · Tetravalency and hybridisation of carbon — microscopic model and conceptual reasoning","hi":"3D · कार्बन की चतुःसंयोजकता एवं संकरण — सूक्ष्म मॉडल एवं वैचारिक तर्क","baseKind":"vsepr3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s94",{"en":"3D · Stereoisomerism and chirality foundations — microscopic model and conceptual reasoning","hi":"3D · त्रिविम समावयवता एवं काइरैलिटी की आधारभूत बातें — सूक्ष्म मॉडल एवं वैचारिक तर्क","baseKind":"organic3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_chemistry-organic-basics_s95",{"en":"3D · Conformations and Newman projections — microscopic model and conceptual reasoning","hi":"3D · संरूपण एवं न्यूमैन प्रक्षेप — सूक्ष्म मॉडल एवं वैचारिक तर्क","baseKind":"organic3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="chemistry-organic-basics";});
+  if(ch&&ch.sections&&ch.sections[18])ch.sections[18].d3="d3_chemistry-organic-basics_s18";
+  if(ch&&ch.sections&&ch.sections[24])ch.sections[24].d3="d3_chemistry-organic-basics_s24";
+  if(ch&&ch.sections&&ch.sections[25])ch.sections[25].d3="d3_chemistry-organic-basics_s25";
+  if(ch&&ch.sections&&ch.sections[53])ch.sections[53].d3="d3_chemistry-organic-basics_s53";
+  if(ch&&ch.sections&&ch.sections[59])ch.sections[59].d3="d3_chemistry-organic-basics_s59";
+  if(ch&&ch.sections&&ch.sections[60])ch.sections[60].d3="d3_chemistry-organic-basics_s60";
+  if(ch&&ch.sections&&ch.sections[88])ch.sections[88].d3="d3_chemistry-organic-basics_s88";
+  if(ch&&ch.sections&&ch.sections[94])ch.sections[94].d3="d3_chemistry-organic-basics_s94";
+  if(ch&&ch.sections&&ch.sections[95])ch.sections[95].d3="d3_chemistry-organic-basics_s95";
+})();

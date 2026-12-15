@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys6_com_i2d'] = window.VENU_I2D_SVG('com_2d');
-  DG['phys6_torque_i2d'] = window.VENU_I2D_SVG('torque_2d');
-  DG['phys6_moi_i2d'] = window.VENU_I2D_SVG('moi_2d');
-  DG['phys6_roll_i2d'] = window.VENU_I2D_SVG('rolling_race');
+  DG['phys6_com_i2d'] = '<div class="i2d" data-i2d="com_2d"></div>';
+  DG['phys6_torque_i2d'] = '<div class="i2d" data-i2d="torque_2d"></div>';
+  DG['phys6_moi_i2d'] = '<div class="i2d" data-i2d="moi_2d"></div>';
+  DG['phys6_roll_i2d'] = '<div class="i2d" data-i2d="rolling_race"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -163,7 +163,7 @@
       rulesHi: 'लुढ़कते पहिए पर: निम्नतम बिंदु वेग = 0, केंद्र = v_cm, शीर्ष = 2v_cm, तथा क्षैतिज सिरों पर √2 v_cm!',
       trickEn: 'Smaller K²/R² wins the rolling race! Order from fastest to slowest: Solid Sphere (2/5) > Solid Cylinder/Disc (1/2) > Hollow Sphere (2/3) > Ring/Hollow Cylinder (1).',
       trickHi: 'सबसे कम K²/R² वाला पिंड रेस जीतता है: ठोस गोला (2/5) > चकती/ठोस बेलन (1/2) > खोखला गोला (2/3) > वलय (1)!',
-      trapEn: 'Assuming friction is μ_s mg cos θ during pure rolling—actual static friction is f_r = mg sin θ/(1 + R²/K²), and if μ_s < tan θ/(1 + R²/K²), pure rolling FAILS and slipping occurs!',
+      trapEn: 'Assuming friction is μ_s mg cos θ during pure rolling—actual static friction is f_r = mg sin θ/(1 + R²/K²), and if μ_s &lt; tan θ/(1 + R²/K²), pure rolling FAILS and slipping occurs!',
       trapHi: 'शुद्ध लुढ़कन में घर्षण को μ_s mg cos θ मान लेना—सही घर्षण mg sin θ/(1 + R²/K²) होता है!',
       qEn: '[JEE Adv] A solid sphere and a hollow cylinder of the same mass and radius roll without slipping down an incline of angle 30°. Find the ratio of their accelerations and the minimum coefficient of friction μ_min required for the hollow cylinder not to slip.',
       qHi: '[JEE Adv] समान द्रव्यमान व त्रिज्या का ठोस गोला और खोखला बेलन 30° आनत तल पर बिना फिसले लुढ़कते हैं। उनके त्वरणों का अनुपात और खोखले बेलन के बिना फिसले लुढ़कने के लिए न्यूनतम μ_min ज्ञात करें।',
@@ -176,9 +176,9 @@
       defHi: '<b>दृढ़ पिंड का पूर्ण संतुलन:</b> स्थानांतरीय और घूर्णी दोनों संतुलन आवश्यक हैं: ΣF_ext = 0 तथा Στ_ext = 0 (किसी भी बिंदु के सापेक्ष)।',
       physEn: 'When a block on a rough surface is pushed horizontally at height h above base, Normal reaction N shifts forward toward the front edge to balance torque; toppling occurs when N reaches the edge before slipping!',
       physHi: 'खुरदरे फर्श पर गुटके को h ऊँचाई पर धकेलने पर बलाघूर्ण संतुलित करने हेतु अभिलंब प्रतिक्रिया N अगले किनारे की ओर खिसकती है; किनारे पर पहुँचते ही गुटका पलट जाता है!',
-      fx: [['Equilibrium & Toppling', 'संतुलन व पलटने की शर्त', 'ΣF = 0 ; Στ = 0 ; Block (width b, push height h): Topples before slip if b/(2h) < μ_s']],
-      derivEn: 'At verge of toppling about front edge, N passes through front edge: F · h = mg · (b/2) ⇒ F_topple = mg b/(2h). Compare with F_slip = μ_s mg: topples first if b/(2h) < μ_s.',
-      derivHi: 'अगले किनारे के परितः पलटने की सीमा पर F · h = mg(b/2) ⇒ F_topple = mgb/(2h)। यदि b/(2h) < μ_s हो तो फिसलने से पहले पलट जाएगा।',
+      fx: [['Equilibrium & Toppling', 'संतुलन व पलटने की शर्त', 'ΣF = 0 ; Στ = 0 ; Block (width b, push height h): Topples before slip if b/(2h) &lt; μ_s']],
+      derivEn: 'At verge of toppling about front edge, N passes through front edge: F · h = mg · (b/2) ⇒ F_topple = mg b/(2h). Compare with F_slip = μ_s mg: topples first if b/(2h) &lt; μ_s.',
+      derivHi: 'अगले किनारे के परितः पलटने की सीमा पर F · h = mg(b/2) ⇒ F_topple = mgb/(2h)। यदि b/(2h) &lt; μ_s हो तो फिसलने से पहले पलट जाएगा।',
       rulesEn: 'Choose the torque pivot at a point where maximum unknown forces act (e.g., ladder base on rough floor) to eliminate them in one step!',
       rulesHi: 'बलाघूर्ण उस बिंदु के सापेक्ष लें जहाँ सबसे अधिक अज्ञात बल लग रहे हों (जैसे सीढ़ी का निचला सिरा)।',
       trickEn: 'In a ladder leaning against a smooth wall and rough floor at angle θ: N_wall = f_floor = (mg / 2) cot θ ⇒ μ_min = ½ cot θ!',
@@ -187,8 +187,8 @@
       trapHi: 'क्षैतिज धक्का लगने पर भी अभिलंब प्रतिक्रिया N को हमेशा आधार के ठीक बीच में मान लेना!',
       qEn: '[JEE Adv] A uniform cube of side a rests on a rough horizontal floor (μ = 0.6). A horizontal force F is applied at the top edge perpendicular to the vertical face. Will the cube slide or topple as F is gradually increased?',
       qHi: '[JEE Adv] a भुजा का समरूप घन खुरदरे फर्श (μ = 0.6) पर रखा है। इसके ऊपरी किनारे पर क्षैतिज बल F धीरे-धीरे बढ़ाया जाता है। क्या घन पहले फिसलेगा या पलटेगा?',
-      sEn: 'To slide: F_slip = μ mg = 0.6 mg. To topple about bottom front edge: F · a = mg (a/2) ⇒ F_topple = 0.5 mg. Since 0.5 mg < 0.6 mg, the cube TOPPLES first at F = 0.5 mg!',
-      sHi: 'फिसलने के लिए F_slip = 0.6 mg, पलटने के लिए F_topple = mg(a/2)/a = 0.5 mg। चूँकि 0.5 mg < 0.6 mg, घन पहले पलटेगा!'
+      sEn: 'To slide: F_slip = μ mg = 0.6 mg. To topple about bottom front edge: F · a = mg (a/2) ⇒ F_topple = 0.5 mg. Since 0.5 mg &lt; 0.6 mg, the cube TOPPLES first at F = 0.5 mg!',
+      sHi: 'फिसलने के लिए F_slip = 0.6 mg, पलटने के लिए F_topple = mg(a/2)/a = 0.5 mg। चूँकि 0.5 mg &lt; 0.6 mg, घन पहले पलटेगा!'
     },
     {
       re: /Gyroscope and precession/i,
@@ -255,15 +255,33 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', L('Apply the core formula of ' + tEn + ' directly to find CM, τ, I, or ω.', tHi + ' के मुख्य सूत्र से CM, τ, I या ω ज्ञात करें।'), L('Substitute values into: ' + info.fx[0][2], 'मुख्य सूत्र में मान रखें: ' + info.fx[0][2]), L(info.sEn, info.sHi)],
-        ['Level 2 · Intermediate', L('Solve a composite-body or axis-theorem problem on ' + tEn + '.', tHi + ' पर संयुक्त पिंड या अक्ष-प्रमेय आधारित प्रश्न हल करें।'), L('Use Parallel/Perpendicular Axis Theorem or negative-mass subtraction.', 'समांतर/लंबवत अक्ष प्रमेय या ऋणात्मक द्रव्यमान विधि लगाएँ।'), L(info.sEn, info.sHi)],
-        ['Level 3 · JEE Main', L('PYQ-style numerical on ' + tEn + ': ' + info.qEn.replace(/^\[[^\]]+\]\s*/, ''), tHi + ' पर JEE Main पैटर्न प्रश्न: ' + info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L('Check if external torque about the chosen point is zero.', 'जाँचें कि चुने गए बिंदु के सापेक्ष बाह्य बलाघूर्ण शून्य है या नहीं।'), L(info.sEn, info.sHi)],
-        ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L('Combine τ_cm = I_cm α with F_net = M a_cm and no-slip/hinge constraints.', 'τ_cm = I_cm α को F_net = M a_cm और शुद्ध लुढ़कन/कब्जा बाधा से जोड़ें।'), L(info.sEn, info.sHi)],
-        ['Level 5 · Mastery', L('[Olympiad] Analyze the rolling-slipping transition or impulsive rotation in ' + tEn + '.', '[Olympiad] ' + tHi + ' में लुढ़कन–फिसलन सीमा या आवेगी घूर्णन का विश्लेषण करें।'), L('Use angular momentum conservation about contact/hinge point or μ_min = tan θ/(1 + R²/K²).', 'संपर्क/कब्जा बिंदु के सापेक्ष कोणीय संवेग संरक्षण या μ_min सूत्र का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Board Level', L('State, explain, and derive the core theorem/formula of ' + tEn + '.', tHi + ' का मुख्य प्रमेय लिखें व सूत्र की व्युत्पत्ति करें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ];
-      lvls.forEach(function (lv, qi) {
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Find the moment of inertia of a uniform disc of mass 4 kg and radius 0.5 m about a tangent in its plane.'; l1Hi = '4 kg व 0.5 m त्रिज्या की चकती का उसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण ज्ञात करें।'; l1sEn = 'I = (5/4)MR² = 1.25 × 4 × 0.25 = 1.25 kg·m².'; l1sHi = 'I = (5/4)MR² = 1.25 × 4 × 0.25 = 1.25 kg·m².';
+      l2En = 'A flywheel accelerates from rest at 2 rad/s² for 5 s. Find angular displacement and final ω.'; l2Hi = 'विराम से 2 rad/s² से 5 s में गतिपालक चक्र का कोणीय विस्थापन व अंतिम ω ज्ञात करें।'; l2sEn = 'ω = 10 rad/s; θ = ½(2)(25) = 25 rad.'; l2sHi = 'ω = 10 rad/s; θ = ½(2)(25) = 25 rad.';
+      l3En = '[JEE Main] A uniform solid sphere of mass M and radius R rolls without slipping on a horizontal surface with center speed v. Find the ratio of its rotational kinetic energy to total kinetic energy, and its angular momentum about the point of contact.'; l3Hi = '[JEE Main] M द्रव्यमान व R त्रिज्या का ठोस गोला v चाल से शुद्ध लुढ़कन कर रहा है। घूर्णी गतिज ऊर्जा व कुल गतिज ऊर्जा का अनुपात और संपर्क बिंदु के सापेक्ष कोणीय संवेग ज्ञात करें।'; l3sEn = 'K_rot / K_total = (K²/R²) / (1 + K²/R²) = (2/5)/(7/5) = 2/7. L_contact = I_cm ω + M v R = (2/5)MR²(v/R) + MvR = (7/5) M v R.'; l3sHi = 'K_rot / K_total = (K²/R²) / (1 + K²/R²) = (2/5)/(7/5) = 2/7. L_contact = I_cm ω + M v R = (2/5)MR²(v/R) + MvR = (7/5) M v R.';
+      l5En = '[Olympiad / Irodov] A uniform cylinder of radius R is spun about its axis to angular velocity ω₀ and placed gently onto a rough horizontal floor (μ). Find the time t after which pure rolling begins, the distance slipped, and the final translational speed of the CM.'; l5Hi = '[Olympiad / Irodov] R त्रिज्या के एकसमान बेलन को ω₀ से घुमाकर खुरदरे फर्श (μ) पर धीरे से रखा जाता है। शुद्ध लुढ़कन शुरू होने का समय, अंतिम चाल व कुल ऊर्जा हानि ज्ञात करें।'; l5sEn = 'Kinetic friction f = μmg accelerates CM forward (a = μg) and decelerates spin (α = −fR/I = −2μg/R). Pure rolling when v = ωR ⇒ μgt = (ω₀ − 2μgt/R)R ⇒ 3μgt = ω₀R ⇒ t = ω₀R/(3μg), and v_final = ω₀R / 3!'; l5sHi = 'Kinetic friction f = μmg accelerates CM forward (a = μg) and decelerates spin (α = −fR/I = −2μg/R). Pure rolling when v = ωR ⇒ μgt = (ω₀ − 2μgt/R)R ⇒ 3μgt = ω₀R ⇒ t = ω₀R/(3μg), and v_final = ω₀R / 3!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
         out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
           '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
           '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
@@ -276,10 +294,10 @@
     return {
       h: sec.h,
       dg: info.dgOverride || sec.dg || null,
-      d3: (use3D ? (info.d3Key || 'moi3d') : null) || sec.d3 || null,
+      d3: use3D ? (info.d3Key || 'moi3d') : null,
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

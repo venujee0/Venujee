@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-system-particles-rotation"]={"questions": [{"id": "physics-system-particles-rotation_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.22 m", "hi": "5.22 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "10.44 m", "hi": "10.44 m"}, {"en": "2.61 m", "hi": "2.61 m"}]}, {"id": "physics-system-particles-rotation_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "225 N", "hi": "225 N"}, {"en": "118.22 N", "hi": "118.22 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "130.22 N", "hi": "130.22 N"}]}, {"id": "physics-system-particles-rotation_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 581 K and 285 K. Its maximum efficiency is:", "hi": "[JEE Main] 581 K व 285 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.45%", "hi": "63.45%"}, {"en": "50.95%", "hi": "50.95%"}, {"en": "49.05%", "hi": "49.05%"}, {"en": "38.21%", "hi": "38.21%"}]}, {"id": "physics-system-particles-rotation_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "44.42", "hi": "44.42"}, {"en": "37.21", "hi": "37.21"}, {"en": "22.21", "hi": "22.21"}, {"en": "11.11", "hi": "11.11"}]}, {"id": "physics-system-particles-rotation_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (597 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 597 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "597 Hz", "hi": "597 Hz"}, {"en": "727.72 Hz", "hi": "727.72 Hz"}, {"en": "515.18 Hz", "hi": "515.18 Hz"}, {"en": "709.72 Hz", "hi": "709.72 Hz"}]}, {"id": "physics-system-particles-rotation_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "6.416 m/s²", "hi": "6.416 m/s²"}, {"en": "3.208 m/s²", "hi": "3.208 m/s²"}, {"en": "6.25 m/s²", "hi": "6.25 m/s²"}]}, {"id": "physics-system-particles-rotation_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^3 / C^3 with % errors 0.5%, 2.4%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.5%, 2.4%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.0%", "hi": "19.0%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "3.2%", "hi": "3.2%"}]}, {"id": "physics-system-particles-rotation_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "54.88 m", "hi": "54.88 m"}, {"en": "13.72 m", "hi": "13.72 m"}, {"en": "27.44 m", "hi": "27.44 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-system-particles-rotation_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "180.0 N", "hi": "180.0 N"}, {"en": "192.0 N", "hi": "192.0 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-system-particles-rotation_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "56.0 kg·m²", "hi": "56.0 kg·m²"}, {"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}, {"en": "140.0 kg·m²", "hi": "140.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 795 K and 330 K. Its maximum efficiency is:", "hi": "[JEE Main] 795 K व 330 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.99%", "hi": "70.99%"}, {"en": "41.51%", "hi": "41.51%"}, {"en": "43.87%", "hi": "43.87%"}, {"en": "58.49%", "hi": "58.49%"}]}, {"id": "physics-system-particles-rotation_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.67", "hi": "40.67"}, {"en": "96.34", "hi": "96.34"}, {"en": "81.34", "hi": "81.34"}, {"en": "162.68", "hi": "162.68"}]}, {"id": "physics-system-particles-rotation_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (341 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 341 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "306.72 Hz", "hi": "306.72 Hz"}, {"en": "383.91 Hz", "hi": "383.91 Hz"}, {"en": "341 Hz", "hi": "341 Hz"}, {"en": "401.91 Hz", "hi": "401.91 Hz"}]}, {"id": "physics-system-particles-rotation_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "0.328 m/s²", "hi": "0.328 m/s²"}, {"en": "0.656 m/s²", "hi": "0.656 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-system-particles-rotation_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^5 B^3 / C^4 with % errors 0.6%, 3.0%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 3.0%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.0%", "hi": "22.0%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "23.4%", "hi": "23.4%"}, {"en": "4.0%", "hi": "4.0%"}]}, {"id": "physics-system-particles-rotation_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "313.6 m", "hi": "313.6 m"}, {"en": "113.58 m", "hi": "113.58 m"}, {"en": "56.79 m", "hi": "56.79 m"}, {"en": "227.16 m", "hi": "227.16 m"}]}, {"id": "physics-system-particles-rotation_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "214.35 N", "hi": "214.35 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "226.35 N", "hi": "226.35 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-system-particles-rotation_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "85.75 kg·m²", "hi": "85.75 kg·m²"}, {"en": "514.5 kg·m²", "hi": "514.5 kg·m²"}, {"en": "171.5 kg·m²", "hi": "171.5 kg·m²"}, {"en": "428.75 kg·m²", "hi": "428.75 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1081 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 1081 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.28%", "hi": "48.28%"}, {"en": "64.38%", "hi": "64.38%"}, {"en": "35.62%", "hi": "35.62%"}, {"en": "76.88%", "hi": "76.88%"}]}, {"id": "physics-system-particles-rotation_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "79.06", "hi": "79.06"}, {"en": "158.11", "hi": "158.11"}, {"en": "316.22", "hi": "316.22"}, {"en": "173.11", "hi": "173.11"}]}, {"id": "physics-system-particles-rotation_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (725 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 725 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "725 Hz", "hi": "725 Hz"}, {"en": "813.16 Hz", "hi": "813.16 Hz"}, {"en": "795.16 Hz", "hi": "795.16 Hz"}, {"en": "666.22 Hz", "hi": "666.22 Hz"}]}, {"id": "physics-system-particles-rotation_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "4.124 m/s²", "hi": "4.124 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "8.248 m/s²", "hi": "8.248 m/s²"}]}, {"id": "physics-system-particles-rotation_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^3 B^2 / C^1 with % errors 2.5%, 1.2%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 1.2%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "14.7%", "hi": "14.7%"}]}, {"id": "physics-system-particles-rotation_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "214.97 m", "hi": "214.97 m"}, {"en": "230.4 m", "hi": "230.4 m"}, {"en": "107.48 m", "hi": "107.48 m"}, {"en": "429.94 m", "hi": "429.94 m"}]}, {"id": "physics-system-particles-rotation_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "85.47 N", "hi": "85.47 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "73.47 N", "hi": "73.47 N"}]}, {"id": "physics-system-particles-rotation_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}, {"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1160 K and 316 K. Its maximum efficiency is:", "hi": "[JEE Main] 1160 K व 316 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.57%", "hi": "54.57%"}, {"en": "72.76%", "hi": "72.76%"}, {"en": "27.24%", "hi": "27.24%"}, {"en": "85.26%", "hi": "85.26%"}]}, {"id": "physics-system-particles-rotation_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "46.94", "hi": "46.94"}, {"en": "38.47", "hi": "38.47"}, {"en": "11.73", "hi": "11.73"}, {"en": "23.47", "hi": "23.47"}]}, {"id": "physics-system-particles-rotation_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (260 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 260 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "317.66 Hz", "hi": "317.66 Hz"}, {"en": "260 Hz", "hi": "260 Hz"}, {"en": "229.61 Hz", "hi": "229.61 Hz"}, {"en": "299.66 Hz", "hi": "299.66 Hz"}]}, {"id": "physics-system-particles-rotation_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.04 m/s²", "hi": "3.04 m/s²"}, {"en": "1.52 m/s²", "hi": "1.52 m/s²"}]}, {"id": "physics-system-particles-rotation_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^4 / C^3 with % errors 0.4%, 2.0%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 2.0%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "19.4%", "hi": "19.4%"}, {"en": "2.0%", "hi": "2.0%"}, {"en": "18.0%", "hi": "18.0%"}]}, {"id": "physics-system-particles-rotation_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.45 m (alt 1)", "hi": "26.45 m (alt 1)"}, {"en": "26.45 m", "hi": "26.45 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "13.22 m", "hi": "13.22 m"}]}, {"id": "physics-system-particles-rotation_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185.33 N", "hi": "185.33 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "173.33 N", "hi": "173.33 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-system-particles-rotation_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "1125.0 kg·m²", "hi": "1125.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "1350.0 kg·m²", "hi": "1350.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 852 K and 208 K. Its maximum efficiency is:", "hi": "[JEE Main] 852 K व 208 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.69%", "hi": "56.69%"}, {"en": "75.59%", "hi": "75.59%"}, {"en": "88.09%", "hi": "88.09%"}, {"en": "24.41%", "hi": "24.41%"}]}, {"id": "physics-system-particles-rotation_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "94.06", "hi": "94.06"}, {"en": "39.53", "hi": "39.53"}, {"en": "79.06", "hi": "79.06"}, {"en": "158.12", "hi": "158.12"}]}, {"id": "physics-system-particles-rotation_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (356 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 356 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "461.98 Hz", "hi": "461.98 Hz"}, {"en": "479.98 Hz", "hi": "479.98 Hz"}, {"en": "289.57 Hz", "hi": "289.57 Hz"}, {"en": "356 Hz", "hi": "356 Hz"}]}, {"id": "physics-system-particles-rotation_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-system-particles-rotation_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^2 / C^2 with % errors 3.4%, 2.4%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 3.4%, 2.4%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.6%", "hi": "7.6%"}, {"en": "16.6%", "hi": "16.6%"}, {"en": "15.2%", "hi": "15.2%"}, {"en": "5.6%", "hi": "5.6%"}]}, {"id": "physics-system-particles-rotation_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "99.16 m", "hi": "99.16 m"}, {"en": "49.58 m", "hi": "49.58 m"}, {"en": "24.79 m", "hi": "24.79 m"}, {"en": "136.9 m", "hi": "136.9 m"}]}, {"id": "physics-system-particles-rotation_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "177.39 N", "hi": "177.39 N"}, {"en": "189.39 N", "hi": "189.39 N"}]}, {"id": "physics-system-particles-rotation_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}, {"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1079 K and 313 K. Its maximum efficiency is:", "hi": "[JEE Main] 1079 K व 313 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.01%", "hi": "29.01%"}, {"en": "83.49%", "hi": "83.49%"}, {"en": "53.24%", "hi": "53.24%"}, {"en": "70.99%", "hi": "70.99%"}]}, {"id": "physics-system-particles-rotation_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.39", "hi": "14.39"}, {"en": "28.78", "hi": "28.78"}, {"en": "43.78", "hi": "43.78"}, {"en": "57.56", "hi": "57.56"}]}, {"id": "physics-system-particles-rotation_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (694 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 694 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "630.91 Hz", "hi": "630.91 Hz"}, {"en": "789.11 Hz", "hi": "789.11 Hz"}, {"en": "771.11 Hz", "hi": "771.11 Hz"}, {"en": "694 Hz", "hi": "694 Hz"}]}, {"id": "physics-system-particles-rotation_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "2.794 m/s²", "hi": "2.794 m/s²"}, {"en": "5.588 m/s²", "hi": "5.588 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-system-particles-rotation_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^3 / C^1 with % errors 3.4%, 1.1%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 1.1%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.9%", "hi": "2.9%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "9.5%", "hi": "9.5%"}]}, {"id": "physics-system-particles-rotation_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "146.29 m", "hi": "146.29 m"}, {"en": "585.18 m", "hi": "585.18 m"}, {"en": "313.6 m", "hi": "313.6 m"}, {"en": "292.59 m", "hi": "292.59 m"}]}, {"id": "physics-system-particles-rotation_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "160.0 N", "hi": "160.0 N"}, {"en": "172.0 N", "hi": "172.0 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-system-particles-rotation_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 810 K and 264 K. Its maximum efficiency is:", "hi": "[JEE Main] 810 K व 264 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.41%", "hi": "67.41%"}, {"en": "32.59%", "hi": "32.59%"}, {"en": "79.91%", "hi": "79.91%"}, {"en": "50.56%", "hi": "50.56%"}]}, {"id": "physics-system-particles-rotation_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "61.58", "hi": "61.58"}, {"en": "93.16", "hi": "93.16"}, {"en": "46.58", "hi": "46.58"}, {"en": "23.29", "hi": "23.29"}]}, {"id": "physics-system-particles-rotation_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (688 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 688 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "618.84 Hz", "hi": "618.84 Hz"}, {"en": "688 Hz", "hi": "688 Hz"}, {"en": "792.57 Hz", "hi": "792.57 Hz"}, {"en": "774.57 Hz", "hi": "774.57 Hz"}]}, {"id": "physics-system-particles-rotation_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.306 m/s²", "hi": "6.306 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "12.612 m/s²", "hi": "12.612 m/s²"}]}, {"id": "physics-system-particles-rotation_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^1 / C^2 with % errors 0.7%, 2.2%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 2.2%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.8%", "hi": "4.8%"}, {"en": "10.6%", "hi": "10.6%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "5.7%", "hi": "5.7%"}]}, {"id": "physics-system-particles-rotation_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "172.47 m", "hi": "172.47 m"}, {"en": "86.23 m", "hi": "86.23 m"}, {"en": "344.94 m", "hi": "344.94 m"}, {"en": "270.4 m", "hi": "270.4 m"}]}, {"id": "physics-system-particles-rotation_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50.22 N", "hi": "50.22 N"}, {"en": "38.22 N", "hi": "38.22 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-system-particles-rotation_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}, {"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 787 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 787 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.38%", "hi": "69.38%"}, {"en": "81.88%", "hi": "81.88%"}, {"en": "52.03%", "hi": "52.03%"}, {"en": "30.62%", "hi": "30.62%"}]}, {"id": "physics-system-particles-rotation_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.89", "hi": "32.89"}, {"en": "47.89", "hi": "47.89"}, {"en": "65.78", "hi": "65.78"}, {"en": "16.45", "hi": "16.45"}]}, {"id": "physics-system-particles-rotation_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (714 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 714 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "768.23 Hz", "hi": "768.23 Hz"}, {"en": "786.23 Hz", "hi": "786.23 Hz"}, {"en": "666.92 Hz", "hi": "666.92 Hz"}, {"en": "714 Hz", "hi": "714 Hz"}]}, {"id": "physics-system-particles-rotation_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}]}, {"id": "physics-system-particles-rotation_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^1 / C^1 with % errors 0.5%, 1.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.5%, 1.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.8%", "hi": "2.8%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "1.5%", "hi": "1.5%"}, {"en": "5.7%", "hi": "5.7%"}]}, {"id": "physics-system-particles-rotation_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "270.4 m", "hi": "270.4 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "33.8 m", "hi": "33.8 m"}, {"en": "135.2 m", "hi": "135.2 m"}]}, {"id": "physics-system-particles-rotation_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70.59 N", "hi": "70.59 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "82.59 N", "hi": "82.59 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-system-particles-rotation_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 518 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 518 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.32%", "hi": "24.32%"}, {"en": "36.82%", "hi": "36.82%"}, {"en": "18.24%", "hi": "18.24%"}, {"en": "75.68%", "hi": "75.68%"}]}, {"id": "physics-system-particles-rotation_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "132.29", "hi": "132.29"}, {"en": "529.16", "hi": "529.16"}, {"en": "279.58", "hi": "279.58"}, {"en": "264.58", "hi": "264.58"}]}, {"id": "physics-system-particles-rotation_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (578 Hz) approaches a stationary listener at 52 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 578 Hz ध्वनि स्रोत 52 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "501.33 Hz", "hi": "501.33 Hz"}, {"en": "700.36 Hz", "hi": "700.36 Hz"}, {"en": "578 Hz", "hi": "578 Hz"}, {"en": "682.36 Hz", "hi": "682.36 Hz"}]}, {"id": "physics-system-particles-rotation_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "3.334 m/s²", "hi": "3.334 m/s²"}]}, {"id": "physics-system-particles-rotation_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^1 / C^1 with % errors 0.9%, 1.4%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 1.4%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.1%", "hi": "4.1%"}, {"en": "1.3%", "hi": "1.3%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-system-particles-rotation_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "188.4 m", "hi": "188.4 m"}, {"en": "94.2 m", "hi": "94.2 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "47.1 m", "hi": "47.1 m"}]}, {"id": "physics-system-particles-rotation_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "110.82 N", "hi": "110.82 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "98.82 N", "hi": "98.82 N"}]}, {"id": "physics-system-particles-rotation_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "281.25 kg·m²", "hi": "281.25 kg·m²"}, {"en": "337.5 kg·m²", "hi": "337.5 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 496 K and 339 K. Its maximum efficiency is:", "hi": "[JEE Main] 496 K व 339 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.35%", "hi": "68.35%"}, {"en": "23.74%", "hi": "23.74%"}, {"en": "44.15%", "hi": "44.15%"}, {"en": "31.65%", "hi": "31.65%"}]}, {"id": "physics-system-particles-rotation_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.64", "hi": "5.64"}, {"en": "11.29", "hi": "11.29"}, {"en": "22.58", "hi": "22.58"}, {"en": "26.29", "hi": "26.29"}]}, {"id": "physics-system-particles-rotation_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (480 Hz) approaches a stationary listener at 48 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 480 Hz ध्वनि स्रोत 48 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "480 Hz", "hi": "480 Hz"}, {"en": "576.9 Hz", "hi": "576.9 Hz"}, {"en": "420.62 Hz", "hi": "420.62 Hz"}, {"en": "558.9 Hz", "hi": "558.9 Hz"}]}, {"id": "physics-system-particles-rotation_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-system-particles-rotation_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^1 / C^1 with % errors 2.5%, 1.2%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 1.2%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "2.0%", "hi": "2.0%"}, {"en": "4.4% (alt 1)", "hi": "4.4% (alt 1)"}]}, {"id": "physics-system-particles-rotation_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.67 m", "hi": "4.67 m"}, {"en": "9.33 m", "hi": "9.33 m"}, {"en": "10.0 m", "hi": "10.0 m"}, {"en": "18.66 m", "hi": "18.66 m"}]}, {"id": "physics-system-particles-rotation_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "162.0 N", "hi": "162.0 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "150.0 N", "hi": "150.0 N"}]}, {"id": "physics-system-particles-rotation_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "312.0 kg·m²", "hi": "312.0 kg·m²"}, {"en": "260.0 kg·m²", "hi": "260.0 kg·m²"}, {"en": "52.0 kg·m²", "hi": "52.0 kg·m²"}, {"en": "104.0 kg·m²", "hi": "104.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1099 K and 238 K. Its maximum efficiency is:", "hi": "[JEE Main] 1099 K व 238 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.66%", "hi": "21.66%"}, {"en": "78.34%", "hi": "78.34%"}, {"en": "58.76%", "hi": "58.76%"}, {"en": "90.84%", "hi": "90.84%"}]}, {"id": "physics-system-particles-rotation_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.5", "hi": "15.5"}, {"en": "31.0", "hi": "31.0"}, {"en": "30.5", "hi": "30.5"}, {"en": "7.75", "hi": "7.75"}]}, {"id": "physics-system-particles-rotation_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (598 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 598 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "598 Hz", "hi": "598 Hz"}, {"en": "491.11 Hz", "hi": "491.11 Hz"}, {"en": "782.36 Hz", "hi": "782.36 Hz"}, {"en": "764.36 Hz", "hi": "764.36 Hz"}]}, {"id": "physics-system-particles-rotation_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.358 m/s²", "hi": "3.358 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}]}, {"id": "physics-system-particles-rotation_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^3 / C^2 with % errors 2.4%, 2.3%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 2.3%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.0%", "hi": "5.0%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "1.5%", "hi": "1.5%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-system-particles-rotation_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "62.5 m", "hi": "62.5 m"}, {"en": "31.25 m (alt 1)", "hi": "31.25 m (alt 1)"}, {"en": "31.25 m", "hi": "31.25 m"}, {"en": "15.62 m", "hi": "15.62 m"}]}, {"id": "physics-system-particles-rotation_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "105.6 N", "hi": "105.6 N"}, {"en": "117.6 N", "hi": "117.6 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-system-particles-rotation_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 789 K and 205 K. Its maximum efficiency is:", "hi": "[JEE Main] 789 K व 205 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.52%", "hi": "55.52%"}, {"en": "74.02%", "hi": "74.02%"}, {"en": "25.98%", "hi": "25.98%"}, {"en": "86.52%", "hi": "86.52%"}]}, {"id": "physics-system-particles-rotation_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.55", "hi": "7.55"}, {"en": "22.55", "hi": "22.55"}, {"en": "3.77", "hi": "3.77"}, {"en": "15.1", "hi": "15.1"}]}, {"id": "physics-system-particles-rotation_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (943 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 943 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1265.55 Hz", "hi": "1265.55 Hz"}, {"en": "943 Hz", "hi": "943 Hz"}, {"en": "757.97 Hz", "hi": "757.97 Hz"}, {"en": "1247.55 Hz", "hi": "1247.55 Hz"}]}, {"id": "physics-system-particles-rotation_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-system-particles-rotation_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^6 B^2 / C^4 with % errors 1.8%, 0.9%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 0.9%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.0%", "hi": "25.0%"}, {"en": "26.4%", "hi": "26.4%"}, {"en": "21.4%", "hi": "21.4%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-system-particles-rotation_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "73.48 m", "hi": "73.48 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "36.74 m", "hi": "36.74 m"}, {"en": "18.37 m", "hi": "18.37 m"}]}, {"id": "physics-system-particles-rotation_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "155 N", "hi": "155 N"}, {"en": "96.77 N", "hi": "96.77 N"}, {"en": "108.77 N", "hi": "108.77 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-system-particles-rotation_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "58.5 kg·m²", "hi": "58.5 kg·m²"}, {"en": "175.5 kg·m²", "hi": "175.5 kg·m²"}, {"en": "29.25 kg·m²", "hi": "29.25 kg·m²"}, {"en": "146.25 kg·m²", "hi": "146.25 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 628 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 628 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.69%", "hi": "30.69%"}, {"en": "40.92%", "hi": "40.92%"}, {"en": "53.42%", "hi": "53.42%"}, {"en": "59.08%", "hi": "59.08%"}]}, {"id": "physics-system-particles-rotation_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "89.43", "hi": "89.43"}, {"en": "148.86", "hi": "148.86"}, {"en": "37.22", "hi": "37.22"}, {"en": "74.43", "hi": "74.43"}]}, {"id": "physics-system-particles-rotation_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (476 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 476 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "476 Hz", "hi": "476 Hz"}, {"en": "383.51 Hz", "hi": "383.51 Hz"}, {"en": "645.29 Hz", "hi": "645.29 Hz"}, {"en": "627.29 Hz", "hi": "627.29 Hz"}]}, {"id": "physics-system-particles-rotation_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.566 m/s²", "hi": "1.566 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.783 m/s²", "hi": "0.783 m/s²"}]}, {"id": "physics-system-particles-rotation_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^6 B^3 / C^3 with % errors 3.2%, 2.8%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^6 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.2%, 2.8%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.3%", "hi": "6.3%"}, {"en": "29.9%", "hi": "29.9%"}, {"en": "28.5%", "hi": "28.5%"}, {"en": "11.7%", "hi": "11.7%"}]}, {"id": "physics-system-particles-rotation_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "230.4 m", "hi": "230.4 m"}, {"en": "115.2 m", "hi": "115.2 m"}, {"en": "115.2 m (alt 1)", "hi": "115.2 m (alt 1)"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-system-particles-rotation_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "52.8 N", "hi": "52.8 N"}, {"en": "64.8 N", "hi": "64.8 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "125 N", "hi": "125 N"}]}, {"id": "physics-system-particles-rotation_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "506.25 kg·m²", "hi": "506.25 kg·m²"}, {"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 910 K and 236 K. Its maximum efficiency is:", "hi": "[JEE Main] 910 K व 236 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.93%", "hi": "25.93%"}, {"en": "86.57%", "hi": "86.57%"}, {"en": "74.07%", "hi": "74.07%"}, {"en": "55.55%", "hi": "55.55%"}]}, {"id": "physics-system-particles-rotation_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.36", "hi": "50.36"}, {"en": "70.72", "hi": "70.72"}, {"en": "35.36", "hi": "35.36"}, {"en": "17.68", "hi": "17.68"}]}, {"id": "physics-system-particles-rotation_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (609 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 609 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "609 Hz", "hi": "609 Hz"}, {"en": "588.24 Hz", "hi": "588.24 Hz"}, {"en": "649.28 Hz", "hi": "649.28 Hz"}, {"en": "631.28 Hz", "hi": "631.28 Hz"}]}, {"id": "physics-system-particles-rotation_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.162 m/s²", "hi": "1.162 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.324 m/s²", "hi": "2.324 m/s²"}]}, {"id": "physics-system-particles-rotation_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^4 / C^3 with % errors 2.1%, 2.0%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.1%, 2.0%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "25.6%", "hi": "25.6%"}, {"en": "24.2%", "hi": "24.2%"}]}, {"id": "physics-system-particles-rotation_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "68.45 m", "hi": "68.45 m"}, {"en": "34.23 m", "hi": "34.23 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "68.45 m (alt 1)", "hi": "68.45 m (alt 1)"}]}, {"id": "physics-system-particles-rotation_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "129.33 N", "hi": "129.33 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "117.33 N", "hi": "117.33 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-system-particles-rotation_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "256.0 kg·m²", "hi": "256.0 kg·m²"}, {"en": "640.0 kg·m²", "hi": "640.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 763 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 763 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.88%", "hi": "63.88%"}, {"en": "48.62%", "hi": "48.62%"}, {"en": "51.38%", "hi": "51.38%"}, {"en": "38.54%", "hi": "38.54%"}]}, {"id": "physics-system-particles-rotation_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.85", "hi": "21.85"}, {"en": "3.42", "hi": "3.42"}, {"en": "6.85", "hi": "6.85"}, {"en": "13.7", "hi": "13.7"}]}, {"id": "physics-system-particles-rotation_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (738 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 738 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "883.24 Hz", "hi": "883.24 Hz"}, {"en": "865.24 Hz", "hi": "865.24 Hz"}, {"en": "643.38 Hz", "hi": "643.38 Hz"}, {"en": "738 Hz", "hi": "738 Hz"}]}, {"id": "physics-system-particles-rotation_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.618 m/s²", "hi": "1.618 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.236 m/s²", "hi": "3.236 m/s²"}]}, {"id": "physics-system-particles-rotation_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^5 B^3 / C^2 with % errors 0.3%, 1.2%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^5 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 1.2%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.5%", "hi": "9.5%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "3.7%", "hi": "3.7%"}]}, {"id": "physics-system-particles-rotation_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "89.66 m", "hi": "89.66 m"}, {"en": "179.32 m", "hi": "179.32 m"}, {"en": "44.83 m", "hi": "44.83 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-system-particles-rotation_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "148.72 N", "hi": "148.72 N"}, {"en": "160.72 N", "hi": "160.72 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-system-particles-rotation_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 608 K and 223 K. Its maximum efficiency is:", "hi": "[JEE Main] 608 K व 223 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.49%", "hi": "47.49%"}, {"en": "63.32%", "hi": "63.32%"}, {"en": "75.82%", "hi": "75.82%"}, {"en": "36.68%", "hi": "36.68%"}]}, {"id": "physics-system-particles-rotation_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.33", "hi": "23.33"}, {"en": "16.66", "hi": "16.66"}, {"en": "4.17", "hi": "4.17"}, {"en": "8.33", "hi": "8.33"}]}, {"id": "physics-system-particles-rotation_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (622 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 622 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "781.47 Hz", "hi": "781.47 Hz"}, {"en": "622 Hz", "hi": "622 Hz"}, {"en": "763.47 Hz", "hi": "763.47 Hz"}, {"en": "524.76 Hz", "hi": "524.76 Hz"}]}, {"id": "physics-system-particles-rotation_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}, {"en": "1.194 m/s²", "hi": "1.194 m/s²"}]}, {"id": "physics-system-particles-rotation_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^3 / C^4 with % errors 1.1%, 0.7%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 0.7%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.9%", "hi": "18.9%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "20.3%", "hi": "20.3%"}]}, {"id": "physics-system-particles-rotation_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "41.15 m", "hi": "41.15 m"}, {"en": "82.3 m", "hi": "82.3 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "20.57 m", "hi": "20.57 m"}]}, {"id": "physics-system-particles-rotation_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "180.0 N", "hi": "180.0 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "168.0 N", "hi": "168.0 N"}]}, {"id": "physics-system-particles-rotation_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1028 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 1028 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.34%", "hi": "75.34%"}, {"en": "37.16%", "hi": "37.16%"}, {"en": "47.13%", "hi": "47.13%"}, {"en": "62.84%", "hi": "62.84%"}]}, {"id": "physics-system-particles-rotation_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 22 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 22 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.07", "hi": "16.07"}, {"en": "47.14", "hi": "47.14"}, {"en": "32.14", "hi": "32.14"}, {"en": "64.28", "hi": "64.28"}]}, {"id": "physics-system-particles-rotation_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (436 Hz) approaches a stationary listener at 73 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 436 Hz ध्वनि स्रोत 73 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "555.21 Hz", "hi": "555.21 Hz"}, {"en": "358.93 Hz", "hi": "358.93 Hz"}, {"en": "436 Hz", "hi": "436 Hz"}, {"en": "573.21 Hz", "hi": "573.21 Hz"}]}, {"id": "physics-system-particles-rotation_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^5 B^5 / C^2 with % errors 0.8%, 2.0%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 2.0%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "17.2%", "hi": "17.2%"}]}, {"id": "physics-system-particles-rotation_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.66 m", "hi": "11.66 m"}, {"en": "46.64 m", "hi": "46.64 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "23.32 m", "hi": "23.32 m"}]}, {"id": "physics-system-particles-rotation_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "191.02 N", "hi": "191.02 N"}, {"en": "203.02 N", "hi": "203.02 N"}, {"en": "245 N", "hi": "245 N"}]}, {"id": "physics-system-particles-rotation_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "593.75 kg·m²", "hi": "593.75 kg·m²"}, {"en": "118.75 kg·m²", "hi": "118.75 kg·m²"}, {"en": "712.5 kg·m²", "hi": "712.5 kg·m²"}, {"en": "237.5 kg·m²", "hi": "237.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 948 K and 207 K. Its maximum efficiency is:", "hi": "[JEE Main] 948 K व 207 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "58.62%", "hi": "58.62%"}, {"en": "78.16%", "hi": "78.16%"}, {"en": "90.66%", "hi": "90.66%"}, {"en": "21.84%", "hi": "21.84%"}]}, {"id": "physics-system-particles-rotation_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 47 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 47 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.32", "hi": "5.32"}, {"en": "21.28", "hi": "21.28"}, {"en": "25.64", "hi": "25.64"}, {"en": "10.64", "hi": "10.64"}]}, {"id": "physics-system-particles-rotation_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (702 Hz) approaches a stationary listener at 46 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 702 Hz ध्वनि स्रोत 46 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "618.34 Hz", "hi": "618.34 Hz"}, {"en": "811.84 Hz", "hi": "811.84 Hz"}, {"en": "829.84 Hz", "hi": "829.84 Hz"}, {"en": "702 Hz", "hi": "702 Hz"}]}, {"id": "physics-system-particles-rotation_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.642 m/s²", "hi": "0.642 m/s²"}, {"en": "1.284 m/s²", "hi": "1.284 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-system-particles-rotation_Q143", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^6 B^4 / C^1 with % errors 2.3%, 2.6%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 2.6%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.1%", "hi": "25.1%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "26.5%", "hi": "26.5%"}, {"en": "4.3%", "hi": "4.3%"}]}, {"id": "physics-system-particles-rotation_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.6 m", "hi": "67.6 m"}, {"en": "33.8 m", "hi": "33.8 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "33.8 m (alt 1)", "hi": "33.8 m (alt 1)"}]}, {"id": "physics-system-particles-rotation_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100.64 N", "hi": "100.64 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "88.64 N", "hi": "88.64 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-system-particles-rotation_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "980.0 kg·m²", "hi": "980.0 kg·m²"}, {"en": "196.0 kg·m²", "hi": "196.0 kg·m²"}, {"en": "1176.0 kg·m²", "hi": "1176.0 kg·m²"}, {"en": "392.0 kg·m²", "hi": "392.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 948 K and 317 K. Its maximum efficiency is:", "hi": "[JEE Main] 948 K व 317 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.44%", "hi": "33.44%"}, {"en": "66.56%", "hi": "66.56%"}, {"en": "49.92%", "hi": "49.92%"}, {"en": "79.06%", "hi": "79.06%"}]}, {"id": "physics-system-particles-rotation_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.3", "hi": "43.3"}, {"en": "10.82", "hi": "10.82"}, {"en": "21.65", "hi": "21.65"}, {"en": "36.65", "hi": "36.65"}]}, {"id": "physics-system-particles-rotation_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (818 Hz) approaches a stationary listener at 14 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 818 Hz ध्वनि स्रोत 14 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "871.13 Hz", "hi": "871.13 Hz"}, {"en": "785.65 Hz", "hi": "785.65 Hz"}, {"en": "853.13 Hz", "hi": "853.13 Hz"}, {"en": "818 Hz", "hi": "818 Hz"}]}, {"id": "physics-system-particles-rotation_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}]}, {"id": "physics-system-particles-rotation_Q151", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^2 / C^2 with % errors 2.9%, 3.1%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 3.1%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.2%", "hi": "14.2%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "15.6%", "hi": "15.6%"}]}, {"id": "physics-system-particles-rotation_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "202.5 m", "hi": "202.5 m"}, {"en": "101.25 m (alt 1)", "hi": "101.25 m (alt 1)"}, {"en": "50.62 m", "hi": "50.62 m"}, {"en": "101.25 m", "hi": "101.25 m"}]}, {"id": "physics-system-particles-rotation_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "69.33 N", "hi": "69.33 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "81.33 N", "hi": "81.33 N"}]}, {"id": "physics-system-particles-rotation_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 800 K and 353 K. Its maximum efficiency is:", "hi": "[JEE Main] 800 K व 353 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.12%", "hi": "44.12%"}, {"en": "55.88%", "hi": "55.88%"}, {"en": "68.38%", "hi": "68.38%"}, {"en": "41.91%", "hi": "41.91%"}]}, {"id": "physics-system-particles-rotation_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.96", "hi": "19.96"}, {"en": "24.98", "hi": "24.98"}, {"en": "9.98", "hi": "9.98"}, {"en": "4.99", "hi": "4.99"}]}, {"id": "physics-system-particles-rotation_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (316 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 316 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "397.93 Hz", "hi": "397.93 Hz"}, {"en": "316 Hz", "hi": "316 Hz"}, {"en": "415.93 Hz", "hi": "415.93 Hz"}, {"en": "262.05 Hz", "hi": "262.05 Hz"}]}, {"id": "physics-system-particles-rotation_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-system-particles-rotation_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^2 / C^3 with % errors 2.6%, 2.2%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 2.2%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.0%", "hi": "18.0%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "16.6%", "hi": "16.6%"}]}, {"id": "physics-system-particles-rotation_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "558.16 m", "hi": "558.16 m"}, {"en": "279.08 m", "hi": "279.08 m"}, {"en": "139.54 m", "hi": "139.54 m"}, {"en": "372.1 m", "hi": "372.1 m"}]}, {"id": "physics-system-particles-rotation_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "67.61 N", "hi": "67.61 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "55.61 N", "hi": "55.61 N"}]}, {"id": "physics-system-particles-rotation_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 832 K and 234 K. Its maximum efficiency is:", "hi": "[JEE Main] 832 K व 234 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.12%", "hi": "28.12%"}, {"en": "71.88%", "hi": "71.88%"}, {"en": "53.91%", "hi": "53.91%"}, {"en": "84.38%", "hi": "84.38%"}]}, {"id": "physics-system-particles-rotation_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.6", "hi": "2.6"}, {"en": "20.2", "hi": "20.2"}, {"en": "10.4", "hi": "10.4"}, {"en": "5.2", "hi": "5.2"}]}, {"id": "physics-system-particles-rotation_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (299 Hz) approaches a stationary listener at 72 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 299 Hz ध्वनि स्रोत 72 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "379.33 Hz", "hi": "379.33 Hz"}, {"en": "299 Hz", "hi": "299 Hz"}, {"en": "397.33 Hz", "hi": "397.33 Hz"}, {"en": "246.75 Hz", "hi": "246.75 Hz"}]}, {"id": "physics-system-particles-rotation_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "6.154 m/s²", "hi": "6.154 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-system-particles-rotation_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^1 / C^4 with % errors 2.9%, 1.8%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.9%, 1.8%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.7%", "hi": "13.7%"}, {"en": "8.7%", "hi": "8.7%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-system-particles-rotation_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "43.36 m", "hi": "43.36 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "10.84 m", "hi": "10.84 m"}, {"en": "21.68 m", "hi": "21.68 m"}]}, {"id": "physics-system-particles-rotation_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "163.72 N", "hi": "163.72 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "175.72 N", "hi": "175.72 N"}]}, {"id": "physics-system-particles-rotation_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3060.0 kg·m²", "hi": "3060.0 kg·m²"}, {"en": "3672.0 kg·m²", "hi": "3672.0 kg·m²"}, {"en": "1224.0 kg·m²", "hi": "1224.0 kg·m²"}, {"en": "612.0 kg·m²", "hi": "612.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1157 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 1157 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.07%", "hi": "49.07%"}, {"en": "77.93%", "hi": "77.93%"}, {"en": "34.57%", "hi": "34.57%"}, {"en": "65.43%", "hi": "65.43%"}]}, {"id": "physics-system-particles-rotation_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "109.08", "hi": "109.08"}, {"en": "69.54", "hi": "69.54"}, {"en": "54.54", "hi": "54.54"}, {"en": "27.27", "hi": "27.27"}]}, {"id": "physics-system-particles-rotation_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (933 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 933 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1036.67 Hz", "hi": "1036.67 Hz"}, {"en": "1054.67 Hz", "hi": "1054.67 Hz"}, {"en": "848.18 Hz", "hi": "848.18 Hz"}, {"en": "933 Hz", "hi": "933 Hz"}]}, {"id": "physics-system-particles-rotation_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.333 m/s²", "hi": "8.333 m/s²"}, {"en": "19.246 m/s²", "hi": "19.246 m/s²"}, {"en": "9.623 m/s²", "hi": "9.623 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-system-particles-rotation_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^5 / C^1 with % errors 1.2%, 1.9%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.2%, 1.9%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.5%", "hi": "13.5%"}, {"en": "14.9%", "hi": "14.9%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-system-particles-rotation_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "96.1 m", "hi": "96.1 m"}, {"en": "192.2 m (alt 1)", "hi": "192.2 m (alt 1)"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "192.2 m", "hi": "192.2 m"}]}, {"id": "physics-system-particles-rotation_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "168.51 N", "hi": "168.51 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "180.51 N", "hi": "180.51 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-system-particles-rotation_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "972.0 kg·m²", "hi": "972.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1071 K and 340 K. Its maximum efficiency is:", "hi": "[JEE Main] 1071 K व 340 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "31.75%", "hi": "31.75%"}, {"en": "80.75%", "hi": "80.75%"}, {"en": "68.25%", "hi": "68.25%"}, {"en": "51.19%", "hi": "51.19%"}]}, {"id": "physics-system-particles-rotation_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "physics-system-particles-rotation_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (297 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 297 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "297 Hz", "hi": "297 Hz"}, {"en": "367.2 Hz", "hi": "367.2 Hz"}, {"en": "249.33 Hz", "hi": "249.33 Hz"}, {"en": "385.2 Hz", "hi": "385.2 Hz"}]}, {"id": "physics-system-particles-rotation_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-system-particles-rotation_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^2 / C^2 with % errors 3.4%, 2.1%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 3.4%, 2.1%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "14.2%", "hi": "14.2%"}]}, {"id": "physics-system-particles-rotation_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "164.58 m", "hi": "164.58 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "329.16 m", "hi": "329.16 m"}, {"en": "82.29 m", "hi": "82.29 m"}]}, {"id": "physics-system-particles-rotation_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160.24 N", "hi": "160.24 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "148.24 N", "hi": "148.24 N"}]}, {"id": "physics-system-particles-rotation_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2100.0 kg·m²", "hi": "2100.0 kg·m²"}, {"en": "700.0 kg·m²", "hi": "700.0 kg·m²"}, {"en": "1750.0 kg·m²", "hi": "1750.0 kg·m²"}, {"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 754 K and 303 K. Its maximum efficiency is:", "hi": "[JEE Main] 754 K व 303 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.81%", "hi": "59.81%"}, {"en": "44.86%", "hi": "44.86%"}, {"en": "72.31%", "hi": "72.31%"}, {"en": "40.19%", "hi": "40.19%"}]}, {"id": "physics-system-particles-rotation_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.32", "hi": "9.32"}, {"en": "24.32", "hi": "24.32"}, {"en": "4.66", "hi": "4.66"}, {"en": "18.64", "hi": "18.64"}]}, {"id": "physics-system-particles-rotation_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (726 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 726 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "945.75 Hz", "hi": "945.75 Hz"}, {"en": "726 Hz", "hi": "726 Hz"}, {"en": "589.12 Hz", "hi": "589.12 Hz"}, {"en": "963.75 Hz", "hi": "963.75 Hz"}]}, {"id": "physics-system-particles-rotation_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-system-particles-rotation_Q191", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^3 / C^3 with % errors 1.1%, 1.2%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.1%, 1.2%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.5%", "hi": "0.5%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "8.1%", "hi": "8.1%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-system-particles-rotation_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.68 m", "hi": "102.68 m"}, {"en": "51.34 m", "hi": "51.34 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "205.36 m", "hi": "205.36 m"}]}, {"id": "physics-system-particles-rotation_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "84.73 N", "hi": "84.73 N"}, {"en": "72.73 N", "hi": "72.73 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-system-particles-rotation_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1721.25 kg·m²", "hi": "1721.25 kg·m²"}, {"en": "344.25 kg·m²", "hi": "344.25 kg·m²"}, {"en": "688.5 kg·m²", "hi": "688.5 kg·m²"}, {"en": "2065.5 kg·m²", "hi": "2065.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 455 K and 362 K. Its maximum efficiency is:", "hi": "[JEE Main] 455 K व 362 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.56%", "hi": "79.56%"}, {"en": "15.33%", "hi": "15.33%"}, {"en": "20.44%", "hi": "20.44%"}, {"en": "32.94%", "hi": "32.94%"}]}, {"id": "physics-system-particles-rotation_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.71", "hi": "12.71"}, {"en": "50.82", "hi": "50.82"}, {"en": "40.41", "hi": "40.41"}, {"en": "25.41", "hi": "25.41"}]}, {"id": "physics-system-particles-rotation_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (837 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 837 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "682.45 Hz", "hi": "682.45 Hz"}, {"en": "1100.05 Hz", "hi": "1100.05 Hz"}, {"en": "837 Hz", "hi": "837 Hz"}, {"en": "1082.05 Hz", "hi": "1082.05 Hz"}]}, {"id": "physics-system-particles-rotation_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "3.268 m/s²", "hi": "3.268 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.634 m/s²", "hi": "1.634 m/s²"}]}, {"id": "physics-system-particles-rotation_Q199", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^1 / C^3 with % errors 0.7%, 3.3%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 3.3%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.1%", "hi": "15.1%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-system-particles-rotation_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "64.58 m", "hi": "64.58 m"}, {"en": "258.32 m", "hi": "258.32 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "129.16 m", "hi": "129.16 m"}]}, {"id": "physics-system-particles-rotation_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "172.55 N", "hi": "172.55 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "184.55 N", "hi": "184.55 N"}]}, {"id": "physics-system-particles-rotation_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "6.75 kg·m²", "hi": "6.75 kg·m²"}, {"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "33.75 kg·m²", "hi": "33.75 kg·m²"}, {"en": "13.5 kg·m²", "hi": "13.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 602 K and 251 K. Its maximum efficiency is:", "hi": "[JEE Main] 602 K व 251 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.69%", "hi": "41.69%"}, {"en": "70.81%", "hi": "70.81%"}, {"en": "58.31%", "hi": "58.31%"}, {"en": "43.73%", "hi": "43.73%"}]}, {"id": "physics-system-particles-rotation_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "63.24", "hi": "63.24"}, {"en": "15.81", "hi": "15.81"}, {"en": "31.62", "hi": "31.62"}, {"en": "46.62", "hi": "46.62"}]}, {"id": "physics-system-particles-rotation_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (483 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 483 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "445.04 Hz", "hi": "445.04 Hz"}, {"en": "528.04 Hz", "hi": "528.04 Hz"}, {"en": "546.04 Hz", "hi": "546.04 Hz"}, {"en": "483 Hz", "hi": "483 Hz"}]}, {"id": "physics-system-particles-rotation_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}]}, {"id": "physics-system-particles-rotation_Q207", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^3 B^3 / C^1 with % errors 1.6%, 0.5%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^3 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 0.5%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "9.6%", "hi": "9.6%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-system-particles-rotation_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.49 m", "hi": "10.49 m"}, {"en": "41.98 m", "hi": "41.98 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "20.99 m", "hi": "20.99 m"}]}, {"id": "physics-system-particles-rotation_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "103.26 N", "hi": "103.26 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "115.26 N", "hi": "115.26 N"}]}, {"id": "physics-system-particles-rotation_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "17.0 kg·m²", "hi": "17.0 kg·m²"}, {"en": "34.0 kg·m²", "hi": "34.0 kg·m²"}, {"en": "102.0 kg·m²", "hi": "102.0 kg·m²"}, {"en": "85.0 kg·m²", "hi": "85.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1086 K and 357 K. Its maximum efficiency is:", "hi": "[JEE Main] 1086 K व 357 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.63%", "hi": "79.63%"}, {"en": "32.87%", "hi": "32.87%"}, {"en": "67.13%", "hi": "67.13%"}, {"en": "50.35%", "hi": "50.35%"}]}, {"id": "physics-system-particles-rotation_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "60.18", "hi": "60.18"}, {"en": "45.18", "hi": "45.18"}, {"en": "22.59", "hi": "22.59"}, {"en": "90.36", "hi": "90.36"}]}, {"id": "physics-system-particles-rotation_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (816 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 816 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1085.08 Hz", "hi": "1085.08 Hz"}, {"en": "660.57 Hz", "hi": "660.57 Hz"}, {"en": "1067.08 Hz", "hi": "1067.08 Hz"}, {"en": "816 Hz", "hi": "816 Hz"}]}, {"id": "physics-system-particles-rotation_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.294 m/s²", "hi": "0.294 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "0.588 m/s²", "hi": "0.588 m/s²"}]}, {"id": "physics-system-particles-rotation_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^5 B^1 / C^2 with % errors 2.9%, 3.0%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 3.0%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "23.3%", "hi": "23.3%"}, {"en": "24.7%", "hi": "24.7%"}]}, {"id": "physics-system-particles-rotation_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "79.35 m", "hi": "79.35 m"}, {"en": "211.6 m", "hi": "211.6 m"}, {"en": "317.4 m", "hi": "317.4 m"}, {"en": "158.7 m", "hi": "158.7 m"}]}, {"id": "physics-system-particles-rotation_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 863 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 863 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.19%", "hi": "51.19%"}, {"en": "80.75%", "hi": "80.75%"}, {"en": "68.25%", "hi": "68.25%"}, {"en": "31.75%", "hi": "31.75%"}]}, {"id": "physics-system-particles-rotation_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.89", "hi": "32.89"}, {"en": "8.95", "hi": "8.95"}, {"en": "17.89", "hi": "17.89"}, {"en": "35.78", "hi": "35.78"}]}, {"id": "physics-system-particles-rotation_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (474 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 474 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "532.89 Hz", "hi": "532.89 Hz"}, {"en": "514.89 Hz", "hi": "514.89 Hz"}, {"en": "439.13 Hz", "hi": "439.13 Hz"}, {"en": "474 Hz", "hi": "474 Hz"}]}, {"id": "physics-system-particles-rotation_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.328 m/s²", "hi": "3.328 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.664 m/s²", "hi": "1.664 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}]}, {"id": "physics-system-particles-rotation_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^1 / C^1 with % errors 3.2%, 0.7%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 0.7%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.4%", "hi": "12.4%"}, {"en": "15.2%", "hi": "15.2%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "13.8%", "hi": "13.8%"}]}, {"id": "physics-system-particles-rotation_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "250.0 m", "hi": "250.0 m"}, {"en": "181.1 m", "hi": "181.1 m"}, {"en": "45.27 m", "hi": "45.27 m"}, {"en": "90.55 m", "hi": "90.55 m"}]}, {"id": "physics-system-particles-rotation_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "135.43 N", "hi": "135.43 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "123.43 N", "hi": "123.43 N"}]}, {"id": "physics-system-particles-rotation_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "495.0 kg·m²", "hi": "495.0 kg·m²"}, {"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "594.0 kg·m²", "hi": "594.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 717 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 717 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.19%", "hi": "51.19%"}, {"en": "61.31%", "hi": "61.31%"}, {"en": "36.61%", "hi": "36.61%"}, {"en": "48.81%", "hi": "48.81%"}]}, {"id": "physics-system-particles-rotation_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.61", "hi": "24.61"}, {"en": "64.22", "hi": "64.22"}, {"en": "49.22", "hi": "49.22"}, {"en": "98.44", "hi": "98.44"}]}, {"id": "physics-system-particles-rotation_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (316 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 316 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "387.87 Hz", "hi": "387.87 Hz"}, {"en": "266.6 Hz", "hi": "266.6 Hz"}, {"en": "316 Hz", "hi": "316 Hz"}, {"en": "405.87 Hz", "hi": "405.87 Hz"}]}, {"id": "physics-system-particles-rotation_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}]}, {"id": "physics-system-particles-rotation_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^3 / C^2 with % errors 0.8%, 0.7%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 0.7%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.8%", "hi": "1.8%"}, {"en": "0.7%", "hi": "0.7%"}, {"en": "3.5%", "hi": "3.5%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-system-particles-rotation_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "54.45 m", "hi": "54.45 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "54.45 m (alt 1)", "hi": "54.45 m (alt 1)"}, {"en": "27.23 m", "hi": "27.23 m"}]}, {"id": "physics-system-particles-rotation_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "295 N", "hi": "295 N"}, {"en": "223.73 N", "hi": "223.73 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "235.73 N", "hi": "235.73 N"}]}, {"id": "physics-system-particles-rotation_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "2.0 kg·m²", "hi": "2.0 kg·m²"}, {"en": "1.0 kg·m²", "hi": "1.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1159 K and 280 K. Its maximum efficiency is:", "hi": "[JEE Main] 1159 K व 280 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "88.34%", "hi": "88.34%"}, {"en": "24.16%", "hi": "24.16%"}, {"en": "75.84%", "hi": "75.84%"}, {"en": "56.88%", "hi": "56.88%"}]}, {"id": "physics-system-particles-rotation_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.6", "hi": "27.6"}, {"en": "6.3", "hi": "6.3"}, {"en": "12.6", "hi": "12.6"}, {"en": "25.2", "hi": "25.2"}]}, {"id": "physics-system-particles-rotation_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 52 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 52 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "549.9 Hz", "hi": "549.9 Hz"}, {"en": "748.47 Hz", "hi": "748.47 Hz"}, {"en": "766.47 Hz", "hi": "766.47 Hz"}, {"en": "634 Hz", "hi": "634 Hz"}]}, {"id": "physics-system-particles-rotation_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}]}, {"id": "physics-system-particles-rotation_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^4 / C^2 with % errors 0.5%, 1.8%, 3.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 1.8%, 3.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.2%", "hi": "16.2%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "1.8%", "hi": "1.8%"}]}, {"id": "physics-system-particles-rotation_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "17.11 m", "hi": "17.11 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "68.46 m", "hi": "68.46 m"}, {"en": "34.23 m", "hi": "34.23 m"}]}, {"id": "physics-system-particles-rotation_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "133.33 N", "hi": "133.33 N"}, {"en": "145.33 N", "hi": "145.33 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "240 N", "hi": "240 N"}]}, {"id": "physics-system-particles-rotation_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "425.25 kg·m²", "hi": "425.25 kg·m²"}, {"en": "2126.25 kg·m²", "hi": "2126.25 kg·m²"}, {"en": "850.5 kg·m²", "hi": "850.5 kg·m²"}, {"en": "2551.5 kg·m²", "hi": "2551.5 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1123 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 1123 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.02%", "hi": "25.02%"}, {"en": "74.98%", "hi": "74.98%"}, {"en": "56.23%", "hi": "56.23%"}, {"en": "87.48%", "hi": "87.48%"}]}, {"id": "physics-system-particles-rotation_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.21", "hi": "10.21"}, {"en": "35.41", "hi": "35.41"}, {"en": "40.82", "hi": "40.82"}, {"en": "20.41", "hi": "20.41"}]}, {"id": "physics-system-particles-rotation_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (720 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 720 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "794.81 Hz", "hi": "794.81 Hz"}, {"en": "658.06 Hz", "hi": "658.06 Hz"}, {"en": "812.81 Hz", "hi": "812.81 Hz"}, {"en": "720 Hz", "hi": "720 Hz"}]}, {"id": "physics-system-particles-rotation_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}]}, {"id": "physics-system-particles-rotation_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^5 B^1 / C^3 with % errors 1.7%, 2.7%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^5 B^1 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 2.7%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.8%", "hi": "6.8%"}, {"en": "19.8%", "hi": "19.8%"}, {"en": "18.4%", "hi": "18.4%"}, {"en": "13.0%", "hi": "13.0%"}]}, {"id": "physics-system-particles-rotation_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 44 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 44 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "180.63 m", "hi": "180.63 m"}, {"en": "90.31 m", "hi": "90.31 m"}, {"en": "361.26 m", "hi": "361.26 m"}, {"en": "193.6 m", "hi": "193.6 m"}]}, {"id": "physics-system-particles-rotation_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.43 N", "hi": "183.43 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "171.43 N", "hi": "171.43 N"}]}, {"id": "physics-system-particles-rotation_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "76.0 kg·m²", "hi": "76.0 kg·m²"}, {"en": "380.0 kg·m²", "hi": "380.0 kg·m²"}, {"en": "152.0 kg·m²", "hi": "152.0 kg·m²"}, {"en": "456.0 kg·m²", "hi": "456.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 847 K and 313 K. Its maximum efficiency is:", "hi": "[JEE Main] 847 K व 313 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.29%", "hi": "47.29%"}, {"en": "75.55%", "hi": "75.55%"}, {"en": "36.95%", "hi": "36.95%"}, {"en": "63.05%", "hi": "63.05%"}]}, {"id": "physics-system-particles-rotation_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.66", "hi": "16.66"}, {"en": "66.66", "hi": "66.66"}, {"en": "33.33", "hi": "33.33"}, {"en": "48.33", "hi": "48.33"}]}, {"id": "physics-system-particles-rotation_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (432 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 432 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "554.06 Hz", "hi": "554.06 Hz"}, {"en": "536.06 Hz", "hi": "536.06 Hz"}, {"en": "432 Hz", "hi": "432 Hz"}, {"en": "361.77 Hz", "hi": "361.77 Hz"}]}, {"id": "physics-system-particles-rotation_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-system-particles-rotation_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^2 / C^1 with % errors 0.9%, 2.0%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.9%, 2.0%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "8.9%", "hi": "8.9%"}, {"en": "0.9%", "hi": "0.9%"}, {"en": "10.3%", "hi": "10.3%"}]}, {"id": "physics-system-particles-rotation_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "215 N", "hi": "215 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "200.84 N", "hi": "200.84 N"}, {"en": "188.84 N", "hi": "188.84 N"}]}, {"id": "physics-system-particles-rotation_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "675.0 kg·m²", "hi": "675.0 kg·m²"}, {"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 819 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 819 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.01%", "hi": "51.01%"}, {"en": "68.01%", "hi": "68.01%"}, {"en": "80.51%", "hi": "80.51%"}, {"en": "31.99%", "hi": "31.99%"}]}, {"id": "physics-system-particles-rotation_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 8 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 8 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "131.93", "hi": "131.93"}, {"en": "58.47", "hi": "58.47"}, {"en": "116.93", "hi": "116.93"}, {"en": "233.86", "hi": "233.86"}]}, {"id": "physics-system-particles-rotation_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (857 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 857 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "857 Hz", "hi": "857 Hz"}, {"en": "813.91 Hz", "hi": "813.91 Hz"}, {"en": "922.91 Hz", "hi": "922.91 Hz"}, {"en": "904.91 Hz", "hi": "904.91 Hz"}]}, {"id": "physics-system-particles-rotation_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}]}, {"id": "physics-system-particles-rotation_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^6 B^4 / C^1 with % errors 3.4%, 2.7%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 2.7%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "34.3%", "hi": "34.3%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "11.3%", "hi": "11.3%"}, {"en": "32.9%", "hi": "32.9%"}]}, {"id": "physics-system-particles-rotation_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "116.62 m", "hi": "116.62 m"}, {"en": "29.16 m", "hi": "29.16 m"}, {"en": "58.31 m", "hi": "58.31 m"}, {"en": "62.5 m", "hi": "62.5 m"}]}, {"id": "physics-system-particles-rotation_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "117.21 N", "hi": "117.21 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "129.21 N", "hi": "129.21 N"}]}, {"id": "physics-system-particles-rotation_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2794.5 kg·m²", "hi": "2794.5 kg·m²"}, {"en": "465.75 kg·m²", "hi": "465.75 kg·m²"}, {"en": "931.5 kg·m²", "hi": "931.5 kg·m²"}, {"en": "2328.75 kg·m²", "hi": "2328.75 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1045 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 1045 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.04%", "hi": "79.04%"}, {"en": "59.28%", "hi": "59.28%"}, {"en": "20.96%", "hi": "20.96%"}, {"en": "91.54%", "hi": "91.54%"}]}, {"id": "physics-system-particles-rotation_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.87", "hi": "21.87"}, {"en": "87.48", "hi": "87.48"}, {"en": "43.74", "hi": "43.74"}, {"en": "58.74", "hi": "58.74"}]}, {"id": "physics-system-particles-rotation_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (310 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 310 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "398.51 Hz", "hi": "398.51 Hz"}, {"en": "261.54 Hz", "hi": "261.54 Hz"}, {"en": "310 Hz", "hi": "310 Hz"}, {"en": "380.51 Hz", "hi": "380.51 Hz"}]}, {"id": "physics-system-particles-rotation_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}]}, {"id": "physics-system-particles-rotation_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^5 / C^3 with % errors 2.4%, 0.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 0.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.9%", "hi": "3.9%"}, {"en": "10.9%", "hi": "10.9%"}, {"en": "14.9%", "hi": "14.9%"}, {"en": "16.3%", "hi": "16.3%"}]}, {"id": "physics-system-particles-rotation_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.85 m", "hi": "0.85 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "1.71 m", "hi": "1.71 m"}, {"en": "3.42 m", "hi": "3.42 m"}]}, {"id": "physics-system-particles-rotation_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.6 N", "hi": "147.6 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "159.6 N", "hi": "159.6 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-system-particles-rotation_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1093.5 kg·m²", "hi": "1093.5 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "911.25 kg·m²", "hi": "911.25 kg·m²"}, {"en": "182.25 kg·m²", "hi": "182.25 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1082 K and 202 K. Its maximum efficiency is:", "hi": "[JEE Main] 1082 K व 202 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "93.83%", "hi": "93.83%"}, {"en": "18.67%", "hi": "18.67%"}, {"en": "61.0%", "hi": "61.0%"}, {"en": "81.33%", "hi": "81.33%"}]}, {"id": "physics-system-particles-rotation_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "46.28", "hi": "46.28"}, {"en": "38.14", "hi": "38.14"}, {"en": "23.14", "hi": "23.14"}, {"en": "11.57", "hi": "11.57"}]}, {"id": "physics-system-particles-rotation_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (480 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 480 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "480 Hz", "hi": "480 Hz"}, {"en": "429.47 Hz", "hi": "429.47 Hz"}, {"en": "544.0 Hz", "hi": "544.0 Hz"}, {"en": "562.0 Hz", "hi": "562.0 Hz"}]}, {"id": "physics-system-particles-rotation_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}]}, {"id": "physics-system-particles-rotation_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^4 B^5 / C^2 with % errors 0.3%, 3.0%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^4 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 3.0%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.4%", "hi": "20.4%"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "11.0%", "hi": "11.0%"}]}, {"id": "physics-system-particles-rotation_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.43 N", "hi": "183.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "171.43 N", "hi": "171.43 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-system-particles-rotation_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1185 K and 251 K. Its maximum efficiency is:", "hi": "[JEE Main] 1185 K व 251 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.32%", "hi": "91.32%"}, {"en": "21.18%", "hi": "21.18%"}, {"en": "59.11%", "hi": "59.11%"}, {"en": "78.82%", "hi": "78.82%"}]}, {"id": "physics-system-particles-rotation_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "157.46", "hi": "157.46"}, {"en": "93.73", "hi": "93.73"}, {"en": "39.37", "hi": "39.37"}, {"en": "78.73", "hi": "78.73"}]}, {"id": "physics-system-particles-rotation_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (942 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 942 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "942 Hz", "hi": "942 Hz"}, {"en": "1100.03 Hz", "hi": "1100.03 Hz"}, {"en": "834.06 Hz", "hi": "834.06 Hz"}, {"en": "1082.03 Hz", "hi": "1082.03 Hz"}]}, {"id": "physics-system-particles-rotation_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.353 m/s²", "hi": "2.353 m/s²"}, {"en": "2.666 m/s²", "hi": "2.666 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}]}, {"id": "physics-system-particles-rotation_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^1 B^3 / C^4 with % errors 3.1%, 3.2%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^1 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.1%, 3.2%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "21.5%", "hi": "21.5%"}, {"en": "22.9%", "hi": "22.9%"}]}, {"id": "physics-system-particles-rotation_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.45 m (alt 1)", "hi": "8.45 m (alt 1)"}, {"en": "4.22 m", "hi": "4.22 m"}, {"en": "8.45 m", "hi": "8.45 m"}, {"en": "16.9 m", "hi": "16.9 m"}]}, {"id": "physics-system-particles-rotation_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "169.58 N", "hi": "169.58 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "157.58 N", "hi": "157.58 N"}]}, {"id": "physics-system-particles-rotation_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 983 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 983 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.01%", "hi": "55.01%"}, {"en": "73.35%", "hi": "73.35%"}, {"en": "85.85%", "hi": "85.85%"}, {"en": "26.65%", "hi": "26.65%"}]}, {"id": "physics-system-particles-rotation_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.88", "hi": "55.88"}, {"en": "13.97", "hi": "13.97"}, {"en": "27.94", "hi": "27.94"}, {"en": "42.94", "hi": "42.94"}]}, {"id": "physics-system-particles-rotation_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (268 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 268 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "360.56 Hz", "hi": "360.56 Hz"}, {"en": "220.1 Hz", "hi": "220.1 Hz"}, {"en": "342.56 Hz", "hi": "342.56 Hz"}, {"en": "268 Hz", "hi": "268 Hz"}]}, {"id": "physics-system-particles-rotation_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.838 m/s²", "hi": "2.838 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.419 m/s²", "hi": "1.419 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}]}, {"id": "physics-system-particles-rotation_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^3 B^1 / C^2 with % errors 0.5%, 0.5%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^3 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 0.5%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.0%", "hi": "10.0%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "7.6%", "hi": "7.6%"}, {"en": "8.6%", "hi": "8.6%"}]}, {"id": "physics-system-particles-rotation_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "39.86 m", "hi": "39.86 m"}, {"en": "79.72 m", "hi": "79.72 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "19.93 m", "hi": "19.93 m"}]}, {"id": "physics-system-particles-rotation_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "169.71 N", "hi": "169.71 N"}, {"en": "157.71 N", "hi": "157.71 N"}]}, {"id": "physics-system-particles-rotation_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}]}, {"id": "physics-system-particles-rotation_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 506 K and 269 K. Its maximum efficiency is:", "hi": "[JEE Main] 506 K व 269 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.84%", "hi": "46.84%"}, {"en": "35.13%", "hi": "35.13%"}, {"en": "53.16%", "hi": "53.16%"}, {"en": "59.34%", "hi": "59.34%"}]}, {"id": "physics-system-particles-rotation_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.16", "hi": "15.16"}, {"en": "22.58", "hi": "22.58"}, {"en": "7.58", "hi": "7.58"}, {"en": "3.79", "hi": "3.79"}]}, {"id": "physics-system-particles-rotation_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (312 Hz) approaches a stationary listener at 46 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 312 Hz ध्वनि स्रोत 46 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "360.82 Hz", "hi": "360.82 Hz"}, {"en": "274.82 Hz", "hi": "274.82 Hz"}, {"en": "378.82 Hz", "hi": "378.82 Hz"}, {"en": "312 Hz", "hi": "312 Hz"}]}, {"id": "physics-system-particles-rotation_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For System of Particles and Rotational Motion: if Z = A^2 B^1 / C^2 with % errors 3.5%, 2.1%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] कणों का निकाय तथा घूर्णन गति: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.5%, 2.1%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.1%", "hi": "12.1%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "13.5%", "hi": "13.5%"}]}, {"id": "physics-system-particles-rotation_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "73.34 m", "hi": "73.34 m"}, {"en": "146.68 m", "hi": "146.68 m"}, {"en": "36.67 m", "hi": "36.67 m"}, {"en": "202.5 m", "hi": "202.5 m"}]}], "answerKeys": {"physics-system-particles-rotation_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 12 cos53°, R = v_top²/g = 5.22 m.", "hi": "R = (u cos53°)²/g = 5.22 m।"}, "steps": {"en": ["At peak, v = 12 cos53°.", "R = v²/10 = 5.22 m."], "hi": ["शीर्ष पर v = 12 cos53°।", "R = 5.22 m।"]}}, "physics-system-particles-rotation_Q002": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 118.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 118.22 N।"]}}, "physics-system-particles-rotation_Q003": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 312.5 kg·m².", "hi": "I = 1.25 MR² = 312.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 312.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 312.5 kg·m²।"]}}, "physics-system-particles-rotation_Q004": {"correctOption": 1, "explanation": {"en": "η = (1 − 285/581)×100% = 50.95%.", "hi": "η = (1 − 285/581)×100% = 50.95%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 50.95%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 50.95%।"]}}, "physics-system-particles-rotation_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.21.", "hi": "Q = (1/R)√(L/C) = 22.21।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.21."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.21।"]}}, "physics-system-particles-rotation_Q006": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 709.72 Hz.", "hi": "f′ = 709.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 709.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 709.72 Hz।"]}}, "physics-system-particles-rotation_Q007": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.208 m/s².", "hi": "a_w = 3.208 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.208 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.208 m/s²।"]}}, "physics-system-particles-rotation_Q008": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.5%) + 3(2.4%) + 3(2.8%) = 17.6%.", "hi": "ΔZ/Z = 17.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.5)+3(2.4)+3(2.8).", "Total = 17.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.6%।"]}}, "physics-system-particles-rotation_Q009": {"correctOption": 2, "explanation": {"en": "v_top = 64 cos75°, R = v_top²/g = 27.44 m.", "hi": "R = (u cos75°)²/g = 27.44 m।"}, "steps": {"en": ["At peak, v = 64 cos75°.", "R = v²/10 = 27.44 m."], "hi": ["शीर्ष पर v = 64 cos75°।", "R = 27.44 m।"]}}, "physics-system-particles-rotation_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 180.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 180.0 N।"]}}, "physics-system-particles-rotation_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 140.0 kg·m².", "hi": "I = 1.25 MR² = 140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 140.0 kg·m²।"]}}, "physics-system-particles-rotation_Q012": {"correctOption": 3, "explanation": {"en": "η = (1 − 330/795)×100% = 58.49%.", "hi": "η = (1 − 330/795)×100% = 58.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.49%।"]}}, "physics-system-particles-rotation_Q013": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 81.34.", "hi": "Q = (1/R)√(L/C) = 81.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 81.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 81.34।"]}}, "physics-system-particles-rotation_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 383.91 Hz.", "hi": "f′ = 383.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 383.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 383.91 Hz।"]}}, "physics-system-particles-rotation_Q015": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.328 m/s².", "hi": "a_w = 0.328 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.328 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.328 m/s²।"]}}, "physics-system-particles-rotation_Q016": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(0.6%) + 3(3.0%) + 4(2.5%) = 22.0%.", "hi": "ΔZ/Z = 22.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.6)+3(3.0)+4(2.5).", "Total = 22.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.0%।"]}}, "physics-system-particles-rotation_Q017": {"correctOption": 1, "explanation": {"en": "v_top = 56 cos53°, R = v_top²/g = 113.58 m.", "hi": "R = (u cos53°)²/g = 113.58 m।"}, "steps": {"en": ["At peak, v = 56 cos53°.", "R = v²/10 = 113.58 m."], "hi": ["शीर्ष पर v = 56 cos53°।", "R = 113.58 m।"]}}, "physics-system-particles-rotation_Q018": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 214.35 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 214.35 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 214.35 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 214.35 N।"]}}, "physics-system-particles-rotation_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 428.75 kg·m².", "hi": "I = 1.25 MR² = 428.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 428.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 428.75 kg·m²।"]}}, "physics-system-particles-rotation_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 385/1081)×100% = 64.38%.", "hi": "η = (1 − 385/1081)×100% = 64.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.38%।"]}}, "physics-system-particles-rotation_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 158.11.", "hi": "Q = (1/R)√(L/C) = 158.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 158.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 158.11।"]}}, "physics-system-particles-rotation_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 795.16 Hz.", "hi": "f′ = 795.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 795.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 795.16 Hz।"]}}, "physics-system-particles-rotation_Q023": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.124 m/s².", "hi": "a_w = 4.124 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.124 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.124 m/s²।"]}}, "physics-system-particles-rotation_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.5%) + 2(1.2%) + 1(3.4%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.5)+2(1.2)+1(3.4).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-system-particles-rotation_Q025": {"correctOption": 0, "explanation": {"en": "v_top = 48 cos15°, R = v_top²/g = 214.97 m.", "hi": "R = (u cos15°)²/g = 214.97 m।"}, "steps": {"en": ["At peak, v = 48 cos15°.", "R = v²/10 = 214.97 m."], "hi": ["शीर्ष पर v = 48 cos15°।", "R = 214.97 m।"]}}, "physics-system-particles-rotation_Q026": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 73.47 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 73.47 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 73.47 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 73.47 N।"]}}, "physics-system-particles-rotation_Q027": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-system-particles-rotation_Q028": {"correctOption": 1, "explanation": {"en": "η = (1 − 316/1160)×100% = 72.76%.", "hi": "η = (1 − 316/1160)×100% = 72.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.76%।"]}}, "physics-system-particles-rotation_Q029": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 23.47.", "hi": "Q = (1/R)√(L/C) = 23.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.47।"]}}, "physics-system-particles-rotation_Q030": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 299.66 Hz.", "hi": "f′ = 299.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 299.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 299.66 Hz।"]}}, "physics-system-particles-rotation_Q031": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.52 m/s².", "hi": "a_w = 1.52 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.52 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.52 m/s²।"]}}, "physics-system-particles-rotation_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(0.4%) + 4(2.0%) + 3(3.2%) = 18.0%.", "hi": "ΔZ/Z = 18.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.4)+4(2.0)+3(3.2).", "Total = 18.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.0%।"]}}, "physics-system-particles-rotation_Q033": {"correctOption": 1, "explanation": {"en": "v_top = 23 cos45°, R = v_top²/g = 26.45 m.", "hi": "R = (u cos45°)²/g = 26.45 m।"}, "steps": {"en": ["At peak, v = 23 cos45°.", "R = v²/10 = 26.45 m."], "hi": ["शीर्ष पर v = 23 cos45°।", "R = 26.45 m।"]}}, "physics-system-particles-rotation_Q034": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.33 N।"]}}, "physics-system-particles-rotation_Q035": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1125.0 kg·m².", "hi": "I = 1.25 MR² = 1125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1125.0 kg·m²।"]}}, "physics-system-particles-rotation_Q036": {"correctOption": 1, "explanation": {"en": "η = (1 − 208/852)×100% = 75.59%.", "hi": "η = (1 − 208/852)×100% = 75.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.59%।"]}}, "physics-system-particles-rotation_Q037": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 79.06.", "hi": "Q = (1/R)√(L/C) = 79.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 79.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 79.06।"]}}, "physics-system-particles-rotation_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 461.98 Hz.", "hi": "f′ = 461.98 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 461.98 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 461.98 Hz।"]}}, "physics-system-particles-rotation_Q039": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.5 m/s².", "hi": "a_w = 2.5 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.5 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.5 m/s²।"]}}, "physics-system-particles-rotation_Q040": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.4%) + 2(2.4%) + 2(1.8%) = 15.2%.", "hi": "ΔZ/Z = 15.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.4)+2(2.4)+2(1.8).", "Total = 15.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.2%।"]}}, "physics-system-particles-rotation_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos53°, R = v_top²/g = 49.58 m.", "hi": "R = (u cos53°)²/g = 49.58 m।"}, "steps": {"en": ["At peak, v = 37 cos53°.", "R = v²/10 = 49.58 m."], "hi": ["शीर्ष पर v = 37 cos53°।", "R = 49.58 m।"]}}, "physics-system-particles-rotation_Q042": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.39 N।"]}}, "physics-system-particles-rotation_Q043": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-system-particles-rotation_Q044": {"correctOption": 3, "explanation": {"en": "η = (1 − 313/1079)×100% = 70.99%.", "hi": "η = (1 − 313/1079)×100% = 70.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.99%।"]}}, "physics-system-particles-rotation_Q045": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 28.78.", "hi": "Q = (1/R)√(L/C) = 28.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.78।"]}}, "physics-system-particles-rotation_Q046": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 771.11 Hz.", "hi": "f′ = 771.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 771.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 771.11 Hz।"]}}, "physics-system-particles-rotation_Q047": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.794 m/s².", "hi": "a_w = 2.794 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.794 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.794 m/s²।"]}}, "physics-system-particles-rotation_Q048": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(3.4%) + 3(1.1%) + 1(2.8%) = 9.5%.", "hi": "ΔZ/Z = 9.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.4)+3(1.1)+1(2.8).", "Total = 9.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.5%।"]}}, "physics-system-particles-rotation_Q049": {"correctOption": 3, "explanation": {"en": "v_top = 56 cos15°, R = v_top²/g = 292.59 m.", "hi": "R = (u cos15°)²/g = 292.59 m।"}, "steps": {"en": ["At peak, v = 56 cos15°.", "R = v²/10 = 292.59 m."], "hi": ["शीर्ष पर v = 56 cos15°।", "R = 292.59 m।"]}}, "physics-system-particles-rotation_Q050": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.0 N।"]}}, "physics-system-particles-rotation_Q051": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-system-particles-rotation_Q052": {"correctOption": 0, "explanation": {"en": "η = (1 − 264/810)×100% = 67.41%.", "hi": "η = (1 − 264/810)×100% = 67.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.41%।"]}}, "physics-system-particles-rotation_Q053": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 46.58.", "hi": "Q = (1/R)√(L/C) = 46.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 46.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 46.58।"]}}, "physics-system-particles-rotation_Q054": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 774.57 Hz.", "hi": "f′ = 774.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 774.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 774.57 Hz।"]}}, "physics-system-particles-rotation_Q055": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 6.306 m/s².", "hi": "a_w = 6.306 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 6.306 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 6.306 m/s²।"]}}, "physics-system-particles-rotation_Q056": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 1(2.2%) + 2(2.8%) = 9.2%.", "hi": "ΔZ/Z = 9.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+1(2.2)+2(2.8).", "Total = 9.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.2%।"]}}, "physics-system-particles-rotation_Q057": {"correctOption": 0, "explanation": {"en": "v_top = 52 cos37°, R = v_top²/g = 172.47 m.", "hi": "R = (u cos37°)²/g = 172.47 m।"}, "steps": {"en": ["At peak, v = 52 cos37°.", "R = v²/10 = 172.47 m."], "hi": ["शीर्ष पर v = 52 cos37°।", "R = 172.47 m।"]}}, "physics-system-particles-rotation_Q058": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.22 N।"]}}, "physics-system-particles-rotation_Q059": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 12.5 kg·m².", "hi": "I = 1.25 MR² = 12.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 12.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 12.5 kg·m²।"]}}, "physics-system-particles-rotation_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 241/787)×100% = 69.38%.", "hi": "η = (1 − 241/787)×100% = 69.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.38%।"]}}, "physics-system-particles-rotation_Q061": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 32.89.", "hi": "Q = (1/R)√(L/C) = 32.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.89।"]}}, "physics-system-particles-rotation_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 768.23 Hz.", "hi": "f′ = 768.23 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 768.23 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 768.23 Hz।"]}}, "physics-system-particles-rotation_Q063": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-system-particles-rotation_Q064": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(0.5%) + 1(1.4%) + 1(0.9%) = 4.3%.", "hi": "ΔZ/Z = 4.3%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.5)+1(1.4)+1(0.9).", "Total = 4.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.3%।"]}}, "physics-system-particles-rotation_Q065": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos60°, R = v_top²/g = 67.6 m.", "hi": "R = (u cos60°)²/g = 67.6 m।"}, "steps": {"en": ["At peak, v = 52 cos60°.", "R = v²/10 = 67.6 m."], "hi": ["शीर्ष पर v = 52 cos60°।", "R = 67.6 m।"]}}, "physics-system-particles-rotation_Q066": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 70.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 70.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 70.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 70.59 N।"]}}, "physics-system-particles-rotation_Q067": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 135.0 kg·m².", "hi": "I = 1.25 MR² = 135.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 135.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 135.0 kg·m²।"]}}, "physics-system-particles-rotation_Q068": {"correctOption": 0, "explanation": {"en": "η = (1 − 392/518)×100% = 24.32%.", "hi": "η = (1 − 392/518)×100% = 24.32%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 24.32%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 24.32%।"]}}, "physics-system-particles-rotation_Q069": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 264.58.", "hi": "Q = (1/R)√(L/C) = 264.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 264.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 264.58।"]}}, "physics-system-particles-rotation_Q070": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 682.36 Hz.", "hi": "f′ = 682.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 682.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 682.36 Hz।"]}}, "physics-system-particles-rotation_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.667 m/s².", "hi": "a_w = 1.667 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.667 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.667 m/s²।"]}}, "physics-system-particles-rotation_Q072": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.9%) + 1(1.4%) + 1(0.9%) = 4.1%.", "hi": "ΔZ/Z = 4.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.9)+1(1.4)+1(0.9).", "Total = 4.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.1%।"]}}, "physics-system-particles-rotation_Q073": {"correctOption": 1, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-system-particles-rotation_Q074": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 98.82 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 98.82 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 98.82 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 98.82 N।"]}}, "physics-system-particles-rotation_Q075": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 281.25 kg·m².", "hi": "I = 1.25 MR² = 281.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 281.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 281.25 kg·m²।"]}}, "physics-system-particles-rotation_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 339/496)×100% = 31.65%.", "hi": "η = (1 − 339/496)×100% = 31.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 31.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 31.65%।"]}}, "physics-system-particles-rotation_Q077": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 11.29.", "hi": "Q = (1/R)√(L/C) = 11.29।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.29."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.29।"]}}, "physics-system-particles-rotation_Q078": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 558.9 Hz.", "hi": "f′ = 558.9 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 558.9 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 558.9 Hz।"]}}, "physics-system-particles-rotation_Q079": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-system-particles-rotation_Q080": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.5%) + 1(1.2%) + 1(0.7%) = 4.4%.", "hi": "ΔZ/Z = 4.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.5)+1(1.2)+1(0.7).", "Total = 4.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.4%।"]}}, "physics-system-particles-rotation_Q081": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos15°, R = v_top²/g = 9.33 m.", "hi": "R = (u cos15°)²/g = 9.33 m।"}, "steps": {"en": ["At peak, v = 10 cos15°.", "R = v²/10 = 9.33 m."], "hi": ["शीर्ष पर v = 10 cos15°।", "R = 9.33 m।"]}}, "physics-system-particles-rotation_Q082": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-system-particles-rotation_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 260.0 kg·m².", "hi": "I = 1.25 MR² = 260.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 260.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 260.0 kg·m²।"]}}, "physics-system-particles-rotation_Q084": {"correctOption": 1, "explanation": {"en": "η = (1 − 238/1099)×100% = 78.34%.", "hi": "η = (1 − 238/1099)×100% = 78.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.34%।"]}}, "physics-system-particles-rotation_Q085": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.5.", "hi": "Q = (1/R)√(L/C) = 15.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.5।"]}}, "physics-system-particles-rotation_Q086": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 764.36 Hz.", "hi": "f′ = 764.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 764.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 764.36 Hz।"]}}, "physics-system-particles-rotation_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-system-particles-rotation_Q088": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.4%) + 3(2.3%) + 2(0.3%) = 12.3%.", "hi": "ΔZ/Z = 12.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.4)+3(2.3)+2(0.3).", "Total = 12.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.3%।"]}}, "physics-system-particles-rotation_Q089": {"correctOption": 2, "explanation": {"en": "v_top = 25 cos45°, R = v_top²/g = 31.25 m.", "hi": "R = (u cos45°)²/g = 31.25 m।"}, "steps": {"en": ["At peak, v = 25 cos45°.", "R = v²/10 = 31.25 m."], "hi": ["शीर्ष पर v = 25 cos45°।", "R = 31.25 m।"]}}, "physics-system-particles-rotation_Q090": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.6 N।"]}}, "physics-system-particles-rotation_Q091": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 480.0 kg·m².", "hi": "I = 1.25 MR² = 480.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 480.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 480.0 kg·m²।"]}}, "physics-system-particles-rotation_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 205/789)×100% = 74.02%.", "hi": "η = (1 − 205/789)×100% = 74.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.02%।"]}}, "physics-system-particles-rotation_Q093": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.55.", "hi": "Q = (1/R)√(L/C) = 7.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.55।"]}}, "physics-system-particles-rotation_Q094": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1247.55 Hz.", "hi": "f′ = 1247.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1247.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1247.55 Hz।"]}}, "physics-system-particles-rotation_Q095": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-system-particles-rotation_Q096": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 2(0.9%) + 4(3.1%) = 25.0%.", "hi": "ΔZ/Z = 25.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+2(0.9)+4(3.1).", "Total = 25.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.0%।"]}}, "physics-system-particles-rotation_Q097": {"correctOption": 2, "explanation": {"en": "v_top = 24 cos37°, R = v_top²/g = 36.74 m.", "hi": "R = (u cos37°)²/g = 36.74 m।"}, "steps": {"en": ["At peak, v = 24 cos37°.", "R = v²/10 = 36.74 m."], "hi": ["शीर्ष पर v = 24 cos37°।", "R = 36.74 m।"]}}, "physics-system-particles-rotation_Q098": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 96.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 96.77 N।"]}}, "physics-system-particles-rotation_Q099": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 146.25 kg·m².", "hi": "I = 1.25 MR² = 146.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 146.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 146.25 kg·m²।"]}}, "physics-system-particles-rotation_Q100": {"correctOption": 1, "explanation": {"en": "η = (1 − 371/628)×100% = 40.92%.", "hi": "η = (1 − 371/628)×100% = 40.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.92%।"]}}, "physics-system-particles-rotation_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 74.43.", "hi": "Q = (1/R)√(L/C) = 74.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 74.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 74.43।"]}}, "physics-system-particles-rotation_Q102": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 627.29 Hz.", "hi": "f′ = 627.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 627.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 627.29 Hz।"]}}, "physics-system-particles-rotation_Q103": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.783 m/s².", "hi": "a_w = 0.783 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.783 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.783 m/s²।"]}}, "physics-system-particles-rotation_Q104": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 3(2.8%) + 3(0.3%) = 28.5%.", "hi": "ΔZ/Z = 28.5%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+3(2.8)+3(0.3).", "Total = 28.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 28.5%।"]}}, "physics-system-particles-rotation_Q105": {"correctOption": 1, "explanation": {"en": "v_top = 48 cos45°, R = v_top²/g = 115.2 m.", "hi": "R = (u cos45°)²/g = 115.2 m।"}, "steps": {"en": ["At peak, v = 48 cos45°.", "R = v²/10 = 115.2 m."], "hi": ["शीर्ष पर v = 48 cos45°।", "R = 115.2 m।"]}}, "physics-system-particles-rotation_Q106": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.8 N।"]}}, "physics-system-particles-rotation_Q107": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 506.25 kg·m².", "hi": "I = 1.25 MR² = 506.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 506.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 506.25 kg·m²।"]}}, "physics-system-particles-rotation_Q108": {"correctOption": 2, "explanation": {"en": "η = (1 − 236/910)×100% = 74.07%.", "hi": "η = (1 − 236/910)×100% = 74.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.07%।"]}}, "physics-system-particles-rotation_Q109": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 35.36.", "hi": "Q = (1/R)√(L/C) = 35.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.36।"]}}, "physics-system-particles-rotation_Q110": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 631.28 Hz.", "hi": "f′ = 631.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 631.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 631.28 Hz।"]}}, "physics-system-particles-rotation_Q111": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.162 m/s².", "hi": "a_w = 1.162 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.162 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.162 m/s²।"]}}, "physics-system-particles-rotation_Q112": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.1%) + 4(2.0%) + 3(2.6%) = 24.2%.", "hi": "ΔZ/Z = 24.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.1)+4(2.0)+3(2.6).", "Total = 24.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.2%।"]}}, "physics-system-particles-rotation_Q113": {"correctOption": 0, "explanation": {"en": "v_top = 37 cos45°, R = v_top²/g = 68.45 m.", "hi": "R = (u cos45°)²/g = 68.45 m।"}, "steps": {"en": ["At peak, v = 37 cos45°.", "R = v²/10 = 68.45 m."], "hi": ["शीर्ष पर v = 37 cos45°।", "R = 68.45 m।"]}}, "physics-system-particles-rotation_Q114": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 117.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 117.33 N।"]}}, "physics-system-particles-rotation_Q115": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 640.0 kg·m².", "hi": "I = 1.25 MR² = 640.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 640.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 640.0 kg·m²।"]}}, "physics-system-particles-rotation_Q116": {"correctOption": 2, "explanation": {"en": "η = (1 − 371/763)×100% = 51.38%.", "hi": "η = (1 − 371/763)×100% = 51.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.38%।"]}}, "physics-system-particles-rotation_Q117": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 6.85.", "hi": "Q = (1/R)√(L/C) = 6.85।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.85."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.85।"]}}, "physics-system-particles-rotation_Q118": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 865.24 Hz.", "hi": "f′ = 865.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 865.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 865.24 Hz।"]}}, "physics-system-particles-rotation_Q119": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.618 m/s².", "hi": "a_w = 1.618 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.618 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.618 m/s²।"]}}, "physics-system-particles-rotation_Q120": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(0.3%) + 3(1.2%) + 2(2.2%) = 9.5%.", "hi": "ΔZ/Z = 9.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.3)+3(1.2)+2(2.2).", "Total = 9.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.5%।"]}}, "physics-system-particles-rotation_Q121": {"correctOption": 0, "explanation": {"en": "v_top = 31 cos15°, R = v_top²/g = 89.66 m.", "hi": "R = (u cos15°)²/g = 89.66 m।"}, "steps": {"en": ["At peak, v = 31 cos15°.", "R = v²/10 = 89.66 m."], "hi": ["शीर्ष पर v = 31 cos15°।", "R = 89.66 m।"]}}, "physics-system-particles-rotation_Q122": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.72 N।"]}}, "physics-system-particles-rotation_Q123": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 120.0 kg·m².", "hi": "I = 1.25 MR² = 120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 120.0 kg·m²।"]}}, "physics-system-particles-rotation_Q124": {"correctOption": 1, "explanation": {"en": "η = (1 − 223/608)×100% = 63.32%.", "hi": "η = (1 − 223/608)×100% = 63.32%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.32%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.32%।"]}}, "physics-system-particles-rotation_Q125": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 8.33.", "hi": "Q = (1/R)√(L/C) = 8.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.33।"]}}, "physics-system-particles-rotation_Q126": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 763.47 Hz.", "hi": "f′ = 763.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 763.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 763.47 Hz।"]}}, "physics-system-particles-rotation_Q127": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-system-particles-rotation_Q128": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.1%) + 3(0.7%) + 4(3.1%) = 18.9%.", "hi": "ΔZ/Z = 18.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.1)+3(0.7)+4(3.1).", "Total = 18.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.9%।"]}}, "physics-system-particles-rotation_Q129": {"correctOption": 0, "explanation": {"en": "v_top = 21 cos15°, R = v_top²/g = 41.15 m.", "hi": "R = (u cos15°)²/g = 41.15 m।"}, "steps": {"en": ["At peak, v = 21 cos15°.", "R = v²/10 = 41.15 m."], "hi": ["शीर्ष पर v = 21 cos15°।", "R = 41.15 m।"]}}, "physics-system-particles-rotation_Q130": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.0 N।"]}}, "physics-system-particles-rotation_Q131": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 156.25 kg·m².", "hi": "I = 1.25 MR² = 156.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 156.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 156.25 kg·m²।"]}}, "physics-system-particles-rotation_Q132": {"correctOption": 3, "explanation": {"en": "η = (1 − 382/1028)×100% = 62.84%.", "hi": "η = (1 − 382/1028)×100% = 62.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.84%।"]}}, "physics-system-particles-rotation_Q133": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 32.14.", "hi": "Q = (1/R)√(L/C) = 32.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.14।"]}}, "physics-system-particles-rotation_Q134": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 555.21 Hz.", "hi": "f′ = 555.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 555.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 555.21 Hz।"]}}, "physics-system-particles-rotation_Q135": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.8%) + 5(2.0%) + 2(0.9%) = 15.8%.", "hi": "ΔZ/Z = 15.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.8)+5(2.0)+2(0.9).", "Total = 15.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.8%।"]}}, "physics-system-particles-rotation_Q136": {"correctOption": 3, "explanation": {"en": "v_top = 59 cos75°, R = v_top²/g = 23.32 m.", "hi": "R = (u cos75°)²/g = 23.32 m।"}, "steps": {"en": ["At peak, v = 59 cos75°.", "R = v²/10 = 23.32 m."], "hi": ["शीर्ष पर v = 59 cos75°।", "R = 23.32 m।"]}}, "physics-system-particles-rotation_Q137": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.02 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.02 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.02 N।"]}}, "physics-system-particles-rotation_Q138": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 593.75 kg·m².", "hi": "I = 1.25 MR² = 593.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 593.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 593.75 kg·m²।"]}}, "physics-system-particles-rotation_Q139": {"correctOption": 1, "explanation": {"en": "η = (1 − 207/948)×100% = 78.16%.", "hi": "η = (1 − 207/948)×100% = 78.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.16%।"]}}, "physics-system-particles-rotation_Q140": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.64.", "hi": "Q = (1/R)√(L/C) = 10.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.64।"]}}, "physics-system-particles-rotation_Q141": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 811.84 Hz.", "hi": "f′ = 811.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 811.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 811.84 Hz।"]}}, "physics-system-particles-rotation_Q142": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.642 m/s².", "hi": "a_w = 0.642 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.642 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.642 m/s²।"]}}, "physics-system-particles-rotation_Q143": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.3%) + 4(2.6%) + 1(0.9%) = 25.1%.", "hi": "ΔZ/Z = 25.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.3)+4(2.6)+1(0.9).", "Total = 25.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.1%।"]}}, "physics-system-particles-rotation_Q144": {"correctOption": 1, "explanation": {"en": "v_top = 26 cos45°, R = v_top²/g = 33.8 m.", "hi": "R = (u cos45°)²/g = 33.8 m।"}, "steps": {"en": ["At peak, v = 26 cos45°.", "R = v²/10 = 33.8 m."], "hi": ["शीर्ष पर v = 26 cos45°।", "R = 33.8 m।"]}}, "physics-system-particles-rotation_Q145": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.64 N।"]}}, "physics-system-particles-rotation_Q146": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 980.0 kg·m².", "hi": "I = 1.25 MR² = 980.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 980.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 980.0 kg·m²।"]}}, "physics-system-particles-rotation_Q147": {"correctOption": 1, "explanation": {"en": "η = (1 − 317/948)×100% = 66.56%.", "hi": "η = (1 − 317/948)×100% = 66.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.56%।"]}}, "physics-system-particles-rotation_Q148": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 21.65.", "hi": "Q = (1/R)√(L/C) = 21.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.65।"]}}, "physics-system-particles-rotation_Q149": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 853.13 Hz.", "hi": "f′ = 853.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 853.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 853.13 Hz।"]}}, "physics-system-particles-rotation_Q150": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-system-particles-rotation_Q151": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 2(3.1%) + 2(1.1%) = 14.2%.", "hi": "ΔZ/Z = 14.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+2(3.1)+2(1.1).", "Total = 14.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.2%।"]}}, "physics-system-particles-rotation_Q152": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos45°, R = v_top²/g = 101.25 m.", "hi": "R = (u cos45°)²/g = 101.25 m।"}, "steps": {"en": ["At peak, v = 45 cos45°.", "R = v²/10 = 101.25 m."], "hi": ["शीर्ष पर v = 45 cos45°।", "R = 101.25 m।"]}}, "physics-system-particles-rotation_Q153": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 69.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 69.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 69.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 69.33 N।"]}}, "physics-system-particles-rotation_Q154": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 180.0 kg·m².", "hi": "I = 1.25 MR² = 180.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 180.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 180.0 kg·m²।"]}}, "physics-system-particles-rotation_Q155": {"correctOption": 1, "explanation": {"en": "η = (1 − 353/800)×100% = 55.88%.", "hi": "η = (1 − 353/800)×100% = 55.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.88%।"]}}, "physics-system-particles-rotation_Q156": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 9.98.", "hi": "Q = (1/R)√(L/C) = 9.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.98।"]}}, "physics-system-particles-rotation_Q157": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 397.93 Hz.", "hi": "f′ = 397.93 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 397.93 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 397.93 Hz।"]}}, "physics-system-particles-rotation_Q158": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-system-particles-rotation_Q159": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.6%) + 2(2.2%) + 3(3.2%) = 16.6%.", "hi": "ΔZ/Z = 16.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.6)+2(2.2)+3(3.2).", "Total = 16.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.6%।"]}}, "physics-system-particles-rotation_Q160": {"correctOption": 1, "explanation": {"en": "v_top = 61 cos30°, R = v_top²/g = 279.08 m.", "hi": "R = (u cos30°)²/g = 279.08 m।"}, "steps": {"en": ["At peak, v = 61 cos30°.", "R = v²/10 = 279.08 m."], "hi": ["शीर्ष पर v = 61 cos30°।", "R = 279.08 m।"]}}, "physics-system-particles-rotation_Q161": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.61 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.61 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.61 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.61 N।"]}}, "physics-system-particles-rotation_Q162": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 375.0 kg·m².", "hi": "I = 1.25 MR² = 375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 375.0 kg·m²।"]}}, "physics-system-particles-rotation_Q163": {"correctOption": 1, "explanation": {"en": "η = (1 − 234/832)×100% = 71.88%.", "hi": "η = (1 − 234/832)×100% = 71.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.88%।"]}}, "physics-system-particles-rotation_Q164": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 5.2.", "hi": "Q = (1/R)√(L/C) = 5.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.2।"]}}, "physics-system-particles-rotation_Q165": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 379.33 Hz.", "hi": "f′ = 379.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 379.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 379.33 Hz।"]}}, "physics-system-particles-rotation_Q166": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.077 m/s².", "hi": "a_w = 3.077 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.077 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.077 m/s²।"]}}, "physics-system-particles-rotation_Q167": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.9%) + 1(1.8%) + 4(1.9%) = 12.3%.", "hi": "ΔZ/Z = 12.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.9)+1(1.8)+4(1.9).", "Total = 12.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.3%।"]}}, "physics-system-particles-rotation_Q168": {"correctOption": 3, "explanation": {"en": "v_top = 17 cos30°, R = v_top²/g = 21.68 m.", "hi": "R = (u cos30°)²/g = 21.68 m।"}, "steps": {"en": ["At peak, v = 17 cos30°.", "R = v²/10 = 21.68 m."], "hi": ["शीर्ष पर v = 17 cos30°।", "R = 21.68 m।"]}}, "physics-system-particles-rotation_Q169": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.72 N।"]}}, "physics-system-particles-rotation_Q170": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3060.0 kg·m².", "hi": "I = 1.25 MR² = 3060.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3060.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3060.0 kg·m²।"]}}, "physics-system-particles-rotation_Q171": {"correctOption": 3, "explanation": {"en": "η = (1 − 400/1157)×100% = 65.43%.", "hi": "η = (1 − 400/1157)×100% = 65.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.43%।"]}}, "physics-system-particles-rotation_Q172": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 54.54.", "hi": "Q = (1/R)√(L/C) = 54.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.54।"]}}, "physics-system-particles-rotation_Q173": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1036.67 Hz.", "hi": "f′ = 1036.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1036.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1036.67 Hz।"]}}, "physics-system-particles-rotation_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 9.623 m/s².", "hi": "a_w = 9.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 9.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 9.623 m/s²।"]}}, "physics-system-particles-rotation_Q175": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 5(1.9%) + 1(1.6%) = 13.5%.", "hi": "ΔZ/Z = 13.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+5(1.9)+1(1.6).", "Total = 13.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.5%।"]}}, "physics-system-particles-rotation_Q176": {"correctOption": 3, "explanation": {"en": "v_top = 62 cos45°, R = v_top²/g = 192.2 m.", "hi": "R = (u cos45°)²/g = 192.2 m।"}, "steps": {"en": ["At peak, v = 62 cos45°.", "R = v²/10 = 192.2 m."], "hi": ["शीर्ष पर v = 62 cos45°।", "R = 192.2 m।"]}}, "physics-system-particles-rotation_Q177": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.51 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.51 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.51 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.51 N।"]}}, "physics-system-particles-rotation_Q178": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 810.0 kg·m².", "hi": "I = 1.25 MR² = 810.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 810.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 810.0 kg·m²।"]}}, "physics-system-particles-rotation_Q179": {"correctOption": 2, "explanation": {"en": "η = (1 − 340/1071)×100% = 68.25%.", "hi": "η = (1 − 340/1071)×100% = 68.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.25%।"]}}, "physics-system-particles-rotation_Q180": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.0.", "hi": "Q = (1/R)√(L/C) = 10.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.0।"]}}, "physics-system-particles-rotation_Q181": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 367.2 Hz.", "hi": "f′ = 367.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 367.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 367.2 Hz।"]}}, "physics-system-particles-rotation_Q182": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-system-particles-rotation_Q183": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(3.4%) + 2(2.1%) + 2(3.3%) = 14.2%.", "hi": "ΔZ/Z = 14.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.4)+2(2.1)+2(3.3).", "Total = 14.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.2%।"]}}, "physics-system-particles-rotation_Q184": {"correctOption": 0, "explanation": {"en": "v_top = 42 cos15°, R = v_top²/g = 164.58 m.", "hi": "R = (u cos15°)²/g = 164.58 m।"}, "steps": {"en": ["At peak, v = 42 cos15°.", "R = v²/10 = 164.58 m."], "hi": ["शीर्ष पर v = 42 cos15°।", "R = 164.58 m।"]}}, "physics-system-particles-rotation_Q185": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.24 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.24 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.24 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.24 N।"]}}, "physics-system-particles-rotation_Q186": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1750.0 kg·m².", "hi": "I = 1.25 MR² = 1750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1750.0 kg·m²।"]}}, "physics-system-particles-rotation_Q187": {"correctOption": 0, "explanation": {"en": "η = (1 − 303/754)×100% = 59.81%.", "hi": "η = (1 − 303/754)×100% = 59.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.81%।"]}}, "physics-system-particles-rotation_Q188": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.32.", "hi": "Q = (1/R)√(L/C) = 9.32।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.32."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.32।"]}}, "physics-system-particles-rotation_Q189": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 945.75 Hz.", "hi": "f′ = 945.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 945.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 945.75 Hz।"]}}, "physics-system-particles-rotation_Q190": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-system-particles-rotation_Q191": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.1%) + 3(1.2%) + 3(0.3%) = 6.7%.", "hi": "ΔZ/Z = 6.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.1)+3(1.2)+3(0.3).", "Total = 6.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.7%।"]}}, "physics-system-particles-rotation_Q192": {"correctOption": 0, "explanation": {"en": "v_top = 37 cos30°, R = v_top²/g = 102.68 m.", "hi": "R = (u cos30°)²/g = 102.68 m।"}, "steps": {"en": ["At peak, v = 37 cos30°.", "R = v²/10 = 102.68 m."], "hi": ["शीर्ष पर v = 37 cos30°।", "R = 102.68 m।"]}}, "physics-system-particles-rotation_Q193": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.73 N।"]}}, "physics-system-particles-rotation_Q194": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1721.25 kg·m².", "hi": "I = 1.25 MR² = 1721.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1721.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1721.25 kg·m²।"]}}, "physics-system-particles-rotation_Q195": {"correctOption": 2, "explanation": {"en": "η = (1 − 362/455)×100% = 20.44%.", "hi": "η = (1 − 362/455)×100% = 20.44%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 20.44%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 20.44%।"]}}, "physics-system-particles-rotation_Q196": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 25.41.", "hi": "Q = (1/R)√(L/C) = 25.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.41।"]}}, "physics-system-particles-rotation_Q197": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1082.05 Hz.", "hi": "f′ = 1082.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1082.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1082.05 Hz।"]}}, "physics-system-particles-rotation_Q198": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.634 m/s².", "hi": "a_w = 1.634 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.634 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.634 m/s²।"]}}, "physics-system-particles-rotation_Q199": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 1(3.3%) + 3(3.0%) = 13.7%.", "hi": "ΔZ/Z = 13.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+1(3.3)+3(3.0).", "Total = 13.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.7%।"]}}, "physics-system-particles-rotation_Q200": {"correctOption": 3, "explanation": {"en": "v_top = 45 cos37°, R = v_top²/g = 129.16 m.", "hi": "R = (u cos37°)²/g = 129.16 m।"}, "steps": {"en": ["At peak, v = 45 cos37°.", "R = v²/10 = 129.16 m."], "hi": ["शीर्ष पर v = 45 cos37°।", "R = 129.16 m।"]}}, "physics-system-particles-rotation_Q201": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 172.55 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 172.55 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 172.55 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 172.55 N।"]}}, "physics-system-particles-rotation_Q202": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 33.75 kg·m².", "hi": "I = 1.25 MR² = 33.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 33.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 33.75 kg·m²।"]}}, "physics-system-particles-rotation_Q203": {"correctOption": 2, "explanation": {"en": "η = (1 − 251/602)×100% = 58.31%.", "hi": "η = (1 − 251/602)×100% = 58.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.31%।"]}}, "physics-system-particles-rotation_Q204": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 31.62.", "hi": "Q = (1/R)√(L/C) = 31.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.62।"]}}, "physics-system-particles-rotation_Q205": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 528.04 Hz.", "hi": "f′ = 528.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 528.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 528.04 Hz।"]}}, "physics-system-particles-rotation_Q206": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-system-particles-rotation_Q207": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(1.6%) + 3(0.5%) + 1(1.9%) = 8.2%.", "hi": "ΔZ/Z = 8.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.6)+3(0.5)+1(1.9).", "Total = 8.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.2%।"]}}, "physics-system-particles-rotation_Q208": {"correctOption": 3, "explanation": {"en": "v_top = 15 cos15°, R = v_top²/g = 20.99 m.", "hi": "R = (u cos15°)²/g = 20.99 m।"}, "steps": {"en": ["At peak, v = 15 cos15°.", "R = v²/10 = 20.99 m."], "hi": ["शीर्ष पर v = 15 cos15°।", "R = 20.99 m।"]}}, "physics-system-particles-rotation_Q209": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.26 N।"]}}, "physics-system-particles-rotation_Q210": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 85.0 kg·m².", "hi": "I = 1.25 MR² = 85.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 85.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 85.0 kg·m²।"]}}, "physics-system-particles-rotation_Q211": {"correctOption": 2, "explanation": {"en": "η = (1 − 357/1086)×100% = 67.13%.", "hi": "η = (1 − 357/1086)×100% = 67.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.13%।"]}}, "physics-system-particles-rotation_Q212": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 45.18.", "hi": "Q = (1/R)√(L/C) = 45.18।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 45.18."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 45.18।"]}}, "physics-system-particles-rotation_Q213": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1067.08 Hz.", "hi": "f′ = 1067.08 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1067.08 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1067.08 Hz।"]}}, "physics-system-particles-rotation_Q214": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.294 m/s².", "hi": "a_w = 0.294 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.294 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.294 m/s²।"]}}, "physics-system-particles-rotation_Q215": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.9%) + 1(3.0%) + 2(2.9%) = 23.3%.", "hi": "ΔZ/Z = 23.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.9)+1(3.0)+2(2.9).", "Total = 23.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.3%।"]}}, "physics-system-particles-rotation_Q216": {"correctOption": 3, "explanation": {"en": "v_top = 46 cos30°, R = v_top²/g = 158.7 m.", "hi": "R = (u cos30°)²/g = 158.7 m।"}, "steps": {"en": ["At peak, v = 46 cos30°.", "R = v²/10 = 158.7 m."], "hi": ["शीर्ष पर v = 46 cos30°।", "R = 158.7 m।"]}}, "physics-system-particles-rotation_Q217": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 202.5 kg·m².", "hi": "I = 1.25 MR² = 202.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 202.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 202.5 kg·m²।"]}}, "physics-system-particles-rotation_Q218": {"correctOption": 2, "explanation": {"en": "η = (1 − 274/863)×100% = 68.25%.", "hi": "η = (1 − 274/863)×100% = 68.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.25%।"]}}, "physics-system-particles-rotation_Q219": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 17.89.", "hi": "Q = (1/R)√(L/C) = 17.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.89।"]}}, "physics-system-particles-rotation_Q220": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 514.89 Hz.", "hi": "f′ = 514.89 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 514.89 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 514.89 Hz।"]}}, "physics-system-particles-rotation_Q221": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.664 m/s².", "hi": "a_w = 1.664 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.664 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.664 m/s²।"]}}, "physics-system-particles-rotation_Q222": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 1(0.7%) + 1(0.3%) = 13.8%.", "hi": "ΔZ/Z = 13.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+1(0.7)+1(0.3).", "Total = 13.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.8%।"]}}, "physics-system-particles-rotation_Q223": {"correctOption": 3, "explanation": {"en": "v_top = 50 cos53°, R = v_top²/g = 90.55 m.", "hi": "R = (u cos53°)²/g = 90.55 m।"}, "steps": {"en": ["At peak, v = 50 cos53°.", "R = v²/10 = 90.55 m."], "hi": ["शीर्ष पर v = 50 cos53°।", "R = 90.55 m।"]}}, "physics-system-particles-rotation_Q224": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 123.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 123.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 123.43 N।"]}}, "physics-system-particles-rotation_Q225": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 495.0 kg·m².", "hi": "I = 1.25 MR² = 495.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 495.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 495.0 kg·m²।"]}}, "physics-system-particles-rotation_Q226": {"correctOption": 3, "explanation": {"en": "η = (1 − 367/717)×100% = 48.81%.", "hi": "η = (1 − 367/717)×100% = 48.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.81%।"]}}, "physics-system-particles-rotation_Q227": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 49.22.", "hi": "Q = (1/R)√(L/C) = 49.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 49.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 49.22।"]}}, "physics-system-particles-rotation_Q228": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 387.87 Hz.", "hi": "f′ = 387.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 387.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 387.87 Hz।"]}}, "physics-system-particles-rotation_Q229": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-system-particles-rotation_Q230": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(0.8%) + 3(0.7%) + 2(0.3%) = 3.5%.", "hi": "ΔZ/Z = 3.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.8)+3(0.7)+2(0.3).", "Total = 3.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.5%।"]}}, "physics-system-particles-rotation_Q231": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos45°, R = v_top²/g = 54.45 m.", "hi": "R = (u cos45°)²/g = 54.45 m।"}, "steps": {"en": ["At peak, v = 33 cos45°.", "R = v²/10 = 54.45 m."], "hi": ["शीर्ष पर v = 33 cos45°।", "R = 54.45 m।"]}}, "physics-system-particles-rotation_Q232": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.73 N।"]}}, "physics-system-particles-rotation_Q233": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 5.0 kg·m².", "hi": "I = 1.25 MR² = 5.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 5.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 5.0 kg·m²।"]}}, "physics-system-particles-rotation_Q234": {"correctOption": 2, "explanation": {"en": "η = (1 − 280/1159)×100% = 75.84%.", "hi": "η = (1 − 280/1159)×100% = 75.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.84%।"]}}, "physics-system-particles-rotation_Q235": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 12.6.", "hi": "Q = (1/R)√(L/C) = 12.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.6।"]}}, "physics-system-particles-rotation_Q236": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 748.47 Hz.", "hi": "f′ = 748.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 748.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 748.47 Hz।"]}}, "physics-system-particles-rotation_Q237": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-system-particles-rotation_Q238": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.5%) + 4(1.8%) + 2(3.5%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.5)+4(1.8)+2(3.5).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-system-particles-rotation_Q239": {"correctOption": 3, "explanation": {"en": "v_top = 37 cos60°, R = v_top²/g = 34.23 m.", "hi": "R = (u cos60°)²/g = 34.23 m।"}, "steps": {"en": ["At peak, v = 37 cos60°.", "R = v²/10 = 34.23 m."], "hi": ["शीर्ष पर v = 37 cos60°।", "R = 34.23 m।"]}}, "physics-system-particles-rotation_Q240": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 133.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 133.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 133.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 133.33 N।"]}}, "physics-system-particles-rotation_Q241": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2126.25 kg·m².", "hi": "I = 1.25 MR² = 2126.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2126.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2126.25 kg·m²।"]}}, "physics-system-particles-rotation_Q242": {"correctOption": 1, "explanation": {"en": "η = (1 − 281/1123)×100% = 74.98%.", "hi": "η = (1 − 281/1123)×100% = 74.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.98%।"]}}, "physics-system-particles-rotation_Q243": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 20.41.", "hi": "Q = (1/R)√(L/C) = 20.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.41।"]}}, "physics-system-particles-rotation_Q244": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 794.81 Hz.", "hi": "f′ = 794.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 794.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 794.81 Hz।"]}}, "physics-system-particles-rotation_Q245": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.909 m/s².", "hi": "a_w = 0.909 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.909 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.909 m/s²।"]}}, "physics-system-particles-rotation_Q246": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(2.7%) + 3(2.4%) = 18.4%.", "hi": "ΔZ/Z = 18.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(2.7)+3(2.4).", "Total = 18.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.4%।"]}}, "physics-system-particles-rotation_Q247": {"correctOption": 0, "explanation": {"en": "v_top = 44 cos15°, R = v_top²/g = 180.63 m.", "hi": "R = (u cos15°)²/g = 180.63 m।"}, "steps": {"en": ["At peak, v = 44 cos15°.", "R = v²/10 = 180.63 m."], "hi": ["शीर्ष पर v = 44 cos15°।", "R = 180.63 m।"]}}, "physics-system-particles-rotation_Q248": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.43 N।"]}}, "physics-system-particles-rotation_Q249": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 380.0 kg·m².", "hi": "I = 1.25 MR² = 380.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 380.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 380.0 kg·m²।"]}}, "physics-system-particles-rotation_Q250": {"correctOption": 3, "explanation": {"en": "η = (1 − 313/847)×100% = 63.05%.", "hi": "η = (1 − 313/847)×100% = 63.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.05%।"]}}, "physics-system-particles-rotation_Q251": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 33.33.", "hi": "Q = (1/R)√(L/C) = 33.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.33।"]}}, "physics-system-particles-rotation_Q252": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 536.06 Hz.", "hi": "f′ = 536.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 536.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 536.06 Hz।"]}}, "physics-system-particles-rotation_Q253": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-system-particles-rotation_Q254": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(0.9%) + 2(2.0%) + 1(1.3%) = 8.9%.", "hi": "ΔZ/Z = 8.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.9)+2(2.0)+1(1.3).", "Total = 8.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.9%।"]}}, "physics-system-particles-rotation_Q255": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 188.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 188.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 188.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 188.84 N।"]}}, "physics-system-particles-rotation_Q256": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 562.5 kg·m².", "hi": "I = 1.25 MR² = 562.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 562.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 562.5 kg·m²।"]}}, "physics-system-particles-rotation_Q257": {"correctOption": 1, "explanation": {"en": "η = (1 − 262/819)×100% = 68.01%.", "hi": "η = (1 − 262/819)×100% = 68.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.01%।"]}}, "physics-system-particles-rotation_Q258": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 116.93.", "hi": "Q = (1/R)√(L/C) = 116.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 116.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 116.93।"]}}, "physics-system-particles-rotation_Q259": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 904.91 Hz.", "hi": "f′ = 904.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 904.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 904.91 Hz।"]}}, "physics-system-particles-rotation_Q260": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-system-particles-rotation_Q261": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(3.4%) + 4(2.7%) + 1(1.7%) = 32.9%.", "hi": "ΔZ/Z = 32.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.4)+4(2.7)+1(1.7).", "Total = 32.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 32.9%।"]}}, "physics-system-particles-rotation_Q262": {"correctOption": 2, "explanation": {"en": "v_top = 25 cos15°, R = v_top²/g = 58.31 m.", "hi": "R = (u cos15°)²/g = 58.31 m।"}, "steps": {"en": ["At peak, v = 25 cos15°.", "R = v²/10 = 58.31 m."], "hi": ["शीर्ष पर v = 25 cos15°।", "R = 58.31 m।"]}}, "physics-system-particles-rotation_Q263": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 117.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 117.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 117.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 117.21 N।"]}}, "physics-system-particles-rotation_Q264": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2328.75 kg·m².", "hi": "I = 1.25 MR² = 2328.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2328.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2328.75 kg·m²।"]}}, "physics-system-particles-rotation_Q265": {"correctOption": 0, "explanation": {"en": "η = (1 − 219/1045)×100% = 79.04%.", "hi": "η = (1 − 219/1045)×100% = 79.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.04%।"]}}, "physics-system-particles-rotation_Q266": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 43.74.", "hi": "Q = (1/R)√(L/C) = 43.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 43.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 43.74।"]}}, "physics-system-particles-rotation_Q267": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 380.51 Hz.", "hi": "f′ = 380.51 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 380.51 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 380.51 Hz।"]}}, "physics-system-particles-rotation_Q268": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-system-particles-rotation_Q269": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(2.4%) + 5(0.4%) + 3(1.1%) = 14.9%.", "hi": "ΔZ/Z = 14.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.4)+5(0.4)+3(1.1).", "Total = 14.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.9%।"]}}, "physics-system-particles-rotation_Q270": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos75°, R = v_top²/g = 1.71 m.", "hi": "R = (u cos75°)²/g = 1.71 m।"}, "steps": {"en": ["At peak, v = 16 cos75°.", "R = v²/10 = 1.71 m."], "hi": ["शीर्ष पर v = 16 cos75°।", "R = 1.71 m।"]}}, "physics-system-particles-rotation_Q271": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.6 N।"]}}, "physics-system-particles-rotation_Q272": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 911.25 kg·m².", "hi": "I = 1.25 MR² = 911.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 911.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 911.25 kg·m²।"]}}, "physics-system-particles-rotation_Q273": {"correctOption": 3, "explanation": {"en": "η = (1 − 202/1082)×100% = 81.33%.", "hi": "η = (1 − 202/1082)×100% = 81.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.33%।"]}}, "physics-system-particles-rotation_Q274": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 23.14.", "hi": "Q = (1/R)√(L/C) = 23.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.14।"]}}, "physics-system-particles-rotation_Q275": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 544.0 Hz.", "hi": "f′ = 544.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 544.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 544.0 Hz।"]}}, "physics-system-particles-rotation_Q276": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-system-particles-rotation_Q277": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.3%) + 5(3.0%) + 2(1.4%) = 19.0%.", "hi": "ΔZ/Z = 19.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.3)+5(3.0)+2(1.4).", "Total = 19.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.0%।"]}}, "physics-system-particles-rotation_Q278": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.43 N।"]}}, "physics-system-particles-rotation_Q279": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-system-particles-rotation_Q280": {"correctOption": 3, "explanation": {"en": "η = (1 − 251/1185)×100% = 78.82%.", "hi": "η = (1 − 251/1185)×100% = 78.82%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.82%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.82%।"]}}, "physics-system-particles-rotation_Q281": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 78.73.", "hi": "Q = (1/R)√(L/C) = 78.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 78.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 78.73।"]}}, "physics-system-particles-rotation_Q282": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1082.03 Hz.", "hi": "f′ = 1082.03 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1082.03 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1082.03 Hz।"]}}, "physics-system-particles-rotation_Q283": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.333 m/s².", "hi": "a_w = 1.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.333 m/s²।"]}}, "physics-system-particles-rotation_Q284": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 3(3.2%) + 4(2.2%) = 21.5%.", "hi": "ΔZ/Z = 21.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+3(3.2)+4(2.2).", "Total = 21.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.5%।"]}}, "physics-system-particles-rotation_Q285": {"correctOption": 2, "explanation": {"en": "v_top = 13 cos45°, R = v_top²/g = 8.45 m.", "hi": "R = (u cos45°)²/g = 8.45 m।"}, "steps": {"en": ["At peak, v = 13 cos45°.", "R = v²/10 = 8.45 m."], "hi": ["शीर्ष पर v = 13 cos45°।", "R = 8.45 m।"]}}, "physics-system-particles-rotation_Q286": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-system-particles-rotation_Q287": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-system-particles-rotation_Q288": {"correctOption": 1, "explanation": {"en": "η = (1 − 262/983)×100% = 73.35%.", "hi": "η = (1 − 262/983)×100% = 73.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.35%।"]}}, "physics-system-particles-rotation_Q289": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 27.94.", "hi": "Q = (1/R)√(L/C) = 27.94।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.94."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.94।"]}}, "physics-system-particles-rotation_Q290": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 342.56 Hz.", "hi": "f′ = 342.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 342.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 342.56 Hz।"]}}, "physics-system-particles-rotation_Q291": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.419 m/s².", "hi": "a_w = 1.419 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.419 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.419 m/s²।"]}}, "physics-system-particles-rotation_Q292": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 1(0.5%) + 2(3.3%) = 8.6%.", "hi": "ΔZ/Z = 8.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+1(0.5)+2(3.3).", "Total = 8.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.6%।"]}}, "physics-system-particles-rotation_Q293": {"correctOption": 0, "explanation": {"en": "v_top = 25 cos37°, R = v_top²/g = 39.86 m.", "hi": "R = (u cos37°)²/g = 39.86 m।"}, "steps": {"en": ["At peak, v = 25 cos37°.", "R = v²/10 = 39.86 m."], "hi": ["शीर्ष पर v = 25 cos37°।", "R = 39.86 m।"]}}, "physics-system-particles-rotation_Q294": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.71 N।"]}}, "physics-system-particles-rotation_Q295": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 80.0 kg·m².", "hi": "I = 1.25 MR² = 80.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 80.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 80.0 kg·m²।"]}}, "physics-system-particles-rotation_Q296": {"correctOption": 0, "explanation": {"en": "η = (1 − 269/506)×100% = 46.84%.", "hi": "η = (1 − 269/506)×100% = 46.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.84%।"]}}, "physics-system-particles-rotation_Q297": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 7.58.", "hi": "Q = (1/R)√(L/C) = 7.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.58।"]}}, "physics-system-particles-rotation_Q298": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 360.82 Hz.", "hi": "f′ = 360.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 360.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 360.82 Hz।"]}}, "physics-system-particles-rotation_Q299": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(3.5%) + 1(2.1%) + 2(1.5%) = 12.1%.", "hi": "ΔZ/Z = 12.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.5)+1(2.1)+2(1.5).", "Total = 12.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.1%।"]}}, "physics-system-particles-rotation_Q300": {"correctOption": 0, "explanation": {"en": "v_top = 45 cos53°, R = v_top²/g = 73.34 m.", "hi": "R = (u cos53°)²/g = 73.34 m।"}, "steps": {"en": ["At peak, v = 45 cos53°.", "R = v²/10 = 73.34 m."], "hi": ["शीर्ष पर v = 45 cos53°।", "R = 73.34 m।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-system-particles-rotation"] = {
+  "questions": [
+    {
+      "id": "physics-system-particles-rotation_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From a uniform circular disc of radius 6 cm, a circular hole of radius 3 cm is cut out such that the hole's edge touches the center and the outer rim of the disc. Find the distance of the center of mass of the remaining plate from the original center.",
+        "hi": "6 cm त्रिज्या की एकसमान वृत्ताकार चकती से 3 cm त्रिज्या का एक वृत्ताकार छिद्र इस प्रकार काटा जाता है कि छिद्र की परिधि चकती के केंद्र और बाहरी किनारे को स्पर्श करे। शेष भाग के द्रव्यमान केंद्र की मूल केंद्र से दूरी ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 cm",
+          "hi": "3/2 cm"
+        },
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        },
+        {
+          "en": "3/4 cm",
+          "hi": "3/4 cm"
+        },
+        {
+          "en": "1 cm",
+          "hi": "1 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the moment of inertia of a uniform circular disc of mass 4 kg and radius 2 m about a tangent lying in its plane.",
+        "hi": "4 kg द्रव्यमान और 2 m त्रिज्या की एकसमान वृत्ताकार चकती का इसके तल में स्थित स्पर्शरेखा के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q003",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Isolated System COM",
+      "question": {
+        "en": "Two particles initially at rest move toward each other under mutual internal gravitational attraction. How does their center of mass move?",
+        "hi": "प्रारंभ में विराम में स्थित दो कण पारस्परिक आंतरिक गुरुत्वाकर्षण बल के अधीन एक-दूसरे की ओर बढ़ते हैं। उनके द्रव्यमान केंद्र की गति कैसी होगी?"
+      },
+      "options": [
+        {
+          "en": "It accelerates toward the heavier mass",
+          "hi": "वह भारी द्रव्यमान की ओर त्वरित होता है"
+        },
+        {
+          "en": "It accelerates toward the lighter mass",
+          "hi": "वह हल्के द्रव्यमान की ओर त्वरित होता है"
+        },
+        {
+          "en": "It moves with constant non-zero velocity",
+          "hi": "वह नियत अशून्य वेग से गति करता है"
+        },
+        {
+          "en": "It remains permanently at rest",
+          "hi": "वह सदैव विराम में रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q004",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Parallel Axis Theorem",
+      "question": {
+        "en": "If I_cm is the moment of inertia of a rigid body of mass M about an axis through its center of mass, what is I about a parallel axis at perpendicular distance d?",
+        "hi": "यदि M द्रव्यमान के दृढ़ पिंड का द्रव्यमान केंद्र से गुजरने वाली अक्ष के परितः जड़त्व आघूर्ण I_cm है, तो d लंबवत दूरी पर स्थित समानांतर अक्ष के परितः जड़त्व आघूर्ण I क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "I = I_cm − M d²",
+          "hi": "I = I_cm − M d²"
+        },
+        {
+          "en": "I = I_cm + (1/2) M d²",
+          "hi": "I = I_cm + (1/2) M d²"
+        },
+        {
+          "en": "I = I_cm + M d²",
+          "hi": "I = I_cm + M d²"
+        },
+        {
+          "en": "I = M d² only",
+          "hi": "केवल I = M d²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q005",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Kepler Second Law",
+      "question": {
+        "en": "Which fundamental conservation principle underlies Kepler's second law (equal areas swept in equal times by a planet)?",
+        "hi": "केप्लर का द्वितीय नियम (ग्रह द्वारा समान समय में समान क्षेत्रफल तय करना) किस मूल संरक्षण सिद्धांत पर आधारित है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of linear momentum",
+          "hi": "रेखीय संवेग संरक्षण"
+        },
+        {
+          "en": "Conservation of mechanical power",
+          "hi": "यांत्रिक शक्ति संरक्षण"
+        },
+        {
+          "en": "Conservation of angular momentum",
+          "hi": "कोणीय संवेग संरक्षण"
+        },
+        {
+          "en": "Conservation of angular velocity",
+          "hi": "कोणीय वेग संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q006",
+      "difficulty": "Medium",
+      "topic": "Rolling Motion",
+      "subtopic": "Solid Sphere vs Ring Race",
+      "question": {
+        "en": "A solid sphere and a thin ring of equal mass and radius roll without slipping down the same incline from rest. Which reaches the bottom first?",
+        "hi": "समान द्रव्यमान और त्रिज्या का एक ठोस गोला और एक पतला वलय बिना फिसले एक ही आनत तल से विराम से लुढ़कते हैं। नीचे पहले कौन पहुँचेगा?"
+      },
+      "options": [
+        {
+          "en": "The thin ring, because its larger I stores more rotational energy",
+          "hi": "पतला वलय, क्योंकि उसका बड़ा I अधिक घूर्णन ऊर्जा संचित करता है"
+        },
+        {
+          "en": "Both reach simultaneously regardless of shape",
+          "hi": "आकृति पर निर्भर किए बिना दोनों एक साथ पहुँचेंगे"
+        },
+        {
+          "en": "The heavier one only if friction is zero",
+          "hi": "केवल घर्षण शून्य होने पर"
+        },
+        {
+          "en": "The solid sphere, because its smaller I/(MR²) = 2/5 gives larger acceleration",
+          "hi": "ठोस गोला, क्योंकि उसका छोटा I/(MR²) = 2/5 अधिक त्वरण देता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q007",
+      "difficulty": "Hard",
+      "topic": "Rolling Dynamics",
+      "subtopic": "Translational vs Rotational KE",
+      "question": {
+        "en": "For a uniform solid cylinder rolling without slipping on a flat surface, what fraction of its total kinetic energy is rotational?",
+        "hi": "समतल सतह पर बिना फिसले लुढ़कते एकसमान ठोस बेलन की कुल गतिज ऊर्जा का कितना अंश घूर्णन गतिज ऊर्जा होता है?"
+      },
+      "options": [
+        {
+          "en": "1 / 2",
+          "hi": "1 / 2"
+        },
+        {
+          "en": "1 / 3",
+          "hi": "1 / 3"
+        },
+        {
+          "en": "2 / 5",
+          "hi": "2 / 5"
+        },
+        {
+          "en": "1 / 4",
+          "hi": "1 / 4"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Angular Impulse",
+      "subtopic": "Rod Struck at Percussion Point",
+      "question": {
+        "en": "A uniform thin rod of length L lies on a frictionless table and is struck perpendicularly at one end. At what distance from the struck end is the instantaneous center of zero velocity?",
+        "hi": "L लंबाई की एक एकसमान पतली छड़ घर्षणरहित मेज पर रखी है और उसके एक सिरे पर लंबवत आघात किया जाता है। आघात किए गए सिरे से कितनी दूरी पर तात्क्षणिक शून्य-वेग केंद्र स्थित होगा?"
+      },
+      "options": [
+        {
+          "en": "2L / 3",
+          "hi": "2L / 3"
+        },
+        {
+          "en": "L / 2",
+          "hi": "L / 2"
+        },
+        {
+          "en": "L / 3",
+          "hi": "L / 3"
+        },
+        {
+          "en": "3L / 4",
+          "hi": "3L / 4"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q009",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 4 kg at x = 6 m are placed in a kinematics lab apparatus. Find the x-coordinate of their center of mass.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में x = 0 पर 2 kg तथा x = 6 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q010",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 3 m during a ballistic range measurement. Calculate the torque about the axle.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 3 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        },
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q011",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 2 m about a diameter on a frictionless horizontal bench.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 15 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "24 kg·m²",
+          "hi": "24 kg·m²"
+        },
+        {
+          "en": "39 kg·m²",
+          "hi": "39 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q012",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 8 rad/s in an aerospace trajectory simulation. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q013",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 4 rad/s within a vacuum chamber setup. Calculate its rotational kinetic energy.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 4 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "160 J",
+          "hi": "160 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q014",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 6 N·m during a rigid-body dynamics trial. Find its angular velocity after 3 s.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 2 kg·m² जड़त्व आघूर्ण का एक पहिया 6 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q015",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 3 m about its symmetry axis in a precision calorimetry rig. What is its moment of inertia?",
+        "hi": "एक सटीक ऊष्मामिति रिग में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "18 kg·m²",
+          "hi": "18 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "9 kg·m²",
+          "hi": "9 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q016",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m across an electromagnetic test bench (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q017",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 4ĵ) N is applied at position r = (1î + 3ĵ) m on an optical bench alignment. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर स्थिति r = (1î + 3ĵ) m पर बल F = (4î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q018",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 4 kg at x = 20 m are placed in a rotational inertia experiment. Find the x-coordinate of their center of mass.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में x = 0 पर 6 kg तथा x = 20 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q019",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 5 m during a thermodynamic cycle run. Calculate the torque about the axle.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 5 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        },
+        {
+          "en": "22 N·m",
+          "hi": "22 N·m"
+        },
+        {
+          "en": "54 N·m",
+          "hi": "54 N·m"
+        },
+        {
+          "en": "14 N·m",
+          "hi": "14 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q020",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 2 m about a diameter inside a Helmholtz coil assembly.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 30 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 kg·m²",
+          "hi": "48 kg·m²"
+        },
+        {
+          "en": "60 kg·m²",
+          "hi": "60 kg·m²"
+        },
+        {
+          "en": "78 kg·m²",
+          "hi": "78 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q021",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 8 rad/s in a Faraday induction demonstration. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q022",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 14 kg·m² rotates at 4 rad/s with a thin glass lens system. Calculate its rotational kinetic energy.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 14 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 4 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "224 J",
+          "hi": "224 J"
+        },
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "122 J",
+          "hi": "122 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q023",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 18 N·m under steady-state laboratory conditions. Find its angular velocity after 7 s.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 6 kg·m² जड़त्व आघूर्ण का एक पहिया 18 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q024",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 3 m about its symmetry axis for an Olympiad physics problem. What is its moment of inertia?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "45 kg·m²",
+          "hi": "45 kg·m²"
+        },
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "22 kg·m²",
+          "hi": "22 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q025",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m in a JEE Main mechanics setup (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q026",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 3ĵ) N is applied at position r = (2î + 3ĵ) m during a high-precision sensor calibration. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान स्थिति r = (2î + 3ĵ) m पर बल F = (4î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 N·m",
+          "hi": "17 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "-3 N·m",
+          "hi": "-3 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q027",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 4 kg at x = 27 m are placed on a low-friction air track. Find the x-coordinate of their center of mass.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर x = 0 पर 5 kg तथा x = 27 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q028",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 7 m in an evacuated glass tube. Calculate the torque about the axle.",
+        "hi": "एक निर्वातित कांच की नली में 7 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31 N·m",
+          "hi": "31 N·m"
+        },
+        {
+          "en": "63 N·m",
+          "hi": "63 N·m"
+        },
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        },
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q029",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 2 m about a diameter across a uniform field region.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 15 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 kg·m²",
+          "hi": "24 kg·m²"
+        },
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "39 kg·m²",
+          "hi": "39 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q030",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 8 rad/s at a standard reference temperature. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक मानक संदर्भ ताप पर 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q031",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 4 kg·m² rotates at 4 rad/s in a multi-stage experimental setup. Calculate its rotational kinetic energy.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 4 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 4 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q032",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 15 N·m for a benchmark theoretical check. Find its angular velocity after 6 s.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए 5 kg·m² जड़त्व आघूर्ण का एक पहिया 15 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q033",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 3 m about its symmetry axis within a shielded copper enclosure. What is its moment of inertia?",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "18 kg·m²",
+          "hi": "18 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "9 kg·m²",
+          "hi": "9 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q034",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m along a calibrated metric scale (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q035",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 2ĵ) N is applied at position r = (3î + 3ĵ) m in a university physics demonstration. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में स्थिति r = (3î + 3ĵ) m पर बल F = (4î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "-3 N·m",
+          "hi": "-3 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q036",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 4 kg at x = 32 m are placed during a controlled laboratory run. Find the x-coordinate of their center of mass.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान x = 0 पर 4 kg तथा x = 32 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q037",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 2 m inside an acoustic-isolated bay. Calculate the torque about the axle.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 2 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q038",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 2 m about a diameter for a quantitative verification check.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 30 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kg·m²",
+          "hi": "60 kg·m²"
+        },
+        {
+          "en": "78 kg·m²",
+          "hi": "78 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "48 kg·m²",
+          "hi": "48 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q039",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 4 rad/s within a shielded experimental rig. Calculate its rotational kinetic energy.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 4 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 J",
+          "hi": "128 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "74 J",
+          "hi": "74 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q040",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 12 N·m during a textbook benchmark exercise. Find its angular velocity after 5 s.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 4 kg·m² जड़त्व आघूर्ण का एक पहिया 12 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q041",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 3 m about its symmetry axis in a diagnostic sensor test. What is its moment of inertia?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "22 kg·m²",
+          "hi": "22 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "45 kg·m²",
+          "hi": "45 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 1ĵ) N is applied at position r = (4î + 3ĵ) m under ambient laboratory conditions. Compute the z-component of torque τ_z about the origin.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में स्थिति r = (4î + 3ĵ) m पर बल F = (4î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q043",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 4 kg at x = 7 m are placed during a standard NCERT verification. Find the x-coordinate of their center of mass.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान x = 0 पर 3 kg तथा x = 7 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q044",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 4 m on a rigid steel mounting frame. Calculate the torque about the axle.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 4 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q045",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 2 m about a diameter inside a temperature-regulated hood.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 15 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 kg·m²",
+          "hi": "24 kg·m²"
+        },
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "39 kg·m²",
+          "hi": "39 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q046",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 8 rad/s using an automated optical tracker. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q047",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 12 kg·m² rotates at 4 rad/s along a smooth parabolic guideway. Calculate its rotational kinetic energy.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 12 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 4 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 J",
+          "hi": "192 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "106 J",
+          "hi": "106 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q048",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 3 kg·m² starts from rest under a constant torque of 9 N·m within an undergraduate mechanics lab. Find its angular velocity after 4 s.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 3 kg·m² जड़त्व आघूर्ण का एक पहिया 9 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 4 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q049",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 3 m about its symmetry axis during a competitive mock drill. What is its moment of inertia?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "9 kg·m²",
+          "hi": "9 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "18 kg·m²",
+          "hi": "18 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q050",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m with a digital strobe timer (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q051",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 5ĵ) N is applied at position r = (1î + 3ĵ) m across a horizontal marble slab. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर स्थिति r = (1î + 3ĵ) m पर बल F = (4î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        },
+        {
+          "en": "-7 N·m",
+          "hi": "-7 N·m"
+        },
+        {
+          "en": "-4 N·m",
+          "hi": "-4 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q052",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 4 kg at x = 12 m are placed in a closed cylindrical vessel. Find the x-coordinate of their center of mass.",
+        "hi": "एक बंद बेलनाकार पात्र में x = 0 पर 2 kg तथा x = 12 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q053",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 9 N acts at the rim of a wheel of radius 6 m on a friction-compensated track. Calculate the torque about the axle.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 6 m त्रिज्या के पहिए की परिधि पर 9 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        },
+        {
+          "en": "54 N·m",
+          "hi": "54 N·m"
+        },
+        {
+          "en": "63 N·m",
+          "hi": "63 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q054",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 3 m about a diameter in a kinematics lab apparatus.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 30 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 kg·m²",
+          "hi": "108 kg·m²"
+        },
+        {
+          "en": "135 kg·m²",
+          "hi": "135 kg·m²"
+        },
+        {
+          "en": "138 kg·m²",
+          "hi": "138 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q055",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 10 rad/s during a ballistic range measurement. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 10 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q056",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 2 kg·m² rotates at 5 rad/s on a frictionless horizontal bench. Calculate its rotational kinetic energy.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 2 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 5 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "35 J",
+          "hi": "35 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q057",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 8 N·m in an aerospace trajectory simulation. Find its angular velocity after 3 s.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 2 kg·m² जड़त्व आघूर्ण का एक पहिया 8 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q058",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis within a vacuum chamber setup. What is its moment of inertia?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q059",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m during a rigid-body dynamics trial (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 4ĵ) N is applied at position r = (2î + 4ĵ) m in a precision calorimetry rig. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक सटीक ऊष्मामिति रिग में स्थिति r = (2î + 4ĵ) m पर बल F = (5î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-12 N·m",
+          "hi": "-12 N·m"
+        },
+        {
+          "en": "26 N·m",
+          "hi": "26 N·m"
+        },
+        {
+          "en": "-9 N·m",
+          "hi": "-9 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q061",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 5 kg at x = 33 m are placed across an electromagnetic test bench. Find the x-coordinate of their center of mass.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर x = 0 पर 6 kg तथा x = 33 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q062",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 12 N acts at the rim of a wheel of radius 8 m on an optical bench alignment. Calculate the torque about the axle.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 8 m त्रिज्या के पहिए की परिधि पर 12 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 N·m",
+          "hi": "48 N·m"
+        },
+        {
+          "en": "96 N·m",
+          "hi": "96 N·m"
+        },
+        {
+          "en": "108 N·m",
+          "hi": "108 N·m"
+        },
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q063",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter in a rotational inertia experiment.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q064",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 6 kg·m² rotates at 5 rad/s inside a Helmholtz coil assembly. Calculate its rotational kinetic energy.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 6 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 5 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 J",
+          "hi": "150 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "75 J",
+          "hi": "75 J"
+        },
+        {
+          "en": "85 J",
+          "hi": "85 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q065",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 24 N·m in a Faraday induction demonstration. Find its angular velocity after 7 s.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 6 kg·m² जड़त्व आघूर्ण का एक पहिया 24 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "31 rad/s",
+          "hi": "31 rad/s"
+        },
+        {
+          "en": "56 rad/s",
+          "hi": "56 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q066",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 4 m about its symmetry axis with a thin glass lens system. What is its moment of inertia?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "32 kg·m²",
+          "hi": "32 kg·m²"
+        },
+        {
+          "en": "8 kg·m²",
+          "hi": "8 kg·m²"
+        },
+        {
+          "en": "16 kg·m²",
+          "hi": "16 kg·m²"
+        },
+        {
+          "en": "34 kg·m²",
+          "hi": "34 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q067",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m under steady-state laboratory conditions (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 3ĵ) N is applied at position r = (3î + 4ĵ) m for an Olympiad physics problem. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए स्थिति r = (3î + 4ĵ) m पर बल F = (5î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 N·m",
+          "hi": "27 N·m"
+        },
+        {
+          "en": "-11 N·m",
+          "hi": "-11 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q069",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 5 kg at x = 40 m are placed in a JEE Main mechanics setup. Find the x-coordinate of their center of mass.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में x = 0 पर 5 kg तथा x = 40 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "27 m",
+          "hi": "27 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q070",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 12 N acts at the rim of a wheel of radius 3 m during a high-precision sensor calibration. Calculate the torque about the axle.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 3 m त्रिज्या के पहिए की परिधि पर 12 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "48 N·m",
+          "hi": "48 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q071",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 3 m about a diameter on a low-friction air track.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 30 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 kg·m²",
+          "hi": "135 kg·m²"
+        },
+        {
+          "en": "108 kg·m²",
+          "hi": "108 kg·m²"
+        },
+        {
+          "en": "138 kg·m²",
+          "hi": "138 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q072",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 10 rad/s in an evacuated glass tube. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक निर्वातित कांच की नली में 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 10 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q073",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 5 rad/s across a uniform field region. Calculate its rotational kinetic energy.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 5 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        },
+        {
+          "en": "125 J",
+          "hi": "125 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "135 J",
+          "hi": "135 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q074",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 20 N·m at a standard reference temperature. Find its angular velocity after 6 s.",
+        "hi": "एक मानक संदर्भ ताप पर 5 kg·m² जड़त्व आघूर्ण का एक पहिया 20 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        },
+        {
+          "en": "48 rad/s",
+          "hi": "48 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q075",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis in a multi-stage experimental setup. What is its moment of inertia?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A solid sphere rolls without slipping down an inclined plane of angle 30° (g = 10 m/s²). Find the linear acceleration of its center of mass.",
+        "hi": "एक ठोस गोला 30° के आनत तल पर बिना फिसले नीचे लुढ़कता है (g = 10 m/s²)। इसके द्रव्यमान केंद्र का रैखिक त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/7 m/s²",
+          "hi": "25/7 m/s²"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32/7",
+          "hi": "32/7"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A horizontal flywheel of moment of inertia 2 kg·m² rotates at 12 rad/s. A second stationary coaxial disc of moment of inertia 1 kg·m² is gently dropped onto it until they rotate together. Find the final common angular velocity.",
+        "hi": "2 kg·m² जड़त्व आघूर्ण वाला एक क्षैतिज गतिपालक चक्र 12 rad/s से घूम रहा है। इसके ऊपर 1 kg·m² जड़त्व आघूर्ण की एक स्थिर समाक्षीय चकती धीरे से रखी जाती है। अंतिम उभयनिष्ठ कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q078",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m for a benchmark theoretical check (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q079",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 2ĵ) N is applied at position r = (4î + 4ĵ) m within a shielded copper enclosure. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर स्थिति r = (4î + 4ĵ) m पर बल F = (5î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        },
+        {
+          "en": "-9 N·m",
+          "hi": "-9 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "-12 N·m",
+          "hi": "-12 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q080",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 5 kg at x = 9 m are placed along a calibrated metric scale. Find the x-coordinate of their center of mass.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश x = 0 पर 4 kg तथा x = 9 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q081",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 12 N acts at the rim of a wheel of radius 5 m in a university physics demonstration. Calculate the torque about the axle.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 5 m त्रिज्या के पहिए की परिधि पर 12 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "60 N·m",
+          "hi": "60 N·m"
+        },
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        },
+        {
+          "en": "17 N·m",
+          "hi": "17 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q082",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A thin ring rolls without slipping down an inclined plane of angle 30° (g = 10 m/s²). Find the linear acceleration of its center of mass.",
+        "hi": "एक पतला वलय 30° के आनत तल पर बिना फिसले नीचे लुढ़कता है (g = 10 m/s²)। इसके द्रव्यमान केंद्र का रैखिक त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/2 m/s²",
+          "hi": "5/2 m/s²"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q083",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter during a controlled laboratory run.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q084",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 10 rad/s inside an acoustic-isolated bay. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 10 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        },
+        {
+          "en": "35 rad/s",
+          "hi": "35 rad/s"
+        },
+        {
+          "en": "39 rad/s",
+          "hi": "39 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q085",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 14 kg·m² rotates at 5 rad/s for a quantitative verification check. Calculate its rotational kinetic energy.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 14 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 5 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175 J",
+          "hi": "175 J"
+        },
+        {
+          "en": "350 J",
+          "hi": "350 J"
+        },
+        {
+          "en": "70 J",
+          "hi": "70 J"
+        },
+        {
+          "en": "185 J",
+          "hi": "185 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q086",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 16 N·m on a precision leveled platform. Find its angular velocity after 5 s.",
+        "hi": "एक सटीक समतल मंच पर 4 kg·m² जड़त्व आघूर्ण का एक पहिया 16 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        },
+        {
+          "en": "40 rad/s",
+          "hi": "40 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q087",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 1ĵ) N is applied at position r = (1î + 4ĵ) m in a diagnostic sensor test. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में स्थिति r = (1î + 4ĵ) m पर बल F = (5î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-19 N·m",
+          "hi": "-19 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "-16 N·m",
+          "hi": "-16 N·m"
+        },
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q088",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 5 kg at x = 16 m are placed across a calibrated measurement zone. Find the x-coordinate of their center of mass.",
+        "hi": "एक अंशांकित मापन क्षेत्र में x = 0 पर 3 kg तथा x = 16 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q089",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 12 N acts at the rim of a wheel of radius 7 m under ambient laboratory conditions. Calculate the torque about the axle.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 7 m त्रिज्या के पहिए की परिधि पर 12 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        },
+        {
+          "en": "96 N·m",
+          "hi": "96 N·m"
+        },
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        },
+        {
+          "en": "84 N·m",
+          "hi": "84 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q090",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 3 m about a diameter during a standard NCERT verification.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 30 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 kg·m²",
+          "hi": "135 kg·m²"
+        },
+        {
+          "en": "138 kg·m²",
+          "hi": "138 kg·m²"
+        },
+        {
+          "en": "108 kg·m²",
+          "hi": "108 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q091",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 10 rad/s on a rigid steel mounting frame. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 10 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q092",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 4 kg·m² rotates at 5 rad/s inside a temperature-regulated hood. Calculate its rotational kinetic energy.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 4 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 5 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q093",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 3 kg·m² starts from rest under a constant torque of 12 N·m using an automated optical tracker. Find its angular velocity after 4 s.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 3 kg·m² जड़त्व आघूर्ण का एक पहिया 12 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 4 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "19 rad/s",
+          "hi": "19 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q094",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis along a smooth parabolic guideway. What is its moment of inertia?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q095",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 5ĵ) N is applied at position r = (2î + 4ĵ) m during a competitive mock drill. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान स्थिति r = (2î + 4ĵ) m पर बल F = (5î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "-10 N·m",
+          "hi": "-10 N·m"
+        },
+        {
+          "en": "-7 N·m",
+          "hi": "-7 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q096",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 5 kg at x = 21 m are placed with a digital strobe timer. Find the x-coordinate of their center of mass.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ x = 0 पर 2 kg तथा x = 21 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q097",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 12 N acts at the rim of a wheel of radius 2 m across a horizontal marble slab. Calculate the torque about the axle.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 2 m त्रिज्या के पहिए की परिधि पर 12 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "14 N·m",
+          "hi": "14 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q098",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter in a closed cylindrical vessel.",
+        "hi": "एक बंद बेलनाकार पात्र में 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        },
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q099",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 10 rad/s on a friction-compensated track. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 10 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        },
+        {
+          "en": "39 rad/s",
+          "hi": "39 rad/s"
+        },
+        {
+          "en": "35 rad/s",
+          "hi": "35 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q100",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 6 rad/s in a kinematics lab apparatus. Calculate its rotational kinetic energy.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 J",
+          "hi": "144 J"
+        },
+        {
+          "en": "288 J",
+          "hi": "288 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "154 J",
+          "hi": "154 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q101",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 10 N·m during a ballistic range measurement. Find its angular velocity after 3 s.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 2 kg·m² जड़त्व आघूर्ण का एक पहिया 10 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q102",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 5 m about its symmetry axis on a frictionless horizontal bench. What is its moment of inertia?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "52 kg·m²",
+          "hi": "52 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q103",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m in an aerospace trajectory simulation (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q104",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 4ĵ) N is applied at position r = (3î + 5ĵ) m within a vacuum chamber setup. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर स्थिति r = (3î + 5ĵ) m पर बल F = (6î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-18 N·m",
+          "hi": "-18 N·m"
+        },
+        {
+          "en": "38 N·m",
+          "hi": "38 N·m"
+        },
+        {
+          "en": "-15 N·m",
+          "hi": "-15 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q105",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 6 kg at x = 48 m are placed during a rigid-body dynamics trial. Find the x-coordinate of their center of mass.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान x = 0 पर 6 kg तथा x = 48 m पर 6 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "29 m",
+          "hi": "29 m"
+        },
+        {
+          "en": "31 m",
+          "hi": "31 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q106",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 15 N acts at the rim of a wheel of radius 4 m in a precision calorimetry rig. Calculate the torque about the axle.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 4 m त्रिज्या के पहिए की परिधि पर 15 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "60 N·m",
+          "hi": "60 N·m"
+        },
+        {
+          "en": "75 N·m",
+          "hi": "75 N·m"
+        },
+        {
+          "en": "19 N·m",
+          "hi": "19 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q107",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 4 m about a diameter across an electromagnetic test bench.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 30 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 kg·m²",
+          "hi": "240 kg·m²"
+        },
+        {
+          "en": "222 kg·m²",
+          "hi": "222 kg·m²"
+        },
+        {
+          "en": "192 kg·m²",
+          "hi": "192 kg·m²"
+        },
+        {
+          "en": "320 kg·m²",
+          "hi": "320 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q108",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 12 kg·m² rotates at 6 rad/s in a rotational inertia experiment. Calculate its rotational kinetic energy.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 12 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 J",
+          "hi": "216 J"
+        },
+        {
+          "en": "432 J",
+          "hi": "432 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "226 J",
+          "hi": "226 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q109",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 30 N·m during a thermodynamic cycle run. Find its angular velocity after 7 s.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 6 kg·m² जड़त्व आघूर्ण का एक पहिया 30 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "38 rad/s",
+          "hi": "38 rad/s"
+        },
+        {
+          "en": "35 rad/s",
+          "hi": "35 rad/s"
+        },
+        {
+          "en": "70 rad/s",
+          "hi": "70 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q110",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 5 m about its symmetry axis inside a Helmholtz coil assembly. What is its moment of inertia?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "125 kg·m²",
+          "hi": "125 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "62 kg·m²",
+          "hi": "62 kg·m²"
+        },
+        {
+          "en": "130 kg·m²",
+          "hi": "130 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q111",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m in a Faraday induction demonstration (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q112",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 3ĵ) N is applied at position r = (4î + 5ĵ) m with a thin glass lens system. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ स्थिति r = (4î + 5ĵ) m पर बल F = (6î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39 N·m",
+          "hi": "39 N·m"
+        },
+        {
+          "en": "-18 N·m",
+          "hi": "-18 N·m"
+        },
+        {
+          "en": "-15 N·m",
+          "hi": "-15 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q113",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 6 kg at x = 11 m are placed under steady-state laboratory conditions. Find the x-coordinate of their center of mass.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में x = 0 पर 5 kg तथा x = 11 m पर 6 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q114",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 15 N acts at the rim of a wheel of radius 6 m for an Olympiad physics problem. Calculate the torque about the axle.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 6 m त्रिज्या के पहिए की परिधि पर 15 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        },
+        {
+          "en": "105 N·m",
+          "hi": "105 N·m"
+        },
+        {
+          "en": "90 N·m",
+          "hi": "90 N·m"
+        },
+        {
+          "en": "21 N·m",
+          "hi": "21 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q115",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 4 m about a diameter in a JEE Main mechanics setup.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 15 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kg·m²",
+          "hi": "120 kg·m²"
+        },
+        {
+          "en": "111 kg·m²",
+          "hi": "111 kg·m²"
+        },
+        {
+          "en": "160 kg·m²",
+          "hi": "160 kg·m²"
+        },
+        {
+          "en": "96 kg·m²",
+          "hi": "96 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q116",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 12 rad/s during a high-precision sensor calibration. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 12 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "46 rad/s",
+          "hi": "46 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q117",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 2 kg·m² rotates at 6 rad/s on a low-friction air track. Calculate its rotational kinetic energy.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 2 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "46 J",
+          "hi": "46 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q118",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 25 N·m in an evacuated glass tube. Find its angular velocity after 6 s.",
+        "hi": "एक निर्वातित कांच की नली में 5 kg·m² जड़त्व आघूर्ण का एक पहिया 25 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "33 rad/s",
+          "hi": "33 rad/s"
+        },
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        },
+        {
+          "en": "60 rad/s",
+          "hi": "60 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q119",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 5 m about its symmetry axis across a uniform field region. What is its moment of inertia?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "52 kg·m²",
+          "hi": "52 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q120",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m at a standard reference temperature (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक मानक संदर्भ ताप पर एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q121",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 2ĵ) N is applied at position r = (1î + 5ĵ) m in a multi-stage experimental setup. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में स्थिति r = (1î + 5ĵ) m पर बल F = (6î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "-28 N·m",
+          "hi": "-28 N·m"
+        },
+        {
+          "en": "-25 N·m",
+          "hi": "-25 N·m"
+        },
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q122",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 6 kg at x = 20 m are placed for a benchmark theoretical check. Find the x-coordinate of their center of mass.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए x = 0 पर 4 kg तथा x = 20 m पर 6 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q123",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 15 N acts at the rim of a wheel of radius 8 m within a shielded copper enclosure. Calculate the torque about the axle.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 8 m त्रिज्या के पहिए की परिधि पर 15 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N·m",
+          "hi": "60 N·m"
+        },
+        {
+          "en": "135 N·m",
+          "hi": "135 N·m"
+        },
+        {
+          "en": "23 N·m",
+          "hi": "23 N·m"
+        },
+        {
+          "en": "120 N·m",
+          "hi": "120 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q124",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 4 m about a diameter along a calibrated metric scale.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 30 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 kg·m²",
+          "hi": "240 kg·m²"
+        },
+        {
+          "en": "222 kg·m²",
+          "hi": "222 kg·m²"
+        },
+        {
+          "en": "320 kg·m²",
+          "hi": "320 kg·m²"
+        },
+        {
+          "en": "192 kg·m²",
+          "hi": "192 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q125",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 6 kg·m² rotates at 6 rad/s during a controlled laboratory run. Calculate its rotational kinetic energy.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 6 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216 J",
+          "hi": "216 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "118 J",
+          "hi": "118 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q126",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 20 N·m inside an acoustic-isolated bay. Find its angular velocity after 5 s.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 4 kg·m² जड़त्व आघूर्ण का एक पहिया 20 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "50 rad/s",
+          "hi": "50 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q127",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 5 m about its symmetry axis for a quantitative verification check. What is its moment of inertia?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "125 kg·m²",
+          "hi": "125 kg·m²"
+        },
+        {
+          "en": "62 kg·m²",
+          "hi": "62 kg·m²"
+        },
+        {
+          "en": "130 kg·m²",
+          "hi": "130 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q128",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m on a precision leveled platform (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक सटीक समतल मंच पर एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 1ĵ) N is applied at position r = (2î + 5ĵ) m within a shielded experimental rig. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर स्थिति r = (2î + 5ĵ) m पर बल F = (6î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-28 N·m",
+          "hi": "-28 N·m"
+        },
+        {
+          "en": "17 N·m",
+          "hi": "17 N·m"
+        },
+        {
+          "en": "-25 N·m",
+          "hi": "-25 N·m"
+        },
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q130",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 6 kg at x = 27 m are placed during a textbook benchmark exercise. Find the x-coordinate of their center of mass.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान x = 0 पर 3 kg तथा x = 27 m पर 6 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q131",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 15 N acts at the rim of a wheel of radius 3 m in a diagnostic sensor test. Calculate the torque about the axle.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 3 m त्रिज्या के पहिए की परिधि पर 15 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 N·m",
+          "hi": "22 N·m"
+        },
+        {
+          "en": "45 N·m",
+          "hi": "45 N·m"
+        },
+        {
+          "en": "60 N·m",
+          "hi": "60 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q132",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 4 m about a diameter across a calibrated measurement zone.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 15 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 kg·m²",
+          "hi": "96 kg·m²"
+        },
+        {
+          "en": "120 kg·m²",
+          "hi": "120 kg·m²"
+        },
+        {
+          "en": "111 kg·m²",
+          "hi": "111 kg·m²"
+        },
+        {
+          "en": "160 kg·m²",
+          "hi": "160 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q133",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 12 rad/s under ambient laboratory conditions. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 12 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "46 rad/s",
+          "hi": "46 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q134",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 6 rad/s during a standard NCERT verification. Calculate its rotational kinetic energy.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 J",
+          "hi": "360 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "180 J",
+          "hi": "180 J"
+        },
+        {
+          "en": "190 J",
+          "hi": "190 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q135",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 3 kg·m² starts from rest under a constant torque of 15 N·m on a rigid steel mounting frame. Find its angular velocity after 4 s.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 3 kg·m² जड़त्व आघूर्ण का एक पहिया 15 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 4 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        },
+        {
+          "en": "40 rad/s",
+          "hi": "40 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q136",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 5 m about its symmetry axis inside a temperature-regulated hood. What is its moment of inertia?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "52 kg·m²",
+          "hi": "52 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q137",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m using an automated optical tracker (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q138",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 5ĵ) N is applied at position r = (3î + 5ĵ) m along a smooth parabolic guideway. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश स्थिति r = (3î + 5ĵ) m पर बल F = (6î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43 N·m",
+          "hi": "43 N·m"
+        },
+        {
+          "en": "-12 N·m",
+          "hi": "-12 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-15 N·m",
+          "hi": "-15 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q139",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 6 kg at x = 32 m are placed within an undergraduate mechanics lab. Find the x-coordinate of their center of mass.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर x = 0 पर 2 kg तथा x = 32 m पर 6 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "26 m",
+          "hi": "26 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q140",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 15 N acts at the rim of a wheel of radius 5 m during a competitive mock drill. Calculate the torque about the axle.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 5 m त्रिज्या के पहिए की परिधि पर 15 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37 N·m",
+          "hi": "37 N·m"
+        },
+        {
+          "en": "75 N·m",
+          "hi": "75 N·m"
+        },
+        {
+          "en": "90 N·m",
+          "hi": "90 N·m"
+        },
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q141",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 4 m about a diameter with a digital strobe timer.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 30 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 kg·m²",
+          "hi": "192 kg·m²"
+        },
+        {
+          "en": "240 kg·m²",
+          "hi": "240 kg·m²"
+        },
+        {
+          "en": "222 kg·m²",
+          "hi": "222 kg·m²"
+        },
+        {
+          "en": "320 kg·m²",
+          "hi": "320 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q142",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 12 rad/s across a horizontal marble slab. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 12 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "31 rad/s",
+          "hi": "31 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q143",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 14 kg·m² rotates at 6 rad/s in a closed cylindrical vessel. Calculate its rotational kinetic energy.",
+        "hi": "एक बंद बेलनाकार पात्र में 14 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 6 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "252 J",
+          "hi": "252 J"
+        },
+        {
+          "en": "504 J",
+          "hi": "504 J"
+        },
+        {
+          "en": "84 J",
+          "hi": "84 J"
+        },
+        {
+          "en": "262 J",
+          "hi": "262 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q144",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 10 N·m on a friction-compensated track. Find its angular velocity after 3 s.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 2 kg·m² जड़त्व आघूर्ण का एक पहिया 10 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q145",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 6 m about its symmetry axis in a kinematics lab apparatus. What is its moment of inertia?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        },
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        },
+        {
+          "en": "185 kg·m²",
+          "hi": "185 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q146",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m during a ballistic range measurement (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (7î + 4ĵ) N is applied at position r = (4î + 2ĵ) m on a frictionless horizontal bench. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर स्थिति r = (4î + 2ĵ) m पर बल F = (7î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "2 N·m",
+          "hi": "2 N·m"
+        },
+        {
+          "en": "5 N·m",
+          "hi": "5 N·m"
+        },
+        {
+          "en": "-2 N·m",
+          "hi": "-2 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q148",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 7 kg at x = 13 m are placed in an aerospace trajectory simulation. Find the x-coordinate of their center of mass.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में x = 0 पर 6 kg तथा x = 13 m पर 7 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q149",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 18 N acts at the rim of a wheel of radius 7 m within a vacuum chamber setup. Calculate the torque about the axle.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 7 m त्रिज्या के पहिए की परिधि पर 18 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63 N·m",
+          "hi": "63 N·m"
+        },
+        {
+          "en": "144 N·m",
+          "hi": "144 N·m"
+        },
+        {
+          "en": "25 N·m",
+          "hi": "25 N·m"
+        },
+        {
+          "en": "126 N·m",
+          "hi": "126 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q150",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 1 m about a diameter during a rigid-body dynamics trial.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 15 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 kg·m²",
+          "hi": "7 kg·m²"
+        },
+        {
+          "en": "21 kg·m²",
+          "hi": "21 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A uniform rod of mass 2 kg and length L is smoothly hinged at one end and released from rest in a horizontal position (g = 10 m/s²). Find the vertical force exerted by the hinge on the rod at the instant it becomes vertical.",
+        "hi": "2 kg द्रव्यमान और L लंबाई की एकसमान छड़ एक सिरे पर कीलकित है और क्षैतिज स्थिति से विरामावस्था से छोड़ी जाती है (g = 10 m/s²)। ऊर्ध्वाधर होने के क्षण कीलक द्वारा छड़ पर लगाया गया ऊर्ध्वाधर बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A uniform rectangular block of square base side 4 cm and height 8 cm rests on a rough inclined plane whose angle θ is slowly increased. What is the minimum coefficient of static friction μ required for the block to topple before sliding?",
+        "hi": "4 cm वर्गाकार आधार और 8 cm ऊँचाई का एकसमान आयताकार गुटका एक खुरदरे आनत तल पर रखा है जिसका कोण θ धीरे-धीरे बढ़ाया जाता है। गुटके के फिसलने से पहले पलटने के लिए आवश्यक न्यूनतम स्थैतिक घर्षण गुणांक μ क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q153",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 4 kg·m² rotates at 7 rad/s across an electromagnetic test bench. Calculate its rotational kinetic energy.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 4 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 7 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "196 J",
+          "hi": "196 J"
+        },
+        {
+          "en": "28 J",
+          "hi": "28 J"
+        },
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "98 J",
+          "hi": "98 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q154",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 36 N·m on an optical bench alignment. Find its angular velocity after 7 s.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 6 kg·m² जड़त्व आघूर्ण का एक पहिया 36 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        },
+        {
+          "en": "45 rad/s",
+          "hi": "45 rad/s"
+        },
+        {
+          "en": "84 rad/s",
+          "hi": "84 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q155",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 6 m about its symmetry axis in a rotational inertia experiment. What is its moment of inertia?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        },
+        {
+          "en": "72 kg·m²",
+          "hi": "72 kg·m²"
+        },
+        {
+          "en": "36 kg·m²",
+          "hi": "36 kg·m²"
+        },
+        {
+          "en": "74 kg·m²",
+          "hi": "74 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (7î + 3ĵ) N is applied at position r = (1î + 2ĵ) m inside a Helmholtz coil assembly. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर स्थिति r = (1î + 2ĵ) m पर बल F = (7î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "-11 N·m",
+          "hi": "-11 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q157",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 7 kg at x = 24 m are placed in a Faraday induction demonstration. Find the x-coordinate of their center of mass.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में x = 0 पर 5 kg तथा x = 24 m पर 7 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q158",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 18 N acts at the rim of a wheel of radius 2 m with a thin glass lens system. Calculate the torque about the axle.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 2 m त्रिज्या के पहिए की परिधि पर 18 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "54 N·m",
+          "hi": "54 N·m"
+        },
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q159",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 1 m about a diameter under steady-state laboratory conditions.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 30 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "42 kg·m²",
+          "hi": "42 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q160",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 14 rad/s for an Olympiad physics problem. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 14 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        },
+        {
+          "en": "35 rad/s",
+          "hi": "35 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q161",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 7 rad/s in a JEE Main mechanics setup. Calculate its rotational kinetic energy.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 7 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "392 J",
+          "hi": "392 J"
+        },
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "196 J",
+          "hi": "196 J"
+        },
+        {
+          "en": "206 J",
+          "hi": "206 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q162",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 30 N·m during a high-precision sensor calibration. Find its angular velocity after 6 s.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 5 kg·m² जड़त्व आघूर्ण का एक पहिया 30 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "39 rad/s",
+          "hi": "39 rad/s"
+        },
+        {
+          "en": "72 rad/s",
+          "hi": "72 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q163",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 6 m about its symmetry axis on a low-friction air track. What is its moment of inertia?",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        },
+        {
+          "en": "185 kg·m²",
+          "hi": "185 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q164",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m in an evacuated glass tube (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक निर्वातित कांच की नली में एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q165",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (7î + 2ĵ) N is applied at position r = (2î + 2ĵ) m across a uniform field region. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में स्थिति r = (2î + 2ĵ) m पर बल F = (7î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "-7 N·m",
+          "hi": "-7 N·m"
+        },
+        {
+          "en": "-10 N·m",
+          "hi": "-10 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q166",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 7 kg at x = 33 m are placed at a standard reference temperature. Find the x-coordinate of their center of mass.",
+        "hi": "एक मानक संदर्भ ताप पर x = 0 पर 4 kg तथा x = 33 m पर 7 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "23 m",
+          "hi": "23 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q167",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 18 N acts at the rim of a wheel of radius 4 m in a multi-stage experimental setup. Calculate the torque about the axle.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 4 m त्रिज्या के पहिए की परिधि पर 18 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        },
+        {
+          "en": "90 N·m",
+          "hi": "90 N·m"
+        },
+        {
+          "en": "22 N·m",
+          "hi": "22 N·m"
+        },
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q168",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 14 rad/s within a shielded copper enclosure. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 14 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49 rad/s",
+          "hi": "49 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "53 rad/s",
+          "hi": "53 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q169",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 12 kg·m² rotates at 7 rad/s along a calibrated metric scale. Calculate its rotational kinetic energy.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 12 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 7 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "588 J",
+          "hi": "588 J"
+        },
+        {
+          "en": "84 J",
+          "hi": "84 J"
+        },
+        {
+          "en": "294 J",
+          "hi": "294 J"
+        },
+        {
+          "en": "304 J",
+          "hi": "304 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q170",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 6 m about its symmetry axis during a controlled laboratory run. What is its moment of inertia?",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "72 kg·m²",
+          "hi": "72 kg·m²"
+        },
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        },
+        {
+          "en": "36 kg·m²",
+          "hi": "36 kg·m²"
+        },
+        {
+          "en": "74 kg·m²",
+          "hi": "74 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q171",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m inside an acoustic-isolated bay (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (7î + 1ĵ) N is applied at position r = (3î + 2ĵ) m for a quantitative verification check. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए स्थिति r = (3î + 2ĵ) m पर बल F = (7î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 N·m",
+          "hi": "23 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "-11 N·m",
+          "hi": "-11 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q173",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 7 kg at x = 40 m are placed on a precision leveled platform. Find the x-coordinate of their center of mass.",
+        "hi": "एक सटीक समतल मंच पर x = 0 पर 3 kg तथा x = 40 m पर 7 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q174",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 1 m about a diameter during a textbook benchmark exercise.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 30 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "42 kg·m²",
+          "hi": "42 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q175",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 2 kg·m² rotates at 7 rad/s across a calibrated measurement zone. Calculate its rotational kinetic energy.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 2 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 7 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "98 J",
+          "hi": "98 J"
+        },
+        {
+          "en": "14 J",
+          "hi": "14 J"
+        },
+        {
+          "en": "59 J",
+          "hi": "59 J"
+        },
+        {
+          "en": "49 J",
+          "hi": "49 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q176",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 6 m about its symmetry axis during a standard NCERT verification. What is its moment of inertia?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        },
+        {
+          "en": "185 kg·m²",
+          "hi": "185 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q177",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 54/5 m on a rigid steel mounting frame (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक ठोस बेलन 54/5 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (7î + 5ĵ) N is applied at position r = (4î + 2ĵ) m inside a temperature-regulated hood. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर स्थिति r = (4î + 2ĵ) m पर बल F = (7î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 N·m",
+          "hi": "38 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q179",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 7 kg at x = 9 m are placed using an automated optical tracker. Find the x-coordinate of their center of mass.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके x = 0 पर 2 kg तथा x = 9 m पर 7 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q180",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 18 N acts at the rim of a wheel of radius 8 m along a smooth parabolic guideway. Calculate the torque about the axle.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 8 m त्रिज्या के पहिए की परिधि पर 18 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 N·m",
+          "hi": "144 N·m"
+        },
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        },
+        {
+          "en": "162 N·m",
+          "hi": "162 N·m"
+        },
+        {
+          "en": "26 N·m",
+          "hi": "26 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q181",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 1 m about a diameter within an undergraduate mechanics lab.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 15 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 kg·m²",
+          "hi": "7 kg·m²"
+        },
+        {
+          "en": "21 kg·m²",
+          "hi": "21 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q182",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 6 kg·m² rotates at 7 rad/s with a digital strobe timer. Calculate its rotational kinetic energy.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 6 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 7 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "294 J",
+          "hi": "294 J"
+        },
+        {
+          "en": "42 J",
+          "hi": "42 J"
+        },
+        {
+          "en": "147 J",
+          "hi": "147 J"
+        },
+        {
+          "en": "157 J",
+          "hi": "157 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q183",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 12 N·m across a horizontal marble slab. Find its angular velocity after 3 s.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 2 kg·m² जड़त्व आघूर्ण का एक पहिया 12 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q184",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 6 m about its symmetry axis in a closed cylindrical vessel. What is its moment of inertia?",
+        "hi": "एक बंद बेलनाकार पात्र में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 6 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "72 kg·m²",
+          "hi": "72 kg·m²"
+        },
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        },
+        {
+          "en": "36 kg·m²",
+          "hi": "36 kg·m²"
+        },
+        {
+          "en": "74 kg·m²",
+          "hi": "74 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q185",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m on a friction-compensated track (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q186",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 4ĵ) N is applied at position r = (1î + 3ĵ) m in a kinematics lab apparatus. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में स्थिति r = (1î + 3ĵ) m पर बल F = (3î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-2 N·m",
+          "hi": "-2 N·m"
+        },
+        {
+          "en": "5 N·m",
+          "hi": "5 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q187",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 8 kg at x = 28 m are placed during a ballistic range measurement. Find the x-coordinate of their center of mass.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान x = 0 पर 6 kg तथा x = 28 m पर 8 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q188",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 2 m about a diameter in an aerospace trajectory simulation.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 30 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kg·m²",
+          "hi": "60 kg·m²"
+        },
+        {
+          "en": "78 kg·m²",
+          "hi": "78 kg·m²"
+        },
+        {
+          "en": "48 kg·m²",
+          "hi": "48 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q189",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 8 rad/s during a rigid-body dynamics trial. Calculate its rotational kinetic energy.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 8 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "640 J",
+          "hi": "640 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "320 J",
+          "hi": "320 J"
+        },
+        {
+          "en": "330 J",
+          "hi": "330 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q190",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 2 m about its symmetry axis across an electromagnetic test bench. What is its moment of inertia?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 2 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q191",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 3ĵ) N is applied at position r = (2î + 3ĵ) m in a rotational inertia experiment. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में स्थिति r = (2î + 3ĵ) m पर बल F = (3î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-3 N·m",
+          "hi": "-3 N·m"
+        },
+        {
+          "en": "0 N·m",
+          "hi": "0 N·m"
+        },
+        {
+          "en": "3 N·m",
+          "hi": "3 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q192",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 21 N acts at the rim of a wheel of radius 5 m inside a Helmholtz coil assembly. Calculate the torque about the axle.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 5 m त्रिज्या के पहिए की परिधि पर 21 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 N·m",
+          "hi": "52 N·m"
+        },
+        {
+          "en": "105 N·m",
+          "hi": "105 N·m"
+        },
+        {
+          "en": "126 N·m",
+          "hi": "126 N·m"
+        },
+        {
+          "en": "26 N·m",
+          "hi": "26 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q193",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 2 m about a diameter in a Faraday induction demonstration.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 15 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "24 kg·m²",
+          "hi": "24 kg·m²"
+        },
+        {
+          "en": "39 kg·m²",
+          "hi": "39 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q194",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 14 kg·m² rotates at 8 rad/s under steady-state laboratory conditions. Calculate its rotational kinetic energy.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 14 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 8 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "896 J",
+          "hi": "896 J"
+        },
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "448 J",
+          "hi": "448 J"
+        },
+        {
+          "en": "458 J",
+          "hi": "458 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q195",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 35 N·m for an Olympiad physics problem. Find its angular velocity after 6 s.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 5 kg·m² जड़त्व आघूर्ण का एक पहिया 35 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "45 rad/s",
+          "hi": "45 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        },
+        {
+          "en": "84 rad/s",
+          "hi": "84 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q196",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 2 m about its symmetry axis in a JEE Main mechanics setup. What is its moment of inertia?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 2 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 kg·m²",
+          "hi": "4 kg·m²"
+        },
+        {
+          "en": "8 kg·m²",
+          "hi": "8 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "13 kg·m²",
+          "hi": "13 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q197",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 2ĵ) N is applied at position r = (3î + 3ĵ) m on a low-friction air track. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर स्थिति r = (3î + 3ĵ) m पर बल F = (3î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-3 N·m",
+          "hi": "-3 N·m"
+        },
+        {
+          "en": "0 N·m",
+          "hi": "0 N·m"
+        },
+        {
+          "en": "3 N·m",
+          "hi": "3 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q198",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 8 kg at x = 48 m are placed in an evacuated glass tube. Find the x-coordinate of their center of mass.",
+        "hi": "एक निर्वातित कांच की नली में x = 0 पर 4 kg तथा x = 48 m पर 8 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "34 m",
+          "hi": "34 m"
+        },
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q199",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 21 N acts at the rim of a wheel of radius 7 m across a uniform field region. Calculate the torque about the axle.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 7 m त्रिज्या के पहिए की परिधि पर 21 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "73 N·m",
+          "hi": "73 N·m"
+        },
+        {
+          "en": "168 N·m",
+          "hi": "168 N·m"
+        },
+        {
+          "en": "147 N·m",
+          "hi": "147 N·m"
+        },
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q200",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 2 m about a diameter at a standard reference temperature.",
+        "hi": "एक मानक संदर्भ ताप पर 30 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kg·m²",
+          "hi": "60 kg·m²"
+        },
+        {
+          "en": "78 kg·m²",
+          "hi": "78 kg·m²"
+        },
+        {
+          "en": "48 kg·m²",
+          "hi": "48 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q201",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 16 rad/s in a multi-stage experimental setup. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 16 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "39 rad/s",
+          "hi": "39 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q202",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 28 N·m within a shielded copper enclosure. Find its angular velocity after 5 s.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 4 kg·m² जड़त्व आघूर्ण का एक पहिया 28 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 rad/s",
+          "hi": "35 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "38 rad/s",
+          "hi": "38 rad/s"
+        },
+        {
+          "en": "70 rad/s",
+          "hi": "70 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q203",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 2 m about its symmetry axis along a calibrated metric scale. What is its moment of inertia?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 2 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 1ĵ) N is applied at position r = (4î + 3ĵ) m during a controlled laboratory run. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान स्थिति r = (4î + 3ĵ) m पर बल F = (3î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        },
+        {
+          "en": "-2 N·m",
+          "hi": "-2 N·m"
+        },
+        {
+          "en": "5 N·m",
+          "hi": "5 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q205",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 8 kg at x = 11 m are placed inside an acoustic-isolated bay. Find the x-coordinate of their center of mass.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर x = 0 पर 3 kg तथा x = 11 m पर 8 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q206",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 21 N acts at the rim of a wheel of radius 2 m for a quantitative verification check. Calculate the torque about the axle.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 2 m त्रिज्या के पहिए की परिधि पर 21 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 N·m",
+          "hi": "21 N·m"
+        },
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        },
+        {
+          "en": "63 N·m",
+          "hi": "63 N·m"
+        },
+        {
+          "en": "23 N·m",
+          "hi": "23 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q207",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 2 m about a diameter on a precision leveled platform.",
+        "hi": "एक सटीक समतल मंच पर 15 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kg·m²",
+          "hi": "30 kg·m²"
+        },
+        {
+          "en": "39 kg·m²",
+          "hi": "39 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "24 kg·m²",
+          "hi": "24 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q208",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 8 rad/s during a textbook benchmark exercise. Calculate its rotational kinetic energy.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 8 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512 J",
+          "hi": "512 J"
+        },
+        {
+          "en": "256 J",
+          "hi": "256 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "266 J",
+          "hi": "266 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q209",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 3 kg·m² starts from rest under a constant torque of 21 N·m in a diagnostic sensor test. Find its angular velocity after 4 s.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 3 kg·m² जड़त्व आघूर्ण का एक पहिया 21 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 4 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "31 rad/s",
+          "hi": "31 rad/s"
+        },
+        {
+          "en": "56 rad/s",
+          "hi": "56 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q210",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 2 m about its symmetry axis across a calibrated measurement zone. What is its moment of inertia?",
+        "hi": "एक अंशांकित मापन क्षेत्र में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 2 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 kg·m²",
+          "hi": "4 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "8 kg·m²",
+          "hi": "8 kg·m²"
+        },
+        {
+          "en": "13 kg·m²",
+          "hi": "13 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 5ĵ) N is applied at position r = (1î + 3ĵ) m during a standard NCERT verification. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान स्थिति r = (1î + 3ĵ) m पर बल F = (3î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "-1 N·m",
+          "hi": "-1 N·m"
+        },
+        {
+          "en": "-4 N·m",
+          "hi": "-4 N·m"
+        },
+        {
+          "en": "4 N·m",
+          "hi": "4 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q212",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 8 kg at x = 20 m are placed on a rigid steel mounting frame. Find the x-coordinate of their center of mass.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर x = 0 पर 2 kg तथा x = 20 m पर 8 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q213",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 21 N acts at the rim of a wheel of radius 4 m inside a temperature-regulated hood. Calculate the torque about the axle.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 4 m त्रिज्या के पहिए की परिधि पर 21 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        },
+        {
+          "en": "105 N·m",
+          "hi": "105 N·m"
+        },
+        {
+          "en": "84 N·m",
+          "hi": "84 N·m"
+        },
+        {
+          "en": "25 N·m",
+          "hi": "25 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q214",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 2 m about a diameter using an automated optical tracker.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 30 kg द्रव्यमान और 2 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kg·m²",
+          "hi": "60 kg·m²"
+        },
+        {
+          "en": "48 kg·m²",
+          "hi": "48 kg·m²"
+        },
+        {
+          "en": "78 kg·m²",
+          "hi": "78 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q215",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 16 rad/s along a smooth parabolic guideway. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 16 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "39 rad/s",
+          "hi": "39 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q216",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 12 kg·m² rotates at 8 rad/s within an undergraduate mechanics lab. Calculate its rotational kinetic energy.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 12 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 8 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "384 J",
+          "hi": "384 J"
+        },
+        {
+          "en": "768 J",
+          "hi": "768 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "394 J",
+          "hi": "394 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q217",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 14 N·m during a competitive mock drill. Find its angular velocity after 3 s.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 2 kg·m² जड़त्व आघूर्ण का एक पहिया 14 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q218",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 2 m about its symmetry axis with a digital strobe timer. What is its moment of inertia?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 2 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (3î + 4ĵ) N is applied at position r = (2î + 3ĵ) m in a closed cylindrical vessel. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक बंद बेलनाकार पात्र में स्थिति r = (2î + 3ĵ) m पर बल F = (3î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-1 N·m",
+          "hi": "-1 N·m"
+        },
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "2 N·m",
+          "hi": "2 N·m"
+        },
+        {
+          "en": "1 N·m",
+          "hi": "1 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q220",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 24 N acts at the rim of a wheel of radius 6 m in a kinematics lab apparatus. Calculate the torque about the axle.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 6 m त्रिज्या के पहिए की परिधि पर 24 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        },
+        {
+          "en": "168 N·m",
+          "hi": "168 N·m"
+        },
+        {
+          "en": "144 N·m",
+          "hi": "144 N·m"
+        },
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q221",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter during a ballistic range measurement.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        },
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q222",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 2 kg·m² rotates at 9 rad/s in an aerospace trajectory simulation. Calculate its rotational kinetic energy.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 2 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 9 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 J",
+          "hi": "162 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "81 J",
+          "hi": "81 J"
+        },
+        {
+          "en": "91 J",
+          "hi": "91 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q223",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 12 N·m within a vacuum chamber setup. Find its angular velocity after 7 s.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 6 kg·m² जड़त्व आघूर्ण का एक पहिया 12 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q224",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 3 m about its symmetry axis during a rigid-body dynamics trial. What is its moment of inertia?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "18 kg·m²",
+          "hi": "18 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "9 kg·m²",
+          "hi": "9 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q225",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 3ĵ) N is applied at position r = (3î + 4ĵ) m across an electromagnetic test bench. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर स्थिति r = (3î + 4ĵ) m पर बल F = (4î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "-4 N·m",
+          "hi": "-4 N·m"
+        },
+        {
+          "en": "-7 N·m",
+          "hi": "-7 N·m"
+        },
+        {
+          "en": "7 N·m",
+          "hi": "7 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A uniform rod of mass 3 kg and length 2 m is smoothly hinged at its top end and hangs vertically at rest. A clay ball of mass 1 kg moving horizontally at 10 m/s strikes the bottom end and sticks to it. Find the angular velocity of the system immediately after impact.",
+        "hi": "ओलंपियाड स्तर: 3 kg द्रव्यमान और 2 m लंबाई की एकसमान छड़ अपने ऊपरी सिरे पर कीलकित होकर ऊर्ध्वाधर लटकी है। 10 m/s से क्षैतिज चलती 1 kg की मिट्टी की गेंद निचले सिरे से टकराकर चिपक जाती है। संघट्ट के ठीक बाद निकाय का कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "5/2 rad/s",
+          "hi": "5/2 rad/s"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A solid cylinder of mass 2 kg and outer radius R has a light string wrapped around a coaxial groove of radius R/2. The string is pulled horizontally forward from the bottom of the groove with force 12 N on a rough floor (pure rolling). Find the forward acceleration of its center of mass.",
+        "hi": "ओलंपियाड स्तर: 2 kg द्रव्यमान और बाहरी त्रिज्या R वाले एक ठोस बेलन पर R/2 त्रिज्या के समाक्षीय खांचे में एक डोरी लिपटी है। खुरदरे फर्श पर खांचे के निचले भाग से डोरी को 12 N बल से क्षैतिज आगे खींचा जाता है (शुद्ध लोटनिक गति)। इसके द्रव्यमान केंद्र का अग्र त्वरण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2 m/s²",
+          "hi": "2 m/s²"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q228",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 3 kg at x = 32 m are placed on an optical bench alignment. Find the x-coordinate of their center of mass.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर x = 0 पर 5 kg तथा x = 32 m पर 3 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q229",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 24 N acts at the rim of a wheel of radius 8 m in a rotational inertia experiment. Calculate the torque about the axle.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 8 m त्रिज्या के पहिए की परिधि पर 24 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 N·m",
+          "hi": "96 N·m"
+        },
+        {
+          "en": "192 N·m",
+          "hi": "192 N·m"
+        },
+        {
+          "en": "216 N·m",
+          "hi": "216 N·m"
+        },
+        {
+          "en": "32 N·m",
+          "hi": "32 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q230",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 6 kg·m² rotates at 9 rad/s in a Faraday induction demonstration. Calculate its rotational kinetic energy.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 6 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 9 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "486 J",
+          "hi": "486 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "243 J",
+          "hi": "243 J"
+        },
+        {
+          "en": "253 J",
+          "hi": "253 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q231",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 10 N·m with a thin glass lens system. Find its angular velocity after 6 s.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 5 kg·m² जड़त्व आघूर्ण का एक पहिया 10 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q232",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 3 m about its symmetry axis under steady-state laboratory conditions. What is its moment of inertia?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "22 kg·m²",
+          "hi": "22 kg·m²"
+        },
+        {
+          "en": "45 kg·m²",
+          "hi": "45 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q233",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 2ĵ) N is applied at position r = (4î + 4ĵ) m in a JEE Main mechanics setup. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में स्थिति r = (4î + 4ĵ) m पर बल F = (4î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q234",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 3 kg at x = 7 m are placed during a high-precision sensor calibration. Find the x-coordinate of their center of mass.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान x = 0 पर 4 kg तथा x = 7 m पर 3 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q235",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter in an evacuated glass tube.",
+        "hi": "एक निर्वातित कांच की नली में 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q236",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 9 rad/s at a standard reference temperature. Calculate its rotational kinetic energy.",
+        "hi": "एक मानक संदर्भ ताप पर 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 9 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405 J",
+          "hi": "405 J"
+        },
+        {
+          "en": "810 J",
+          "hi": "810 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "415 J",
+          "hi": "415 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q237",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 8 N·m in a multi-stage experimental setup. Find its angular velocity after 5 s.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 4 kg·m² जड़त्व आघूर्ण का एक पहिया 8 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "13 rad/s",
+          "hi": "13 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q238",
+      "difficulty": "Hard",
+      "topic": "Rolling Motion",
+      "subtopic": "Incline Energy Conservation",
+      "question": {
+        "en": "A solid cylinder rolls without slipping from rest down an incline of vertical height 27/10 m within a shielded copper enclosure (g = 10 m/s²). Find its linear speed at the bottom.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक ठोस बेलन 27/10 m ऊर्ध्वाधर ऊँचाई के आनत तल से विराम से बिना फिसले लुढ़कता है (g = 10 m/s²)। तल पर इसकी रेखीय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q239",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 1ĵ) N is applied at position r = (1î + 4ĵ) m along a calibrated metric scale. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश स्थिति r = (1î + 4ĵ) m पर बल F = (4î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-15 N·m",
+          "hi": "-15 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        },
+        {
+          "en": "-12 N·m",
+          "hi": "-12 N·m"
+        },
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q240",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 3 kg at x = 12 m are placed in a university physics demonstration. Find the x-coordinate of their center of mass.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में x = 0 पर 3 kg तथा x = 12 m पर 3 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "11 m",
+          "hi": "11 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q241",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 3 m about a diameter inside an acoustic-isolated bay.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 30 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 kg·m²",
+          "hi": "135 kg·m²"
+        },
+        {
+          "en": "138 kg·m²",
+          "hi": "138 kg·m²"
+        },
+        {
+          "en": "180 kg·m²",
+          "hi": "180 kg·m²"
+        },
+        {
+          "en": "108 kg·m²",
+          "hi": "108 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q242",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 14 kg·m² rotates at 9 rad/s on a precision leveled platform. Calculate its rotational kinetic energy.",
+        "hi": "एक सटीक समतल मंच पर 14 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 9 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1134 J",
+          "hi": "1134 J"
+        },
+        {
+          "en": "126 J",
+          "hi": "126 J"
+        },
+        {
+          "en": "567 J",
+          "hi": "567 J"
+        },
+        {
+          "en": "577 J",
+          "hi": "577 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q243",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 3 m about its symmetry axis during a textbook benchmark exercise. What is its moment of inertia?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "22 kg·m²",
+          "hi": "22 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "45 kg·m²",
+          "hi": "45 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q244",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 5ĵ) N is applied at position r = (2î + 4ĵ) m across a calibrated measurement zone. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक अंशांकित मापन क्षेत्र में स्थिति r = (2î + 4ĵ) m पर बल F = (4î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        },
+        {
+          "en": "-3 N·m",
+          "hi": "-3 N·m"
+        },
+        {
+          "en": "6 N·m",
+          "hi": "6 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q245",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 24 N acts at the rim of a wheel of radius 7 m during a standard NCERT verification. Calculate the torque about the axle.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 7 m त्रिज्या के पहिए की परिधि पर 24 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 N·m",
+          "hi": "84 N·m"
+        },
+        {
+          "en": "168 N·m",
+          "hi": "168 N·m"
+        },
+        {
+          "en": "192 N·m",
+          "hi": "192 N·m"
+        },
+        {
+          "en": "31 N·m",
+          "hi": "31 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q246",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 3 m about a diameter on a rigid steel mounting frame.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 15 kg द्रव्यमान और 3 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "67 kg·m²",
+          "hi": "67 kg·m²"
+        },
+        {
+          "en": "69 kg·m²",
+          "hi": "69 kg·m²"
+        },
+        {
+          "en": "54 kg·m²",
+          "hi": "54 kg·m²"
+        },
+        {
+          "en": "90 kg·m²",
+          "hi": "90 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q247",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 4 kg·m² rotates at 9 rad/s using an automated optical tracker. Calculate its rotational kinetic energy.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 4 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 9 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "324 J",
+          "hi": "324 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "162 J",
+          "hi": "162 J"
+        },
+        {
+          "en": "172 J",
+          "hi": "172 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q248",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 4 N·m along a smooth parabolic guideway. Find its angular velocity after 3 s.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 2 kg·m² जड़त्व आघूर्ण का एक पहिया 4 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q249",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 3 m about its symmetry axis within an undergraduate mechanics lab. What is its moment of inertia?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 3 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        },
+        {
+          "en": "18 kg·m²",
+          "hi": "18 kg·m²"
+        },
+        {
+          "en": "9 kg·m²",
+          "hi": "9 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (4î + 4ĵ) N is applied at position r = (3î + 4ĵ) m with a digital strobe timer. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ स्थिति r = (3î + 4ĵ) m पर बल F = (4î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 N·m",
+          "hi": "28 N·m"
+        },
+        {
+          "en": "-4 N·m",
+          "hi": "-4 N·m"
+        },
+        {
+          "en": "-1 N·m",
+          "hi": "-1 N·m"
+        },
+        {
+          "en": "4 N·m",
+          "hi": "4 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q251",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 3 kg at x = 36 m are placed across a horizontal marble slab. Find the x-coordinate of their center of mass.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर x = 0 पर 6 kg तथा x = 36 m पर 3 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q252",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 24 N acts at the rim of a wheel of radius 2 m in a closed cylindrical vessel. Calculate the torque about the axle.",
+        "hi": "एक बंद बेलनाकार पात्र में 2 m त्रिज्या के पहिए की परिधि पर 24 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 N·m",
+          "hi": "24 N·m"
+        },
+        {
+          "en": "72 N·m",
+          "hi": "72 N·m"
+        },
+        {
+          "en": "26 N·m",
+          "hi": "26 N·m"
+        },
+        {
+          "en": "48 N·m",
+          "hi": "48 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q253",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 4 kg·m² rotates at 8 rad/s in a kinematics lab apparatus. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 4 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q254",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 10 rad/s during a ballistic range measurement. Calculate its rotational kinetic energy.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 10 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "410 J",
+          "hi": "410 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q255",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis in an aerospace trajectory simulation. What is its moment of inertia?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q256",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 3ĵ) N is applied at position r = (4î + 5ĵ) m during a rigid-body dynamics trial. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान स्थिति r = (4î + 5ĵ) m पर बल F = (5î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 N·m",
+          "hi": "35 N·m"
+        },
+        {
+          "en": "-13 N·m",
+          "hi": "-13 N·m"
+        },
+        {
+          "en": "-10 N·m",
+          "hi": "-10 N·m"
+        },
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q257",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 4 kg at x = 9 m are placed in a precision calorimetry rig. Find the x-coordinate of their center of mass.",
+        "hi": "एक सटीक ऊष्मामिति रिग में x = 0 पर 5 kg तथा x = 9 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q258",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 27 N acts at the rim of a wheel of radius 4 m across an electromagnetic test bench. Calculate the torque about the axle.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 4 m त्रिज्या के पहिए की परिधि पर 27 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 N·m",
+          "hi": "108 N·m"
+        },
+        {
+          "en": "54 N·m",
+          "hi": "54 N·m"
+        },
+        {
+          "en": "135 N·m",
+          "hi": "135 N·m"
+        },
+        {
+          "en": "31 N·m",
+          "hi": "31 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q259",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 15 N·m inside a Helmholtz coil assembly. Find its angular velocity after 6 s.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 5 kg·m² जड़त्व आघूर्ण का एक पहिया 15 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q260",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 4 m about its symmetry axis in a Faraday induction demonstration. What is its moment of inertia?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 kg·m²",
+          "hi": "8 kg·m²"
+        },
+        {
+          "en": "16 kg·m²",
+          "hi": "16 kg·m²"
+        },
+        {
+          "en": "32 kg·m²",
+          "hi": "32 kg·m²"
+        },
+        {
+          "en": "34 kg·m²",
+          "hi": "34 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q261",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 4 kg at x = 16 m are placed for an Olympiad physics problem. Find the x-coordinate of their center of mass.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए x = 0 पर 4 kg तथा x = 16 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q262",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 27 N acts at the rim of a wheel of radius 6 m in a JEE Main mechanics setup. Calculate the torque about the axle.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 6 m त्रिज्या के पहिए की परिधि पर 27 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162 N·m",
+          "hi": "162 N·m"
+        },
+        {
+          "en": "81 N·m",
+          "hi": "81 N·m"
+        },
+        {
+          "en": "189 N·m",
+          "hi": "189 N·m"
+        },
+        {
+          "en": "33 N·m",
+          "hi": "33 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q263",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 4 m about a diameter during a high-precision sensor calibration.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 30 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 kg·m²",
+          "hi": "192 kg·m²"
+        },
+        {
+          "en": "240 kg·m²",
+          "hi": "240 kg·m²"
+        },
+        {
+          "en": "222 kg·m²",
+          "hi": "222 kg·m²"
+        },
+        {
+          "en": "320 kg·m²",
+          "hi": "320 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q264",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 2 kg·m² rotates at 10 rad/s in an evacuated glass tube. Calculate its rotational kinetic energy.",
+        "hi": "एक निर्वातित कांच की नली में 2 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 10 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "110 J",
+          "hi": "110 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q265",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 4 kg·m² starts from rest under a constant torque of 12 N·m across a uniform field region. Find its angular velocity after 5 s.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 4 kg·m² जड़त्व आघूर्ण का एक पहिया 12 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 5 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q266",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis at a standard reference temperature. What is its moment of inertia?",
+        "hi": "एक मानक संदर्भ ताप पर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q267",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 1ĵ) N is applied at position r = (2î + 5ĵ) m for a benchmark theoretical check. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए स्थिति r = (2î + 5ĵ) m पर बल F = (5î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 N·m",
+          "hi": "15 N·m"
+        },
+        {
+          "en": "-20 N·m",
+          "hi": "-20 N·m"
+        },
+        {
+          "en": "23 N·m",
+          "hi": "23 N·m"
+        },
+        {
+          "en": "-23 N·m",
+          "hi": "-23 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q268",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 4 kg at x = 21 m are placed within a shielded copper enclosure. Find the x-coordinate of their center of mass.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर x = 0 पर 3 kg तथा x = 21 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q269",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 27 N acts at the rim of a wheel of radius 8 m along a calibrated metric scale. Calculate the torque about the axle.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 8 m त्रिज्या के पहिए की परिधि पर 27 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 N·m",
+          "hi": "108 N·m"
+        },
+        {
+          "en": "216 N·m",
+          "hi": "216 N·m"
+        },
+        {
+          "en": "243 N·m",
+          "hi": "243 N·m"
+        },
+        {
+          "en": "35 N·m",
+          "hi": "35 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q270",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 6 kg·m² rotates at 10 rad/s inside an acoustic-isolated bay. Calculate its rotational kinetic energy.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 6 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 10 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "310 J",
+          "hi": "310 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q271",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 5ĵ) N is applied at position r = (3î + 5ĵ) m during a textbook benchmark exercise. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान स्थिति r = (3î + 5ĵ) m पर बल F = (5î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-10 N·m",
+          "hi": "-10 N·m"
+        },
+        {
+          "en": "40 N·m",
+          "hi": "40 N·m"
+        },
+        {
+          "en": "-7 N·m",
+          "hi": "-7 N·m"
+        },
+        {
+          "en": "10 N·m",
+          "hi": "10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q272",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 2 kg at x = 0 and 4 kg at x = 24 m are placed in a diagnostic sensor test. Find the x-coordinate of their center of mass.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में x = 0 पर 2 kg तथा x = 24 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q273",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 27 N acts at the rim of a wheel of radius 3 m across a calibrated measurement zone. Calculate the torque about the axle.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 3 m त्रिज्या के पहिए की परिधि पर 27 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N·m",
+          "hi": "40 N·m"
+        },
+        {
+          "en": "108 N·m",
+          "hi": "108 N·m"
+        },
+        {
+          "en": "30 N·m",
+          "hi": "30 N·m"
+        },
+        {
+          "en": "81 N·m",
+          "hi": "81 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q274",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 10 kg·m² rotates at 10 rad/s on a rigid steel mounting frame. Calculate its rotational kinetic energy.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 10 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 10 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "510 J",
+          "hi": "510 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q275",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 2 kg·m² starts from rest under a constant torque of 6 N·m inside a temperature-regulated hood. Find its angular velocity after 3 s.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 2 kg·m² जड़त्व आघूर्ण का एक पहिया 6 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 3 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q276",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 4 m about its symmetry axis using an automated optical tracker. What is its moment of inertia?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 4 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        },
+        {
+          "en": "80 kg·m²",
+          "hi": "80 kg·m²"
+        },
+        {
+          "en": "40 kg·m²",
+          "hi": "40 kg·m²"
+        },
+        {
+          "en": "85 kg·m²",
+          "hi": "85 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (5î + 4ĵ) N is applied at position r = (4î + 5ĵ) m within an undergraduate mechanics lab. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर स्थिति r = (4î + 5ĵ) m पर बल F = (5î + 4ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N·m",
+          "hi": "40 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "-9 N·m",
+          "hi": "-9 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q278",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 6 kg at x = 0 and 4 kg at x = 10 m are placed during a competitive mock drill. Find the x-coordinate of their center of mass.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान x = 0 पर 6 kg तथा x = 10 m पर 4 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q279",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 27 N acts at the rim of a wheel of radius 5 m with a digital strobe timer. Calculate the torque about the axle.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 5 m त्रिज्या के पहिए की परिधि पर 27 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 N·m",
+          "hi": "135 N·m"
+        },
+        {
+          "en": "67 N·m",
+          "hi": "67 N·m"
+        },
+        {
+          "en": "162 N·m",
+          "hi": "162 N·m"
+        },
+        {
+          "en": "32 N·m",
+          "hi": "32 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q280",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 4 m about a diameter across a horizontal marble slab.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 15 kg द्रव्यमान और 4 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kg·m²",
+          "hi": "120 kg·m²"
+        },
+        {
+          "en": "111 kg·m²",
+          "hi": "111 kg·m²"
+        },
+        {
+          "en": "96 kg·m²",
+          "hi": "96 kg·m²"
+        },
+        {
+          "en": "160 kg·m²",
+          "hi": "160 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q281",
+      "difficulty": "Medium",
+      "topic": "Angular Momentum",
+      "subtopic": "Conservation of L",
+      "question": {
+        "en": "A spinning platform with moment of inertia 7 kg·m² rotates at 8 rad/s in a closed cylindrical vessel. If its inertia drops to 2 kg·m² with zero external torque, find the new angular speed.",
+        "hi": "एक बंद बेलनाकार पात्र में 7 kg·m² जड़त्व आघूर्ण वाला एक मंच 8 rad/s से घूम रहा है। शून्य बाह्य बल-आघूर्ण पर जड़त्व आघूर्ण घटकर 2 kg·m² होने पर नया कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q282",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 6 kg·m² starts from rest under a constant torque of 24 N·m in a kinematics lab apparatus. Find its angular velocity after 7 s.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 6 kg·m² जड़त्व आघूर्ण का एक पहिया 24 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 7 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "31 rad/s",
+          "hi": "31 rad/s"
+        },
+        {
+          "en": "56 rad/s",
+          "hi": "56 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q283",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 5 m about its symmetry axis during a ballistic range measurement. What is its moment of inertia?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "52 kg·m²",
+          "hi": "52 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 3ĵ) N is applied at position r = (1î + 2ĵ) m in an aerospace trajectory simulation. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में स्थिति r = (1î + 2ĵ) m पर बल F = (6î + 3ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-9 N·m",
+          "hi": "-9 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q285",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 5 kg at x = 0 and 5 kg at x = 20 m are placed within a vacuum chamber setup. Find the x-coordinate of their center of mass.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर x = 0 पर 5 kg तथा x = 20 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q286",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 6 N acts at the rim of a wheel of radius 7 m during a rigid-body dynamics trial. Calculate the torque about the axle.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 7 m त्रिज्या के पहिए की परिधि पर 6 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 N·m",
+          "hi": "21 N·m"
+        },
+        {
+          "en": "48 N·m",
+          "hi": "48 N·m"
+        },
+        {
+          "en": "13 N·m",
+          "hi": "13 N·m"
+        },
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q287",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 4 kg·m² rotates at 3 rad/s on an optical bench alignment. Calculate its rotational kinetic energy.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 4 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 3 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "28 J",
+          "hi": "28 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q288",
+      "difficulty": "Medium",
+      "topic": "Rotational Kinematics",
+      "subtopic": "Constant Torque Spin-Up",
+      "question": {
+        "en": "A wheel of inertia 5 kg·m² starts from rest under a constant torque of 20 N·m in a rotational inertia experiment. Find its angular velocity after 6 s.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 5 kg·m² जड़त्व आघूर्ण का एक पहिया 20 N·m के नियत बल-आघूर्ण के अधीन विराम से चलना प्रारंभ करता है। 6 s बाद इसका कोणीय वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        },
+        {
+          "en": "48 rad/s",
+          "hi": "48 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 2ĵ) N is applied at position r = (2î + 2ĵ) m in a Faraday induction demonstration. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में स्थिति r = (2î + 2ĵ) m पर बल F = (6î + 2ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 N·m",
+          "hi": "16 N·m"
+        },
+        {
+          "en": "-5 N·m",
+          "hi": "-5 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q290",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 4 kg at x = 0 and 5 kg at x = 27 m are placed with a thin glass lens system. Find the x-coordinate of their center of mass.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ x = 0 पर 4 kg तथा x = 27 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 m",
+          "hi": "13 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q291",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 15 kg and radius 1 m about a diameter for an Olympiad physics problem.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 15 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 kg·m²",
+          "hi": "7 kg·m²"
+        },
+        {
+          "en": "21 kg·m²",
+          "hi": "21 kg·m²"
+        },
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "6 kg·m²",
+          "hi": "6 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q292",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 8 kg·m² rotates at 3 rad/s during a high-precision sensor calibration. Calculate its rotational kinetic energy.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 8 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 3 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "46 J",
+          "hi": "46 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q293",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 2 kg has a radius of gyration 5 m about its symmetry axis in an evacuated glass tube. What is its moment of inertia?",
+        "hi": "एक निर्वातित कांच की नली में 2 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 kg·m²",
+          "hi": "10 kg·m²"
+        },
+        {
+          "en": "50 kg·m²",
+          "hi": "50 kg·m²"
+        },
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "52 kg·m²",
+          "hi": "52 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 1ĵ) N is applied at position r = (3î + 2ĵ) m at a standard reference temperature. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक मानक संदर्भ ताप पर स्थिति r = (3î + 2ĵ) m पर बल F = (6î + 1ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-9 N·m",
+          "hi": "-9 N·m"
+        },
+        {
+          "en": "20 N·m",
+          "hi": "20 N·m"
+        },
+        {
+          "en": "-6 N·m",
+          "hi": "-6 N·m"
+        },
+        {
+          "en": "9 N·m",
+          "hi": "9 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q295",
+      "difficulty": "Easy",
+      "topic": "Center of Mass",
+      "subtopic": "Two-Particle COM",
+      "question": {
+        "en": "Particles of mass 3 kg at x = 0 and 5 kg at x = 32 m are placed in a multi-stage experimental setup. Find the x-coordinate of their center of mass.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में x = 0 पर 3 kg तथा x = 32 m पर 5 kg के दो कण रखे हैं। इनके द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "22 m",
+          "hi": "22 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q296",
+      "difficulty": "Easy",
+      "topic": "Moment of Inertia",
+      "subtopic": "Solid Sphere",
+      "question": {
+        "en": "Compute the moment of inertia of a uniform solid sphere of mass 30 kg and radius 1 m about a diameter within a shielded copper enclosure.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 30 kg द्रव्यमान और 1 m त्रिज्या के एकसमान ठोस गोले का व्यास के परितः जड़त्व आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 kg·m²",
+          "hi": "12 kg·m²"
+        },
+        {
+          "en": "15 kg·m²",
+          "hi": "15 kg·m²"
+        },
+        {
+          "en": "42 kg·m²",
+          "hi": "42 kg·m²"
+        },
+        {
+          "en": "20 kg·m²",
+          "hi": "20 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q297",
+      "difficulty": "Medium",
+      "topic": "Rotational Energy",
+      "subtopic": "Flywheel KE",
+      "question": {
+        "en": "A flywheel of moment of inertia 12 kg·m² rotates at 3 rad/s in a university physics demonstration. Calculate its rotational kinetic energy.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 12 kg·m² जड़त्व आघूर्ण वाला गतिपालक चक्र 3 rad/s से घूम रहा है। इसकी घूर्णन गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q298",
+      "difficulty": "Medium",
+      "topic": "Moment of Inertia",
+      "subtopic": "Radius of Gyration",
+      "question": {
+        "en": "A rigid rotor of mass 5 kg has a radius of gyration 5 m about its symmetry axis inside an acoustic-isolated bay. What is its moment of inertia?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 5 kg द्रव्यमान के एक दृढ़ घूर्णक की सममित अक्ष के परितः परिभ्रमण त्रिज्या 5 m है। इसका जड़त्व आघूर्ण क्या है?"
+      },
+      "options": [
+        {
+          "en": "25 kg·m²",
+          "hi": "25 kg·m²"
+        },
+        {
+          "en": "62 kg·m²",
+          "hi": "62 kg·m²"
+        },
+        {
+          "en": "125 kg·m²",
+          "hi": "125 kg·m²"
+        },
+        {
+          "en": "130 kg·m²",
+          "hi": "130 kg·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q299",
+      "difficulty": "Pro Max",
+      "topic": "Torque",
+      "subtopic": "Cross Product Torque",
+      "question": {
+        "en": "A force F = (6î + 5ĵ) N is applied at position r = (4î + 2ĵ) m on a precision leveled platform. Compute the z-component of torque τ_z about the origin.",
+        "hi": "एक सटीक समतल मंच पर स्थिति r = (4î + 2ĵ) m पर बल F = (6î + 5ĵ) N लगाया जाता है। मूल बिंदु के सापेक्ष बल-आघूर्ण का z-घटक τ_z ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34 N·m",
+          "hi": "34 N·m"
+        },
+        {
+          "en": "11 N·m",
+          "hi": "11 N·m"
+        },
+        {
+          "en": "-8 N·m",
+          "hi": "-8 N·m"
+        },
+        {
+          "en": "8 N·m",
+          "hi": "8 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-system-particles-rotation_Q300",
+      "difficulty": "Easy",
+      "topic": "Torque",
+      "subtopic": "Tangential Torque",
+      "question": {
+        "en": "A tangential force of 6 N acts at the rim of a wheel of radius 6 m during a textbook benchmark exercise. Calculate the torque about the axle.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 6 m त्रिज्या के पहिए की परिधि पर 6 N का स्पर्शरेखीय बल लगता है। धुरी के परितः बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 N·m",
+          "hi": "18 N·m"
+        },
+        {
+          "en": "42 N·m",
+          "hi": "42 N·m"
+        },
+        {
+          "en": "12 N·m",
+          "hi": "12 N·m"
+        },
+        {
+          "en": "36 N·m",
+          "hi": "36 N·m"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-system-particles-rotation_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area ratio of hole to disc is (1/2)² = 1/4, and hole center is at d = 3 cm. Thus x_cm = (A_hole·d)/(A_disc − A_hole) = (3/4)/(3/4) = 6/6 = 1 cm.",
+        "hi": "छिद्र का क्षेत्रफल 1/4 है और उसका केंद्र 3 cm पर है। अतः x_cm = (3×1/4)/(3/4) = 1 cm।"
+      },
+      "steps": {
+        "en": [
+          "Treat hole as negative mass −M/4 at distance R/2.",
+          "x_cm = (M/4)(R/2)/(3M/4) = R/6 = 1 cm."
+        ],
+        "hi": [
+          "छिद्र को −M/4 द्रव्यमान मानें।",
+          "x_cm = 1 cm।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "I_diameter = ¼MR², so I_tangent = ¼MR² + MR² = (5/4)MR² = 20 kg·m².",
+        "hi": "I_व्यास = ¼MR², so I_स्पर्शरेखा = ¼MR² + MR² = (5/4)MR² = 20 kg·m²."
+      },
+      "steps": {
+        "en": [
+          "Apply parallel axis theorem I = I_cm + MR².",
+          "I = 20 kg·m²."
+        ],
+        "hi": [
+          "समानांतर अक्ष प्रमेय लागू करें।",
+          "I = 20 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With zero external net force (F_ext = 0) and zero initial COM velocity, a_com = 0 so the center of mass stays stationary.",
+        "hi": "बाह्य बल शून्य होने और प्रारंभिक वेग शून्य होने से द्रव्यमान केंद्र का त्वरण शून्य रहता है, अतः वह स्थिर रहता है।"
+      },
+      "steps": {
+        "en": [
+          "With zero external net force (F_ext = 0) and zero initial COM velocity, a_com = 0 so the center of mass stays stationary."
+        ],
+        "hi": [
+          "बाह्य बल शून्य होने और प्रारंभिक वेग शून्य होने से द्रव्यमान केंद्र का त्वरण शून्य रहता है, अतः वह स्थिर रहता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Steiner's parallel-axis theorem states I = I_cm + M d² for any parallel shift d away from the center-of-mass axis.",
+        "hi": "समानांतर अक्ष प्रमेय के अनुसार I = I_cm + M d² होता है।"
+      },
+      "steps": {
+        "en": [
+          "Steiner's parallel-axis theorem states I = I_cm + M d² for any parallel shift d away from the center-of-mass axis."
+        ],
+        "hi": [
+          "समानांतर अक्ष प्रमेय के अनुसार I = I_cm + M d² होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Central gravitational force produces zero torque about the Sun (τ = r × F = 0), so angular momentum L and areal velocity dA/dt = L/(2m) remain constant.",
+        "hi": "केंद्रीय गुरुत्वाकर्षण बल का सूर्य के सापेक्ष बल-आघूर्ण शून्य होता है, अतः कोणीय संवेग L और क्षेत्रीय वेग L/(2m) नियत रहते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Central gravitational force produces zero torque about the Sun (τ = r × F = 0), so angular momentum L and areal velocity dA/dt = L/(2m) remain constant."
+        ],
+        "hi": [
+          "केंद्रीय गुरुत्वाकर्षण बल का सूर्य के सापेक्ष बल-आघूर्ण शून्य होता है, अतः कोणीय संवेग L और क्षेत्रीय वेग L/(2m) नियत रहते हैं।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Pure rolling acceleration down an incline is a = g sin θ / (1 + I/(MR²)); since 2/5 < 1, the solid sphere has greater acceleration.",
+        "hi": "आनत तल पर शुद्ध लोटनिक त्वरण a = g sin θ / (1 + I/(MR²)) होता है; चूँकि 2/5 < 1, ठोस गोला पहले पहुँचता है।"
+      },
+      "steps": {
+        "en": [
+          "Pure rolling acceleration down an incline is a = g sin θ / (1 + I/(MR²)); since 2/5 < 1, the solid sphere has greater acceleration."
+        ],
+        "hi": [
+          "आनत तल पर शुद्ध लोटनिक त्वरण a = g sin θ / (1 + I/(MR²)) होता है; चूँकि 2/5 < 1, ठोस गोला पहले पहुँचता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "K_trans = (1/2)Mv², K_rot = (1/2)(MR²/2)(v/R)² = (1/4)Mv², so K_rot / K_total = (1/4) / (3/4) = 1/3.",
+        "hi": "K_trans = (1/2)Mv² और K_rot = (1/4)Mv², अतः घूर्णन अंश = (1/4)/(3/4) = 1/3।"
+      },
+      "steps": {
+        "en": [
+          "K_trans = (1/2)Mv², K_rot = (1/2)(MR²/2)(v/R)² = (1/4)Mv², so K_rot / K_total = (1/4) / (3/4) = 1/3."
+        ],
+        "hi": [
+          "K_trans = (1/2)Mv² और K_rot = (1/4)Mv², अतः घूर्णन अंश = (1/4)/(3/4) = 1/3।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Impulse J gives v_cm = J/M and ω = (J·L/2)/(ML²/12) = 6J/(ML). Point at x below COM has v_cm − ωx = 0 ⇒ x = L/6, so distance from struck end is L/2 + L/6 = 2L/3.",
+        "hi": "आवेग J से v_cm = J/M तथा ω = 6J/(ML); शून्य वेग बिंदु द्रव्यमान केंद्र से L/6 दूर अर्थात् आघात सिरे से 2L/3 दूरी पर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Impulse J gives v_cm = J/M and ω = (J·L/2)/(ML²/12) = 6J/(ML). Point at x below COM has v_cm − ωx = 0 ⇒ x = L/6, so distance from struck end is L/2 + L/6 = 2L/3."
+        ],
+        "hi": [
+          "आवेग J से v_cm = J/M तथा ω = 6J/(ML); शून्य वेग बिंदु द्रव्यमान केंद्र से L/6 दूर अर्थात् आघात सिरे से 2L/3 दूरी पर होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 4×6)/(2 + 4) = 4 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×6)/(2 + 4) = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 4×6)/(2 + 4) = 4 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×6)/(2 + 4) = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 9 = 27 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 9 = 27 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 9 = 27 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 9 = 27 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×4² = 80 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×4² = 80 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×4² = 80 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×4² = 80 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q014": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 6/2 = 3 rad/s², so ω = αt = 3×3 = 9 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 6/2 = 3 rad/s², so ω = αt = 3×3 = 9 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 3² = 18 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 3² = 18 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(4) − (3)(4) = -8 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(4) − (3)(4) = -8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(4) − (3)(4) = -8 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(4) − (3)(4) = -8 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 4×20)/(6 + 4) = 8 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×20)/(6 + 4) = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 4×20)/(6 + 4) = 8 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×20)/(6 + 4) = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 9 = 45 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 9 = 45 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 9 = 45 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 9 = 45 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×8)/2 = 16 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 16 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×8)/2 = 16 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 16 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×4² = 112 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×4² = 112 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×4² = 112 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×4² = 112 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 18/6 = 3 rad/s², so ω = αt = 3×7 = 21 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 21 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 18/6 = 3 rad/s², so ω = αt = 3×7 = 21 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 21 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 3² = 45 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 3² = 45 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(3) − (3)(4) = -6 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(3) − (3)(4) = -6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(3) − (3)(4) = -6 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(3) − (3)(4) = -6 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 4×27)/(5 + 4) = 12 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×27)/(5 + 4) = 12 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 4×27)/(5 + 4) = 12 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×27)/(5 + 4) = 12 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 9 = 63 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 9 = 63 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 9 = 63 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 9 = 63 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×4² = 32 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×4² = 32 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×4² = 32 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×4² = 32 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 15/5 = 3 rad/s², so ω = αt = 3×6 = 18 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 18 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 15/5 = 3 rad/s², so ω = αt = 3×6 = 18 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 18 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 3² = 18 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 3² = 18 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(2) − (3)(4) = -6 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(2) − (3)(4) = -6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(2) − (3)(4) = -6 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(2) − (3)(4) = -6 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 4×32)/(4 + 4) = 16 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×32)/(4 + 4) = 16 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 4×32)/(4 + 4) = 16 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×32)/(4 + 4) = 16 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 9 = 18 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 9 = 18 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 9 = 18 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 9 = 18 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×4² = 64 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×4² = 64 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×4² = 64 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×4² = 64 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 12/4 = 3 rad/s², so ω = αt = 3×5 = 15 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 15 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 12/4 = 3 rad/s², so ω = αt = 3×5 = 15 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 15 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 3² = 45 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 3² = 45 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(1) − (3)(4) = -8 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(1) − (3)(4) = -8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(1) − (3)(4) = -8 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(1) − (3)(4) = -8 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 4×7)/(3 + 4) = 4 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×7)/(3 + 4) = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 4×7)/(3 + 4) = 4 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×7)/(3 + 4) = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 9 = 36 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 9 = 36 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 9 = 36 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 9 = 36 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×4² = 96 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×4² = 96 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×4² = 96 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×4² = 96 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 9/3 = 3 rad/s², so ω = αt = 3×4 = 12 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 12 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 9/3 = 3 rad/s², so ω = αt = 3×4 = 12 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 12 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 3² = 18 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 3² = 18 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(5) − (3)(4) = -7 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(5) − (3)(4) = -7 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(5) − (3)(4) = -7 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(5) − (3)(4) = -7 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 4×12)/(2 + 4) = 8 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×12)/(2 + 4) = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 4×12)/(2 + 4) = 8 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×12)/(2 + 4) = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 9 = 54 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 9 = 54 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 9 = 54 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 9 = 54 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×5² = 25 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×5² = 25 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×5² = 25 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×5² = 25 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 8/2 = 4 rad/s², so ω = αt = 4×3 = 12 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 12 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 8/2 = 4 rad/s², so ω = αt = 4×3 = 12 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 12 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(4) − (4)(5) = -12 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(4) − (4)(5) = -12 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(4) − (4)(5) = -12 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(4) − (4)(5) = -12 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 5×33)/(6 + 5) = 15 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×33)/(6 + 5) = 15 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 5×33)/(6 + 5) = 15 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×33)/(6 + 5) = 15 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 12 = 96 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 12 = 96 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 12 = 96 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 12 = 96 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×5² = 75 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×5² = 75 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×5² = 75 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×5² = 75 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 24/6 = 4 rad/s², so ω = αt = 4×7 = 28 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 24/6 = 4 rad/s², so ω = αt = 4×7 = 28 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 4² = 32 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 4² = 32 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 4² = 32 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 4² = 32 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(3) − (4)(5) = -11 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(3) − (4)(5) = -11 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(3) − (4)(5) = -11 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(3) − (4)(5) = -11 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 5×40)/(5 + 5) = 20 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×40)/(5 + 5) = 20 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 5×40)/(5 + 5) = 20 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×40)/(5 + 5) = 20 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 12 = 36 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 12 = 36 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 12 = 36 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 12 = 36 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×5² = 125 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×5² = 125 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×5² = 125 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×5² = 125 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 20/5 = 4 rad/s², so ω = αt = 4×6 = 24 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 24 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 20/5 = 4 rad/s², so ω = αt = 4×6 = 24 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 24 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For pure rolling, a = g sin 30° / (1 + I/mR²) = 5 / (1 + 2/5) = 25/7 m/s².",
+        "hi": "शुद्ध लोटनिक गति के लिए a = g sin 30° / (1 + I/mR²) = 25/7 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "I/(mR²) = 2/5 for a solid sphere.",
+          "a = 5 / (1 + 2/5) = 25/7 m/s²."
+        ],
+        "hi": [
+          "ठोस गोला के लिए I/(mR²) = 2/5।",
+          "a = 25/7 m/s²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By conservation of angular momentum (no external axial torque), I₁ω₁ = (I₁ + I₂)ω_f ⇒ ω_f = 2×12/(2+1) = 8 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण से I₁ω₁ = (I₁ + I₂)ω_f ⇒ ω_f = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Conserve angular momentum L_i = L_f.",
+          "ω_f = 8 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षित करें।",
+          "ω_f = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(2) − (4)(5) = -12 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(2) − (4)(5) = -12 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(2) − (4)(5) = -12 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(2) − (4)(5) = -12 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 5×9)/(4 + 5) = 5 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×9)/(4 + 5) = 5 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 5×9)/(4 + 5) = 5 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×9)/(4 + 5) = 5 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 12 = 60 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 12 = 60 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 12 = 60 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 12 = 60 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For pure rolling, a = g sin 30° / (1 + I/mR²) = 5 / (1 + 1) = 5/2 m/s².",
+        "hi": "शुद्ध लोटनिक गति के लिए a = g sin 30° / (1 + I/mR²) = 5/2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "I/(mR²) = 1 for a thin ring.",
+          "a = 5 / (1 + 1) = 5/2 m/s²."
+        ],
+        "hi": [
+          "पतला वलय के लिए I/(mR²) = 1।",
+          "a = 5/2 m/s²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×10)/2 = 35 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 35 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×10)/2 = 35 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 35 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×5² = 175 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×5² = 175 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×5² = 175 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×5² = 175 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 16/4 = 4 rad/s², so ω = αt = 4×5 = 20 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 16/4 = 4 rad/s², so ω = αt = 4×5 = 20 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(1) − (4)(5) = -19 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(1) − (4)(5) = -19 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(1) − (4)(5) = -19 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(1) − (4)(5) = -19 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 5×16)/(3 + 5) = 10 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×16)/(3 + 5) = 10 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 5×16)/(3 + 5) = 10 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×16)/(3 + 5) = 10 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 12 = 84 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 12 = 84 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 12 = 84 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 12 = 84 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×10)/2 = 20 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×5² = 50 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×5² = 50 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×5² = 50 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×5² = 50 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 12/3 = 4 rad/s², so ω = αt = 4×4 = 16 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 16 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 12/3 = 4 rad/s², so ω = αt = 4×4 = 16 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 16 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(5) − (4)(5) = -10 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(5) − (4)(5) = -10 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(5) − (4)(5) = -10 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(5) − (4)(5) = -10 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 5×21)/(2 + 5) = 15 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×21)/(2 + 5) = 15 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 5×21)/(2 + 5) = 15 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×21)/(2 + 5) = 15 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 12 = 24 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 12 = 24 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 12 = 24 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 12 = 24 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×10)/2 = 35 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 35 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×10)/2 = 35 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 35 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×6² = 144 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×6² = 144 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×6² = 144 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×6² = 144 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 10/2 = 5 rad/s², so ω = αt = 5×3 = 15 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 15 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 10/2 = 5 rad/s², so ω = αt = 5×3 = 15 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 15 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 5² = 50 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 5² = 50 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(4) − (5)(6) = -18 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(4) − (5)(6) = -18 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(4) − (5)(6) = -18 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(4) − (5)(6) = -18 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 6×48)/(6 + 6) = 24 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (6×48)/(6 + 6) = 24 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 6×48)/(6 + 6) = 24 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (6×48)/(6 + 6) = 24 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 15 = 60 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 15 = 60 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 15 = 60 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 15 = 60 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×6² = 216 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×6² = 216 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×6² = 216 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×6² = 216 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 30/6 = 5 rad/s², so ω = αt = 5×7 = 35 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 35 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 30/6 = 5 rad/s², so ω = αt = 5×7 = 35 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 35 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 5² = 125 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 5² = 125 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(3) − (5)(6) = -18 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(3) − (5)(6) = -18 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(3) − (5)(6) = -18 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(3) − (5)(6) = -18 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 6×11)/(5 + 6) = 6 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (6×11)/(5 + 6) = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 6×11)/(5 + 6) = 6 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (6×11)/(5 + 6) = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 15 = 90 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 15 = 90 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 15 = 90 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 15 = 90 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×12)/2 = 42 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 42 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×12)/2 = 42 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 42 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×6² = 36 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×6² = 36 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×6² = 36 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×6² = 36 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 25/5 = 5 rad/s², so ω = αt = 5×6 = 30 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 30 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 25/5 = 5 rad/s², so ω = αt = 5×6 = 30 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 30 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 5² = 50 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 5² = 50 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(2) − (5)(6) = -28 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(2) − (5)(6) = -28 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(2) − (5)(6) = -28 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(2) − (5)(6) = -28 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 6×20)/(4 + 6) = 12 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (6×20)/(4 + 6) = 12 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 6×20)/(4 + 6) = 12 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (6×20)/(4 + 6) = 12 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 15 = 120 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 15 = 120 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 15 = 120 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 15 = 120 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×6² = 108 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×6² = 108 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×6² = 108 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×6² = 108 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 20/4 = 5 rad/s², so ω = αt = 5×5 = 25 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 25 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 20/4 = 5 rad/s², so ω = αt = 5×5 = 25 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 25 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 5² = 125 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 5² = 125 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(1) − (5)(6) = -28 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(1) − (5)(6) = -28 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(1) − (5)(6) = -28 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(1) − (5)(6) = -28 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 6×27)/(3 + 6) = 18 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (6×27)/(3 + 6) = 18 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 6×27)/(3 + 6) = 18 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (6×27)/(3 + 6) = 18 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 15 = 45 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 15 = 45 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 15 = 45 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 15 = 45 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×12)/2 = 42 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 42 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×12)/2 = 42 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 42 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×6² = 180 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×6² = 180 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×6² = 180 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×6² = 180 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 15/3 = 5 rad/s², so ω = αt = 5×4 = 20 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 15/3 = 5 rad/s², so ω = αt = 5×4 = 20 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 5² = 50 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 5² = 50 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(5) − (5)(6) = -15 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(5) − (5)(6) = -15 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(5) − (5)(6) = -15 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(5) − (5)(6) = -15 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 6×32)/(2 + 6) = 24 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (6×32)/(2 + 6) = 24 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 6×32)/(2 + 6) = 24 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (6×32)/(2 + 6) = 24 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 15 = 75 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 15 = 75 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 15 = 75 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 15 = 75 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×12)/2 = 24 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 24 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×12)/2 = 24 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 24 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×6² = 252 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×6² = 252 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×6² = 252 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×6² = 252 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 10/2 = 5 rad/s², so ω = αt = 5×3 = 15 rad/s.",
+        "hi": "α = τ/I = 5 rad/s², अतः ω = αt = 15 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 10/2 = 5 rad/s², so ω = αt = 5×3 = 15 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 5 rad/s², अतः ω = αt = 15 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 6² = 180 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 6² = 180 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(4) − (2)(7) = 2 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(4) − (2)(7) = 2 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(4) − (2)(7) = 2 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(4) − (2)(7) = 2 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 7×13)/(6 + 7) = 7 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (7×13)/(6 + 7) = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 7×13)/(6 + 7) = 7 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (7×13)/(6 + 7) = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 18 = 126 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 18 = 126 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 18 = 126 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 18 = 126 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy: mg(L/2) = ½(mL²/3)ω² ⇒ ω² = 3g/L. At vertical position, R − mg = mω²(L/2) = 3mg/2 ⇒ R = 5mg/2 = 50 N.",
+        "hi": "ऊर्जा संरक्षण से ω² = 3g/L। ऊर्ध्वाधर स्थिति में R − mg = mω²(L/2) = 3mg/2 ⇒ R = 5mg/2 = 50 N।"
+      },
+      "steps": {
+        "en": [
+          "Find ω² = 3g/L from energy conservation.",
+          "R = mg + mω²(L/2) = 2.5 mg = 50 N."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से ω² = 3g/L निकालें।",
+          "R = 2.5 mg = 50 N।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sliding starts at tan θ = μ, while toppling starts at tan θ = a/h = 4/8. For toppling before sliding, μ > a/h = 1/2.",
+        "hi": "फिसलन tan θ = μ पर और पलटना tan θ = a/h पर होता है। पहले पलटने हेतु μ_min = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Condition for sliding: tan θ ≥ μ.",
+          "Condition for toppling: tan θ ≥ a/h = 1/2."
+        ],
+        "hi": [
+          "फिसलने की शर्त: tan θ ≥ μ।",
+          "पलटने की शर्त: tan θ ≥ a/h = 1/2।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×7² = 98 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×7² = 98 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×7² = 98 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×7² = 98 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 36/6 = 6 rad/s², so ω = αt = 6×7 = 42 rad/s.",
+        "hi": "α = τ/I = 6 rad/s², अतः ω = αt = 42 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 36/6 = 6 rad/s², so ω = αt = 6×7 = 42 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 6 rad/s², अतः ω = αt = 42 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 6² = 72 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 6² = 72 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(3) − (2)(7) = -11 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(3) − (2)(7) = -11 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(3) − (2)(7) = -11 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(3) − (2)(7) = -11 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 7×24)/(5 + 7) = 14 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (7×24)/(5 + 7) = 14 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 7×24)/(5 + 7) = 14 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (7×24)/(5 + 7) = 14 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 18 = 36 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 18 = 36 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 18 = 36 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 18 = 36 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×14)/2 = 28 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×14)/2 = 28 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×7² = 196 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×7² = 196 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×7² = 196 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×7² = 196 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 30/5 = 6 rad/s², so ω = αt = 6×6 = 36 rad/s.",
+        "hi": "α = τ/I = 6 rad/s², अतः ω = αt = 36 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 30/5 = 6 rad/s², so ω = αt = 6×6 = 36 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 6 rad/s², अतः ω = αt = 36 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 6² = 180 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 6² = 180 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(2) − (2)(7) = -10 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(2) − (2)(7) = -10 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(2) − (2)(7) = -10 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(2) − (2)(7) = -10 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 7×33)/(4 + 7) = 21 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (7×33)/(4 + 7) = 21 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 7×33)/(4 + 7) = 21 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (7×33)/(4 + 7) = 21 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 18 = 72 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 18 = 72 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 18 = 72 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 18 = 72 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×14)/2 = 49 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 49 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×14)/2 = 49 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 49 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×7² = 294 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×7² = 294 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×7² = 294 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×7² = 294 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q170": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 6² = 72 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 6² = 72 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(1) − (2)(7) = -11 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(1) − (2)(7) = -11 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(1) − (2)(7) = -11 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(1) − (2)(7) = -11 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 7×40)/(3 + 7) = 28 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (7×40)/(3 + 7) = 28 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 7×40)/(3 + 7) = 28 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (7×40)/(3 + 7) = 28 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×7² = 49 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×7² = 49 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×7² = 49 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×7² = 49 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 6² = 180 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 6² = 180 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 6² = 180 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 12 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 12 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(5) − (2)(7) = 6 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(5) − (2)(7) = 6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(5) − (2)(7) = 6 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(5) − (2)(7) = 6 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 7×9)/(2 + 7) = 7 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (7×9)/(2 + 7) = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 7×9)/(2 + 7) = 7 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (7×9)/(2 + 7) = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 18 = 144 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 18 = 144 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 18 = 144 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 18 = 144 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×7² = 147 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×7² = 147 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×7² = 147 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×7² = 147 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 12/2 = 6 rad/s², so ω = αt = 6×3 = 18 rad/s.",
+        "hi": "α = τ/I = 6 rad/s², अतः ω = αt = 18 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 12/2 = 6 rad/s², so ω = αt = 6×3 = 18 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 6 rad/s², अतः ω = αt = 18 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 6² = 72 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 6² = 72 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 6² = 72 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(4) − (3)(3) = -5 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(4) − (3)(3) = -5 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(4) − (3)(3) = -5 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(4) − (3)(3) = -5 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 8×28)/(6 + 8) = 16 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (8×28)/(6 + 8) = 16 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 8×28)/(6 + 8) = 16 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (8×28)/(6 + 8) = 16 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×8² = 320 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×8² = 320 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×8² = 320 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×8² = 320 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 2² = 20 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 2² = 20 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(3) − (3)(3) = -3 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(3) − (3)(3) = -3 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(3) − (3)(3) = -3 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(3) − (3)(3) = -3 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 21 = 105 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 21 = 105 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 21 = 105 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 21 = 105 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×8² = 448 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×8² = 448 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×8² = 448 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×8² = 448 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 35/5 = 7 rad/s², so ω = αt = 7×6 = 42 rad/s.",
+        "hi": "α = τ/I = 7 rad/s², अतः ω = αt = 42 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 35/5 = 7 rad/s², so ω = αt = 7×6 = 42 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 7 rad/s², अतः ω = αt = 42 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 2² = 8 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 2² = 8 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 2² = 8 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 2² = 8 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(2) − (3)(3) = -3 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(2) − (3)(3) = -3 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(2) − (3)(3) = -3 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(2) − (3)(3) = -3 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 8×48)/(4 + 8) = 32 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (8×48)/(4 + 8) = 32 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 8×48)/(4 + 8) = 32 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (8×48)/(4 + 8) = 32 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 21 = 147 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 21 = 147 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 21 = 147 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 21 = 147 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×16)/2 = 32 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 32 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×16)/2 = 32 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 32 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 28/4 = 7 rad/s², so ω = αt = 7×5 = 35 rad/s.",
+        "hi": "α = τ/I = 7 rad/s², अतः ω = αt = 35 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 28/4 = 7 rad/s², so ω = αt = 7×5 = 35 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 7 rad/s², अतः ω = αt = 35 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 2² = 20 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 2² = 20 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(1) − (3)(3) = -5 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(1) − (3)(3) = -5 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(1) − (3)(3) = -5 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(1) − (3)(3) = -5 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 8×11)/(3 + 8) = 8 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (8×11)/(3 + 8) = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 8×11)/(3 + 8) = 8 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (8×11)/(3 + 8) = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 21 = 42 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 21 = 42 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 21 = 42 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 21 = 42 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(2²) = 24 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 24 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×8² = 256 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×8² = 256 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×8² = 256 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×8² = 256 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 21/3 = 7 rad/s², so ω = αt = 7×4 = 28 rad/s.",
+        "hi": "α = τ/I = 7 rad/s², अतः ω = αt = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 21/3 = 7 rad/s², so ω = αt = 7×4 = 28 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 7 rad/s², अतः ω = αt = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 2² = 8 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 2² = 8 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 2² = 8 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 2² = 8 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(5) − (3)(3) = -4 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(5) − (3)(3) = -4 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(5) − (3)(3) = -4 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(5) − (3)(3) = -4 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 8×20)/(2 + 8) = 16 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (8×20)/(2 + 8) = 16 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 8×20)/(2 + 8) = 16 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (8×20)/(2 + 8) = 16 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 21 = 84 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 21 = 84 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 21 = 84 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 21 = 84 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(2²) = 48 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 48 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×16)/2 = 32 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 32 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×16)/2 = 32 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 32 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×8² = 384 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×8² = 384 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×8² = 384 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×8² = 384 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 14/2 = 7 rad/s², so ω = αt = 7×3 = 21 rad/s.",
+        "hi": "α = τ/I = 7 rad/s², अतः ω = αt = 21 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 14/2 = 7 rad/s², so ω = αt = 7×3 = 21 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 7 rad/s², अतः ω = αt = 21 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 2² = 20 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 2² = 20 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 2² = 20 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(4) − (3)(3) = -1 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(4) − (3)(3) = -1 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(4) − (3)(3) = -1 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(4) − (3)(3) = -1 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 24 = 144 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 24 = 144 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 24 = 144 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 24 = 144 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×9² = 81 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×9² = 81 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×9² = 81 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×9² = 81 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 12/6 = 2 rad/s², so ω = αt = 2×7 = 14 rad/s.",
+        "hi": "α = τ/I = 2 rad/s², अतः ω = αt = 14 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 12/6 = 2 rad/s², so ω = αt = 2×7 = 14 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 2 rad/s², अतः ω = αt = 14 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 3² = 18 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 3² = 18 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(3) − (4)(4) = -7 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(3) − (4)(4) = -7 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(3) − (4)(4) = -7 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(3) − (4)(4) = -7 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Conserving angular momentum about the hinge: mvL = (ML²/3 + mL²)ω ⇒ ω = 1×10/((1 + 1)×2) = 5/2 rad/s.",
+        "hi": "कीलक के परितः कोणीय संवेग संरक्षण से mvL = (ML²/3 + mL²)ω ⇒ ω = 5/2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Compute I_total = ML²/3 + mL² about hinge.",
+          "ω = mvL / I_total = 5/2 rad/s."
+        ],
+        "hi": [
+          "कीलक के परितः I_total = ML²/3 + mL² निकालें।",
+          "ω = 5/2 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Torque about the instantaneous contact point P is τ_P = F(R − R/2) = FR/2 (clockwise/forward). Since I_P = (3/2)mR², α = τ_P/I_P = F/(3mR) ⇒ a = αR = F/(3m) = 2 m/s².",
+        "hi": "संपर्क बिंदु P के परितः बल आघूर्ण FR/2 और I_P = (3/2)mR² से a = F/(3m) = 2 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Take torques about instantaneous center of rotation (contact point).",
+          "a = F(R − R/2)R / (3mR²/2) = F/(3m) = 2 m/s²."
+        ],
+        "hi": [
+          "संपर्क बिंदु के परितः बल आघूर्ण लें।",
+          "a = 2 m/s²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 3×32)/(5 + 3) = 12 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (3×32)/(5 + 3) = 12 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 3×32)/(5 + 3) = 12 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (3×32)/(5 + 3) = 12 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 24 = 192 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 24 = 192 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 24 = 192 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 24 = 192 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×9² = 243 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×9² = 243 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×9² = 243 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×9² = 243 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 10/5 = 2 rad/s², so ω = αt = 2×6 = 12 rad/s.",
+        "hi": "α = τ/I = 2 rad/s², अतः ω = αt = 12 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 10/5 = 2 rad/s², so ω = αt = 2×6 = 12 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 2 rad/s², अतः ω = αt = 12 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 3² = 45 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 3² = 45 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(2) − (4)(4) = -8 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(2) − (4)(4) = -8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(2) − (4)(4) = -8 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(2) − (4)(4) = -8 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 3×7)/(4 + 3) = 3 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (3×7)/(4 + 3) = 3 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 3×7)/(4 + 3) = 3 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (3×7)/(4 + 3) = 3 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×9² = 405 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×9² = 405 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×9² = 405 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×9² = 405 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 8/4 = 2 rad/s², so ω = αt = 2×5 = 10 rad/s.",
+        "hi": "α = τ/I = 2 rad/s², अतः ω = αt = 10 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 8/4 = 2 rad/s², so ω = αt = 2×5 = 10 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 2 rad/s², अतः ω = αt = 10 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s.",
+        "hi": "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Mgh = (3/4)Mv² for a solid cylinder (I = MR²/2), so v = √(4gh/3) = 6 m/s."
+        ],
+        "hi": [
+          "ठोस बेलन के लिए Mgh = (3/4)Mv², अतः v = √(4gh/3) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(1) − (4)(4) = -15 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(1) − (4)(4) = -15 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(1) − (4)(4) = -15 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(1) − (4)(4) = -15 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 3×12)/(3 + 3) = 6 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (3×12)/(3 + 3) = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 3×12)/(3 + 3) = 6 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (3×12)/(3 + 3) = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(3²) = 108 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 108 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×9² = 567 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×9² = 567 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×14×9² = 567 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×14×9² = 567 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 3² = 45 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 3² = 45 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 3² = 45 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(5) − (4)(4) = -6 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(5) − (4)(4) = -6 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(5) − (4)(4) = -6 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(5) − (4)(4) = -6 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 24 = 168 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 24 = 168 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 24 = 168 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 24 = 168 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(3²) = 54 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 54 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×9² = 162 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×9² = 162 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×9² = 162 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×9² = 162 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 4/2 = 2 rad/s², so ω = αt = 2×3 = 6 rad/s.",
+        "hi": "α = τ/I = 2 rad/s², अतः ω = αt = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 4/2 = 2 rad/s², so ω = αt = 2×3 = 6 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 2 rad/s², अतः ω = αt = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 3² = 18 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 3² = 18 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 3² = 18 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(4) − (4)(4) = -4 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(4) − (4)(4) = -4 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(4) − (4)(4) = -4 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(4) − (4)(4) = -4 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 3×36)/(6 + 3) = 12 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (3×36)/(6 + 3) = 12 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 3×36)/(6 + 3) = 12 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (3×36)/(6 + 3) = 12 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 24 = 48 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 24 = 48 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 2 × 24 = 48 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 2 × 24 = 48 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×8)/2 = 16 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 16 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (4×8)/2 = 16 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 16 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×10² = 400 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×10² = 400 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×10² = 400 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×10² = 400 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(3) − (5)(5) = -13 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(3) − (5)(5) = -13 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(3) − (5)(5) = -13 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(3) − (5)(5) = -13 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 4×9)/(5 + 4) = 4 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×9)/(5 + 4) = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 4×9)/(5 + 4) = 4 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×9)/(5 + 4) = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 27 = 108 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 27 = 108 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 4 × 27 = 108 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 4 × 27 = 108 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "α = τ/I = 15/5 = 3 rad/s², so ω = αt = 3×6 = 18 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 18 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 15/5 = 3 rad/s², so ω = αt = 3×6 = 18 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 18 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 4² = 32 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 4² = 32 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 4² = 32 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 4² = 32 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 4×16)/(4 + 4) = 8 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×16)/(4 + 4) = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 4×16)/(4 + 4) = 8 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×16)/(4 + 4) = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 27 = 162 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 27 = 162 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 27 = 162 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 27 = 162 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(4²) = 192 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 192 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×10² = 100 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×10² = 100 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×2×10² = 100 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×2×10² = 100 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 12/4 = 3 rad/s², so ω = αt = 3×5 = 15 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 15 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 12/4 = 3 rad/s², so ω = αt = 3×5 = 15 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 15 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(1) − (5)(5) = -23 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(1) − (5)(5) = -23 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(1) − (5)(5) = -23 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(1) − (5)(5) = -23 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 4×21)/(3 + 4) = 12 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×21)/(3 + 4) = 12 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 4×21)/(3 + 4) = 12 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×21)/(3 + 4) = 12 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 27 = 216 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 27 = 216 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 8 × 27 = 216 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 8 × 27 = 216 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×10² = 300 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×10² = 300 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×6×10² = 300 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×6×10² = 300 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(5) − (5)(5) = -10 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(5) − (5)(5) = -10 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(5) − (5)(5) = -10 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(5) − (5)(5) = -10 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Center of mass x_cm = (2×0 + 4×24)/(2 + 4) = 16 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×24)/(2 + 4) = 16 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (2×0 + 4×24)/(2 + 4) = 16 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×24)/(2 + 4) = 16 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 27 = 81 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 27 = 81 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 3 × 27 = 81 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 3 × 27 = 81 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×10² = 500 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×10² = 500 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×10×10² = 500 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×10×10² = 500 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "α = τ/I = 6/2 = 3 rad/s², so ω = αt = 3×3 = 9 rad/s.",
+        "hi": "α = τ/I = 3 rad/s², अतः ω = αt = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 6/2 = 3 rad/s², so ω = αt = 3×3 = 9 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 3 rad/s², अतः ω = αt = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 4² = 80 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 4² = 80 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 4² = 80 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(4) − (5)(5) = -9 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(4) − (5)(5) = -9 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(4) − (5)(5) = -9 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(4) − (5)(5) = -9 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (6×0 + 4×10)/(6 + 4) = 4 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (4×10)/(6 + 4) = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (6×0 + 4×10)/(6 + 4) = 4 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (4×10)/(6 + 4) = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 27 = 135 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 27 = 135 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 5 × 27 = 135 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 5 × 27 = 135 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(4²) = 96 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 96 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s.",
+        "hi": "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "By L = I₁ω₁ = I₂ω₂, ω₂ = (7×8)/2 = 28 rad/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण I₁ω₁ = I₂ω₂ से ω₂ = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "α = τ/I = 24/6 = 4 rad/s², so ω = αt = 4×7 = 28 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 28 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 24/6 = 4 rad/s², so ω = αt = 4×7 = 28 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 28 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 5² = 50 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 5² = 50 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (1)(3) − (2)(6) = -9 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (1)(3) − (2)(6) = -9 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (1)(3) − (2)(6) = -9 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (1)(3) − (2)(6) = -9 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (5×0 + 5×20)/(5 + 5) = 10 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×20)/(5 + 5) = 10 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (5×0 + 5×20)/(5 + 5) = 10 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×20)/(5 + 5) = 10 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 6 = 42 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 6 = 42 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 7 × 6 = 42 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 7 × 6 = 42 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×3² = 18 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×3² = 18 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×4×3² = 18 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×4×3² = 18 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "α = τ/I = 20/5 = 4 rad/s², so ω = αt = 4×6 = 24 rad/s.",
+        "hi": "α = τ/I = 4 rad/s², अतः ω = αt = 24 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "α = τ/I = 20/5 = 4 rad/s², so ω = αt = 4×6 = 24 rad/s."
+        ],
+        "hi": [
+          "α = τ/I = 4 rad/s², अतः ω = αt = 24 rad/s।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (2)(2) − (2)(6) = -8 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (2)(2) − (2)(6) = -8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (2)(2) − (2)(6) = -8 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (2)(2) − (2)(6) = -8 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Center of mass x_cm = (4×0 + 5×27)/(4 + 5) = 15 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×27)/(4 + 5) = 15 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (4×0 + 5×27)/(4 + 5) = 15 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×27)/(4 + 5) = 15 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(15)(1²) = 6 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 6 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×3² = 36 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×3² = 36 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×8×3² = 36 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×8×3² = 36 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definition I = M k² = 2 × 5² = 50 kg·m².",
+        "hi": "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 2 × 5² = 50 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 2 × 5² = 50 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (3)(1) − (2)(6) = -9 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (3)(1) − (2)(6) = -9 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (3)(1) − (2)(6) = -9 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (3)(1) − (2)(6) = -9 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Center of mass x_cm = (3×0 + 5×32)/(3 + 5) = 20 m.",
+        "hi": "द्रव्यमान केंद्र x_cm = (5×32)/(3 + 5) = 20 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Center of mass x_cm = (3×0 + 5×32)/(3 + 5) = 20 m."
+        ],
+        "hi": [
+          "द्रव्यमान केंद्र x_cm = (5×32)/(3 + 5) = 20 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m².",
+        "hi": "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "For a solid sphere about a diameter, I = (2/5)MR² = (2/5)(30)(1²) = 12 kg·m²."
+        ],
+        "hi": [
+          "व्यास के परितः ठोस गोले का जड़त्व आघूर्ण I = (2/5)MR² = 12 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×3² = 54 J.",
+        "hi": "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×3² = 54 J होती है।"
+      },
+      "steps": {
+        "en": [
+          "Rotational kinetic energy K_rot = (1/2)Iω² = 0.5×12×3² = 54 J."
+        ],
+        "hi": [
+          "घूर्णन गतिज ऊर्जा K_rot = (1/2)Iω² = 0.5×12×3² = 54 J होती है।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By definition I = M k² = 5 × 5² = 125 kg·m².",
+        "hi": "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+      },
+      "steps": {
+        "en": [
+          "By definition I = M k² = 5 × 5² = 125 kg·m²."
+        ],
+        "hi": [
+          "परिभाषा से I = M k² = 5 × 5² = 125 kg·m²।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ_z = x F_y − y F_x = (4)(5) − (2)(6) = 8 N·m.",
+        "hi": "τ_z = x F_y − y F_x = (4)(5) − (2)(6) = 8 N·m।"
+      },
+      "steps": {
+        "en": [
+          "τ_z = x F_y − y F_x = (4)(5) − (2)(6) = 8 N·m."
+        ],
+        "hi": [
+          "τ_z = x F_y − y F_x = (4)(5) − (2)(6) = 8 N·m।"
+        ]
+      }
+    },
+    "physics-system-particles-rotation_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 6 = 36 N·m.",
+        "hi": "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 6 = 36 N·m।"
+      },
+      "steps": {
+        "en": [
+          "For perpendicular force r ⊥ F, torque τ = r·F = 6 × 6 = 36 N·m."
+        ],
+        "hi": [
+          "लंबवत बल r ⊥ F के लिए बल-आघूर्ण τ = r·F = 6 × 6 = 36 N·m।"
+        ]
+      }
+    }
+  }
+};

@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys12_maxwell_i2d'] = window.VENU_I2D_SVG('maxwell_2d');
+  DG['phys12_maxwell_i2d'] = '<div class="i2d" data-i2d="maxwell_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -38,8 +38,8 @@
       physEn: 'Average translational kinetic energy of a gas molecule depends ONLY on absolute temperature T—independent of molecular mass or gas type!',
       physHi: 'गैस अणु की औसत स्थानांतरीय गतिज ऊर्जा केवल परम ताप T पर निर्भर करती है—गैस के द्रव्यमान या प्रकार से स्वतंत्र!',
       fx: [['Kinetic Pressure & Speeds', 'अणुगति दाब व चालें', 'P = (1/3)ρ v_rms² ; v_mp : v_avg : v_rms = √2 : √(8/π) : √3 = 1 : 1.128 : 1.224']],
-      derivEn: 'Elastic wall impacts of N molecules in box L: Δp_x = 2mv_x, collision frequency v_x/(2L) ⇒ F_x = Σ m v_x² / L ⇒ P = (N m / V) <v_x²> = (1/3) ρ v_rms².',
-      derivHi: 'दीवार से प्रत्यास्थ टक्करों से P = (Nm/V)<v_x²> और समदैशिकता <v_x²> = v_rms²/3 से P = (1/3)ρ v_rms² सिद्ध होता है।',
+      derivEn: 'Elastic wall impacts of N molecules in box L: Δp_x = 2mv_x, collision frequency v_x/(2L) ⇒ F_x = Σ m v_x² / L ⇒ P = (N m / V) ⟨v_x²⟩ = (1/3) ρ v_rms².',
+      derivHi: 'दीवार से प्रत्यास्थ टक्करों से P = (Nm/V)⟨v_x²⟩ और समदैशिकता ⟨v_x²⟩ = v_rms²/3 से P = (1/3)ρ v_rms² सिद्ध होता है।',
       rulesEn: 'v_rms > v_avg > v_mp ALWAYS at any temperature T > 0.',
       rulesHi: 'किसी भी ताप पर हमेशा v_rms > v_avg > v_mp होता है।',
       trickEn: 'Speed of sound in gas v_s = √(γRT/M₀); compare with v_rms = √(3RT/M₀) ⇒ v_s / v_rms = √(γ / 3)!',
@@ -103,20 +103,42 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly.', 'सीधे मुख्य सूत्र का उपयोग करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Compare v_rms, KE, or mean free path at two different T and P for ' + tEn + '.', tHi + ' में दो ताप/दाब पर v_rms, KE या माध्य मुक्त पथ की तुलना करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Analyze the multi-chamber adiabatic mixing / vibrational-mode γ in ' + tEn + '.', '[Olympiad] ' + tHi + ' में बहु-कक्षीय रुद्धोष्म मिश्रण या उच्च-ताप कंपन γ का विश्लेषण करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State assumptions and derive the core formula of ' + tEn + '.', tHi + ' की मान्यताएँ व मुख्य सूत्र की व्युत्पत्ति लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Find the RMS speed of O₂ molecules (M = 32 g/mol) at 300 K.'; l1Hi = '300 K पर O₂ (M = 32 g/mol) के अणुओं की वर्ग माध्य मूल चाल ज्ञात करें।'; l1sEn = 'v_rms = √(3 × 8.314 × 300 / 0.032) ≈ 483.5 m/s.'; l1sHi = 'v_rms = √(3 × 8.314 × 300 / 0.032) ≈ 483.5 m/s.';
+      l2En = 'Find γ = C_p/C_v for a rigid diatomic gas.'; l2Hi = 'दृढ़ द्विपरमाणुक गैस के लिए γ = C_p/C_v ज्ञात करें।'; l2sEn = 'f = 5 ⇒ γ = 1 + 2/5 = 7/5 = 1.4.'; l2sHi = 'f = 5 ⇒ γ = 1 + 2/5 = 7/5 = 1.4.';
+      l3En = '[JEE Main] An ideal gas at 27 °C is compressed adiabatically to 8/27 of its original volume (γ = 5/3). Find the rise in temperature.'; l3Hi = '[JEE Main] 27 °C पर एक आदर्श गैस (γ = 5/3) को रुद्धोष्म रूप से मूल आयतन के 8/27 भाग तक संपीड़ित किया जाता है। ताप में वृद्धि ज्ञात करें।'; l3sEn = 'T₂ = T₁ (V₁/V₂)^{γ−1} = 300 × (27/8)^{2/3} = 300 × (9/4) = 675 K ⇒ ΔT = 675 − 300 = 375 K.'; l3sHi = 'T₂ = T₁ (V₁/V₂)^{γ−1} = 300 × (27/8)^{2/3} = 300 × (9/4) = 675 K ⇒ ΔT = 675 − 300 = 375 K.';
+      l5En = '[Olympiad / Irodov] Two thermally insulated vessels of volumes V₁ and V₂ are connected by a valve and initially contain ideal gases (n₁, T₁, γ₁) and (n₂, T₂, γ₂). When the valve is opened, find the equilibrium temperature T_f and pressure P_f.'; l5Hi = '[Olympiad / Irodov] V₁ व V₂ आयतन के दो ऊष्मारोधी पात्रों में (n₁, T₁, γ₁) व (n₂, T₂, γ₂) आदर्श गैसें हैं। वाल्व खोलने पर अंतिम संतुलन ताप T_f व दाब P_f ज्ञात करें।'; l5sEn = 'ΔU = 0 ⇒ [n₁/(γ₁−1) + n₂/(γ₂−1)] T_f = n₁T₁/(γ₁−1) + n₂T₂/(γ₂−1), and P_f = (n₁ + n₂)R T_f / (V₁ + V₂)!'; l5sHi = 'ΔU = 0 ⇒ [n₁/(γ₁−1) + n₂/(γ₂−1)] T_f = n₁T₁/(γ₁−1) + n₂T₂/(γ₂−1), and P_f = (n₁ + n₂)R T_f / (V₁ + V₂)!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch12 = CH.filter(function (c) { return c.id === 'physics-kinetic-theory'; })[0];

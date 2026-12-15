@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-thermodynamics"]={"questions": [{"id": "physics-thermodynamics_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "164.58 m", "hi": "164.58 m"}, {"en": "82.29 m", "hi": "82.29 m"}, {"en": "329.16 m", "hi": "329.16 m"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-thermodynamics_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "198.52 N", "hi": "198.52 N"}, {"en": "186.52 N", "hi": "186.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "230 N", "hi": "230 N"}]}, {"id": "physics-thermodynamics_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 587 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 587 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.66%", "hi": "53.66%"}, {"en": "34.76%", "hi": "34.76%"}, {"en": "58.84%", "hi": "58.84%"}, {"en": "46.34%", "hi": "46.34%"}]}, {"id": "physics-thermodynamics_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.75", "hi": "34.75"}, {"en": "9.88", "hi": "9.88"}, {"en": "19.75", "hi": "19.75"}, {"en": "39.5", "hi": "39.5"}]}, {"id": "physics-thermodynamics_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (518 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 518 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "658.44 Hz", "hi": "658.44 Hz"}, {"en": "434.86 Hz", "hi": "434.86 Hz"}, {"en": "518 Hz", "hi": "518 Hz"}, {"en": "640.44 Hz", "hi": "640.44 Hz"}]}, {"id": "physics-thermodynamics_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.924 m/s²", "hi": "1.924 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.962 m/s²", "hi": "0.962 m/s²"}]}, {"id": "physics-thermodynamics_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^5 / C^1 with % errors 3.0%, 1.7%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 1.7%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.7%", "hi": "24.7%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "26.1%", "hi": "26.1%"}, {"en": "5.9%", "hi": "5.9%"}]}, {"id": "physics-thermodynamics_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "180.0 m (alt 1)", "hi": "180.0 m (alt 1)"}, {"en": "360.0 m", "hi": "360.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "180.0 m", "hi": "180.0 m"}]}, {"id": "physics-thermodynamics_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "117.0 N", "hi": "117.0 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "105.0 N", "hi": "105.0 N"}]}, {"id": "physics-thermodynamics_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}, {"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}]}, {"id": "physics-thermodynamics_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 468 K and 333 K. Its maximum efficiency is:", "hi": "[JEE Main] 468 K व 333 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.15%", "hi": "71.15%"}, {"en": "41.35%", "hi": "41.35%"}, {"en": "28.85%", "hi": "28.85%"}, {"en": "21.64%", "hi": "21.64%"}]}, {"id": "physics-thermodynamics_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.99", "hi": "11.99"}, {"en": "38.98", "hi": "38.98"}, {"en": "23.98", "hi": "23.98"}, {"en": "47.96", "hi": "47.96"}]}, {"id": "physics-thermodynamics_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (400 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 400 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "456.71 Hz", "hi": "456.71 Hz"}, {"en": "438.71 Hz", "hi": "438.71 Hz"}, {"en": "367.57 Hz", "hi": "367.57 Hz"}, {"en": "400 Hz", "hi": "400 Hz"}]}, {"id": "physics-thermodynamics_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.77 m/s²", "hi": "0.77 m/s²"}, {"en": "0.385 m/s²", "hi": "0.385 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}]}, {"id": "physics-thermodynamics_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^2 B^2 / C^3 with % errors 1.2%, 0.6%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.2%, 0.6%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.1%", "hi": "3.1%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "8.9%", "hi": "8.9%"}]}, {"id": "physics-thermodynamics_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.0 m", "hi": "5.0 m"}, {"en": "2.5 m", "hi": "2.5 m"}, {"en": "10.0 m", "hi": "10.0 m"}, {"en": "5.0 m (alt 1)", "hi": "5.0 m (alt 1)"}]}, {"id": "physics-thermodynamics_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "164.38 N", "hi": "164.38 N"}, {"en": "152.38 N", "hi": "152.38 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-thermodynamics_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "184.0 kg·m²", "hi": "184.0 kg·m²"}, {"en": "460.0 kg·m²", "hi": "460.0 kg·m²"}, {"en": "552.0 kg·m²", "hi": "552.0 kg·m²"}, {"en": "92.0 kg·m²", "hi": "92.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1087 K and 278 K. Its maximum efficiency is:", "hi": "[JEE Main] 1087 K व 278 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.82%", "hi": "55.82%"}, {"en": "74.43%", "hi": "74.43%"}, {"en": "86.93%", "hi": "86.93%"}, {"en": "25.57%", "hi": "25.57%"}]}, {"id": "physics-thermodynamics_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.71", "hi": "50.71"}, {"en": "17.86", "hi": "17.86"}, {"en": "71.42", "hi": "71.42"}, {"en": "35.71", "hi": "35.71"}]}, {"id": "physics-thermodynamics_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (554 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 554 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "463.94 Hz", "hi": "463.94 Hz"}, {"en": "687.45 Hz", "hi": "687.45 Hz"}, {"en": "705.45 Hz", "hi": "705.45 Hz"}, {"en": "554 Hz", "hi": "554 Hz"}]}, {"id": "physics-thermodynamics_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-thermodynamics_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^3 / C^3 with % errors 0.7%, 2.9%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 2.9%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.5%", "hi": "21.5%"}, {"en": "2.7%", "hi": "2.7%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-thermodynamics_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "138.92 m", "hi": "138.92 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "34.73 m", "hi": "34.73 m"}, {"en": "69.46 m", "hi": "69.46 m"}]}, {"id": "physics-thermodynamics_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "215 N", "hi": "215 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "217.58 N", "hi": "217.58 N"}, {"en": "205.58 N", "hi": "205.58 N"}]}, {"id": "physics-thermodynamics_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}, {"en": "675.0 kg·m²", "hi": "675.0 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1091 K and 393 K. Its maximum efficiency is:", "hi": "[JEE Main] 1091 K व 393 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.48%", "hi": "76.48%"}, {"en": "47.98%", "hi": "47.98%"}, {"en": "63.98%", "hi": "63.98%"}, {"en": "36.02%", "hi": "36.02%"}]}, {"id": "physics-thermodynamics_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 26 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 26 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "28.6", "hi": "28.6"}, {"en": "27.2", "hi": "27.2"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "physics-thermodynamics_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (441 Hz) approaches a stationary listener at 46 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 441 Hz ध्वनि स्रोत 46 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "510.0 Hz", "hi": "510.0 Hz"}, {"en": "441 Hz", "hi": "441 Hz"}, {"en": "388.45 Hz", "hi": "388.45 Hz"}, {"en": "528.0 Hz", "hi": "528.0 Hz"}]}, {"id": "physics-thermodynamics_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "9.262 m/s²", "hi": "9.262 m/s²"}, {"en": "4.631 m/s²", "hi": "4.631 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-thermodynamics_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^2 / C^1 with % errors 2.0%, 3.0%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 3.0%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.1%", "hi": "2.1%"}, {"en": "11.3%", "hi": "11.3%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-thermodynamics_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "82.95 m", "hi": "82.95 m"}, {"en": "165.9 m", "hi": "165.9 m"}, {"en": "331.8 m", "hi": "331.8 m"}]}, {"id": "physics-thermodynamics_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "199.89 N", "hi": "199.89 N"}, {"en": "187.89 N", "hi": "187.89 N"}]}, {"id": "physics-thermodynamics_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "352.0 kg·m²", "hi": "352.0 kg·m²"}, {"en": "176.0 kg·m²", "hi": "176.0 kg·m²"}, {"en": "880.0 kg·m²", "hi": "880.0 kg·m²"}, {"en": "1056.0 kg·m²", "hi": "1056.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 655 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 655 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.82%", "hi": "50.82%"}, {"en": "28.74%", "hi": "28.74%"}, {"en": "38.32%", "hi": "38.32%"}, {"en": "61.68%", "hi": "61.68%"}]}, {"id": "physics-thermodynamics_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.9", "hi": "2.9"}, {"en": "17.9", "hi": "17.9"}, {"en": "5.8", "hi": "5.8"}, {"en": "1.45", "hi": "1.45"}]}, {"id": "physics-thermodynamics_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (809 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 809 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "770.48 Hz", "hi": "770.48 Hz"}, {"en": "869.58 Hz", "hi": "869.58 Hz"}, {"en": "851.58 Hz", "hi": "851.58 Hz"}, {"en": "809 Hz", "hi": "809 Hz"}]}, {"id": "physics-thermodynamics_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.876 m/s²", "hi": "1.876 m/s²"}, {"en": "3.752 m/s²", "hi": "3.752 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-thermodynamics_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^2 B^2 / C^2 with % errors 1.2%, 0.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 0.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.2%", "hi": "5.2%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "1.9%", "hi": "1.9%"}]}, {"id": "physics-thermodynamics_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.6 m", "hi": "32.6 m"}, {"en": "65.2 m", "hi": "65.2 m"}, {"en": "16.3 m", "hi": "16.3 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-thermodynamics_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "246.77 N", "hi": "246.77 N"}, {"en": "258.77 N", "hi": "258.77 N"}, {"en": "310 N", "hi": "310 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-thermodynamics_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "437.5 kg·m²", "hi": "437.5 kg·m²"}, {"en": "175.0 kg·m²", "hi": "175.0 kg·m²"}, {"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 754 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 754 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.25%", "hi": "71.25%"}, {"en": "44.06%", "hi": "44.06%"}, {"en": "41.25%", "hi": "41.25%"}, {"en": "58.75%", "hi": "58.75%"}]}, {"id": "physics-thermodynamics_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.41", "hi": "5.41"}, {"en": "10.82", "hi": "10.82"}, {"en": "2.71", "hi": "2.71"}, {"en": "20.41", "hi": "20.41"}]}, {"id": "physics-thermodynamics_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (283 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 283 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "271.04 Hz", "hi": "271.04 Hz"}, {"en": "296.06 Hz", "hi": "296.06 Hz"}, {"en": "283 Hz", "hi": "283 Hz"}, {"en": "314.06 Hz", "hi": "314.06 Hz"}]}, {"id": "physics-thermodynamics_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "4.136 m/s²", "hi": "4.136 m/s²"}, {"en": "8.272 m/s²", "hi": "8.272 m/s²"}]}, {"id": "physics-thermodynamics_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^2 B^1 / C^4 with % errors 1.7%, 1.2%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^2 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 1.2%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.8%", "hi": "14.8%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "13.4%", "hi": "13.4%"}]}, {"id": "physics-thermodynamics_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "180.0 m", "hi": "180.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "45.0 m", "hi": "45.0 m"}]}, {"id": "physics-thermodynamics_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "295 N", "hi": "295 N"}, {"en": "254.03 N", "hi": "254.03 N"}, {"en": "242.03 N", "hi": "242.03 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-thermodynamics_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1150.0 kg·m²", "hi": "1150.0 kg·m²"}, {"en": "3450.0 kg·m²", "hi": "3450.0 kg·m²"}, {"en": "2875.0 kg·m²", "hi": "2875.0 kg·m²"}, {"en": "575.0 kg·m²", "hi": "575.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 667 K and 323 K. Its maximum efficiency is:", "hi": "[JEE Main] 667 K व 323 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.07%", "hi": "64.07%"}, {"en": "48.43%", "hi": "48.43%"}, {"en": "38.68%", "hi": "38.68%"}, {"en": "51.57%", "hi": "51.57%"}]}, {"id": "physics-thermodynamics_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 61 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 61 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.39", "hi": "17.39"}, {"en": "34.78", "hi": "34.78"}, {"en": "32.39", "hi": "32.39"}, {"en": "8.7", "hi": "8.7"}]}, {"id": "physics-thermodynamics_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (736 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 736 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "736 Hz", "hi": "736 Hz"}, {"en": "640.0 Hz", "hi": "640.0 Hz"}, {"en": "883.88 Hz", "hi": "883.88 Hz"}, {"en": "865.88 Hz", "hi": "865.88 Hz"}]}, {"id": "physics-thermodynamics_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}]}, {"id": "physics-thermodynamics_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^5 / C^2 with % errors 1.9%, 3.2%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 3.2%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.2%", "hi": "6.2%"}, {"en": "2.4%", "hi": "2.4%"}, {"en": "29.6%", "hi": "29.6%"}, {"en": "31.0%", "hi": "31.0%"}]}, {"id": "physics-thermodynamics_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "122.5 m", "hi": "122.5 m"}, {"en": "57.15 m", "hi": "57.15 m"}, {"en": "228.58 m", "hi": "228.58 m"}, {"en": "114.29 m", "hi": "114.29 m"}]}, {"id": "physics-thermodynamics_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "193.58 N", "hi": "193.58 N"}, {"en": "181.58 N", "hi": "181.58 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-thermodynamics_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "2.0 kg·m²", "hi": "2.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}, {"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1175 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 1175 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.87%", "hi": "33.87%"}, {"en": "49.6%", "hi": "49.6%"}, {"en": "78.63%", "hi": "78.63%"}, {"en": "66.13%", "hi": "66.13%"}]}, {"id": "physics-thermodynamics_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 52 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 52 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.33", "hi": "3.33"}, {"en": "13.32", "hi": "13.32"}, {"en": "21.66", "hi": "21.66"}, {"en": "6.66", "hi": "6.66"}]}, {"id": "physics-thermodynamics_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (462 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 462 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "589.2 Hz", "hi": "589.2 Hz"}, {"en": "571.2 Hz", "hi": "571.2 Hz"}, {"en": "387.85 Hz", "hi": "387.85 Hz"}, {"en": "462 Hz", "hi": "462 Hz"}]}, {"id": "physics-thermodynamics_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-thermodynamics_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^3 / C^1 with % errors 1.4%, 2.4%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.4%, 2.4%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.5%", "hi": "17.5%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "1.7%", "hi": "1.7%"}]}, {"id": "physics-thermodynamics_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.4 m", "hi": "7.4 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "29.6 m", "hi": "29.6 m"}, {"en": "14.8 m", "hi": "14.8 m"}]}, {"id": "physics-thermodynamics_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "66.19 N", "hi": "66.19 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "54.19 N", "hi": "54.19 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-thermodynamics_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 831 K and 265 K. Its maximum efficiency is:", "hi": "[JEE Main] 831 K व 265 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.11%", "hi": "68.11%"}, {"en": "51.08%", "hi": "51.08%"}, {"en": "31.89%", "hi": "31.89%"}, {"en": "80.61%", "hi": "80.61%"}]}, {"id": "physics-thermodynamics_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.41", "hi": "6.41"}, {"en": "3.21", "hi": "3.21"}, {"en": "21.41", "hi": "21.41"}, {"en": "12.82", "hi": "12.82"}]}, {"id": "physics-thermodynamics_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (903 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 903 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "903 Hz", "hi": "903 Hz"}, {"en": "1194.63 Hz", "hi": "1194.63 Hz"}, {"en": "725.82 Hz", "hi": "725.82 Hz"}, {"en": "1212.63 Hz", "hi": "1212.63 Hz"}]}, {"id": "physics-thermodynamics_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "8.644 m/s²", "hi": "8.644 m/s²"}, {"en": "4.322 m/s²", "hi": "4.322 m/s²"}]}, {"id": "physics-thermodynamics_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^2 / C^1 with % errors 3.4%, 0.2%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 0.2%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "7.0%", "hi": "7.0%"}]}, {"id": "physics-thermodynamics_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.24 m", "hi": "86.24 m"}, {"en": "21.56 m", "hi": "21.56 m"}, {"en": "43.12 m", "hi": "43.12 m"}, {"en": "67.6 m", "hi": "67.6 m"}]}, {"id": "physics-thermodynamics_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "206.25 N", "hi": "206.25 N"}, {"en": "218.25 N", "hi": "218.25 N"}]}, {"id": "physics-thermodynamics_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1.0 kg·m²", "hi": "1.0 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "0.5 kg·m²", "hi": "0.5 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 479 K and 395 K. Its maximum efficiency is:", "hi": "[JEE Main] 479 K व 395 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "82.46%", "hi": "82.46%"}, {"en": "13.15%", "hi": "13.15%"}, {"en": "30.04%", "hi": "30.04%"}, {"en": "17.54%", "hi": "17.54%"}]}, {"id": "physics-thermodynamics_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.6", "hi": "18.6"}, {"en": "9.3", "hi": "9.3"}, {"en": "33.6", "hi": "33.6"}, {"en": "37.2", "hi": "37.2"}]}, {"id": "physics-thermodynamics_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (262 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 262 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "221.04 Hz", "hi": "221.04 Hz"}, {"en": "262 Hz", "hi": "262 Hz"}, {"en": "339.59 Hz", "hi": "339.59 Hz"}, {"en": "321.59 Hz", "hi": "321.59 Hz"}]}, {"id": "physics-thermodynamics_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "2.353 m/s²", "hi": "2.353 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.083 m/s²", "hi": "1.083 m/s²"}]}, {"id": "physics-thermodynamics_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^5 / C^3 with % errors 2.7%, 2.9%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.7%, 2.9%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.9%", "hi": "8.9%"}, {"en": "37.9%", "hi": "37.9%"}, {"en": "39.3%", "hi": "39.3%"}, {"en": "37.9% (alt 1)", "hi": "37.9% (alt 1)"}]}, {"id": "physics-thermodynamics_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "88.2 m", "hi": "88.2 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "88.2 m (alt 1)", "hi": "88.2 m (alt 1)"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-thermodynamics_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "159.5 N", "hi": "159.5 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "171.5 N", "hi": "171.5 N"}]}, {"id": "physics-thermodynamics_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1620.0 kg·m²", "hi": "1620.0 kg·m²"}, {"en": "1944.0 kg·m²", "hi": "1944.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 765 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 765 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.5%", "hi": "51.5%"}, {"en": "48.5%", "hi": "48.5%"}, {"en": "38.62%", "hi": "38.62%"}, {"en": "64.0%", "hi": "64.0%"}]}, {"id": "physics-thermodynamics_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.0", "hi": "22.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "physics-thermodynamics_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (672 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 672 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "727.57 Hz", "hi": "727.57 Hz"}, {"en": "638.21 Hz", "hi": "638.21 Hz"}, {"en": "709.57 Hz", "hi": "709.57 Hz"}, {"en": "672 Hz", "hi": "672 Hz"}]}, {"id": "physics-thermodynamics_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.204 m/s²", "hi": "2.204 m/s²"}, {"en": "1.102 m/s²", "hi": "1.102 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-thermodynamics_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^2 B^4 / C^3 with % errors 2.6%, 1.5%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 1.5%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "17.4%", "hi": "17.4%"}, {"en": "5.7%", "hi": "5.7%"}]}, {"id": "physics-thermodynamics_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "99.16 m", "hi": "99.16 m"}, {"en": "24.79 m", "hi": "24.79 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "49.58 m", "hi": "49.58 m"}]}, {"id": "physics-thermodynamics_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "180.0 N", "hi": "180.0 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "168.0 N", "hi": "168.0 N"}]}, {"id": "physics-thermodynamics_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1344.0 kg·m²", "hi": "1344.0 kg·m²"}, {"en": "1120.0 kg·m²", "hi": "1120.0 kg·m²"}, {"en": "448.0 kg·m²", "hi": "448.0 kg·m²"}, {"en": "224.0 kg·m²", "hi": "224.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 969 K and 238 K. Its maximum efficiency is:", "hi": "[JEE Main] 969 K व 238 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.56%", "hi": "24.56%"}, {"en": "75.44%", "hi": "75.44%"}, {"en": "56.58%", "hi": "56.58%"}, {"en": "87.94%", "hi": "87.94%"}]}, {"id": "physics-thermodynamics_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.46", "hi": "4.46"}, {"en": "17.82", "hi": "17.82"}, {"en": "8.91", "hi": "8.91"}, {"en": "23.91", "hi": "23.91"}]}, {"id": "physics-thermodynamics_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (627 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 627 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "527.67 Hz", "hi": "527.67 Hz"}, {"en": "790.39 Hz", "hi": "790.39 Hz"}, {"en": "772.39 Hz", "hi": "772.39 Hz"}, {"en": "627 Hz", "hi": "627 Hz"}]}, {"id": "physics-thermodynamics_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "1.083 m/s²", "hi": "1.083 m/s²"}]}, {"id": "physics-thermodynamics_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^4 B^4 / C^1 with % errors 1.8%, 1.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.8%, 1.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.2%", "hi": "6.2%"}, {"en": "17.2%", "hi": "17.2%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "4.6%", "hi": "4.6%"}]}, {"id": "physics-thermodynamics_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "313.6 m", "hi": "313.6 m"}, {"en": "156.8 m", "hi": "156.8 m"}, {"en": "39.2 m", "hi": "39.2 m"}, {"en": "78.4 m", "hi": "78.4 m"}]}, {"id": "physics-thermodynamics_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "103.7 N", "hi": "103.7 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "115.7 N", "hi": "115.7 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-thermodynamics_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "212.5 kg·m²", "hi": "212.5 kg·m²"}, {"en": "106.25 kg·m²", "hi": "106.25 kg·m²"}, {"en": "637.5 kg·m²", "hi": "637.5 kg·m²"}, {"en": "531.25 kg·m²", "hi": "531.25 kg·m²"}]}, {"id": "physics-thermodynamics_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 897 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 897 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "30.55%", "hi": "30.55%"}, {"en": "52.09%", "hi": "52.09%"}, {"en": "69.45%", "hi": "69.45%"}, {"en": "81.95%", "hi": "81.95%"}]}, {"id": "physics-thermodynamics_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.62", "hi": "15.62"}, {"en": "7.81", "hi": "7.81"}, {"en": "30.62", "hi": "30.62"}, {"en": "31.24", "hi": "31.24"}]}, {"id": "physics-thermodynamics_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (568 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 568 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "490.15 Hz", "hi": "490.15 Hz"}, {"en": "693.24 Hz", "hi": "693.24 Hz"}, {"en": "568 Hz", "hi": "568 Hz"}, {"en": "675.24 Hz", "hi": "675.24 Hz"}]}, {"id": "physics-thermodynamics_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.67 m/s²", "hi": "5.67 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}, {"en": "2.835 m/s²", "hi": "2.835 m/s²"}]}, {"id": "physics-thermodynamics_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^3 / C^2 with % errors 1.2%, 1.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 1.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.6%", "hi": "15.6%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "14.2%", "hi": "14.2%"}, {"en": "4.0%", "hi": "4.0%"}]}, {"id": "physics-thermodynamics_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "21.01 m", "hi": "21.01 m"}, {"en": "10.51 m", "hi": "10.51 m"}, {"en": "42.02 m", "hi": "42.02 m"}, {"en": "313.6 m", "hi": "313.6 m"}]}, {"id": "physics-thermodynamics_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "183.6 N", "hi": "183.6 N"}, {"en": "171.6 N", "hi": "171.6 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-thermodynamics_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}, {"en": "3811.5 kg·m²", "hi": "3811.5 kg·m²"}, {"en": "635.25 kg·m²", "hi": "635.25 kg·m²"}, {"en": "3176.25 kg·m²", "hi": "3176.25 kg·m²"}]}, {"id": "physics-thermodynamics_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1194 K and 247 K. Its maximum efficiency is:", "hi": "[JEE Main] 1194 K व 247 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.31%", "hi": "79.31%"}, {"en": "91.81%", "hi": "91.81%"}, {"en": "20.69%", "hi": "20.69%"}, {"en": "59.48%", "hi": "59.48%"}]}, {"id": "physics-thermodynamics_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.0", "hi": "50.0"}, {"en": "115.0", "hi": "115.0"}, {"en": "200.0", "hi": "200.0"}, {"en": "100.0", "hi": "100.0"}]}, {"id": "physics-thermodynamics_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (853 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 853 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1039.2 Hz", "hi": "1039.2 Hz"}, {"en": "732.37 Hz", "hi": "732.37 Hz"}, {"en": "853 Hz", "hi": "853 Hz"}, {"en": "1021.2 Hz", "hi": "1021.2 Hz"}]}, {"id": "physics-thermodynamics_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^2 / C^3 with % errors 2.9%, 2.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.9%, 2.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.1%", "hi": "20.1%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "18.7%", "hi": "18.7%"}]}, {"id": "physics-thermodynamics_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.4 m", "hi": "14.4 m"}, {"en": "0.48 m", "hi": "0.48 m"}, {"en": "1.92 m", "hi": "1.92 m"}, {"en": "0.96 m", "hi": "0.96 m"}]}, {"id": "physics-thermodynamics_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "26.25 kg·m²", "hi": "26.25 kg·m²"}, {"en": "5.25 kg·m²", "hi": "5.25 kg·m²"}, {"en": "10.5 kg·m²", "hi": "10.5 kg·m²"}, {"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 780 K and 374 K. Its maximum efficiency is:", "hi": "[JEE Main] 780 K व 374 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.05%", "hi": "52.05%"}, {"en": "64.55%", "hi": "64.55%"}, {"en": "39.04%", "hi": "39.04%"}, {"en": "47.95%", "hi": "47.95%"}]}, {"id": "physics-thermodynamics_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.66", "hi": "41.66"}, {"en": "166.66", "hi": "166.66"}, {"en": "83.33", "hi": "83.33"}, {"en": "98.33", "hi": "98.33"}]}, {"id": "physics-thermodynamics_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (622 Hz) approaches a stationary listener at 71 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 622 Hz ध्वनि स्रोत 71 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "786.17 Hz", "hi": "786.17 Hz"}, {"en": "622 Hz", "hi": "622 Hz"}, {"en": "804.17 Hz", "hi": "804.17 Hz"}, {"en": "514.55 Hz", "hi": "514.55 Hz"}]}, {"id": "physics-thermodynamics_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.435 m/s²", "hi": "0.435 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.87 m/s²", "hi": "0.87 m/s²"}]}, {"id": "physics-thermodynamics_Q118", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^5 / C^2 with % errors 0.8%, 2.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 2.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.5%", "hi": "23.5%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "22.1%", "hi": "22.1%"}, {"en": "5.1%", "hi": "5.1%"}]}, {"id": "physics-thermodynamics_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "216.0 N", "hi": "216.0 N"}, {"en": "228.0 N", "hi": "228.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-thermodynamics_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "1125.0 kg·m²", "hi": "1125.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "1350.0 kg·m²", "hi": "1350.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 467 K and 356 K. Its maximum efficiency is:", "hi": "[JEE Main] 467 K व 356 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "17.83%", "hi": "17.83%"}, {"en": "23.77%", "hi": "23.77%"}, {"en": "36.27%", "hi": "36.27%"}, {"en": "76.23%", "hi": "76.23%"}]}, {"id": "physics-thermodynamics_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "149.08", "hi": "149.08"}, {"en": "89.54", "hi": "89.54"}, {"en": "74.54", "hi": "74.54"}, {"en": "37.27", "hi": "37.27"}]}, {"id": "physics-thermodynamics_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (463 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 463 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "463 Hz", "hi": "463 Hz"}, {"en": "544.49 Hz", "hi": "544.49 Hz"}, {"en": "526.49 Hz", "hi": "526.49 Hz"}, {"en": "413.18 Hz", "hi": "413.18 Hz"}]}, {"id": "physics-thermodynamics_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.552 m/s²", "hi": "4.552 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "2.276 m/s²", "hi": "2.276 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-thermodynamics_Q125", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^5 / C^2 with % errors 2.4%, 3.2%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 3.2%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.2%", "hi": "19.2%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "12.8%", "hi": "12.8%"}, {"en": "20.6%", "hi": "20.6%"}]}, {"id": "physics-thermodynamics_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.05 m", "hi": "22.05 m"}, {"en": "11.03 m", "hi": "11.03 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "22.05 m (alt 1)", "hi": "22.05 m (alt 1)"}]}, {"id": "physics-thermodynamics_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160.78 N", "hi": "160.78 N"}, {"en": "172.78 N", "hi": "172.78 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-thermodynamics_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1137 K and 325 K. Its maximum efficiency is:", "hi": "[JEE Main] 1137 K व 325 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.58%", "hi": "28.58%"}, {"en": "71.42%", "hi": "71.42%"}, {"en": "83.92%", "hi": "83.92%"}, {"en": "53.56%", "hi": "53.56%"}]}, {"id": "physics-thermodynamics_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.94", "hi": "27.94"}, {"en": "6.99", "hi": "6.99"}, {"en": "13.97", "hi": "13.97"}, {"en": "28.97", "hi": "28.97"}]}, {"id": "physics-thermodynamics_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (366 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 366 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "401.42 Hz", "hi": "401.42 Hz"}, {"en": "336.32 Hz", "hi": "336.32 Hz"}, {"en": "419.42 Hz", "hi": "419.42 Hz"}, {"en": "366 Hz", "hi": "366 Hz"}]}, {"id": "physics-thermodynamics_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.792 m/s²", "hi": "1.792 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "3.584 m/s²", "hi": "3.584 m/s²"}]}, {"id": "physics-thermodynamics_Q133", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^3 / C^4 with % errors 3.2%, 1.5%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.2%, 1.5%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.1%", "hi": "20.1%"}, {"en": "11.1%", "hi": "11.1%"}, {"en": "21.5%", "hi": "21.5%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-thermodynamics_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "412.2 m", "hi": "412.2 m"}, {"en": "206.1 m", "hi": "206.1 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "103.05 m", "hi": "103.05 m"}]}, {"id": "physics-thermodynamics_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "201.6 N", "hi": "201.6 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "213.6 N", "hi": "213.6 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-thermodynamics_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "3630.0 kg·m²", "hi": "3630.0 kg·m²"}, {"en": "4356.0 kg·m²", "hi": "4356.0 kg·m²"}, {"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 534 K and 406 K. Its maximum efficiency is:", "hi": "[JEE Main] 534 K व 406 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "17.98%", "hi": "17.98%"}, {"en": "23.97%", "hi": "23.97%"}, {"en": "76.03%", "hi": "76.03%"}, {"en": "36.47%", "hi": "36.47%"}]}, {"id": "physics-thermodynamics_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.99", "hi": "6.99"}, {"en": "13.98", "hi": "13.98"}, {"en": "28.98", "hi": "28.98"}, {"en": "27.96", "hi": "27.96"}]}, {"id": "physics-thermodynamics_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (290 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 290 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "390.08 Hz", "hi": "390.08 Hz"}, {"en": "237.59 Hz", "hi": "237.59 Hz"}, {"en": "290 Hz", "hi": "290 Hz"}, {"en": "372.08 Hz", "hi": "372.08 Hz"}]}, {"id": "physics-thermodynamics_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.307 m/s²", "hi": "0.307 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "0.614 m/s²", "hi": "0.614 m/s²"}]}, {"id": "physics-thermodynamics_Q141", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^3 / C^3 with % errors 0.9%, 1.7%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.9%, 1.7%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.9%", "hi": "0.9%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "11.1%", "hi": "11.1%"}]}, {"id": "physics-thermodynamics_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "303.76 m", "hi": "303.76 m"}, {"en": "151.88 m", "hi": "151.88 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "75.94 m", "hi": "75.94 m"}]}, {"id": "physics-thermodynamics_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130.23 N", "hi": "130.23 N"}, {"en": "142.23 N", "hi": "142.23 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-thermodynamics_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}, {"en": "303.75 kg·m²", "hi": "303.75 kg·m²"}, {"en": "1518.75 kg·m²", "hi": "1518.75 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 906 K and 308 K. Its maximum efficiency is:", "hi": "[JEE Main] 906 K व 308 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.0%", "hi": "66.0%"}, {"en": "49.5%", "hi": "49.5%"}, {"en": "78.5%", "hi": "78.5%"}, {"en": "34.0%", "hi": "34.0%"}]}, {"id": "physics-thermodynamics_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "71.0", "hi": "71.0"}, {"en": "50.5", "hi": "50.5"}, {"en": "17.75", "hi": "17.75"}, {"en": "35.5", "hi": "35.5"}]}, {"id": "physics-thermodynamics_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (439 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 439 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "387.69 Hz", "hi": "387.69 Hz"}, {"en": "505.97 Hz", "hi": "505.97 Hz"}, {"en": "523.97 Hz", "hi": "523.97 Hz"}, {"en": "439 Hz", "hi": "439 Hz"}]}, {"id": "physics-thermodynamics_Q148", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^2 / C^1 with % errors 2.0%, 3.3%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.0%, 3.3%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.6%", "hi": "21.6%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "23.0%", "hi": "23.0%"}, {"en": "8.4%", "hi": "8.4%"}]}, {"id": "physics-thermodynamics_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.6 m", "hi": "25.6 m"}, {"en": "32.66 m", "hi": "32.66 m"}, {"en": "8.16 m", "hi": "8.16 m"}, {"en": "16.33 m", "hi": "16.33 m"}]}, {"id": "physics-thermodynamics_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "157.58 N", "hi": "157.58 N"}, {"en": "169.58 N", "hi": "169.58 N"}, {"en": "165 N", "hi": "165 N"}]}, {"id": "physics-thermodynamics_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "29.25 kg·m²", "hi": "29.25 kg·m²"}, {"en": "146.25 kg·m²", "hi": "146.25 kg·m²"}, {"en": "58.5 kg·m²", "hi": "58.5 kg·m²"}, {"en": "175.5 kg·m²", "hi": "175.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 839 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 839 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.14%", "hi": "61.14%"}, {"en": "45.86%", "hi": "45.86%"}, {"en": "38.86%", "hi": "38.86%"}, {"en": "73.64%", "hi": "73.64%"}]}, {"id": "physics-thermodynamics_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.79", "hi": "26.79"}, {"en": "23.58", "hi": "23.58"}, {"en": "11.79", "hi": "11.79"}, {"en": "5.89", "hi": "5.89"}]}, {"id": "physics-thermodynamics_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (442 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 442 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "495.08 Hz", "hi": "495.08 Hz"}, {"en": "477.08 Hz", "hi": "477.08 Hz"}, {"en": "411.73 Hz", "hi": "411.73 Hz"}, {"en": "442 Hz", "hi": "442 Hz"}]}, {"id": "physics-thermodynamics_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.588 m/s²", "hi": "0.588 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.294 m/s²", "hi": "0.294 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}]}, {"id": "physics-thermodynamics_Q156", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^3 / C^2 with % errors 2.3%, 1.6%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 1.6%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.9%", "hi": "10.9%"}, {"en": "0.1%", "hi": "0.1%"}, {"en": "9.5%", "hi": "9.5%"}, {"en": "5.1%", "hi": "5.1%"}]}, {"id": "physics-thermodynamics_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "140.89 m", "hi": "140.89 m"}, {"en": "70.44 m", "hi": "70.44 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "281.78 m", "hi": "281.78 m"}]}, {"id": "physics-thermodynamics_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "149.37 N", "hi": "149.37 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "137.37 N", "hi": "137.37 N"}]}, {"id": "physics-thermodynamics_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1007 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 1007 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.26%", "hi": "77.26%"}, {"en": "89.76%", "hi": "89.76%"}, {"en": "57.95%", "hi": "57.95%"}, {"en": "22.74%", "hi": "22.74%"}]}, {"id": "physics-thermodynamics_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.03", "hi": "4.03"}, {"en": "8.06", "hi": "8.06"}, {"en": "23.06", "hi": "23.06"}, {"en": "16.12", "hi": "16.12"}]}, {"id": "physics-thermodynamics_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "772.62 Hz", "hi": "772.62 Hz"}, {"en": "537.56 Hz", "hi": "537.56 Hz"}, {"en": "634 Hz", "hi": "634 Hz"}, {"en": "790.62 Hz", "hi": "790.62 Hz"}]}, {"id": "physics-thermodynamics_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}]}, {"id": "physics-thermodynamics_Q164", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^6 B^1 / C^2 with % errors 1.3%, 2.7%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^6 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.3%, 2.7%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "14.7%", "hi": "14.7%"}]}, {"id": "physics-thermodynamics_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.6 m", "hi": "57.6 m"}, {"en": "53.74 m", "hi": "53.74 m"}, {"en": "26.87 m", "hi": "26.87 m"}, {"en": "107.48 m", "hi": "107.48 m"}]}, {"id": "physics-thermodynamics_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "133.33 N", "hi": "133.33 N"}, {"en": "145.33 N", "hi": "145.33 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-thermodynamics_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "1440.0 kg·m²", "hi": "1440.0 kg·m²"}, {"en": "1728.0 kg·m²", "hi": "1728.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1054 K and 343 K. Its maximum efficiency is:", "hi": "[JEE Main] 1054 K व 343 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.59%", "hi": "50.59%"}, {"en": "67.46%", "hi": "67.46%"}, {"en": "79.96%", "hi": "79.96%"}, {"en": "32.54%", "hi": "32.54%"}]}, {"id": "physics-thermodynamics_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 26 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 26 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.2", "hi": "17.2"}, {"en": "8.6", "hi": "8.6"}, {"en": "32.2", "hi": "32.2"}, {"en": "34.4", "hi": "34.4"}]}, {"id": "physics-thermodynamics_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (516 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 516 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "578.51 Hz", "hi": "578.51 Hz"}, {"en": "560.51 Hz", "hi": "560.51 Hz"}, {"en": "478.04 Hz", "hi": "478.04 Hz"}, {"en": "516 Hz", "hi": "516 Hz"}]}, {"id": "physics-thermodynamics_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}]}, {"id": "physics-thermodynamics_Q172", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^4 / C^4 with % errors 2.2%, 1.7%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.2%, 1.7%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.4%", "hi": "27.4%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "13.8%", "hi": "13.8%"}, {"en": "28.8%", "hi": "28.8%"}]}, {"id": "physics-thermodynamics_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.82 m", "hi": "7.82 m"}, {"en": "31.26 m", "hi": "31.26 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "15.63 m", "hi": "15.63 m"}]}, {"id": "physics-thermodynamics_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3125.0 kg·m²", "hi": "3125.0 kg·m²"}, {"en": "1250.0 kg·m²", "hi": "1250.0 kg·m²"}, {"en": "3750.0 kg·m²", "hi": "3750.0 kg·m²"}, {"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 980 K and 320 K. Its maximum efficiency is:", "hi": "[JEE Main] 980 K व 320 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.35%", "hi": "67.35%"}, {"en": "79.85%", "hi": "79.85%"}, {"en": "50.51%", "hi": "50.51%"}, {"en": "32.65%", "hi": "32.65%"}]}, {"id": "physics-thermodynamics_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.26", "hi": "36.26"}, {"en": "33.13", "hi": "33.13"}, {"en": "9.06", "hi": "9.06"}, {"en": "18.13", "hi": "18.13"}]}, {"id": "physics-thermodynamics_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (849 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 849 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "709.24 Hz", "hi": "709.24 Hz"}, {"en": "1057.36 Hz", "hi": "1057.36 Hz"}, {"en": "1075.36 Hz", "hi": "1075.36 Hz"}, {"en": "849 Hz", "hi": "849 Hz"}]}, {"id": "physics-thermodynamics_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}]}, {"id": "physics-thermodynamics_Q179", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^1 / C^1 with % errors 2.3%, 2.6%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 2.6%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.5%", "hi": "7.5%"}, {"en": "13.5%", "hi": "13.5%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-thermodynamics_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.54 m", "hi": "13.54 m"}, {"en": "27.08 m", "hi": "27.08 m"}, {"en": "54.16 m", "hi": "54.16 m"}, {"en": "36.1 m", "hi": "36.1 m"}]}, {"id": "physics-thermodynamics_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.5 N", "hi": "37.5 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "49.5 N", "hi": "49.5 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-thermodynamics_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 616 K and 217 K. Its maximum efficiency is:", "hi": "[JEE Main] 616 K व 217 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.23%", "hi": "35.23%"}, {"en": "77.27%", "hi": "77.27%"}, {"en": "64.77%", "hi": "64.77%"}, {"en": "48.58%", "hi": "48.58%"}]}, {"id": "physics-thermodynamics_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "57.19", "hi": "57.19"}, {"en": "84.38", "hi": "84.38"}, {"en": "21.09", "hi": "21.09"}, {"en": "42.19", "hi": "42.19"}]}, {"id": "physics-thermodynamics_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (673 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 673 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "559.46 Hz", "hi": "559.46 Hz"}, {"en": "673 Hz", "hi": "673 Hz"}, {"en": "862.35 Hz", "hi": "862.35 Hz"}, {"en": "844.35 Hz", "hi": "844.35 Hz"}]}, {"id": "physics-thermodynamics_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.12 m/s²", "hi": "2.12 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "1.06 m/s²", "hi": "1.06 m/s²"}]}, {"id": "physics-thermodynamics_Q187", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^5 / C^3 with % errors 0.5%, 1.8%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.5%, 1.8%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.1%", "hi": "20.1%"}, {"en": "21.5%", "hi": "21.5%"}, {"en": "2.1%", "hi": "2.1%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-thermodynamics_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.34 m", "hi": "10.34 m"}, {"en": "41.34 m", "hi": "41.34 m"}, {"en": "20.67 m", "hi": "20.67 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-thermodynamics_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "49.84 N", "hi": "49.84 N"}, {"en": "37.84 N", "hi": "37.84 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-thermodynamics_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 622 K and 305 K. Its maximum efficiency is:", "hi": "[JEE Main] 622 K व 305 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "38.22%", "hi": "38.22%"}, {"en": "63.46%", "hi": "63.46%"}, {"en": "50.96%", "hi": "50.96%"}, {"en": "49.04%", "hi": "49.04%"}]}, {"id": "physics-thermodynamics_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.01", "hi": "17.01"}, {"en": "8.51", "hi": "8.51"}, {"en": "34.02", "hi": "34.02"}, {"en": "32.01", "hi": "32.01"}]}, {"id": "physics-thermodynamics_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (784 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 784 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "784 Hz", "hi": "784 Hz"}, {"en": "903.59 Hz", "hi": "903.59 Hz"}, {"en": "921.59 Hz", "hi": "921.59 Hz"}, {"en": "692.36 Hz", "hi": "692.36 Hz"}]}, {"id": "physics-thermodynamics_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}, {"en": "5.264 m/s²", "hi": "5.264 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}]}, {"id": "physics-thermodynamics_Q194", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^2 / C^3 with % errors 2.2%, 2.6%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.2%, 2.6%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.2%", "hi": "17.2%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "6.6%", "hi": "6.6%"}]}, {"id": "physics-thermodynamics_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.37 m", "hi": "18.37 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "73.48 m", "hi": "73.48 m"}, {"en": "36.74 m", "hi": "36.74 m"}]}, {"id": "physics-thermodynamics_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150.0 N", "hi": "150.0 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "162.0 N", "hi": "162.0 N"}]}, {"id": "physics-thermodynamics_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 843 K and 284 K. Its maximum efficiency is:", "hi": "[JEE Main] 843 K व 284 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.73%", "hi": "49.73%"}, {"en": "33.69%", "hi": "33.69%"}, {"en": "66.31%", "hi": "66.31%"}, {"en": "78.81%", "hi": "78.81%"}]}, {"id": "physics-thermodynamics_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "39.47", "hi": "39.47"}, {"en": "54.47", "hi": "54.47"}, {"en": "19.73", "hi": "19.73"}, {"en": "78.94", "hi": "78.94"}]}, {"id": "physics-thermodynamics_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (838 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 838 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "838 Hz", "hi": "838 Hz"}, {"en": "868.66 Hz", "hi": "868.66 Hz"}, {"en": "886.66 Hz", "hi": "886.66 Hz"}, {"en": "809.43 Hz", "hi": "809.43 Hz"}]}, {"id": "physics-thermodynamics_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-thermodynamics_Q202", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^2 / C^3 with % errors 1.3%, 3.2%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 3.2%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.2%", "hi": "6.2%"}, {"en": "14.2%", "hi": "14.2%"}, {"en": "12.8%", "hi": "12.8%"}, {"en": "0.0%", "hi": "0.0%"}]}, {"id": "physics-thermodynamics_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.77 m", "hi": "1.77 m"}, {"en": "7.08 m", "hi": "7.08 m"}, {"en": "3.54 m", "hi": "3.54 m"}, {"en": "52.9 m", "hi": "52.9 m"}]}, {"id": "physics-thermodynamics_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "300 N", "hi": "300 N"}, {"en": "264.0 N", "hi": "264.0 N"}, {"en": "252.0 N", "hi": "252.0 N"}]}, {"id": "physics-thermodynamics_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "1215.0 kg·m²", "hi": "1215.0 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}, {"en": "1012.5 kg·m²", "hi": "1012.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 934 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 934 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.13%", "hi": "67.13%"}, {"en": "32.87%", "hi": "32.87%"}, {"en": "79.63%", "hi": "79.63%"}, {"en": "50.35%", "hi": "50.35%"}]}, {"id": "physics-thermodynamics_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.01", "hi": "20.01"}, {"en": "35.01", "hi": "35.01"}, {"en": "10.01", "hi": "10.01"}, {"en": "40.02", "hi": "40.02"}]}, {"id": "physics-thermodynamics_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (318 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 318 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "318 Hz", "hi": "318 Hz"}, {"en": "289.87 Hz", "hi": "289.87 Hz"}, {"en": "370.18 Hz", "hi": "370.18 Hz"}, {"en": "352.18 Hz", "hi": "352.18 Hz"}]}, {"id": "physics-thermodynamics_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.825 m/s²", "hi": "0.825 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.65 m/s²", "hi": "1.65 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}]}, {"id": "physics-thermodynamics_Q210", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^5 / C^2 with % errors 2.3%, 3.5%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 3.5%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "0.6%", "hi": "0.6%"}, {"en": "34.4%", "hi": "34.4%"}, {"en": "35.8%", "hi": "35.8%"}]}, {"id": "physics-thermodynamics_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "230.4 m", "hi": "230.4 m"}, {"en": "86.4 m", "hi": "86.4 m"}, {"en": "172.8 m", "hi": "172.8 m"}, {"en": "345.6 m", "hi": "345.6 m"}]}, {"id": "physics-thermodynamics_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "164.21 N", "hi": "164.21 N"}, {"en": "176.21 N", "hi": "176.21 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-thermodynamics_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "1920.0 kg·m²", "hi": "1920.0 kg·m²"}, {"en": "2304.0 kg·m²", "hi": "2304.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 614 K and 280 K. Its maximum efficiency is:", "hi": "[JEE Main] 614 K व 280 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.8%", "hi": "40.8%"}, {"en": "45.6%", "hi": "45.6%"}, {"en": "54.4%", "hi": "54.4%"}, {"en": "66.9%", "hi": "66.9%"}]}, {"id": "physics-thermodynamics_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 26 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 26 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.89", "hi": "14.89"}, {"en": "29.79", "hi": "29.79"}, {"en": "44.79", "hi": "44.79"}, {"en": "59.58", "hi": "59.58"}]}, {"id": "physics-thermodynamics_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (867 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 867 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "775.74 Hz", "hi": "775.74 Hz"}, {"en": "867 Hz", "hi": "867 Hz"}, {"en": "1000.6 Hz", "hi": "1000.6 Hz"}, {"en": "982.6 Hz", "hi": "982.6 Hz"}]}, {"id": "physics-thermodynamics_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.912 m/s²", "hi": "0.912 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.824 m/s²", "hi": "1.824 m/s²"}]}, {"id": "physics-thermodynamics_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^4 B^2 / C^4 with % errors 1.5%, 2.7%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.5%, 2.7%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.0%", "hi": "5.0%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "14.6%", "hi": "14.6%"}]}, {"id": "physics-thermodynamics_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.62 m", "hi": "13.62 m"}, {"en": "54.46 m", "hi": "54.46 m"}, {"en": "27.23 m", "hi": "27.23 m"}, {"en": "108.9 m", "hi": "108.9 m"}]}, {"id": "physics-thermodynamics_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "158.33 N", "hi": "158.33 N"}, {"en": "170.33 N", "hi": "170.33 N"}]}, {"id": "physics-thermodynamics_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1183 K and 231 K. Its maximum efficiency is:", "hi": "[JEE Main] 1183 K व 231 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "92.97%", "hi": "92.97%"}, {"en": "19.53%", "hi": "19.53%"}, {"en": "60.35%", "hi": "60.35%"}, {"en": "80.47%", "hi": "80.47%"}]}, {"id": "physics-thermodynamics_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "54.22", "hi": "54.22"}, {"en": "42.11", "hi": "42.11"}, {"en": "13.55", "hi": "13.55"}, {"en": "27.11", "hi": "27.11"}]}, {"id": "physics-thermodynamics_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (433 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 433 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "433 Hz", "hi": "433 Hz"}, {"en": "470.35 Hz", "hi": "470.35 Hz"}, {"en": "488.35 Hz", "hi": "488.35 Hz"}, {"en": "401.14 Hz", "hi": "401.14 Hz"}]}, {"id": "physics-thermodynamics_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.333 m/s²", "hi": "8.333 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "19.246 m/s²", "hi": "19.246 m/s²"}, {"en": "9.623 m/s²", "hi": "9.623 m/s²"}]}, {"id": "physics-thermodynamics_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^4 / C^3 with % errors 3.4%, 0.6%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 0.6%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "11.7%", "hi": "11.7%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-thermodynamics_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "302.5 m", "hi": "302.5 m"}, {"en": "113.44 m", "hi": "113.44 m"}, {"en": "226.88 m", "hi": "226.88 m"}, {"en": "453.76 m", "hi": "453.76 m"}]}, {"id": "physics-thermodynamics_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110.18 N", "hi": "110.18 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "98.18 N", "hi": "98.18 N"}]}, {"id": "physics-thermodynamics_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}]}, {"id": "physics-thermodynamics_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 752 K and 282 K. Its maximum efficiency is:", "hi": "[JEE Main] 752 K व 282 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.5%", "hi": "37.5%"}, {"en": "62.5%", "hi": "62.5%"}, {"en": "46.88%", "hi": "46.88%"}, {"en": "75.0%", "hi": "75.0%"}]}, {"id": "physics-thermodynamics_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.22", "hi": "27.22"}, {"en": "28.61", "hi": "28.61"}, {"en": "13.61", "hi": "13.61"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "physics-thermodynamics_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (854 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 854 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "829.6 Hz", "hi": "829.6 Hz"}, {"en": "879.88 Hz", "hi": "879.88 Hz"}, {"en": "854 Hz", "hi": "854 Hz"}, {"en": "897.88 Hz", "hi": "897.88 Hz"}]}, {"id": "physics-thermodynamics_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.33 m/s² (alt 1)", "hi": "4.33 m/s² (alt 1)"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.33 m/s²", "hi": "4.33 m/s²"}, {"en": "8.0 m/s²", "hi": "8.0 m/s²"}]}, {"id": "physics-thermodynamics_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^2 B^3 / C^3 with % errors 0.6%, 1.2%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.6%, 1.2%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.3%", "hi": "2.3%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "0.9%", "hi": "0.9%"}]}, {"id": "physics-thermodynamics_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "84.1 m", "hi": "84.1 m"}, {"en": "31.54 m", "hi": "31.54 m"}, {"en": "63.08 m", "hi": "63.08 m"}, {"en": "126.16 m", "hi": "126.16 m"}]}, {"id": "physics-thermodynamics_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "245 N", "hi": "245 N"}, {"en": "89.8 N", "hi": "89.8 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "101.8 N", "hi": "101.8 N"}]}, {"id": "physics-thermodynamics_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 933 K and 232 K. Its maximum efficiency is:", "hi": "[JEE Main] 933 K व 232 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.87%", "hi": "24.87%"}, {"en": "87.63%", "hi": "87.63%"}, {"en": "56.35%", "hi": "56.35%"}, {"en": "75.13%", "hi": "75.13%"}]}, {"id": "physics-thermodynamics_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.83", "hi": "35.83"}, {"en": "41.66", "hi": "41.66"}, {"en": "20.83", "hi": "20.83"}, {"en": "10.41", "hi": "10.41"}]}, {"id": "physics-thermodynamics_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (503 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 503 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "518.24 Hz", "hi": "518.24 Hz"}, {"en": "488.63 Hz", "hi": "488.63 Hz"}, {"en": "536.24 Hz", "hi": "536.24 Hz"}, {"en": "503 Hz", "hi": "503 Hz"}]}, {"id": "physics-thermodynamics_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}]}, {"id": "physics-thermodynamics_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^5 / C^4 with % errors 3.1%, 3.3%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.1%, 3.3%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.0%", "hi": "24.0%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "25.4%", "hi": "25.4%"}]}, {"id": "physics-thermodynamics_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.95 m", "hi": "57.95 m"}, {"en": "28.98 m", "hi": "28.98 m"}, {"en": "115.9 m", "hi": "115.9 m"}, {"en": "160.0 m", "hi": "160.0 m"}]}, {"id": "physics-thermodynamics_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "148.85 N", "hi": "148.85 N"}, {"en": "160.85 N", "hi": "160.85 N"}]}, {"id": "physics-thermodynamics_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "525.0 kg·m²", "hi": "525.0 kg·m²"}, {"en": "2625.0 kg·m²", "hi": "2625.0 kg·m²"}, {"en": "1050.0 kg·m²", "hi": "1050.0 kg·m²"}, {"en": "3150.0 kg·m²", "hi": "3150.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1141 K and 368 K. Its maximum efficiency is:", "hi": "[JEE Main] 1141 K व 368 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.81%", "hi": "50.81%"}, {"en": "67.75%", "hi": "67.75%"}, {"en": "80.25%", "hi": "80.25%"}, {"en": "32.25%", "hi": "32.25%"}]}, {"id": "physics-thermodynamics_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.29", "hi": "4.29"}, {"en": "8.58", "hi": "8.58"}, {"en": "19.29", "hi": "19.29"}, {"en": "2.15", "hi": "2.15"}]}, {"id": "physics-thermodynamics_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (358 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 358 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "411.22 Hz", "hi": "411.22 Hz"}, {"en": "358 Hz", "hi": "358 Hz"}, {"en": "429.22 Hz", "hi": "429.22 Hz"}, {"en": "316.98 Hz", "hi": "316.98 Hz"}]}, {"id": "physics-thermodynamics_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "0.853 m/s²", "hi": "0.853 m/s²"}, {"en": "1.706 m/s²", "hi": "1.706 m/s²"}]}, {"id": "physics-thermodynamics_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^3 B^3 / C^1 with % errors 3.0%, 3.4%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^3 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 3.4%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.0%", "hi": "24.0%"}, {"en": "2.2%", "hi": "2.2%"}, {"en": "9.8%", "hi": "9.8%"}, {"en": "22.6%", "hi": "22.6%"}]}, {"id": "physics-thermodynamics_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "185.16 m", "hi": "185.16 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "740.62 m", "hi": "740.62 m"}, {"en": "370.31 m", "hi": "370.31 m"}]}, {"id": "physics-thermodynamics_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "196.89 N", "hi": "196.89 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "184.89 N", "hi": "184.89 N"}]}, {"id": "physics-thermodynamics_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "49.0 kg·m²", "hi": "49.0 kg·m²"}, {"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}, {"en": "98.0 kg·m²", "hi": "98.0 kg·m²"}, {"en": "294.0 kg·m²", "hi": "294.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1027 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 1027 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.94%", "hi": "45.94%"}, {"en": "61.25%", "hi": "61.25%"}, {"en": "38.75%", "hi": "38.75%"}, {"en": "73.75%", "hi": "73.75%"}]}, {"id": "physics-thermodynamics_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "117.85", "hi": "117.85"}, {"en": "235.7", "hi": "235.7"}, {"en": "250.7", "hi": "250.7"}, {"en": "471.4", "hi": "471.4"}]}, {"id": "physics-thermodynamics_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (475 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 475 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "475 Hz", "hi": "475 Hz"}, {"en": "648.86 Hz", "hi": "648.86 Hz"}, {"en": "630.86 Hz", "hi": "630.86 Hz"}, {"en": "380.9 Hz", "hi": "380.9 Hz"}]}, {"id": "physics-thermodynamics_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.518 m/s²", "hi": "4.518 m/s²"}, {"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "2.259 m/s²", "hi": "2.259 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-thermodynamics_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^4 B^3 / C^3 with % errors 1.3%, 2.2%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 2.2%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "22.8%", "hi": "22.8%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "21.4%", "hi": "21.4%"}]}, {"id": "physics-thermodynamics_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "78.47 m", "hi": "78.47 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "156.94 m", "hi": "156.94 m"}, {"en": "39.23 m", "hi": "39.23 m"}]}, {"id": "physics-thermodynamics_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "208.23 N", "hi": "208.23 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "196.23 N", "hi": "196.23 N"}]}, {"id": "physics-thermodynamics_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 976 K and 419 K. Its maximum efficiency is:", "hi": "[JEE Main] 976 K व 419 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.93%", "hi": "42.93%"}, {"en": "69.57%", "hi": "69.57%"}, {"en": "42.8%", "hi": "42.8%"}, {"en": "57.07%", "hi": "57.07%"}]}, {"id": "physics-thermodynamics_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (615 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 615 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "759.49 Hz", "hi": "759.49 Hz"}, {"en": "525.38 Hz", "hi": "525.38 Hz"}, {"en": "741.49 Hz", "hi": "741.49 Hz"}, {"en": "615 Hz", "hi": "615 Hz"}]}, {"id": "physics-thermodynamics_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "1.05 m/s²", "hi": "1.05 m/s²"}, {"en": "0.525 m/s²", "hi": "0.525 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-thermodynamics_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^1 B^3 / C^2 with % errors 3.0%, 0.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 3.0%, 0.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "9.9%", "hi": "9.9%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "3.1%", "hi": "3.1%"}]}, {"id": "physics-thermodynamics_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "382.16 m", "hi": "382.16 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "764.32 m", "hi": "764.32 m"}, {"en": "191.08 m", "hi": "191.08 m"}]}, {"id": "physics-thermodynamics_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "115 N", "hi": "115 N"}, {"en": "78.09 N", "hi": "78.09 N"}, {"en": "66.09 N", "hi": "66.09 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-thermodynamics_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "560.0 kg·m²", "hi": "560.0 kg·m²"}, {"en": "224.0 kg·m²", "hi": "224.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}, {"en": "112.0 kg·m²", "hi": "112.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 521 K and 289 K. Its maximum efficiency is:", "hi": "[JEE Main] 521 K व 289 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.03%", "hi": "57.03%"}, {"en": "44.53%", "hi": "44.53%"}, {"en": "55.47%", "hi": "55.47%"}, {"en": "33.4%", "hi": "33.4%"}]}, {"id": "physics-thermodynamics_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "68.96", "hi": "68.96"}, {"en": "34.48", "hi": "34.48"}, {"en": "49.48", "hi": "49.48"}, {"en": "17.24", "hi": "17.24"}]}, {"id": "physics-thermodynamics_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (758 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 758 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "860.22 Hz", "hi": "860.22 Hz"}, {"en": "689.09 Hz", "hi": "689.09 Hz"}, {"en": "842.22 Hz", "hi": "842.22 Hz"}, {"en": "758 Hz", "hi": "758 Hz"}]}, {"id": "physics-thermodynamics_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}]}, {"id": "physics-thermodynamics_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^4 / C^4 with % errors 0.3%, 1.5%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 1.5%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.7%", "hi": "10.7%"}, {"en": "1.3%", "hi": "1.3%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "2.6%", "hi": "2.6%"}]}, {"id": "physics-thermodynamics_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "160.0 m", "hi": "160.0 m"}, {"en": "298.56 m", "hi": "298.56 m"}, {"en": "149.28 m", "hi": "149.28 m"}, {"en": "74.64 m", "hi": "74.64 m"}]}, {"id": "physics-thermodynamics_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "131.56 N", "hi": "131.56 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "143.56 N", "hi": "143.56 N"}]}, {"id": "physics-thermodynamics_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1074 K and 236 K. Its maximum efficiency is:", "hi": "[JEE Main] 1074 K व 236 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.03%", "hi": "78.03%"}, {"en": "21.97%", "hi": "21.97%"}, {"en": "90.53%", "hi": "90.53%"}, {"en": "58.52%", "hi": "58.52%"}]}, {"id": "physics-thermodynamics_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.64", "hi": "18.64"}, {"en": "74.54", "hi": "74.54"}, {"en": "52.27", "hi": "52.27"}, {"en": "37.27", "hi": "37.27"}]}, {"id": "physics-thermodynamics_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (693 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 693 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "693 Hz", "hi": "693 Hz"}, {"en": "809.69 Hz", "hi": "809.69 Hz"}, {"en": "605.71 Hz", "hi": "605.71 Hz"}, {"en": "827.69 Hz", "hi": "827.69 Hz"}]}, {"id": "physics-thermodynamics_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-thermodynamics_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^4 / C^3 with % errors 3.1%, 3.4%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.1%, 3.4%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "37.2%", "hi": "37.2%"}, {"en": "38.6%", "hi": "38.6%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "10.0%", "hi": "10.0%"}]}, {"id": "physics-thermodynamics_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "269.92 m", "hi": "269.92 m"}, {"en": "134.96 m", "hi": "134.96 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-thermodynamics_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "149.5 N", "hi": "149.5 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "137.5 N", "hi": "137.5 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-thermodynamics_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 581 K and 275 K. Its maximum efficiency is:", "hi": "[JEE Main] 581 K व 275 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.17%", "hi": "65.17%"}, {"en": "47.33%", "hi": "47.33%"}, {"en": "52.67%", "hi": "52.67%"}, {"en": "39.5%", "hi": "39.5%"}]}, {"id": "physics-thermodynamics_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.86", "hi": "17.86"}, {"en": "2.86", "hi": "2.86"}, {"en": "1.43", "hi": "1.43"}, {"en": "5.72", "hi": "5.72"}]}, {"id": "physics-thermodynamics_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (885 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 885 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "885 Hz", "hi": "885 Hz"}, {"en": "854.83 Hz", "hi": "854.83 Hz"}, {"en": "935.38 Hz", "hi": "935.38 Hz"}, {"en": "917.38 Hz", "hi": "917.38 Hz"}]}, {"id": "physics-thermodynamics_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-thermodynamics_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^4 / C^1 with % errors 3.3%, 2.1%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 2.1%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.8%", "hi": "25.8%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "27.2%", "hi": "27.2%"}]}, {"id": "physics-thermodynamics_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "45.0 m (alt 1)", "hi": "45.0 m (alt 1)"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "45.0 m", "hi": "45.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-thermodynamics_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "128.67 N", "hi": "128.67 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "116.67 N", "hi": "116.67 N"}]}, {"id": "physics-thermodynamics_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "272.0 kg·m²", "hi": "272.0 kg·m²"}, {"en": "1632.0 kg·m²", "hi": "1632.0 kg·m²"}, {"en": "1360.0 kg·m²", "hi": "1360.0 kg·m²"}, {"en": "544.0 kg·m²", "hi": "544.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1100 K and 359 K. Its maximum efficiency is:", "hi": "[JEE Main] 1100 K व 359 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.86%", "hi": "79.86%"}, {"en": "50.52%", "hi": "50.52%"}, {"en": "32.64%", "hi": "32.64%"}, {"en": "67.36%", "hi": "67.36%"}]}, {"id": "physics-thermodynamics_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "44.2", "hi": "44.2"}, {"en": "22.1", "hi": "22.1"}, {"en": "11.05", "hi": "11.05"}, {"en": "37.1", "hi": "37.1"}]}, {"id": "physics-thermodynamics_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (418 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 418 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "367.24 Hz", "hi": "367.24 Hz"}, {"en": "503.05 Hz", "hi": "503.05 Hz"}, {"en": "485.05 Hz", "hi": "485.05 Hz"}, {"en": "418 Hz", "hi": "418 Hz"}]}, {"id": "physics-thermodynamics_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.398 m/s²", "hi": "1.398 m/s²"}, {"en": "2.796 m/s²", "hi": "2.796 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}]}, {"id": "physics-thermodynamics_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Thermodynamics: if Z = A^5 B^3 / C^1 with % errors 1.6%, 2.5%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] ऊष्मागतिकी: यदि Z = A^5 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 2.5%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.6%", "hi": "19.6%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "18.2%", "hi": "18.2%"}, {"en": "3.2%", "hi": "3.2%"}]}, {"id": "physics-thermodynamics_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.87 m", "hi": "5.87 m"}, {"en": "23.46 m", "hi": "23.46 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "11.73 m", "hi": "11.73 m"}]}, {"id": "physics-thermodynamics_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "267.48 N", "hi": "267.48 N"}, {"en": "310 N", "hi": "310 N"}, {"en": "255.48 N", "hi": "255.48 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-thermodynamics_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "138.0 kg·m²", "hi": "138.0 kg·m²"}, {"en": "115.0 kg·m²", "hi": "115.0 kg·m²"}, {"en": "46.0 kg·m²", "hi": "46.0 kg·m²"}, {"en": "23.0 kg·m²", "hi": "23.0 kg·m²"}]}, {"id": "physics-thermodynamics_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 714 K and 221 K. Its maximum efficiency is:", "hi": "[JEE Main] 714 K व 221 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.79%", "hi": "51.79%"}, {"en": "30.95%", "hi": "30.95%"}, {"en": "69.05%", "hi": "69.05%"}, {"en": "81.55%", "hi": "81.55%"}]}, {"id": "physics-thermodynamics_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.0", "hi": "55.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "80.0", "hi": "80.0"}, {"en": "40.0", "hi": "40.0"}]}, {"id": "physics-thermodynamics_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (316 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 316 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "365.7 Hz", "hi": "365.7 Hz"}, {"en": "289.6 Hz", "hi": "289.6 Hz"}, {"en": "347.7 Hz", "hi": "347.7 Hz"}, {"en": "316 Hz", "hi": "316 Hz"}]}], "answerKeys": {"physics-thermodynamics_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 42 cos15°, R = v_top²/g = 164.58 m.", "hi": "R = (u cos15°)²/g = 164.58 m।"}, "steps": {"en": ["At peak, v = 42 cos15°.", "R = v²/10 = 164.58 m."], "hi": ["शीर्ष पर v = 42 cos15°।", "R = 164.58 m।"]}}, "physics-thermodynamics_Q002": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 186.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 186.52 N।"]}}, "physics-thermodynamics_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-thermodynamics_Q004": {"correctOption": 3, "explanation": {"en": "η = (1 − 315/587)×100% = 46.34%.", "hi": "η = (1 − 315/587)×100% = 46.34%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.34%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.34%।"]}}, "physics-thermodynamics_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 19.75.", "hi": "Q = (1/R)√(L/C) = 19.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.75।"]}}, "physics-thermodynamics_Q006": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 640.44 Hz.", "hi": "f′ = 640.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 640.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 640.44 Hz।"]}}, "physics-thermodynamics_Q007": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.962 m/s².", "hi": "a_w = 0.962 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.962 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.962 m/s²।"]}}, "physics-thermodynamics_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.0%) + 5(1.7%) + 1(1.2%) = 24.7%.", "hi": "ΔZ/Z = 24.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.0)+5(1.7)+1(1.2).", "Total = 24.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.7%।"]}}, "physics-thermodynamics_Q009": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos45°, R = v_top²/g = 180.0 m.", "hi": "R = (u cos45°)²/g = 180.0 m।"}, "steps": {"en": ["At peak, v = 60 cos45°.", "R = v²/10 = 180.0 m."], "hi": ["शीर्ष पर v = 60 cos45°।", "R = 180.0 m।"]}}, "physics-thermodynamics_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.0 N।"]}}, "physics-thermodynamics_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 156.25 kg·m².", "hi": "I = 1.25 MR² = 156.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 156.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 156.25 kg·m²।"]}}, "physics-thermodynamics_Q012": {"correctOption": 2, "explanation": {"en": "η = (1 − 333/468)×100% = 28.85%.", "hi": "η = (1 − 333/468)×100% = 28.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 28.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 28.85%।"]}}, "physics-thermodynamics_Q013": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 23.98.", "hi": "Q = (1/R)√(L/C) = 23.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.98।"]}}, "physics-thermodynamics_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 438.71 Hz.", "hi": "f′ = 438.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 438.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 438.71 Hz।"]}}, "physics-thermodynamics_Q015": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.385 m/s².", "hi": "a_w = 0.385 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.385 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.385 m/s²।"]}}, "physics-thermodynamics_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 2(0.6%) + 3(1.3%) = 7.5%.", "hi": "ΔZ/Z = 7.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+2(0.6)+3(1.3).", "Total = 7.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.5%।"]}}, "physics-thermodynamics_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 10 cos45°, R = v_top²/g = 5.0 m.", "hi": "R = (u cos45°)²/g = 5.0 m।"}, "steps": {"en": ["At peak, v = 10 cos45°.", "R = v²/10 = 5.0 m."], "hi": ["शीर्ष पर v = 10 cos45°।", "R = 5.0 m।"]}}, "physics-thermodynamics_Q018": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.38 N।"]}}, "physics-thermodynamics_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 460.0 kg·m².", "hi": "I = 1.25 MR² = 460.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 460.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 460.0 kg·m²।"]}}, "physics-thermodynamics_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 278/1087)×100% = 74.43%.", "hi": "η = (1 − 278/1087)×100% = 74.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.43%।"]}}, "physics-thermodynamics_Q021": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 35.71.", "hi": "Q = (1/R)√(L/C) = 35.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.71।"]}}, "physics-thermodynamics_Q022": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 687.45 Hz.", "hi": "f′ = 687.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 687.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 687.45 Hz।"]}}, "physics-thermodynamics_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-thermodynamics_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.7%) + 3(2.9%) + 3(3.1%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.7)+3(2.9)+3(3.1).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-thermodynamics_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 33 cos37°, R = v_top²/g = 69.46 m.", "hi": "R = (u cos37°)²/g = 69.46 m।"}, "steps": {"en": ["At peak, v = 33 cos37°.", "R = v²/10 = 69.46 m."], "hi": ["शीर्ष पर v = 33 cos37°।", "R = 69.46 m।"]}}, "physics-thermodynamics_Q026": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 205.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 205.58 N।"]}}, "physics-thermodynamics_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 675.0 kg·m².", "hi": "I = 1.25 MR² = 675.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 675.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 675.0 kg·m²।"]}}, "physics-thermodynamics_Q028": {"correctOption": 2, "explanation": {"en": "η = (1 − 393/1091)×100% = 63.98%.", "hi": "η = (1 − 393/1091)×100% = 63.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.98%।"]}}, "physics-thermodynamics_Q029": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 13.6.", "hi": "Q = (1/R)√(L/C) = 13.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.6।"]}}, "physics-thermodynamics_Q030": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 510.0 Hz.", "hi": "f′ = 510.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 510.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 510.0 Hz।"]}}, "physics-thermodynamics_Q031": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.631 m/s².", "hi": "a_w = 4.631 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.631 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.631 m/s²।"]}}, "physics-thermodynamics_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.0%) + 2(3.0%) + 1(1.9%) = 9.9%.", "hi": "ΔZ/Z = 9.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.0)+2(3.0)+1(1.9).", "Total = 9.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.9%।"]}}, "physics-thermodynamics_Q033": {"correctOption": 2, "explanation": {"en": "v_top = 51 cos37°, R = v_top²/g = 165.9 m.", "hi": "R = (u cos37°)²/g = 165.9 m।"}, "steps": {"en": ["At peak, v = 51 cos37°.", "R = v²/10 = 165.9 m."], "hi": ["शीर्ष पर v = 51 cos37°।", "R = 165.9 m।"]}}, "physics-thermodynamics_Q034": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 187.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 187.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 187.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 187.89 N।"]}}, "physics-thermodynamics_Q035": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 880.0 kg·m².", "hi": "I = 1.25 MR² = 880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 880.0 kg·m²।"]}}, "physics-thermodynamics_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 404/655)×100% = 38.32%.", "hi": "η = (1 − 404/655)×100% = 38.32%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.32%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.32%।"]}}, "physics-thermodynamics_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 2.9.", "hi": "Q = (1/R)√(L/C) = 2.9।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 2.9."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 2.9।"]}}, "physics-thermodynamics_Q038": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 851.58 Hz.", "hi": "f′ = 851.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 851.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 851.58 Hz।"]}}, "physics-thermodynamics_Q039": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.876 m/s².", "hi": "a_w = 1.876 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.876 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.876 m/s²।"]}}, "physics-thermodynamics_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 2(0.3%) + 2(0.4%) = 3.8%.", "hi": "ΔZ/Z = 3.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+2(0.3)+2(0.4).", "Total = 3.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.8%।"]}}, "physics-thermodynamics_Q041": {"correctOption": 0, "explanation": {"en": "v_top = 30 cos53°, R = v_top²/g = 32.6 m.", "hi": "R = (u cos53°)²/g = 32.6 m।"}, "steps": {"en": ["At peak, v = 30 cos53°.", "R = v²/10 = 32.6 m."], "hi": ["शीर्ष पर v = 30 cos53°।", "R = 32.6 m।"]}}, "physics-thermodynamics_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.77 N।"]}}, "physics-thermodynamics_Q043": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 437.5 kg·m².", "hi": "I = 1.25 MR² = 437.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 437.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 437.5 kg·m²।"]}}, "physics-thermodynamics_Q044": {"correctOption": 3, "explanation": {"en": "η = (1 − 311/754)×100% = 58.75%.", "hi": "η = (1 − 311/754)×100% = 58.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.75%।"]}}, "physics-thermodynamics_Q045": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 5.41.", "hi": "Q = (1/R)√(L/C) = 5.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.41।"]}}, "physics-thermodynamics_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 296.06 Hz.", "hi": "f′ = 296.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 296.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 296.06 Hz।"]}}, "physics-thermodynamics_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.136 m/s².", "hi": "a_w = 4.136 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.136 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.136 m/s²।"]}}, "physics-thermodynamics_Q048": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 1(1.2%) + 4(2.2%) = 13.4%.", "hi": "ΔZ/Z = 13.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+1(1.2)+4(2.2).", "Total = 13.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.4%।"]}}, "physics-thermodynamics_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 60 cos60°, R = v_top²/g = 90.0 m.", "hi": "R = (u cos60°)²/g = 90.0 m।"}, "steps": {"en": ["At peak, v = 60 cos60°.", "R = v²/10 = 90.0 m."], "hi": ["शीर्ष पर v = 60 cos60°।", "R = 90.0 m।"]}}, "physics-thermodynamics_Q050": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 242.03 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 242.03 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 242.03 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 242.03 N।"]}}, "physics-thermodynamics_Q051": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2875.0 kg·m².", "hi": "I = 1.25 MR² = 2875.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2875.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2875.0 kg·m²।"]}}, "physics-thermodynamics_Q052": {"correctOption": 3, "explanation": {"en": "η = (1 − 323/667)×100% = 51.57%.", "hi": "η = (1 − 323/667)×100% = 51.57%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.57%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.57%।"]}}, "physics-thermodynamics_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.39.", "hi": "Q = (1/R)√(L/C) = 17.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.39।"]}}, "physics-thermodynamics_Q054": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 865.88 Hz.", "hi": "f′ = 865.88 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 865.88 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 865.88 Hz।"]}}, "physics-thermodynamics_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-thermodynamics_Q056": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 5(3.2%) + 2(1.1%) = 29.6%.", "hi": "ΔZ/Z = 29.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+5(3.2)+2(1.1).", "Total = 29.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.6%।"]}}, "physics-thermodynamics_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 35 cos15°, R = v_top²/g = 114.29 m.", "hi": "R = (u cos15°)²/g = 114.29 m।"}, "steps": {"en": ["At peak, v = 35 cos15°.", "R = v²/10 = 114.29 m."], "hi": ["शीर्ष पर v = 35 cos15°।", "R = 114.29 m।"]}}, "physics-thermodynamics_Q058": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 181.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 181.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 181.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 181.58 N।"]}}, "physics-thermodynamics_Q059": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 10.0 kg·m².", "hi": "I = 1.25 MR² = 10.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 10.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 10.0 kg·m²।"]}}, "physics-thermodynamics_Q060": {"correctOption": 3, "explanation": {"en": "η = (1 − 398/1175)×100% = 66.13%.", "hi": "η = (1 − 398/1175)×100% = 66.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.13%।"]}}, "physics-thermodynamics_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.66.", "hi": "Q = (1/R)√(L/C) = 6.66।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.66."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.66।"]}}, "physics-thermodynamics_Q062": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 571.2 Hz.", "hi": "f′ = 571.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 571.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 571.2 Hz।"]}}, "physics-thermodynamics_Q063": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-thermodynamics_Q064": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.4%) + 3(2.4%) + 1(0.5%) = 16.1%.", "hi": "ΔZ/Z = 16.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.4)+3(2.4)+1(0.5).", "Total = 16.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.1%।"]}}, "physics-thermodynamics_Q065": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos75°, R = v_top²/g = 14.8 m.", "hi": "R = (u cos75°)²/g = 14.8 m।"}, "steps": {"en": ["At peak, v = 47 cos75°.", "R = v²/10 = 14.8 m."], "hi": ["शीर्ष पर v = 47 cos75°।", "R = 14.8 m।"]}}, "physics-thermodynamics_Q066": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.19 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.19 N।"]}}, "physics-thermodynamics_Q067": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 125.0 kg·m².", "hi": "I = 1.25 MR² = 125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 125.0 kg·m²।"]}}, "physics-thermodynamics_Q068": {"correctOption": 0, "explanation": {"en": "η = (1 − 265/831)×100% = 68.11%.", "hi": "η = (1 − 265/831)×100% = 68.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.11%।"]}}, "physics-thermodynamics_Q069": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.41.", "hi": "Q = (1/R)√(L/C) = 6.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.41।"]}}, "physics-thermodynamics_Q070": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1194.63 Hz.", "hi": "f′ = 1194.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1194.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1194.63 Hz।"]}}, "physics-thermodynamics_Q071": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.322 m/s².", "hi": "a_w = 4.322 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.322 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.322 m/s²।"]}}, "physics-thermodynamics_Q072": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.4%) + 2(0.2%) + 1(1.8%) = 5.6%.", "hi": "ΔZ/Z = 5.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.4)+2(0.2)+1(1.8).", "Total = 5.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.6%।"]}}, "physics-thermodynamics_Q073": {"correctOption": 2, "explanation": {"en": "v_top = 26 cos37°, R = v_top²/g = 43.12 m.", "hi": "R = (u cos37°)²/g = 43.12 m।"}, "steps": {"en": ["At peak, v = 26 cos37°.", "R = v²/10 = 43.12 m."], "hi": ["शीर्ष पर v = 26 cos37°।", "R = 43.12 m।"]}}, "physics-thermodynamics_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.25 N।"]}}, "physics-thermodynamics_Q075": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2.5 kg·m².", "hi": "I = 1.25 MR² = 2.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2.5 kg·m²।"]}}, "physics-thermodynamics_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 395/479)×100% = 17.54%.", "hi": "η = (1 − 395/479)×100% = 17.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 17.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 17.54%।"]}}, "physics-thermodynamics_Q077": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 18.6.", "hi": "Q = (1/R)√(L/C) = 18.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.6।"]}}, "physics-thermodynamics_Q078": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 321.59 Hz.", "hi": "f′ = 321.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 321.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 321.59 Hz।"]}}, "physics-thermodynamics_Q079": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-thermodynamics_Q080": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 5(2.9%) + 3(3.3%) = 37.9%.", "hi": "ΔZ/Z = 37.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+5(2.9)+3(3.3).", "Total = 37.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 37.9%।"]}}, "physics-thermodynamics_Q081": {"correctOption": 0, "explanation": {"en": "v_top = 42 cos45°, R = v_top²/g = 88.2 m.", "hi": "R = (u cos45°)²/g = 88.2 m।"}, "steps": {"en": ["At peak, v = 42 cos45°.", "R = v²/10 = 88.2 m."], "hi": ["शीर्ष पर v = 42 cos45°।", "R = 88.2 m।"]}}, "physics-thermodynamics_Q082": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 159.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 159.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 159.5 N।"]}}, "physics-thermodynamics_Q083": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1620.0 kg·m².", "hi": "I = 1.25 MR² = 1620.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1620.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1620.0 kg·m²।"]}}, "physics-thermodynamics_Q084": {"correctOption": 0, "explanation": {"en": "η = (1 − 371/765)×100% = 51.5%.", "hi": "η = (1 − 371/765)×100% = 51.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.5%।"]}}, "physics-thermodynamics_Q085": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.0.", "hi": "Q = (1/R)√(L/C) = 7.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.0।"]}}, "physics-thermodynamics_Q086": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 709.57 Hz.", "hi": "f′ = 709.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 709.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 709.57 Hz।"]}}, "physics-thermodynamics_Q087": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.102 m/s².", "hi": "a_w = 1.102 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.102 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.102 m/s²।"]}}, "physics-thermodynamics_Q088": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 4(1.5%) + 3(1.6%) = 16.0%.", "hi": "ΔZ/Z = 16.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+4(1.5)+3(1.6).", "Total = 16.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.0%।"]}}, "physics-thermodynamics_Q089": {"correctOption": 3, "explanation": {"en": "v_top = 37 cos53°, R = v_top²/g = 49.58 m.", "hi": "R = (u cos53°)²/g = 49.58 m।"}, "steps": {"en": ["At peak, v = 37 cos53°.", "R = v²/10 = 49.58 m."], "hi": ["शीर्ष पर v = 37 cos53°।", "R = 49.58 m।"]}}, "physics-thermodynamics_Q090": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.0 N।"]}}, "physics-thermodynamics_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1120.0 kg·m².", "hi": "I = 1.25 MR² = 1120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1120.0 kg·m²।"]}}, "physics-thermodynamics_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 238/969)×100% = 75.44%.", "hi": "η = (1 − 238/969)×100% = 75.44%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.44%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.44%।"]}}, "physics-thermodynamics_Q093": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.91.", "hi": "Q = (1/R)√(L/C) = 8.91।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.91."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.91।"]}}, "physics-thermodynamics_Q094": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 772.39 Hz.", "hi": "f′ = 772.39 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 772.39 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 772.39 Hz।"]}}, "physics-thermodynamics_Q095": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-thermodynamics_Q096": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 4(1.4%) + 1(3.0%) = 15.8%.", "hi": "ΔZ/Z = 15.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+4(1.4)+1(3.0).", "Total = 15.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.8%।"]}}, "physics-thermodynamics_Q097": {"correctOption": 3, "explanation": {"en": "v_top = 56 cos60°, R = v_top²/g = 78.4 m.", "hi": "R = (u cos60°)²/g = 78.4 m।"}, "steps": {"en": ["At peak, v = 56 cos60°.", "R = v²/10 = 78.4 m."], "hi": ["शीर्ष पर v = 56 cos60°।", "R = 78.4 m।"]}}, "physics-thermodynamics_Q098": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.7 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.7 N।"]}}, "physics-thermodynamics_Q099": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 531.25 kg·m².", "hi": "I = 1.25 MR² = 531.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 531.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 531.25 kg·m²।"]}}, "physics-thermodynamics_Q100": {"correctOption": 2, "explanation": {"en": "η = (1 − 274/897)×100% = 69.45%.", "hi": "η = (1 − 274/897)×100% = 69.45%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.45%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.45%।"]}}, "physics-thermodynamics_Q101": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 15.62.", "hi": "Q = (1/R)√(L/C) = 15.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.62।"]}}, "physics-thermodynamics_Q102": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 675.24 Hz.", "hi": "f′ = 675.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 675.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 675.24 Hz।"]}}, "physics-thermodynamics_Q103": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.835 m/s².", "hi": "a_w = 2.835 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.835 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.835 m/s²।"]}}, "physics-thermodynamics_Q104": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.2%) + 3(1.4%) + 2(1.4%) = 14.2%.", "hi": "ΔZ/Z = 14.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.2)+3(1.4)+2(1.4).", "Total = 14.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.2%।"]}}, "physics-thermodynamics_Q105": {"correctOption": 0, "explanation": {"en": "v_top = 56 cos75°, R = v_top²/g = 21.01 m.", "hi": "R = (u cos75°)²/g = 21.01 m।"}, "steps": {"en": ["At peak, v = 56 cos75°.", "R = v²/10 = 21.01 m."], "hi": ["शीर्ष पर v = 56 cos75°।", "R = 21.01 m।"]}}, "physics-thermodynamics_Q106": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.6 N।"]}}, "physics-thermodynamics_Q107": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3176.25 kg·m².", "hi": "I = 1.25 MR² = 3176.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3176.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3176.25 kg·m²।"]}}, "physics-thermodynamics_Q108": {"correctOption": 0, "explanation": {"en": "η = (1 − 247/1194)×100% = 79.31%.", "hi": "η = (1 − 247/1194)×100% = 79.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.31%।"]}}, "physics-thermodynamics_Q109": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 100.0.", "hi": "Q = (1/R)√(L/C) = 100.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 100.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 100.0।"]}}, "physics-thermodynamics_Q110": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1021.2 Hz.", "hi": "f′ = 1021.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1021.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1021.2 Hz।"]}}, "physics-thermodynamics_Q111": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.9%) + 2(2.9%) + 3(1.4%) = 18.7%.", "hi": "ΔZ/Z = 18.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.9)+2(2.9)+3(1.4).", "Total = 18.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.7%।"]}}, "physics-thermodynamics_Q112": {"correctOption": 3, "explanation": {"en": "v_top = 12 cos75°, R = v_top²/g = 0.96 m.", "hi": "R = (u cos75°)²/g = 0.96 m।"}, "steps": {"en": ["At peak, v = 12 cos75°.", "R = v²/10 = 0.96 m."], "hi": ["शीर्ष पर v = 12 cos75°।", "R = 0.96 m।"]}}, "physics-thermodynamics_Q113": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 26.25 kg·m².", "hi": "I = 1.25 MR² = 26.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 26.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 26.25 kg·m²।"]}}, "physics-thermodynamics_Q114": {"correctOption": 0, "explanation": {"en": "η = (1 − 374/780)×100% = 52.05%.", "hi": "η = (1 − 374/780)×100% = 52.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.05%।"]}}, "physics-thermodynamics_Q115": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 83.33.", "hi": "Q = (1/R)√(L/C) = 83.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 83.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 83.33।"]}}, "physics-thermodynamics_Q116": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 786.17 Hz.", "hi": "f′ = 786.17 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 786.17 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 786.17 Hz।"]}}, "physics-thermodynamics_Q117": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.435 m/s².", "hi": "a_w = 0.435 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.435 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.435 m/s²।"]}}, "physics-thermodynamics_Q118": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.8%) + 5(2.9%) + 2(1.4%) = 22.1%.", "hi": "ΔZ/Z = 22.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.8)+5(2.9)+2(1.4).", "Total = 22.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.1%।"]}}, "physics-thermodynamics_Q119": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 216.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 216.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 216.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 216.0 N।"]}}, "physics-thermodynamics_Q120": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1125.0 kg·m².", "hi": "I = 1.25 MR² = 1125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1125.0 kg·m²।"]}}, "physics-thermodynamics_Q121": {"correctOption": 1, "explanation": {"en": "η = (1 − 356/467)×100% = 23.77%.", "hi": "η = (1 − 356/467)×100% = 23.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 23.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 23.77%।"]}}, "physics-thermodynamics_Q122": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 74.54.", "hi": "Q = (1/R)√(L/C) = 74.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 74.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 74.54।"]}}, "physics-thermodynamics_Q123": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 526.49 Hz.", "hi": "f′ = 526.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 526.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 526.49 Hz।"]}}, "physics-thermodynamics_Q124": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.276 m/s².", "hi": "a_w = 2.276 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.276 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.276 m/s²।"]}}, "physics-thermodynamics_Q125": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.4%) + 5(3.2%) + 2(0.4%) = 19.2%.", "hi": "ΔZ/Z = 19.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.4)+5(3.2)+2(0.4).", "Total = 19.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.2%।"]}}, "physics-thermodynamics_Q126": {"correctOption": 0, "explanation": {"en": "v_top = 21 cos45°, R = v_top²/g = 22.05 m.", "hi": "R = (u cos45°)²/g = 22.05 m।"}, "steps": {"en": ["At peak, v = 21 cos45°.", "R = v²/10 = 22.05 m."], "hi": ["शीर्ष पर v = 21 cos45°।", "R = 22.05 m।"]}}, "physics-thermodynamics_Q127": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.78 N।"]}}, "physics-thermodynamics_Q128": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 15.0 kg·m².", "hi": "I = 1.25 MR² = 15.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 15.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 15.0 kg·m²।"]}}, "physics-thermodynamics_Q129": {"correctOption": 1, "explanation": {"en": "η = (1 − 325/1137)×100% = 71.42%.", "hi": "η = (1 − 325/1137)×100% = 71.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.42%।"]}}, "physics-thermodynamics_Q130": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.97.", "hi": "Q = (1/R)√(L/C) = 13.97।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.97."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.97।"]}}, "physics-thermodynamics_Q131": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 401.42 Hz.", "hi": "f′ = 401.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 401.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 401.42 Hz।"]}}, "physics-thermodynamics_Q132": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.792 m/s².", "hi": "a_w = 1.792 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.792 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.792 m/s²।"]}}, "physics-thermodynamics_Q133": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 3(1.5%) + 4(3.1%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+3(1.5)+4(3.1).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-thermodynamics_Q134": {"correctOption": 1, "explanation": {"en": "v_top = 47 cos15°, R = v_top²/g = 206.1 m.", "hi": "R = (u cos15°)²/g = 206.1 m।"}, "steps": {"en": ["At peak, v = 47 cos15°.", "R = v²/10 = 206.1 m."], "hi": ["शीर्ष पर v = 47 cos15°।", "R = 206.1 m।"]}}, "physics-thermodynamics_Q135": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 201.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 201.6 N।"]}}, "physics-thermodynamics_Q136": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3630.0 kg·m².", "hi": "I = 1.25 MR² = 3630.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3630.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3630.0 kg·m²।"]}}, "physics-thermodynamics_Q137": {"correctOption": 1, "explanation": {"en": "η = (1 − 406/534)×100% = 23.97%.", "hi": "η = (1 − 406/534)×100% = 23.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 23.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 23.97%।"]}}, "physics-thermodynamics_Q138": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.98.", "hi": "Q = (1/R)√(L/C) = 13.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.98।"]}}, "physics-thermodynamics_Q139": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 372.08 Hz.", "hi": "f′ = 372.08 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 372.08 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 372.08 Hz।"]}}, "physics-thermodynamics_Q140": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.307 m/s².", "hi": "a_w = 0.307 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.307 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.307 m/s²।"]}}, "physics-thermodynamics_Q141": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.9%) + 3(1.7%) + 3(1.1%) = 11.1%.", "hi": "ΔZ/Z = 11.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.9)+3(1.7)+3(1.1).", "Total = 11.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.1%।"]}}, "physics-thermodynamics_Q142": {"correctOption": 1, "explanation": {"en": "v_top = 45 cos30°, R = v_top²/g = 151.88 m.", "hi": "R = (u cos30°)²/g = 151.88 m।"}, "steps": {"en": ["At peak, v = 45 cos30°.", "R = v²/10 = 151.88 m."], "hi": ["शीर्ष पर v = 45 cos30°।", "R = 151.88 m।"]}}, "physics-thermodynamics_Q143": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 130.23 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 130.23 N।"]}}, "physics-thermodynamics_Q144": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1518.75 kg·m².", "hi": "I = 1.25 MR² = 1518.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1518.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1518.75 kg·m²।"]}}, "physics-thermodynamics_Q145": {"correctOption": 0, "explanation": {"en": "η = (1 − 308/906)×100% = 66.0%.", "hi": "η = (1 − 308/906)×100% = 66.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.0%।"]}}, "physics-thermodynamics_Q146": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 35.5.", "hi": "Q = (1/R)√(L/C) = 35.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.5।"]}}, "physics-thermodynamics_Q147": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 505.97 Hz.", "hi": "f′ = 505.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 505.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 505.97 Hz।"]}}, "physics-thermodynamics_Q148": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.0%) + 2(3.3%) + 1(3.0%) = 21.6%.", "hi": "ΔZ/Z = 21.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.0)+2(3.3)+1(3.0).", "Total = 21.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.6%।"]}}, "physics-thermodynamics_Q149": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos37°, R = v_top²/g = 16.33 m.", "hi": "R = (u cos37°)²/g = 16.33 m।"}, "steps": {"en": ["At peak, v = 16 cos37°.", "R = v²/10 = 16.33 m."], "hi": ["शीर्ष पर v = 16 cos37°।", "R = 16.33 m।"]}}, "physics-thermodynamics_Q150": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-thermodynamics_Q151": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 146.25 kg·m².", "hi": "I = 1.25 MR² = 146.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 146.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 146.25 kg·m²।"]}}, "physics-thermodynamics_Q152": {"correctOption": 0, "explanation": {"en": "η = (1 − 326/839)×100% = 61.14%.", "hi": "η = (1 − 326/839)×100% = 61.14%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.14%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.14%।"]}}, "physics-thermodynamics_Q153": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.79.", "hi": "Q = (1/R)√(L/C) = 11.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.79।"]}}, "physics-thermodynamics_Q154": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 477.08 Hz.", "hi": "f′ = 477.08 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 477.08 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 477.08 Hz।"]}}, "physics-thermodynamics_Q155": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.294 m/s².", "hi": "a_w = 0.294 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.294 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.294 m/s²।"]}}, "physics-thermodynamics_Q156": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(2.3%) + 3(1.6%) + 2(1.2%) = 9.5%.", "hi": "ΔZ/Z = 9.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.3)+3(1.6)+2(1.2).", "Total = 9.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.5%।"]}}, "physics-thermodynamics_Q157": {"correctOption": 0, "explanation": {"en": "v_top = 47 cos37°, R = v_top²/g = 140.89 m.", "hi": "R = (u cos37°)²/g = 140.89 m।"}, "steps": {"en": ["At peak, v = 47 cos37°.", "R = v²/10 = 140.89 m."], "hi": ["शीर्ष पर v = 47 cos37°।", "R = 140.89 m।"]}}, "physics-thermodynamics_Q158": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 137.37 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 137.37 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 137.37 N।"]}}, "physics-thermodynamics_Q159": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 375.0 kg·m².", "hi": "I = 1.25 MR² = 375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 375.0 kg·m²।"]}}, "physics-thermodynamics_Q160": {"correctOption": 0, "explanation": {"en": "η = (1 − 229/1007)×100% = 77.26%.", "hi": "η = (1 − 229/1007)×100% = 77.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.26%।"]}}, "physics-thermodynamics_Q161": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.06.", "hi": "Q = (1/R)√(L/C) = 8.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.06।"]}}, "physics-thermodynamics_Q162": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 772.62 Hz.", "hi": "f′ = 772.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 772.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 772.62 Hz।"]}}, "physics-thermodynamics_Q163": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-thermodynamics_Q164": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 1(2.7%) + 2(1.4%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+1(2.7)+2(1.4).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-thermodynamics_Q165": {"correctOption": 1, "explanation": {"en": "v_top = 24 cos15°, R = v_top²/g = 53.74 m.", "hi": "R = (u cos15°)²/g = 53.74 m।"}, "steps": {"en": ["At peak, v = 24 cos15°.", "R = v²/10 = 53.74 m."], "hi": ["शीर्ष पर v = 24 cos15°।", "R = 53.74 m।"]}}, "physics-thermodynamics_Q166": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 133.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 133.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 133.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 133.33 N।"]}}, "physics-thermodynamics_Q167": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1440.0 kg·m².", "hi": "I = 1.25 MR² = 1440.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1440.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1440.0 kg·m²।"]}}, "physics-thermodynamics_Q168": {"correctOption": 1, "explanation": {"en": "η = (1 − 343/1054)×100% = 67.46%.", "hi": "η = (1 − 343/1054)×100% = 67.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.46%।"]}}, "physics-thermodynamics_Q169": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.2.", "hi": "Q = (1/R)√(L/C) = 17.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.2।"]}}, "physics-thermodynamics_Q170": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 560.51 Hz.", "hi": "f′ = 560.51 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 560.51 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 560.51 Hz।"]}}, "physics-thermodynamics_Q171": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-thermodynamics_Q172": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.2%) + 4(1.7%) + 4(2.4%) = 27.4%.", "hi": "ΔZ/Z = 27.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.2)+4(1.7)+4(2.4).", "Total = 27.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.4%।"]}}, "physics-thermodynamics_Q173": {"correctOption": 3, "explanation": {"en": "v_top = 25 cos60°, R = v_top²/g = 15.63 m.", "hi": "R = (u cos60°)²/g = 15.63 m।"}, "steps": {"en": ["At peak, v = 25 cos60°.", "R = v²/10 = 15.63 m."], "hi": ["शीर्ष पर v = 25 cos60°।", "R = 15.63 m।"]}}, "physics-thermodynamics_Q174": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3125.0 kg·m².", "hi": "I = 1.25 MR² = 3125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3125.0 kg·m²।"]}}, "physics-thermodynamics_Q175": {"correctOption": 0, "explanation": {"en": "η = (1 − 320/980)×100% = 67.35%.", "hi": "η = (1 − 320/980)×100% = 67.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.35%।"]}}, "physics-thermodynamics_Q176": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.13.", "hi": "Q = (1/R)√(L/C) = 18.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.13।"]}}, "physics-thermodynamics_Q177": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1057.36 Hz.", "hi": "f′ = 1057.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1057.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1057.36 Hz।"]}}, "physics-thermodynamics_Q178": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-thermodynamics_Q179": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 1(2.6%) + 1(2.6%) = 12.1%.", "hi": "ΔZ/Z = 12.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+1(2.6)+1(2.6).", "Total = 12.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.1%।"]}}, "physics-thermodynamics_Q180": {"correctOption": 1, "explanation": {"en": "v_top = 19 cos30°, R = v_top²/g = 27.08 m.", "hi": "R = (u cos30°)²/g = 27.08 m।"}, "steps": {"en": ["At peak, v = 19 cos30°.", "R = v²/10 = 27.08 m."], "hi": ["शीर्ष पर v = 19 cos30°।", "R = 27.08 m।"]}}, "physics-thermodynamics_Q181": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.5 N।"]}}, "physics-thermodynamics_Q182": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-thermodynamics_Q183": {"correctOption": 2, "explanation": {"en": "η = (1 − 217/616)×100% = 64.77%.", "hi": "η = (1 − 217/616)×100% = 64.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.77%।"]}}, "physics-thermodynamics_Q184": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 42.19.", "hi": "Q = (1/R)√(L/C) = 42.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 42.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 42.19।"]}}, "physics-thermodynamics_Q185": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 844.35 Hz.", "hi": "f′ = 844.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 844.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 844.35 Hz।"]}}, "physics-thermodynamics_Q186": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.06 m/s².", "hi": "a_w = 1.06 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.06 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.06 m/s²।"]}}, "physics-thermodynamics_Q187": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 5(1.8%) + 3(3.2%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+5(1.8)+3(3.2).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-thermodynamics_Q188": {"correctOption": 2, "explanation": {"en": "v_top = 18 cos37°, R = v_top²/g = 20.67 m.", "hi": "R = (u cos37°)²/g = 20.67 m।"}, "steps": {"en": ["At peak, v = 18 cos37°.", "R = v²/10 = 20.67 m."], "hi": ["शीर्ष पर v = 18 cos37°।", "R = 20.67 m।"]}}, "physics-thermodynamics_Q189": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.84 N।"]}}, "physics-thermodynamics_Q190": {"correctOption": 2, "explanation": {"en": "η = (1 − 305/622)×100% = 50.96%.", "hi": "η = (1 − 305/622)×100% = 50.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 50.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 50.96%।"]}}, "physics-thermodynamics_Q191": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 17.01.", "hi": "Q = (1/R)√(L/C) = 17.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.01।"]}}, "physics-thermodynamics_Q192": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 903.59 Hz.", "hi": "f′ = 903.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 903.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 903.59 Hz।"]}}, "physics-thermodynamics_Q193": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.632 m/s².", "hi": "a_w = 2.632 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.632 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.632 m/s²।"]}}, "physics-thermodynamics_Q194": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.2%) + 2(2.6%) + 3(1.8%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.2)+2(2.6)+3(1.8).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-thermodynamics_Q195": {"correctOption": 3, "explanation": {"en": "v_top = 24 cos37°, R = v_top²/g = 36.74 m.", "hi": "R = (u cos37°)²/g = 36.74 m।"}, "steps": {"en": ["At peak, v = 24 cos37°.", "R = v²/10 = 36.74 m."], "hi": ["शीर्ष पर v = 24 cos37°।", "R = 36.74 m।"]}}, "physics-thermodynamics_Q196": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-thermodynamics_Q197": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-thermodynamics_Q198": {"correctOption": 2, "explanation": {"en": "η = (1 − 284/843)×100% = 66.31%.", "hi": "η = (1 − 284/843)×100% = 66.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.31%।"]}}, "physics-thermodynamics_Q199": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 39.47.", "hi": "Q = (1/R)√(L/C) = 39.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.47।"]}}, "physics-thermodynamics_Q200": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 868.66 Hz.", "hi": "f′ = 868.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 868.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 868.66 Hz।"]}}, "physics-thermodynamics_Q201": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-thermodynamics_Q202": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.3%) + 2(3.2%) + 3(1.7%) = 12.8%.", "hi": "ΔZ/Z = 12.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.3)+2(3.2)+3(1.7).", "Total = 12.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.8%।"]}}, "physics-thermodynamics_Q203": {"correctOption": 2, "explanation": {"en": "v_top = 23 cos75°, R = v_top²/g = 3.54 m.", "hi": "R = (u cos75°)²/g = 3.54 m।"}, "steps": {"en": ["At peak, v = 23 cos75°.", "R = v²/10 = 3.54 m."], "hi": ["शीर्ष पर v = 23 cos75°।", "R = 3.54 m।"]}}, "physics-thermodynamics_Q204": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 252.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 252.0 N।"]}}, "physics-thermodynamics_Q205": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1012.5 kg·m².", "hi": "I = 1.25 MR² = 1012.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1012.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1012.5 kg·m²।"]}}, "physics-thermodynamics_Q206": {"correctOption": 0, "explanation": {"en": "η = (1 − 307/934)×100% = 67.13%.", "hi": "η = (1 − 307/934)×100% = 67.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.13%।"]}}, "physics-thermodynamics_Q207": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 20.01.", "hi": "Q = (1/R)√(L/C) = 20.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.01।"]}}, "physics-thermodynamics_Q208": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 352.18 Hz.", "hi": "f′ = 352.18 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 352.18 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 352.18 Hz।"]}}, "physics-thermodynamics_Q209": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.825 m/s².", "hi": "a_w = 0.825 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.825 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.825 m/s²।"]}}, "physics-thermodynamics_Q210": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.3%) + 5(3.5%) + 2(2.7%) = 34.4%.", "hi": "ΔZ/Z = 34.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.3)+5(3.5)+2(2.7).", "Total = 34.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.4%।"]}}, "physics-thermodynamics_Q211": {"correctOption": 2, "explanation": {"en": "v_top = 48 cos30°, R = v_top²/g = 172.8 m.", "hi": "R = (u cos30°)²/g = 172.8 m।"}, "steps": {"en": ["At peak, v = 48 cos30°.", "R = v²/10 = 172.8 m."], "hi": ["शीर्ष पर v = 48 cos30°।", "R = 172.8 m।"]}}, "physics-thermodynamics_Q212": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 164.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 164.21 N।"]}}, "physics-thermodynamics_Q213": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1920.0 kg·m².", "hi": "I = 1.25 MR² = 1920.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1920.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1920.0 kg·m²।"]}}, "physics-thermodynamics_Q214": {"correctOption": 2, "explanation": {"en": "η = (1 − 280/614)×100% = 54.4%.", "hi": "η = (1 − 280/614)×100% = 54.4%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.4%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.4%।"]}}, "physics-thermodynamics_Q215": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 29.79.", "hi": "Q = (1/R)√(L/C) = 29.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.79।"]}}, "physics-thermodynamics_Q216": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 982.6 Hz.", "hi": "f′ = 982.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 982.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 982.6 Hz।"]}}, "physics-thermodynamics_Q217": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.912 m/s².", "hi": "a_w = 0.912 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.912 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.912 m/s²।"]}}, "physics-thermodynamics_Q218": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.5%) + 2(2.7%) + 4(0.8%) = 14.6%.", "hi": "ΔZ/Z = 14.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.5)+2(2.7)+4(0.8).", "Total = 14.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.6%।"]}}, "physics-thermodynamics_Q219": {"correctOption": 2, "explanation": {"en": "v_top = 33 cos60°, R = v_top²/g = 27.23 m.", "hi": "R = (u cos60°)²/g = 27.23 m।"}, "steps": {"en": ["At peak, v = 33 cos60°.", "R = v²/10 = 27.23 m."], "hi": ["शीर्ष पर v = 33 cos60°।", "R = 27.23 m।"]}}, "physics-thermodynamics_Q220": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 158.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 158.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 158.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 158.33 N।"]}}, "physics-thermodynamics_Q221": {"correctOption": 3, "explanation": {"en": "η = (1 − 231/1183)×100% = 80.47%.", "hi": "η = (1 − 231/1183)×100% = 80.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.47%।"]}}, "physics-thermodynamics_Q222": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 27.11.", "hi": "Q = (1/R)√(L/C) = 27.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.11।"]}}, "physics-thermodynamics_Q223": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 470.35 Hz.", "hi": "f′ = 470.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 470.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 470.35 Hz।"]}}, "physics-thermodynamics_Q224": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 9.623 m/s².", "hi": "a_w = 9.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 9.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 9.623 m/s²।"]}}, "physics-thermodynamics_Q225": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(3.4%) + 4(0.6%) + 3(1.3%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.4)+4(0.6)+3(1.3).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-thermodynamics_Q226": {"correctOption": 2, "explanation": {"en": "v_top = 55 cos30°, R = v_top²/g = 226.88 m.", "hi": "R = (u cos30°)²/g = 226.88 m।"}, "steps": {"en": ["At peak, v = 55 cos30°.", "R = v²/10 = 226.88 m."], "hi": ["शीर्ष पर v = 55 cos30°।", "R = 226.88 m।"]}}, "physics-thermodynamics_Q227": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 98.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 98.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 98.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 98.18 N।"]}}, "physics-thermodynamics_Q228": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 22.5 kg·m².", "hi": "I = 1.25 MR² = 22.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 22.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 22.5 kg·m²।"]}}, "physics-thermodynamics_Q229": {"correctOption": 1, "explanation": {"en": "η = (1 − 282/752)×100% = 62.5%.", "hi": "η = (1 − 282/752)×100% = 62.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.5%।"]}}, "physics-thermodynamics_Q230": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.61.", "hi": "Q = (1/R)√(L/C) = 13.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.61।"]}}, "physics-thermodynamics_Q231": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 879.88 Hz.", "hi": "f′ = 879.88 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 879.88 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 879.88 Hz।"]}}, "physics-thermodynamics_Q232": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.33 m/s².", "hi": "a_w = 4.33 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.33 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.33 m/s²।"]}}, "physics-thermodynamics_Q233": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(0.6%) + 3(1.2%) + 3(0.5%) = 6.3%.", "hi": "ΔZ/Z = 6.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.6)+3(1.2)+3(0.5).", "Total = 6.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.3%।"]}}, "physics-thermodynamics_Q234": {"correctOption": 2, "explanation": {"en": "v_top = 29 cos30°, R = v_top²/g = 63.08 m.", "hi": "R = (u cos30°)²/g = 63.08 m।"}, "steps": {"en": ["At peak, v = 29 cos30°.", "R = v²/10 = 63.08 m."], "hi": ["शीर्ष पर v = 29 cos30°।", "R = 63.08 m।"]}}, "physics-thermodynamics_Q235": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 89.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 89.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 89.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 89.8 N।"]}}, "physics-thermodynamics_Q236": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-thermodynamics_Q237": {"correctOption": 3, "explanation": {"en": "η = (1 − 232/933)×100% = 75.13%.", "hi": "η = (1 − 232/933)×100% = 75.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.13%।"]}}, "physics-thermodynamics_Q238": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 20.83.", "hi": "Q = (1/R)√(L/C) = 20.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.83।"]}}, "physics-thermodynamics_Q239": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 518.24 Hz.", "hi": "f′ = 518.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 518.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 518.24 Hz।"]}}, "physics-thermodynamics_Q240": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-thermodynamics_Q241": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 5(3.3%) + 4(1.1%) = 24.0%.", "hi": "ΔZ/Z = 24.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+5(3.3)+4(1.1).", "Total = 24.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.0%।"]}}, "physics-thermodynamics_Q242": {"correctOption": 0, "explanation": {"en": "v_top = 40 cos53°, R = v_top²/g = 57.95 m.", "hi": "R = (u cos53°)²/g = 57.95 m।"}, "steps": {"en": ["At peak, v = 40 cos53°.", "R = v²/10 = 57.95 m."], "hi": ["शीर्ष पर v = 40 cos53°।", "R = 57.95 m।"]}}, "physics-thermodynamics_Q243": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.85 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.85 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.85 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.85 N।"]}}, "physics-thermodynamics_Q244": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2625.0 kg·m².", "hi": "I = 1.25 MR² = 2625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2625.0 kg·m²।"]}}, "physics-thermodynamics_Q245": {"correctOption": 1, "explanation": {"en": "η = (1 − 368/1141)×100% = 67.75%.", "hi": "η = (1 − 368/1141)×100% = 67.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.75%।"]}}, "physics-thermodynamics_Q246": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 4.29.", "hi": "Q = (1/R)√(L/C) = 4.29।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.29."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.29।"]}}, "physics-thermodynamics_Q247": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 411.22 Hz.", "hi": "f′ = 411.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 411.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 411.22 Hz।"]}}, "physics-thermodynamics_Q248": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.853 m/s².", "hi": "a_w = 0.853 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.853 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.853 m/s²।"]}}, "physics-thermodynamics_Q249": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.0%) + 3(3.4%) + 1(3.4%) = 22.6%.", "hi": "ΔZ/Z = 22.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.0)+3(3.4)+1(3.4).", "Total = 22.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.6%।"]}}, "physics-thermodynamics_Q250": {"correctOption": 3, "explanation": {"en": "v_top = 63 cos15°, R = v_top²/g = 370.31 m.", "hi": "R = (u cos15°)²/g = 370.31 m।"}, "steps": {"en": ["At peak, v = 63 cos15°.", "R = v²/10 = 370.31 m."], "hi": ["शीर्ष पर v = 63 cos15°।", "R = 370.31 m।"]}}, "physics-thermodynamics_Q251": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.89 N।"]}}, "physics-thermodynamics_Q252": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 245.0 kg·m².", "hi": "I = 1.25 MR² = 245.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 245.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 245.0 kg·m²।"]}}, "physics-thermodynamics_Q253": {"correctOption": 1, "explanation": {"en": "η = (1 − 398/1027)×100% = 61.25%.", "hi": "η = (1 − 398/1027)×100% = 61.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.25%।"]}}, "physics-thermodynamics_Q254": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 235.7.", "hi": "Q = (1/R)√(L/C) = 235.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 235.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 235.7।"]}}, "physics-thermodynamics_Q255": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 630.86 Hz.", "hi": "f′ = 630.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 630.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 630.86 Hz।"]}}, "physics-thermodynamics_Q256": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.259 m/s².", "hi": "a_w = 2.259 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.259 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.259 m/s²।"]}}, "physics-thermodynamics_Q257": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.3%) + 3(2.2%) + 3(3.2%) = 21.4%.", "hi": "ΔZ/Z = 21.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.3)+3(2.2)+3(3.2).", "Total = 21.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.4%।"]}}, "physics-thermodynamics_Q258": {"correctOption": 0, "explanation": {"en": "v_top = 29 cos15°, R = v_top²/g = 78.47 m.", "hi": "R = (u cos15°)²/g = 78.47 m।"}, "steps": {"en": ["At peak, v = 29 cos15°.", "R = v²/10 = 78.47 m."], "hi": ["शीर्ष पर v = 29 cos15°।", "R = 78.47 m।"]}}, "physics-thermodynamics_Q259": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 196.23 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 196.23 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 196.23 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 196.23 N।"]}}, "physics-thermodynamics_Q260": {"correctOption": 3, "explanation": {"en": "η = (1 − 419/976)×100% = 57.07%.", "hi": "η = (1 − 419/976)×100% = 57.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.07%।"]}}, "physics-thermodynamics_Q261": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 741.49 Hz.", "hi": "f′ = 741.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 741.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 741.49 Hz।"]}}, "physics-thermodynamics_Q262": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.525 m/s².", "hi": "a_w = 0.525 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.525 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.525 m/s²।"]}}, "physics-thermodynamics_Q263": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.0%) + 3(0.9%) + 2(1.4%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.0)+3(0.9)+2(1.4).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-thermodynamics_Q264": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos15°, R = v_top²/g = 382.16 m.", "hi": "R = (u cos15°)²/g = 382.16 m।"}, "steps": {"en": ["At peak, v = 64 cos15°.", "R = v²/10 = 382.16 m."], "hi": ["शीर्ष पर v = 64 cos15°।", "R = 382.16 m।"]}}, "physics-thermodynamics_Q265": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 66.09 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 66.09 N।"]}}, "physics-thermodynamics_Q266": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 560.0 kg·m².", "hi": "I = 1.25 MR² = 560.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 560.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 560.0 kg·m²।"]}}, "physics-thermodynamics_Q267": {"correctOption": 1, "explanation": {"en": "η = (1 − 289/521)×100% = 44.53%.", "hi": "η = (1 − 289/521)×100% = 44.53%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.53%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.53%।"]}}, "physics-thermodynamics_Q268": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 34.48.", "hi": "Q = (1/R)√(L/C) = 34.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 34.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 34.48।"]}}, "physics-thermodynamics_Q269": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 842.22 Hz.", "hi": "f′ = 842.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 842.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 842.22 Hz।"]}}, "physics-thermodynamics_Q270": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-thermodynamics_Q271": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(0.3%) + 4(1.5%) + 4(0.8%) = 10.7%.", "hi": "ΔZ/Z = 10.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.3)+4(1.5)+4(0.8).", "Total = 10.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.7%।"]}}, "physics-thermodynamics_Q272": {"correctOption": 2, "explanation": {"en": "v_top = 40 cos15°, R = v_top²/g = 149.28 m.", "hi": "R = (u cos15°)²/g = 149.28 m।"}, "steps": {"en": ["At peak, v = 40 cos15°.", "R = v²/10 = 149.28 m."], "hi": ["शीर्ष पर v = 40 cos15°।", "R = 149.28 m।"]}}, "physics-thermodynamics_Q273": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 131.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 131.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 131.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 131.56 N।"]}}, "physics-thermodynamics_Q274": {"correctOption": 0, "explanation": {"en": "η = (1 − 236/1074)×100% = 78.03%.", "hi": "η = (1 − 236/1074)×100% = 78.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.03%।"]}}, "physics-thermodynamics_Q275": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 37.27.", "hi": "Q = (1/R)√(L/C) = 37.27।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 37.27."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 37.27।"]}}, "physics-thermodynamics_Q276": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 809.69 Hz.", "hi": "f′ = 809.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 809.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 809.69 Hz।"]}}, "physics-thermodynamics_Q277": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-thermodynamics_Q278": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.1%) + 4(3.4%) + 3(2.7%) = 37.2%.", "hi": "ΔZ/Z = 37.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.1)+4(3.4)+3(2.7).", "Total = 37.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 37.2%।"]}}, "physics-thermodynamics_Q279": {"correctOption": 1, "explanation": {"en": "v_top = 46 cos37°, R = v_top²/g = 134.96 m.", "hi": "R = (u cos37°)²/g = 134.96 m।"}, "steps": {"en": ["At peak, v = 46 cos37°.", "R = v²/10 = 134.96 m."], "hi": ["शीर्ष पर v = 46 cos37°।", "R = 134.96 m।"]}}, "physics-thermodynamics_Q280": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 137.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 137.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 137.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 137.5 N।"]}}, "physics-thermodynamics_Q281": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 450.0 kg·m².", "hi": "I = 1.25 MR² = 450.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 450.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 450.0 kg·m²।"]}}, "physics-thermodynamics_Q282": {"correctOption": 2, "explanation": {"en": "η = (1 − 275/581)×100% = 52.67%.", "hi": "η = (1 − 275/581)×100% = 52.67%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.67%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.67%।"]}}, "physics-thermodynamics_Q283": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 2.86.", "hi": "Q = (1/R)√(L/C) = 2.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 2.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 2.86।"]}}, "physics-thermodynamics_Q284": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 917.38 Hz.", "hi": "f′ = 917.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 917.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 917.38 Hz।"]}}, "physics-thermodynamics_Q285": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-thermodynamics_Q286": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(3.3%) + 4(2.1%) + 1(0.9%) = 25.8%.", "hi": "ΔZ/Z = 25.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.3)+4(2.1)+1(0.9).", "Total = 25.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.8%।"]}}, "physics-thermodynamics_Q287": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos45°, R = v_top²/g = 45.0 m.", "hi": "R = (u cos45°)²/g = 45.0 m।"}, "steps": {"en": ["At peak, v = 30 cos45°.", "R = v²/10 = 45.0 m."], "hi": ["शीर्ष पर v = 30 cos45°।", "R = 45.0 m।"]}}, "physics-thermodynamics_Q288": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 116.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 116.67 N।"]}}, "physics-thermodynamics_Q289": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1360.0 kg·m².", "hi": "I = 1.25 MR² = 1360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1360.0 kg·m²।"]}}, "physics-thermodynamics_Q290": {"correctOption": 3, "explanation": {"en": "η = (1 − 359/1100)×100% = 67.36%.", "hi": "η = (1 − 359/1100)×100% = 67.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.36%।"]}}, "physics-thermodynamics_Q291": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 22.1.", "hi": "Q = (1/R)√(L/C) = 22.1।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.1."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.1।"]}}, "physics-thermodynamics_Q292": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 485.05 Hz.", "hi": "f′ = 485.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 485.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 485.05 Hz।"]}}, "physics-thermodynamics_Q293": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.398 m/s².", "hi": "a_w = 1.398 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.398 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.398 m/s²।"]}}, "physics-thermodynamics_Q294": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 3(2.5%) + 1(2.7%) = 18.2%.", "hi": "ΔZ/Z = 18.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+3(2.5)+1(2.7).", "Total = 18.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.2%।"]}}, "physics-thermodynamics_Q295": {"correctOption": 3, "explanation": {"en": "v_top = 18 cos53°, R = v_top²/g = 11.73 m.", "hi": "R = (u cos53°)²/g = 11.73 m।"}, "steps": {"en": ["At peak, v = 18 cos53°.", "R = v²/10 = 11.73 m."], "hi": ["शीर्ष पर v = 18 cos53°।", "R = 11.73 m।"]}}, "physics-thermodynamics_Q296": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 255.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 255.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 255.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 255.48 N।"]}}, "physics-thermodynamics_Q297": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 115.0 kg·m².", "hi": "I = 1.25 MR² = 115.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 115.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 115.0 kg·m²।"]}}, "physics-thermodynamics_Q298": {"correctOption": 2, "explanation": {"en": "η = (1 − 221/714)×100% = 69.05%.", "hi": "η = (1 − 221/714)×100% = 69.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.05%।"]}}, "physics-thermodynamics_Q299": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 40.0.", "hi": "Q = (1/R)√(L/C) = 40.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.0।"]}}, "physics-thermodynamics_Q300": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 347.7 Hz.", "hi": "f′ = 347.7 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 347.7 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 347.7 Hz।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-thermodynamics"] = {
+  "questions": [
+    {
+      "id": "physics-thermodynamics_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "An ideal monatomic gas is heated at constant pressure. What fraction of the supplied heat is converted into external work?",
+        "hi": "एक आदर्श एकपरमाणुक गैस को नियत दाब पर गर्म किया जाता है। दी गई ऊष्मा का कितना अंश बाह्य कार्य में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Carnot engine operates between a source at 600 K and a sink at 300 K. Calculate its thermal efficiency.",
+        "hi": "एक कार्नो इंजन 600 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी ऊष्मीय दक्षता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "40%",
+          "hi": "40%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q003",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Isothermal Ideal Gas",
+      "question": {
+        "en": "During a reversible isothermal expansion of an ideal gas at temperature T, what is the change in internal energy ΔU?",
+        "hi": "नियत ताप T पर आदर्श गैस के उत्क्रमणीय समतापीय प्रसार के दौरान आंतरिक ऊर्जा में परिवर्तन ΔU क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "ΔU = Q > 0",
+          "hi": "ΔU = Q > 0"
+        },
+        {
+          "en": "ΔU = −W < 0",
+          "hi": "ΔU = −W < 0"
+        },
+        {
+          "en": "ΔU = n C_p ΔT",
+          "hi": "ΔU = n C_p ΔT"
+        },
+        {
+          "en": "Zero (ΔU = 0), so heat absorbed equals work done (Q = W)",
+          "hi": "शून्य (ΔU = 0), अतः अवशोषित ऊष्मा किए गए कार्य के बराबर होती है (Q = W)"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q004",
+      "difficulty": "Easy",
+      "topic": "Zeroth Law",
+      "subtopic": "Thermal Equilibrium",
+      "question": {
+        "en": "Which thermodynamic law provides the fundamental basis for defining temperature and constructing thermometers?",
+        "hi": "ऊष्मागतिकी का कौन सा नियम ताप को परिभाषित करने और तापमापी (thermometer) बनाने का मूल आधार प्रदान करता है?"
+      },
+      "options": [
+        {
+          "en": "First law of thermodynamics",
+          "hi": "ऊष्मागतिकी का प्रथम नियम"
+        },
+        {
+          "en": "Zeroth law of thermodynamics",
+          "hi": "ऊष्मागतिकी का शून्यवाँ नियम"
+        },
+        {
+          "en": "Second law (Kelvin-Planck statement)",
+          "hi": "द्वितीय नियम (केल्विन-प्लांक कथन)"
+        },
+        {
+          "en": "Third law (Nernst heat theorem)",
+          "hi": "तृतीय नियम (नर्न्स्ट ऊष्मा प्रमेय)"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q005",
+      "difficulty": "Medium",
+      "topic": "Thermodynamic Processes",
+      "subtopic": "Adiabatic vs Isothermal Slope",
+      "question": {
+        "en": "On a P–V indicator diagram at the same state (P, V), how does the magnitude of the adiabatic slope compare with the isothermal slope?",
+        "hi": "P–V सूचक आरेख पर समान अवस्था (P, V) पर रुद्धोष्म वक्र की ढाल का परिमाण समतापीय वक्र की ढाल से किस प्रकार संबंधित होता है?"
+      },
+      "options": [
+        {
+          "en": "Adiabatic slope is steeper by a factor of γ = C_p / C_v",
+          "hi": "रुद्धोष्म ढाल γ = C_p / C_v गुनी अधिक तीव्र होती है"
+        },
+        {
+          "en": "Isothermal slope is steeper by a factor of γ",
+          "hi": "समतापीय ढाल γ गुनी अधिक होती है"
+        },
+        {
+          "en": "Both curves have identical slope −P/V",
+          "hi": "दोनों वक्रों की ढाल −P/V समान होती है"
+        },
+        {
+          "en": "Adiabatic slope is zero everywhere",
+          "hi": "रुद्धोष्म ढाल सर्वत्र शून्य होती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q006",
+      "difficulty": "Medium",
+      "topic": "Second Law",
+      "subtopic": "Carnot Efficiency Independence",
+      "question": {
+        "en": "On what quantities does the maximum theoretical efficiency of an ideal reversible Carnot heat engine depend?",
+        "hi": "एक आदर्श उत्क्रमणीय कार्नो ऊष्मा इंजन की अधिकतम सैद्धांतिक दक्षता किन राशियों पर निर्भर करती है?"
+      },
+      "options": [
+        {
+          "en": "The molar mass of the working gas",
+          "hi": "कार्यकारी गैस के मोलर द्रव्यमान पर"
+        },
+        {
+          "en": "Only the absolute temperatures of the hot source and cold sink",
+          "hi": "केवल ऊष्मा स्रोत और सिंक के परम तापों पर"
+        },
+        {
+          "en": "The pressure ratio of the compressor",
+          "hi": "संपीडक के दाब अनुपात पर"
+        },
+        {
+          "en": "The thermal conductivity of the cylinder walls",
+          "hi": "बेलन की दीवारों की ऊष्मा चालकता पर"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q007",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Adiabatic Bulk Modulus",
+      "question": {
+        "en": "What is the adiabatic bulk modulus B_ad of an ideal gas at pressure P with specific heat ratio γ?",
+        "hi": "विशिष्ट ऊष्मा अनुपात γ और दाब P वाली आदर्श गैस का रुद्धोष्म आयतन प्रत्यास्थता गुणांक B_ad क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "P",
+          "hi": "P"
+        },
+        {
+          "en": "P / γ",
+          "hi": "P / γ"
+        },
+        {
+          "en": "(γ − 1) P",
+          "hi": "(γ − 1) P"
+        },
+        {
+          "en": "γ P",
+          "hi": "γ P"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Entropy & Processes",
+      "subtopic": "Free Expansion Irreversibility",
+      "question": {
+        "en": "An ideal gas undergoes adiabatic free expansion into an evacuated chamber (vacuum). Which set of changes (ΔU, ΔT, ΔS) is correct?",
+        "hi": "एक आदर्श गैस का निर्वात कक्ष में रुद्धोष्म मुक्त प्रसार (free expansion) होता है। (ΔU, ΔT, ΔS) के लिए कौन सा समूह सही है?"
+      },
+      "options": [
+        {
+          "en": "ΔU < 0, ΔT < 0, and ΔS = 0",
+          "hi": "ΔU < 0, ΔT < 0, और ΔS = 0"
+        },
+        {
+          "en": "ΔU = 0, ΔT = 0, and ΔS > 0",
+          "hi": "ΔU = 0, ΔT = 0, और ΔS > 0"
+        },
+        {
+          "en": "ΔU = 0, ΔT = 0, and ΔS = 0",
+          "hi": "ΔU = 0, ΔT = 0, और ΔS = 0"
+        },
+        {
+          "en": "ΔU > 0, ΔT > 0, and ΔS > 0",
+          "hi": "ΔU > 0, ΔT > 0, और ΔS > 0"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q009",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a kinematics lab apparatus absorbs 215 J of heat and performs 70 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक गैस 215 J ऊष्मा अवशोषित कर 70 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "285 J",
+          "hi": "285 J"
+        },
+        {
+          "en": "-145 J",
+          "hi": "-145 J"
+        },
+        {
+          "en": "185 J",
+          "hi": "185 J"
+        },
+        {
+          "en": "145 J",
+          "hi": "145 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q010",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa during a ballistic range measurement, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q011",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine on a frictionless horizontal bench operates between a source at 900 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक कार्नो इंजन 900 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q012",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in an aerospace trajectory simulation maintains a cold space at 210 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक आदर्श कार्नो प्रशीतक 210 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q013",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 6 mol of a monoatomic ideal gas heated by 20 K within a vacuum chamber setup (express in terms of R).",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 6 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q014",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a rigid-body dynamics trial has molar specific heat at constant volume C_v = 3 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 3 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q015",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a precision calorimetry rig, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक सटीक ऊष्मामिति रिग में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 300 K across an electromagnetic test bench. Express the work done by the gas in terms of R.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "930 R",
+          "hi": "930 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q017",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas on an optical bench alignment absorbs 615 J of heat and performs 90 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक गैस 615 J ऊष्मा अवशोषित कर 90 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "705 J",
+          "hi": "705 J"
+        },
+        {
+          "en": "-525 J",
+          "hi": "-525 J"
+        },
+        {
+          "en": "525 J",
+          "hi": "525 J"
+        },
+        {
+          "en": "565 J",
+          "hi": "565 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q018",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa in a rotational inertia experiment, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 J",
+          "hi": "3000 J"
+        },
+        {
+          "en": "750 J",
+          "hi": "750 J"
+        },
+        {
+          "en": "1500 J",
+          "hi": "1500 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q019",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine during a thermodynamic cycle run operates between a source at 1050 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक कार्नो इंजन 1050 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q020",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator inside a Helmholtz coil assembly maintains a cold space at 270 K while rejecting heat to surroundings at 300 K. Find its coefficient of performance (COP).",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक आदर्श कार्नो प्रशीतक 270 K पर शीतल कक्ष बनाए रखता है और 300 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q021",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 20 K in a Faraday induction demonstration (express in terms of R).",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 4 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "80 R",
+          "hi": "80 R"
+        },
+        {
+          "en": "125 R",
+          "hi": "125 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q022",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas with a thin glass lens system has molar specific heat at constant volume C_v = 6 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 6 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q023",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process under steady-state laboratory conditions, an ideal gas has C_p = 15R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 15R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 250 K for an Olympiad physics problem. Express the work done by the gas in terms of R.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1230 R",
+          "hi": "1230 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q025",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a JEE Main mechanics setup absorbs 515 J of heat and performs 110 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक गैस 515 J ऊष्मा अवशोषित कर 110 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405 J",
+          "hi": "405 J"
+        },
+        {
+          "en": "625 J",
+          "hi": "625 J"
+        },
+        {
+          "en": "-405 J",
+          "hi": "-405 J"
+        },
+        {
+          "en": "445 J",
+          "hi": "445 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q026",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa during a high-precision sensor calibration, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 J",
+          "hi": "1800 J"
+        },
+        {
+          "en": "450 J",
+          "hi": "450 J"
+        },
+        {
+          "en": "900 J",
+          "hi": "900 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q027",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine on a low-friction air track operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q028",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in an evacuated glass tube maintains a cold space at 150 K while rejecting heat to surroundings at 180 K. Find its coefficient of performance (COP).",
+        "hi": "एक निर्वातित कांच की नली में एक आदर्श कार्नो प्रशीतक 150 K पर शीतल कक्ष बनाए रखता है और 180 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q029",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 20 K across a uniform field region (express in terms of R).",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 2 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "100 R",
+          "hi": "100 R"
+        },
+        {
+          "en": "40 R",
+          "hi": "40 R"
+        },
+        {
+          "en": "60 R",
+          "hi": "60 R"
+        },
+        {
+          "en": "65 R",
+          "hi": "65 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q030",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas at a standard reference temperature has molar specific heat at constant volume C_v = 4 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक मानक संदर्भ ताप पर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 4 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q031",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a multi-stage experimental setup, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 325 K for a benchmark theoretical check. Express the work done by the gas in terms of R.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 R",
+          "hi": "500 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "780 R",
+          "hi": "780 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q033",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas within a shielded copper enclosure absorbs 415 J of heat and performs 130 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक गैस 415 J ऊष्मा अवशोषित कर 130 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "545 J",
+          "hi": "545 J"
+        },
+        {
+          "en": "-285 J",
+          "hi": "-285 J"
+        },
+        {
+          "en": "285 J",
+          "hi": "285 J"
+        },
+        {
+          "en": "325 J",
+          "hi": "325 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q034",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa along a calibrated metric scale, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "150 J",
+          "hi": "150 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q035",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a university physics demonstration operates between a source at 900 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक कार्नो इंजन 900 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q036",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a controlled laboratory run maintains a cold space at 210 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक आदर्श कार्नो प्रशीतक 210 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q037",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 20 K inside an acoustic-isolated bay (express in terms of R).",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 5 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "250 R",
+          "hi": "250 R"
+        },
+        {
+          "en": "100 R",
+          "hi": "100 R"
+        },
+        {
+          "en": "155 R",
+          "hi": "155 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q038",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas for a quantitative verification check has molar specific heat at constant volume C_v = 7 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 7 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        },
+        {
+          "en": "23/14",
+          "hi": "23/14"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q039",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 275 K within a shielded experimental rig. Express the work done by the gas in terms of R.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 R",
+          "hi": "700 R"
+        },
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        },
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        },
+        {
+          "en": "1080 R",
+          "hi": "1080 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q040",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a textbook benchmark exercise absorbs 315 J of heat and performs 150 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक गैस 315 J ऊष्मा अवशोषित कर 150 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "165 J",
+          "hi": "165 J"
+        },
+        {
+          "en": "465 J",
+          "hi": "465 J"
+        },
+        {
+          "en": "-165 J",
+          "hi": "-165 J"
+        },
+        {
+          "en": "205 J",
+          "hi": "205 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q041",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa in a diagnostic sensor test, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2400 J",
+          "hi": "2400 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "1300 J",
+          "hi": "1300 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q042",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine across a calibrated measurement zone operates between a source at 1050 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक कार्नो इंजन 1050 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q043",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator under ambient laboratory conditions maintains a cold space at 270 K while rejecting heat to surroundings at 300 K. Find its coefficient of performance (COP).",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक आदर्श कार्नो प्रशीतक 270 K पर शीतल कक्ष बनाए रखता है और 300 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q044",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 20 K during a standard NCERT verification (express in terms of R).",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 3 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "60 R",
+          "hi": "60 R"
+        },
+        {
+          "en": "95 R",
+          "hi": "95 R"
+        },
+        {
+          "en": "90 R",
+          "hi": "90 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q045",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas on a rigid steel mounting frame has molar specific heat at constant volume C_v = 5 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "17/10",
+          "hi": "17/10"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q046",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process inside a temperature-regulated hood, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q047",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 350 K using an automated optical tracker. Express the work done by the gas in terms of R.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 R",
+          "hi": "400 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "630 R",
+          "hi": "630 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q048",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas along a smooth parabolic guideway absorbs 215 J of heat and performs 170 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक गैस 215 J ऊष्मा अवशोषित कर 170 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "385 J",
+          "hi": "385 J"
+        },
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        },
+        {
+          "en": "-45 J",
+          "hi": "-45 J"
+        },
+        {
+          "en": "85 J",
+          "hi": "85 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q049",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa within an undergraduate mechanics lab, increasing its volume by 3 L. Calculate the work done by the gas.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 3 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q050",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine during a competitive mock drill operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q051",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator with a digital strobe timer maintains a cold space at 150 K while rejecting heat to surroundings at 180 K. Find its coefficient of performance (COP).",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक आदर्श कार्नो प्रशीतक 150 K पर शीतल कक्ष बनाए रखता है और 180 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q052",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 6 mol of a monoatomic ideal gas heated by 20 K across a horizontal marble slab (express in terms of R).",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 6 मोल एकपरमाणुक आदर्श गैस का ताप 20 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q053",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a closed cylindrical vessel has molar specific heat at constant volume C_v = 3 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक बंद बेलनाकार पात्र में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 3 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q054",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process on a friction-compensated track, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q055",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 300 K in a kinematics lab apparatus. Express the work done by the gas in terms of R.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1230 R",
+          "hi": "1230 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q056",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a ballistic range measurement absorbs 630 J of heat and performs 200 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक गैस 630 J ऊष्मा अवशोषित कर 200 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "830 J",
+          "hi": "830 J"
+        },
+        {
+          "en": "-430 J",
+          "hi": "-430 J"
+        },
+        {
+          "en": "430 J",
+          "hi": "430 J"
+        },
+        {
+          "en": "470 J",
+          "hi": "470 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q057",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa on a frictionless horizontal bench, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 J",
+          "hi": "4000 J"
+        },
+        {
+          "en": "2000 J",
+          "hi": "2000 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "2100 J",
+          "hi": "2100 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q058",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in an aerospace trajectory simulation operates between a source at 1200 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक कार्नो इंजन 1200 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q059",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator within a vacuum chamber setup maintains a cold space at 280 K while rejecting heat to surroundings at 320 K. Find its coefficient of performance (COP).",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक आदर्श कार्नो प्रशीतक 280 K पर शीतल कक्ष बनाए रखता है और 320 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q060",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 30 K during a rigid-body dynamics trial (express in terms of R).",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 4 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q061",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a precision calorimetry rig has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q062",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process across an electromagnetic test bench, an ideal gas has C_p = 17R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 17R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "2/17",
+          "hi": "2/17"
+        },
+        {
+          "en": "1/17",
+          "hi": "1/17"
+        },
+        {
+          "en": "4/17",
+          "hi": "4/17"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q063",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 250 K on an optical bench alignment. Express the work done by the gas in terms of R.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 R",
+          "hi": "1000 R"
+        },
+        {
+          "en": "1500 R",
+          "hi": "1500 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "1530 R",
+          "hi": "1530 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q064",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a rotational inertia experiment absorbs 530 J of heat and performs 80 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक गैस 530 J ऊष्मा अवशोषित कर 80 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "610 J",
+          "hi": "610 J"
+        },
+        {
+          "en": "-450 J",
+          "hi": "-450 J"
+        },
+        {
+          "en": "490 J",
+          "hi": "490 J"
+        },
+        {
+          "en": "450 J",
+          "hi": "450 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q065",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa during a thermodynamic cycle run, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2400 J",
+          "hi": "2400 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "1300 J",
+          "hi": "1300 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q066",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine inside a Helmholtz coil assembly operates between a source at 1400 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक कार्नो इंजन 1400 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q067",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a Faraday induction demonstration maintains a cold space at 360 K while rejecting heat to surroundings at 400 K. Find its coefficient of performance (COP).",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक आदर्श कार्नो प्रशीतक 360 K पर शीतल कक्ष बनाए रखता है और 400 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q068",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 30 K with a thin glass lens system (express in terms of R).",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 2 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "60 R",
+          "hi": "60 R"
+        },
+        {
+          "en": "90 R",
+          "hi": "90 R"
+        },
+        {
+          "en": "95 R",
+          "hi": "95 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q069",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas under steady-state laboratory conditions has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q070",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process for an Olympiad physics problem, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q071",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 325 K in a JEE Main mechanics setup. Express the work done by the gas in terms of R.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 R",
+          "hi": "700 R"
+        },
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        },
+        {
+          "en": "1080 R",
+          "hi": "1080 R"
+        },
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q072",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a high-precision sensor calibration absorbs 430 J of heat and performs 100 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक गैस 430 J ऊष्मा अवशोषित कर 100 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "530 J",
+          "hi": "530 J"
+        },
+        {
+          "en": "-330 J",
+          "hi": "-330 J"
+        },
+        {
+          "en": "370 J",
+          "hi": "370 J"
+        },
+        {
+          "en": "330 J",
+          "hi": "330 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q073",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa on a low-friction air track, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q074",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in an evacuated glass tube operates between a source at 1000 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक निर्वातित कांच की नली में एक कार्नो इंजन 1000 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q075",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator across a uniform field region maintains a cold space at 200 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक आदर्श कार्नो प्रशीतक 200 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An ideal monatomic gas undergoes a polytropic process obeying PV² = const. Find its molar heat capacity in this process.",
+        "hi": "एक आदर्श एकपरमाणुक गैस PV² = const प्रक्रम से गुजरती है। इस प्रक्रम में इसकी मोलर ऊष्मा धारिता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3R/2",
+          "hi": "3R/2"
+        },
+        {
+          "en": "−R/2",
+          "hi": "−R/2"
+        },
+        {
+          "en": "5R/2",
+          "hi": "5R/2"
+        },
+        {
+          "en": "R/2",
+          "hi": "R/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An ideal monatomic gas (γ = 5/3) initially at 300 K is compressed adiabatically to 1/8 of its initial volume. Find its final temperature.",
+        "hi": "300 K पर स्थित एक आदर्श एकपरमाणुक गैस (γ = 5/3) को रुद्धोष्म रूप से इसके प्रारंभिक आयतन के 1/8 तक संपीडित किया जाता है। अंतिम तापमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 K",
+          "hi": "600 K"
+        },
+        {
+          "en": "1350 K",
+          "hi": "1350 K"
+        },
+        {
+          "en": "1050 K",
+          "hi": "1050 K"
+        },
+        {
+          "en": "1200 K",
+          "hi": "1200 K"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q078",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 30 K at a standard reference temperature (express in terms of R).",
+        "hi": "एक मानक संदर्भ ताप पर 5 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "230 R",
+          "hi": "230 R"
+        },
+        {
+          "en": "225 R",
+          "hi": "225 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q079",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a multi-stage experimental setup has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q080",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process for a benchmark theoretical check, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q081",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 275 K within a shielded copper enclosure. Express the work done by the gas in terms of R.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "675 R",
+          "hi": "675 R"
+        },
+        {
+          "en": "1380 R",
+          "hi": "1380 R"
+        },
+        {
+          "en": "1350 R",
+          "hi": "1350 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q082",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas along a calibrated metric scale absorbs 330 J of heat and performs 120 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक गैस 330 J ऊष्मा अवशोषित कर 120 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "450 J",
+          "hi": "450 J"
+        },
+        {
+          "en": "-210 J",
+          "hi": "-210 J"
+        },
+        {
+          "en": "210 J",
+          "hi": "210 J"
+        },
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q083",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa in a university physics demonstration, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "3200 J",
+          "hi": "3200 J"
+        },
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "1700 J",
+          "hi": "1700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q084",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine during a controlled laboratory run operates between a source at 1200 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक कार्नो इंजन 1200 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q085",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator inside an acoustic-isolated bay maintains a cold space at 280 K while rejecting heat to surroundings at 320 K. Find its coefficient of performance (COP).",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक आदर्श कार्नो प्रशीतक 280 K पर शीतल कक्ष बनाए रखता है और 320 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q086",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 30 K for a quantitative verification check (express in terms of R).",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 3 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "135 R",
+          "hi": "135 R"
+        },
+        {
+          "en": "225 R",
+          "hi": "225 R"
+        },
+        {
+          "en": "90 R",
+          "hi": "90 R"
+        },
+        {
+          "en": "140 R",
+          "hi": "140 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q087",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process within a shielded experimental rig, an ideal gas has C_p = 15R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 15R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q088",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 350 K during a textbook benchmark exercise. Express the work done by the gas in terms of R.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "930 R",
+          "hi": "930 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q089",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a diagnostic sensor test absorbs 230 J of heat and performs 140 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक गैस 230 J ऊष्मा अवशोषित कर 140 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "370 J",
+          "hi": "370 J"
+        },
+        {
+          "en": "-90 J",
+          "hi": "-90 J"
+        },
+        {
+          "en": "130 J",
+          "hi": "130 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q090",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa across a calibrated measurement zone, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "900 J",
+          "hi": "900 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q091",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine under ambient laboratory conditions operates between a source at 1400 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक कार्नो इंजन 1400 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q092",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a standard NCERT verification maintains a cold space at 360 K while rejecting heat to surroundings at 400 K. Find its coefficient of performance (COP).",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक आदर्श कार्नो प्रशीतक 360 K पर शीतल कक्ष बनाए रखता है और 400 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q093",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 6 mol of a monoatomic ideal gas heated by 30 K on a rigid steel mounting frame (express in terms of R).",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 6 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "270 R",
+          "hi": "270 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "275 R",
+          "hi": "275 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q094",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas inside a temperature-regulated hood has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q095",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process using an automated optical tracker, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q096",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 500 K to 300 K along a smooth parabolic guideway. Express the work done by the gas in terms of R.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 500 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1230 R",
+          "hi": "1230 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q097",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas within an undergraduate mechanics lab absorbs 630 J of heat and performs 160 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक गैस 630 J ऊष्मा अवशोषित कर 160 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "790 J",
+          "hi": "790 J"
+        },
+        {
+          "en": "470 J",
+          "hi": "470 J"
+        },
+        {
+          "en": "-470 J",
+          "hi": "-470 J"
+        },
+        {
+          "en": "510 J",
+          "hi": "510 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q098",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa during a competitive mock drill, increasing its volume by 4 L. Calculate the work done by the gas.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 4 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 J",
+          "hi": "2000 J"
+        },
+        {
+          "en": "4000 J",
+          "hi": "4000 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "2100 J",
+          "hi": "2100 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q099",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine with a digital strobe timer operates between a source at 1000 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक कार्नो इंजन 1000 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q100",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 30 K in a closed cylindrical vessel (express in terms of R).",
+        "hi": "एक बंद बेलनाकार पात्र में 4 मोल एकपरमाणुक आदर्श गैस का ताप 30 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q101",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas on a friction-compensated track has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q102",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a kinematics lab apparatus, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q103",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 250 K during a ballistic range measurement. Express the work done by the gas in terms of R.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "1800 R",
+          "hi": "1800 R"
+        },
+        {
+          "en": "1830 R",
+          "hi": "1830 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q104",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas on a frictionless horizontal bench absorbs 545 J of heat and performs 190 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक गैस 545 J ऊष्मा अवशोषित कर 190 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "735 J",
+          "hi": "735 J"
+        },
+        {
+          "en": "355 J",
+          "hi": "355 J"
+        },
+        {
+          "en": "-355 J",
+          "hi": "-355 J"
+        },
+        {
+          "en": "395 J",
+          "hi": "395 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q105",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa in an aerospace trajectory simulation, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 J",
+          "hi": "1500 J"
+        },
+        {
+          "en": "3000 J",
+          "hi": "3000 J"
+        },
+        {
+          "en": "750 J",
+          "hi": "750 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q106",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine within a vacuum chamber setup operates between a source at 600 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक कार्नो इंजन 600 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q107",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a rigid-body dynamics trial maintains a cold space at 420 K while rejecting heat to surroundings at 480 K. Find its coefficient of performance (COP).",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक आदर्श कार्नो प्रशीतक 420 K पर शीतल कक्ष बनाए रखता है और 480 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q108",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 40 K in a precision calorimetry rig (express in terms of R).",
+        "hi": "एक सटीक ऊष्मामिति रिग में 2 मोल एकपरमाणुक आदर्श गैस का ताप 40 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "80 R",
+          "hi": "80 R"
+        },
+        {
+          "en": "125 R",
+          "hi": "125 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q109",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas across an electromagnetic test bench has molar specific heat at constant volume C_v = 6 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 6 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q110",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process on an optical bench alignment, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q111",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 325 K in a rotational inertia experiment. Express the work done by the gas in terms of R.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1350 R",
+          "hi": "1350 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "675 R",
+          "hi": "675 R"
+        },
+        {
+          "en": "1380 R",
+          "hi": "1380 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q112",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a thermodynamic cycle run absorbs 445 J of heat and performs 210 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक गैस 445 J ऊष्मा अवशोषित कर 210 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "235 J",
+          "hi": "235 J"
+        },
+        {
+          "en": "655 J",
+          "hi": "655 J"
+        },
+        {
+          "en": "-235 J",
+          "hi": "-235 J"
+        },
+        {
+          "en": "275 J",
+          "hi": "275 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q113",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa inside a Helmholtz coil assembly, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q114",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a Faraday induction demonstration operates between a source at 700 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक कार्नो इंजन 700 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q115",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator with a thin glass lens system maintains a cold space at 540 K while rejecting heat to surroundings at 600 K. Find its coefficient of performance (COP).",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक आदर्श कार्नो प्रशीतक 540 K पर शीतल कक्ष बनाए रखता है और 600 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q116",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 40 K under steady-state laboratory conditions (express in terms of R).",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 5 मोल एकपरमाणुक आदर्श गैस का ताप 40 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "500 R",
+          "hi": "500 R"
+        },
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "305 R",
+          "hi": "305 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q117",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas for an Olympiad physics problem has molar specific heat at constant volume C_v = 9 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 9 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29/18",
+          "hi": "29/18"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q118",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a JEE Main mechanics setup, an ideal gas has C_p = 5R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 5R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 275 K during a high-precision sensor calibration. Express the work done by the gas in terms of R.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1100 R",
+          "hi": "1100 R"
+        },
+        {
+          "en": "825 R",
+          "hi": "825 R"
+        },
+        {
+          "en": "1680 R",
+          "hi": "1680 R"
+        },
+        {
+          "en": "1650 R",
+          "hi": "1650 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q120",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas on a low-friction air track absorbs 345 J of heat and performs 90 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक गैस 345 J ऊष्मा अवशोषित कर 90 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "255 J",
+          "hi": "255 J"
+        },
+        {
+          "en": "435 J",
+          "hi": "435 J"
+        },
+        {
+          "en": "-255 J",
+          "hi": "-255 J"
+        },
+        {
+          "en": "295 J",
+          "hi": "295 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q121",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa in an evacuated glass tube, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "एक निर्वातित कांच की नली में एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 J",
+          "hi": "2000 J"
+        },
+        {
+          "en": "4000 J",
+          "hi": "4000 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "2100 J",
+          "hi": "2100 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q122",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine across a uniform field region operates between a source at 500 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक कार्नो इंजन 500 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q123",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator at a standard reference temperature maintains a cold space at 300 K while rejecting heat to surroundings at 360 K. Find its coefficient of performance (COP).",
+        "hi": "एक मानक संदर्भ ताप पर एक आदर्श कार्नो प्रशीतक 300 K पर शीतल कक्ष बनाए रखता है और 360 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q124",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 40 K in a multi-stage experimental setup (express in terms of R).",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 3 मोल एकपरमाणुक आदर्श गैस का ताप 40 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q125",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 350 K along a calibrated metric scale. Express the work done by the gas in terms of R.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "1230 R",
+          "hi": "1230 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q126",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a university physics demonstration absorbs 245 J of heat and performs 110 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक गैस 245 J ऊष्मा अवशोषित कर 110 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "355 J",
+          "hi": "355 J"
+        },
+        {
+          "en": "-135 J",
+          "hi": "-135 J"
+        },
+        {
+          "en": "175 J",
+          "hi": "175 J"
+        },
+        {
+          "en": "135 J",
+          "hi": "135 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q127",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa during a controlled laboratory run, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 J",
+          "hi": "2000 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "1100 J",
+          "hi": "1100 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q128",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine inside an acoustic-isolated bay operates between a source at 600 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक कार्नो इंजन 600 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q129",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator for a quantitative verification check maintains a cold space at 420 K while rejecting heat to surroundings at 480 K. Find its coefficient of performance (COP).",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक आदर्श कार्नो प्रशीतक 420 K पर शीतल कक्ष बनाए रखता है और 480 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q130",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas within a shielded experimental rig has molar specific heat at constant volume C_v = 5 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17/10",
+          "hi": "17/10"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q131",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 300 K in a diagnostic sensor test. Express the work done by the gas in terms of R.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 R",
+          "hi": "1000 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "1530 R",
+          "hi": "1530 R"
+        },
+        {
+          "en": "1500 R",
+          "hi": "1500 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q132",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas across a calibrated measurement zone absorbs 645 J of heat and performs 130 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक गैस 645 J ऊष्मा अवशोषित कर 130 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "775 J",
+          "hi": "775 J"
+        },
+        {
+          "en": "-515 J",
+          "hi": "-515 J"
+        },
+        {
+          "en": "515 J",
+          "hi": "515 J"
+        },
+        {
+          "en": "555 J",
+          "hi": "555 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q133",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa under ambient laboratory conditions, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 J",
+          "hi": "5000 J"
+        },
+        {
+          "en": "2500 J",
+          "hi": "2500 J"
+        },
+        {
+          "en": "1250 J",
+          "hi": "1250 J"
+        },
+        {
+          "en": "2600 J",
+          "hi": "2600 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q134",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine during a standard NCERT verification operates between a source at 700 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक कार्नो इंजन 700 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q135",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator on a rigid steel mounting frame maintains a cold space at 540 K while rejecting heat to surroundings at 600 K. Find its coefficient of performance (COP).",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक आदर्श कार्नो प्रशीतक 540 K पर शीतल कक्ष बनाए रखता है और 600 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q136",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 40 K inside a temperature-regulated hood (express in terms of R).",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 4 मोल एकपरमाणुक आदर्श गैस का ताप 40 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "400 R",
+          "hi": "400 R"
+        },
+        {
+          "en": "240 R",
+          "hi": "240 R"
+        },
+        {
+          "en": "160 R",
+          "hi": "160 R"
+        },
+        {
+          "en": "245 R",
+          "hi": "245 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q137",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas using an automated optical tracker has molar specific heat at constant volume C_v = 8 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 8 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/8",
+          "hi": "13/8"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q138",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process along a smooth parabolic guideway, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 550 K to 250 K within an undergraduate mechanics lab. Express the work done by the gas in terms of R.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 550 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "1830 R",
+          "hi": "1830 R"
+        },
+        {
+          "en": "1800 R",
+          "hi": "1800 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q140",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a competitive mock drill absorbs 545 J of heat and performs 150 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक गैस 545 J ऊष्मा अवशोषित कर 150 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "695 J",
+          "hi": "695 J"
+        },
+        {
+          "en": "-395 J",
+          "hi": "-395 J"
+        },
+        {
+          "en": "395 J",
+          "hi": "395 J"
+        },
+        {
+          "en": "435 J",
+          "hi": "435 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q141",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa with a digital strobe timer, increasing its volume by 5 L. Calculate the work done by the gas.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 5 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 J",
+          "hi": "3000 J"
+        },
+        {
+          "en": "750 J",
+          "hi": "750 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "1500 J",
+          "hi": "1500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q142",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine across a horizontal marble slab operates between a source at 500 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक कार्नो इंजन 500 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q143",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a closed cylindrical vessel maintains a cold space at 300 K while rejecting heat to surroundings at 360 K. Find its coefficient of performance (COP).",
+        "hi": "एक बंद बेलनाकार पात्र में एक आदर्श कार्नो प्रशीतक 300 K पर शीतल कक्ष बनाए रखता है और 360 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q144",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 40 K on a friction-compensated track (express in terms of R).",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 2 मोल एकपरमाणुक आदर्श गैस का ताप 40 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "80 R",
+          "hi": "80 R"
+        },
+        {
+          "en": "125 R",
+          "hi": "125 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q145",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a kinematics lab apparatus has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q146",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process during a ballistic range measurement, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 325 K on a frictionless horizontal bench. Express the work done by the gas in terms of R.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1100 R",
+          "hi": "1100 R"
+        },
+        {
+          "en": "825 R",
+          "hi": "825 R"
+        },
+        {
+          "en": "1680 R",
+          "hi": "1680 R"
+        },
+        {
+          "en": "1650 R",
+          "hi": "1650 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q148",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in an aerospace trajectory simulation absorbs 460 J of heat and performs 140 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक गैस 460 J ऊष्मा अवशोषित कर 140 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "-320 J",
+          "hi": "-320 J"
+        },
+        {
+          "en": "320 J",
+          "hi": "320 J"
+        },
+        {
+          "en": "360 J",
+          "hi": "360 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q149",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa within a vacuum chamber setup, increasing its volume by 6 L. Calculate the work done by the gas.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 6 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q150",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine during a rigid-body dynamics trial operates between a source at 900 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक कार्नो इंजन 900 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A non-reacting mixture contains 1 mol of an ideal monatomic gas and 2 mol of an ideal rigid diatomic gas. Find the effective adiabatic index γ_mix of the mixture.",
+        "hi": "एक अनभिक्रियाशील मिश्रण में 1 मोल आदर्श एकपरमाणुक गैस और 2 मोल आदर्श दृढ़ द्विपरमाणुक गैस है। मिश्रण का प्रभावी रुद्धोष्म घातांक γ_mix ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/13",
+          "hi": "19/13"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "203/130",
+          "hi": "203/130"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "One mole of an ideal monatomic gas undergoes a rectangular cycle ABCD in a P-V diagram: A(P₀, V₀) → B(2P₀, V₀) → C(2P₀, 2V₀) → D(P₀, 2V₀) → A. Find the thermal efficiency of the cycle.",
+        "hi": "एक मोल आदर्श एकपरमाणुक गैस P-V आरेख में आयताकार चक्र A(P₀, V₀) → B(2P₀, V₀) → C(2P₀, 2V₀) → D(P₀, 2V₀) → A से गुजरती है। चक्र की ऊष्मीय दक्षता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400/13%",
+          "hi": "400/13%"
+        },
+        {
+          "en": "200/13%",
+          "hi": "200/13%"
+        },
+        {
+          "en": "100/13%",
+          "hi": "100/13%"
+        },
+        {
+          "en": "20%",
+          "hi": "20%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q153",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a precision calorimetry rig maintains a cold space at 140 K while rejecting heat to surroundings at 160 K. Find its coefficient of performance (COP).",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक आदर्श कार्नो प्रशीतक 140 K पर शीतल कक्ष बनाए रखता है और 160 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q154",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 50 K across an electromagnetic test bench (express in terms of R).",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 5 मोल एकपरमाणुक आदर्श गैस का ताप 50 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "625 R",
+          "hi": "625 R"
+        },
+        {
+          "en": "250 R",
+          "hi": "250 R"
+        },
+        {
+          "en": "380 R",
+          "hi": "380 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q155",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas on an optical bench alignment has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q156",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a rotational inertia experiment, an ideal gas has C_p = 7R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 7R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q157",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 275 K during a thermodynamic cycle run. Express the work done by the gas in terms of R.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1300 R",
+          "hi": "1300 R"
+        },
+        {
+          "en": "1950 R",
+          "hi": "1950 R"
+        },
+        {
+          "en": "975 R",
+          "hi": "975 R"
+        },
+        {
+          "en": "1980 R",
+          "hi": "1980 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q158",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas inside a Helmholtz coil assembly absorbs 360 J of heat and performs 160 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक गैस 360 J ऊष्मा अवशोषित कर 160 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "520 J",
+          "hi": "520 J"
+        },
+        {
+          "en": "-200 J",
+          "hi": "-200 J"
+        },
+        {
+          "en": "240 J",
+          "hi": "240 J"
+        },
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q159",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine with a thin glass lens system operates between a source at 1050 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक कार्नो इंजन 1050 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q160",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator under steady-state laboratory conditions maintains a cold space at 180 K while rejecting heat to surroundings at 200 K. Find its coefficient of performance (COP).",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक आदर्श कार्नो प्रशीतक 180 K पर शीतल कक्ष बनाए रखता है और 200 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q161",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 50 K for an Olympiad physics problem (express in terms of R).",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 3 मोल एकपरमाणुक आदर्श गैस का ताप 50 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "225 R",
+          "hi": "225 R"
+        },
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "230 R",
+          "hi": "230 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q162",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a JEE Main mechanics setup has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q163",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process during a high-precision sensor calibration, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q164",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 350 K on a low-friction air track. Express the work done by the gas in terms of R.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 R",
+          "hi": "1000 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "1530 R",
+          "hi": "1530 R"
+        },
+        {
+          "en": "1500 R",
+          "hi": "1500 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q165",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in an evacuated glass tube absorbs 260 J of heat and performs 180 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक निर्वातित कांच की नली में एक गैस 260 J ऊष्मा अवशोषित कर 180 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "440 J",
+          "hi": "440 J"
+        },
+        {
+          "en": "-80 J",
+          "hi": "-80 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "120 J",
+          "hi": "120 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q166",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa across a uniform field region, increasing its volume by 6 L. Calculate the work done by the gas.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 6 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "2400 J",
+          "hi": "2400 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "1300 J",
+          "hi": "1300 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q167",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine at a standard reference temperature operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक मानक संदर्भ ताप पर एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q168",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a multi-stage experimental setup maintains a cold space at 100 K while rejecting heat to surroundings at 120 K. Find its coefficient of performance (COP).",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक आदर्श कार्नो प्रशीतक 100 K पर शीतल कक्ष बनाए रखता है और 120 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q169",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process along a calibrated metric scale, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q170",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 300 K in a university physics demonstration. Express the work done by the gas in terms of R.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "1800 R",
+          "hi": "1800 R"
+        },
+        {
+          "en": "1830 R",
+          "hi": "1830 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q171",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a controlled laboratory run absorbs 660 J of heat and performs 60 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक गैस 660 J ऊष्मा अवशोषित कर 60 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "720 J",
+          "hi": "720 J"
+        },
+        {
+          "en": "-600 J",
+          "hi": "-600 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "640 J",
+          "hi": "640 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q172",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa inside an acoustic-isolated bay, increasing its volume by 6 L. Calculate the work done by the gas.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 6 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 J",
+          "hi": "6000 J"
+        },
+        {
+          "en": "1500 J",
+          "hi": "1500 J"
+        },
+        {
+          "en": "3100 J",
+          "hi": "3100 J"
+        },
+        {
+          "en": "3000 J",
+          "hi": "3000 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q173",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine for a quantitative verification check operates between a source at 900 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक कार्नो इंजन 900 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q174",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 50 K within a shielded experimental rig (express in terms of R).",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 4 मोल एकपरमाणुक आदर्श गैस का ताप 50 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "500 R",
+          "hi": "500 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "305 R",
+          "hi": "305 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q175",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a textbook benchmark exercise has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q176",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a diagnostic sensor test, an ideal gas has C_p = 15R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 15R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 250 K across a calibrated measurement zone. Express the work done by the gas in terms of R.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1400 R",
+          "hi": "1400 R"
+        },
+        {
+          "en": "2100 R",
+          "hi": "2100 R"
+        },
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        },
+        {
+          "en": "2130 R",
+          "hi": "2130 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q178",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas under ambient laboratory conditions absorbs 560 J of heat and performs 80 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक गैस 560 J ऊष्मा अवशोषित कर 80 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "640 J",
+          "hi": "640 J"
+        },
+        {
+          "en": "-480 J",
+          "hi": "-480 J"
+        },
+        {
+          "en": "480 J",
+          "hi": "480 J"
+        },
+        {
+          "en": "520 J",
+          "hi": "520 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q179",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa during a standard NCERT verification, increasing its volume by 6 L. Calculate the work done by the gas.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 6 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3600 J",
+          "hi": "3600 J"
+        },
+        {
+          "en": "900 J",
+          "hi": "900 J"
+        },
+        {
+          "en": "1900 J",
+          "hi": "1900 J"
+        },
+        {
+          "en": "1800 J",
+          "hi": "1800 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q180",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine on a rigid steel mounting frame operates between a source at 1050 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक कार्नो इंजन 1050 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q181",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator inside a temperature-regulated hood maintains a cold space at 180 K while rejecting heat to surroundings at 200 K. Find its coefficient of performance (COP).",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक आदर्श कार्नो प्रशीतक 180 K पर शीतल कक्ष बनाए रखता है और 200 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q182",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 50 K using an automated optical tracker (express in terms of R).",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 2 मोल एकपरमाणुक आदर्श गैस का ताप 50 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "250 R",
+          "hi": "250 R"
+        },
+        {
+          "en": "100 R",
+          "hi": "100 R"
+        },
+        {
+          "en": "155 R",
+          "hi": "155 R"
+        },
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q183",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas along a smooth parabolic guideway has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q184",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process within an undergraduate mechanics lab, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q185",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 600 K to 325 K during a competitive mock drill. Express the work done by the gas in terms of R.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 600 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1650 R",
+          "hi": "1650 R"
+        },
+        {
+          "en": "1100 R",
+          "hi": "1100 R"
+        },
+        {
+          "en": "825 R",
+          "hi": "825 R"
+        },
+        {
+          "en": "1680 R",
+          "hi": "1680 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q186",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas with a digital strobe timer absorbs 460 J of heat and performs 100 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक गैस 460 J ऊष्मा अवशोषित कर 100 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "560 J",
+          "hi": "560 J"
+        },
+        {
+          "en": "-360 J",
+          "hi": "-360 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "360 J",
+          "hi": "360 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q187",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa across a horizontal marble slab, increasing its volume by 6 L. Calculate the work done by the gas.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 6 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q188",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a closed cylindrical vessel operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक बंद बेलनाकार पात्र में एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q189",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator on a friction-compensated track maintains a cold space at 100 K while rejecting heat to surroundings at 120 K. Find its coefficient of performance (COP).",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक आदर्श कार्नो प्रशीतक 100 K पर शीतल कक्ष बनाए रखता है और 120 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q190",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 60 K in a kinematics lab apparatus (express in terms of R).",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 5 मोल एकपरमाणुक आदर्श गैस का ताप 60 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "455 R",
+          "hi": "455 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q191",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a ballistic range measurement has molar specific heat at constant volume C_v = 11 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 11 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35/22",
+          "hi": "35/22"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        },
+        {
+          "en": "12/11",
+          "hi": "12/11"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q192",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 275 K in an aerospace trajectory simulation. Express the work done by the gas in terms of R.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 R",
+          "hi": "1500 R"
+        },
+        {
+          "en": "1125 R",
+          "hi": "1125 R"
+        },
+        {
+          "en": "2250 R",
+          "hi": "2250 R"
+        },
+        {
+          "en": "2280 R",
+          "hi": "2280 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q193",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas within a vacuum chamber setup absorbs 375 J of heat and performs 130 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक गैस 375 J ऊष्मा अवशोषित कर 130 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "505 J",
+          "hi": "505 J"
+        },
+        {
+          "en": "-245 J",
+          "hi": "-245 J"
+        },
+        {
+          "en": "285 J",
+          "hi": "285 J"
+        },
+        {
+          "en": "245 J",
+          "hi": "245 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q194",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa during a rigid-body dynamics trial, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5600 J",
+          "hi": "5600 J"
+        },
+        {
+          "en": "2800 J",
+          "hi": "2800 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        },
+        {
+          "en": "2900 J",
+          "hi": "2900 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q195",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a precision calorimetry rig operates between a source at 1200 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक कार्नो इंजन 1200 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q196",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator across an electromagnetic test bench maintains a cold space at 210 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक आदर्श कार्नो प्रशीतक 210 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q197",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 60 K on an optical bench alignment (express in terms of R).",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 3 मोल एकपरमाणुक आदर्श गैस का ताप 60 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "270 R",
+          "hi": "270 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "275 R",
+          "hi": "275 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q198",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a rotational inertia experiment has molar specific heat at constant volume C_v = 9 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 9 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29/18",
+          "hi": "29/18"
+        },
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q199",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process during a thermodynamic cycle run, an ideal gas has C_p = 15R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 15R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q200",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 350 K inside a Helmholtz coil assembly. Express the work done by the gas in terms of R.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "1800 R",
+          "hi": "1800 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "1830 R",
+          "hi": "1830 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q201",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a Faraday induction demonstration absorbs 275 J of heat and performs 150 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक गैस 275 J ऊष्मा अवशोषित कर 150 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "425 J",
+          "hi": "425 J"
+        },
+        {
+          "en": "-125 J",
+          "hi": "-125 J"
+        },
+        {
+          "en": "165 J",
+          "hi": "165 J"
+        },
+        {
+          "en": "125 J",
+          "hi": "125 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q202",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa with a thin glass lens system, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2800 J",
+          "hi": "2800 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        },
+        {
+          "en": "1500 J",
+          "hi": "1500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q203",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator for an Olympiad physics problem maintains a cold space at 270 K while rejecting heat to surroundings at 300 K. Find its coefficient of performance (COP).",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक आदर्श कार्नो प्रशीतक 270 K पर शीतल कक्ष बनाए रखता है और 300 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q204",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 6 mol of a monoatomic ideal gas heated by 60 K in a JEE Main mechanics setup (express in terms of R).",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 6 मोल एकपरमाणुक आदर्श गैस का ताप 60 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "360 R",
+          "hi": "360 R"
+        },
+        {
+          "en": "545 R",
+          "hi": "545 R"
+        },
+        {
+          "en": "540 R",
+          "hi": "540 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q205",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a high-precision sensor calibration has molar specific heat at constant volume C_v = 7 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 7 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23/14",
+          "hi": "23/14"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q206",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 300 K in an evacuated glass tube. Express the work done by the gas in terms of R.",
+        "hi": "एक निर्वातित कांच की नली में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1400 R",
+          "hi": "1400 R"
+        },
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        },
+        {
+          "en": "2100 R",
+          "hi": "2100 R"
+        },
+        {
+          "en": "2130 R",
+          "hi": "2130 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q207",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas across a uniform field region absorbs 675 J of heat and performs 170 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक गैस 675 J ऊष्मा अवशोषित कर 170 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "505 J",
+          "hi": "505 J"
+        },
+        {
+          "en": "845 J",
+          "hi": "845 J"
+        },
+        {
+          "en": "-505 J",
+          "hi": "-505 J"
+        },
+        {
+          "en": "545 J",
+          "hi": "545 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q208",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa at a standard reference temperature, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक मानक संदर्भ ताप पर एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7000 J",
+          "hi": "7000 J"
+        },
+        {
+          "en": "1750 J",
+          "hi": "1750 J"
+        },
+        {
+          "en": "3600 J",
+          "hi": "3600 J"
+        },
+        {
+          "en": "3500 J",
+          "hi": "3500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q209",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a multi-stage experimental setup operates between a source at 1000 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक कार्नो इंजन 1000 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q210",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator for a benchmark theoretical check maintains a cold space at 150 K while rejecting heat to surroundings at 180 K. Find its coefficient of performance (COP).",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक आदर्श कार्नो प्रशीतक 150 K पर शीतल कक्ष बनाए रखता है और 180 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q211",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas along a calibrated metric scale has molar specific heat at constant volume C_v = 10 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 10 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "10/11",
+          "hi": "10/11"
+        },
+        {
+          "en": "11/10",
+          "hi": "11/10"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q212",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a university physics demonstration, an ideal gas has C_p = 17R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 17R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "15/17",
+          "hi": "15/17"
+        },
+        {
+          "en": "2/17",
+          "hi": "2/17"
+        },
+        {
+          "en": "1/17",
+          "hi": "1/17"
+        },
+        {
+          "en": "4/17",
+          "hi": "4/17"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 250 K during a controlled laboratory run. Express the work done by the gas in terms of R.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 R",
+          "hi": "1600 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "2430 R",
+          "hi": "2430 R"
+        },
+        {
+          "en": "2400 R",
+          "hi": "2400 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q214",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas inside an acoustic-isolated bay absorbs 575 J of heat and performs 190 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक गैस 575 J ऊष्मा अवशोषित कर 190 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "385 J",
+          "hi": "385 J"
+        },
+        {
+          "en": "765 J",
+          "hi": "765 J"
+        },
+        {
+          "en": "-385 J",
+          "hi": "-385 J"
+        },
+        {
+          "en": "425 J",
+          "hi": "425 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q215",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa for a quantitative verification check, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4200 J",
+          "hi": "4200 J"
+        },
+        {
+          "en": "1050 J",
+          "hi": "1050 J"
+        },
+        {
+          "en": "2100 J",
+          "hi": "2100 J"
+        },
+        {
+          "en": "2200 J",
+          "hi": "2200 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q216",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator within a shielded experimental rig maintains a cold space at 210 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक आदर्श कार्नो प्रशीतक 210 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q217",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 60 K during a textbook benchmark exercise (express in terms of R).",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 2 मोल एकपरमाणुक आदर्श गैस का ताप 60 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "120 R",
+          "hi": "120 R"
+        },
+        {
+          "en": "180 R",
+          "hi": "180 R"
+        },
+        {
+          "en": "185 R",
+          "hi": "185 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q218",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a diagnostic sensor test has molar specific heat at constant volume C_v = 8 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 8 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "13/8",
+          "hi": "13/8"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q219",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process across a calibrated measurement zone, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक अंशांकित मापन क्षेत्र में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 325 K under ambient laboratory conditions. Express the work done by the gas in terms of R.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1300 R",
+          "hi": "1300 R"
+        },
+        {
+          "en": "975 R",
+          "hi": "975 R"
+        },
+        {
+          "en": "1950 R",
+          "hi": "1950 R"
+        },
+        {
+          "en": "1980 R",
+          "hi": "1980 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q221",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a standard NCERT verification absorbs 475 J of heat and performs 70 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक गैस 475 J ऊष्मा अवशोषित कर 70 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405 J",
+          "hi": "405 J"
+        },
+        {
+          "en": "545 J",
+          "hi": "545 J"
+        },
+        {
+          "en": "-405 J",
+          "hi": "-405 J"
+        },
+        {
+          "en": "445 J",
+          "hi": "445 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q222",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa on a rigid steel mounting frame, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        },
+        {
+          "en": "350 J",
+          "hi": "350 J"
+        },
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q223",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine inside a temperature-regulated hood operates between a source at 1400 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक कार्नो इंजन 1400 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q224",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator using an automated optical tracker maintains a cold space at 270 K while rejecting heat to surroundings at 300 K. Find its coefficient of performance (COP).",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक आदर्श कार्नो प्रशीतक 270 K पर शीतल कक्ष बनाए रखता है और 300 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q225",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 60 K along a smooth parabolic guideway (express in terms of R).",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 5 मोल एकपरमाणुक आदर्श गैस का ताप 60 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "455 R",
+          "hi": "455 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Two rigid insulated vessels contain 1 mol of an ideal monatomic gas at 300 K and 2 mol of the same gas at 600 K respectively. When the connecting valve is opened and thermal equilibrium is reached, find the final temperature.",
+        "hi": "ओलंपियाड स्तर: दो दृढ़ ऊष्मारोधी पात्रों में क्रमशः 300 K पर 1 मोल और 600 K पर 2 मोल एक ही आदर्श एकपरमाणुक गैस भरी है। जोड़ने वाला वाल्व खोलने पर ऊष्मीय साम्य पर अंतिम तापमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 K",
+          "hi": "500 K"
+        },
+        {
+          "en": "550 K",
+          "hi": "550 K"
+        },
+        {
+          "en": "450 K",
+          "hi": "450 K"
+        },
+        {
+          "en": "400 K",
+          "hi": "400 K"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Two identical bodies of constant heat capacity C initially at 900 K and 400 K act as the source and sink of a reversible Carnot engine until they reach a common temperature T_f. Find T_f.",
+        "hi": "ओलंपियाड स्तर: नियत ऊष्मा धारिता C वाले दो एकसमान पिंड प्रारंभ में 900 K और 400 K पर हैं और एक उत्क्रमणीय कार्नो इंजन के स्रोत व सिंक के रूप में कार्य करते हैं जब तक कि उनका तापमान समान T_f न हो जाए। T_f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 K",
+          "hi": "600 K"
+        },
+        {
+          "en": "650 K",
+          "hi": "650 K"
+        },
+        {
+          "en": "550 K",
+          "hi": "550 K"
+        },
+        {
+          "en": "700 K",
+          "hi": "700 K"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q228",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas within an undergraduate mechanics lab has molar specific heat at constant volume C_v = 11 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 11 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35/22",
+          "hi": "35/22"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12/11",
+          "hi": "12/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q229",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process during a competitive mock drill, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 650 K to 275 K with a digital strobe timer. Express the work done by the gas in terms of R.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 650 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 R",
+          "hi": "1500 R"
+        },
+        {
+          "en": "1125 R",
+          "hi": "1125 R"
+        },
+        {
+          "en": "2280 R",
+          "hi": "2280 R"
+        },
+        {
+          "en": "2250 R",
+          "hi": "2250 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q231",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas across a horizontal marble slab absorbs 375 J of heat and performs 90 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक गैस 375 J ऊष्मा अवशोषित कर 90 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "465 J",
+          "hi": "465 J"
+        },
+        {
+          "en": "-285 J",
+          "hi": "-285 J"
+        },
+        {
+          "en": "325 J",
+          "hi": "325 J"
+        },
+        {
+          "en": "285 J",
+          "hi": "285 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q232",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa in a closed cylindrical vessel, increasing its volume by 7 L. Calculate the work done by the gas.",
+        "hi": "एक बंद बेलनाकार पात्र में एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 7 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5600 J",
+          "hi": "5600 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        },
+        {
+          "en": "2900 J",
+          "hi": "2900 J"
+        },
+        {
+          "en": "2800 J",
+          "hi": "2800 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q233",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine on a friction-compensated track operates between a source at 1000 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक कार्नो इंजन 1000 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "75%",
+          "hi": "75%"
+        },
+        {
+          "en": "37%",
+          "hi": "37%"
+        },
+        {
+          "en": "90%",
+          "hi": "90%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q234",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a kinematics lab apparatus maintains a cold space at 200 K while rejecting heat to surroundings at 240 K. Find its coefficient of performance (COP).",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक आदर्श कार्नो प्रशीतक 200 K पर शीतल कक्ष बनाए रखता है और 240 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q235",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 70 K during a ballistic range measurement (express in terms of R).",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 3 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        },
+        {
+          "en": "210 R",
+          "hi": "210 R"
+        },
+        {
+          "en": "315 R",
+          "hi": "315 R"
+        },
+        {
+          "en": "320 R",
+          "hi": "320 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q236",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in an aerospace trajectory simulation, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q237",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 350 K within a vacuum chamber setup. Express the work done by the gas in terms of R.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "330 R",
+          "hi": "330 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q238",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas during a rigid-body dynamics trial absorbs 290 J of heat and performs 120 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक गैस 290 J ऊष्मा अवशोषित कर 120 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "410 J",
+          "hi": "410 J"
+        },
+        {
+          "en": "170 J",
+          "hi": "170 J"
+        },
+        {
+          "en": "-170 J",
+          "hi": "-170 J"
+        },
+        {
+          "en": "210 J",
+          "hi": "210 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q239",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa in a precision calorimetry rig, increasing its volume by 8 L. Calculate the work done by the gas.",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 8 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3200 J",
+          "hi": "3200 J"
+        },
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "1700 J",
+          "hi": "1700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q240",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine across an electromagnetic test bench operates between a source at 600 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक कार्नो इंजन 600 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q241",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator on an optical bench alignment maintains a cold space at 280 K while rejecting heat to surroundings at 320 K. Find its coefficient of performance (COP).",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक आदर्श कार्नो प्रशीतक 280 K पर शीतल कक्ष बनाए रखता है और 320 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q242",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 6 mol of a monoatomic ideal gas heated by 70 K in a rotational inertia experiment (express in terms of R).",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 6 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        },
+        {
+          "en": "420 R",
+          "hi": "420 R"
+        },
+        {
+          "en": "630 R",
+          "hi": "630 R"
+        },
+        {
+          "en": "635 R",
+          "hi": "635 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q243",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a thermodynamic cycle run has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q244",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process inside a Helmholtz coil assembly, an ideal gas has C_p = 7R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 7R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 300 K in a Faraday induction demonstration. Express the work done by the gas in terms of R.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 R",
+          "hi": "400 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "630 R",
+          "hi": "630 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q246",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas with a thin glass lens system absorbs 690 J of heat and performs 140 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक गैस 690 J ऊष्मा अवशोषित कर 140 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "830 J",
+          "hi": "830 J"
+        },
+        {
+          "en": "-550 J",
+          "hi": "-550 J"
+        },
+        {
+          "en": "550 J",
+          "hi": "550 J"
+        },
+        {
+          "en": "590 J",
+          "hi": "590 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q247",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine for an Olympiad physics problem operates between a source at 700 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक कार्नो इंजन 700 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q248",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a JEE Main mechanics setup maintains a cold space at 360 K while rejecting heat to surroundings at 400 K. Find its coefficient of performance (COP).",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक आदर्श कार्नो प्रशीतक 360 K पर शीतल कक्ष बनाए रखता है और 400 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q249",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 70 K during a high-precision sensor calibration (express in terms of R).",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 4 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "420 R",
+          "hi": "420 R"
+        },
+        {
+          "en": "700 R",
+          "hi": "700 R"
+        },
+        {
+          "en": "280 R",
+          "hi": "280 R"
+        },
+        {
+          "en": "425 R",
+          "hi": "425 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q250",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in an evacuated glass tube, an ideal gas has C_p = 13R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक निर्वातित कांच की नली में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 13R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/13",
+          "hi": "2/13"
+        },
+        {
+          "en": "11/13",
+          "hi": "11/13"
+        },
+        {
+          "en": "1/13",
+          "hi": "1/13"
+        },
+        {
+          "en": "4/13",
+          "hi": "4/13"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q251",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 250 K across a uniform field region. Express the work done by the gas in terms of R.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "930 R",
+          "hi": "930 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q252",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas at a standard reference temperature absorbs 590 J of heat and performs 160 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक मानक संदर्भ ताप पर एक गैस 590 J ऊष्मा अवशोषित कर 160 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "750 J",
+          "hi": "750 J"
+        },
+        {
+          "en": "-430 J",
+          "hi": "-430 J"
+        },
+        {
+          "en": "430 J",
+          "hi": "430 J"
+        },
+        {
+          "en": "470 J",
+          "hi": "470 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q253",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa in a multi-stage experimental setup, increasing its volume by 8 L. Calculate the work done by the gas.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 8 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4800 J",
+          "hi": "4800 J"
+        },
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "2400 J",
+          "hi": "2400 J"
+        },
+        {
+          "en": "2500 J",
+          "hi": "2500 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q254",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine for a benchmark theoretical check operates between a source at 500 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक कार्नो इंजन 500 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q255",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 2 mol of a monoatomic ideal gas heated by 70 K along a calibrated metric scale (express in terms of R).",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 2 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "350 R",
+          "hi": "350 R"
+        },
+        {
+          "en": "210 R",
+          "hi": "210 R"
+        },
+        {
+          "en": "140 R",
+          "hi": "140 R"
+        },
+        {
+          "en": "215 R",
+          "hi": "215 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q256",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in a university physics demonstration has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q257",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 325 K inside an acoustic-isolated bay. Express the work done by the gas in terms of R.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "225 R",
+          "hi": "225 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "480 R",
+          "hi": "480 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q258",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas for a quantitative verification check absorbs 490 J of heat and performs 180 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक गैस 490 J ऊष्मा अवशोषित कर 180 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "310 J",
+          "hi": "310 J"
+        },
+        {
+          "en": "670 J",
+          "hi": "670 J"
+        },
+        {
+          "en": "-310 J",
+          "hi": "-310 J"
+        },
+        {
+          "en": "350 J",
+          "hi": "350 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q259",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa on a precision leveled platform, increasing its volume by 8 L. Calculate the work done by the gas.",
+        "hi": "एक सटीक समतल मंच पर एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 8 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "900 J",
+          "hi": "900 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q260",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine within a shielded experimental rig operates between a source at 600 K and a sink at 300 K. What is its percentage efficiency?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक कार्नो इंजन 600 K के स्रोत और 300 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q261",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a textbook benchmark exercise maintains a cold space at 280 K while rejecting heat to surroundings at 320 K. Find its coefficient of performance (COP).",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक आदर्श कार्नो प्रशीतक 280 K पर शीतल कक्ष बनाए रखता है और 320 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q262",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 5 mol of a monoatomic ideal gas heated by 70 K in a diagnostic sensor test (express in terms of R).",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 5 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "875 R",
+          "hi": "875 R"
+        },
+        {
+          "en": "350 R",
+          "hi": "350 R"
+        },
+        {
+          "en": "530 R",
+          "hi": "530 R"
+        },
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q263",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas across a calibrated measurement zone has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q264",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 275 K during a standard NCERT verification. Express the work done by the gas in terms of R.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 R",
+          "hi": "500 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        },
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "780 R",
+          "hi": "780 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q265",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas on a rigid steel mounting frame absorbs 390 J of heat and performs 200 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक गैस 390 J ऊष्मा अवशोषित कर 200 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "590 J",
+          "hi": "590 J"
+        },
+        {
+          "en": "190 J",
+          "hi": "190 J"
+        },
+        {
+          "en": "-190 J",
+          "hi": "-190 J"
+        },
+        {
+          "en": "230 J",
+          "hi": "230 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q266",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 400 kPa inside a temperature-regulated hood, increasing its volume by 8 L. Calculate the work done by the gas.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक आदर्श गैस 400 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 8 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6400 J",
+          "hi": "6400 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "3300 J",
+          "hi": "3300 J"
+        },
+        {
+          "en": "3200 J",
+          "hi": "3200 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q267",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine using an automated optical tracker operates between a source at 700 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक कार्नो इंजन 700 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "25%",
+          "hi": "25%"
+        },
+        {
+          "en": "65%",
+          "hi": "65%"
+        },
+        {
+          "en": "50%",
+          "hi": "50%"
+        },
+        {
+          "en": "60%",
+          "hi": "60%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q268",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator along a smooth parabolic guideway maintains a cold space at 360 K while rejecting heat to surroundings at 400 K. Find its coefficient of performance (COP).",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक आदर्श कार्नो प्रशीतक 360 K पर शीतल कक्ष बनाए रखता है और 400 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q269",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 3 mol of a monoatomic ideal gas heated by 70 K within an undergraduate mechanics lab (express in terms of R).",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 3 मोल एकपरमाणुक आदर्श गैस का ताप 70 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "315 R",
+          "hi": "315 R"
+        },
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        },
+        {
+          "en": "210 R",
+          "hi": "210 R"
+        },
+        {
+          "en": "320 R",
+          "hi": "320 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q270",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas during a competitive mock drill has molar specific heat at constant volume C_v = 5/2 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 5/2 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/10",
+          "hi": "19/10"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q271",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process with a digital strobe timer, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 400 K to 350 K across a horizontal marble slab. Express the work done by the gas in terms of R.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 400 K से 350 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 R",
+          "hi": "200 R"
+        },
+        {
+          "en": "150 R",
+          "hi": "150 R"
+        },
+        {
+          "en": "300 R",
+          "hi": "300 R"
+        },
+        {
+          "en": "330 R",
+          "hi": "330 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q273",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a closed cylindrical vessel absorbs 290 J of heat and performs 80 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक बंद बेलनाकार पात्र में एक गैस 290 J ऊष्मा अवशोषित कर 80 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "210 J",
+          "hi": "210 J"
+        },
+        {
+          "en": "370 J",
+          "hi": "370 J"
+        },
+        {
+          "en": "-210 J",
+          "hi": "-210 J"
+        },
+        {
+          "en": "250 J",
+          "hi": "250 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q274",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 200 kPa on a friction-compensated track, increasing its volume by 8 L. Calculate the work done by the gas.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक आदर्श गैस 200 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 8 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3200 J",
+          "hi": "3200 J"
+        },
+        {
+          "en": "800 J",
+          "hi": "800 J"
+        },
+        {
+          "en": "1600 J",
+          "hi": "1600 J"
+        },
+        {
+          "en": "1700 J",
+          "hi": "1700 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q275",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a kinematics lab apparatus operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "66%",
+          "hi": "66%"
+        },
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q276",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a ballistic range measurement maintains a cold space at 300 K while rejecting heat to surroundings at 360 K. Find its coefficient of performance (COP).",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक आदर्श कार्नो प्रशीतक 300 K पर शीतल कक्ष बनाए रखता है और 360 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q277",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in an aerospace trajectory simulation has molar specific heat at constant volume C_v = 9 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 9 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/9",
+          "hi": "10/9"
+        },
+        {
+          "en": "29/18",
+          "hi": "29/18"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q278",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process within a vacuum chamber setup, an ideal gas has C_p = 9R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 9R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q279",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 300 K during a rigid-body dynamics trial. Express the work done by the gas in terms of R.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 300 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "900 R",
+          "hi": "900 R"
+        },
+        {
+          "en": "450 R",
+          "hi": "450 R"
+        },
+        {
+          "en": "930 R",
+          "hi": "930 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q280",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a precision calorimetry rig absorbs 705 J of heat and performs 110 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक गैस 705 J ऊष्मा अवशोषित कर 110 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "815 J",
+          "hi": "815 J"
+        },
+        {
+          "en": "595 J",
+          "hi": "595 J"
+        },
+        {
+          "en": "-595 J",
+          "hi": "-595 J"
+        },
+        {
+          "en": "635 J",
+          "hi": "635 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q281",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 500 kPa across an electromagnetic test bench, increasing its volume by 2 L. Calculate the work done by the gas.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक आदर्श गैस 500 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 2 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 J",
+          "hi": "2000 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "1100 J",
+          "hi": "1100 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q282",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator in a rotational inertia experiment maintains a cold space at 420 K while rejecting heat to surroundings at 480 K. Find its coefficient of performance (COP).",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक आदर्श कार्नो प्रशीतक 420 K पर शीतल कक्ष बनाए रखता है और 480 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q283",
+      "difficulty": "Medium",
+      "topic": "Internal Energy",
+      "subtopic": "Monoatomic Gas dU",
+      "question": {
+        "en": "Find the change in internal energy of 4 mol of a monoatomic ideal gas heated by 80 K during a thermodynamic cycle run (express in terms of R).",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 4 मोल एकपरमाणुक आदर्श गैस का ताप 80 K बढ़ाने पर आंतरिक ऊर्जा में परिवर्तन ज्ञात कीजिए (R के पदों में)।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "320 R",
+          "hi": "320 R"
+        },
+        {
+          "en": "485 R",
+          "hi": "485 R"
+        },
+        {
+          "en": "480 R",
+          "hi": "480 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q284",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas inside a Helmholtz coil assembly has molar specific heat at constant volume C_v = 12 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 12 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "12/13",
+          "hi": "12/13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q285",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process in a Faraday induction demonstration, an ideal gas has C_p = 15R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 15R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        },
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q286",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 250 K with a thin glass lens system. Express the work done by the gas in terms of R.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 250 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 R",
+          "hi": "800 R"
+        },
+        {
+          "en": "600 R",
+          "hi": "600 R"
+        },
+        {
+          "en": "1200 R",
+          "hi": "1200 R"
+        },
+        {
+          "en": "1230 R",
+          "hi": "1230 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q287",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas under steady-state laboratory conditions absorbs 605 J of heat and performs 130 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक गैस 605 J ऊष्मा अवशोषित कर 130 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "735 J",
+          "hi": "735 J"
+        },
+        {
+          "en": "-475 J",
+          "hi": "-475 J"
+        },
+        {
+          "en": "515 J",
+          "hi": "515 J"
+        },
+        {
+          "en": "475 J",
+          "hi": "475 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q288",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 300 kPa for an Olympiad physics problem, increasing its volume by 2 L. Calculate the work done by the gas.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक आदर्श गैस 300 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 2 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 J",
+          "hi": "1200 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q289",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine in a JEE Main mechanics setup operates between a source at 1050 K and a sink at 350 K. What is its percentage efficiency?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक कार्नो इंजन 1050 K के स्रोत और 350 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q290",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator during a high-precision sensor calibration maintains a cold space at 540 K while rejecting heat to surroundings at 600 K. Find its coefficient of performance (COP).",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक आदर्श कार्नो प्रशीतक 540 K पर शीतल कक्ष बनाए रखता है और 600 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q291",
+      "difficulty": "Hard",
+      "topic": "Specific Heats",
+      "subtopic": "Mayer Relation",
+      "question": {
+        "en": "An ideal gas in an evacuated glass tube has molar specific heat at constant volume C_v = 10 R. Determine its adiabatic index γ = C_p / C_v.",
+        "hi": "एक निर्वातित कांच की नली में एक आदर्श गैस की स्थिर आयतन पर मोलर विशिष्ट ऊष्मा C_v = 10 R है। इसका रुद्धोष्म सूचकांक γ = C_p / C_v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11/10",
+          "hi": "11/10"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "10/11",
+          "hi": "10/11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q292",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process across a uniform field region, an ideal gas has C_p = 11R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 11R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "9/11",
+          "hi": "9/11"
+        },
+        {
+          "en": "2/11",
+          "hi": "2/11"
+        },
+        {
+          "en": "1/11",
+          "hi": "1/11"
+        },
+        {
+          "en": "4/11",
+          "hi": "4/11"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q293",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 325 K at a standard reference temperature. Express the work done by the gas in terms of R.",
+        "hi": "एक मानक संदर्भ ताप पर 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 325 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 R",
+          "hi": "500 R"
+        },
+        {
+          "en": "375 R",
+          "hi": "375 R"
+        },
+        {
+          "en": "780 R",
+          "hi": "780 R"
+        },
+        {
+          "en": "750 R",
+          "hi": "750 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q294",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas in a multi-stage experimental setup absorbs 505 J of heat and performs 150 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक गैस 505 J ऊष्मा अवशोषित कर 150 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "655 J",
+          "hi": "655 J"
+        },
+        {
+          "en": "-355 J",
+          "hi": "-355 J"
+        },
+        {
+          "en": "395 J",
+          "hi": "395 J"
+        },
+        {
+          "en": "355 J",
+          "hi": "355 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q295",
+      "difficulty": "Easy",
+      "topic": "Thermodynamic Work",
+      "subtopic": "Isobaric Expansion",
+      "question": {
+        "en": "An ideal gas expands isobarically at 100 kPa for a benchmark theoretical check, increasing its volume by 2 L. Calculate the work done by the gas.",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक आदर्श गैस 100 kPa के नियत दाब पर प्रसारित होती है जिससे उसका आयतन 2 L बढ़ जाता है। गैस द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 J",
+          "hi": "400 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q296",
+      "difficulty": "Medium",
+      "topic": "Heat Engines",
+      "subtopic": "Carnot Efficiency",
+      "question": {
+        "en": "A Carnot engine within a shielded copper enclosure operates between a source at 750 K and a sink at 250 K. What is its percentage efficiency?",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक कार्नो इंजन 750 K के स्रोत और 250 K के सिंक के बीच कार्य करता है। इसकी प्रतिशत दक्षता क्या है?"
+      },
+      "options": [
+        {
+          "en": "34%",
+          "hi": "34%"
+        },
+        {
+          "en": "33%",
+          "hi": "33%"
+        },
+        {
+          "en": "81%",
+          "hi": "81%"
+        },
+        {
+          "en": "66%",
+          "hi": "66%"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q297",
+      "difficulty": "Medium",
+      "topic": "Refrigerators",
+      "subtopic": "Carnot COP",
+      "question": {
+        "en": "An ideal Carnot refrigerator along a calibrated metric scale maintains a cold space at 300 K while rejecting heat to surroundings at 360 K. Find its coefficient of performance (COP).",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक आदर्श कार्नो प्रशीतक 300 K पर शीतल कक्ष बनाए रखता है और 360 K पर ऊष्मा निष्कासित करता है। इसका निष्पादन गुणांक (COP) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q298",
+      "difficulty": "Hard",
+      "topic": "Isobaric Process",
+      "subtopic": "Work-to-Heat Fraction",
+      "question": {
+        "en": "During an isobaric heating process inside an acoustic-isolated bay, an ideal gas has C_p = 7R/2. What fraction of the supplied heat Q converts into external work W?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर समदाबीय तापन प्रक्रम में एक आदर्श गैस के लिए C_p = 7R/2 है। दी गई ऊष्मा Q का कितना अंश बाह्य कार्य W में परिवर्तित होता है?"
+      },
+      "options": [
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q299",
+      "difficulty": "Pro Max",
+      "topic": "Adiabatic Process",
+      "subtopic": "Adiabatic Work",
+      "question": {
+        "en": "4 mol of a monoatomic ideal gas (γ = 5/3) expands adiabatically from 450 K to 275 K for a quantitative verification check. Express the work done by the gas in terms of R.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 4 मोल एकपरमाणुक आदर्श गैस (γ = 5/3) 450 K से 275 K तक रुद्धोष्म प्रसार करती है। गैस द्वारा किया गया कार्य R के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 R",
+          "hi": "700 R"
+        },
+        {
+          "en": "525 R",
+          "hi": "525 R"
+        },
+        {
+          "en": "1050 R",
+          "hi": "1050 R"
+        },
+        {
+          "en": "1080 R",
+          "hi": "1080 R"
+        }
+      ]
+    },
+    {
+      "id": "physics-thermodynamics_Q300",
+      "difficulty": "Easy",
+      "topic": "First Law",
+      "subtopic": "Energy Balance",
+      "question": {
+        "en": "A gas on a precision leveled platform absorbs 405 J of heat and performs 170 J of expansion work. Find the change in its internal energy ΔU.",
+        "hi": "एक सटीक समतल मंच पर एक गैस 405 J ऊष्मा अवशोषित कर 170 J प्रसार कार्य करती है। इसकी आंतरिक ऊर्जा में परिवर्तन ΔU ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "235 J",
+          "hi": "235 J"
+        },
+        {
+          "en": "575 J",
+          "hi": "575 J"
+        },
+        {
+          "en": "-235 J",
+          "hi": "-235 J"
+        },
+        {
+          "en": "275 J",
+          "hi": "275 J"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-thermodynamics_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At constant pressure, W/Q = (nRΔT)/(nC_pΔT) = R/C_p = 2/5.",
+        "hi": "नियत दाब पर W/Q = R/C_p = 2/5।"
+      },
+      "steps": {
+        "en": [
+          "Use Q = nC_pΔT and W = nRΔT.",
+          "W/Q = R/C_p = 2/5."
+        ],
+        "hi": [
+          "Q = nC_pΔT और W = nRΔT का उपयोग करें।",
+          "W/Q = 2/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T₂/T₁) × 100% = (1 − 300/600) × 100% = 50%.",
+        "hi": "दक्षता η = (1 − T₂/T₁) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "Apply η = 1 − T₂/T₁.",
+          "η = 50%."
+        ],
+        "hi": [
+          "η = 1 − T₂/T₁ लागू करें।",
+          "η = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For an ideal gas, internal energy depends solely on temperature (U = f(T)); since ΔT = 0, ΔU = 0 and Q = W.",
+        "hi": "आदर्श गैस की आंतरिक ऊर्जा केवल ताप पर निर्भर करती है; समतापीय प्रक्रम में ΔT = 0 होने से ΔU = 0 और Q = W होता है।"
+      },
+      "steps": {
+        "en": [
+          "For an ideal gas, internal energy depends solely on temperature (U = f(T)); since ΔT = 0, ΔU = 0 and Q = W."
+        ],
+        "hi": [
+          "आदर्श गैस की आंतरिक ऊर्जा केवल ताप पर निर्भर करती है; समतापीय प्रक्रम में ΔT = 0 होने से ΔU = 0 और Q = W होता है।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The zeroth law establishes transitivity of thermal equilibrium, defining temperature as the common state property.",
+        "hi": "शून्यवाँ नियम तापीय साम्य की संक्रामकता स्थापित कर ताप को परिभाषित करता है।"
+      },
+      "steps": {
+        "en": [
+          "The zeroth law establishes transitivity of thermal equilibrium, defining temperature as the common state property."
+        ],
+        "hi": [
+          "शून्यवाँ नियम तापीय साम्य की संक्रामकता स्थापित कर ताप को परिभाषित करता है।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For isothermal PV = const, dP/dV = −P/V; for adiabatic PV^γ = const, dP/dV = −γ P/V, which is γ times steeper.",
+        "hi": "समतापीय ढाल −P/V तथा रुद्धोष्म ढाल −γ P/V होती है, अतः रुद्धोष्म वक्र γ गुना अधिक ढाल वाला होता है।"
+      },
+      "steps": {
+        "en": [
+          "For isothermal PV = const, dP/dV = −P/V; for adiabatic PV^γ = const, dP/dV = −γ P/V, which is γ times steeper."
+        ],
+        "hi": [
+          "समतापीय ढाल −P/V तथा रुद्धोष्म ढाल −γ P/V होती है, अतः रुद्धोष्म वक्र γ गुना अधिक ढाल वाला होता है।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Carnot efficiency η = 1 − T_C / T_H depends exclusively on the Kelvin temperatures of the two reservoirs.",
+        "hi": "कार्नो दक्षता η = 1 − T_C / T_H केवल दोनों ऊष्मा भंडारों के केल्विन ताप पर निर्भर करती है।"
+      },
+      "steps": {
+        "en": [
+          "Carnot efficiency η = 1 − T_C / T_H depends exclusively on the Kelvin temperatures of the two reservoirs."
+        ],
+        "hi": [
+          "कार्नो दक्षता η = 1 − T_C / T_H केवल दोनों ऊष्मा भंडारों के केल्विन ताप पर निर्भर करती है।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating PV^γ = constant gives dP·V^γ + γ P V^(γ−1) dV = 0 ⇒ B_ad = −V(dP/dV) = γ P.",
+        "hi": "PV^γ = नियत का अवकलन करने पर B_ad = −V(dP/dV) = γ P प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating PV^γ = constant gives dP·V^γ + γ P V^(γ−1) dV = 0 ⇒ B_ad = −V(dP/dV) = γ P."
+        ],
+        "hi": [
+          "PV^γ = नियत का अवकलन करने पर B_ad = −V(dP/dV) = γ P प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In free expansion, Q = 0 and W = 0, so ΔU = 0 and ΔT = 0 for an ideal gas; because the process is irreversible, entropy increases (ΔS = nR ln(V_f/V_i) > 0).",
+        "hi": "मुक्त प्रसार में Q = 0 और W = 0 से ΔU = 0 व ΔT = 0 होता है, परंतु अनुत्क्रमणीय होने से एन्ट्रॉपी बढ़ती है (ΔS > 0)।"
+      },
+      "steps": {
+        "en": [
+          "In free expansion, Q = 0 and W = 0, so ΔU = 0 and ΔT = 0 for an ideal gas; because the process is irreversible, entropy increases (ΔS = nR ln(V_f/V_i) > 0)."
+        ],
+        "hi": [
+          "मुक्त प्रसार में Q = 0 और W = 0 से ΔU = 0 व ΔT = 0 होता है, परंतु अनुत्क्रमणीय होने से एन्ट्रॉपी बढ़ती है (ΔS > 0)।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 215 − 70 = 145 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 215 − 70 = 145 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 215 − 70 = 145 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 215 − 70 = 145 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (3 × 10⁻³ m³) = 600 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (3 × 10⁻³) = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (3 × 10⁻³ m³) = 600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (3 × 10⁻³) = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%.",
+        "hi": "η = (1 − 300/900) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 300/900) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×20 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×20 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×20 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×20 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 4 R, so γ = C_p/C_v = 4/3.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 4/3।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 4 R, so γ = C_p/C_v = 4/3."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 4/3।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 300)/(2/3) = 900 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 300)/(2/3) = 900 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 615 − 90 = 525 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 615 − 90 = 525 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 615 − 90 = 525 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 615 − 90 = 525 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (3 × 10⁻³ m³) = 1500 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (3 × 10⁻³) = 1500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (3 × 10⁻³ m³) = 1500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (3 × 10⁻³) = 1500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%.",
+        "hi": "η = (1 − 350/1050) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 350/1050) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×20 = 120 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×20 = 120 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×20 = 120 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×20 = 120 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7 R, so γ = C_p/C_v = 7/6.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/6।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7 R, so γ = C_p/C_v = 7/6."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/6।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15.",
+        "hi": "W/Q = R / C_p = 2/15 = 2/15।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/15 = 2/15।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 250)/(2/3) = 1200 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 250)/(2/3) = 1200 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q025": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 515 − 110 = 405 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 515 − 110 = 405 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 515 − 110 = 405 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 515 − 110 = 405 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (3 × 10⁻³ m³) = 900 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (3 × 10⁻³) = 900 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (3 × 10⁻³ m³) = 900 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (3 × 10⁻³) = 900 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×20 = 60 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×20 = 60 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×20 = 60 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×20 = 60 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 5 R, so γ = C_p/C_v = 5/4.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 5/4।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 5 R, so γ = C_p/C_v = 5/4."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 5/4।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 325)/(2/3) = 750 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 325)/(2/3) = 750 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 415 − 130 = 285 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 415 − 130 = 285 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 415 − 130 = 285 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 415 − 130 = 285 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (3 × 10⁻³ m³) = 300 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (3 × 10⁻³) = 300 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (3 × 10⁻³ m³) = 300 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (3 × 10⁻³) = 300 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%.",
+        "hi": "η = (1 − 300/900) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 300/900) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×20 = 150 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×20 = 150 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×20 = 150 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×20 = 150 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 8 R, so γ = C_p/C_v = 8/7.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 8/7।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 8 R, so γ = C_p/C_v = 8/7."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 8/7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 275)/(2/3) = 1050 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 275)/(2/3) = 1050 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 315 − 150 = 165 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 315 − 150 = 165 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 315 − 150 = 165 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 315 − 150 = 165 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (3 × 10⁻³ m³) = 1200 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (3 × 10⁻³) = 1200 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (3 × 10⁻³ m³) = 1200 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (3 × 10⁻³) = 1200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%.",
+        "hi": "η = (1 − 350/1050) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 350/1050) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×20 = 90 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×20 = 90 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×20 = 90 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×20 = 90 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 6 R, so γ = C_p/C_v = 6/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 6/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 6 R, so γ = C_p/C_v = 6/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 6/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 350)/(2/3) = 600 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 600 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 350)/(2/3) = 600 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 600 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 215 − 170 = 45 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 215 − 170 = 45 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 215 − 170 = 45 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 215 − 170 = 45 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (3 × 10⁻³ m³) = 600 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (3 × 10⁻³) = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (3 × 10⁻³ m³) = 600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (3 × 10⁻³) = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×20 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×20 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×20 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×20 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 4 R, so γ = C_p/C_v = 4/3.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 4/3।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 4 R, so γ = C_p/C_v = 4/3."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 4/3।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 300)/(2/3) = 1200 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 300)/(2/3) = 1200 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 630 − 200 = 430 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 630 − 200 = 430 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 630 − 200 = 430 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 630 − 200 = 430 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (4 × 10⁻³ m³) = 2000 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (4 × 10⁻³) = 2000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (4 × 10⁻³ m³) = 2000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (4 × 10⁻³) = 2000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%.",
+        "hi": "η = (1 − 300/1200) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 300/1200) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×30 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×30 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×30 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×30 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/17 = 2/17.",
+        "hi": "W/Q = R / C_p = 2/17 = 2/17।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/17 = 2/17."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/17 = 2/17।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 250)/(2/3) = 1500 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 250)/(2/3) = 1500 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 530 − 80 = 450 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 530 − 80 = 450 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 530 − 80 = 450 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 530 − 80 = 450 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (4 × 10⁻³ m³) = 1200 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (4 × 10⁻³) = 1200 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (4 × 10⁻³ m³) = 1200 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (4 × 10⁻³) = 1200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%.",
+        "hi": "η = (1 − 350/1400) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 350/1400) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×30 = 90 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×30 = 90 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×30 = 90 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×30 = 90 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 325)/(2/3) = 1050 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 325)/(2/3) = 1050 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 430 − 100 = 330 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 430 − 100 = 330 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 430 − 100 = 330 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 430 − 100 = 330 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (4 × 10⁻³ m³) = 400 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (4 × 10⁻³) = 400 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (4 × 10⁻³ m³) = 400 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (4 × 10⁻³) = 400 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%.",
+        "hi": "η = (1 − 250/1000) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 250/1000) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 200 / (240 − 200) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 200 / 40 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 200 / (240 − 200) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 200 / 40 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C = C_v + R/(1 − n) = 3R/2 + R/(1−2) = R/2.",
+        "hi": "C = C_v + R/(1 − n) = 3R/2 + R/(1−2) = R/2।"
+      },
+      "steps": {
+        "en": [
+          "Use polytropic formula C = C_v + R/(1 − n).",
+          "C = R/2."
+        ],
+        "hi": [
+          "बहुदेशीय सूत्र C = C_v + R/(1 − n) लागू करें।",
+          "C = R/2।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "TV^(γ−1) = const ⇒ T₂ = T₁(V₁/V₂)^(2/3) = 300 × 8^(2/3) = 300 × 4 = 1200 K.",
+        "hi": "TV^(γ−1) = नियत से T₂ = 300 × 8^(2/3) = 1200 K।"
+      },
+      "steps": {
+        "en": [
+          "Apply T₁V₁^(γ−1) = T₂V₂^(γ−1).",
+          "T₂ = 300 × 4 = 1200 K."
+        ],
+        "hi": [
+          "T₁V₁^(γ−1) = T₂V₂^(γ−1) लागू करें।",
+          "T₂ = 1200 K।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×30 = 225 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×30 = 225 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×30 = 225 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×30 = 225 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 275)/(2/3) = 1350 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1350 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 275)/(2/3) = 1350 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1350 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 330 − 120 = 210 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 330 − 120 = 210 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 330 − 120 = 210 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 330 − 120 = 210 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (4 × 10⁻³ m³) = 1600 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (4 × 10⁻³) = 1600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (4 × 10⁻³ m³) = 1600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (4 × 10⁻³) = 1600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%.",
+        "hi": "η = (1 − 300/1200) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 300/1200) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×30 = 135 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×30 = 135 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×30 = 135 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×30 = 135 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15.",
+        "hi": "W/Q = R / C_p = 2/15 = 2/15।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/15 = 2/15।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 350)/(2/3) = 900 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 350)/(2/3) = 900 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 230 − 140 = 90 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 230 − 140 = 90 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 230 − 140 = 90 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 230 − 140 = 90 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (4 × 10⁻³ m³) = 800 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (4 × 10⁻³) = 800 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (4 × 10⁻³ m³) = 800 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (4 × 10⁻³) = 800 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%.",
+        "hi": "η = (1 − 350/1400) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 350/1400) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×30 = 270 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×30 = 270 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×30 = 270 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×30 = 270 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 300)/(2/3) = 1200 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(500 − 300)/(2/3) = 1200 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 630 − 160 = 470 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 630 − 160 = 470 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 630 − 160 = 470 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 630 − 160 = 470 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (4 × 10⁻³ m³) = 2000 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (4 × 10⁻³) = 2000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (4 × 10⁻³ m³) = 2000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (4 × 10⁻³) = 2000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%.",
+        "hi": "η = (1 − 250/1000) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 250/1000) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×30 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×30 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×30 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×30 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 250)/(2/3) = 1800 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 250)/(2/3) = 1800 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 545 − 190 = 355 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 545 − 190 = 355 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 545 − 190 = 355 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 545 − 190 = 355 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (5 × 10⁻³ m³) = 1500 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (5 × 10⁻³) = 1500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (5 × 10⁻³ m³) = 1500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (5 × 10⁻³) = 1500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%.",
+        "hi": "η = (1 − 300/600) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 300/600) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×40 = 120 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×40 = 120 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×40 = 120 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×40 = 120 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7 R, so γ = C_p/C_v = 7/6.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/6।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7 R, so γ = C_p/C_v = 7/6."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/6।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 325)/(2/3) = 1350 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1350 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 325)/(2/3) = 1350 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1350 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 445 − 210 = 235 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 445 − 210 = 235 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 445 − 210 = 235 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 445 − 210 = 235 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (5 × 10⁻³ m³) = 500 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (5 × 10⁻³) = 500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (5 × 10⁻³ m³) = 500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (5 × 10⁻³) = 500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%.",
+        "hi": "η = (1 − 350/700) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 350/700) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×40 = 300 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×40 = 300 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×40 = 300 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×40 = 300 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/5 = 2/5.",
+        "hi": "W/Q = R / C_p = 2/5 = 2/5।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/5 = 2/5."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/5 = 2/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 275)/(2/3) = 1650 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 275)/(2/3) = 1650 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 345 − 90 = 255 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 345 − 90 = 255 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 345 − 90 = 255 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 345 − 90 = 255 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (5 × 10⁻³ m³) = 2000 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (5 × 10⁻³) = 2000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (5 × 10⁻³ m³) = 2000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (5 × 10⁻³) = 2000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%.",
+        "hi": "η = (1 − 250/500) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 250/500) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×40 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×40 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×40 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×40 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 350)/(2/3) = 1200 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 350)/(2/3) = 1200 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 245 − 110 = 135 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 245 − 110 = 135 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 245 − 110 = 135 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 245 − 110 = 135 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (5 × 10⁻³ m³) = 1000 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (5 × 10⁻³) = 1000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (5 × 10⁻³ m³) = 1000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (5 × 10⁻³) = 1000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%.",
+        "hi": "η = (1 − 300/600) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 300/600) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 6 R, so γ = C_p/C_v = 6/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 6/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 6 R, so γ = C_p/C_v = 6/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 6/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 300)/(2/3) = 1500 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 300)/(2/3) = 1500 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 645 − 130 = 515 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 645 − 130 = 515 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 645 − 130 = 515 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 645 − 130 = 515 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (5 × 10⁻³ m³) = 2500 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (5 × 10⁻³) = 2500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (5 × 10⁻³ m³) = 2500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (5 × 10⁻³) = 2500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%.",
+        "hi": "η = (1 − 350/700) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 350/700) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×40 = 240 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×40 = 240 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×40 = 240 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×40 = 240 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 9 R, so γ = C_p/C_v = 9/8.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 9/8।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 9 R, so γ = C_p/C_v = 9/8."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 9/8।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 250)/(2/3) = 1800 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(550 − 250)/(2/3) = 1800 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 545 − 150 = 395 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 545 − 150 = 395 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 545 − 150 = 395 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 545 − 150 = 395 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (5 × 10⁻³ m³) = 1500 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (5 × 10⁻³) = 1500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (5 × 10⁻³ m³) = 1500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (5 × 10⁻³) = 1500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%.",
+        "hi": "η = (1 − 250/500) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 250/500) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×40 = 120 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×40 = 120 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×40 = 120 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×40 = 120 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 325)/(2/3) = 1650 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 325)/(2/3) = 1650 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 460 − 140 = 320 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 460 − 140 = 320 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 460 − 140 = 320 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 460 − 140 = 320 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (6 × 10⁻³ m³) = 600 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (6 × 10⁻³) = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (6 × 10⁻³ m³) = 600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (6 × 10⁻³) = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%.",
+        "hi": "η = (1 − 300/900) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 300/900) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_v,mix = (1·3R/2 + 2·5R/2)/(1+2), and C_p,mix = C_v,mix + R. Thus γ_mix = C_p,mix/C_v,mix = 19/13.",
+        "hi": "C_v,mix और C_p,mix = C_v,mix + R से γ_mix = 19/13।"
+      },
+      "steps": {
+        "en": [
+          "Compute molar-weighted C_v,mix.",
+          "γ_mix = 1 + R/C_v,mix = 19/13."
+        ],
+        "hi": [
+          "मोलर-भारित C_v,mix निकालें।",
+          "γ_mix = 19/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P₀(1V₀) = 1P₀V₀. Heat is absorbed on A→B (Q₁ = 1.5 P₀V₀) and B→C (Q₂ = 5(1)P₀V₀). η = W/(Q₁+Q₂) = 200/13%.",
+        "hi": "कार्य W = 1P₀V₀ तथा अवशोषित ऊष्मा Q_in = 13/2P₀V₀ से दक्षता η = 200/13%।"
+      },
+      "steps": {
+        "en": [
+          "Compute net work = area of rectangle.",
+          "Sum positive heats on A→B and B→C to get η = 200/13%."
+        ],
+        "hi": [
+          "आयत का क्षेत्रफल = कुल कार्य।",
+          "η = 200/13%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 140 / (160 − 140) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 140 / 20 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 140 / (160 − 140) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 140 / 20 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×50 = 375 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×50 = 375 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×50 = 375 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×50 = 375 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7.",
+        "hi": "W/Q = R / C_p = 2/7 = 2/7।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/7 = 2/7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 275)/(2/3) = 1950 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1950 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 275)/(2/3) = 1950 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1950 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 360 − 160 = 200 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 360 − 160 = 200 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 360 − 160 = 200 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 360 − 160 = 200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%.",
+        "hi": "η = (1 − 350/1050) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 350/1050) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 180 / (200 − 180) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 180 / 20 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 180 / (200 − 180) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 180 / 20 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×50 = 225 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×50 = 225 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×50 = 225 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×50 = 225 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 350)/(2/3) = 1500 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 350)/(2/3) = 1500 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1500 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 260 − 180 = 80 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 260 − 180 = 80 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 260 − 180 = 80 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 260 − 180 = 80 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (6 × 10⁻³ m³) = 1200 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (6 × 10⁻³) = 1200 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (6 × 10⁻³ m³) = 1200 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (6 × 10⁻³) = 1200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 100 / (120 − 100) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 100 / 20 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 100 / (120 − 100) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 100 / 20 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 300)/(2/3) = 1800 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 300)/(2/3) = 1800 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 660 − 60 = 600 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 660 − 60 = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 660 − 60 = 600 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 660 − 60 = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (6 × 10⁻³ m³) = 3000 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (6 × 10⁻³) = 3000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (6 × 10⁻³ m³) = 3000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (6 × 10⁻³) = 3000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%.",
+        "hi": "η = (1 − 300/900) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/900) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 300/900) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×50 = 300 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×50 = 300 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×50 = 300 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×50 = 300 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15.",
+        "hi": "W/Q = R / C_p = 2/15 = 2/15।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/15 = 2/15।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 250)/(2/3) = 2100 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 2100 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 250)/(2/3) = 2100 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 2100 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 560 − 80 = 480 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 560 − 80 = 480 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 560 − 80 = 480 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 560 − 80 = 480 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (6 × 10⁻³ m³) = 1800 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (6 × 10⁻³) = 1800 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (6 × 10⁻³ m³) = 1800 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (6 × 10⁻³) = 1800 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%.",
+        "hi": "η = (1 − 350/1050) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 350/1050) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 180 / (200 − 180) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 180 / 20 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 180 / (200 − 180) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 180 / 20 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×50 = 150 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×50 = 150 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×50 = 150 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×50 = 150 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 325)/(2/3) = 1650 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(600 − 325)/(2/3) = 1650 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1650 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 460 − 100 = 360 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 460 − 100 = 360 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 460 − 100 = 360 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 460 − 100 = 360 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (6 × 10⁻³ m³) = 600 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (6 × 10⁻³) = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (6 × 10⁻³ m³) = 600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (6 × 10⁻³) = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 100 / (120 − 100) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 100 / 20 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 100 / (120 − 100) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 100 / 20 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×60 = 450 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×60 = 450 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×60 = 450 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×60 = 450 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 12 R, so γ = C_p/C_v = 12/11.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 12/11।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 12 R, so γ = C_p/C_v = 12/11."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 12/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 275)/(2/3) = 2250 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 2250 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 275)/(2/3) = 2250 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 2250 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 375 − 130 = 245 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 375 − 130 = 245 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 375 − 130 = 245 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 375 − 130 = 245 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (7 × 10⁻³ m³) = 2800 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (7 × 10⁻³) = 2800 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (7 × 10⁻³ m³) = 2800 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (7 × 10⁻³) = 2800 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%.",
+        "hi": "η = (1 − 300/1200) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/1200) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 300/1200) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×60 = 270 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×60 = 270 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×60 = 270 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×60 = 270 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15.",
+        "hi": "W/Q = R / C_p = 2/15 = 2/15।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/15 = 2/15।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 350)/(2/3) = 1800 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 350)/(2/3) = 1800 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1800 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 275 − 150 = 125 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 275 − 150 = 125 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 275 − 150 = 125 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 275 − 150 = 125 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (7 × 10⁻³ m³) = 1400 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (7 × 10⁻³) = 1400 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (7 × 10⁻³ m³) = 1400 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (7 × 10⁻³) = 1400 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×60 = 540 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×60 = 540 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×60 = 540 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×60 = 540 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 8 R, so γ = C_p/C_v = 8/7.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 8/7।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 8 R, so γ = C_p/C_v = 8/7."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 8/7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 300)/(2/3) = 2100 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 2100 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 300)/(2/3) = 2100 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 2100 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 675 − 170 = 505 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 675 − 170 = 505 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 675 − 170 = 505 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 675 − 170 = 505 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (7 × 10⁻³ m³) = 3500 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (7 × 10⁻³) = 3500 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (7 × 10⁻³ m³) = 3500 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (7 × 10⁻³) = 3500 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%.",
+        "hi": "η = (1 − 250/1000) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 250/1000) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 150 / (180 − 150) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 150 / 30 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 11 R, so γ = C_p/C_v = 11/10.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 11/10।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 11 R, so γ = C_p/C_v = 11/10."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 11/10।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/17 = 2/17.",
+        "hi": "W/Q = R / C_p = 2/17 = 2/17।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/17 = 2/17."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/17 = 2/17।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 250)/(2/3) = 2400 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 2400 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 250)/(2/3) = 2400 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 2400 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 575 − 190 = 385 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 575 − 190 = 385 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 575 − 190 = 385 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 575 − 190 = 385 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (7 × 10⁻³ m³) = 2100 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (7 × 10⁻³) = 2100 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (7 × 10⁻³ m³) = 2100 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (7 × 10⁻³) = 2100 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 210 / (240 − 210) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 210 / 30 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×60 = 180 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×60 = 180 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×60 = 180 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×60 = 180 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 9 R, so γ = C_p/C_v = 9/8.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 9/8।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 9 R, so γ = C_p/C_v = 9/8."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 9/8।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 325)/(2/3) = 1950 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1950 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 325)/(2/3) = 1950 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1950 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 475 − 70 = 405 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 475 − 70 = 405 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 475 − 70 = 405 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 475 − 70 = 405 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (7 × 10⁻³ m³) = 700 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (7 × 10⁻³) = 700 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (7 × 10⁻³ m³) = 700 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (7 × 10⁻³) = 700 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%.",
+        "hi": "η = (1 − 350/1400) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1400) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 350/1400) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 270 / (300 − 270) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 270 / 30 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×60 = 450 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×60 = 450 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×60 = 450 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×60 = 450 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since the system is rigid and insulated, Q = 0 and W = 0 ⇒ ΔU = 0 ⇒ (n₁ + n₂)C_v T_f = n₁C_v T₁ + n₂C_v T₂ ⇒ T_f = 500 K.",
+        "hi": "निकाय दृढ़ व ऊष्मारोधी होने से ΔU = 0 ⇒ T_f = (n₁T₁ + n₂T₂)/(n₁ + n₂) = 500 K।"
+      },
+      "steps": {
+        "en": [
+          "Apply ΔU = 0 for adiabatic rigid mixing.",
+          "T_f = (1×300 + 2×600)/(1+2) = 500 K."
+        ],
+        "hi": [
+          "रुद्धोष्म दृढ़ मिश्रण के लिए ΔU = 0 लागू करें।",
+          "T_f = 500 K।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a reversible engine, total entropy change ΔS = C ln(T_f/T₁) + C ln(T_f/T₂) = 0 ⇒ T_f = √(T₁T₂) = √(900×400) = 600 K.",
+        "hi": "उत्क्रमणीय इंजन के लिए कुल एन्ट्रॉपी परिवर्तन ΔS = 0 ⇒ T_f = √(T₁T₂) = 600 K।"
+      },
+      "steps": {
+        "en": [
+          "Set ΔS_total = C ln(T_f² / T₁T₂) = 0.",
+          "T_f = √(900×400) = 600 K."
+        ],
+        "hi": [
+          "कुल एन्ट्रॉपी परिवर्तन ΔS = 0 रखें।",
+          "T_f = 600 K।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 12 R, so γ = C_p/C_v = 12/11.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 12/11।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 12 R, so γ = C_p/C_v = 12/11."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 12/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 275)/(2/3) = 2250 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 2250 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(650 − 275)/(2/3) = 2250 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 2250 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 375 − 90 = 285 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 375 − 90 = 285 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 375 − 90 = 285 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 375 − 90 = 285 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (7 × 10⁻³ m³) = 2800 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (7 × 10⁻³) = 2800 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (7 × 10⁻³ m³) = 2800 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (7 × 10⁻³) = 2800 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%.",
+        "hi": "η = (1 − 250/1000) × 100% = 75%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/1000) × 100% = 75%."
+        ],
+        "hi": [
+          "η = (1 − 250/1000) × 100% = 75%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 200 / (240 − 200) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 200 / 40 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 200 / (240 − 200) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 200 / 40 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×70 = 315 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×70 = 315 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×70 = 315 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×70 = 315 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 350)/(2/3) = 300 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 300 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 350)/(2/3) = 300 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 300 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 290 − 120 = 170 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 290 − 120 = 170 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 290 − 120 = 170 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 290 − 120 = 170 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (8 × 10⁻³ m³) = 1600 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (8 × 10⁻³) = 1600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (8 × 10⁻³ m³) = 1600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (8 × 10⁻³) = 1600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%.",
+        "hi": "η = (1 − 300/600) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 300/600) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×70 = 630 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×70 = 630 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 6×(3R/2)×70 = 630 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 6×(3R/2)×70 = 630 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7.",
+        "hi": "W/Q = R / C_p = 2/7 = 2/7।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/7 = 2/7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 300)/(2/3) = 600 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 600 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 300)/(2/3) = 600 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 600 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 690 − 140 = 550 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 690 − 140 = 550 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 690 − 140 = 550 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 690 − 140 = 550 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%.",
+        "hi": "η = (1 − 350/700) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 350/700) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×70 = 420 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×70 = 420 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×70 = 420 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×70 = 420 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13.",
+        "hi": "W/Q = R / C_p = 2/13 = 2/13।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/13 = 2/13."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/13 = 2/13।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 250)/(2/3) = 900 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 250)/(2/3) = 900 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 590 − 160 = 430 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 590 − 160 = 430 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 590 − 160 = 430 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 590 − 160 = 430 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (8 × 10⁻³ m³) = 2400 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (8 × 10⁻³) = 2400 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (8 × 10⁻³ m³) = 2400 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (8 × 10⁻³) = 2400 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%.",
+        "hi": "η = (1 − 250/500) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/500) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 250/500) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×70 = 210 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×70 = 210 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 2×(3R/2)×70 = 210 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 2×(3R/2)×70 = 210 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 325)/(2/3) = 450 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 450 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 325)/(2/3) = 450 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 450 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 490 − 180 = 310 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 490 − 180 = 310 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 490 − 180 = 310 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 490 − 180 = 310 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (8 × 10⁻³ m³) = 800 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (8 × 10⁻³) = 800 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (8 × 10⁻³ m³) = 800 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (8 × 10⁻³) = 800 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%.",
+        "hi": "η = (1 − 300/600) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 300/600) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 300/600) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 280 / (320 − 280) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 280 / 40 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×70 = 525 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×70 = 525 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 5×(3R/2)×70 = 525 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 5×(3R/2)×70 = 525 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 275)/(2/3) = 750 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 275)/(2/3) = 750 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 390 − 200 = 190 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 390 − 200 = 190 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 390 − 200 = 190 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 390 − 200 = 190 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (400 × 10³ Pa) × (8 × 10⁻³ m³) = 3200 J.",
+        "hi": "W = P ΔV = (400 × 10³) × (8 × 10⁻³) = 3200 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (400 × 10³ Pa) × (8 × 10⁻³ m³) = 3200 J."
+        ],
+        "hi": [
+          "W = P ΔV = (400 × 10³) × (8 × 10⁻³) = 3200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%.",
+        "hi": "η = (1 − 350/700) × 100% = 50%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/700) × 100% = 50%."
+        ],
+        "hi": [
+          "η = (1 − 350/700) × 100% = 50%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 360 / (400 − 360) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 360 / 40 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×70 = 315 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×70 = 315 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 3×(3R/2)×70 = 315 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 3×(3R/2)×70 = 315 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 7/2 R, so γ = C_p/C_v = 7/5."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 7/5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 350)/(2/3) = 300 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 300 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(400 − 350)/(2/3) = 300 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 300 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 290 − 80 = 210 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 290 − 80 = 210 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 290 − 80 = 210 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 290 − 80 = 210 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (200 × 10³ Pa) × (8 × 10⁻³ m³) = 1600 J.",
+        "hi": "W = P ΔV = (200 × 10³) × (8 × 10⁻³) = 1600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (200 × 10³ Pa) × (8 × 10⁻³ m³) = 1600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (200 × 10³) × (8 × 10⁻³) = 1600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 10 R, so γ = C_p/C_v = 10/9."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 10/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9.",
+        "hi": "W/Q = R / C_p = 2/9 = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/9 = 2/9."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/9 = 2/9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 300)/(2/3) = 900 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 300)/(2/3) = 900 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 900 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 705 − 110 = 595 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 705 − 110 = 595 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 705 − 110 = 595 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 705 − 110 = 595 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W = P ΔV = (500 × 10³ Pa) × (2 × 10⁻³ m³) = 1000 J.",
+        "hi": "W = P ΔV = (500 × 10³) × (2 × 10⁻³) = 1000 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (500 × 10³ Pa) × (2 × 10⁻³ m³) = 1000 J."
+        ],
+        "hi": [
+          "W = P ΔV = (500 × 10³) × (2 × 10⁻³) = 1000 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7.",
+        "hi": "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 420 / (480 − 420) = 7."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 420 / 60 = 7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×80 = 480 R.",
+        "hi": "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×80 = 480 R।"
+      },
+      "steps": {
+        "en": [
+          "For monoatomic gas C_v = 3R/2, so ΔU = n C_v ΔT = 4×(3R/2)×80 = 480 R."
+        ],
+        "hi": [
+          "एकपरमाणुक गैस हेतु C_v = 3R/2, अतः ΔU = 4×(3R/2)×80 = 480 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 13 R, so γ = C_p/C_v = 13/12.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 13/12।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 13 R, so γ = C_p/C_v = 13/12."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 13/12।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15.",
+        "hi": "W/Q = R / C_p = 2/15 = 2/15।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/15 = 2/15."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/15 = 2/15।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 250)/(2/3) = 1200 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 250)/(2/3) = 1200 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1200 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 605 − 130 = 475 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 605 − 130 = 475 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 605 − 130 = 475 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 605 − 130 = 475 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = P ΔV = (300 × 10³ Pa) × (2 × 10⁻³ m³) = 600 J.",
+        "hi": "W = P ΔV = (300 × 10³) × (2 × 10⁻³) = 600 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (300 × 10³ Pa) × (2 × 10⁻³ m³) = 600 J."
+        ],
+        "hi": [
+          "W = P ΔV = (300 × 10³) × (2 × 10⁻³) = 600 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%.",
+        "hi": "η = (1 − 350/1050) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 350/1050) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 350/1050) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9.",
+        "hi": "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 540 / (600 − 540) = 9."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 540 / 60 = 9।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Mayer's relation C_p = C_v + R = 11 R, so γ = C_p/C_v = 11/10.",
+        "hi": "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 11/10।"
+      },
+      "steps": {
+        "en": [
+          "By Mayer's relation C_p = C_v + R = 11 R, so γ = C_p/C_v = 11/10."
+        ],
+        "hi": [
+          "मेयर संबंध से C_p = C_v + R, अतः γ = C_p/C_v = 11/10।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11.",
+        "hi": "W/Q = R / C_p = 2/11 = 2/11।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/11 = 2/11."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/11 = 2/11।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 325)/(2/3) = 750 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 325)/(2/3) = 750 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 750 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 505 − 150 = 355 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 505 − 150 = 355 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 505 − 150 = 355 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 505 − 150 = 355 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = P ΔV = (100 × 10³ Pa) × (2 × 10⁻³ m³) = 200 J.",
+        "hi": "W = P ΔV = (100 × 10³) × (2 × 10⁻³) = 200 J।"
+      },
+      "steps": {
+        "en": [
+          "W = P ΔV = (100 × 10³ Pa) × (2 × 10⁻³ m³) = 200 J."
+        ],
+        "hi": [
+          "W = P ΔV = (100 × 10³) × (2 × 10⁻³) = 200 J।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%.",
+        "hi": "η = (1 − 250/750) × 100% = 66%।"
+      },
+      "steps": {
+        "en": [
+          "η = (1 − T_C/T_H) × 100% = (1 − 250/750) × 100% = 66%."
+        ],
+        "hi": [
+          "η = (1 − 250/750) × 100% = 66%।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5.",
+        "hi": "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+      },
+      "steps": {
+        "en": [
+          "COP = T_C / (T_H − T_C) = 300 / (360 − 300) = 5."
+        ],
+        "hi": [
+          "COP = T_C / (T_H − T_C) = 300 / 60 = 5।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7.",
+        "hi": "W/Q = R / C_p = 2/7 = 2/7।"
+      },
+      "steps": {
+        "en": [
+          "W/Q = (nR ΔT) / (n C_p ΔT) = R / C_p = 2/7 = 2/7."
+        ],
+        "hi": [
+          "W/Q = R / C_p = 2/7 = 2/7।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 275)/(2/3) = 1050 R.",
+        "hi": "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+      },
+      "steps": {
+        "en": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 4R(450 − 275)/(2/3) = 1050 R."
+        ],
+        "hi": [
+          "W = nR(T₁ − T₂)/(γ − 1) = 1050 R।"
+        ]
+      }
+    },
+    "physics-thermodynamics_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By the first law of thermodynamics, ΔU = Q − W = 405 − 170 = 235 J.",
+        "hi": "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 405 − 170 = 235 J।"
+      },
+      "steps": {
+        "en": [
+          "By the first law of thermodynamics, ΔU = Q − W = 405 − 170 = 235 J."
+        ],
+        "hi": [
+          "ऊष्मागतिकी के प्रथम नियम से ΔU = Q − W = 405 − 170 = 235 J।"
+        ]
+      }
+    }
+  }
+};

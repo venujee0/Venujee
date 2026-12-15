@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-complex-numbers"]={"questions": [{"id": "maths-complex-numbers_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + 11i)| ≤ 2, maximum value of |z − (1 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 11i)| ≤ 2 हो, तो |z − (1 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "20.59", "hi": "20.59"}, {"en": "18.59", "hi": "18.59"}, {"en": "22.59", "hi": "22.59"}, {"en": "25.59", "hi": "25.59"}]}, {"id": "maths-complex-numbers_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^642 is divided by prime 11:", "hi": "[ओलंपियाड] 4^642 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-complex-numbers_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}]}, {"id": "maths-complex-numbers_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}, {"en": "17297280", "hi": "17297280"}, {"en": "3432", "hi": "3432"}]}, {"id": "maths-complex-numbers_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + 0i)| ≤ 1, maximum value of |z − (12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 0i)| ≤ 1 हो, तो |z − (12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "15.4", "hi": "15.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-complex-numbers_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^232 is divided by prime 7:", "hi": "[ओलंपियाड] 5^232 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q009", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "26, (104, 0)", "hi": "26, (104, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "52, (26, 0)", "hi": "52, (26, 0)"}]}, {"id": "maths-complex-numbers_Q010", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "557", "hi": "557"}, {"en": "3360", "hi": "3360"}, {"en": "560", "hi": "560"}, {"en": "576", "hi": "576"}]}, {"id": "maths-complex-numbers_Q012", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 6, maximum value of |z − (-9 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 6 हो, तो |z − (-9 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "8.56", "hi": "8.56"}, {"en": "14.56", "hi": "14.56"}, {"en": "23.56", "hi": "23.56"}, {"en": "20.56", "hi": "20.56"}]}, {"id": "maths-complex-numbers_Q013", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^33 is divided by prime 5:", "hi": "[ओलंपियाड] 2^33 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}, {"en": "972.0", "hi": "972.0"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-complex-numbers_Q015", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}]}, {"id": "maths-complex-numbers_Q016", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (2 + -11i)| ≤ 5, maximum value of |z − (3 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -11i)| ≤ 5 हो, तो |z − (3 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "3.59", "hi": "3.59"}, {"en": "1.41", "hi": "1.41"}, {"en": "9.41", "hi": "9.41"}, {"en": "6.41", "hi": "6.41"}]}, {"id": "maths-complex-numbers_Q018", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 14^283 is divided by prime 19:", "hi": "[ओलंपियाड] 14^283 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "20.83", "hi": "20.83"}, {"en": "125", "hi": "125"}, {"en": "62.5", "hi": "62.5"}, {"en": "2.5", "hi": "2.5"}]}, {"id": "maths-complex-numbers_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}]}, {"id": "maths-complex-numbers_Q021", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "126", "hi": "126"}, {"en": "121", "hi": "121"}, {"en": "135", "hi": "135"}, {"en": "15120", "hi": "15120"}]}, {"id": "maths-complex-numbers_Q023", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 9i)| ≤ 4, maximum value of |z − (-3 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 9i)| ≤ 4 हो, तो |z − (-3 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "19.8", "hi": "19.8"}, {"en": "26.8", "hi": "26.8"}, {"en": "15.8", "hi": "15.8"}, {"en": "23.8", "hi": "23.8"}]}, {"id": "maths-complex-numbers_Q024", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^253 is divided by prime 11:", "hi": "[ओलंपियाड] 4^253 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-complex-numbers_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "6912.0", "hi": "6912.0"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "13824", "hi": "13824"}]}, {"id": "maths-complex-numbers_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}]}, {"id": "maths-complex-numbers_Q027", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57120", "hi": "57120"}, {"en": "2380", "hi": "2380"}, {"en": "2397", "hi": "2397"}, {"en": "2376", "hi": "2376"}]}, {"id": "maths-complex-numbers_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 7i)| ≤ 2, maximum value of |z − (3 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 7i)| ≤ 2 हो, तो |z − (3 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "2.12", "hi": "2.12"}, {"en": "6.12", "hi": "6.12"}, {"en": "4.12", "hi": "4.12"}, {"en": "9.12", "hi": "9.12"}]}, {"id": "maths-complex-numbers_Q030", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^788 is divided by prime 19:", "hi": "[ओलंपियाड] 16^788 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-complex-numbers_Q032", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}]}, {"id": "maths-complex-numbers_Q033", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "35", "hi": "35"}, {"en": "42", "hi": "42"}, {"en": "32", "hi": "32"}]}, {"id": "maths-complex-numbers_Q035", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + -1i)| ≤ 3, maximum value of |z − (10 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -1i)| ≤ 3 हो, तो |z − (10 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "27.0", "hi": "27.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-complex-numbers_Q036", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^126 is divided by prime 5:", "hi": "[ओलंपियाड] 3^126 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-complex-numbers_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4363", "hi": "4363"}, {"en": "4368", "hi": "4368"}, {"en": "524160", "hi": "524160"}, {"en": "4384", "hi": "4384"}]}, {"id": "maths-complex-numbers_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (10 + -8i)| ≤ 4, maximum value of |z − (1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -8i)| ≤ 4 हो, तो |z − (1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.12", "hi": "16.12"}, {"en": "27.12", "hi": "27.12"}, {"en": "24.12", "hi": "24.12"}, {"en": "20.12", "hi": "20.12"}]}, {"id": "maths-complex-numbers_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^611 is divided by prime 19:", "hi": "[ओलंपियाड] 4^611 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-complex-numbers_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-complex-numbers_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}]}, {"id": "maths-complex-numbers_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "132", "hi": "132"}, {"en": "64", "hi": "64"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}]}, {"id": "maths-complex-numbers_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + 9i)| ≤ 3, maximum value of |z − (0 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 9i)| ≤ 3 हो, तो |z − (0 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "13.07", "hi": "13.07"}, {"en": "4.07", "hi": "4.07"}, {"en": "10.07", "hi": "10.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-complex-numbers_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^632 is divided by prime 11:", "hi": "[ओलंपियाड] 6^632 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}]}, {"id": "maths-complex-numbers_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}, {"en": "2520", "hi": "2520"}, {"en": "16", "hi": "16"}]}, {"id": "maths-complex-numbers_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + -5i)| ≤ 2, maximum value of |z − (6 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -5i)| ≤ 2 हो, तो |z − (6 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "15.12", "hi": "15.12"}, {"en": "17.12", "hi": "17.12"}, {"en": "19.12", "hi": "19.12"}, {"en": "22.12", "hi": "22.12"}]}, {"id": "maths-complex-numbers_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^745 is divided by prime 11:", "hi": "[ओलंपियाड] 4^745 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "1728", "hi": "1728"}, {"en": "6.0", "hi": "6.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "864.0", "hi": "864.0"}]}, {"id": "maths-complex-numbers_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}]}, {"id": "maths-complex-numbers_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q056", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "21", "hi": "21"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "30", "hi": "30"}]}, {"id": "maths-complex-numbers_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-7 + 6i)| ≤ 1, maximum value of |z − (7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 6i)| ≤ 1 हो, तो |z − (7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "19.65", "hi": "19.65"}, {"en": "16.65", "hi": "16.65"}, {"en": "14.65", "hi": "14.65"}, {"en": "15.65", "hi": "15.65"}]}, {"id": "maths-complex-numbers_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^99 is divided by prime 13:", "hi": "[ओलंपियाड] 9^99 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}, {"en": "57.17", "hi": "57.17"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-complex-numbers_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}]}, {"id": "maths-complex-numbers_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2184", "hi": "2184"}, {"en": "361", "hi": "361"}, {"en": "364", "hi": "364"}, {"en": "378", "hi": "378"}]}, {"id": "maths-complex-numbers_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -8i)| ≤ 2, maximum value of |z − (-12 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -8i)| ≤ 2 हो, तो |z − (-12 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "5.81", "hi": "5.81"}, {"en": "9.81", "hi": "9.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "7.81", "hi": "7.81"}]}, {"id": "maths-complex-numbers_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^353 is divided by prime 19:", "hi": "[ओलंपियाड] 8^353 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}]}, {"id": "maths-complex-numbers_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "10648", "hi": "10648"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-complex-numbers_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}]}, {"id": "maths-complex-numbers_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8002", "hi": "8002"}, {"en": "8024", "hi": "8024"}, {"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-complex-numbers_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -10i)| ≤ 5, maximum value of |z − (7 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -10i)| ≤ 5 हो, तो |z − (7 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "32.21", "hi": "32.21"}, {"en": "29.21", "hi": "29.21"}, {"en": "24.21", "hi": "24.21"}, {"en": "19.21", "hi": "19.21"}]}, {"id": "maths-complex-numbers_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^690 is divided by prime 17:", "hi": "[ओलंपियाड] 15^690 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-complex-numbers_Q072", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}]}, {"id": "maths-complex-numbers_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18558", "hi": "18558"}, {"en": "18564", "hi": "18564"}, {"en": "13366080", "hi": "13366080"}, {"en": "18582", "hi": "18582"}]}, {"id": "maths-complex-numbers_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 4i)| ≤ 5, maximum value of |z − (2 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 4i)| ≤ 5 हो, तो |z − (2 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "19.87", "hi": "19.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "9.87", "hi": "9.87"}]}, {"id": "maths-complex-numbers_Q076", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^190 is divided by prime 5:", "hi": "[ओलंपियाड] 3^190 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "19", "hi": "19"}, {"en": "21", "hi": "21"}, {"en": "28", "hi": "28"}]}, {"id": "maths-complex-numbers_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 6i)| ≤ 1, maximum value of |z − (12 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 6i)| ≤ 1 हो, तो |z − (12 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.03", "hi": "22.03"}, {"en": "19.03", "hi": "19.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "17.03", "hi": "17.03"}]}, {"id": "maths-complex-numbers_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^283 is divided by prime 5:", "hi": "[ओलंपियाड] 3^283 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}]}, {"id": "maths-complex-numbers_Q082", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -9i)| ≤ 1, maximum value of |z − (2 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -9i)| ≤ 1 हो, तो |z − (2 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "15.14", "hi": "15.14"}, {"en": "14.14", "hi": "14.14"}, {"en": "13.14", "hi": "13.14"}, {"en": "18.14", "hi": "18.14"}]}, {"id": "maths-complex-numbers_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^146 is divided by prime 17:", "hi": "[ओलंपियाड] 13^146 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}, {"en": "500.0", "hi": "500.0"}]}, {"id": "maths-complex-numbers_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-complex-numbers_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "272", "hi": "272"}, {"en": "134", "hi": "134"}, {"en": "136", "hi": "136"}]}, {"id": "maths-complex-numbers_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -2i)| ≤ 1, maximum value of |z − (-12 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -2i)| ≤ 1 हो, तो |z − (-12 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "20.28", "hi": "20.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "17.28", "hi": "17.28"}, {"en": "15.28", "hi": "15.28"}]}, {"id": "maths-complex-numbers_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^326 is divided by prime 7:", "hi": "[ओलंपियाड] 4^326 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}]}, {"id": "maths-complex-numbers_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "24024", "hi": "24024"}, {"en": "997", "hi": "997"}, {"en": "1015", "hi": "1015"}, {"en": "1001", "hi": "1001"}]}, {"id": "maths-complex-numbers_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 9i)| ≤ 5, maximum value of |z − (-7 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 9i)| ≤ 5 हो, तो |z − (-7 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "17.67", "hi": "17.67"}, {"en": "30.67", "hi": "30.67"}, {"en": "27.67", "hi": "27.67"}, {"en": "22.67", "hi": "22.67"}]}, {"id": "maths-complex-numbers_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^250 is divided by prime 5:", "hi": "[ओलंपियाड] 3^250 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "1143.17", "hi": "1143.17"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "maths-complex-numbers_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}]}, {"id": "maths-complex-numbers_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "117", "hi": "117"}, {"en": "720", "hi": "720"}, {"en": "130", "hi": "130"}, {"en": "120", "hi": "120"}]}, {"id": "maths-complex-numbers_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 6, maximum value of |z − (-8 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 6 हो, तो |z − (-8 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "10.05", "hi": "10.05"}, {"en": "16.05", "hi": "16.05"}, {"en": "4.05", "hi": "4.05"}, {"en": "19.05", "hi": "19.05"}]}, {"id": "maths-complex-numbers_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^225 is divided by prime 11:", "hi": "[ओलंपियाड] 9^225 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "665.5", "hi": "665.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "1331", "hi": "1331"}]}, {"id": "maths-complex-numbers_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -10i)| ≤ 4, maximum value of |z − (6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -10i)| ≤ 4 हो, तो |z − (6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "18.03", "hi": "18.03"}, {"en": "14.03", "hi": "14.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "22.03", "hi": "22.03"}]}, {"id": "maths-complex-numbers_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^856 is divided by prime 13:", "hi": "[ओलंपियाड] 10^856 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "1687.5", "hi": "1687.5"}, {"en": "562.5", "hi": "562.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "3375", "hi": "3375"}]}, {"id": "maths-complex-numbers_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}]}, {"id": "maths-complex-numbers_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 9i)| ≤ 3, maximum value of |z − (9 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 9i)| ≤ 3 हो, तो |z − (9 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "24.0", "hi": "24.0"}, {"en": "27.0", "hi": "27.0"}]}, {"id": "maths-complex-numbers_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^265 is divided by prime 13:", "hi": "[ओलंपियाड] 6^265 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-complex-numbers_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}]}, {"id": "maths-complex-numbers_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19441", "hi": "19441"}, {"en": "98017920", "hi": "98017920"}, {"en": "19465", "hi": "19465"}, {"en": "19448", "hi": "19448"}]}, {"id": "maths-complex-numbers_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -7i)| ≤ 1, maximum value of |z − (3 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -7i)| ≤ 1 हो, तो |z − (3 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "13.49", "hi": "13.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "8.49", "hi": "8.49"}, {"en": "10.49", "hi": "10.49"}]}, {"id": "maths-complex-numbers_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^271 is divided by prime 19:", "hi": "[ओलंपियाड] 7^271 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}]}, {"id": "maths-complex-numbers_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -1i)| ≤ 5, maximum value of |z − (9 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -1i)| ≤ 5 हो, तो |z − (9 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "2.21", "hi": "2.21"}, {"en": "15.21", "hi": "15.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "maths-complex-numbers_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^221 is divided by prime 7:", "hi": "[ओलंपियाड] 6^221 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-complex-numbers_Q120", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "834", "hi": "834"}, {"en": "816", "hi": "816"}, {"en": "813", "hi": "813"}, {"en": "4896", "hi": "4896"}]}, {"id": "maths-complex-numbers_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -9i)| ≤ 1, maximum value of |z − (-6 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -9i)| ≤ 1 हो, तो |z − (-6 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "19.25", "hi": "19.25"}, {"en": "17.25", "hi": "17.25"}, {"en": "18.25", "hi": "18.25"}, {"en": "22.25", "hi": "22.25"}]}, {"id": "maths-complex-numbers_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^307 is divided by prime 7:", "hi": "[ओलंपियाड] 6^307 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}]}, {"id": "maths-complex-numbers_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "504", "hi": "504"}, {"en": "84", "hi": "84"}, {"en": "81", "hi": "81"}, {"en": "93", "hi": "93"}]}, {"id": "maths-complex-numbers_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 0i)| ≤ 5, maximum value of |z − (7 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 0i)| ≤ 5 हो, तो |z − (7 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "11.97", "hi": "11.97"}, {"en": "24.97", "hi": "24.97"}, {"en": "16.97", "hi": "16.97"}, {"en": "21.97", "hi": "21.97"}]}, {"id": "maths-complex-numbers_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^302 is divided by prime 19:", "hi": "[ओलंपियाड] 17^302 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "12.5", "hi": "12.5"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "2604.17", "hi": "2604.17"}]}, {"id": "maths-complex-numbers_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}]}, {"id": "maths-complex-numbers_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "283", "hi": "283"}, {"en": "299", "hi": "299"}, {"en": "286", "hi": "286"}, {"en": "1716", "hi": "1716"}]}, {"id": "maths-complex-numbers_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -6i)| ≤ 4, maximum value of |z − (-8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -6i)| ≤ 4 हो, तो |z − (-8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "26.42", "hi": "26.42"}, {"en": "23.42", "hi": "23.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "15.42", "hi": "15.42"}]}, {"id": "maths-complex-numbers_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^898 is divided by prime 17:", "hi": "[ओलंपियाड] 15^898 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}]}, {"id": "maths-complex-numbers_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2162160", "hi": "2162160"}, {"en": "3003", "hi": "3003"}, {"en": "2997", "hi": "2997"}, {"en": "3017", "hi": "3017"}]}, {"id": "maths-complex-numbers_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -12i)| ≤ 6, maximum value of |z − (-9 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -12i)| ≤ 6 हो, तो |z − (-9 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "7.34", "hi": "7.34"}, {"en": "19.34", "hi": "19.34"}, {"en": "13.34", "hi": "13.34"}, {"en": "22.34", "hi": "22.34"}]}, {"id": "maths-complex-numbers_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^119 is divided by prime 7:", "hi": "[ओलंपियाड] 6^119 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "12167", "hi": "12167"}, {"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}]}, {"id": "maths-complex-numbers_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}]}, {"id": "maths-complex-numbers_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "924", "hi": "924"}, {"en": "918", "hi": "918"}, {"en": "936", "hi": "936"}, {"en": "665280", "hi": "665280"}]}, {"id": "maths-complex-numbers_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 0i)| ≤ 1, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 0i)| ≤ 1 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "24.0", "hi": "24.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "21.0", "hi": "21.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "maths-complex-numbers_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^739 is divided by prime 11:", "hi": "[ओलंपियाड] 6^739 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3078", "hi": "3078"}, {"en": "73440", "hi": "73440"}, {"en": "3056", "hi": "3056"}, {"en": "3060", "hi": "3060"}]}, {"id": "maths-complex-numbers_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 8i)| ≤ 5, maximum value of |z − (2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 8i)| ≤ 5 हो, तो |z − (2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "14.08", "hi": "14.08"}, {"en": "1.08", "hi": "1.08"}, {"en": "11.08", "hi": "11.08"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "maths-complex-numbers_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^314 is divided by prime 7:", "hi": "[ओलंपियाड] 2^314 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}, {"en": "85.33", "hi": "85.33"}]}, {"id": "maths-complex-numbers_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}]}, {"id": "maths-complex-numbers_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2016", "hi": "2016"}, {"en": "1997", "hi": "1997"}, {"en": "240240", "hi": "240240"}, {"en": "2002", "hi": "2002"}]}, {"id": "maths-complex-numbers_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -2i)| ≤ 5, maximum value of |z − (3 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -2i)| ≤ 5 हो, तो |z − (3 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "16.0", "hi": "16.0"}]}, {"id": "maths-complex-numbers_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^102 is divided by prime 13:", "hi": "[ओलंपियाड] 7^102 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-complex-numbers_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}]}, {"id": "maths-complex-numbers_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31842", "hi": "31842"}, {"en": "31824", "hi": "31824"}, {"en": "31817", "hi": "31817"}, {"en": "160392960", "hi": "160392960"}]}, {"id": "maths-complex-numbers_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -12i)| ≤ 4, maximum value of |z − (0 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -12i)| ≤ 4 हो, तो |z − (0 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "22.03", "hi": "22.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "14.03", "hi": "14.03"}, {"en": "18.03", "hi": "18.03"}]}, {"id": "maths-complex-numbers_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^278 is divided by prime 13:", "hi": "[ओलंपियाड] 9^278 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-complex-numbers_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6183", "hi": "6183"}, {"en": "6188", "hi": "6188"}, {"en": "742560", "hi": "742560"}, {"en": "6205", "hi": "6205"}]}, {"id": "maths-complex-numbers_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 12i)| ≤ 1, maximum value of |z − (11 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 12i)| ≤ 1 हो, तो |z − (11 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "29.43", "hi": "29.43"}, {"en": "28.43", "hi": "28.43"}, {"en": "27.43", "hi": "27.43"}, {"en": "32.43", "hi": "32.43"}]}, {"id": "maths-complex-numbers_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^686 is divided by prime 19:", "hi": "[ओलंपियाड] 8^686 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -8i)| ≤ 4, maximum value of |z − (4 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -8i)| ≤ 4 हो, तो |z − (4 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-complex-numbers_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^92 is divided by prime 19:", "hi": "[ओलंपियाड] 4^92 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}]}, {"id": "maths-complex-numbers_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-complex-numbers_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "91", "hi": "91"}, {"en": "182", "hi": "182"}, {"en": "89", "hi": "89"}, {"en": "105", "hi": "105"}]}, {"id": "maths-complex-numbers_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 5i)| ≤ 3, maximum value of |z − (-8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 5i)| ≤ 3 हो, तो |z − (-8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "12.65", "hi": "12.65"}, {"en": "15.65", "hi": "15.65"}, {"en": "9.65", "hi": "9.65"}, {"en": "18.65", "hi": "18.65"}]}, {"id": "maths-complex-numbers_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^98 is divided by prime 7:", "hi": "[ओलंपियाड] 6^98 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "55", "hi": "55"}, {"en": "110", "hi": "110"}, {"en": "66", "hi": "66"}]}, {"id": "maths-complex-numbers_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -1i)| ≤ 1, maximum value of |z − (1 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -1i)| ≤ 1 हो, तो |z − (1 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "7.54", "hi": "7.54"}, {"en": "8.54", "hi": "8.54"}, {"en": "9.54", "hi": "9.54"}, {"en": "12.54", "hi": "12.54"}]}, {"id": "maths-complex-numbers_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^258 is divided by prime 17:", "hi": "[ओलंपियाड] 12^258 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-complex-numbers_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17", "hi": "17"}, {"en": "20", "hi": "20"}, {"en": "120", "hi": "120"}, {"en": "26", "hi": "26"}]}, {"id": "maths-complex-numbers_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -8i)| ≤ 1, maximum value of |z − (-8 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -8i)| ≤ 1 हो, तो |z − (-8 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "7.71", "hi": "7.71"}, {"en": "5.71", "hi": "5.71"}, {"en": "10.71", "hi": "10.71"}]}, {"id": "maths-complex-numbers_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^397 is divided by prime 7:", "hi": "[ओलंपियाड] 5^397 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}]}, {"id": "maths-complex-numbers_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 3i)| ≤ 3, maximum value of |z − (8 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 3i)| ≤ 3 हो, तो |z − (8 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "28.67", "hi": "28.67"}, {"en": "25.67", "hi": "25.67"}, {"en": "22.67", "hi": "22.67"}, {"en": "19.67", "hi": "19.67"}]}, {"id": "maths-complex-numbers_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^866 is divided by prime 19:", "hi": "[ओलंपियाड] 11^866 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1028160", "hi": "1028160"}, {"en": "8586", "hi": "8586"}, {"en": "8568", "hi": "8568"}, {"en": "8563", "hi": "8563"}]}, {"id": "maths-complex-numbers_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -4i)| ≤ 3, maximum value of |z − (4 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -4i)| ≤ 3 हो, तो |z − (4 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "20.89", "hi": "20.89"}, {"en": "23.89", "hi": "23.89"}, {"en": "17.89", "hi": "17.89"}, {"en": "14.89", "hi": "14.89"}]}, {"id": "maths-complex-numbers_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^685 is divided by prime 11:", "hi": "[ओलंपियाड] 6^685 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}]}, {"id": "maths-complex-numbers_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}]}, {"id": "maths-complex-numbers_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "360", "hi": "360"}, {"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "11", "hi": "11"}]}, {"id": "maths-complex-numbers_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -5i)| ≤ 4, maximum value of |z − (-3 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -5i)| ≤ 4 हो, तो |z − (-3 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "14.42", "hi": "14.42"}, {"en": "18.42", "hi": "18.42"}, {"en": "10.42", "hi": "10.42"}, {"en": "21.42", "hi": "21.42"}]}, {"id": "maths-complex-numbers_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^243 is divided by prime 11:", "hi": "[ओलंपियाड] 3^243 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57657600", "hi": "57657600"}, {"en": "11433", "hi": "11433"}, {"en": "11456", "hi": "11456"}, {"en": "11440", "hi": "11440"}]}, {"id": "maths-complex-numbers_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 5i)| ≤ 4, maximum value of |z − (1 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 5i)| ≤ 4 हो, तो |z − (1 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "18.87", "hi": "18.87"}, {"en": "10.87", "hi": "10.87"}, {"en": "21.87", "hi": "21.87"}, {"en": "14.87", "hi": "14.87"}]}, {"id": "maths-complex-numbers_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^449 is divided by prime 11:", "hi": "[ओलंपियाड] 7^449 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-complex-numbers_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 3i)| ≤ 5, maximum value of |z − (-3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 3i)| ≤ 5 हो, तो |z − (-3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "20.04", "hi": "20.04"}, {"en": "12.04", "hi": "12.04"}, {"en": "17.04", "hi": "17.04"}, {"en": "7.04", "hi": "7.04"}]}, {"id": "maths-complex-numbers_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^101 is divided by prime 19:", "hi": "[ओलंपियाड] 11^101 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-complex-numbers_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}]}, {"id": "maths-complex-numbers_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3003", "hi": "3003"}, {"en": "3018", "hi": "3018"}, {"en": "2998", "hi": "2998"}, {"en": "360360", "hi": "360360"}]}, {"id": "maths-complex-numbers_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -9i)| ≤ 3, maximum value of |z − (-2 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -9i)| ≤ 3 हो, तो |z − (-2 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "18.17", "hi": "18.17"}, {"en": "12.17", "hi": "12.17"}, {"en": "9.17", "hi": "9.17"}, {"en": "15.17", "hi": "15.17"}]}, {"id": "maths-complex-numbers_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^760 is divided by prime 17:", "hi": "[ओलंपियाड] 8^760 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "818.83", "hi": "818.83"}, {"en": "8.5", "hi": "8.5"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "4913", "hi": "4913"}]}, {"id": "maths-complex-numbers_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}]}, {"id": "maths-complex-numbers_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 9i)| ≤ 1, maximum value of |z − (10 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 9i)| ≤ 1 हो, तो |z − (10 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "4.16", "hi": "4.16"}, {"en": "7.16", "hi": "7.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "2.16", "hi": "2.16"}]}, {"id": "maths-complex-numbers_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^842 is divided by prime 17:", "hi": "[ओलंपियाड] 11^842 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 0i)| ≤ 6, maximum value of |z − (-3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 0i)| ≤ 6 हो, तो |z − (-3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "7.42", "hi": "7.42"}, {"en": "22.42", "hi": "22.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "13.42", "hi": "13.42"}]}, {"id": "maths-complex-numbers_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^489 is divided by prime 13:", "hi": "[ओलंपियाड] 5^489 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-complex-numbers_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 10i)| ≤ 4, maximum value of |z − (0 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 10i)| ≤ 4 हो, तो |z − (0 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "16.28", "hi": "16.28"}, {"en": "12.28", "hi": "12.28"}, {"en": "20.28", "hi": "20.28"}, {"en": "23.28", "hi": "23.28"}]}, {"id": "maths-complex-numbers_Q212", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^47 is divided by prime 5:", "hi": "[ओलंपियाड] 3^47 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12393", "hi": "12393"}, {"en": "12370", "hi": "12370"}, {"en": "12376", "hi": "12376"}, {"en": "8910720", "hi": "8910720"}]}, {"id": "maths-complex-numbers_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -7i)| ≤ 4, maximum value of |z − (-1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -7i)| ≤ 4 हो, तो |z − (-1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "19.31", "hi": "19.31"}, {"en": "23.31", "hi": "23.31"}, {"en": "26.31", "hi": "26.31"}, {"en": "15.31", "hi": "15.31"}]}, {"id": "maths-complex-numbers_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^322 is divided by prime 5:", "hi": "[ओलंपियाड] 2^322 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -7i)| ≤ 2, maximum value of |z − (-7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -7i)| ≤ 2 हो, तो |z − (-7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "9.22", "hi": "9.22"}, {"en": "11.22", "hi": "11.22"}, {"en": "14.22", "hi": "14.22"}, {"en": "7.22", "hi": "7.22"}]}, {"id": "maths-complex-numbers_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^70 is divided by prime 7:", "hi": "[ओलंपियाड] 6^70 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "204", "hi": "204"}, {"en": "220", "hi": "220"}, {"en": "151200", "hi": "151200"}]}, {"id": "maths-complex-numbers_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 4i)| ≤ 4, maximum value of |z − (-10 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 4i)| ≤ 4 हो, तो |z − (-10 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-complex-numbers_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^215 is divided by prime 11:", "hi": "[ओलंपियाड] 5^215 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1365", "hi": "1365"}, {"en": "1380", "hi": "1380"}, {"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}]}, {"id": "maths-complex-numbers_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -8i)| ≤ 5, maximum value of |z − (7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -8i)| ≤ 5 हो, तो |z − (7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "20.62", "hi": "20.62"}, {"en": "23.62", "hi": "23.62"}, {"en": "15.62", "hi": "15.62"}, {"en": "10.62", "hi": "10.62"}]}, {"id": "maths-complex-numbers_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^447 is divided by prime 17:", "hi": "[ओलंपियाड] 7^447 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}]}, {"id": "maths-complex-numbers_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 12i)| ≤ 4, maximum value of |z − (-9 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 12i)| ≤ 4 हो, तो |z − (-9 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "19.13", "hi": "19.13"}, {"en": "22.13", "hi": "22.13"}, {"en": "15.13", "hi": "15.13"}, {"en": "11.13", "hi": "11.13"}]}, {"id": "maths-complex-numbers_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^1238 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1238 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}]}, {"id": "maths-complex-numbers_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "232", "hi": "232"}, {"en": "217", "hi": "217"}, {"en": "1320", "hi": "1320"}, {"en": "220", "hi": "220"}]}, {"id": "maths-complex-numbers_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 3i)| ≤ 1, maximum value of |z − (-3 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 3i)| ≤ 1 हो, तो |z − (-3 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-complex-numbers_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^755 is divided by prime 19:", "hi": "[ओलंपियाड] 12^755 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-complex-numbers_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "507", "hi": "507"}, {"en": "11880", "hi": "11880"}, {"en": "495", "hi": "495"}, {"en": "491", "hi": "491"}]}, {"id": "maths-complex-numbers_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -11i)| ≤ 6, maximum value of |z − (12 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -11i)| ≤ 6 हो, तो |z − (12 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "30.1", "hi": "30.1"}, {"en": "15.1", "hi": "15.1"}, {"en": "27.1", "hi": "27.1"}, {"en": "21.1", "hi": "21.1"}]}, {"id": "maths-complex-numbers_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^524 is divided by prime 19:", "hi": "[ओलंपियाड] 18^524 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -12i)| ≤ 6, maximum value of |z − (-3 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -12i)| ≤ 6 हो, तो |z − (-3 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "27.19", "hi": "27.19"}, {"en": "21.19", "hi": "21.19"}, {"en": "15.19", "hi": "15.19"}, {"en": "30.19", "hi": "30.19"}]}, {"id": "maths-complex-numbers_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^551 is divided by prime 19:", "hi": "[ओलंपियाड] 7^551 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-complex-numbers_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "336", "hi": "336"}, {"en": "64", "hi": "64"}, {"en": "56", "hi": "56"}]}, {"id": "maths-complex-numbers_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + -8i)| ≤ 4, maximum value of |z − (4 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -8i)| ≤ 4 हो, तो |z − (4 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "13.49", "hi": "13.49"}, {"en": "24.49", "hi": "24.49"}, {"en": "21.49", "hi": "21.49"}, {"en": "17.49", "hi": "17.49"}]}, {"id": "maths-complex-numbers_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^220 is divided by prime 13:", "hi": "[ओलंपियाड] 7^220 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-complex-numbers_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "103", "hi": "103"}, {"en": "120", "hi": "120"}, {"en": "105", "hi": "105"}]}, {"id": "maths-complex-numbers_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + 2i)| ≤ 5, maximum value of |z − (-2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 2i)| ≤ 5 हो, तो |z − (-2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-complex-numbers_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^726 is divided by prime 13:", "hi": "[ओलंपियाड] 6^726 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -1i)| ≤ 6, maximum value of |z − (-6 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -1i)| ≤ 6 हो, तो |z − (-6 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-complex-numbers_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^779 is divided by prime 17:", "hi": "[ओलंपियाड] 9^779 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 11i)| ≤ 6, maximum value of |z − (2 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 11i)| ≤ 6 हो, तो |z − (2 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "12.21", "hi": "12.21"}, {"en": "21.21", "hi": "21.21"}, {"en": "6.21", "hi": "6.21"}, {"en": "18.21", "hi": "18.21"}]}, {"id": "maths-complex-numbers_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^266 is divided by prime 5:", "hi": "[ओलंपियाड] 3^266 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 5i)| ≤ 1, maximum value of |z − (4 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 5i)| ≤ 1 हो, तो |z − (4 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "17.12", "hi": "17.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "20.12", "hi": "20.12"}, {"en": "15.12", "hi": "15.12"}]}, {"id": "maths-complex-numbers_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^356 is divided by prime 13:", "hi": "[ओलंपियाड] 7^356 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -7i)| ≤ 5, maximum value of |z − (0 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -7i)| ≤ 5 हो, तो |z − (0 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "19.4", "hi": "19.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "16.4", "hi": "16.4"}]}, {"id": "maths-complex-numbers_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^532 is divided by prime 17:", "hi": "[ओलंपियाड] 9^532 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 1i)| ≤ 2, maximum value of |z − (-11 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 1i)| ≤ 2 हो, तो |z − (-11 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "6.94", "hi": "6.94"}, {"en": "13.94", "hi": "13.94"}, {"en": "10.94", "hi": "10.94"}, {"en": "8.94", "hi": "8.94"}]}, {"id": "maths-complex-numbers_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^205 is divided by prime 13:", "hi": "[ओलंपियाड] 4^205 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -2i)| ≤ 4, maximum value of |z − (-9 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -2i)| ≤ 4 हो, तो |z − (-9 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "25.63", "hi": "25.63"}, {"en": "28.63", "hi": "28.63"}, {"en": "21.63", "hi": "21.63"}, {"en": "17.63", "hi": "17.63"}]}, {"id": "maths-complex-numbers_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^291 is divided by prime 7:", "hi": "[ओलंपियाड] 6^291 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 7i)| ≤ 6, maximum value of |z − (8 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 7i)| ≤ 6 हो, तो |z − (8 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "25.42", "hi": "25.42"}, {"en": "28.42", "hi": "28.42"}, {"en": "13.42", "hi": "13.42"}, {"en": "19.42", "hi": "19.42"}]}, {"id": "maths-complex-numbers_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 13^519 is divided by prime 17:", "hi": "[ओलंपियाड] 13^519 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "8", "hi": "8"}]}, {"id": "maths-complex-numbers_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-complex-numbers_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -10i)| ≤ 5, maximum value of |z − (7 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -10i)| ≤ 5 हो, तो |z − (7 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "16.28", "hi": "16.28"}, {"en": "11.28", "hi": "11.28"}, {"en": "21.28", "hi": "21.28"}, {"en": "24.28", "hi": "24.28"}]}, {"id": "maths-complex-numbers_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 13^770 is divided by prime 17:", "hi": "[ओलंपियाड] 13^770 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}]}, {"id": "maths-complex-numbers_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 10i)| ≤ 3, maximum value of |z − (-10 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 10i)| ≤ 3 हो, तो |z − (-10 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "18.0", "hi": "18.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-complex-numbers_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^769 is divided by prime 19:", "hi": "[ओलंपियाड] 16^769 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-complex-numbers_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -9i)| ≤ 5, maximum value of |z − (-2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -9i)| ≤ 5 हो, तो |z − (-2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "12.12", "hi": "12.12"}, {"en": "9.12", "hi": "9.12"}, {"en": "0.88", "hi": "0.88"}, {"en": "4.12", "hi": "4.12"}]}, {"id": "maths-complex-numbers_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^238 is divided by prime 5:", "hi": "[ओलंपियाड] 4^238 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "16", "hi": "16"}, {"en": "8", "hi": "8"}, {"en": "1", "hi": "1"}, {"en": "40320", "hi": "40320"}]}, {"id": "maths-complex-numbers_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 12i)| ≤ 3, maximum value of |z − (8 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 12i)| ≤ 3 हो, तो |z − (8 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "22.12", "hi": "22.12"}, {"en": "13.12", "hi": "13.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "19.12", "hi": "19.12"}]}, {"id": "maths-complex-numbers_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^805 is divided by prime 13:", "hi": "[ओलंपियाड] 11^805 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-complex-numbers_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}, {"en": "55", "hi": "55"}, {"en": "90", "hi": "90"}]}, {"id": "maths-complex-numbers_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 12i)| ≤ 2, maximum value of |z − (-3 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 12i)| ≤ 2 हो, तो |z − (-3 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "14.21", "hi": "14.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "10.21", "hi": "10.21"}, {"en": "17.21", "hi": "17.21"}]}, {"id": "maths-complex-numbers_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^204 is divided by prime 19:", "hi": "[ओलंपियाड] 10^204 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}]}, {"id": "maths-complex-numbers_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "697", "hi": "697"}, {"en": "4080", "hi": "4080"}, {"en": "680", "hi": "680"}, {"en": "677", "hi": "677"}]}, {"id": "maths-complex-numbers_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 5i)| ≤ 2, maximum value of |z − (10 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 5i)| ≤ 2 हो, तो |z − (10 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "18.04", "hi": "18.04"}, {"en": "11.04", "hi": "11.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "15.04", "hi": "15.04"}]}, {"id": "maths-complex-numbers_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^794 is divided by prime 11:", "hi": "[ओलंपियाड] 3^794 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -10i)| ≤ 2, maximum value of |z − (5 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -10i)| ≤ 2 हो, तो |z − (5 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "5.21", "hi": "5.21"}, {"en": "9.21", "hi": "9.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "maths-complex-numbers_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^220 is divided by prime 7:", "hi": "[ओलंपियाड] 3^220 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-complex-numbers_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 4i)| ≤ 6, maximum value of |z − (-12 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 4i)| ≤ 6 हो, तो |z − (-12 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "24.81", "hi": "24.81"}, {"en": "21.81", "hi": "21.81"}, {"en": "9.81", "hi": "9.81"}, {"en": "15.81", "hi": "15.81"}]}, {"id": "maths-complex-numbers_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^111 is divided by prime 5:", "hi": "[ओलंपियाड] 4^111 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-complex-numbers_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-complex-numbers_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 10i)| ≤ 4, maximum value of |z − (11 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 10i)| ≤ 4 हो, तो |z − (11 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "8.04", "hi": "8.04"}, {"en": "16.04", "hi": "16.04"}, {"en": "19.04", "hi": "19.04"}, {"en": "12.04", "hi": "12.04"}]}, {"id": "maths-complex-numbers_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^403 is divided by prime 17:", "hi": "[ओलंपियाड] 9^403 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1282", "hi": "1282"}, {"en": "154440", "hi": "154440"}, {"en": "1287", "hi": "1287"}, {"en": "1300", "hi": "1300"}]}, {"id": "maths-complex-numbers_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + 9i)| ≤ 6, maximum value of |z − (12 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 9i)| ≤ 6 हो, तो |z − (12 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "4.24", "hi": "4.24"}, {"en": "10.24", "hi": "10.24"}, {"en": "13.24", "hi": "13.24"}]}, {"id": "maths-complex-numbers_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 13^582 is divided by prime 19:", "hi": "[ओलंपियाड] 13^582 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-complex-numbers_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}]}, {"id": "maths-complex-numbers_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "7920", "hi": "7920"}, {"en": "326", "hi": "326"}, {"en": "330", "hi": "330"}]}, {"id": "maths-complex-numbers_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 7i)| ≤ 6, maximum value of |z − (-1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 7i)| ≤ 6 हो, तो |z − (-1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "0.9", "hi": "0.9"}, {"en": "5.1", "hi": "5.1"}, {"en": "14.1", "hi": "14.1"}, {"en": "11.1", "hi": "11.1"}]}, {"id": "maths-complex-numbers_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^195 is divided by prime 7:", "hi": "[ओलंपियाड] 6^195 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-complex-numbers_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-complex-numbers_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -2i)| ≤ 6, maximum value of |z − (-2 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -2i)| ≤ 6 हो, तो |z − (-2 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "9.06", "hi": "9.06"}, {"en": "15.06", "hi": "15.06"}, {"en": "18.06", "hi": "18.06"}, {"en": "3.06", "hi": "3.06"}]}, {"id": "maths-complex-numbers_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^777 is divided by prime 13:", "hi": "[ओलंपियाड] 4^777 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}]}, {"id": "maths-complex-numbers_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-complex-numbers_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 12i)| ≤ 1, maximum value of |z − (-6 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 12i)| ≤ 1 हो, तो |z − (-6 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "28.02", "hi": "28.02"}, {"en": "25.02", "hi": "25.02"}, {"en": "23.02", "hi": "23.02"}, {"en": "24.02", "hi": "24.02"}]}], "answerKeys": {"maths-complex-numbers_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.59 + 2 = 22.59.", "hi": "अधिकतम = 20.59 + 2 = 22.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.59।"]}}, "maths-complex-numbers_Q002": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^642 ≡ 4^2 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 4^642 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q003": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-complex-numbers_Q004": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-complex-numbers_Q005": {"correctOption": 2, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q006": {"correctOption": 3, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-complex-numbers_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.4 + 1 = 12.4.", "hi": "अधिकतम = 11.4 + 1 = 12.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.4।"]}}, "maths-complex-numbers_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^232 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^232 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q009": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-complex-numbers_Q010": {"correctOption": 3, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q011": {"correctOption": 2, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-complex-numbers_Q012": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.56 + 6 = 20.56.", "hi": "अधिकतम = 14.56 + 6 = 20.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.56।"]}}, "maths-complex-numbers_Q013": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^33 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^33 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q014": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-complex-numbers_Q015": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-complex-numbers_Q016": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q017": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 1.41 + 5 = 6.41.", "hi": "अधिकतम = 1.41 + 5 = 6.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.41।"]}}, "maths-complex-numbers_Q018": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^283 ≡ 14^13 ≡ 2 (mod 19).", "hi": "फर्मा प्रमेय से 14^283 ≡ 2 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q019": {"correctOption": 2, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-complex-numbers_Q020": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-complex-numbers_Q021": {"correctOption": 2, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q022": {"correctOption": 0, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-complex-numbers_Q023": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.8 + 4 = 23.8.", "hi": "अधिकतम = 19.8 + 4 = 23.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.8।"]}}, "maths-complex-numbers_Q024": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^253 ≡ 4^3 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^253 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-complex-numbers_Q025": {"correctOption": 0, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-complex-numbers_Q026": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-complex-numbers_Q027": {"correctOption": 3, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q028": {"correctOption": 1, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-complex-numbers_Q029": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.12 + 2 = 6.12.", "hi": "अधिकतम = 4.12 + 2 = 6.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.12।"]}}, "maths-complex-numbers_Q030": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^788 ≡ 16^14 ≡ 4 (mod 19).", "hi": "फर्मा प्रमेय से 16^788 ≡ 4 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q031": {"correctOption": 1, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-complex-numbers_Q032": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-complex-numbers_Q033": {"correctOption": 2, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q034": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-complex-numbers_Q035": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.0 + 3 = 24.0.", "hi": "अधिकतम = 21.0 + 3 = 24.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.0।"]}}, "maths-complex-numbers_Q036": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^126 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^126 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q037": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-complex-numbers_Q038": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q039": {"correctOption": 1, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-complex-numbers_Q040": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.12 + 4 = 24.12.", "hi": "अधिकतम = 20.12 + 4 = 24.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.12।"]}}, "maths-complex-numbers_Q041": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^611 ≡ 4^17 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 4^611 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q042": {"correctOption": 1, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-complex-numbers_Q043": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-complex-numbers_Q044": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q045": {"correctOption": 2, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-complex-numbers_Q046": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 3 = 10.07.", "hi": "अधिकतम = 7.07 + 3 = 10.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.07।"]}}, "maths-complex-numbers_Q047": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^632 ≡ 6^2 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 6^632 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-complex-numbers_Q048": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-complex-numbers_Q049": {"correctOption": 1, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q050": {"correctOption": 1, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-complex-numbers_Q051": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.12 + 2 = 19.12.", "hi": "अधिकतम = 17.12 + 2 = 19.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.12।"]}}, "maths-complex-numbers_Q052": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^745 ≡ 4^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 4^745 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q053": {"correctOption": 3, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-complex-numbers_Q054": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-complex-numbers_Q055": {"correctOption": 0, "explanation": {"en": "v_5(11^25−1) = v_5(10) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q056": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-complex-numbers_Q057": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.65 + 1 = 16.65.", "hi": "अधिकतम = 15.65 + 1 = 16.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.65।"]}}, "maths-complex-numbers_Q058": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^99 ≡ 9^3 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 9^99 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q059": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-complex-numbers_Q060": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-complex-numbers_Q061": {"correctOption": 2, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q062": {"correctOption": 2, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-complex-numbers_Q063": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.81 + 2 = 9.81.", "hi": "अधिकतम = 7.81 + 2 = 9.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.81।"]}}, "maths-complex-numbers_Q064": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^353 ≡ 8^11 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 8^353 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-complex-numbers_Q065": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-complex-numbers_Q066": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-complex-numbers_Q067": {"correctOption": 1, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q068": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-complex-numbers_Q069": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.21 + 5 = 29.21.", "hi": "अधिकतम = 24.21 + 5 = 29.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.21।"]}}, "maths-complex-numbers_Q070": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^690 ≡ 15^2 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 15^690 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q071": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-complex-numbers_Q072": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-complex-numbers_Q073": {"correctOption": 1, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q074": {"correctOption": 1, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-complex-numbers_Q075": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.87 + 5 = 19.87.", "hi": "अधिकतम = 14.87 + 5 = 19.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.87।"]}}, "maths-complex-numbers_Q076": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^190 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^190 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q077": {"correctOption": 2, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q078": {"correctOption": 2, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-complex-numbers_Q079": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.03 + 1 = 19.03.", "hi": "अधिकतम = 18.03 + 1 = 19.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.03।"]}}, "maths-complex-numbers_Q080": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^283 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^283 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q081": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-complex-numbers_Q082": {"correctOption": 1, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q083": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.14 + 1 = 15.14.", "hi": "अधिकतम = 14.14 + 1 = 15.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.14।"]}}, "maths-complex-numbers_Q084": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^146 ≡ 13^2 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 13^146 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-complex-numbers_Q085": {"correctOption": 3, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-complex-numbers_Q086": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-complex-numbers_Q087": {"correctOption": 3, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q088": {"correctOption": 3, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-complex-numbers_Q089": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.28 + 1 = 17.28.", "hi": "अधिकतम = 16.28 + 1 = 17.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.28।"]}}, "maths-complex-numbers_Q090": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^326 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^326 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q091": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-complex-numbers_Q092": {"correctOption": 3, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q093": {"correctOption": 3, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-complex-numbers_Q094": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.67 + 5 = 27.67.", "hi": "अधिकतम = 22.67 + 5 = 27.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.67।"]}}, "maths-complex-numbers_Q095": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^250 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^250 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q096": {"correctOption": 1, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-complex-numbers_Q097": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-complex-numbers_Q098": {"correctOption": 0, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q099": {"correctOption": 3, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-complex-numbers_Q100": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.05 + 6 = 16.05.", "hi": "अधिकतम = 10.05 + 6 = 16.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.05।"]}}, "maths-complex-numbers_Q101": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^225 ≡ 9^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 9^225 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q102": {"correctOption": 1, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-complex-numbers_Q103": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q104": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.03 + 4 = 22.03.", "hi": "अधिकतम = 18.03 + 4 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-complex-numbers_Q105": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^856 ≡ 10^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 10^856 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-complex-numbers_Q106": {"correctOption": 0, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-complex-numbers_Q107": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-complex-numbers_Q108": {"correctOption": 2, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q109": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.0 + 3 = 24.0.", "hi": "अधिकतम = 21.0 + 3 = 24.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.0।"]}}, "maths-complex-numbers_Q110": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^265 ≡ 6^1 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 6^265 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q111": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-complex-numbers_Q112": {"correctOption": 3, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q113": {"correctOption": 3, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-complex-numbers_Q114": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.49 + 1 = 10.49.", "hi": "अधिकतम = 9.49 + 1 = 10.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.49।"]}}, "maths-complex-numbers_Q115": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^271 ≡ 7^1 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 7^271 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-complex-numbers_Q116": {"correctOption": 2, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q117": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.21 + 5 = 12.21.", "hi": "अधिकतम = 7.21 + 5 = 12.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.21।"]}}, "maths-complex-numbers_Q118": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^221 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^221 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q119": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-complex-numbers_Q120": {"correctOption": 1, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q121": {"correctOption": 1, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-complex-numbers_Q122": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.25 + 1 = 19.25.", "hi": "अधिकतम = 18.25 + 1 = 19.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.25।"]}}, "maths-complex-numbers_Q123": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^307 ≡ 6^1 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^307 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q124": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-complex-numbers_Q125": {"correctOption": 1, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-complex-numbers_Q126": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.97 + 5 = 21.97.", "hi": "अधिकतम = 16.97 + 5 = 21.97।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.97."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.97।"]}}, "maths-complex-numbers_Q127": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^302 ≡ 17^14 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 17^302 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q128": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-complex-numbers_Q129": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-complex-numbers_Q130": {"correctOption": 2, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q131": {"correctOption": 2, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-complex-numbers_Q132": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.42 + 4 = 23.42.", "hi": "अधिकतम = 19.42 + 4 = 23.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.42।"]}}, "maths-complex-numbers_Q133": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^898 ≡ 15^2 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 15^898 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q134": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-complex-numbers_Q135": {"correctOption": 0, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q136": {"correctOption": 1, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-complex-numbers_Q137": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.34 + 6 = 19.34.", "hi": "अधिकतम = 13.34 + 6 = 19.34।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.34."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.34।"]}}, "maths-complex-numbers_Q138": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^119 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^119 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q139": {"correctOption": 1, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-complex-numbers_Q140": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-complex-numbers_Q141": {"correctOption": 3, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q142": {"correctOption": 0, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-complex-numbers_Q143": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 20.0 + 1 = 21.0.", "hi": "अधिकतम = 20.0 + 1 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-complex-numbers_Q144": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^739 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^739 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q145": {"correctOption": 3, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-complex-numbers_Q146": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.08 + 5 = 11.08.", "hi": "अधिकतम = 6.08 + 5 = 11.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.08।"]}}, "maths-complex-numbers_Q147": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^314 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^314 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q148": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-complex-numbers_Q149": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-complex-numbers_Q150": {"correctOption": 0, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q151": {"correctOption": 3, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-complex-numbers_Q152": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.0 + 5 = 13.0.", "hi": "अधिकतम = 8.0 + 5 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-complex-numbers_Q153": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^102 ≡ 7^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 7^102 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-complex-numbers_Q154": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-complex-numbers_Q155": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-complex-numbers_Q156": {"correctOption": 1, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q157": {"correctOption": 1, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-complex-numbers_Q158": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.03 + 4 = 22.03.", "hi": "अधिकतम = 18.03 + 4 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-complex-numbers_Q159": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^278 ≡ 9^2 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^278 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-complex-numbers_Q160": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-complex-numbers_Q161": {"correctOption": 2, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q162": {"correctOption": 1, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-complex-numbers_Q163": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 28.43 + 1 = 29.43.", "hi": "अधिकतम = 28.43 + 1 = 29.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 29.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 29.43।"]}}, "maths-complex-numbers_Q164": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^686 ≡ 8^2 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 8^686 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-complex-numbers_Q165": {"correctOption": 1, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q166": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.0 + 4 = 14.0.", "hi": "अधिकतम = 10.0 + 4 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-complex-numbers_Q167": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^92 ≡ 4^2 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 4^92 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-complex-numbers_Q168": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-complex-numbers_Q169": {"correctOption": 0, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-complex-numbers_Q170": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.65 + 3 = 15.65.", "hi": "अधिकतम = 12.65 + 3 = 15.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.65।"]}}, "maths-complex-numbers_Q171": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^98 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^98 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q172": {"correctOption": 1, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-complex-numbers_Q173": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.54 + 1 = 9.54.", "hi": "अधिकतम = 8.54 + 1 = 9.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.54।"]}}, "maths-complex-numbers_Q174": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^258 ≡ 12^2 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 12^258 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-complex-numbers_Q175": {"correctOption": 3, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q176": {"correctOption": 1, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-complex-numbers_Q177": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.71 + 1 = 7.71.", "hi": "अधिकतम = 6.71 + 1 = 7.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.71।"]}}, "maths-complex-numbers_Q178": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^397 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^397 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q179": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-complex-numbers_Q180": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q181": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.67 + 3 = 25.67.", "hi": "अधिकतम = 22.67 + 3 = 25.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.67।"]}}, "maths-complex-numbers_Q182": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^866 ≡ 11^2 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 11^866 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-complex-numbers_Q183": {"correctOption": 2, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-complex-numbers_Q184": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.89 + 3 = 20.89.", "hi": "अधिकतम = 17.89 + 3 = 20.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.89।"]}}, "maths-complex-numbers_Q185": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^685 ≡ 6^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 6^685 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-complex-numbers_Q186": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-complex-numbers_Q187": {"correctOption": 0, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-complex-numbers_Q188": {"correctOption": 2, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-complex-numbers_Q189": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.42 + 4 = 18.42.", "hi": "अधिकतम = 14.42 + 4 = 18.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.42।"]}}, "maths-complex-numbers_Q190": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^243 ≡ 3^3 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^243 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q191": {"correctOption": 0, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q192": {"correctOption": 3, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-complex-numbers_Q193": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.87 + 4 = 18.87.", "hi": "अधिकतम = 14.87 + 4 = 18.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.87।"]}}, "maths-complex-numbers_Q194": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^449 ≡ 7^9 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 7^449 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-complex-numbers_Q195": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.04 + 5 = 17.04.", "hi": "अधिकतम = 12.04 + 5 = 17.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.04।"]}}, "maths-complex-numbers_Q196": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^101 ≡ 11^11 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 11^101 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-complex-numbers_Q197": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-complex-numbers_Q198": {"correctOption": 1, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q199": {"correctOption": 0, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-complex-numbers_Q200": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.17 + 3 = 15.17.", "hi": "अधिकतम = 12.17 + 3 = 15.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.17।"]}}, "maths-complex-numbers_Q201": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^760 ≡ 8^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 8^760 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q202": {"correctOption": 2, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-complex-numbers_Q203": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-complex-numbers_Q204": {"correctOption": 3, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q205": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.16 + 1 = 4.16.", "hi": "अधिकतम = 3.16 + 1 = 4.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.16।"]}}, "maths-complex-numbers_Q206": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^842 ≡ 11^10 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 11^842 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-complex-numbers_Q207": {"correctOption": 2, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q208": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.42 + 6 = 19.42.", "hi": "अधिकतम = 13.42 + 6 = 19.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.42।"]}}, "maths-complex-numbers_Q209": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^489 ≡ 5^9 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 5^489 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q210": {"correctOption": 2, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q211": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.28 + 4 = 20.28.", "hi": "अधिकतम = 16.28 + 4 = 20.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.28।"]}}, "maths-complex-numbers_Q212": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^47 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^47 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-complex-numbers_Q213": {"correctOption": 2, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-complex-numbers_Q214": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.31 + 4 = 23.31.", "hi": "अधिकतम = 19.31 + 4 = 23.31।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.31."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.31।"]}}, "maths-complex-numbers_Q215": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^322 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^322 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q216": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.22 + 2 = 11.22.", "hi": "अधिकतम = 9.22 + 2 = 11.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.22।"]}}, "maths-complex-numbers_Q217": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^70 ≡ 6^4 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^70 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q218": {"correctOption": 0, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-complex-numbers_Q219": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 4 = 18.0.", "hi": "अधिकतम = 14.0 + 4 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-complex-numbers_Q220": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^215 ≡ 5^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 5^215 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q221": {"correctOption": 2, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q222": {"correctOption": 0, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-complex-numbers_Q223": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.62 + 5 = 20.62.", "hi": "अधिकतम = 15.62 + 5 = 20.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.62।"]}}, "maths-complex-numbers_Q224": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^447 ≡ 7^15 ≡ 5 (mod 17).", "hi": "फर्मा प्रमेय से 7^447 ≡ 5 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q225": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-complex-numbers_Q226": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.13 + 4 = 19.13.", "hi": "अधिकतम = 15.13 + 4 = 19.13।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.13."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.13।"]}}, "maths-complex-numbers_Q227": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1238 ≡ 18^14 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^1238 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q228": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-complex-numbers_Q229": {"correctOption": 0, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q230": {"correctOption": 3, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-complex-numbers_Q231": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.0 + 1 = 14.0.", "hi": "अधिकतम = 13.0 + 1 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-complex-numbers_Q232": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^18 ≡ 1 (mod 19) ⇒ 12^755 ≡ 12^17 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 12^755 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 12^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-complex-numbers_Q233": {"correctOption": 0, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q234": {"correctOption": 2, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-complex-numbers_Q235": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.1 + 6 = 27.1.", "hi": "अधिकतम = 21.1 + 6 = 27.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.1।"]}}, "maths-complex-numbers_Q236": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^524 ≡ 18^2 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^524 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q237": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.19 + 6 = 27.19.", "hi": "अधिकतम = 21.19 + 6 = 27.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.19।"]}}, "maths-complex-numbers_Q238": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^551 ≡ 7^11 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 7^551 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-complex-numbers_Q239": {"correctOption": 3, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-complex-numbers_Q240": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.49 + 4 = 21.49.", "hi": "अधिकतम = 17.49 + 4 = 21.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.49।"]}}, "maths-complex-numbers_Q241": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^220 ≡ 7^4 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 7^220 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-complex-numbers_Q242": {"correctOption": 3, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-complex-numbers_Q243": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.0 + 5 = 8.0.", "hi": "अधिकतम = 3.0 + 5 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-complex-numbers_Q244": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^726 ≡ 6^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 6^726 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-complex-numbers_Q245": {"correctOption": 2, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q246": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.0 + 6 = 10.0.", "hi": "अधिकतम = 4.0 + 6 = 10.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.0।"]}}, "maths-complex-numbers_Q247": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^779 ≡ 9^11 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 9^779 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-complex-numbers_Q248": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.21 + 6 = 18.21.", "hi": "अधिकतम = 12.21 + 6 = 18.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.21।"]}}, "maths-complex-numbers_Q249": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^266 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^266 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q250": {"correctOption": 1, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q251": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.12 + 1 = 17.12.", "hi": "अधिकतम = 16.12 + 1 = 17.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.12।"]}}, "maths-complex-numbers_Q252": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^356 ≡ 7^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 7^356 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-complex-numbers_Q253": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.4 + 5 = 16.4.", "hi": "अधिकतम = 11.4 + 5 = 16.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.4।"]}}, "maths-complex-numbers_Q254": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^532 ≡ 9^4 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 9^532 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-complex-numbers_Q255": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.94 + 2 = 10.94.", "hi": "अधिकतम = 8.94 + 2 = 10.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.94।"]}}, "maths-complex-numbers_Q256": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^205 ≡ 4^1 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^205 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q257": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.63 + 4 = 25.63.", "hi": "अधिकतम = 21.63 + 4 = 25.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.63।"]}}, "maths-complex-numbers_Q258": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^291 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^291 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q259": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 6 = 25.42.", "hi": "अधिकतम = 19.42 + 6 = 25.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.42।"]}}, "maths-complex-numbers_Q260": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^519 ≡ 13^7 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 13^519 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q261": {"correctOption": 2, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-complex-numbers_Q262": {"correctOption": 2, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q263": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.28 + 5 = 21.28.", "hi": "अधिकतम = 16.28 + 5 = 21.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.28।"]}}, "maths-complex-numbers_Q264": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^770 ≡ 13^2 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 13^770 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-complex-numbers_Q265": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.0 + 3 = 18.0.", "hi": "अधिकतम = 15.0 + 3 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-complex-numbers_Q266": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^769 ≡ 16^13 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 16^769 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-complex-numbers_Q267": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.12 + 5 = 9.12.", "hi": "अधिकतम = 4.12 + 5 = 9.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.12।"]}}, "maths-complex-numbers_Q268": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^238 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^238 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-complex-numbers_Q269": {"correctOption": 2, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q270": {"correctOption": 1, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-complex-numbers_Q271": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.12 + 3 = 19.12.", "hi": "अधिकतम = 16.12 + 3 = 19.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.12।"]}}, "maths-complex-numbers_Q272": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^805 ≡ 11^1 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 11^805 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-complex-numbers_Q273": {"correctOption": 0, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q274": {"correctOption": 0, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-complex-numbers_Q275": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.21 + 2 = 14.21.", "hi": "अधिकतम = 12.21 + 2 = 14.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.21।"]}}, "maths-complex-numbers_Q276": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^204 ≡ 10^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 10^204 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-complex-numbers_Q277": {"correctOption": 1, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-complex-numbers_Q278": {"correctOption": 2, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-complex-numbers_Q279": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.04 + 2 = 15.04.", "hi": "अधिकतम = 13.04 + 2 = 15.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.04।"]}}, "maths-complex-numbers_Q280": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^794 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^794 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q281": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.21 + 2 = 9.21.", "hi": "अधिकतम = 7.21 + 2 = 9.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.21।"]}}, "maths-complex-numbers_Q282": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^220 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^220 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q283": {"correctOption": 0, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-complex-numbers_Q284": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.81 + 6 = 21.81.", "hi": "अधिकतम = 15.81 + 6 = 21.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.81।"]}}, "maths-complex-numbers_Q285": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^111 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^111 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-complex-numbers_Q286": {"correctOption": 2, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q287": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.04 + 4 = 16.04.", "hi": "अधिकतम = 12.04 + 4 = 16.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.04।"]}}, "maths-complex-numbers_Q288": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^403 ≡ 9^3 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 9^403 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-complex-numbers_Q289": {"correctOption": 2, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-complex-numbers_Q290": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 4.24 + 6 = 10.24.", "hi": "अधिकतम = 4.24 + 6 = 10.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.24।"]}}, "maths-complex-numbers_Q291": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^582 ≡ 13^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 13^582 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-complex-numbers_Q292": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-complex-numbers_Q293": {"correctOption": 3, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-complex-numbers_Q294": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.1 + 6 = 11.1.", "hi": "अधिकतम = 5.1 + 6 = 11.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.1।"]}}, "maths-complex-numbers_Q295": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^195 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^195 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-complex-numbers_Q296": {"correctOption": 1, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q297": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.06 + 6 = 15.06.", "hi": "अधिकतम = 9.06 + 6 = 15.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.06।"]}}, "maths-complex-numbers_Q298": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^777 ≡ 4^9 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 4^777 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-complex-numbers_Q299": {"correctOption": 0, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-complex-numbers_Q300": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.02 + 1 = 25.02.", "hi": "अधिकतम = 24.02 + 1 = 25.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.02।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-complex-numbers"] = {
+  "questions": [
+    {
+      "id": "maths-complex-numbers_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the modulus |(1 + i√3)^4|.",
+        "hi": "सम्मिश्र संख्या (1 + i√3)^4 का मापांक |(1 + i√3)^4| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If ω is a non-real cube root of unity, evaluate (1 + ω − ω²)^3.",
+        "hi": "यदि ω इकाई का एक अवास्तविक घनमूल है, तो (1 + ω − ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q003",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity leibniz, simplify i^254 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका leibniz में i^254 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q004",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem mersenne given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या mersenne में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q005",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem leibniz, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या leibniz में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q006",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity mersenne, simplify i^257 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका mersenne में i^257 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q007",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system leibniz, complex numbers satisfy |z₁| = 6 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय leibniz में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q008",
+      "difficulty": "Easy",
+      "topic": "Complex Numbers",
+      "subtopic": "Argand Geometry & Unity Roots",
+      "question": {
+        "en": "What is the value of i⁰ + i¹ + i² + i³ (where i = √−1)?",
+        "hi": "i⁰ + i¹ + i² + i³ का मान क्या है (जहाँ i = √−1)?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "2i",
+          "hi": "2i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q009",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram leibniz, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख leibniz में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q010",
+      "difficulty": "Medium",
+      "topic": "Complex Numbers",
+      "subtopic": "Argand Geometry & Unity Roots",
+      "question": {
+        "en": "If |z₁ + z₂| = |z₁ − z₂| for non-zero complex numbers z₁, z₂, what is the angle between their Argand vectors?",
+        "hi": "यदि अशून्य समिश्र संख्याओं z₁, z₂ के लिए |z₁ + z₂| = |z₁ − z₂| है, तो आर्गंड तल में इनके सदिशों के बीच कोण क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "π / 2 (90°)",
+          "hi": "π / 2 (90°)"
+        },
+        {
+          "en": "π / 4",
+          "hi": "π / 4"
+        },
+        {
+          "en": "π",
+          "hi": "π"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q011",
+      "difficulty": "Easy",
+      "topic": "Complex Numbers",
+      "subtopic": "Argand Geometry & Unity Roots",
+      "question": {
+        "en": "For the cube roots of unity 1, ω, ω², what is the value of 1 + ω + ω²?",
+        "hi": "इकाई के घनमूलों 1, ω, ω² के लिए 1 + ω + ω² का मान क्या है?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q012",
+      "difficulty": "Easy",
+      "topic": "Complex Numbers",
+      "subtopic": "Argand Geometry & Unity Roots",
+      "question": {
+        "en": "Geometrically, the locus of a complex number z satisfying |z − z₀| = r (r > 0) in the Argand plane is:",
+        "hi": "आर्गंड तल में समीकरण |z − z₀| = r (r > 0) को संतुष्ट करने वाली समिश्र संख्या z का बिंदुपथ क्या है?"
+      },
+      "options": [
+        {
+          "en": "A straight line passing through z₀",
+          "hi": "z₀ से गुजरने वाली सरल रेखा"
+        },
+        {
+          "en": "An ellipse with focus z₀",
+          "hi": "नाभि z₀ वाला दीर्घवृत्त"
+        },
+        {
+          "en": "A circle centered at z₀ with radius r",
+          "hi": "केंद्र z₀ तथा त्रिज्या r वाला वृत्त"
+        },
+        {
+          "en": "A ray starting at z₀",
+          "hi": "z₀ से प्रारंभ होने वाली किरण"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q013",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem alpha given by z = 3 + 4i, calculate |z|.",
+        "hi": "समस्या alpha में समिश्र संख्या z = 3 + 4i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q014",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity alpha, simplify i^101 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका alpha में i^101 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q015",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem alpha, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या alpha में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q016",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system alpha, complex numbers satisfy |z₁| = 3 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय alpha में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q017",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram alpha, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख alpha में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q018",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem beta given by z = 5 + 12i, calculate |z|.",
+        "hi": "समस्या beta में समिश्र संख्या z = 5 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q019",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity beta, simplify i^104 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका beta में i^104 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q020",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem beta, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या beta में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q021",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system beta, complex numbers satisfy |z₁| = 4 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय beta में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q022",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram beta, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख beta में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q023",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem gamma given by z = 8 + 15i, calculate |z|.",
+        "hi": "समस्या gamma में समिश्र संख्या z = 8 + 15i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q024",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity gamma, simplify i^107 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका gamma में i^107 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q025",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem gamma, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या gamma में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q026",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system gamma, complex numbers satisfy |z₁| = 5 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय gamma में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q027",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram gamma, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख gamma में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q028",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem delta given by z = 7 + 24i, calculate |z|.",
+        "hi": "समस्या delta में समिश्र संख्या z = 7 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q029",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity delta, simplify i^110 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका delta में i^110 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q030",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem delta, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या delta में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q031",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system delta, complex numbers satisfy |z₁| = 6 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय delta में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram delta, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख delta में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q033",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem epsilon given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या epsilon में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q034",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity epsilon, simplify i^113 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका epsilon में i^113 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q035",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem epsilon, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या epsilon में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q036",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system epsilon, complex numbers satisfy |z₁| = 3 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय epsilon में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q037",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram epsilon, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख epsilon में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q038",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem zeta given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या zeta में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q039",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity zeta, simplify i^116 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका zeta में i^116 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q040",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem zeta, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या zeta में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q041",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system zeta, complex numbers satisfy |z₁| = 4 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय zeta में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram zeta, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख zeta में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q043",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem eta given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या eta में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q044",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity eta, simplify i^119 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका eta में i^119 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q045",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem eta, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या eta में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q046",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system eta, complex numbers satisfy |z₁| = 5 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय eta में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q047",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram eta, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख eta में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q048",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem theta given by z = 10 + 24i, calculate |z|.",
+        "hi": "समस्या theta में समिश्र संख्या z = 10 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q049",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity theta, simplify i^122 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका theta में i^122 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q050",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem theta, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या theta में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q051",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system theta, complex numbers satisfy |z₁| = 6 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय theta में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q052",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram theta, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख theta में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q053",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem iota given by z = 16 + 30i, calculate |z|.",
+        "hi": "समस्या iota में समिश्र संख्या z = 16 + 30i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q054",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity iota, simplify i^125 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका iota में i^125 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q055",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem iota, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या iota में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q056",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system iota, complex numbers satisfy |z₁| = 3 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय iota में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q057",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram iota, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख iota में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q058",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem kappa given by z = 14 + 48i, calculate |z|.",
+        "hi": "समस्या kappa में समिश्र संख्या z = 14 + 48i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q059",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity kappa, simplify i^128 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका kappa में i^128 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q060",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem kappa, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या kappa में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q061",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system kappa, complex numbers satisfy |z₁| = 4 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय kappa में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q062",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram kappa, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख kappa में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q063",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem lambda given by z = 12 + 16i, calculate |z|.",
+        "hi": "समस्या lambda में समिश्र संख्या z = 12 + 16i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q064",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity lambda, simplify i^131 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका lambda में i^131 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q065",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem lambda, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या lambda में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q066",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system lambda, complex numbers satisfy |z₁| = 5 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय lambda में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q067",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram lambda, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख lambda में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q068",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem mu given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या mu में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q069",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity mu, simplify i^134 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका mu में i^134 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q070",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem mu, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या mu में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q071",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system mu, complex numbers satisfy |z₁| = 6 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय mu में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q072",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram mu, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख mu में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q073",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem nu given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या nu में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q074",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity nu, simplify i^137 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका nu में i^137 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q075",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem nu, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या nu में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the locus of complex number z satisfying |(z − 2) / (z + 2)| = 1?",
+        "hi": "समीकरण |(z − 2) / (z + 2)| = 1 को संतुष्ट करने वाली सम्मिश्र संख्या z का बिंदुपथ क्या है?"
+      },
+      "options": [
+        {
+          "en": "The line Re(z) = 2",
+          "hi": "रेखा Re(z) = 2"
+        },
+        {
+          "en": "The real axis (Im(z) = 0)",
+          "hi": "वास्तविक अक्ष (Im(z) = 0)"
+        },
+        {
+          "en": "The imaginary axis (Re(z) = 0)",
+          "hi": "काल्पनिक अक्ष (Re(z) = 0)"
+        },
+        {
+          "en": "A circle of radius 2",
+          "hi": "त्रिज्या 2 का एक वृत्त"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "If z satisfies |z − (3 + 4i)| ≤ 1, find the maximum possible value of |z|.",
+        "hi": "यदि z असमानता |z − (3 + 4i)| ≤ 1 को संतुष्ट करता है, तो |z| का अधिकतम संभव मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q078",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem mersenne, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या mersenne में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q079",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem noether given by z = 27 + 36i, calculate |z|.",
+        "hi": "समस्या noether में समिश्र संख्या z = 27 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q080",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system mersenne, complex numbers satisfy |z₁| = 3 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय mersenne में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q081",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity noether, simplify i^260 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका noether में i^260 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram mersenne, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख mersenne में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q083",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system nu, complex numbers satisfy |z₁| = 3 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय nu में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram nu, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख nu में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q085",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem xi given by z = 15 + 36i, calculate |z|.",
+        "hi": "समस्या xi में समिश्र संख्या z = 15 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q086",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity xi, simplify i^140 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका xi में i^140 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q087",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem xi, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या xi में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q088",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system xi, complex numbers satisfy |z₁| = 4 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय xi में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q089",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram xi, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख xi में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q090",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem omicron given by z = 24 + 45i, calculate |z|.",
+        "hi": "समस्या omicron में समिश्र संख्या z = 24 + 45i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q091",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity omicron, simplify i^143 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका omicron में i^143 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q092",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem omicron, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या omicron में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q093",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system omicron, complex numbers satisfy |z₁| = 5 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय omicron में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram omicron, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख omicron में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q095",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem rho given by z = 21 + 72i, calculate |z|.",
+        "hi": "समस्या rho में समिश्र संख्या z = 21 + 72i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q096",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity rho, simplify i^146 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका rho में i^146 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q097",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem rho, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या rho में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q098",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system rho, complex numbers satisfy |z₁| = 6 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय rho में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q099",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram rho, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख rho में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q100",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem sigma given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या sigma में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q101",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity sigma, simplify i^149 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका sigma में i^149 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q102",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem sigma, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या sigma में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q103",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system sigma, complex numbers satisfy |z₁| = 3 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय sigma में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q104",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram sigma, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख sigma में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q105",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem tau given by z = 27 + 36i, calculate |z|.",
+        "hi": "समस्या tau में समिश्र संख्या z = 27 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q106",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity tau, simplify i^152 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका tau में i^152 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q107",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem tau, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या tau में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q108",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system tau, complex numbers satisfy |z₁| = 4 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय tau में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q109",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram tau, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख tau में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q110",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem upsilon given by z = 3 + 4i, calculate |z|.",
+        "hi": "समस्या upsilon में समिश्र संख्या z = 3 + 4i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q111",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity upsilon, simplify i^155 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका upsilon में i^155 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q112",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem upsilon, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या upsilon में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q113",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system upsilon, complex numbers satisfy |z₁| = 5 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय upsilon में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q114",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram upsilon, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख upsilon में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q115",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem phi given by z = 5 + 12i, calculate |z|.",
+        "hi": "समस्या phi में समिश्र संख्या z = 5 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q116",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity phi, simplify i^158 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका phi में i^158 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q117",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem phi, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या phi में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q118",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system phi, complex numbers satisfy |z₁| = 6 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय phi में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q119",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram phi, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख phi में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q120",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem chi given by z = 8 + 15i, calculate |z|.",
+        "hi": "समस्या chi में समिश्र संख्या z = 8 + 15i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q121",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity chi, simplify i^161 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका chi में i^161 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q122",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem chi, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या chi में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q123",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system chi, complex numbers satisfy |z₁| = 3 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय chi में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q124",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram chi, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख chi में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q125",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem psi given by z = 7 + 24i, calculate |z|.",
+        "hi": "समस्या psi में समिश्र संख्या z = 7 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q126",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity psi, simplify i^164 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका psi में i^164 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q127",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem psi, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या psi में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q128",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system psi, complex numbers satisfy |z₁| = 4 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय psi में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q129",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram psi, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख psi में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q130",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem omega given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या omega में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q131",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity omega, simplify i^167 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका omega में i^167 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q132",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem omega, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या omega में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q133",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system omega, complex numbers satisfy |z₁| = 5 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय omega में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram omega, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख omega में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q135",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem abelian given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या abelian में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q136",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity abelian, simplify i^170 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका abelian में i^170 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q137",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem abelian, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या abelian में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q138",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system abelian, complex numbers satisfy |z₁| = 6 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय abelian में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram abelian, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख abelian में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q140",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem borel given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या borel में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q141",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity borel, simplify i^173 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका borel में i^173 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q142",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem borel, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या borel में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q143",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system borel, complex numbers satisfy |z₁| = 3 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय borel में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q144",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram borel, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख borel में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q145",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem cantor given by z = 10 + 24i, calculate |z|.",
+        "hi": "समस्या cantor में समिश्र संख्या z = 10 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q146",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity cantor, simplify i^176 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका cantor में i^176 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q147",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem cantor, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या cantor में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q148",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system cantor, complex numbers satisfy |z₁| = 4 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय cantor में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q149",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram cantor, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख cantor में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q150",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem dirichlet given by z = 16 + 30i, calculate |z|.",
+        "hi": "समस्या dirichlet में समिश्र संख्या z = 16 + 30i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In the Argand plane, the vector representing z₁ = 1 + 2i is rotated counterclockwise by 90° about the origin without changing its length. What complex number z₂ does it represent?",
+        "hi": "आर्गंड तल में z₁ = 1 + 2i को निरूपित करने वाले सदिश को मूल बिंदु के परितः वामावर्त 90° घुमाने पर प्राप्त सम्मिश्र संख्या z₂ क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "2 + 1i",
+          "hi": "2 + 1i"
+        },
+        {
+          "en": "−2 + 1i",
+          "hi": "−2 + 1i"
+        },
+        {
+          "en": "2 − 1i",
+          "hi": "2 − 1i"
+        },
+        {
+          "en": "−1 − 2i",
+          "hi": "−1 − 2i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Let α₁, α₂, ..., α_4 be the 4 non-real 5th roots of unity. Evaluate ∑_{k=1}^{4} 1 / (1 − α_k).",
+        "hi": "मान लीजिए α₁, α₂, ..., α_4 इकाई के 4 अवास्तविक 5वें मूल हैं। ∑_{k=1}^{4} 1 / (1 − α_k) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q153",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem noether, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या noether में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q154",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem poincare, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या poincare में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q155",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system noether, complex numbers satisfy |z₁| = 4 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय noether में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q156",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system poincare, complex numbers satisfy |z₁| = 5 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय poincare में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q157",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram noether, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख noether में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q158",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity dirichlet, simplify i^179 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका dirichlet में i^179 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q159",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem poincare given by z = 3 + 4i, calculate |z|.",
+        "hi": "समस्या poincare में समिश्र संख्या z = 3 + 4i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q160",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem dirichlet, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या dirichlet में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q161",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity poincare, simplify i^263 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका poincare में i^263 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q162",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system dirichlet, complex numbers satisfy |z₁| = 5 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय dirichlet में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q163",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram dirichlet, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख dirichlet में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q164",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem euler given by z = 14 + 48i, calculate |z|.",
+        "hi": "समस्या euler में समिश्र संख्या z = 14 + 48i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q165",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity euler, simplify i^182 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका euler में i^182 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q166",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem euler, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या euler में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q167",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system euler, complex numbers satisfy |z₁| = 6 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय euler में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q168",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram euler, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख euler में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q169",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem fermat given by z = 12 + 16i, calculate |z|.",
+        "hi": "समस्या fermat में समिश्र संख्या z = 12 + 16i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q170",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity fermat, simplify i^185 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका fermat में i^185 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q171",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem fermat, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या fermat में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q172",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system fermat, complex numbers satisfy |z₁| = 3 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय fermat में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q173",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram fermat, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख fermat में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q174",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem gauss given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या gauss में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q175",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity gauss, simplify i^188 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका gauss में i^188 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q176",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem gauss, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या gauss में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q177",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system gauss, complex numbers satisfy |z₁| = 4 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय gauss में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram gauss, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख gauss में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q179",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem hilbert given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या hilbert में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q180",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity hilbert, simplify i^191 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका hilbert में i^191 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q181",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem hilbert, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या hilbert में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q182",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system hilbert, complex numbers satisfy |z₁| = 5 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय hilbert में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q183",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram hilbert, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख hilbert में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q184",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem jacobi given by z = 15 + 36i, calculate |z|.",
+        "hi": "समस्या jacobi में समिश्र संख्या z = 15 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q185",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity jacobi, simplify i^194 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका jacobi में i^194 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q186",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem jacobi, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या jacobi में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q187",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system jacobi, complex numbers satisfy |z₁| = 6 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय jacobi में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram jacobi, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख jacobi में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q189",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem klein given by z = 24 + 45i, calculate |z|.",
+        "hi": "समस्या klein में समिश्र संख्या z = 24 + 45i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q190",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity klein, simplify i^197 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका klein में i^197 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q191",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem klein, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या klein में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q192",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system klein, complex numbers satisfy |z₁| = 3 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय klein में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q193",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram klein, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख klein में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q194",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem lagrange given by z = 21 + 72i, calculate |z|.",
+        "hi": "समस्या lagrange में समिश्र संख्या z = 21 + 72i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q195",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity lagrange, simplify i^200 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका lagrange में i^200 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q196",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem lagrange, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या lagrange में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q197",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system lagrange, complex numbers satisfy |z₁| = 4 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय lagrange में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q198",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram lagrange, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख lagrange में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q199",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem maclaurin given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या maclaurin में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q200",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity maclaurin, simplify i^203 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका maclaurin में i^203 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q201",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem maclaurin, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या maclaurin में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q202",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system maclaurin, complex numbers satisfy |z₁| = 5 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय maclaurin में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q203",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram maclaurin, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख maclaurin में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q204",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem newton given by z = 27 + 36i, calculate |z|.",
+        "hi": "समस्या newton में समिश्र संख्या z = 27 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q205",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity newton, simplify i^206 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका newton में i^206 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q206",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem newton, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या newton में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q207",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system newton, complex numbers satisfy |z₁| = 6 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय newton में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q208",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram newton, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख newton में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q209",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem pascal given by z = 3 + 4i, calculate |z|.",
+        "hi": "समस्या pascal में समिश्र संख्या z = 3 + 4i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q210",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity pascal, simplify i^209 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका pascal में i^209 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q211",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem pascal, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या pascal में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q212",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system pascal, complex numbers satisfy |z₁| = 3 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय pascal में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram pascal, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख pascal में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q214",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem riemann given by z = 5 + 12i, calculate |z|.",
+        "hi": "समस्या riemann में समिश्र संख्या z = 5 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q215",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity riemann, simplify i^212 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका riemann में i^212 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q216",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem riemann, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या riemann में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q217",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system riemann, complex numbers satisfy |z₁| = 4 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय riemann में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q218",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram riemann, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख riemann में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q219",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem stirling given by z = 8 + 15i, calculate |z|.",
+        "hi": "समस्या stirling में समिश्र संख्या z = 8 + 15i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q220",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity stirling, simplify i^215 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका stirling में i^215 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q221",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem stirling, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या stirling में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q222",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system stirling, complex numbers satisfy |z₁| = 5 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय stirling में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q223",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram stirling, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख stirling में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q224",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem taylor given by z = 7 + 24i, calculate |z|.",
+        "hi": "समस्या taylor में समिश्र संख्या z = 7 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q225",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity taylor, simplify i^218 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका taylor में i^218 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Let z₁, z₂, z₃ be complex numbers with |z₁| = |z₂| = |z₃| = 2 and |z₁ + z₂ + z₃| = 3. Find |z₁z₂ + z₂z₃ + z₃z₁|.",
+        "hi": "ओलंपियाड स्तर: यदि सम्मिश्र संख्याएँ z₁, z₂, z₃ के लिए |z₁| = |z₂| = |z₃| = 2 और |z₁ + z₂ + z₃| = 3 है, तो |z₁z₂ + z₂z₃ + z₃z₁| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Consider all 5 complex roots of the equation (z + 1)^5 + (z − 1)^5 = 0. What is the real part of every root?",
+        "hi": "ओलंपियाड स्तर: समीकरण (z + 1)^5 + (z − 1)^5 = 0 के सभी 5 सम्मिश्र मूलों का वास्तविक भाग क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q228",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram poincare, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख poincare में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q229",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem sylvester given by z = 7 + 24i, calculate |z|.",
+        "hi": "समस्या sylvester में समिश्र संख्या z = 7 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q230",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem ramanujan given by z = 5 + 12i, calculate |z|.",
+        "hi": "समस्या ramanujan में समिश्र संख्या z = 5 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q231",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity sylvester, simplify i^272 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका sylvester में i^272 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q232",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity ramanujan, simplify i^266 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका ramanujan में i^266 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q233",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem sylvester, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या sylvester में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q234",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem ramanujan, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या ramanujan में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q235",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem taylor, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या taylor में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q236",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system ramanujan, complex numbers satisfy |z₁| = 6 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय ramanujan में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q237",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system taylor, complex numbers satisfy |z₁| = 6 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय taylor में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q238",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram ramanujan, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख ramanujan में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q239",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram taylor, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख taylor में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q240",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem simpson given by z = 8 + 15i, calculate |z|.",
+        "hi": "समस्या simpson में समिश्र संख्या z = 8 + 15i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q241",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem archimedes given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या archimedes में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q242",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity simpson, simplify i^269 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका simpson में i^269 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q243",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity archimedes, simplify i^221 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका archimedes में i^221 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q244",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem simpson, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या simpson में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q245",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem archimedes, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या archimedes में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q246",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system simpson, complex numbers satisfy |z₁| = 3 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय simpson में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q247",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system archimedes, complex numbers satisfy |z₁| = 3 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय archimedes में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q248",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram simpson, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख simpson में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q249",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram archimedes, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख archimedes में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q250",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem bernoulli given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या bernoulli में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q251",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity bernoulli, simplify i^224 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका bernoulli में i^224 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q252",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem bernoulli, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या bernoulli में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q253",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system bernoulli, complex numbers satisfy |z₁| = 4 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय bernoulli में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram bernoulli, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख bernoulli में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        },
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q255",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem cauchy given by z = 6 + 8i, calculate |z|.",
+        "hi": "समस्या cauchy में समिश्र संख्या z = 6 + 8i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q256",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity cauchy, simplify i^227 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका cauchy में i^227 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q257",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem cauchy, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या cauchy में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q258",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system cauchy, complex numbers satisfy |z₁| = 5 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय cauchy में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram cauchy, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख cauchy में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q260",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem dedekind given by z = 10 + 24i, calculate |z|.",
+        "hi": "समस्या dedekind में समिश्र संख्या z = 10 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q261",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity dedekind, simplify i^230 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका dedekind में i^230 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q262",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem dedekind, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या dedekind में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q263",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system dedekind, complex numbers satisfy |z₁| = 6 and |z₂| = 3. Find |z₁² / z̄₂|.",
+        "hi": "निकाय dedekind में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 3 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q264",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram dedekind, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख dedekind में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q265",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem euclid given by z = 16 + 30i, calculate |z|.",
+        "hi": "समस्या euclid में समिश्र संख्या z = 16 + 30i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q266",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity euclid, simplify i^233 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका euclid में i^233 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q267",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem euclid, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या euclid में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q268",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system euclid, complex numbers satisfy |z₁| = 3 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय euclid में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q269",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram euclid, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख euclid में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q270",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem fibonacci given by z = 14 + 48i, calculate |z|.",
+        "hi": "समस्या fibonacci में समिश्र संख्या z = 14 + 48i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q271",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity fibonacci, simplify i^236 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका fibonacci में i^236 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q272",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem fibonacci, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या fibonacci में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q273",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system fibonacci, complex numbers satisfy |z₁| = 4 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय fibonacci में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q274",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram fibonacci, a complex number z has |z| = 5. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख fibonacci में समिश्र संख्या z के लिए |z| = 5 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "75/2",
+          "hi": "75/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q275",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem galois given by z = 12 + 16i, calculate |z|.",
+        "hi": "समस्या galois में समिश्र संख्या z = 12 + 16i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q276",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity galois, simplify i^239 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका galois में i^239 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q277",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem galois, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या galois में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q278",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system galois, complex numbers satisfy |z₁| = 5 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय galois में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q279",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram galois, a complex number z has |z| = 6. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख galois में समिश्र संख्या z के लिए |z| = 6 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q280",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem hermite given by z = 18 + 24i, calculate |z|.",
+        "hi": "समस्या hermite में समिश्र संख्या z = 18 + 24i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q281",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity hermite, simplify i^242 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका hermite में i^242 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q282",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem hermite, evaluate (1 + ω)^12 + (1 + ω²)^12.",
+        "hi": "यदि समस्या hermite में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^12 + (1 + ω²)^12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q283",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system hermite, complex numbers satisfy |z₁| = 6 and |z₂| = 4. Find |z₁² / z̄₂|.",
+        "hi": "निकाय hermite में समिश्र संख्याएँ |z₁| = 6 और |z₂| = 4 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram hermite, a complex number z has |z| = 7. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख hermite में समिश्र संख्या z के लिए |z| = 7 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "147/2",
+          "hi": "147/2"
+        },
+        {
+          "en": "53/2",
+          "hi": "53/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q285",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem jordan given by z = 9 + 12i, calculate |z|.",
+        "hi": "समस्या jordan में समिश्र संख्या z = 9 + 12i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q286",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity jordan, simplify i^245 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका jordan में i^245 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q287",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem jordan, evaluate (1 + ω)^3 + (1 + ω²)^3.",
+        "hi": "यदि समस्या jordan में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^3 + (1 + ω²)^3 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q288",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system jordan, complex numbers satisfy |z₁| = 3 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय jordan में समिश्र संख्याएँ |z₁| = 3 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram jordan, a complex number z has |z| = 2. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख jordan में समिश्र संख्या z के लिए |z| = 2 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q290",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem kronecker given by z = 15 + 36i, calculate |z|.",
+        "hi": "समस्या kronecker में समिश्र संख्या z = 15 + 36i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q291",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity kronecker, simplify i^248 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका kronecker में i^248 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q292",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem kronecker, evaluate (1 + ω)^6 + (1 + ω²)^6.",
+        "hi": "यदि समस्या kronecker में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^6 + (1 + ω²)^6 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q293",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system kronecker, complex numbers satisfy |z₁| = 4 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय kronecker में समिश्र संख्याएँ |z₁| = 4 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram kronecker, a complex number z has |z| = 3. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख kronecker में समिश्र संख्या z के लिए |z| = 3 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q295",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem laplace given by z = 24 + 45i, calculate |z|.",
+        "hi": "समस्या laplace में समिश्र संख्या z = 24 + 45i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q296",
+      "difficulty": "Easy",
+      "topic": "Algebra of i",
+      "subtopic": "Higher Powers of i",
+      "question": {
+        "en": "In algebraic identity laplace, simplify i^251 to standard form.",
+        "hi": "बीजगणितीय सर्वसमिका laplace में i^251 को मानक रूप में सरल कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "i",
+          "hi": "i"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−i",
+          "hi": "−i"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q297",
+      "difficulty": "Hard",
+      "topic": "Cube Roots of Unity",
+      "subtopic": "Symmetric Cyclotomic Powers",
+      "question": {
+        "en": "If ω is a non-real cube root of unity in problem laplace, evaluate (1 + ω)^9 + (1 + ω²)^9.",
+        "hi": "यदि समस्या laplace में ω इकाई का अवास्तविक घनमूल है, तो (1 + ω)^9 + (1 + ω²)^9 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q298",
+      "difficulty": "Hard",
+      "topic": "Modulus Properties",
+      "subtopic": "Modulus of Rational Powers",
+      "question": {
+        "en": "In system laplace, complex numbers satisfy |z₁| = 5 and |z₂| = 2. Find |z₁² / z̄₂|.",
+        "hi": "निकाय laplace में समिश्र संख्याएँ |z₁| = 5 और |z₂| = 2 को संतुष्ट करती हैं। |z₁² / z̄₂| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q299",
+      "difficulty": "Pro Max",
+      "topic": "Argand Plane Geometry",
+      "subtopic": "Triangle Formed by z, iz, z+iz",
+      "question": {
+        "en": "[Pro Max] In Argand diagram laplace, a complex number z has |z| = 4. Find the area of the triangle with vertices z, iz, and z + iz.",
+        "hi": "[Pro Max] आर्गंड आरेख laplace में समिश्र संख्या z के लिए |z| = 4 है। शीर्षों z, iz तथा z + iz से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-complex-numbers_Q300",
+      "difficulty": "Easy",
+      "topic": "Modulus & Conjugate",
+      "subtopic": "Modulus of Complex Number",
+      "question": {
+        "en": "For complex number z in problem leibniz given by z = 21 + 72i, calculate |z|.",
+        "hi": "समस्या leibniz में समिश्र संख्या z = 21 + 72i के लिए |z| ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-complex-numbers_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|1 + i√3| = √(1 + 3) = 2. Therefore |(1 + i√3)^4| = 2^4 = 16.",
+        "hi": "|1 + i√3| = 2, अतः |(1 + i√3)^4| = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Compute |z| = √(1² + (√3)²) = 2.",
+          "Apply |z^4| = |z|^4 = 16."
+        ],
+        "hi": [
+          "|z| = 2 निकालें।",
+          "|z^4| = 16।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since 1 + ω + ω² = 0, 1 + ω = −ω², so (1 + ω − ω²)^3 = (−2ω²)^3 = (−2)^3 (ω³)^2 = -8.",
+        "hi": "1 + ω = −ω² रखने पर (−2ω²)^3 = -8।"
+      },
+      "steps": {
+        "en": [
+          "Use 1 + ω = −ω².",
+          "(−2ω²)^3 = -8 since ω^6 = 1."
+        ],
+        "hi": [
+          "1 + ω = −ω² का उपयोग करें।",
+          "मान = -8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 254 ≡ 2 (mod 4), i^254 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 254 mod 4 = 2 होने से i^254 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 254 ≡ 2 (mod 4), i^254 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 254 mod 4 = 2 होने से i^254 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 257 ≡ 1 (mod 4), i^257 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 257 mod 4 = 1 होने से i^257 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 257 ≡ 1 (mod 4), i^257 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 257 mod 4 = 1 होने से i^257 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 + i − 1 − i = 0; the sum of any four consecutive integer powers of i is zero.",
+        "hi": "1 + i − 1 − i = 0; i की किसी भी चार क्रमागत पूर्णांक घातों का योग शून्य होता है।"
+      },
+      "steps": {
+        "en": [
+          "1 + i − 1 − i = 0; the sum of any four consecutive integer powers of i is zero."
+        ],
+        "hi": [
+          "1 + i − 1 − i = 0; i की किसी भी चार क्रमागत पूर्णांक घातों का योग शून्य होता है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Squaring gives 2 Re(z₁ z̄₂) = −2 Re(z₁ z̄₂) ⇒ Re(z₁ z̄₂) = 0, meaning z₁ ⊥ z₂.",
+        "hi": "वर्ग करने पर Re(z₁ z̄₂) = 0 मिलता है, अर्थात दोनों सदिश परस्पर लंबवत (π/2) हैं।"
+      },
+      "steps": {
+        "en": [
+          "Squaring gives 2 Re(z₁ z̄₂) = −2 Re(z₁ z̄₂) ⇒ Re(z₁ z̄₂) = 0, meaning z₁ ⊥ z₂."
+        ],
+        "hi": [
+          "वर्ग करने पर Re(z₁ z̄₂) = 0 मिलता है, अर्थात दोनों सदिश परस्पर लंबवत (π/2) हैं।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since ω³ = 1 and ω ≠ 1, factoring (ω − 1)(1 + ω + ω²) = 0 yields 1 + ω + ω² = 0.",
+        "hi": "चूँकि ω³ = 1 और ω ≠ 1, अतः 1 + ω + ω² = 0।"
+      },
+      "steps": {
+        "en": [
+          "Since ω³ = 1 and ω ≠ 1, factoring (ω − 1)(1 + ω + ω²) = 0 yields 1 + ω + ω² = 0."
+        ],
+        "hi": [
+          "चूँकि ω³ = 1 और ω ≠ 1, अतः 1 + ω + ω² = 0।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z − z₀| denotes Euclidean distance from z₀ to z, so |z − z₀| = r defines a circle.",
+        "hi": "|z − z₀| बिंदु z₀ से z की दूरी दर्शाता है, अतः यह r त्रिज्या का वृत्त है।"
+      },
+      "steps": {
+        "en": [
+          "|z − z₀| denotes Euclidean distance from z₀ to z, so |z − z₀| = r defines a circle."
+        ],
+        "hi": [
+          "|z − z₀| बिंदु z₀ से z की दूरी दर्शाता है, अतः यह r त्रिज्या का वृत्त है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(3² + 4²) = √(25) = 5.",
+        "hi": "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(3² + 4²) = √(25) = 5."
+        ],
+        "hi": [
+          "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 101 ≡ 1 (mod 4), i^101 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 101 mod 4 = 1 होने से i^101 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 101 ≡ 1 (mod 4), i^101 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 101 mod 4 = 1 होने से i^101 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(5² + 12²) = √(169) = 13.",
+        "hi": "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(5² + 12²) = √(169) = 13."
+        ],
+        "hi": [
+          "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 104 ≡ 0 (mod 4), i^104 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 104 mod 4 = 0 होने से i^104 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 104 ≡ 0 (mod 4), i^104 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 104 mod 4 = 0 होने से i^104 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(8² + 15²) = √(289) = 17.",
+        "hi": "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(8² + 15²) = √(289) = 17."
+        ],
+        "hi": [
+          "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 107 ≡ 3 (mod 4), i^107 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 107 mod 4 = 3 होने से i^107 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 107 ≡ 3 (mod 4), i^107 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 107 mod 4 = 3 होने से i^107 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(7² + 24²) = √(625) = 25.",
+        "hi": "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(7² + 24²) = √(625) = 25."
+        ],
+        "hi": [
+          "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 110 ≡ 2 (mod 4), i^110 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 110 mod 4 = 2 होने से i^110 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 110 ≡ 2 (mod 4), i^110 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 110 mod 4 = 2 होने से i^110 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 113 ≡ 1 (mod 4), i^113 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 113 mod 4 = 1 होने से i^113 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 113 ≡ 1 (mod 4), i^113 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 113 mod 4 = 1 होने से i^113 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 116 ≡ 0 (mod 4), i^116 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 116 mod 4 = 0 होने से i^116 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 116 ≡ 0 (mod 4), i^116 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 116 mod 4 = 0 होने से i^116 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 119 ≡ 3 (mod 4), i^119 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 119 mod 4 = 3 होने से i^119 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 119 ≡ 3 (mod 4), i^119 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 119 mod 4 = 3 होने से i^119 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(10² + 24²) = √(676) = 26.",
+        "hi": "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(10² + 24²) = √(676) = 26."
+        ],
+        "hi": [
+          "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 122 ≡ 2 (mod 4), i^122 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 122 mod 4 = 2 होने से i^122 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 122 ≡ 2 (mod 4), i^122 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 122 mod 4 = 2 होने से i^122 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(16² + 30²) = √(1156) = 34.",
+        "hi": "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(16² + 30²) = √(1156) = 34."
+        ],
+        "hi": [
+          "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 125 ≡ 1 (mod 4), i^125 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 125 mod 4 = 1 होने से i^125 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 125 ≡ 1 (mod 4), i^125 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 125 mod 4 = 1 होने से i^125 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(14² + 48²) = √(2500) = 50.",
+        "hi": "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(14² + 48²) = √(2500) = 50."
+        ],
+        "hi": [
+          "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 128 ≡ 0 (mod 4), i^128 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 128 mod 4 = 0 होने से i^128 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 128 ≡ 0 (mod 4), i^128 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 128 mod 4 = 0 होने से i^128 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(12² + 16²) = √(400) = 20.",
+        "hi": "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(12² + 16²) = √(400) = 20."
+        ],
+        "hi": [
+          "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 131 ≡ 3 (mod 4), i^131 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 131 mod 4 = 3 होने से i^131 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 131 ≡ 3 (mod 4), i^131 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 131 mod 4 = 3 होने से i^131 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 134 ≡ 2 (mod 4), i^134 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 134 mod 4 = 2 होने से i^134 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 134 ≡ 2 (mod 4), i^134 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 134 mod 4 = 2 होने से i^134 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 137 ≡ 1 (mod 4), i^137 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 137 mod 4 = 1 होने से i^137 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 137 ≡ 1 (mod 4), i^137 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 137 mod 4 = 1 होने से i^137 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z − 2| = |z + 2| means z is equidistant from (2, 0) and (−2, 0), which is the perpendicular bisector: the imaginary axis Re(z) = 0.",
+        "hi": "|z − 2| = |z + 2| का अर्थ है कि z, (2, 0) और (−2, 0) से समदूरस्थ है, जो काल्पनिक अक्ष (Re(z) = 0) है।"
+      },
+      "steps": {
+        "en": [
+          "Interpret |z − 2| = |z − (−2)| geometrically.",
+          "Perpendicular bisector of segment [−r, r] is Re(z) = 0."
+        ],
+        "hi": [
+          "ज्यामितीय रूप से यह लंब समद्विभाजक है।",
+          "बिंदुपथ: काल्पनिक अक्ष (Re(z) = 0)।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the triangle inequality, |z| ≤ |z − (3+4i)| + |3+4i| ≤ 1 + 5 = 6.",
+        "hi": "त्रिभुज असमानता से |z| ≤ 1 + |3+4i| = 1 + 5 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Compute center distance |3 + 4i| = 5.",
+          "Maximum |z| = 5 + 1 = 6."
+        ],
+        "hi": [
+          "केंद्र की दूरी |3+4i| = 5 निकालें।",
+          "अधिकतम मान = 6।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q078": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(27² + 36²) = √(2025) = 45.",
+        "hi": "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(27² + 36²) = √(2025) = 45."
+        ],
+        "hi": [
+          "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 260 ≡ 0 (mod 4), i^260 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 260 mod 4 = 0 होने से i^260 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 260 ≡ 0 (mod 4), i^260 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 260 mod 4 = 0 होने से i^260 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(15² + 36²) = √(1521) = 39.",
+        "hi": "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(15² + 36²) = √(1521) = 39."
+        ],
+        "hi": [
+          "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 140 ≡ 0 (mod 4), i^140 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 140 mod 4 = 0 होने से i^140 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 140 ≡ 0 (mod 4), i^140 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 140 mod 4 = 0 होने से i^140 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(24² + 45²) = √(2601) = 51.",
+        "hi": "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(24² + 45²) = √(2601) = 51."
+        ],
+        "hi": [
+          "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 143 ≡ 3 (mod 4), i^143 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 143 mod 4 = 3 होने से i^143 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 143 ≡ 3 (mod 4), i^143 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 143 mod 4 = 3 होने से i^143 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(21² + 72²) = √(5625) = 75.",
+        "hi": "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(21² + 72²) = √(5625) = 75."
+        ],
+        "hi": [
+          "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 146 ≡ 2 (mod 4), i^146 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 146 mod 4 = 2 होने से i^146 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 146 ≡ 2 (mod 4), i^146 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 146 mod 4 = 2 होने से i^146 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 149 ≡ 1 (mod 4), i^149 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 149 mod 4 = 1 होने से i^149 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 149 ≡ 1 (mod 4), i^149 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 149 mod 4 = 1 होने से i^149 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(27² + 36²) = √(2025) = 45.",
+        "hi": "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(27² + 36²) = √(2025) = 45."
+        ],
+        "hi": [
+          "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 152 ≡ 0 (mod 4), i^152 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 152 mod 4 = 0 होने से i^152 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 152 ≡ 0 (mod 4), i^152 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 152 mod 4 = 0 होने से i^152 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(3² + 4²) = √(25) = 5.",
+        "hi": "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(3² + 4²) = √(25) = 5."
+        ],
+        "hi": [
+          "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 155 ≡ 3 (mod 4), i^155 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 155 mod 4 = 3 होने से i^155 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 155 ≡ 3 (mod 4), i^155 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 155 mod 4 = 3 होने से i^155 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(5² + 12²) = √(169) = 13.",
+        "hi": "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(5² + 12²) = √(169) = 13."
+        ],
+        "hi": [
+          "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 158 ≡ 2 (mod 4), i^158 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 158 mod 4 = 2 होने से i^158 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 158 ≡ 2 (mod 4), i^158 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 158 mod 4 = 2 होने से i^158 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(8² + 15²) = √(289) = 17.",
+        "hi": "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(8² + 15²) = √(289) = 17."
+        ],
+        "hi": [
+          "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 161 ≡ 1 (mod 4), i^161 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 161 mod 4 = 1 होने से i^161 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 161 ≡ 1 (mod 4), i^161 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 161 mod 4 = 1 होने से i^161 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(7² + 24²) = √(625) = 25.",
+        "hi": "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(7² + 24²) = √(625) = 25."
+        ],
+        "hi": [
+          "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 164 ≡ 0 (mod 4), i^164 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 164 mod 4 = 0 होने से i^164 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 164 ≡ 0 (mod 4), i^164 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 164 mod 4 = 0 होने से i^164 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 167 ≡ 3 (mod 4), i^167 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 167 mod 4 = 3 होने से i^167 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 167 ≡ 3 (mod 4), i^167 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 167 mod 4 = 3 होने से i^167 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 170 ≡ 2 (mod 4), i^170 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 170 mod 4 = 2 होने से i^170 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 170 ≡ 2 (mod 4), i^170 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 170 mod 4 = 2 होने से i^170 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 173 ≡ 1 (mod 4), i^173 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 173 mod 4 = 1 होने से i^173 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 173 ≡ 1 (mod 4), i^173 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 173 mod 4 = 1 होने से i^173 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(10² + 24²) = √(676) = 26.",
+        "hi": "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(10² + 24²) = √(676) = 26."
+        ],
+        "hi": [
+          "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 176 ≡ 0 (mod 4), i^176 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 176 mod 4 = 0 होने से i^176 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 176 ≡ 0 (mod 4), i^176 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 176 mod 4 = 0 होने से i^176 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(16² + 30²) = √(1156) = 34.",
+        "hi": "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(16² + 30²) = √(1156) = 34."
+        ],
+        "hi": [
+          "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q151": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Counterclockwise rotation by π/2 multiplies by e^{iπ/2} = i: z₂ = i(1 + 2i) = −2 + 1i.",
+        "hi": "90° वामावर्त घूर्णन से z₂ = i(1 + 2i) = −2 + 1i प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiply z₁ by e^{iπ/2} = i.",
+          "z₂ = −2 + 1i."
+        ],
+        "hi": [
+          "z₁ को i से गुणा करें।",
+          "z₂ = −2 + 1i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Pairing α_k with its conjugate ᾱ_k = 1/α_k: 1/(1−α) + 1/(1−1/α) = 1. There are (5−1)/2 conjugate pairs (since 5 is odd), so the sum is (5−1)/2 = 2.",
+        "hi": "संयुग्मी युग्मों के लिए 1/(1−α) + 1/(1−1/α) = 1 होता है। कुल (5−1)/2 युग्मों का योग 2 है।"
+      },
+      "steps": {
+        "en": [
+          "Pair α_k with 1/α_k to get 1 per pair.",
+          "Total = (5−1)/2 = 2."
+        ],
+        "hi": [
+          "संयुग्मी युग्म बनाएँ।",
+          "योग = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 179 ≡ 3 (mod 4), i^179 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 179 mod 4 = 3 होने से i^179 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 179 ≡ 3 (mod 4), i^179 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 179 mod 4 = 3 होने से i^179 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(3² + 4²) = √(25) = 5.",
+        "hi": "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(3² + 4²) = √(25) = 5."
+        ],
+        "hi": [
+          "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 263 ≡ 3 (mod 4), i^263 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 263 mod 4 = 3 होने से i^263 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 263 ≡ 3 (mod 4), i^263 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 263 mod 4 = 3 होने से i^263 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(14² + 48²) = √(2500) = 50.",
+        "hi": "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(14² + 48²) = √(2500) = 50."
+        ],
+        "hi": [
+          "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 182 ≡ 2 (mod 4), i^182 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 182 mod 4 = 2 होने से i^182 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 182 ≡ 2 (mod 4), i^182 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 182 mod 4 = 2 होने से i^182 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(12² + 16²) = √(400) = 20.",
+        "hi": "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(12² + 16²) = √(400) = 20."
+        ],
+        "hi": [
+          "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 185 ≡ 1 (mod 4), i^185 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 185 mod 4 = 1 होने से i^185 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 185 ≡ 1 (mod 4), i^185 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 185 mod 4 = 1 होने से i^185 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 188 ≡ 0 (mod 4), i^188 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 188 mod 4 = 0 होने से i^188 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 188 ≡ 0 (mod 4), i^188 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 188 mod 4 = 0 होने से i^188 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 191 ≡ 3 (mod 4), i^191 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 191 mod 4 = 3 होने से i^191 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 191 ≡ 3 (mod 4), i^191 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 191 mod 4 = 3 होने से i^191 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(15² + 36²) = √(1521) = 39.",
+        "hi": "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(15² + 36²) = √(1521) = 39."
+        ],
+        "hi": [
+          "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 194 ≡ 2 (mod 4), i^194 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 194 mod 4 = 2 होने से i^194 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 194 ≡ 2 (mod 4), i^194 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 194 mod 4 = 2 होने से i^194 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(24² + 45²) = √(2601) = 51.",
+        "hi": "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(24² + 45²) = √(2601) = 51."
+        ],
+        "hi": [
+          "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 197 ≡ 1 (mod 4), i^197 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 197 mod 4 = 1 होने से i^197 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 197 ≡ 1 (mod 4), i^197 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 197 mod 4 = 1 होने से i^197 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(21² + 72²) = √(5625) = 75.",
+        "hi": "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(21² + 72²) = √(5625) = 75."
+        ],
+        "hi": [
+          "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 200 ≡ 0 (mod 4), i^200 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 200 mod 4 = 0 होने से i^200 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 200 ≡ 0 (mod 4), i^200 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 200 mod 4 = 0 होने से i^200 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 203 ≡ 3 (mod 4), i^203 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 203 mod 4 = 3 होने से i^203 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 203 ≡ 3 (mod 4), i^203 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 203 mod 4 = 3 होने से i^203 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(27² + 36²) = √(2025) = 45.",
+        "hi": "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(27² + 36²) = √(2025) = 45."
+        ],
+        "hi": [
+          "मापांक |z| = √(27² + 36²) = √(2025) = 45 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 206 ≡ 2 (mod 4), i^206 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 206 mod 4 = 2 होने से i^206 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 206 ≡ 2 (mod 4), i^206 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 206 mod 4 = 2 होने से i^206 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(3² + 4²) = √(25) = 5.",
+        "hi": "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(3² + 4²) = √(25) = 5."
+        ],
+        "hi": [
+          "मापांक |z| = √(3² + 4²) = √(25) = 5 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 209 ≡ 1 (mod 4), i^209 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 209 mod 4 = 1 होने से i^209 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 209 ≡ 1 (mod 4), i^209 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 209 mod 4 = 1 होने से i^209 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(5² + 12²) = √(169) = 13.",
+        "hi": "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(5² + 12²) = √(169) = 13."
+        ],
+        "hi": [
+          "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 212 ≡ 0 (mod 4), i^212 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 212 mod 4 = 0 होने से i^212 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 212 ≡ 0 (mod 4), i^212 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 212 mod 4 = 0 होने से i^212 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(8² + 15²) = √(289) = 17.",
+        "hi": "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(8² + 15²) = √(289) = 17."
+        ],
+        "hi": [
+          "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 215 ≡ 3 (mod 4), i^215 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 215 mod 4 = 3 होने से i^215 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 215 ≡ 3 (mod 4), i^215 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 215 mod 4 = 3 होने से i^215 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(7² + 24²) = √(625) = 25.",
+        "hi": "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(7² + 24²) = √(625) = 25."
+        ],
+        "hi": [
+          "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 218 ≡ 2 (mod 4), i^218 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 218 mod 4 = 2 होने से i^218 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 218 ≡ 2 (mod 4), i^218 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 218 mod 4 = 2 होने से i^218 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since z̄_k = 2²/z_k, |z₁z₂ + z₂z₃ + z₃z₁| = |z₁z₂z₃|·|1/z₁ + 1/z₂ + 1/z₃| = 2³ · |z̄₁ + z̄₂ + z̄₃|/2² = 2·|z₁+z₂+z₃| = 2×3 = 6.",
+        "hi": "z̄_k = 2²/z_k से |z₁z₂ + z₂z₃ + z₃z₁| = 2·|z₁ + z₂ + z₃| = 2×3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Substitute 1/z_k = z̄_k / 2².",
+          "|z₁z₂+z₂z₃+z₃z₁| = 2×3 = 6."
+        ],
+        "hi": [
+          "1/z_k = z̄_k / 2² का उपयोग करें।",
+          "मान = 6।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|(z + 1)/(z − 1)|^5 = |−1| = 1 ⇒ |z + 1| = |z − 1|, so every root lies on the imaginary axis (Re(z) = 0).",
+        "hi": "|(z + 1)/(z − 1)|^5 = 1 ⇒ |z + 1| = |z − 1|, अतः प्रत्येक मूल काल्पनिक अक्ष (Re(z) = 0) पर स्थित है।"
+      },
+      "steps": {
+        "en": [
+          "Take modulus of ((z+1)/(z−1))^n = −1.",
+          "|z+1| = |z−1| ⇒ Re(z) = 0."
+        ],
+        "hi": [
+          "((z+1)/(z−1))^n = −1 का मापांक लें।",
+          "Re(z) = 0।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(7² + 24²) = √(625) = 25.",
+        "hi": "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(7² + 24²) = √(625) = 25."
+        ],
+        "hi": [
+          "मापांक |z| = √(7² + 24²) = √(625) = 25 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(5² + 12²) = √(169) = 13.",
+        "hi": "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(5² + 12²) = √(169) = 13."
+        ],
+        "hi": [
+          "मापांक |z| = √(5² + 12²) = √(169) = 13 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 272 ≡ 0 (mod 4), i^272 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 272 mod 4 = 0 होने से i^272 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 272 ≡ 0 (mod 4), i^272 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 272 mod 4 = 0 होने से i^272 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 266 ≡ 2 (mod 4), i^266 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 266 mod 4 = 2 होने से i^266 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 266 ≡ 2 (mod 4), i^266 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 266 mod 4 = 2 होने से i^266 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 2 = 18."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 2 = 18।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(8² + 15²) = √(289) = 17.",
+        "hi": "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(8² + 15²) = √(289) = 17."
+        ],
+        "hi": [
+          "मापांक |z| = √(8² + 15²) = √(289) = 17 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 269 ≡ 1 (mod 4), i^269 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 269 mod 4 = 1 होने से i^269 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 269 ≡ 1 (mod 4), i^269 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 269 mod 4 = 1 होने से i^269 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 221 ≡ 1 (mod 4), i^221 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 221 mod 4 = 1 होने से i^221 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 221 ≡ 1 (mod 4), i^221 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 221 mod 4 = 1 होने से i^221 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 3 = 3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 3 = 3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 224 ≡ 0 (mod 4), i^224 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 224 mod 4 = 0 होने से i^224 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 224 ≡ 0 (mod 4), i^224 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 224 mod 4 = 0 होने से i^224 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 3 = 16/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 3 = 16/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(6² + 8²) = √(100) = 10.",
+        "hi": "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(6² + 8²) = √(100) = 10."
+        ],
+        "hi": [
+          "मापांक |z| = √(6² + 8²) = √(100) = 10 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 227 ≡ 3 (mod 4), i^227 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 227 mod 4 = 3 होने से i^227 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 227 ≡ 3 (mod 4), i^227 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 227 mod 4 = 3 होने से i^227 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 3 = 25/3."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 3 = 25/3।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(10² + 24²) = √(676) = 26.",
+        "hi": "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(10² + 24²) = √(676) = 26."
+        ],
+        "hi": [
+          "मापांक |z| = √(10² + 24²) = √(676) = 26 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 230 ≡ 2 (mod 4), i^230 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 230 mod 4 = 2 होने से i^230 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 230 ≡ 2 (mod 4), i^230 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 230 mod 4 = 2 होने से i^230 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 3 = 12."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 3 = 12।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Modulus is |z| = √(16² + 30²) = √(1156) = 34.",
+        "hi": "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(16² + 30²) = √(1156) = 34."
+        ],
+        "hi": [
+          "मापांक |z| = √(16² + 30²) = √(1156) = 34 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 233 ≡ 1 (mod 4), i^233 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 233 mod 4 = 1 होने से i^233 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 233 ≡ 1 (mod 4), i^233 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 233 mod 4 = 1 होने से i^233 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 4 = 9/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 4 = 9/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(14² + 48²) = √(2500) = 50.",
+        "hi": "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(14² + 48²) = √(2500) = 50."
+        ],
+        "hi": [
+          "मापांक |z| = √(14² + 48²) = √(2500) = 50 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 236 ≡ 0 (mod 4), i^236 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 236 mod 4 = 0 होने से i^236 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 236 ≡ 0 (mod 4), i^236 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 236 mod 4 = 0 होने से i^236 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 4 = 4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 4 = 4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(5²) = 25/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(5²) = 25/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(12² + 16²) = √(400) = 20.",
+        "hi": "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(12² + 16²) = √(400) = 20."
+        ],
+        "hi": [
+          "मापांक |z| = √(12² + 16²) = √(400) = 20 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 239 ≡ 3 (mod 4), i^239 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 239 mod 4 = 3 होने से i^239 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 239 ≡ 3 (mod 4), i^239 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 239 mod 4 = 3 होने से i^239 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 4 = 25/4."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 4 = 25/4।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(6²) = 18."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(6²) = 18 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Modulus is |z| = √(18² + 24²) = √(900) = 30.",
+        "hi": "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(18² + 24²) = √(900) = 30."
+        ],
+        "hi": [
+          "मापांक |z| = √(18² + 24²) = √(900) = 30 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 242 ≡ 2 (mod 4), i^242 = i^2 = −1.",
+        "hi": "i⁴ = 1 तथा 242 mod 4 = 2 होने से i^242 = −1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 242 ≡ 2 (mod 4), i^242 = i^2 = −1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 242 mod 4 = 2 होने से i^242 = −1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^12 + (−ω)^12 = (−1)^12(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^12 + (−ω)^12 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 6² / 4 = 9."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 6² / 4 = 9।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(7²) = 49/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(7²) = 49/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(9² + 12²) = √(225) = 15.",
+        "hi": "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(9² + 12²) = √(225) = 15."
+        ],
+        "hi": [
+          "मापांक |z| = √(9² + 12²) = √(225) = 15 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 245 ≡ 1 (mod 4), i^245 = i^1 = i.",
+        "hi": "i⁴ = 1 तथा 245 mod 4 = 1 होने से i^245 = i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 245 ≡ 1 (mod 4), i^245 = i^1 = i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 245 mod 4 = 1 होने से i^245 = i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^3 + (−ω)^3 = (−1)^3(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^3 + (−ω)^3 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 3² / 2 = 9/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 3² / 2 = 9/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(2²) = 2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(2²) = 2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(15² + 36²) = √(1521) = 39.",
+        "hi": "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(15² + 36²) = √(1521) = 39."
+        ],
+        "hi": [
+          "मापांक |z| = √(15² + 36²) = √(1521) = 39 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 248 ≡ 0 (mod 4), i^248 = i^0 = 1.",
+        "hi": "i⁴ = 1 तथा 248 mod 4 = 0 होने से i^248 = 1।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 248 ≡ 0 (mod 4), i^248 = i^0 = 1."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 248 mod 4 = 0 होने से i^248 = 1।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^6 + (−ω)^6 = (−1)^6(1 + 1) = 2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^6 + (−ω)^6 = 2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 4² / 2 = 8."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 4² / 2 = 8।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(3²) = 9/2."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(3²) = 9/2 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Modulus is |z| = √(24² + 45²) = √(2601) = 51.",
+        "hi": "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(24² + 45²) = √(2601) = 51."
+        ],
+        "hi": [
+          "मापांक |z| = √(24² + 45²) = √(2601) = 51 होगा।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since i⁴ = 1 and 251 ≡ 3 (mod 4), i^251 = i^3 = −i.",
+        "hi": "i⁴ = 1 तथा 251 mod 4 = 3 होने से i^251 = −i।"
+      },
+      "steps": {
+        "en": [
+          "Since i⁴ = 1 and 251 ≡ 3 (mod 4), i^251 = i^3 = −i."
+        ],
+        "hi": [
+          "i⁴ = 1 तथा 251 mod 4 = 3 होने से i^251 = −i।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2.",
+        "hi": "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+      },
+      "steps": {
+        "en": [
+          "Using 1 + ω = −ω² and 1 + ω² = −ω, expression = (−ω²)^9 + (−ω)^9 = (−1)^9(1 + 1) = -2."
+        ],
+        "hi": [
+          "1 + ω = −ω² तथा 1 + ω² = −ω रखने पर (−ω²)^9 + (−ω)^9 = -2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2.",
+        "hi": "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+      },
+      "steps": {
+        "en": [
+          "|z₁² / z̄₂| = |z₁|² / |z̄₂| = 5² / 2 = 25/2."
+        ],
+        "hi": [
+          "|z₁² / z̄₂| = |z₁|² / |z₂| = 5² / 2 = 25/2।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8.",
+        "hi": "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+      },
+      "steps": {
+        "en": [
+          "The vectors from z to z+iz (length |iz|=|z|) and from iz to z+iz (length |z|) are perpendicular, forming a right isosceles triangle of area ½|z|² = ½(4²) = 8."
+        ],
+        "hi": [
+          "बिंदु z, iz और z+iz एक समकोण समद्विबाहु त्रिभुज बनाते हैं जिसका क्षेत्रफल ½|z|² = ½(4²) = 8 है।"
+        ]
+      }
+    },
+    "maths-complex-numbers_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Modulus is |z| = √(21² + 72²) = √(5625) = 75.",
+        "hi": "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+      },
+      "steps": {
+        "en": [
+          "Modulus is |z| = √(21² + 72²) = √(5625) = 75."
+        ],
+        "hi": [
+          "मापांक |z| = √(21² + 72²) = √(5625) = 75 होगा।"
+        ]
+      }
+    }
+  }
+};
+})(window);

@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-alcohols-phenols-and-ethers"]={"questions": [{"id": "chemistry-alcohols-phenols-and-ethers_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.45 and pK_a2 = 8.83. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.45 व pK_a2 = 8.83 है। विलयन का pH होगा:"}, "options": [{"en": "8.83", "hi": "8.83"}, {"en": "5.94", "hi": "5.94"}, {"en": "5.45", "hi": "5.45"}, {"en": "7.14", "hi": "7.14"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 320 K to 877 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 320 K से 877 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "5.911", "hi": "5.911"}, {"en": "2.205", "hi": "2.205"}, {"en": "4.411", "hi": "4.411"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.09 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.09 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.4", "hi": "18.4"}, {"en": "36.9", "hi": "36.9"}, {"en": "73.8", "hi": "73.8"}, {"en": "41.4", "hi": "41.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.9", "hi": "1.9"}, {"en": "2.8", "hi": "2.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 113 mL of 0.6 M HCl with 89 mL of 0.72 M HCl yields final molarity:", "hi": "[JEE Main] 113 mL, 0.6 M HCl को 89 mL, 0.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.392 M", "hi": "0.392 M"}, {"en": "0.653 M", "hi": "0.653 M"}, {"en": "0.903 M", "hi": "0.903 M"}, {"en": "0.66 M", "hi": "0.66 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.69 and pK_a2 = 11.76. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.69 व pK_a2 = 11.76 है। विलयन का pH होगा:"}, "options": [{"en": "6.69", "hi": "6.69"}, {"en": "8.02", "hi": "8.02"}, {"en": "9.22", "hi": "9.22"}, {"en": "11.76", "hi": "11.76"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 391 K to 699 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 391 K से 699 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.386", "hi": "3.386"}, {"en": "8.273", "hi": "8.273"}, {"en": "6.773", "hi": "6.773"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "105.0", "hi": "105.0"}, {"en": "52.5", "hi": "52.5"}, {"en": "26.2", "hi": "26.2"}, {"en": "57.0", "hi": "57.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.32", "hi": "1.32"}, {"en": "1.72", "hi": "1.72"}, {"en": "1.24", "hi": "1.24"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 199 mL of 0.22 M HCl with 381 mL of 2.32 M HCl yields final molarity:", "hi": "[JEE Main] 199 mL, 0.22 M HCl को 381 mL, 2.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.849 M", "hi": "1.849 M"}, {"en": "1.27 M", "hi": "1.27 M"}, {"en": "0.959 M", "hi": "0.959 M"}, {"en": "1.599 M", "hi": "1.599 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.3 and pK_a2 = 9.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.3 व pK_a2 = 9.86 है। विलयन का pH होगा:"}, "options": [{"en": "6.58", "hi": "6.58"}, {"en": "5.38", "hi": "5.38"}, {"en": "9.86", "hi": "9.86"}, {"en": "3.3", "hi": "3.3"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 416 K to 851 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 416 K से 851 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.773", "hi": "2.773"}, {"en": "7.067", "hi": "7.067"}, {"en": "8.567", "hi": "8.567"}, {"en": "3.534", "hi": "3.534"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.8", "hi": "13.8"}, {"en": "6.9", "hi": "6.9"}, {"en": "11.4", "hi": "11.4"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.81", "hi": "1.81"}, {"en": "2.22", "hi": "2.22"}, {"en": "2.62", "hi": "2.62"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 424 mL of 0.57 M HCl with 383 mL of 1.58 M HCl yields final molarity:", "hi": "[JEE Main] 424 mL, 0.57 M HCl को 383 mL, 1.58 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.075 M", "hi": "1.075 M"}, {"en": "1.049 M", "hi": "1.049 M"}, {"en": "1.299 M", "hi": "1.299 M"}, {"en": "0.629 M", "hi": "0.629 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.84 and pK_a2 = 10.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.84 व pK_a2 = 10.86 है। विलयन का pH होगा:"}, "options": [{"en": "6.65", "hi": "6.65"}, {"en": "10.86", "hi": "10.86"}, {"en": "7.85", "hi": "7.85"}, {"en": "4.84", "hi": "4.84"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 370 K to 847 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 370 K से 847 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.886", "hi": "7.886"}, {"en": "17.272", "hi": "17.272"}, {"en": "15.772", "hi": "15.772"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.9", "hi": "30.9"}, {"en": "26.4", "hi": "26.4"}, {"en": "52.8", "hi": "52.8"}, {"en": "13.2", "hi": "13.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.98", "hi": "1.98"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.49", "hi": "1.49"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 444 mL of 1.31 M HCl with 481 mL of 0.59 M HCl yields final molarity:", "hi": "[JEE Main] 444 mL, 1.31 M HCl को 481 mL, 0.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.186 M", "hi": "1.186 M"}, {"en": "0.936 M", "hi": "0.936 M"}, {"en": "0.95 M", "hi": "0.95 M"}, {"en": "0.562 M", "hi": "0.562 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.39 and pK_a2 = 8.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.39 व pK_a2 = 8.33 है। विलयन का pH होगा:"}, "options": [{"en": "6.86", "hi": "6.86"}, {"en": "5.66", "hi": "5.66"}, {"en": "5.39", "hi": "5.39"}, {"en": "8.33", "hi": "8.33"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 350 K to 854 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 350 K से 854 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.121", "hi": "15.121"}, {"en": "13.621", "hi": "13.621"}, {"en": "6.811", "hi": "6.811"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.1", "hi": "4.1"}, {"en": "2.0", "hi": "2.0"}, {"en": "8.6", "hi": "8.6"}, {"en": "8.2", "hi": "8.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 78% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 78% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.78", "hi": "1.78"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.16", "hi": "2.16"}, {"en": "2.56", "hi": "2.56"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 444 mL of 1.9 M HCl with 376 mL of 1.39 M HCl yields final molarity:", "hi": "[JEE Main] 444 mL, 1.9 M HCl को 376 mL, 1.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.666 M", "hi": "1.666 M"}, {"en": "1.0 M", "hi": "1.0 M"}, {"en": "1.916 M", "hi": "1.916 M"}, {"en": "1.645 M", "hi": "1.645 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.18 and pK_a2 = 8.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.18 व pK_a2 = 8.29 है। विलयन का pH होगा:"}, "options": [{"en": "8.29", "hi": "8.29"}, {"en": "6.03", "hi": "6.03"}, {"en": "6.18", "hi": "6.18"}, {"en": "7.23", "hi": "7.23"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 352 K to 747 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 352 K से 747 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.397", "hi": "10.397"}, {"en": "16.04", "hi": "16.04"}, {"en": "8.02", "hi": "8.02"}, {"en": "17.54", "hi": "17.54"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.26 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.26 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.2", "hi": "2.2"}, {"en": "4.4", "hi": "4.4"}, {"en": "8.9", "hi": "8.9"}, {"en": "8.8", "hi": "8.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.36", "hi": "3.36"}, {"en": "1.92", "hi": "1.92"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.76", "hi": "3.76"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 398 mL of 1.64 M HCl with 288 mL of 1.11 M HCl yields final molarity:", "hi": "[JEE Main] 398 mL, 1.64 M HCl को 288 mL, 1.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.85 M", "hi": "0.85 M"}, {"en": "1.375 M", "hi": "1.375 M"}, {"en": "1.417 M", "hi": "1.417 M"}, {"en": "1.667 M", "hi": "1.667 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.6 and pK_a2 = 9.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.6 व pK_a2 = 9.15 है। विलयन का pH होगा:"}, "options": [{"en": "9.15", "hi": "9.15"}, {"en": "7.38", "hi": "7.38"}, {"en": "5.6", "hi": "5.6"}, {"en": "6.18", "hi": "6.18"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 423 K to 678 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 423 K से 678 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "10.47", "hi": "10.47"}, {"en": "11.97", "hi": "11.97"}, {"en": "6.931", "hi": "6.931"}, {"en": "5.235", "hi": "5.235"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.08 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.08 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "73.2", "hi": "73.2"}, {"en": "36.6", "hi": "36.6"}, {"en": "18.3", "hi": "18.3"}, {"en": "41.1", "hi": "41.1"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.2", "hi": "1.2"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 454 mL of 1.71 M HCl with 279 mL of 1.51 M HCl yields final molarity:", "hi": "[JEE Main] 454 mL, 1.71 M HCl को 279 mL, 1.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.61 M", "hi": "1.61 M"}, {"en": "0.98 M", "hi": "0.98 M"}, {"en": "1.634 M", "hi": "1.634 M"}, {"en": "1.884 M", "hi": "1.884 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.37 and pK_a2 = 12.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.37 व pK_a2 = 12.05 है। विलयन का pH होगा:"}, "options": [{"en": "6.51", "hi": "6.51"}, {"en": "12.05", "hi": "12.05"}, {"en": "3.37", "hi": "3.37"}, {"en": "7.71", "hi": "7.71"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 311 K to 522 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 311 K से 522 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "11.253", "hi": "11.253"}, {"en": "6.592", "hi": "6.592"}, {"en": "12.753", "hi": "12.753"}, {"en": "5.627", "hi": "5.627"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.9", "hi": "27.9"}, {"en": "11.7", "hi": "11.7"}, {"en": "46.8", "hi": "46.8"}, {"en": "23.4", "hi": "23.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 31% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 31% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.31", "hi": "1.31"}, {"en": "1.22", "hi": "1.22"}, {"en": "1.62", "hi": "1.62"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 220 mL of 0.97 M HCl with 347 mL of 0.41 M HCl yields final molarity:", "hi": "[JEE Main] 220 mL, 0.97 M HCl को 347 mL, 0.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.627 M", "hi": "0.627 M"}, {"en": "0.877 M", "hi": "0.877 M"}, {"en": "0.69 M", "hi": "0.69 M"}, {"en": "0.376 M", "hi": "0.376 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.14 and pK_a2 = 8.66. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.14 व pK_a2 = 8.66 है। विलयन का pH होगा:"}, "options": [{"en": "8.66", "hi": "8.66"}, {"en": "5.9", "hi": "5.9"}, {"en": "4.7", "hi": "4.7"}, {"en": "3.14", "hi": "3.14"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 399 K to 625 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 399 K से 625 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "10.631", "hi": "10.631"}, {"en": "12.131", "hi": "12.131"}, {"en": "6.592", "hi": "6.592"}, {"en": "5.316", "hi": "5.316"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.96 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.96 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.6", "hi": "32.6"}, {"en": "8.2", "hi": "8.2"}, {"en": "16.3", "hi": "16.3"}, {"en": "20.8", "hi": "20.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.88", "hi": "2.88"}, {"en": "1.76", "hi": "1.76"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.28", "hi": "3.28"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 331 mL of 1.68 M HCl with 377 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 331 mL, 1.68 M HCl को 377 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.579 M", "hi": "1.579 M"}, {"en": "1.329 M", "hi": "1.329 M"}, {"en": "1.35 M", "hi": "1.35 M"}, {"en": "0.797 M", "hi": "0.797 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.38 and pK_a2 = 11.57. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.38 व pK_a2 = 11.57 है। विलयन का pH होगा:"}, "options": [{"en": "8.97", "hi": "8.97"}, {"en": "7.77", "hi": "7.77"}, {"en": "6.38", "hi": "6.38"}, {"en": "11.57", "hi": "11.57"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 366 K to 753 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 366 K से 753 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "11.496", "hi": "11.496"}, {"en": "12.996", "hi": "12.996"}, {"en": "7.167", "hi": "7.167"}, {"en": "5.748", "hi": "5.748"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "12.9", "hi": "12.9"}, {"en": "17.4", "hi": "17.4"}, {"en": "25.8", "hi": "25.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.14", "hi": "1.14"}, {"en": "2.08", "hi": "2.08"}, {"en": "1.54", "hi": "1.54"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 374 mL of 0.54 M HCl with 440 mL of 2.26 M HCl yields final molarity:", "hi": "[JEE Main] 374 mL, 0.54 M HCl को 440 mL, 2.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.882 M", "hi": "0.882 M"}, {"en": "1.72 M", "hi": "1.72 M"}, {"en": "1.4 M", "hi": "1.4 M"}, {"en": "1.47 M", "hi": "1.47 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.72 and pK_a2 = 9.35. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.72 व pK_a2 = 9.35 है। विलयन का pH होगा:"}, "options": [{"en": "9.35", "hi": "9.35"}, {"en": "7.04", "hi": "7.04"}, {"en": "5.84", "hi": "5.84"}, {"en": "4.72", "hi": "4.72"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 352 K to 695 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 352 K से 695 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.72", "hi": "8.72"}, {"en": "3.61", "hi": "3.61"}, {"en": "7.22", "hi": "7.22"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "10.6", "hi": "10.6"}, {"en": "5.3", "hi": "5.3"}, {"en": "9.8", "hi": "9.8"}, {"en": "2.6", "hi": "2.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.8", "hi": "0.8"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.2", "hi": "1.2"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 177 mL of 2.28 M HCl with 228 mL of 1.35 M HCl yields final molarity:", "hi": "[JEE Main] 177 mL, 2.28 M HCl को 228 mL, 1.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.756 M", "hi": "1.756 M"}, {"en": "2.006 M", "hi": "2.006 M"}, {"en": "1.054 M", "hi": "1.054 M"}, {"en": "1.815 M", "hi": "1.815 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.25 and pK_a2 = 11.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.25 व pK_a2 = 11.82 है। विलयन का pH होगा:"}, "options": [{"en": "7.54", "hi": "7.54"}, {"en": "3.25", "hi": "3.25"}, {"en": "11.82", "hi": "11.82"}, {"en": "6.34", "hi": "6.34"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 296 K to 687 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 296 K से 687 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "14.362", "hi": "14.362"}, {"en": "7.181", "hi": "7.181"}, {"en": "15.862", "hi": "15.862"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "96.0", "hi": "96.0"}, {"en": "45.8", "hi": "45.8"}, {"en": "91.5", "hi": "91.5"}, {"en": "183.0", "hi": "183.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.82", "hi": "1.82"}, {"en": "2.22", "hi": "2.22"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.61", "hi": "1.61"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 324 mL of 1.31 M HCl with 210 mL of 0.74 M HCl yields final molarity:", "hi": "[JEE Main] 324 mL, 1.31 M HCl को 210 mL, 0.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.086 M", "hi": "1.086 M"}, {"en": "1.025 M", "hi": "1.025 M"}, {"en": "1.336 M", "hi": "1.336 M"}, {"en": "0.652 M", "hi": "0.652 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.28 and pK_a2 = 10.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.28 व pK_a2 = 10.06 है। विलयन का pH होगा:"}, "options": [{"en": "5.47", "hi": "5.47"}, {"en": "3.28", "hi": "3.28"}, {"en": "6.67", "hi": "6.67"}, {"en": "10.06", "hi": "10.06"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 280 K to 635 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 280 K से 635 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.959", "hi": "8.959"}, {"en": "15.1", "hi": "15.1"}, {"en": "7.55", "hi": "7.55"}, {"en": "16.6", "hi": "16.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "157.6", "hi": "157.6"}, {"en": "78.8", "hi": "78.8"}, {"en": "39.4", "hi": "39.4"}, {"en": "83.3", "hi": "83.3"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.12", "hi": "2.12"}, {"en": "1.76", "hi": "1.76"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.52", "hi": "2.52"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 212 mL of 0.97 M HCl with 229 mL of 1.26 M HCl yields final molarity:", "hi": "[JEE Main] 212 mL, 0.97 M HCl को 229 mL, 1.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.121 M", "hi": "1.121 M"}, {"en": "0.673 M", "hi": "0.673 M"}, {"en": "1.371 M", "hi": "1.371 M"}, {"en": "1.115 M", "hi": "1.115 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.58 and pK_a2 = 12.46. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.58 व pK_a2 = 12.46 है। विलयन का pH होगा:"}, "options": [{"en": "7.82", "hi": "7.82"}, {"en": "9.02", "hi": "9.02"}, {"en": "5.58", "hi": "5.58"}, {"en": "12.46", "hi": "12.46"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 338 K to 513 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 338 K से 513 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.449", "hi": "3.449"}, {"en": "8.398", "hi": "8.398"}, {"en": "4.394", "hi": "4.394"}, {"en": "6.898", "hi": "6.898"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "1.6 (alt 1)", "hi": "1.6 (alt 1)"}, {"en": "1.2", "hi": "1.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q079", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 126 mL of 2.05 M HCl with 494 mL of 0.76 M HCl yields final molarity:", "hi": "[JEE Main] 126 mL, 2.05 M HCl को 494 mL, 0.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.022 M", "hi": "1.022 M"}, {"en": "1.272 M", "hi": "1.272 M"}, {"en": "0.613 M", "hi": "0.613 M"}, {"en": "1.405 M", "hi": "1.405 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.16 and pK_a2 = 11.07. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.16 व pK_a2 = 11.07 है। विलयन का pH होगा:"}, "options": [{"en": "8.62", "hi": "8.62"}, {"en": "11.07", "hi": "11.07"}, {"en": "7.42", "hi": "7.42"}, {"en": "6.16", "hi": "6.16"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 303 K to 846 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 303 K से 846 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.967", "hi": "5.967"}, {"en": "4.467", "hi": "4.467"}, {"en": "1.386", "hi": "1.386"}, {"en": "2.233", "hi": "2.233"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.2", "hi": "24.2"}, {"en": "19.7", "hi": "19.7"}, {"en": "39.4", "hi": "39.4"}, {"en": "9.8", "hi": "9.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q083", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "0.98", "hi": "0.98"}, {"en": "1.19", "hi": "1.19"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 167 mL of 2.29 M HCl with 408 mL of 1.19 M HCl yields final molarity:", "hi": "[JEE Main] 167 mL, 2.29 M HCl को 408 mL, 1.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.509 M", "hi": "1.509 M"}, {"en": "1.74 M", "hi": "1.74 M"}, {"en": "1.759 M", "hi": "1.759 M"}, {"en": "0.905 M", "hi": "0.905 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.73 and pK_a2 = 11.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.73 व pK_a2 = 11.14 है। विलयन का pH होगा:"}, "options": [{"en": "6.73", "hi": "6.73"}, {"en": "7.74", "hi": "7.74"}, {"en": "11.14", "hi": "11.14"}, {"en": "8.94", "hi": "8.94"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 423 K to 533 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 423 K से 533 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.932", "hi": "6.932"}, {"en": "5.545", "hi": "5.545"}, {"en": "3.466", "hi": "3.466"}, {"en": "8.432", "hi": "8.432"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.3", "hi": "32.3"}, {"en": "13.9", "hi": "13.9"}, {"en": "27.8", "hi": "27.8"}, {"en": "55.6", "hi": "55.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 85% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 85% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.45", "hi": "1.45"}, {"en": "1.85", "hi": "1.85"}, {"en": "2.7", "hi": "2.7"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 336 mL of 2.38 M HCl with 318 mL of 0.82 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 2.38 M HCl को 318 mL, 0.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.6 M", "hi": "1.6 M"}, {"en": "0.973 M", "hi": "0.973 M"}, {"en": "1.621 M", "hi": "1.621 M"}, {"en": "1.871 M", "hi": "1.871 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.4 and pK_a2 = 10.01. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.4 व pK_a2 = 10.01 है। विलयन का pH होगा:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "5.51", "hi": "5.51"}, {"en": "10.01", "hi": "10.01"}, {"en": "3.4", "hi": "3.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 256 K to 569 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 256 K से 569 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.277", "hi": "3.277"}, {"en": "2.079", "hi": "2.079"}, {"en": "4.777", "hi": "4.777"}, {"en": "1.639", "hi": "1.639"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "24.5", "hi": "24.5"}, {"en": "40.0", "hi": "40.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 50% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 50% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.1", "hi": "1.1"}, {"en": "1.5", "hi": "1.5"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.5 (alt 1)", "hi": "1.5 (alt 1)"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 225 mL of 0.96 M HCl with 361 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 225 mL, 0.96 M HCl को 361 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.785 M", "hi": "0.785 M"}, {"en": "0.321 M", "hi": "0.321 M"}, {"en": "0.615 M", "hi": "0.615 M"}, {"en": "0.535 M", "hi": "0.535 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.82 and pK_a2 = 9.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.82 व pK_a2 = 9.16 है। विलयन का pH होगा:"}, "options": [{"en": "4.82", "hi": "4.82"}, {"en": "9.16", "hi": "9.16"}, {"en": "5.79", "hi": "5.79"}, {"en": "6.99", "hi": "6.99"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 305 K to 528 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 305 K से 528 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "11.23", "hi": "11.23"}, {"en": "4.865", "hi": "4.865"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.6 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.6 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.1", "hi": "5.1"}, {"en": "14.7", "hi": "14.7"}, {"en": "20.4", "hi": "20.4"}, {"en": "10.2", "hi": "10.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 67% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 67% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.34", "hi": "2.34"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.67", "hi": "1.67"}, {"en": "1.27", "hi": "1.27"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 279 mL of 0.23 M HCl with 68 mL of 0.17 M HCl yields final molarity:", "hi": "[JEE Main] 279 mL, 0.23 M HCl को 68 mL, 0.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.131 M", "hi": "0.131 M"}, {"en": "0.468 M", "hi": "0.468 M"}, {"en": "0.218 M", "hi": "0.218 M"}, {"en": "0.2 M", "hi": "0.2 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.71 and pK_a2 = 9.66. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.71 व pK_a2 = 9.66 है। विलयन का pH होगा:"}, "options": [{"en": "4.71", "hi": "4.71"}, {"en": "7.19", "hi": "7.19"}, {"en": "9.66", "hi": "9.66"}, {"en": "5.99", "hi": "5.99"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 407 K to 781 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 407 K से 781 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "13.847", "hi": "13.847"}, {"en": "8.959", "hi": "8.959"}, {"en": "15.347", "hi": "15.347"}, {"en": "6.923", "hi": "6.923"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.7", "hi": "15.7"}, {"en": "5.6", "hi": "5.6"}, {"en": "11.2", "hi": "11.2"}, {"en": "22.4", "hi": "22.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.78", "hi": "1.78"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 187 mL of 0.4 M HCl with 315 mL of 0.52 M HCl yields final molarity:", "hi": "[JEE Main] 187 mL, 0.4 M HCl को 315 mL, 0.52 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.46 M", "hi": "0.46 M"}, {"en": "0.475 M", "hi": "0.475 M"}, {"en": "0.725 M", "hi": "0.725 M"}, {"en": "0.285 M", "hi": "0.285 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.17 and pK_a2 = 9.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.17 व pK_a2 = 9.63 है। विलयन का pH होगा:"}, "options": [{"en": "5.7", "hi": "5.7"}, {"en": "4.17", "hi": "4.17"}, {"en": "9.63", "hi": "9.63"}, {"en": "6.9", "hi": "6.9"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 433 K to 583 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 433 K से 583 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.833", "hi": "1.833"}, {"en": "5.165", "hi": "5.165"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.665", "hi": "3.665"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "5.4", "hi": "5.4"}, {"en": "21.6", "hi": "21.6"}, {"en": "10.8", "hi": "10.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.17", "hi": "1.17"}, {"en": "0.77", "hi": "0.77"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 105 mL of 1.73 M HCl with 95 mL of 1.08 M HCl yields final molarity:", "hi": "[JEE Main] 105 mL, 1.73 M HCl को 95 mL, 1.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.671 M", "hi": "1.671 M"}, {"en": "1.405 M", "hi": "1.405 M"}, {"en": "0.853 M", "hi": "0.853 M"}, {"en": "1.421 M", "hi": "1.421 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.36 and pK_a2 = 10.0. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.36 व pK_a2 = 10.0 है। विलयन का pH होगा:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "3.36", "hi": "3.36"}, {"en": "6.68", "hi": "6.68"}, {"en": "5.48", "hi": "5.48"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 358 K to 582 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 358 K से 582 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.781", "hi": "3.781"}, {"en": "9.062", "hi": "9.062"}, {"en": "5.375", "hi": "5.375"}, {"en": "7.562", "hi": "7.562"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "56.2", "hi": "56.2"}, {"en": "14.1", "hi": "14.1"}, {"en": "28.1", "hi": "28.1"}, {"en": "32.6", "hi": "32.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "0.92", "hi": "0.92"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 341 mL of 0.98 M HCl with 260 mL of 1.13 M HCl yields final molarity:", "hi": "[JEE Main] 341 mL, 0.98 M HCl को 260 mL, 1.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.295 M", "hi": "1.295 M"}, {"en": "0.627 M", "hi": "0.627 M"}, {"en": "1.045 M", "hi": "1.045 M"}, {"en": "1.055 M", "hi": "1.055 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.83 and pK_a2 = 10.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.83 व pK_a2 = 10.68 है। विलयन का pH होगा:"}, "options": [{"en": "6.55", "hi": "6.55"}, {"en": "7.75", "hi": "7.75"}, {"en": "10.68", "hi": "10.68"}, {"en": "4.83", "hi": "4.83"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 287 K to 595 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 287 K से 595 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.959", "hi": "8.959"}, {"en": "14.427", "hi": "14.427"}, {"en": "15.927", "hi": "15.927"}, {"en": "7.213", "hi": "7.213"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "9.5", "hi": "9.5"}, {"en": "4.8", "hi": "4.8"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.78", "hi": "2.78"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 494 mL of 0.65 M HCl with 480 mL of 2.33 M HCl yields final molarity:", "hi": "[JEE Main] 494 mL, 0.65 M HCl को 480 mL, 2.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.728 M", "hi": "1.728 M"}, {"en": "0.887 M", "hi": "0.887 M"}, {"en": "1.49 M", "hi": "1.49 M"}, {"en": "1.478 M", "hi": "1.478 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.38 and pK_a2 = 9.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.38 व pK_a2 = 9.06 है। विलयन का pH होगा:"}, "options": [{"en": "9.06", "hi": "9.06"}, {"en": "6.38", "hi": "6.38"}, {"en": "7.72", "hi": "7.72"}, {"en": "6.52", "hi": "6.52"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 303 K to 864 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 303 K से 864 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.477", "hi": "12.477"}, {"en": "10.954", "hi": "10.954"}, {"en": "21.907", "hi": "21.907"}, {"en": "23.407", "hi": "23.407"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.78 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.78 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.4", "hi": "26.4"}, {"en": "17.7", "hi": "17.7"}, {"en": "6.6", "hi": "6.6"}, {"en": "13.2", "hi": "13.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.52", "hi": "1.52"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.84", "hi": "2.84"}, {"en": "1.92", "hi": "1.92"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 53 mL of 2.31 M HCl with 498 mL of 1.82 M HCl yields final molarity:", "hi": "[JEE Main] 53 mL, 2.31 M HCl को 498 mL, 1.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.867 M", "hi": "1.867 M"}, {"en": "2.065 M", "hi": "2.065 M"}, {"en": "1.12 M", "hi": "1.12 M"}, {"en": "2.117 M", "hi": "2.117 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.46 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.46 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "8.63", "hi": "8.63"}, {"en": "6.04", "hi": "6.04"}, {"en": "4.84", "hi": "4.84"}, {"en": "3.46", "hi": "3.46"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 271 K to 733 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 271 K से 733 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.478", "hi": "6.478"}, {"en": "5.493", "hi": "5.493"}, {"en": "12.956", "hi": "12.956"}, {"en": "14.456", "hi": "14.456"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.3", "hi": "55.3"}, {"en": "27.6", "hi": "27.6"}, {"en": "59.8", "hi": "59.8"}, {"en": "110.6", "hi": "110.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.95", "hi": "2.95"}, {"en": "1.65", "hi": "1.65"}, {"en": "2.55", "hi": "2.55"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 411 mL of 2.17 M HCl with 287 mL of 0.93 M HCl yields final molarity:", "hi": "[JEE Main] 411 mL, 2.17 M HCl को 287 mL, 0.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.996 M", "hi": "0.996 M"}, {"en": "1.55 M", "hi": "1.55 M"}, {"en": "1.91 M", "hi": "1.91 M"}, {"en": "1.66 M", "hi": "1.66 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.8 and pK_a2 = 8.21. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.8 व pK_a2 = 8.21 है। विलयन का pH होगा:"}, "options": [{"en": "8.21", "hi": "8.21"}, {"en": "4.31", "hi": "4.31"}, {"en": "2.8", "hi": "2.8"}, {"en": "5.51", "hi": "5.51"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 368 K to 606 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 368 K से 606 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.388", "hi": "5.388"}, {"en": "7.784", "hi": "7.784"}, {"en": "10.776", "hi": "10.776"}, {"en": "12.276", "hi": "12.276"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "3.9", "hi": "3.9"}, {"en": "15.6", "hi": "15.6"}, {"en": "12.3", "hi": "12.3"}, {"en": "7.8", "hi": "7.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.88", "hi": "1.88"}, {"en": "3.24", "hi": "3.24"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.64", "hi": "3.64"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 318 mL of 1.07 M HCl with 449 mL of 1.52 M HCl yields final molarity:", "hi": "[JEE Main] 318 mL, 1.07 M HCl को 449 mL, 1.52 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.583 M", "hi": "1.583 M"}, {"en": "0.8 M", "hi": "0.8 M"}, {"en": "1.333 M", "hi": "1.333 M"}, {"en": "1.295 M", "hi": "1.295 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.93 and pK_a2 = 11.56. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.93 व pK_a2 = 11.56 है। विलयन का pH होगा:"}, "options": [{"en": "11.56", "hi": "11.56"}, {"en": "6.05", "hi": "6.05"}, {"en": "7.25", "hi": "7.25"}, {"en": "2.93", "hi": "2.93"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 306 K to 540 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 306 K से 540 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.287", "hi": "5.287"}, {"en": "7.167", "hi": "7.167"}, {"en": "10.575", "hi": "10.575"}, {"en": "12.075", "hi": "12.075"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.3", "hi": "18.3"}, {"en": "9.2", "hi": "9.2"}, {"en": "36.6", "hi": "36.6"}, {"en": "22.8", "hi": "22.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 82% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 82% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.06", "hi": "3.06"}, {"en": "1.82", "hi": "1.82"}, {"en": "3.46", "hi": "3.46"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 69 mL of 1.08 M HCl with 129 mL of 0.14 M HCl yields final molarity:", "hi": "[JEE Main] 69 mL, 1.08 M HCl को 129 mL, 0.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.468 M", "hi": "0.468 M"}, {"en": "0.61 M", "hi": "0.61 M"}, {"en": "0.281 M", "hi": "0.281 M"}, {"en": "0.718 M", "hi": "0.718 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.53 and pK_a2 = 8.73. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.53 व pK_a2 = 8.73 है। विलयन का pH होगा:"}, "options": [{"en": "5.93", "hi": "5.93"}, {"en": "7.13", "hi": "7.13"}, {"en": "5.53", "hi": "5.53"}, {"en": "8.73", "hi": "8.73"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 429 K to 897 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 429 K से 897 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.773", "hi": "2.773"}, {"en": "2.493", "hi": "2.493"}, {"en": "6.485", "hi": "6.485"}, {"en": "4.985", "hi": "4.985"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 56% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 56% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "2.12", "hi": "2.12"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.16", "hi": "1.16"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 389 mL of 0.46 M HCl with 418 mL of 0.61 M HCl yields final molarity:", "hi": "[JEE Main] 389 mL, 0.46 M HCl को 418 mL, 0.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.323 M", "hi": "0.323 M"}, {"en": "0.535 M", "hi": "0.535 M"}, {"en": "0.788 M", "hi": "0.788 M"}, {"en": "0.538 M", "hi": "0.538 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.55 and pK_a2 = 10.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.55 व pK_a2 = 10.23 है। विलयन का pH होगा:"}, "options": [{"en": "6.39", "hi": "6.39"}, {"en": "10.23", "hi": "10.23"}, {"en": "5.19", "hi": "5.19"}, {"en": "2.55", "hi": "2.55"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 304 K to 651 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 304 K से 651 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.868", "hi": "5.868"}, {"en": "11.736", "hi": "11.736"}, {"en": "13.236", "hi": "13.236"}, {"en": "7.167", "hi": "7.167"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.9", "hi": "15.9"}, {"en": "31.8", "hi": "31.8"}, {"en": "20.4", "hi": "20.4"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.7", "hi": "3.7"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.3", "hi": "3.3"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 274 mL of 2.3 M HCl with 387 mL of 0.32 M HCl yields final molarity:", "hi": "[JEE Main] 274 mL, 2.3 M HCl को 387 mL, 0.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.391 M", "hi": "1.391 M"}, {"en": "1.31 M", "hi": "1.31 M"}, {"en": "1.141 M", "hi": "1.141 M"}, {"en": "0.685 M", "hi": "0.685 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.25 and pK_a2 = 11.01. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.25 व pK_a2 = 11.01 है। विलयन का pH होगा:"}, "options": [{"en": "3.25", "hi": "3.25"}, {"en": "7.13", "hi": "7.13"}, {"en": "5.93", "hi": "5.93"}, {"en": "11.01", "hi": "11.01"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 436 K to 576 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 436 K से 576 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "2.497", "hi": "2.497"}, {"en": "4.994", "hi": "4.994"}, {"en": "6.494", "hi": "6.494"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.6", "hi": "38.6"}, {"en": "17.1", "hi": "17.1"}, {"en": "34.1", "hi": "34.1"}, {"en": "68.2", "hi": "68.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 15% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 15% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.45", "hi": "1.45"}, {"en": "1.05", "hi": "1.05"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.15", "hi": "1.15"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 449 mL of 2.37 M HCl with 456 mL of 0.78 M HCl yields final molarity:", "hi": "[JEE Main] 449 mL, 2.37 M HCl को 456 mL, 0.78 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.569 M", "hi": "1.569 M"}, {"en": "1.575 M", "hi": "1.575 M"}, {"en": "1.819 M", "hi": "1.819 M"}, {"en": "0.941 M", "hi": "0.941 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.71 and pK_a2 = 12.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.71 व pK_a2 = 12.4 है। विलयन का pH होगा:"}, "options": [{"en": "5.71", "hi": "5.71"}, {"en": "7.85", "hi": "7.85"}, {"en": "12.4", "hi": "12.4"}, {"en": "9.05", "hi": "9.05"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 396 K to 796 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 396 K से 796 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.292", "hi": "4.292"}, {"en": "10.084", "hi": "10.084"}, {"en": "4.394", "hi": "4.394"}, {"en": "8.584", "hi": "8.584"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.9 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.9 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.8", "hi": "19.8"}, {"en": "7.7", "hi": "7.7"}, {"en": "15.3", "hi": "15.3"}, {"en": "30.6", "hi": "30.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 383 mL of 1.42 M HCl with 218 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 383 mL, 1.42 M HCl को 218 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.805 M", "hi": "1.805 M"}, {"en": "1.699 M", "hi": "1.699 M"}, {"en": "1.949 M", "hi": "1.949 M"}, {"en": "1.019 M", "hi": "1.019 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.68 and pK_a2 = 8.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.68 व pK_a2 = 8.58 है। विलयन का pH होगा:"}, "options": [{"en": "4.43", "hi": "4.43"}, {"en": "2.68", "hi": "2.68"}, {"en": "5.63", "hi": "5.63"}, {"en": "8.58", "hi": "8.58"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 426 K to 518 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 426 K से 518 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.245", "hi": "6.245"}, {"en": "4.159", "hi": "4.159"}, {"en": "4.745", "hi": "4.745"}, {"en": "2.373", "hi": "2.373"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.0", "hi": "38.0"}, {"en": "23.5", "hi": "23.5"}, {"en": "9.5", "hi": "9.5"}, {"en": "19.0", "hi": "19.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.62", "hi": "1.62"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.24", "hi": "2.24"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 359 mL of 0.96 M HCl with 70 mL of 1.47 M HCl yields final molarity:", "hi": "[JEE Main] 359 mL, 0.96 M HCl को 70 mL, 1.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.293 M", "hi": "1.293 M"}, {"en": "0.626 M", "hi": "0.626 M"}, {"en": "1.215 M", "hi": "1.215 M"}, {"en": "1.043 M", "hi": "1.043 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.36 and pK_a2 = 9.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.36 व pK_a2 = 9.14 है। विलयन का pH होगा:"}, "options": [{"en": "9.14", "hi": "9.14"}, {"en": "5.05", "hi": "5.05"}, {"en": "3.36", "hi": "3.36"}, {"en": "6.25", "hi": "6.25"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 316 K to 867 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 316 K से 867 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "15.874", "hi": "15.874"}, {"en": "7.187", "hi": "7.187"}, {"en": "14.374", "hi": "14.374"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "99.6", "hi": "99.6"}, {"en": "54.3", "hi": "54.3"}, {"en": "24.9", "hi": "24.9"}, {"en": "49.8", "hi": "49.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.25", "hi": "1.25"}, {"en": "1.75", "hi": "1.75"}, {"en": "1.35", "hi": "1.35"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 420 mL of 0.9 M HCl with 329 mL of 0.3 M HCl yields final molarity:", "hi": "[JEE Main] 420 mL, 0.9 M HCl को 329 mL, 0.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.6 M", "hi": "0.6 M"}, {"en": "0.382 M", "hi": "0.382 M"}, {"en": "0.886 M", "hi": "0.886 M"}, {"en": "0.636 M", "hi": "0.636 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.67 and pK_a2 = 9.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.67 व pK_a2 = 9.63 है। विलयन का pH होगा:"}, "options": [{"en": "3.67", "hi": "3.67"}, {"en": "6.65", "hi": "6.65"}, {"en": "5.45", "hi": "5.45"}, {"en": "9.63", "hi": "9.63"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 292 K to 720 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 292 K से 720 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "17.94", "hi": "17.94"}, {"en": "8.318", "hi": "8.318"}, {"en": "8.22", "hi": "8.22"}, {"en": "16.44", "hi": "16.44"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.93 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.93 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.6", "hi": "23.6"}, {"en": "94.6", "hi": "94.6"}, {"en": "47.3", "hi": "47.3"}, {"en": "51.8", "hi": "51.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.47", "hi": "1.47"}, {"en": "2.01", "hi": "2.01"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.41", "hi": "2.41"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 254 mL of 1.41 M HCl with 500 mL of 2.33 M HCl yields final molarity:", "hi": "[JEE Main] 254 mL, 1.41 M HCl को 500 mL, 2.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.87 M", "hi": "1.87 M"}, {"en": "2.02 M", "hi": "2.02 M"}, {"en": "2.27 M", "hi": "2.27 M"}, {"en": "1.212 M", "hi": "1.212 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.47 and pK_a2 = 9.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.47 व pK_a2 = 9.88 है। विलयन का pH होगा:"}, "options": [{"en": "8.18", "hi": "8.18"}, {"en": "6.98", "hi": "6.98"}, {"en": "9.88", "hi": "9.88"}, {"en": "6.47", "hi": "6.47"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 419 K to 635 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 419 K से 635 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "14.348", "hi": "14.348"}, {"en": "9.73", "hi": "9.73"}, {"en": "6.424", "hi": "6.424"}, {"en": "12.848", "hi": "12.848"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.7", "hi": "13.7"}, {"en": "4.6", "hi": "4.6"}, {"en": "18.4", "hi": "18.4"}, {"en": "9.2", "hi": "9.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.99", "hi": "1.99"}, {"en": "1.59", "hi": "1.59"}, {"en": "1.33", "hi": "1.33"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 303 mL of 1.39 M HCl with 61 mL of 0.76 M HCl yields final molarity:", "hi": "[JEE Main] 303 mL, 1.39 M HCl को 61 mL, 0.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.284 M", "hi": "1.284 M"}, {"en": "1.075 M", "hi": "1.075 M"}, {"en": "1.534 M", "hi": "1.534 M"}, {"en": "0.77 M", "hi": "0.77 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.88 and pK_a2 = 10.18. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.88 व pK_a2 = 10.18 है। विलयन का pH होगा:"}, "options": [{"en": "10.18", "hi": "10.18"}, {"en": "7.03", "hi": "7.03"}, {"en": "3.88", "hi": "3.88"}, {"en": "5.83", "hi": "5.83"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 306 K to 806 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 306 K से 806 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.062", "hi": "3.062"}, {"en": "3.219", "hi": "3.219"}, {"en": "6.124", "hi": "6.124"}, {"en": "7.624", "hi": "7.624"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "146.4", "hi": "146.4"}, {"en": "73.2", "hi": "73.2"}, {"en": "36.6", "hi": "36.6"}, {"en": "77.7", "hi": "77.7"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q192", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.09", "hi": "1.09"}, {"en": "1.98", "hi": "1.98"}, {"en": "1.49", "hi": "1.49"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 155 mL of 1.08 M HCl with 491 mL of 1.37 M HCl yields final molarity:", "hi": "[JEE Main] 155 mL, 1.08 M HCl को 491 mL, 1.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.225 M", "hi": "1.225 M"}, {"en": "1.55 M", "hi": "1.55 M"}, {"en": "1.3 M", "hi": "1.3 M"}, {"en": "0.78 M", "hi": "0.78 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.34 and pK_a2 = 10.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.34 व pK_a2 = 10.89 है। विलयन का pH होगा:"}, "options": [{"en": "8.62", "hi": "8.62"}, {"en": "7.42", "hi": "7.42"}, {"en": "10.89", "hi": "10.89"}, {"en": "6.34", "hi": "6.34"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 429 K to 620 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 429 K से 620 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "14.065", "hi": "14.065"}, {"en": "15.565", "hi": "15.565"}, {"en": "7.032", "hi": "7.032"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.7", "hi": "16.7"}, {"en": "6.1", "hi": "6.1"}, {"en": "12.2", "hi": "12.2"}, {"en": "24.4", "hi": "24.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.3", "hi": "1.3"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.7", "hi": "1.7"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 227 mL of 1.31 M HCl with 342 mL of 1.17 M HCl yields final molarity:", "hi": "[JEE Main] 227 mL, 1.31 M HCl को 342 mL, 1.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.226 M", "hi": "1.226 M"}, {"en": "1.476 M", "hi": "1.476 M"}, {"en": "0.736 M", "hi": "0.736 M"}, {"en": "1.24 M", "hi": "1.24 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.53 and pK_a2 = 9.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.53 व pK_a2 = 9.4 है। विलयन का pH होगा:"}, "options": [{"en": "6.26", "hi": "6.26"}, {"en": "7.46", "hi": "7.46"}, {"en": "5.53", "hi": "5.53"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 340 K to 538 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 340 K से 538 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.526", "hi": "5.526"}, {"en": "2.763", "hi": "2.763"}, {"en": "7.026", "hi": "7.026"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "77.2", "hi": "77.2"}, {"en": "145.4", "hi": "145.4"}, {"en": "72.7", "hi": "72.7"}, {"en": "36.4", "hi": "36.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.62", "hi": "1.62"}, {"en": "2.46", "hi": "2.46"}, {"en": "2.86", "hi": "2.86"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 306 mL of 2.43 M HCl with 107 mL of 0.81 M HCl yields final molarity:", "hi": "[JEE Main] 306 mL, 2.43 M HCl को 107 mL, 0.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.206 M", "hi": "1.206 M"}, {"en": "2.01 M", "hi": "2.01 M"}, {"en": "2.26 M", "hi": "2.26 M"}, {"en": "1.62 M", "hi": "1.62 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.23 and pK_a2 = 8.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.23 व pK_a2 = 8.89 है। विलयन का pH होगा:"}, "options": [{"en": "4.86", "hi": "4.86"}, {"en": "8.89", "hi": "8.89"}, {"en": "6.06", "hi": "6.06"}, {"en": "3.23", "hi": "3.23"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 433 K to 501 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 433 K से 501 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "1.149", "hi": "1.149"}, {"en": "3.798", "hi": "3.798"}, {"en": "2.298", "hi": "2.298"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "56.4", "hi": "56.4"}, {"en": "25.9", "hi": "25.9"}, {"en": "103.8", "hi": "103.8"}, {"en": "51.9", "hi": "51.9"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.76", "hi": "2.76"}, {"en": "2.36", "hi": "2.36"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.88", "hi": "1.88"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 302 mL of 0.62 M HCl with 235 mL of 0.47 M HCl yields final molarity:", "hi": "[JEE Main] 302 mL, 0.62 M HCl को 235 mL, 0.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.804 M", "hi": "0.804 M"}, {"en": "0.554 M", "hi": "0.554 M"}, {"en": "0.545 M", "hi": "0.545 M"}, {"en": "0.332 M", "hi": "0.332 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.94 and pK_a2 = 12.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.94 व pK_a2 = 12.38 है। विलयन का pH होगा:"}, "options": [{"en": "7.96", "hi": "7.96"}, {"en": "5.94", "hi": "5.94"}, {"en": "9.16", "hi": "9.16"}, {"en": "12.38", "hi": "12.38"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 337 K to 787 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 337 K से 787 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.352", "hi": "3.352"}, {"en": "8.203", "hi": "8.203"}, {"en": "6.703", "hi": "6.703"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.12 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.12 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.5", "hi": "42.5"}, {"en": "38.0", "hi": "38.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "76.0", "hi": "76.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 126 mL of 1.69 M HCl with 56 mL of 1.81 M HCl yields final molarity:", "hi": "[JEE Main] 126 mL, 1.69 M HCl को 56 mL, 1.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.75 M", "hi": "1.75 M"}, {"en": "1.977 M", "hi": "1.977 M"}, {"en": "1.727 M", "hi": "1.727 M"}, {"en": "1.036 M", "hi": "1.036 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.55 and pK_a2 = 11.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.55 व pK_a2 = 11.27 है। विलयन का pH होगा:"}, "options": [{"en": "11.27", "hi": "11.27"}, {"en": "6.71", "hi": "6.71"}, {"en": "4.55", "hi": "4.55"}, {"en": "7.91", "hi": "7.91"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 252 K to 788 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 252 K से 788 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "11.368", "hi": "11.368"}, {"en": "12.477", "hi": "12.477"}, {"en": "22.737", "hi": "22.737"}, {"en": "24.237", "hi": "24.237"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.9", "hi": "27.9"}, {"en": "111.8", "hi": "111.8"}, {"en": "55.9", "hi": "55.9"}, {"en": "60.4", "hi": "60.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 69% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 69% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.98", "hi": "1.98"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.69", "hi": "1.69"}, {"en": "2.38", "hi": "2.38"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 264 mL of 0.33 M HCl with 301 mL of 1.56 M HCl yields final molarity:", "hi": "[JEE Main] 264 mL, 0.33 M HCl को 301 mL, 1.56 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.985 M", "hi": "0.985 M"}, {"en": "0.591 M", "hi": "0.591 M"}, {"en": "1.235 M", "hi": "1.235 M"}, {"en": "0.945 M", "hi": "0.945 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.33 and pK_a2 = 9.2. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.33 व pK_a2 = 9.2 है। विलयन का pH होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "3.33", "hi": "3.33"}, {"en": "5.06", "hi": "5.06"}, {"en": "6.26", "hi": "6.26"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 446 K to 868 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 446 K से 868 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.692", "hi": "1.692"}, {"en": "4.884", "hi": "4.884"}, {"en": "1.386", "hi": "1.386"}, {"en": "3.384", "hi": "3.384"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "56.0", "hi": "56.0"}, {"en": "32.5", "hi": "32.5"}, {"en": "14.0", "hi": "14.0"}, {"en": "28.0", "hi": "28.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 267 mL of 0.81 M HCl with 335 mL of 1.33 M HCl yields final molarity:", "hi": "[JEE Main] 267 mL, 0.81 M HCl को 335 mL, 1.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.099 M", "hi": "1.099 M"}, {"en": "1.07 M", "hi": "1.07 M"}, {"en": "1.349 M", "hi": "1.349 M"}, {"en": "0.659 M", "hi": "0.659 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 10.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 10.64 है। विलयन का pH होगा:"}, "options": [{"en": "8.46", "hi": "8.46"}, {"en": "10.64", "hi": "10.64"}, {"en": "6.29", "hi": "6.29"}, {"en": "7.26", "hi": "7.26"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 254 K to 895 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 254 K से 895 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "12.912", "hi": "12.912"}, {"en": "14.412", "hi": "14.412"}, {"en": "3.466", "hi": "3.466"}, {"en": "6.456", "hi": "6.456"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.0", "hi": "30.0"}, {"en": "60.0", "hi": "60.0"}, {"en": "64.5", "hi": "64.5"}, {"en": "120.0", "hi": "120.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.48", "hi": "1.48"}, {"en": "1.24", "hi": "1.24"}, {"en": "1.08", "hi": "1.08"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 96 mL of 0.49 M HCl with 405 mL of 2.15 M HCl yields final molarity:", "hi": "[JEE Main] 96 mL, 0.49 M HCl को 405 mL, 2.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.099 M", "hi": "1.099 M"}, {"en": "1.32 M", "hi": "1.32 M"}, {"en": "1.832 M", "hi": "1.832 M"}, {"en": "2.082 M", "hi": "2.082 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.51 and pK_a2 = 12.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.51 व pK_a2 = 12.19 है। विलयन का pH होगा:"}, "options": [{"en": "5.51", "hi": "5.51"}, {"en": "7.65", "hi": "7.65"}, {"en": "12.19", "hi": "12.19"}, {"en": "8.85", "hi": "8.85"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 270 K to 742 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 270 K से 742 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.099", "hi": "1.099"}, {"en": "1.308", "hi": "1.308"}, {"en": "2.615", "hi": "2.615"}, {"en": "4.115", "hi": "4.115"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.34 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.34 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "136.2", "hi": "136.2"}, {"en": "68.1", "hi": "68.1"}, {"en": "34.0", "hi": "34.0"}, {"en": "72.6", "hi": "72.6"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.02", "hi": "2.02"}, {"en": "1.11", "hi": "1.11"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.51", "hi": "1.51"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 336 mL of 1.8 M HCl with 450 mL of 1.29 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 1.8 M HCl को 450 mL, 1.29 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.905 M", "hi": "0.905 M"}, {"en": "1.758 M", "hi": "1.758 M"}, {"en": "1.508 M", "hi": "1.508 M"}, {"en": "1.545 M", "hi": "1.545 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.22 and pK_a2 = 10.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.22 व pK_a2 = 10.79 है। विलयन का pH होगा:"}, "options": [{"en": "10.79", "hi": "10.79"}, {"en": "5.22", "hi": "5.22"}, {"en": "8.0", "hi": "8.0"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 376 K to 588 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 376 K से 588 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.455", "hi": "5.455"}, {"en": "6.955", "hi": "6.955"}, {"en": "2.728", "hi": "2.728"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "71.2", "hi": "71.2"}, {"en": "35.6", "hi": "35.6"}, {"en": "40.1", "hi": "40.1"}, {"en": "17.8", "hi": "17.8"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.92", "hi": "0.92"}, {"en": "1.16", "hi": "1.16"}, {"en": "1.32", "hi": "1.32"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 195 mL of 0.4 M HCl with 250 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 195 mL, 0.4 M HCl को 250 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.327 M", "hi": "0.327 M"}, {"en": "0.335 M", "hi": "0.335 M"}, {"en": "0.577 M", "hi": "0.577 M"}, {"en": "0.196 M", "hi": "0.196 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.55 and pK_a2 = 10.34. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.55 व pK_a2 = 10.34 है। विलयन का pH होगा:"}, "options": [{"en": "10.34", "hi": "10.34"}, {"en": "6.95", "hi": "6.95"}, {"en": "5.75", "hi": "5.75"}, {"en": "3.55", "hi": "3.55"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 307 K to 651 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 307 K से 651 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.452", "hi": "4.452"}, {"en": "5.952", "hi": "5.952"}, {"en": "2.226", "hi": "2.226"}, {"en": "2.197", "hi": "2.197"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 64% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 64% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.28", "hi": "2.28"}, {"en": "1.64", "hi": "1.64"}, {"en": "1.88", "hi": "1.88"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 84 mL of 0.97 M HCl with 236 mL of 2.49 M HCl yields final molarity:", "hi": "[JEE Main] 84 mL, 0.97 M HCl को 236 mL, 2.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.341 M", "hi": "2.341 M"}, {"en": "1.73 M", "hi": "1.73 M"}, {"en": "1.255 M", "hi": "1.255 M"}, {"en": "2.091 M", "hi": "2.091 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.57 and pK_a2 = 12.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.57 व pK_a2 = 12.38 है। विलयन का pH होगा:"}, "options": [{"en": "12.38", "hi": "12.38"}, {"en": "2.57", "hi": "2.57"}, {"en": "7.48", "hi": "7.48"}, {"en": "6.28", "hi": "6.28"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 449 K to 644 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 449 K से 644 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "11.137", "hi": "11.137"}, {"en": "9.637", "hi": "9.637"}, {"en": "6.931", "hi": "6.931"}, {"en": "4.819", "hi": "4.819"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "49.4", "hi": "49.4"}, {"en": "29.2", "hi": "29.2"}, {"en": "12.3", "hi": "12.3"}, {"en": "24.7", "hi": "24.7"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "2.13", "hi": "2.13"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.53", "hi": "2.53"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 266 mL of 1.94 M HCl with 321 mL of 1.72 M HCl yields final molarity:", "hi": "[JEE Main] 266 mL, 1.94 M HCl को 321 mL, 1.72 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.092 M", "hi": "1.092 M"}, {"en": "2.07 M", "hi": "2.07 M"}, {"en": "1.82 M", "hi": "1.82 M"}, {"en": "1.83 M", "hi": "1.83 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.04 and pK_a2 = 9.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.04 व pK_a2 = 9.02 है। विलयन का pH होगा:"}, "options": [{"en": "6.33", "hi": "6.33"}, {"en": "7.53", "hi": "7.53"}, {"en": "9.02", "hi": "9.02"}, {"en": "6.04", "hi": "6.04"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 281 K to 873 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 281 K से 873 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.087", "hi": "3.087"}, {"en": "1.544", "hi": "1.544"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.587", "hi": "4.587"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.0", "hi": "30.0"}, {"en": "60.0", "hi": "60.0"}, {"en": "34.5", "hi": "34.5"}, {"en": "15.0", "hi": "15.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 40% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 40% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.2", "hi": "2.2"}, {"en": "1.8", "hi": "1.8"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 90 mL of 0.58 M HCl with 455 mL of 1.92 M HCl yields final molarity:", "hi": "[JEE Main] 90 mL, 0.58 M HCl को 455 mL, 1.92 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.699 M", "hi": "1.699 M"}, {"en": "1.019 M", "hi": "1.019 M"}, {"en": "1.25 M", "hi": "1.25 M"}, {"en": "1.949 M", "hi": "1.949 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.77 and pK_a2 = 10.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.77 व pK_a2 = 10.33 है। विलयन का pH होगा:"}, "options": [{"en": "7.05", "hi": "7.05"}, {"en": "5.85", "hi": "5.85"}, {"en": "3.77", "hi": "3.77"}, {"en": "10.33", "hi": "10.33"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 293 K to 582 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 293 K से 582 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "7.784", "hi": "7.784"}, {"en": "13.401", "hi": "13.401"}, {"en": "11.901", "hi": "11.901"}, {"en": "5.95", "hi": "5.95"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 45% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 45% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.45", "hi": "1.45"}, {"en": "1.95", "hi": "1.95"}, {"en": "2.35", "hi": "2.35"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 100 mL of 2.44 M HCl with 188 mL of 1.03 M HCl yields final molarity:", "hi": "[JEE Main] 100 mL, 2.44 M HCl को 188 mL, 1.03 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.77 M", "hi": "1.77 M"}, {"en": "1.52 M", "hi": "1.52 M"}, {"en": "0.912 M", "hi": "0.912 M"}, {"en": "1.735 M", "hi": "1.735 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.28 and pK_a2 = 9.34. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.28 व pK_a2 = 9.34 है। विलयन का pH होगा:"}, "options": [{"en": "3.28", "hi": "3.28"}, {"en": "9.34", "hi": "9.34"}, {"en": "5.11", "hi": "5.11"}, {"en": "6.31", "hi": "6.31"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 404 K to 593 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 404 K से 593 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "0.837", "hi": "0.837"}, {"en": "3.174", "hi": "3.174"}, {"en": "1.099", "hi": "1.099"}, {"en": "1.674", "hi": "1.674"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.9", "hi": "7.9"}, {"en": "31.6", "hi": "31.6"}, {"en": "15.8", "hi": "15.8"}, {"en": "20.3", "hi": "20.3"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.22", "hi": "2.22"}, {"en": "1.61", "hi": "1.61"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.21", "hi": "1.21"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 400 mL of 0.88 M HCl with 189 mL of 2.41 M HCl yields final molarity:", "hi": "[JEE Main] 400 mL, 0.88 M HCl को 189 mL, 2.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.823 M", "hi": "0.823 M"}, {"en": "1.645 M", "hi": "1.645 M"}, {"en": "1.621 M", "hi": "1.621 M"}, {"en": "1.371 M", "hi": "1.371 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.14 and pK_a2 = 10.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.14 व pK_a2 = 10.98 है। विलयन का pH होगा:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "10.98", "hi": "10.98"}, {"en": "5.14", "hi": "5.14"}, {"en": "6.86", "hi": "6.86"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 298 K to 664 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 298 K से 664 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.588", "hi": "2.588"}, {"en": "6.676", "hi": "6.676"}, {"en": "2.773", "hi": "2.773"}, {"en": "5.176", "hi": "5.176"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.85", "hi": "2.85"}, {"en": "3.25", "hi": "3.25"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 445 mL of 0.12 M HCl with 70 mL of 0.57 M HCl yields final molarity:", "hi": "[JEE Main] 445 mL, 0.12 M HCl को 70 mL, 0.57 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.431 M", "hi": "0.431 M"}, {"en": "0.345 M", "hi": "0.345 M"}, {"en": "0.109 M", "hi": "0.109 M"}, {"en": "0.181 M", "hi": "0.181 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.65 and pK_a2 = 10.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.65 व pK_a2 = 10.91 है। विलयन का pH होगा:"}, "options": [{"en": "5.65", "hi": "5.65"}, {"en": "10.91", "hi": "10.91"}, {"en": "8.28", "hi": "8.28"}, {"en": "7.08", "hi": "7.08"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 444 K to 678 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 444 K से 678 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.099", "hi": "1.099"}, {"en": "1.734", "hi": "1.734"}, {"en": "3.234", "hi": "3.234"}, {"en": "0.867", "hi": "0.867"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "60.9", "hi": "60.9"}, {"en": "112.8", "hi": "112.8"}, {"en": "56.4", "hi": "56.4"}, {"en": "28.2", "hi": "28.2"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 330 mL of 0.86 M HCl with 185 mL of 0.49 M HCl yields final molarity:", "hi": "[JEE Main] 330 mL, 0.86 M HCl को 185 mL, 0.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.675 M", "hi": "0.675 M"}, {"en": "0.436 M", "hi": "0.436 M"}, {"en": "0.977 M", "hi": "0.977 M"}, {"en": "0.727 M", "hi": "0.727 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.43 and pK_a2 = 12.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.43 व pK_a2 = 12.15 है। विलयन का pH होगा:"}, "options": [{"en": "8.09", "hi": "8.09"}, {"en": "9.29", "hi": "9.29"}, {"en": "12.15", "hi": "12.15"}, {"en": "6.43", "hi": "6.43"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 306 K to 707 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 306 K से 707 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.899", "hi": "3.899"}, {"en": "1.95", "hi": "1.95"}, {"en": "1.386", "hi": "1.386"}, {"en": "5.399", "hi": "5.399"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.87 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.87 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.5", "hi": "29.5"}, {"en": "14.8", "hi": "14.8"}, {"en": "59.0", "hi": "59.0"}, {"en": "34.0", "hi": "34.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 346 mL of 0.63 M HCl with 58 mL of 2.47 M HCl yields final molarity:", "hi": "[JEE Main] 346 mL, 0.63 M HCl को 58 mL, 2.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.536 M", "hi": "0.536 M"}, {"en": "1.55 M", "hi": "1.55 M"}, {"en": "1.144 M", "hi": "1.144 M"}, {"en": "0.894 M", "hi": "0.894 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.63 and pK_a2 = 10.62. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.63 व pK_a2 = 10.62 है। विलयन का pH होगा:"}, "options": [{"en": "8.12", "hi": "8.12"}, {"en": "6.92", "hi": "6.92"}, {"en": "5.63", "hi": "5.63"}, {"en": "10.62", "hi": "10.62"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 388 K to 540 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 388 K से 540 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.784", "hi": "4.784"}, {"en": "6.592", "hi": "6.592"}, {"en": "9.567", "hi": "9.567"}, {"en": "11.067", "hi": "11.067"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "1.4", "hi": "1.4"}, {"en": "5.8", "hi": "5.8"}, {"en": "7.4", "hi": "7.4"}, {"en": "2.9", "hi": "2.9"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.65", "hi": "2.65"}, {"en": "1.55", "hi": "1.55"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.25", "hi": "2.25"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 432 mL of 1.98 M HCl with 264 mL of 0.15 M HCl yields final molarity:", "hi": "[JEE Main] 432 mL, 1.98 M HCl को 264 mL, 0.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.286 M", "hi": "1.286 M"}, {"en": "1.065 M", "hi": "1.065 M"}, {"en": "1.536 M", "hi": "1.536 M"}, {"en": "0.772 M", "hi": "0.772 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 11.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 11.68 है। विलयन का pH होगा:"}, "options": [{"en": "4.78", "hi": "4.78"}, {"en": "7.03", "hi": "7.03"}, {"en": "11.68", "hi": "11.68"}, {"en": "8.23", "hi": "8.23"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 289 K to 593 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 289 K से 593 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.393", "hi": "7.393"}, {"en": "4.159", "hi": "4.159"}, {"en": "8.893", "hi": "8.893"}, {"en": "3.696", "hi": "3.696"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 67% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 67% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.67", "hi": "1.67"}, {"en": "2.61", "hi": "2.61"}, {"en": "3.01", "hi": "3.01"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 246 mL of 0.82 M HCl with 423 mL of 2.08 M HCl yields final molarity:", "hi": "[JEE Main] 246 mL, 0.82 M HCl को 423 mL, 2.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.97 M", "hi": "0.97 M"}, {"en": "1.867 M", "hi": "1.867 M"}, {"en": "1.45 M", "hi": "1.45 M"}, {"en": "1.617 M", "hi": "1.617 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.04 and pK_a2 = 10.9. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.04 व pK_a2 = 10.9 है। विलयन का pH होगा:"}, "options": [{"en": "5.77", "hi": "5.77"}, {"en": "3.04", "hi": "3.04"}, {"en": "6.97", "hi": "6.97"}, {"en": "10.9", "hi": "10.9"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 287 K to 586 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 287 K से 586 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.088", "hi": "10.088"}, {"en": "5.375", "hi": "5.375"}, {"en": "4.294", "hi": "4.294"}, {"en": "8.588", "hi": "8.588"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.14 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.14 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.0", "hi": "29.0"}, {"en": "58.0", "hi": "58.0"}, {"en": "116.0", "hi": "116.0"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "1.28", "hi": "1.28"}, {"en": "1.44", "hi": "1.44"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 85 mL of 1.13 M HCl with 429 mL of 2.05 M HCl yields final molarity:", "hi": "[JEE Main] 85 mL, 1.13 M HCl को 429 mL, 2.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.898 M", "hi": "1.898 M"}, {"en": "1.59 M", "hi": "1.59 M"}, {"en": "2.148 M", "hi": "2.148 M"}, {"en": "1.139 M", "hi": "1.139 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.14 and pK_a2 = 9.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.14 व pK_a2 = 9.26 है। विलयन का pH होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "9.26", "hi": "9.26"}, {"en": "5.0", "hi": "5.0"}, {"en": "3.14", "hi": "3.14"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 446 K to 813 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 446 K से 813 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.385", "hi": "5.385"}, {"en": "7.167", "hi": "7.167"}, {"en": "10.77", "hi": "10.77"}, {"en": "12.27", "hi": "12.27"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q292", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.05", "hi": "2.05"}, {"en": "1.35", "hi": "1.35"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.65", "hi": "1.65"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 273 mL of 0.13 M HCl with 89 mL of 2.44 M HCl yields final molarity:", "hi": "[JEE Main] 273 mL, 0.13 M HCl को 89 mL, 2.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.419 M", "hi": "0.419 M"}, {"en": "0.948 M", "hi": "0.948 M"}, {"en": "1.285 M", "hi": "1.285 M"}, {"en": "0.698 M", "hi": "0.698 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.52 and pK_a2 = 8.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.52 व pK_a2 = 8.4 है। विलयन का pH होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "6.52", "hi": "6.52"}, {"en": "6.26", "hi": "6.26"}, {"en": "7.46", "hi": "7.46"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 341 K to 879 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 341 K से 879 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.394", "hi": "4.394"}, {"en": "5.038", "hi": "5.038"}, {"en": "11.576", "hi": "11.576"}, {"en": "10.076", "hi": "10.076"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.7", "hi": "2.7"}, {"en": "10.8", "hi": "10.8"}, {"en": "9.9", "hi": "9.9"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.5", "hi": "2.5"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 167 mL of 1.21 M HCl with 88 mL of 0.6 M HCl yields final molarity:", "hi": "[JEE Main] 167 mL, 1.21 M HCl को 88 mL, 0.6 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.905 M", "hi": "0.905 M"}, {"en": "1.249 M", "hi": "1.249 M"}, {"en": "0.999 M", "hi": "0.999 M"}, {"en": "0.599 M", "hi": "0.599 M"}]}, {"id": "chemistry-alcohols-phenols-and-ethers_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}], "answerKeys": {"chemistry-alcohols-phenols-and-ethers_Q001": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-alcohols-phenols-and-ethers_Q003": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.411.", "hi": "ΔS/R = 4.411।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.411."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.411।"]}}, "chemistry-alcohols-phenols-and-ethers_Q004": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.9.", "hi": "log₁₀K = 36.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q005": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.9 = 1.9.", "hi": "i = 1 + (2−1)×0.9 = 1.9।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.9."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q006": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.653 M.", "hi": "M_mix = 0.653 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.653 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.653 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q007": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q008": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.22।"]}}, "chemistry-alcohols-phenols-and-ethers_Q009": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.773.", "hi": "ΔS/R = 6.773।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.773."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.773।"]}}, "chemistry-alcohols-phenols-and-ethers_Q010": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.5.", "hi": "log₁₀K = 52.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q011": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.24 = 1.72.", "hi": "i = 1 + (4−1)×0.24 = 1.72।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.72."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-alcohols-phenols-and-ethers_Q012": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.599 M.", "hi": "M_mix = 1.599 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.599 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.599 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q013": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q014": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.58।"]}}, "chemistry-alcohols-phenols-and-ethers_Q015": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.067.", "hi": "ΔS/R = 7.067।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.067."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.067।"]}}, "chemistry-alcohols-phenols-and-ethers_Q016": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.9.", "hi": "log₁₀K = 6.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q017": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.81 = 2.62.", "hi": "i = 1 + (3−1)×0.81 = 2.62।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.62."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.62।"]}}, "chemistry-alcohols-phenols-and-ethers_Q018": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.049 M.", "hi": "M_mix = 1.049 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.049 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.049 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q019": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q020": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.85।"]}}, "chemistry-alcohols-phenols-and-ethers_Q021": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 15.772.", "hi": "ΔS/R = 15.772।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.772."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.772।"]}}, "chemistry-alcohols-phenols-and-ethers_Q022": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.4.", "hi": "log₁₀K = 26.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q023": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.49 = 1.98.", "hi": "i = 1 + (3−1)×0.49 = 1.98।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.98."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.98।"]}}, "chemistry-alcohols-phenols-and-ethers_Q024": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.936 M.", "hi": "M_mix = 0.936 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.936 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.936 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q025": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q026": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.86।"]}}, "chemistry-alcohols-phenols-and-ethers_Q027": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.621.", "hi": "ΔS/R = 13.621।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.621."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.621।"]}}, "chemistry-alcohols-phenols-and-ethers_Q028": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.1.", "hi": "log₁₀K = 4.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q029": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.78 = 2.56.", "hi": "i = 1 + (3−1)×0.78 = 2.56।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.56."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.56।"]}}, "chemistry-alcohols-phenols-and-ethers_Q030": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.666 M.", "hi": "M_mix = 1.666 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.666 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.666 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q031": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.23।"]}}, "chemistry-alcohols-phenols-and-ethers_Q032": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.04.", "hi": "ΔS/R = 16.04।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.04."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.04।"]}}, "chemistry-alcohols-phenols-and-ethers_Q033": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.4.", "hi": "log₁₀K = 4.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q034": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.92 = 3.76.", "hi": "i = 1 + (4−1)×0.92 = 3.76।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.76."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.76।"]}}, "chemistry-alcohols-phenols-and-ethers_Q035": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.417 M.", "hi": "M_mix = 1.417 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.417 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.417 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q036": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-alcohols-phenols-and-ethers_Q037": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.47.", "hi": "ΔS/R = 10.47।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.47."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.47।"]}}, "chemistry-alcohols-phenols-and-ethers_Q038": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.6.", "hi": "log₁₀K = 36.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.6।"]}}, "chemistry-alcohols-phenols-and-ethers_Q039": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.3 = 1.6.", "hi": "i = 1 + (3−1)×0.3 = 1.6।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.6."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-alcohols-phenols-and-ethers_Q040": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.634 M.", "hi": "M_mix = 1.634 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.634 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.634 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q041": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q042": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.71।"]}}, "chemistry-alcohols-phenols-and-ethers_Q043": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.253.", "hi": "ΔS/R = 11.253।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.253."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.253।"]}}, "chemistry-alcohols-phenols-and-ethers_Q044": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.4.", "hi": "log₁₀K = 23.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q045": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.31 = 1.62.", "hi": "i = 1 + (3−1)×0.31 = 1.62।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.62."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-alcohols-phenols-and-ethers_Q046": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.627 M.", "hi": "M_mix = 0.627 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.627 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.627 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q047": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q048": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q049": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.631.", "hi": "ΔS/R = 10.631।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.631."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.631।"]}}, "chemistry-alcohols-phenols-and-ethers_Q050": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.3.", "hi": "log₁₀K = 16.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q051": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.76 = 3.28.", "hi": "i = 1 + (4−1)×0.76 = 3.28।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.28."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.28।"]}}, "chemistry-alcohols-phenols-and-ethers_Q052": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.329 M.", "hi": "M_mix = 1.329 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.329 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.329 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q053": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q054": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.97।"]}}, "chemistry-alcohols-phenols-and-ethers_Q055": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 11.496.", "hi": "ΔS/R = 11.496।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.496."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.496।"]}}, "chemistry-alcohols-phenols-and-ethers_Q056": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.9.", "hi": "log₁₀K = 12.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q057": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.54 = 1.54.", "hi": "i = 1 + (2−1)×0.54 = 1.54।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.54."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-alcohols-phenols-and-ethers_Q058": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.47 M.", "hi": "M_mix = 1.47 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.47 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.47 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q059": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q060": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.04.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.04।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.04."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.04।"]}}, "chemistry-alcohols-phenols-and-ethers_Q061": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.22.", "hi": "ΔS/R = 7.22।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.22."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.22।"]}}, "chemistry-alcohols-phenols-and-ethers_Q062": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.3.", "hi": "log₁₀K = 5.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q063": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.2 = 1.2.", "hi": "i = 1 + (2−1)×0.2 = 1.2।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.2."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q064": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.756 M.", "hi": "M_mix = 1.756 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.756 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.756 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q065": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q066": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.54।"]}}, "chemistry-alcohols-phenols-and-ethers_Q067": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.362.", "hi": "ΔS/R = 14.362।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.362."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.362।"]}}, "chemistry-alcohols-phenols-and-ethers_Q068": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 91.5.", "hi": "log₁₀K = 91.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 91.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 91.5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q069": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.61 = 2.22.", "hi": "i = 1 + (3−1)×0.61 = 2.22।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.22."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.22।"]}}, "chemistry-alcohols-phenols-and-ethers_Q070": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.086 M.", "hi": "M_mix = 1.086 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.086 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.086 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q071": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.67.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.67।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.67."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.67।"]}}, "chemistry-alcohols-phenols-and-ethers_Q072": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 15.1.", "hi": "ΔS/R = 15.1।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.1."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q073": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 78.8.", "hi": "log₁₀K = 78.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 78.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 78.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q074": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.76 = 2.52.", "hi": "i = 1 + (3−1)×0.76 = 2.52।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.52."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.52।"]}}, "chemistry-alcohols-phenols-and-ethers_Q075": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.121 M.", "hi": "M_mix = 1.121 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.121 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.121 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q076": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.02।"]}}, "chemistry-alcohols-phenols-and-ethers_Q077": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.898.", "hi": "ΔS/R = 6.898।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.898."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.898।"]}}, "chemistry-alcohols-phenols-and-ethers_Q078": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.2 = 1.6.", "hi": "i = 1 + (4−1)×0.2 = 1.6।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.6."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-alcohols-phenols-and-ethers_Q079": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.022 M.", "hi": "M_mix = 1.022 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.022 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.022 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q080": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.62।"]}}, "chemistry-alcohols-phenols-and-ethers_Q081": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.467.", "hi": "ΔS/R = 4.467।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.467."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.467।"]}}, "chemistry-alcohols-phenols-and-ethers_Q082": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.7.", "hi": "log₁₀K = 19.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q083": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.19 = 1.38.", "hi": "i = 1 + (3−1)×0.19 = 1.38।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.38."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-alcohols-phenols-and-ethers_Q084": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.509 M.", "hi": "M_mix = 1.509 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.509 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.509 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q085": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q086": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.94.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.94।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.94."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.94।"]}}, "chemistry-alcohols-phenols-and-ethers_Q087": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.932.", "hi": "ΔS/R = 6.932।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.932."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.932।"]}}, "chemistry-alcohols-phenols-and-ethers_Q088": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.8.", "hi": "log₁₀K = 27.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q089": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.85 = 1.85.", "hi": "i = 1 + (2−1)×0.85 = 1.85।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.85."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.85।"]}}, "chemistry-alcohols-phenols-and-ethers_Q090": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.621 M.", "hi": "M_mix = 1.621 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.621 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.621 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q091": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-alcohols-phenols-and-ethers_Q092": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 3.277.", "hi": "ΔS/R = 3.277।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.277."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.277।"]}}, "chemistry-alcohols-phenols-and-ethers_Q093": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q094": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.5 = 1.5.", "hi": "i = 1 + (2−1)×0.5 = 1.5।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.5."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q095": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.535 M.", "hi": "M_mix = 0.535 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.535 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.535 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q096": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q097": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.99।"]}}, "chemistry-alcohols-phenols-and-ethers_Q098": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.73.", "hi": "ΔS/R = 9.73।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.73."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.73।"]}}, "chemistry-alcohols-phenols-and-ethers_Q099": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.2.", "hi": "log₁₀K = 10.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q100": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.67 = 1.67.", "hi": "i = 1 + (2−1)×0.67 = 1.67।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.67."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.67।"]}}, "chemistry-alcohols-phenols-and-ethers_Q101": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.218 M.", "hi": "M_mix = 0.218 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.218 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.218 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q102": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.19.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.19।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.19."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.19।"]}}, "chemistry-alcohols-phenols-and-ethers_Q103": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.847.", "hi": "ΔS/R = 13.847।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.847."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.847।"]}}, "chemistry-alcohols-phenols-and-ethers_Q104": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.2.", "hi": "log₁₀K = 11.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q105": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.39 = 1.78.", "hi": "i = 1 + (3−1)×0.39 = 1.78।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.78."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-alcohols-phenols-and-ethers_Q106": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.475 M.", "hi": "M_mix = 0.475 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.475 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.475 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q107": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q108": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.665.", "hi": "ΔS/R = 3.665।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.665."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.665।"]}}, "chemistry-alcohols-phenols-and-ethers_Q109": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.8.", "hi": "log₁₀K = 10.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q110": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.17 = 1.17.", "hi": "i = 1 + (2−1)×0.17 = 1.17।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.17."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.17।"]}}, "chemistry-alcohols-phenols-and-ethers_Q111": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.421 M.", "hi": "M_mix = 1.421 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.421 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.421 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q112": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q113": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.68.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.68।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.68."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.68।"]}}, "chemistry-alcohols-phenols-and-ethers_Q114": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 7.562.", "hi": "ΔS/R = 7.562।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.562."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.562।"]}}, "chemistry-alcohols-phenols-and-ethers_Q115": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.1.", "hi": "log₁₀K = 28.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q116": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.32 = 1.32.", "hi": "i = 1 + (2−1)×0.32 = 1.32।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.32."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.32।"]}}, "chemistry-alcohols-phenols-and-ethers_Q117": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.045 M.", "hi": "M_mix = 1.045 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.045 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.045 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q118": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q119": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.75।"]}}, "chemistry-alcohols-phenols-and-ethers_Q120": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.427.", "hi": "ΔS/R = 14.427।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.427."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.427।"]}}, "chemistry-alcohols-phenols-and-ethers_Q121": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.5.", "hi": "log₁₀K = 9.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q122": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.89 = 2.78.", "hi": "i = 1 + (3−1)×0.89 = 2.78।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.78."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.78।"]}}, "chemistry-alcohols-phenols-and-ethers_Q123": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.478 M.", "hi": "M_mix = 1.478 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.478 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.478 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q124": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-alcohols-phenols-and-ethers_Q125": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.72.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.72।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.72."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.72।"]}}, "chemistry-alcohols-phenols-and-ethers_Q126": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 21.907.", "hi": "ΔS/R = 21.907।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 21.907."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 21.907।"]}}, "chemistry-alcohols-phenols-and-ethers_Q127": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.2.", "hi": "log₁₀K = 13.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q128": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.92 = 1.92.", "hi": "i = 1 + (2−1)×0.92 = 1.92।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.92."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-alcohols-phenols-and-ethers_Q129": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.867 M.", "hi": "M_mix = 1.867 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.867 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.867 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q130": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q131": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.04.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.04।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.04."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.04।"]}}, "chemistry-alcohols-phenols-and-ethers_Q132": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.956.", "hi": "ΔS/R = 12.956।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.956."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.956।"]}}, "chemistry-alcohols-phenols-and-ethers_Q133": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.3.", "hi": "log₁₀K = 55.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q134": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.65 = 2.95.", "hi": "i = 1 + (4−1)×0.65 = 2.95।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.95."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.95।"]}}, "chemistry-alcohols-phenols-and-ethers_Q135": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.66 M.", "hi": "M_mix = 1.66 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.66 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.66 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q136": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q137": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.51.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.51।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.51."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.51।"]}}, "chemistry-alcohols-phenols-and-ethers_Q138": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.776.", "hi": "ΔS/R = 10.776।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.776."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.776।"]}}, "chemistry-alcohols-phenols-and-ethers_Q139": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q140": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.88 = 3.64.", "hi": "i = 1 + (4−1)×0.88 = 3.64।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.64."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.64।"]}}, "chemistry-alcohols-phenols-and-ethers_Q141": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.333 M.", "hi": "M_mix = 1.333 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.333 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.333 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q142": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q143": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.25।"]}}, "chemistry-alcohols-phenols-and-ethers_Q144": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.575.", "hi": "ΔS/R = 10.575।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.575."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.575।"]}}, "chemistry-alcohols-phenols-and-ethers_Q145": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.3.", "hi": "log₁₀K = 18.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q146": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.82 = 3.46.", "hi": "i = 1 + (4−1)×0.82 = 3.46।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.46."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.46।"]}}, "chemistry-alcohols-phenols-and-ethers_Q147": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.468 M.", "hi": "M_mix = 0.468 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.468 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.468 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q148": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q149": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.13।"]}}, "chemistry-alcohols-phenols-and-ethers_Q150": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.985.", "hi": "ΔS/R = 4.985।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.985."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.985।"]}}, "chemistry-alcohols-phenols-and-ethers_Q151": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.56 = 1.56.", "hi": "i = 1 + (2−1)×0.56 = 1.56।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.56."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.56।"]}}, "chemistry-alcohols-phenols-and-ethers_Q152": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.538 M.", "hi": "M_mix = 0.538 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.538 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.538 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q153": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.39।"]}}, "chemistry-alcohols-phenols-and-ethers_Q154": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 11.736.", "hi": "ΔS/R = 11.736।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.736."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.736।"]}}, "chemistry-alcohols-phenols-and-ethers_Q155": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.9.", "hi": "log₁₀K = 15.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q156": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.9 = 3.7.", "hi": "i = 1 + (4−1)×0.9 = 3.7।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.7."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q157": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.141 M.", "hi": "M_mix = 1.141 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.141 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.141 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q158": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q159": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.13।"]}}, "chemistry-alcohols-phenols-and-ethers_Q160": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 4.994.", "hi": "ΔS/R = 4.994।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.994."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.994।"]}}, "chemistry-alcohols-phenols-and-ethers_Q161": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 34.1.", "hi": "log₁₀K = 34.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 34.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 34.1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q162": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.15 = 1.45.", "hi": "i = 1 + (4−1)×0.15 = 1.45।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.45."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.45।"]}}, "chemistry-alcohols-phenols-and-ethers_Q163": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.569 M.", "hi": "M_mix = 1.569 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.569 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.569 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q164": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q165": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.05।"]}}, "chemistry-alcohols-phenols-and-ethers_Q166": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 8.584.", "hi": "ΔS/R = 8.584।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.584."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.584।"]}}, "chemistry-alcohols-phenols-and-ethers_Q167": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.3.", "hi": "log₁₀K = 15.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q168": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.699 M.", "hi": "M_mix = 1.699 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.699 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.699 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q169": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.63.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.63।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.63."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.63।"]}}, "chemistry-alcohols-phenols-and-ethers_Q170": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 4.745.", "hi": "ΔS/R = 4.745।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.745."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.745।"]}}, "chemistry-alcohols-phenols-and-ethers_Q171": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.0.", "hi": "log₁₀K = 19.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q172": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.62 = 2.24.", "hi": "i = 1 + (3−1)×0.62 = 2.24।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.24."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.24।"]}}, "chemistry-alcohols-phenols-and-ethers_Q173": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.043 M.", "hi": "M_mix = 1.043 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.043 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.043 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q174": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.25।"]}}, "chemistry-alcohols-phenols-and-ethers_Q175": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.374.", "hi": "ΔS/R = 14.374।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.374."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.374।"]}}, "chemistry-alcohols-phenols-and-ethers_Q176": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.8.", "hi": "log₁₀K = 49.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q177": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-alcohols-phenols-and-ethers_Q178": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.636 M.", "hi": "M_mix = 0.636 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.636 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.636 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q179": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.65।"]}}, "chemistry-alcohols-phenols-and-ethers_Q180": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 16.44.", "hi": "ΔS/R = 16.44।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.44."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.44।"]}}, "chemistry-alcohols-phenols-and-ethers_Q181": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.3.", "hi": "log₁₀K = 47.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q182": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.47 = 2.41.", "hi": "i = 1 + (4−1)×0.47 = 2.41।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.41."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.41।"]}}, "chemistry-alcohols-phenols-and-ethers_Q183": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.02 M.", "hi": "M_mix = 2.02 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.02 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.02 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q184": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.18.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.18।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.18."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.18।"]}}, "chemistry-alcohols-phenols-and-ethers_Q185": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 12.848.", "hi": "ΔS/R = 12.848।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.848."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.848।"]}}, "chemistry-alcohols-phenols-and-ethers_Q186": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.2.", "hi": "log₁₀K = 9.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q187": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.33 = 1.99.", "hi": "i = 1 + (4−1)×0.33 = 1.99।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.99."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.99।"]}}, "chemistry-alcohols-phenols-and-ethers_Q188": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.284 M.", "hi": "M_mix = 1.284 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.284 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.284 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q189": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.03।"]}}, "chemistry-alcohols-phenols-and-ethers_Q190": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.124.", "hi": "ΔS/R = 6.124।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.124."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.124।"]}}, "chemistry-alcohols-phenols-and-ethers_Q191": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 73.2.", "hi": "log₁₀K = 73.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 73.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 73.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q192": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-alcohols-phenols-and-ethers_Q193": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.3 M.", "hi": "M_mix = 1.3 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.3 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.3 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q194": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.62।"]}}, "chemistry-alcohols-phenols-and-ethers_Q195": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.065.", "hi": "ΔS/R = 14.065।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.065."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.065।"]}}, "chemistry-alcohols-phenols-and-ethers_Q196": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q197": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.35 = 1.7.", "hi": "i = 1 + (3−1)×0.35 = 1.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q198": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.226 M.", "hi": "M_mix = 1.226 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.226 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.226 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q199": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.46।"]}}, "chemistry-alcohols-phenols-and-ethers_Q200": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 5.526.", "hi": "ΔS/R = 5.526।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.526."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.526।"]}}, "chemistry-alcohols-phenols-and-ethers_Q201": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 72.7.", "hi": "log₁₀K = 72.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 72.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 72.7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q202": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.62 = 2.86.", "hi": "i = 1 + (4−1)×0.62 = 2.86।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.86."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.86।"]}}, "chemistry-alcohols-phenols-and-ethers_Q203": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.01 M.", "hi": "M_mix = 2.01 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.01 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.01 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q204": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.06।"]}}, "chemistry-alcohols-phenols-and-ethers_Q205": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 2.298.", "hi": "ΔS/R = 2.298।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.298."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.298।"]}}, "chemistry-alcohols-phenols-and-ethers_Q206": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.9.", "hi": "log₁₀K = 51.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q207": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.88 = 2.76.", "hi": "i = 1 + (3−1)×0.88 = 2.76।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.76."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.76।"]}}, "chemistry-alcohols-phenols-and-ethers_Q208": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.554 M.", "hi": "M_mix = 0.554 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.554 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.554 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q209": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.16।"]}}, "chemistry-alcohols-phenols-and-ethers_Q210": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.703.", "hi": "ΔS/R = 6.703।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.703."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.703।"]}}, "chemistry-alcohols-phenols-and-ethers_Q211": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.0.", "hi": "log₁₀K = 38.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q212": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.727 M.", "hi": "M_mix = 1.727 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.727 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.727 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q213": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q214": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.91।"]}}, "chemistry-alcohols-phenols-and-ethers_Q215": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 22.737.", "hi": "ΔS/R = 22.737।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 22.737."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 22.737।"]}}, "chemistry-alcohols-phenols-and-ethers_Q216": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.9.", "hi": "log₁₀K = 55.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q217": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.69 = 2.38.", "hi": "i = 1 + (3−1)×0.69 = 2.38।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.38."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.38।"]}}, "chemistry-alcohols-phenols-and-ethers_Q218": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.985 M.", "hi": "M_mix = 0.985 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.985 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.985 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q219": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-alcohols-phenols-and-ethers_Q220": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.26.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.26।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.26."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.26।"]}}, "chemistry-alcohols-phenols-and-ethers_Q221": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.384.", "hi": "ΔS/R = 3.384।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.384."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.384।"]}}, "chemistry-alcohols-phenols-and-ethers_Q222": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.0.", "hi": "log₁₀K = 28.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q223": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.099 M.", "hi": "M_mix = 1.099 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.099 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.099 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q224": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q225": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.46।"]}}, "chemistry-alcohols-phenols-and-ethers_Q226": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 12.912.", "hi": "ΔS/R = 12.912।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.912."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.912।"]}}, "chemistry-alcohols-phenols-and-ethers_Q227": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.0.", "hi": "log₁₀K = 60.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q228": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.24 = 1.48.", "hi": "i = 1 + (3−1)×0.24 = 1.48।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.48."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-alcohols-phenols-and-ethers_Q229": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.832 M.", "hi": "M_mix = 1.832 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.832 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.832 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q230": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.85।"]}}, "chemistry-alcohols-phenols-and-ethers_Q231": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.615.", "hi": "ΔS/R = 2.615।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.615."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.615।"]}}, "chemistry-alcohols-phenols-and-ethers_Q232": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 68.1.", "hi": "log₁₀K = 68.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 68.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 68.1।"]}}, "chemistry-alcohols-phenols-and-ethers_Q233": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.51 = 1.51.", "hi": "i = 1 + (2−1)×0.51 = 1.51।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.51."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.51।"]}}, "chemistry-alcohols-phenols-and-ethers_Q234": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.508 M.", "hi": "M_mix = 1.508 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.508 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.508 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q235": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q236": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q237": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 5.455.", "hi": "ΔS/R = 5.455।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.455."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.455।"]}}, "chemistry-alcohols-phenols-and-ethers_Q238": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.6.", "hi": "log₁₀K = 35.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.6।"]}}, "chemistry-alcohols-phenols-and-ethers_Q239": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.16 = 1.32.", "hi": "i = 1 + (3−1)×0.16 = 1.32।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.32."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.32।"]}}, "chemistry-alcohols-phenols-and-ethers_Q240": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.327 M.", "hi": "M_mix = 0.327 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.327 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.327 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q241": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.95।"]}}, "chemistry-alcohols-phenols-and-ethers_Q242": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 4.452.", "hi": "ΔS/R = 4.452।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.452."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.452।"]}}, "chemistry-alcohols-phenols-and-ethers_Q243": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.64 = 2.28.", "hi": "i = 1 + (3−1)×0.64 = 2.28।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.28."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.28।"]}}, "chemistry-alcohols-phenols-and-ethers_Q244": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.091 M.", "hi": "M_mix = 2.091 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.091 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.091 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q245": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.48।"]}}, "chemistry-alcohols-phenols-and-ethers_Q246": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.637.", "hi": "ΔS/R = 9.637।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.637."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.637।"]}}, "chemistry-alcohols-phenols-and-ethers_Q247": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.7.", "hi": "log₁₀K = 24.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.7।"]}}, "chemistry-alcohols-phenols-and-ethers_Q248": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.51 = 2.53.", "hi": "i = 1 + (4−1)×0.51 = 2.53।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.53."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.53।"]}}, "chemistry-alcohols-phenols-and-ethers_Q249": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.82 M.", "hi": "M_mix = 1.82 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.82 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.82 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q250": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.53।"]}}, "chemistry-alcohols-phenols-and-ethers_Q251": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.087.", "hi": "ΔS/R = 3.087।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.087."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.087।"]}}, "chemistry-alcohols-phenols-and-ethers_Q252": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.0.", "hi": "log₁₀K = 30.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q253": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.4 = 2.2.", "hi": "i = 1 + (4−1)×0.4 = 2.2।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.2."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q254": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.699 M.", "hi": "M_mix = 1.699 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.699 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.699 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q255": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.05।"]}}, "chemistry-alcohols-phenols-and-ethers_Q256": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.901.", "hi": "ΔS/R = 11.901।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.901."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.901।"]}}, "chemistry-alcohols-phenols-and-ethers_Q257": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.45 = 2.35.", "hi": "i = 1 + (4−1)×0.45 = 2.35।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.35."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.35।"]}}, "chemistry-alcohols-phenols-and-ethers_Q258": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.52 M.", "hi": "M_mix = 1.52 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.52 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.52 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q259": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.31.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.31।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.31."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.31।"]}}, "chemistry-alcohols-phenols-and-ethers_Q260": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.674.", "hi": "ΔS/R = 1.674।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.674."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.674।"]}}, "chemistry-alcohols-phenols-and-ethers_Q261": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.8.", "hi": "log₁₀K = 15.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.8।"]}}, "chemistry-alcohols-phenols-and-ethers_Q262": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.61 = 1.61.", "hi": "i = 1 + (2−1)×0.61 = 1.61।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.61."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.61।"]}}, "chemistry-alcohols-phenols-and-ethers_Q263": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.371 M.", "hi": "M_mix = 1.371 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.371 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.371 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q264": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.06।"]}}, "chemistry-alcohols-phenols-and-ethers_Q265": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.176.", "hi": "ΔS/R = 5.176।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.176."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.176।"]}}, "chemistry-alcohols-phenols-and-ethers_Q266": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.75 = 3.25.", "hi": "i = 1 + (4−1)×0.75 = 3.25।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.25."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.25।"]}}, "chemistry-alcohols-phenols-and-ethers_Q267": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.181 M.", "hi": "M_mix = 0.181 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.181 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.181 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q268": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.28.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.28।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.28."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.28।"]}}, "chemistry-alcohols-phenols-and-ethers_Q269": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.734.", "hi": "ΔS/R = 1.734।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.734."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.734।"]}}, "chemistry-alcohols-phenols-and-ethers_Q270": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.4.", "hi": "log₁₀K = 56.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q271": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.727 M.", "hi": "M_mix = 0.727 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.727 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.727 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q272": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.29।"]}}, "chemistry-alcohols-phenols-and-ethers_Q273": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.899.", "hi": "ΔS/R = 3.899।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.899."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.899।"]}}, "chemistry-alcohols-phenols-and-ethers_Q274": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.5.", "hi": "log₁₀K = 29.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q275": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.894 M.", "hi": "M_mix = 0.894 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.894 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.894 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q276": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.12।"]}}, "chemistry-alcohols-phenols-and-ethers_Q277": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 9.567.", "hi": "ΔS/R = 9.567।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.567."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.567।"]}}, "chemistry-alcohols-phenols-and-ethers_Q278": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 2.9.", "hi": "log₁₀K = 2.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 2.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 2.9।"]}}, "chemistry-alcohols-phenols-and-ethers_Q279": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.55 = 2.65.", "hi": "i = 1 + (4−1)×0.55 = 2.65।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.65."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.65।"]}}, "chemistry-alcohols-phenols-and-ethers_Q280": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.286 M.", "hi": "M_mix = 1.286 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.286 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.286 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q281": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.23।"]}}, "chemistry-alcohols-phenols-and-ethers_Q282": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.393.", "hi": "ΔS/R = 7.393।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.393."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.393।"]}}, "chemistry-alcohols-phenols-and-ethers_Q283": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.67 = 3.01.", "hi": "i = 1 + (4−1)×0.67 = 3.01।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.01."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.01।"]}}, "chemistry-alcohols-phenols-and-ethers_Q284": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.617 M.", "hi": "M_mix = 1.617 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.617 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.617 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q285": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.97।"]}}, "chemistry-alcohols-phenols-and-ethers_Q286": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.588.", "hi": "ΔS/R = 8.588।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.588."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.588।"]}}, "chemistry-alcohols-phenols-and-ethers_Q287": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 58.0.", "hi": "log₁₀K = 58.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 58.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 58.0।"]}}, "chemistry-alcohols-phenols-and-ethers_Q288": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.28 = 1.84.", "hi": "i = 1 + (4−1)×0.28 = 1.84।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.84."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-alcohols-phenols-and-ethers_Q289": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.898 M.", "hi": "M_mix = 1.898 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.898 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.898 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q290": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.2।"]}}, "chemistry-alcohols-phenols-and-ethers_Q291": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.77.", "hi": "ΔS/R = 10.77।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.77."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.77।"]}}, "chemistry-alcohols-phenols-and-ethers_Q292": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.35 = 2.05.", "hi": "i = 1 + (4−1)×0.35 = 2.05।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.05."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.05।"]}}, "chemistry-alcohols-phenols-and-ethers_Q293": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.698 M.", "hi": "M_mix = 0.698 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.698 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.698 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q294": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-alcohols-phenols-and-ethers_Q295": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.46।"]}}, "chemistry-alcohols-phenols-and-ethers_Q296": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.076.", "hi": "ΔS/R = 10.076।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.076."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.076।"]}}, "chemistry-alcohols-phenols-and-ethers_Q297": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.4.", "hi": "log₁₀K = 5.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.4।"]}}, "chemistry-alcohols-phenols-and-ethers_Q298": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.75 = 1.75.", "hi": "i = 1 + (2−1)×0.75 = 1.75।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.75."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-alcohols-phenols-and-ethers_Q299": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.999 M.", "hi": "M_mix = 0.999 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.999 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.999 M।"]}}, "chemistry-alcohols-phenols-and-ethers_Q300": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-alcohols-phenols-and-ethers"] = {
+  "questions": [
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What is observed when 2-methylpropan-2-ol (3°) is treated with Lucas reagent (anhydrous ZnCl₂ + conc. HCl) at room temperature?",
+        "hi": "कमरे के ताप पर 2-methylpropan-2-ol (3°) को ल्यूकास अभिकर्मक (निर्जल ZnCl₂ + सांद्र HCl) के साथ मिलाने पर क्या प्रेक्षित होता है?"
+      },
+      "options": [
+        {
+          "en": "Instantaneous gas evolution",
+          "hi": "तत्काल गैस उत्सर्जन"
+        },
+        {
+          "en": "Immediate turbidity at room temperature",
+          "hi": "कमरे के ताप पर तुरंत धुंधलापन"
+        },
+        {
+          "en": "No turbidity at room temperature (requires heating)",
+          "hi": "कमरे के ताप पर कोई धुंधलापन नहीं (गर्म करने पर आता है)"
+        },
+        {
+          "en": "Turbidity appears after ~5 minutes",
+          "hi": "लगभग 5 मिनट बाद धुंधलापन आता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the following in DECREASING order of acid strength: (I) p-nitrophenol, (II) phenol, (III) p-cresol, (IV) ethanol.",
+        "hi": "निम्नलिखित को अम्लीय प्रबलता के घटते क्रम में व्यवस्थित कीजिए: (I) p-नाइट्रोफीनॉल, (II) फीनॉल, (III) p-क्रीसॉल, (IV) एथेनॉल।"
+      },
+      "options": [
+        {
+          "en": "II > I > III > IV",
+          "hi": "II > I > III > IV"
+        },
+        {
+          "en": "I > III > II > IV",
+          "hi": "I > III > II > IV"
+        },
+        {
+          "en": "IV > III > II > I",
+          "hi": "IV > III > II > I"
+        },
+        {
+          "en": "I > II > III > IV",
+          "hi": "I > II > III > IV"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q003",
+      "difficulty": "Easy",
+      "topic": "Acidity of Phenols",
+      "subtopic": "Phenol vs Ethanol",
+      "question": {
+        "en": "Why is phenol (pK_a ≈ 10) roughly a million times more acidic than ethanol (pK_a ≈ 16)?",
+        "hi": "फीनॉल (pK_a ≈ 10), एथेनॉल (pK_a ≈ 16) की तुलना में लगभग दस लाख गुना अधिक अम्लीय क्यों होता है?"
+      },
+      "options": [
+        {
+          "en": "Ethoxide ion has stronger resonance than phenoxide",
+          "hi": "एथॉक्साइड आयन में फीनॉक्साइड से अधिक अनुनाद होता है"
+        },
+        {
+          "en": "The phenoxide ion is stabilized by resonance delocalization of negative charge into the benzene ring",
+          "hi": "फीनॉक्साइड आयन बेंजीन वलय में ऋणावेश के अनुनाद विस्थानीकरण द्वारा स्थायी होता है"
+        },
+        {
+          "en": "Oxygen in ethanol is sp hybridized",
+          "hi": "एथेनॉल में ऑक्सीजन sp संकरित होती है"
+        },
+        {
+          "en": "Phenol forms intramolecular hydrogen bonds",
+          "hi": "फीनॉल अंतराअणुक हाइड्रोजन बंध बनाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q004",
+      "difficulty": "Easy",
+      "topic": "Distinction Tests",
+      "subtopic": "Lucas Reagent",
+      "question": {
+        "en": "Upon shaking with Lucas reagent (conc. HCl + anhydrous ZnCl₂) at room temperature, which alcohol produces immediate turbidity?",
+        "hi": "कमरे के ताप पर ल्यूकास अभिकर्मक (सांद्र HCl + निर्जल ZnCl₂) के साथ हिलाने पर कौन सा ऐल्कोहॉल तुरंत धुंधलापन देता है?"
+      },
+      "options": [
+        {
+          "en": "Primary (1°) alcohol",
+          "hi": "प्राथमिक (1°) ऐल्कोहॉल"
+        },
+        {
+          "en": "Tertiary (3°) alcohol",
+          "hi": "तृतीयक (3°) ऐल्कोहॉल"
+        },
+        {
+          "en": "Methanol",
+          "hi": "मेथेनॉल"
+        },
+        {
+          "en": "Phenol",
+          "hi": "फीनॉल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q005",
+      "difficulty": "Medium",
+      "topic": "Ether Synthesis",
+      "subtopic": "Williamson Synthesis Limitation",
+      "question": {
+        "en": "To synthesize tert-butyl methyl ether ((CH₃)₃C–O–CH₃) in high yield via Williamson synthesis, which reactants must be chosen?",
+        "hi": "विलियमसन संश्लेषण द्वारा उच्च लब्धि में टर्ट-ब्यूटिल मेथिल ईथर बनाने के लिए किन अभिकारकों को चुनना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "Sodium methoxide + tert-butyl bromide",
+          "hi": "सोडियम मेथॉक्साइड + टर्ट-ब्यूटिल ब्रोमाइड"
+        },
+        {
+          "en": "Sodium tert-butoxide + methyl bromide (CH₃Br)",
+          "hi": "सोडियम टर्ट-ब्यूटॉक्साइड + मेथिल ब्रोमाइड (CH₃Br)"
+        },
+        {
+          "en": "tert-Butanol + methanol with cold NaOH",
+          "hi": "ठंडे NaOH के साथ टर्ट-ब्यूटेनॉल + मेथेनॉल"
+        },
+        {
+          "en": "Sodium ethoxide + ethyl bromide",
+          "hi": "सोडियम एथॉक्साइड + एथिल ब्रोमाइड"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q006",
+      "difficulty": "Medium",
+      "topic": "Named Reactions",
+      "subtopic": "Reimer-Tiemann Reaction",
+      "question": {
+        "en": "Treating phenol with CHCl₃ and aqueous NaOH followed by acidification (Reimer–Tiemann reaction) yields which major product?",
+        "hi": "फीनॉल की CHCl₃ और जलीय NaOH से अभिक्रिया व अम्लीकरण (राइमर–टीमान अभिक्रिया) करने पर मुख्य उत्पाद क्या बनता है?"
+      },
+      "options": [
+        {
+          "en": "Salicylic acid",
+          "hi": "सैलिसिलिक अम्ल"
+        },
+        {
+          "en": "p-Benzoquinone",
+          "hi": "p-बेंज़ोक्विनोन"
+        },
+        {
+          "en": "Salicylaldehyde (2-hydroxybenzaldehyde)",
+          "hi": "सैलिसिलैल्डिहाइड (2-हाइड्रॉक्सीबेंजैल्डिहाइड)"
+        },
+        {
+          "en": "Anisole",
+          "hi": "ऐनिसोल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q007",
+      "difficulty": "Hard",
+      "topic": "Ether Cleavage",
+      "subtopic": "HI Cleavage of Benzyl/tert-Butyl Ethers",
+      "question": {
+        "en": "When tert-butyl methyl ether reacts with one equivalent of cold concentrated HI, what are the products formed?",
+        "hi": "जब टर्ट-ब्यूटिल मेथिल ईथर ठंडे सांद्र HI के एक तुल्यांक के साथ अभिक्रिया करता है, तो कौन से उत्पाद बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "tert-Butyl iodide and methanol",
+          "hi": "टर्ट-ब्यूटिल आयोडाइड और मेथेनॉल"
+        },
+        {
+          "en": "Methyl iodide and tert-butanol",
+          "hi": "मेथिल आयोडाइड और टर्ट-ब्यूटेनॉल"
+        },
+        {
+          "en": "Isobutene and formaldehyde",
+          "hi": "आइसोब्यूटीन और फॉर्मेल्डिहाइड"
+        },
+        {
+          "en": "Methane and tert-butyl alcohol",
+          "hi": "मेथेन और टर्ट-ब्यूटिल ऐल्कोहॉल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Oxidation",
+      "subtopic": "PCC Selectivity",
+      "question": {
+        "en": "Why is pyridinium chlorochromate (PCC) in CH₂Cl₂ preferred over aqueous KMnO₄ for converting a primary alcohol to an aldehyde?",
+        "hi": "प्राथमिक ऐल्कोहॉल को ऐल्डिहाइड में बदलने हेतु जलीय KMnO₄ के स्थान पर CH₂Cl₂ में PCC को वरीयता क्यों दी जाती है?"
+      },
+      "options": [
+        {
+          "en": "PCC is a stronger oxidant than KMnO₄",
+          "hi": "PCC, KMnO₄ से अधिक प्रबल ऑक्सीकारक है"
+        },
+        {
+          "en": "PCC oxidizes only tertiary alcohols",
+          "hi": "PCC केवल तृतीयक ऐल्कोहॉल का ऑक्सीकरण करता है"
+        },
+        {
+          "en": "Aqueous KMnO₄ reduces aldehydes back to alcohols",
+          "hi": "जलीय KMnO₄ ऐल्डिहाइड को वापस ऐल्कोहॉल में बदल देता है"
+        },
+        {
+          "en": "In anhydrous CH₂Cl₂, PCC stops oxidation cleanly at the aldehyde without over-oxidizing to carboxylic acid",
+          "hi": "निर्जल CH₂Cl₂ में PCC ऑक्सीकरण को कार्बोक्सिलिक अम्ल तक जाने से रोककर ऐल्डिहाइड पर ही रोक देता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q009",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 4 mol of anhydrous ethanol with excess sodium metal in an organic synthesis lab evolves how many moles of H₂?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 4 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q010",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a qualitative reagent assay. Find the molar mass of the acetylated product.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q011",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 4 mol of acetic acid with excess ethanol and catalytic H₂SO₄ in an anhydrous reaction flask gives 70% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 4 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 70% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "1.40 mol",
+          "hi": "1.40 mol"
+        },
+        {
+          "en": "2.80 mol",
+          "hi": "2.80 mol"
+        },
+        {
+          "en": "3.30 mol",
+          "hi": "3.30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q012",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water under controlled reflux conditions forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q013",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation within an inert argon atmosphere, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q014",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O during a preparative chromatography run.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q015",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a standard volumetric titration has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q016",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q017",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 6 mol of anhydrous ethanol with excess sodium metal in a polar aprotic solvent medium evolves how many moles of H₂?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 6 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q018",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a spectroscopic structure check. Find the molar mass of the acetylated product.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q019",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water over a freshly activated catalyst forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a sealed borosilicate ampoule, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q021",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O during a mechanism elucidation study.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q022",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a dilute alcoholic medium has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q023",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q024",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal in a quantitative elemental analysis evolves how many moles of H₂?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q025",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O for an inorganic periodicity benchmark. Find the molar mass of the acetylated product.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q026",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 5 mol of acetic acid with excess ethanol and catalytic H₂SO₄ during a functional group transformation gives 70% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 5 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 70% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5.00 mol",
+          "hi": "5.00 mol"
+        },
+        {
+          "en": "1.75 mol",
+          "hi": "1.75 mol"
+        },
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "3.50 mol",
+          "hi": "3.50 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q027",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in a fractional distillation column forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q028",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O in a stoichiometric oxidation test.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q029",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a stereochemical inversion check has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q030",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_7H_16O for a JEE Advanced organic drill?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "42 mol",
+          "hi": "42 mol"
+        },
+        {
+          "en": "43/2 mol",
+          "hi": "43/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q031",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 10 mol of anhydrous ethanol with excess sodium metal in a benchtop acid-base extraction evolves how many moles of H₂?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 10 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q032",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O under photochemical UV irradiation. Find the molar mass of the acetylated product.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q033",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water during a kinetic rate-law verification forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q034",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation inside a thermostated reaction bath, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q035",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O in a crystalline solid purification.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q036",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a gas-phase ionization study has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q037",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O in an electrophilic substitution trial?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q038",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal under mild Lewis-acid catalysis evolves how many moles of H₂?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q039",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a nucleophilic displacement run. Find the molar mass of the acetylated product.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q040",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water across a two-phase organic-aqueous mixture forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q041",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation during an aldol condensation check, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q042",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O in a Grignard reagent preparation.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q043",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under controlled catalytic hydrogenation has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q044",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O for a competitive chemistry evaluation?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q045",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal in an analytical purity determination evolves how many moles of H₂?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q046",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a halogenation selectivity test. Find the molar mass of the acetylated product.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q047",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 4 mol of acetic acid with excess ethanol and catalytic H₂SO₄ within a moisture-free drying tube gives 70% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 4 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 70% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "2.80 mol",
+          "hi": "2.80 mol"
+        },
+        {
+          "en": "1.40 mol",
+          "hi": "1.40 mol"
+        },
+        {
+          "en": "3.30 mol",
+          "hi": "3.30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q048",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in a standard carbonyl derivatization forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q049",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O in a peroxide-free hydrocarbon sample.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q050",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under mild alkaline hydrolysis has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q051",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q052",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 18 mol of anhydrous ethanol with excess sodium metal during a qualitative reagent assay evolves how many moles of H₂?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 18 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q053",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in an anhydrous reaction flask. Find the molar mass of the acetylated product.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q054",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 2 mol of acetic acid with excess ethanol and catalytic H₂SO₄ under controlled reflux conditions gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 2 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1.60 mol",
+          "hi": "1.60 mol"
+        },
+        {
+          "en": "2.00 mol",
+          "hi": "2.00 mol"
+        },
+        {
+          "en": "0.80 mol",
+          "hi": "0.80 mol"
+        },
+        {
+          "en": "2.10 mol",
+          "hi": "2.10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q055",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water within an inert argon atmosphere forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation during a preparative chromatography run, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q057",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O in a standard volumetric titration.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q058",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol at 298 K and 1 bar pressure has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "298 K और 1 बार दाब पर एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q059",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_3H_8O in a polar aprotic solvent medium?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "29/2 mol",
+          "hi": "29/2 mol"
+        },
+        {
+          "en": "27 mol",
+          "hi": "27 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q060",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 6 mol of anhydrous ethanol with excess sodium metal during a spectroscopic structure check evolves how many moles of H₂?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 6 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q061",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in an aqueous buffered solution. Find the molar mass of the acetylated product.",
+        "hi": "एक जलीय बफर विलयन में 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q062",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 5 mol of acetic acid with excess ethanol and catalytic H₂SO₄ over a freshly activated catalyst gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 5 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "5.00 mol",
+          "hi": "5.00 mol"
+        },
+        {
+          "en": "2.00 mol",
+          "hi": "2.00 mol"
+        },
+        {
+          "en": "4.50 mol",
+          "hi": "4.50 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q063",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water in a sealed borosilicate ampoule forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q064",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O in a dilute alcoholic medium.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q065",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under low-temperature ice-bath cooling has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q066",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_5H_12O in a quantitative elemental analysis?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "47/2 mol",
+          "hi": "47/2 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "45/2 mol",
+          "hi": "45/2 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q067",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal for an inorganic periodicity benchmark evolves how many moles of H₂?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q068",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a functional group transformation. Find the molar mass of the acetylated product.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q069",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water within a dry ether suspension forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q070",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a stoichiometric oxidation test, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q071",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O during a stereochemical inversion check.",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q072",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol for a JEE Advanced organic drill has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q073",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O in a benchtop acid-base extraction?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q074",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 10 mol of anhydrous ethanol with excess sodium metal under photochemical UV irradiation evolves how many moles of H₂?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 10 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q075",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 6 mol of acetic acid with excess ethanol and catalytic H₂SO₄ during a kinetic rate-law verification gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 6 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6.00 mol",
+          "hi": "6.00 mol"
+        },
+        {
+          "en": "2.40 mol",
+          "hi": "2.40 mol"
+        },
+        {
+          "en": "5.30 mol",
+          "hi": "5.30 mol"
+        },
+        {
+          "en": "4.80 mol",
+          "hi": "4.80 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "To synthesize tert-butyl methyl ether ((CH₃)₃COCH₃) in high yield via Williamson synthesis, which pair of reactants should be used?",
+        "hi": "विलियमसन संश्लेषण द्वारा उच्च लब्धि में टर्ट-ब्यूटिल मेथिल ईथर ((CH₃)₃COCH₃) बनाने के लिए किस अभिकारक युग्म का उपयोग करना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "(CH₃)₃CONa + CH₃Br",
+          "hi": "(CH₃)₃CONa + CH₃Br"
+        },
+        {
+          "en": "(CH₃)₃COH + CH₃OH + conc. H₂SO₄",
+          "hi": "(CH₃)₃COH + CH₃OH + conc. H₂SO₄"
+        },
+        {
+          "en": "(CH₃)₃CMgBr + CH₃Br",
+          "hi": "(CH₃)₃CMgBr + CH₃Br"
+        },
+        {
+          "en": "(CH₃)₃CBr + CH₃ONa",
+          "hi": "(CH₃)₃CBr + CH₃ONa"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Cleavage of anisole (C₆H₅OCH₃) with 1 equivalent of anhydrous HI gives which major products?",
+        "hi": "1 तुल्यांक निर्जल HI के साथ anisole (C₆H₅OCH₃) के विदलन से कौन-से मुख्य उत्पाद प्राप्त होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Iodobenzene + CH₃OH",
+          "hi": "Iodobenzene + CH₃OH"
+        },
+        {
+          "en": "Iodobenzene + CH₃I",
+          "hi": "Iodobenzene + CH₃I"
+        },
+        {
+          "en": "Phenol + CH₃OH",
+          "hi": "Phenol + CH₃OH"
+        },
+        {
+          "en": "Phenol + CH₃I",
+          "hi": "Phenol + CH₃I"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q078",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water inside a thermostated reaction bath forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q079",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Cleavage of tert-butyl methyl ether ((CH₃)₃COCH₃) with 1 equivalent of anhydrous HI gives which major products?",
+        "hi": "1 तुल्यांक निर्जल HI के साथ tert-butyl methyl ether ((CH₃)₃COCH₃) के विदलन से कौन-से मुख्य उत्पाद प्राप्त होते हैं?"
+      },
+      "options": [
+        {
+          "en": "tert-butanol + CH₃I",
+          "hi": "tert-butanol + CH₃I"
+        },
+        {
+          "en": "tert-butyl iodide + CH₃I",
+          "hi": "tert-butyl iodide + CH₃I"
+        },
+        {
+          "en": "tert-butyl iodide + CH₃OH",
+          "hi": "tert-butyl iodide + CH₃OH"
+        },
+        {
+          "en": "Isobutylene + CH₃OH",
+          "hi": "Isobutylene + CH₃OH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q080",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O during a gas-phase ionization study.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q081",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Cleavage of benzyl methyl ether (C₆H₅CH₂OCH₃) with 1 equivalent of anhydrous HI gives which major products?",
+        "hi": "1 तुल्यांक निर्जल HI के साथ benzyl methyl ether (C₆H₅CH₂OCH₃) के विदलन से कौन-से मुख्य उत्पाद प्राप्त होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Benzyl alcohol + CH₃I",
+          "hi": "Benzyl alcohol + CH₃I"
+        },
+        {
+          "en": "Iodobenzene + CH₃OH",
+          "hi": "Iodobenzene + CH₃OH"
+        },
+        {
+          "en": "Benzyl iodide + CH₃OH",
+          "hi": "Benzyl iodide + CH₃OH"
+        },
+        {
+          "en": "Toluene + CH₃OH",
+          "hi": "Toluene + CH₃OH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q082",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in an electrophilic substitution trial has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q083",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_3H_8O under mild Lewis-acid catalysis?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "29/2 mol",
+          "hi": "29/2 mol"
+        },
+        {
+          "en": "27 mol",
+          "hi": "27 mol"
+        },
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q084",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal during a nucleophilic displacement run evolves how many moles of H₂?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q085",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a calibrated polarimeter tube. Find the molar mass of the acetylated product.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q086",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 4 mol of acetic acid with excess ethanol and catalytic H₂SO₄ across a two-phase organic-aqueous mixture gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 4 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "3.20 mol",
+          "hi": "3.20 mol"
+        },
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "1.60 mol",
+          "hi": "1.60 mol"
+        },
+        {
+          "en": "3.70 mol",
+          "hi": "3.70 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q087",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water during an aldol condensation check forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q088",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O under controlled catalytic hydrogenation.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q089",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol for a competitive chemistry evaluation has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q090",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_5H_12O in an analytical purity determination?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "47/2 mol",
+          "hi": "47/2 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "45/2 mol",
+          "hi": "45/2 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q091",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal during a halogenation selectivity test evolves how many moles of H₂?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q092",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O within a moisture-free drying tube. Find the molar mass of the acetylated product.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q093",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water during a phenolic acidity comparison forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a peroxide-free hydrocarbon sample, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q095",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O under mild alkaline hydrolysis.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q096",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in an organic synthesis lab has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q097",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_7H_16O during a qualitative reagent assay?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q098",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal in an anhydrous reaction flask evolves how many moles of H₂?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q099",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O under controlled reflux conditions. Find the molar mass of the acetylated product.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q100",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 5 mol of acetic acid with excess ethanol and catalytic H₂SO₄ within an inert argon atmosphere gives 90% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 5 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 90% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4.50 mol",
+          "hi": "4.50 mol"
+        },
+        {
+          "en": "5.00 mol",
+          "hi": "5.00 mol"
+        },
+        {
+          "en": "2.25 mol",
+          "hi": "2.25 mol"
+        },
+        {
+          "en": "5.70 mol",
+          "hi": "5.70 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q101",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water during a preparative chromatography run forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q102",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a standard volumetric titration, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q103",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O at 298 K and 1 bar pressure.",
+        "hi": "298 K और 1 बार दाब पर अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q104",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a polar aprotic solvent medium has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q105",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_3H_8O during a spectroscopic structure check?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q106",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal in an aqueous buffered solution evolves how many moles of H₂?",
+        "hi": "एक जलीय बफर विलयन में 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q107",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O over a freshly activated catalyst. Find the molar mass of the acetylated product.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q108",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water during a mechanism elucidation study forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q109",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a dilute alcoholic medium, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q110",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O under low-temperature ice-bath cooling.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q111",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a quantitative elemental analysis has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q112",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_5H_12O for an inorganic periodicity benchmark?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15/2 mol",
+          "hi": "15/2 mol"
+        },
+        {
+          "en": "17/2 mol",
+          "hi": "17/2 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q113",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 2 mol of anhydrous ethanol with excess sodium metal during a functional group transformation evolves how many moles of H₂?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 2 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q114",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a fractional distillation column. Find the molar mass of the acetylated product.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q115",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in a stoichiometric oxidation test forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q116",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O for a JEE Advanced organic drill.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q117",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a benchtop acid-base extraction has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q118",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_7H_16O under photochemical UV irradiation?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q119",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a kinetic rate-law verification. Find the molar mass of the acetylated product.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q120",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water in a crystalline solid purification forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q121",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation during a gas-phase ionization study, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q122",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O in an electrophilic substitution trial.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q123",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under mild Lewis-acid catalysis has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q124",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_3H_8O during a nucleophilic displacement run?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q125",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 6 mol of anhydrous ethanol with excess sodium metal in a calibrated polarimeter tube evolves how many moles of H₂?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 6 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q126",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O across a two-phase organic-aqueous mixture. Find the molar mass of the acetylated product.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q127",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water in a Grignard reagent preparation forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q128",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation under controlled catalytic hydrogenation, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q129",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O for a competitive chemistry evaluation.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q130",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in an analytical purity determination has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q131",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_5H_12O during a halogenation selectivity test?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15/2 mol",
+          "hi": "15/2 mol"
+        },
+        {
+          "en": "17/2 mol",
+          "hi": "17/2 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q132",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal within a moisture-free drying tube evolves how many moles of H₂?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q133",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a standard carbonyl derivatization. Find the molar mass of the acetylated product.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q134",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in a peroxide-free hydrocarbon sample forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q135",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O in an organic synthesis lab.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q136",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a qualitative reagent assay has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q137",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_7H_16O in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "42 mol",
+          "hi": "42 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "43/2 mol",
+          "hi": "43/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q138",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal under controlled reflux conditions evolves how many moles of H₂?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q139",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O within an inert argon atmosphere. Find the molar mass of the acetylated product.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        },
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q140",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation at 298 K and 1 bar pressure, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "298 K और 1 बार दाब पर ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q141",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O in a polar aprotic solvent medium.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q142",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a spectroscopic structure check has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q143",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q144",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal over a freshly activated catalyst evolves how many moles of H₂?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q145",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a sealed borosilicate ampoule. Find the molar mass of the acetylated product.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q146",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water in a dilute alcoholic medium forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation under low-temperature ice-bath cooling, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q148",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O in a quantitative elemental analysis.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q149",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol for an inorganic periodicity benchmark has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q150",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "What is the major product of the reaction: Phenol + CHCl₃ + aq. NaOH followed by H⁺?",
+        "hi": "अभिक्रिया Phenol + CHCl₃ + aq. NaOH followed by H⁺ का मुख्य उत्पाद क्या है?"
+      },
+      "options": [
+        {
+          "en": "Salicylic acid",
+          "hi": "सैलिसिलिक अम्ल"
+        },
+        {
+          "en": "Benzaldehyde",
+          "hi": "बेंज़ैल्डिहाइड"
+        },
+        {
+          "en": "Salicylaldehyde (2-hydroxybenzaldehyde)",
+          "hi": "सैलिसिलैल्डिहाइड (2-हाइड्रॉक्सीबेंज़ैल्डिहाइड)"
+        },
+        {
+          "en": "4-Hydroxybenzaldehyde",
+          "hi": "4-Hydroxybenzaldehyde"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "When 1,1-diphenyl-2,2-dimethylethane-1,2-diol is heated with dilute H₂SO₄ (pinacol-pinacolone rearrangement), which major ketone is formed?",
+        "hi": "1,1-डाइफेनिल-2,2-डाइमेथिलएथेन-1,2-डाइऑल को तनु H₂SO₄ के साथ गर्म करने पर (पिनैकॉल-पिनैकोलोन पुनर्विन्यास) कौन-सा मुख्य कीटोन बनता है?"
+      },
+      "options": [
+        {
+          "en": "3,3-diphenylbutan-2-one (via diphenyl-stabilized carbocation and –CH₃ migration)",
+          "hi": "3,3-डाइफेनिलब्यूटेन-2-ओन (डाइफेनिल-स्थायीकृत कार्बोधनायन और –CH₃ अभिगमन द्वारा)"
+        },
+        {
+          "en": "1,1-diphenylbutan-2-one (via –Ph migration)",
+          "hi": "1,1-diphenylbutan-2-एक (via –Ph migration)"
+        },
+        {
+          "en": "2,2-diphenylbutanal",
+          "hi": "2,2-diphenylbutanal"
+        },
+        {
+          "en": "1,2-diphenyl-2-methylpropan-1-one",
+          "hi": "1,2-diphenyl-2-methylpropan-1-एक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "What is the major product of the reaction: Sodium phenoxide + CO₂ (400 K, 4–7 atm) followed by H⁺?",
+        "hi": "अभिक्रिया Sodium phenoxide + CO₂ (400 K, 4–7 atm) followed by H⁺ का मुख्य उत्पाद क्या है?"
+      },
+      "options": [
+        {
+          "en": "Salicylic acid (2-hydroxybenzoic acid)",
+          "hi": "सैलिसिलिक अम्ल (2-हाइड्रॉक्सीबेंज़ोइक अम्ल)"
+        },
+        {
+          "en": "Benzoic acid",
+          "hi": "बेंज़ोइक अम्ल"
+        },
+        {
+          "en": "Salicylaldehyde",
+          "hi": "सैलिसिलैल्डिहाइड"
+        },
+        {
+          "en": "Phenyl carbonate",
+          "hi": "फेनिल कार्बोनेट"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q154",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 16 mol of anhydrous ethanol with excess sodium metal in a fractional distillation column evolves how many moles of H₂?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 16 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q155",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O within a dry ether suspension. Find the molar mass of the acetylated product.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation for a JEE Advanced organic drill, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q157",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O in a benchtop acid-base extraction.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q158",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under photochemical UV irradiation has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q159",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_7H_16O in a standard NCERT reaction scheme?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "42 mol",
+          "hi": "42 mol"
+        },
+        {
+          "en": "43/2 mol",
+          "hi": "43/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q160",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 4 mol of anhydrous ethanol with excess sodium metal during a kinetic rate-law verification evolves how many moles of H₂?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 4 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q161",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O inside a thermostated reaction bath. Find the molar mass of the acetylated product.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        },
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q162",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O under mild Lewis-acid catalysis.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q163",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a nucleophilic displacement run has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q164",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q165",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 6 mol of anhydrous ethanol with excess sodium metal across a two-phase organic-aqueous mixture evolves how many moles of H₂?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 6 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q166",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during an aldol condensation check. Find the molar mass of the acetylated product.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation for a competitive chemistry evaluation, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q168",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O in an analytical purity determination.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q169",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a halogenation selectivity test has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q170",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O within a moisture-free drying tube?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q171",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal in a standard carbonyl derivatization evolves how many moles of H₂?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q172",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 140 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a phenolic acidity comparison. Find the molar mass of the acetylated product.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 2 –OH समूह वाले 140 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "224 g/mol",
+          "hi": "224 g/mol"
+        },
+        {
+          "en": "170 g/mol",
+          "hi": "170 g/mol"
+        },
+        {
+          "en": "266 g/mol",
+          "hi": "266 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q173",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 3 mol of acetic acid with excess ethanol and catalytic H₂SO₄ in a peroxide-free hydrocarbon sample gives 60% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 3 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 60% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1.80 mol",
+          "hi": "1.80 mol"
+        },
+        {
+          "en": "3.00 mol",
+          "hi": "3.00 mol"
+        },
+        {
+          "en": "0.90 mol",
+          "hi": "0.90 mol"
+        },
+        {
+          "en": "2.30 mol",
+          "hi": "2.30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q174",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water under mild alkaline hydrolysis forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q175",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O during a qualitative reagent assay.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q176",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in an anhydrous reaction flask has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q177",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O under controlled reflux conditions?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q178",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal within an inert argon atmosphere evolves how many moles of H₂?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q179",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a preparative chromatography run. Find the molar mass of the acetylated product.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q180",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water at 298 K and 1 bar pressure forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "298 K और 1 बार दाब पर 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q181",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O during a spectroscopic structure check.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q182",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in an aqueous buffered solution has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक जलीय बफर विलयन में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q183",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_3H_8O over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "29/2 mol",
+          "hi": "29/2 mol"
+        },
+        {
+          "en": "27 mol",
+          "hi": "27 mol"
+        },
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q184",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal in a sealed borosilicate ampoule evolves how many moles of H₂?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q185",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a mechanism elucidation study. Find the molar mass of the acetylated product.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        },
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q186",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water under low-temperature ice-bath cooling forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q187",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O for an inorganic periodicity benchmark.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q188",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a functional group transformation has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q189",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_5H_12O in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "47/2 mol",
+          "hi": "47/2 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "45/2 mol",
+          "hi": "45/2 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q190",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 16 mol of anhydrous ethanol with excess sodium metal within a dry ether suspension evolves how many moles of H₂?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 16 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q191",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a stoichiometric oxidation test. Find the molar mass of the acetylated product.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        },
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q192",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water for a JEE Advanced organic drill forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q193",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation in a benchtop acid-base extraction, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q194",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O under photochemical UV irradiation.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q195",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a standard NCERT reaction scheme has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q196",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q197",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a crystalline solid purification. Find the molar mass of the acetylated product.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q198",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 5 mol of acetic acid with excess ethanol and catalytic H₂SO₄ during a gas-phase ionization study gives 70% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 5 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 70% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "5.00 mol",
+          "hi": "5.00 mol"
+        },
+        {
+          "en": "1.75 mol",
+          "hi": "1.75 mol"
+        },
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "3.50 mol",
+          "hi": "3.50 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q199",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 4 mol of aqueous phenol with excess bromine water in an electrophilic substitution trial forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 4 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q200",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation under mild Lewis-acid catalysis, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q201",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O during a nucleophilic displacement run.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q202",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a calibrated polarimeter tube has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q203",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_3H_8O across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "29/2 mol",
+          "hi": "29/2 mol"
+        },
+        {
+          "en": "27 mol",
+          "hi": "27 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q204",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a Grignard reagent preparation. Find the molar mass of the acetylated product.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q205",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water for a competitive chemistry evaluation forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q206",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O during a halogenation selectivity test.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q207",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol within a moisture-free drying tube has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q208",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_5H_12O in a standard carbonyl derivatization?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "47/2 mol",
+          "hi": "47/2 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "45/2 mol",
+          "hi": "45/2 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q209",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal during a phenolic acidity comparison evolves how many moles of H₂?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q210",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 100 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a peroxide-free hydrocarbon sample. Find the molar mass of the acetylated product.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 2 –OH समूह वाले 100 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "184 g/mol",
+          "hi": "184 g/mol"
+        },
+        {
+          "en": "186 g/mol",
+          "hi": "186 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "226 g/mol",
+          "hi": "226 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q211",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in an organic synthesis lab forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q212",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation during a qualitative reagent assay, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q213",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O in an anhydrous reaction flask.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q214",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol under controlled reflux conditions has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q215",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_7H_16O within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q216",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a standard volumetric titration. Find the molar mass of the acetylated product.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q217",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O in an aqueous buffered solution.",
+        "hi": "एक जलीय बफर विलयन में अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q218",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol over a freshly activated catalyst has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q219",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_3H_8O in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "11/2 mol",
+          "hi": "11/2 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "9/2 mol",
+          "hi": "9/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q220",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal during a mechanism elucidation study evolves how many moles of H₂?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q221",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a dilute alcoholic medium. Find the molar mass of the acetylated product.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q222",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 2 mol of acetic acid with excess ethanol and catalytic H₂SO₄ under low-temperature ice-bath cooling gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 2 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "2.00 mol",
+          "hi": "2.00 mol"
+        },
+        {
+          "en": "0.80 mol",
+          "hi": "0.80 mol"
+        },
+        {
+          "en": "2.10 mol",
+          "hi": "2.10 mol"
+        },
+        {
+          "en": "1.60 mol",
+          "hi": "1.60 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q223",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water in a quantitative elemental analysis forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q224",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation for an inorganic periodicity benchmark, 1 mmol of an aromatic ether yields 0.235 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए ज़ाइसेल मेथॉक्सी आकलन में 1 mmol ऐरोमैटिक ईथर से 0.235 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q225",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O during a functional group transformation.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Malaprade oxidation): Complete oxidative cleavage of 1 mole of glycerol (HOCH₂–CHOH–CH₂OH) with periodic acid (HIO₄) consumes how many moles of HIO₄ and yields which carbon fragments?",
+        "hi": "ओलंपियाड स्तर (परआयोडिक अम्ल ऑक्सीकरण): 1 मोल glycerol (HOCH₂–CHOH–CH₂OH) के HIO₄ द्वारा पूर्ण विदलन में कितने मोल HIO₄ खर्च होते हैं और कौन-से उत्पाद बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 mol HIO₄, giving 2 HCHO + 1 HCOOH",
+          "hi": "2 mol HIO₄, giving 2 HCHO + 1 HCOOH"
+        },
+        {
+          "en": "3 mol HIO₄, giving 3 HCHO",
+          "hi": "3 mol HIO₄, giving 3 HCHO"
+        },
+        {
+          "en": "2 mol HIO₄, giving 2 HCOOH + 1 HCHO",
+          "hi": "2 mol HIO₄, giving 2 HCOOH + 1 HCHO"
+        },
+        {
+          "en": "1 mol HIO₄, giving 1 HCHO + 1 CH₃COOH",
+          "hi": "1 mol HIO₄, giving 1 HCHO + 1 CH₃COOH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Compare the regioselectivity of ring-opening of 2,2-dimethyloxirane with CH₃OH/H⁺ versus CH₃O⁻/CH₃OH.",
+        "hi": "ओलंपियाड स्तर: 2,2-डाइमेथिलऑक्सिरेन के वलय-उद्घाटन में CH₃OH/H⁺ बनाम CH₃O⁻/CH₃OH की क्षेत्र-वरणात्मकता की तुलना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "H⁺/CH₃OH attacks the more substituted C-2 (SN1-like); CH₃O⁻ attacks the less substituted C-3 (SN2)",
+          "hi": "H⁺/CH₃OH अधिक प्रतिस्थापित C-2 पर आक्रमण करता है (SN1-समान); CH₃O⁻ कम प्रतिस्थापित C-3 पर आक्रमण करता है (SN2)"
+        },
+        {
+          "en": "Both attack the less substituted C-3",
+          "hi": "दोनों कम प्रतिस्थापित C-3 पर आक्रमण करते हैं"
+        },
+        {
+          "en": "Both attack the more substituted C-2",
+          "hi": "दोनों अधिक प्रतिस्थापित C-2 पर आक्रमण करते हैं"
+        },
+        {
+          "en": "H⁺/CH₃OH attacks C-3; CH₃O⁻ attacks C-2",
+          "hi": "H⁺/CH₃OH attacks C-3; CH₃O⁻ attacks C-2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q228",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Malaprade oxidation): Complete oxidative cleavage of 1 mole of D-glucose (open-chain form) with periodic acid (HIO₄) consumes how many moles of HIO₄ and yields which carbon fragments?",
+        "hi": "ओलंपियाड स्तर (परआयोडिक अम्ल ऑक्सीकरण): 1 मोल D-glucose (open-chain form) के HIO₄ द्वारा पूर्ण विदलन में कितने मोल HIO₄ खर्च होते हैं और कौन-से उत्पाद बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "6 mol HIO₄, giving 6 HCOOH",
+          "hi": "6 mol HIO₄, giving 6 HCOOH"
+        },
+        {
+          "en": "5 mol HIO₄, giving 4 HCOOH + 2 HCHO",
+          "hi": "5 mol HIO₄, giving 4 HCOOH + 2 HCHO"
+        },
+        {
+          "en": "4 mol HIO₄, giving 4 HCOOH + 2 HCHO",
+          "hi": "4 mol HIO₄, giving 4 HCOOH + 2 HCHO"
+        },
+        {
+          "en": "5 mol HIO₄, giving 5 HCOOH + 1 HCHO",
+          "hi": "5 mol HIO₄, giving 5 HCOOH + 1 HCHO"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q229",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a fractional distillation column has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q230",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_5H_12O within a dry ether suspension?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15/2 mol",
+          "hi": "15/2 mol"
+        },
+        {
+          "en": "17/2 mol",
+          "hi": "17/2 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q231",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 10 mol of anhydrous ethanol with excess sodium metal in a stoichiometric oxidation test evolves how many moles of H₂?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 10 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q232",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 5 mol of acetic acid with excess ethanol and catalytic H₂SO₄ for a JEE Advanced organic drill gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 5 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "4.00 mol",
+          "hi": "4.00 mol"
+        },
+        {
+          "en": "5.00 mol",
+          "hi": "5.00 mol"
+        },
+        {
+          "en": "2.00 mol",
+          "hi": "2.00 mol"
+        },
+        {
+          "en": "4.50 mol",
+          "hi": "4.50 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q233",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 2 mol of aqueous phenol with excess bromine water in a benchtop acid-base extraction forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 2 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q234",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O in a standard NCERT reaction scheme.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q235",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a kinetic rate-law verification has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q236",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_7H_16O inside a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "21/2 mol",
+          "hi": "21/2 mol"
+        },
+        {
+          "en": "23/2 mol",
+          "hi": "23/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q237",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal in a crystalline solid purification evolves how many moles of H₂?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q238",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 110 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O during a gas-phase ionization study. Find the molar mass of the acetylated product.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 2 –OH समूह वाले 110 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "196 g/mol",
+          "hi": "196 g/mol"
+        },
+        {
+          "en": "194 g/mol",
+          "hi": "194 g/mol"
+        },
+        {
+          "en": "140 g/mol",
+          "hi": "140 g/mol"
+        },
+        {
+          "en": "236 g/mol",
+          "hi": "236 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q239",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O in a calibrated polarimeter tube.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q240",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol across a two-phase organic-aqueous mixture has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q241",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 14 mol of anhydrous ethanol with excess sodium metal in a Grignard reagent preparation evolves how many moles of H₂?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 14 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q242",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 6 mol of acetic acid with excess ethanol and catalytic H₂SO₄ for a competitive chemistry evaluation gives 80% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 6 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 80% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "6.00 mol",
+          "hi": "6.00 mol"
+        },
+        {
+          "en": "4.80 mol",
+          "hi": "4.80 mol"
+        },
+        {
+          "en": "2.40 mol",
+          "hi": "2.40 mol"
+        },
+        {
+          "en": "5.30 mol",
+          "hi": "5.30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q243",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water in an analytical purity determination forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q244",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O within a moisture-free drying tube.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q245",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a standard carbonyl derivatization has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q246",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 1 mol of monohydric alcohol C_5H_12O during a phenolic acidity comparison?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान 1 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "17/2 mol",
+          "hi": "17/2 mol"
+        },
+        {
+          "en": "15/2 mol",
+          "hi": "15/2 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q247",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 2 mol of anhydrous ethanol with excess sodium metal in a peroxide-free hydrocarbon sample evolves how many moles of H₂?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 2 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q248",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O under controlled reflux conditions.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q249",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol within an inert argon atmosphere has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q250",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_7H_16O during a preparative chromatography run?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "42 mol",
+          "hi": "42 mol"
+        },
+        {
+          "en": "43/2 mol",
+          "hi": "43/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q251",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O at 298 K and 1 bar pressure. Find the molar mass of the acetylated product.",
+        "hi": "298 K और 1 बार दाब पर 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q252",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Fischer Esterification Yield",
+      "question": {
+        "en": "Refluxing 2 mol of acetic acid with excess ethanol and catalytic H₂SO₄ in a polar aprotic solvent medium gives 90% yield of ethyl acetate. How many moles of ester form?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 2 मोल ऐसीटिक अम्ल को आधिक्य एथेनॉल व अम्ल उत्प्रेरक के साथ गर्म करने पर 90% लब्धि के साथ कितने मोल एथिल ऐसीटेट बनेगा?"
+      },
+      "options": [
+        {
+          "en": "1.80 mol",
+          "hi": "1.80 mol"
+        },
+        {
+          "en": "2.00 mol",
+          "hi": "2.00 mol"
+        },
+        {
+          "en": "0.90 mol",
+          "hi": "0.90 mol"
+        },
+        {
+          "en": "2.30 mol",
+          "hi": "2.30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q253",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O over a freshly activated catalyst.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q254",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a sealed borosilicate ampoule has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q255",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O during a mechanism elucidation study?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q256",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal in a dilute alcoholic medium evolves how many moles of H₂?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q257",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O under low-temperature ice-bath cooling. Find the molar mass of the acetylated product.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q258",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water for an inorganic periodicity benchmark forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q259",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O in a fractional distillation column.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q260",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol within a dry ether suspension has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q261",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O in a stoichiometric oxidation test?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q262",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O for a JEE Advanced organic drill. Find the molar mass of the acetylated product.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        },
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q263",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_3H_8O during a kinetic rate-law verification.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान अणुसूत्र C_3H_8O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "62 g/mol",
+          "hi": "62 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q264",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol inside a thermostated reaction bath has acid dissociation constant K_a = 1.0 × 10^(−6) at 298 K. What is its pK_a?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−6) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q265",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_7H_16O in a crystalline solid purification?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "42 mol",
+          "hi": "42 mol"
+        },
+        {
+          "en": "43/2 mol",
+          "hi": "43/2 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q266",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal during a gas-phase ionization study evolves how many moles of H₂?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q267",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in an electrophilic substitution trial. Find the molar mass of the acetylated product.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q268",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_4H_10O across a two-phase organic-aqueous mixture.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में अणुसूत्र C_4H_10O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "76 g/mol",
+          "hi": "76 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q269",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during an aldol condensation check has acid dissociation constant K_a = 1.0 × 10^(−7) at 298 K. What is its pK_a?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−7) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q270",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_3H_8O in a Grignard reagent preparation?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "19/2 mol",
+          "hi": "19/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q271",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 120 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O for a competitive chemistry evaluation. Find the molar mass of the acetylated product.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए 2 –OH समूह वाले 120 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "206 g/mol",
+          "hi": "206 g/mol"
+        },
+        {
+          "en": "204 g/mol",
+          "hi": "204 g/mol"
+        },
+        {
+          "en": "150 g/mol",
+          "hi": "150 g/mol"
+        },
+        {
+          "en": "246 g/mol",
+          "hi": "246 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation within a moisture-free drying tube, 2 mmol of an aromatic ether yields 0.470 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर ज़ाइसेल मेथॉक्सी आकलन में 2 mmol ऐरोमैटिक ईथर से 0.470 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q273",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_5H_12O in a standard carbonyl derivatization.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में अणुसूत्र C_5H_12O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "74 g/mol",
+          "hi": "74 g/mol"
+        },
+        {
+          "en": "90 g/mol",
+          "hi": "90 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q274",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a phenolic acidity comparison has acid dissociation constant K_a = 1.0 × 10^(−8) at 298 K. What is its pK_a?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−8) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q275",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 2 mol of monohydric alcohol C_5H_12O in a peroxide-free hydrocarbon sample?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में 2 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "31/2 mol",
+          "hi": "31/2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q276",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 16 mol of anhydrous ethanol with excess sodium metal under mild alkaline hydrolysis evolves how many moles of H₂?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत 16 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q277",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in an organic synthesis lab. Find the molar mass of the acetylated product.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q278",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_6H_14O within an inert argon atmosphere.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर अणुसूत्र C_6H_14O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "88 g/mol",
+          "hi": "88 g/mol"
+        },
+        {
+          "en": "104 g/mol",
+          "hi": "104 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q279",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a preparative chromatography run has acid dissociation constant K_a = 1.0 × 10^(−9) at 298 K. What is its pK_a?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−9) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q280",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O in a standard volumetric titration?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q281",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 6 mol of anhydrous ethanol with excess sodium metal at 298 K and 1 bar pressure evolves how many moles of H₂?",
+        "hi": "298 K और 1 बार दाब पर 6 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q282",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a polar aprotic solvent medium. Find the molar mass of the acetylated product.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q283",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation over a freshly activated catalyst, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q284",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_7H_16O in a sealed borosilicate ampoule.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में अणुसूत्र C_7H_16O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "102 g/mol",
+          "hi": "102 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "118 g/mol",
+          "hi": "118 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q285",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol during a mechanism elucidation study has acid dissociation constant K_a = 1.0 × 10^(−10) at 298 K. What is its pK_a?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−10) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q286",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_3H_8O in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_3H_8O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "29/2 mol",
+          "hi": "29/2 mol"
+        },
+        {
+          "en": "27/2 mol",
+          "hi": "27/2 mol"
+        },
+        {
+          "en": "27 mol",
+          "hi": "27 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q287",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 8 mol of anhydrous ethanol with excess sodium metal under low-temperature ice-bath cooling evolves how many moles of H₂?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में 8 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q288",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a quantitative elemental analysis. Find the molar mass of the acetylated product.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q289",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "Tribromination Stoichiometry",
+      "question": {
+        "en": "Treating 6 mol of aqueous phenol with excess bromine water during a functional group transformation forms 2,4,6-tribromophenol quantitatively. How many moles of Br₂ are consumed?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान 6 मोल जलीय फीनॉल की आधिक्य ब्रोमीन जल से अभिक्रिया पर मात्रात्मक रूप से 2,4,6-ट्राइब्रोमोफीनॉल बनता है। कितने मोल Br₂ प्रयुक्त होंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q290",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_8H_18O within a dry ether suspension.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर अणुसूत्र C_8H_18O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 g/mol",
+          "hi": "144 g/mol"
+        },
+        {
+          "en": "130 g/mol",
+          "hi": "130 g/mol"
+        },
+        {
+          "en": "116 g/mol",
+          "hi": "116 g/mol"
+        },
+        {
+          "en": "132 g/mol",
+          "hi": "132 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q291",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a stoichiometric oxidation test has acid dissociation constant K_a = 1.0 × 10^(−4) at 298 K. What is its pK_a?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−4) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q292",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_5H_12O during a stereochemical inversion check?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_5H_12O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "45/2 mol",
+          "hi": "45/2 mol"
+        },
+        {
+          "en": "47/2 mol",
+          "hi": "47/2 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q293",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 10 mol of anhydrous ethanol with excess sodium metal for a JEE Advanced organic drill evolves how many moles of H₂?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए 10 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q294",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O in a benchtop acid-base extraction. Find the molar mass of the acetylated product.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Ethers",
+      "subtopic": "Zeisel Methoxyl Estimation",
+      "question": {
+        "en": "In Zeisel's methoxyl estimation during a kinetic rate-law verification, 3 mmol of an aromatic ether yields 0.705 g of AgI (M = 235 g/mol). How many –OCH₃ groups are per molecule?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान ज़ाइसेल मेथॉक्सी आकलन में 3 mmol ऐरोमैटिक ईथर से 0.705 g AgI (M = 235 g/mol) प्राप्त होता है। प्रति अणु कितने –OCH₃ समूह हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q296",
+      "difficulty": "Easy",
+      "topic": "Ethers",
+      "subtopic": "Molar Mass",
+      "question": {
+        "en": "Determine the molar mass of the saturated acyclic ether with molecular formula C_2H_6O inside a thermostated reaction bath.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में अणुसूत्र C_2H_6O वाले संतृप्त अचक्रीय ईथर का मोलर द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 g/mol",
+          "hi": "60 g/mol"
+        },
+        {
+          "en": "46 g/mol",
+          "hi": "46 g/mol"
+        },
+        {
+          "en": "32 g/mol",
+          "hi": "32 g/mol"
+        },
+        {
+          "en": "48 g/mol",
+          "hi": "48 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q297",
+      "difficulty": "Easy",
+      "topic": "Phenols",
+      "subtopic": "pKa Calculation",
+      "question": {
+        "en": "A substituted phenol in a crystalline solid purification has acid dissociation constant K_a = 1.0 × 10^(−5) at 298 K. What is its pK_a?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में एक प्रतिस्थापित फीनॉल का 298 K पर अम्ल वियोजन स्थिरांक K_a = 1.0 × 10^(−5) है। इसका pK_a क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q298",
+      "difficulty": "Medium",
+      "topic": "Alcohols",
+      "subtopic": "Combustion Stoichiometry",
+      "question": {
+        "en": "How many moles of O₂ are consumed for complete combustion of 3 mol of monohydric alcohol C_7H_16O during a gas-phase ionization study?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान 3 मोल एकलहाइड्रिक ऐल्कोहॉल C_7H_16O के पूर्ण दहन के लिए कितने मोल O₂ की आवश्यकता होगी?"
+      },
+      "options": [
+        {
+          "en": "63/2 mol",
+          "hi": "63/2 mol"
+        },
+        {
+          "en": "65/2 mol",
+          "hi": "65/2 mol"
+        },
+        {
+          "en": "63 mol",
+          "hi": "63 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q299",
+      "difficulty": "Easy",
+      "topic": "Alcohols",
+      "subtopic": "Sodium Metal Reaction",
+      "question": {
+        "en": "Treating 12 mol of anhydrous ethanol with excess sodium metal in an electrophilic substitution trial evolves how many moles of H₂?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में 12 मोल निर्जल एथेनॉल की आधिक्य सोडियम धातु से अभिक्रिया कराने पर कितने मोल H₂ गैस मुक्त होगी?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-alcohols-phenols-and-ethers_Q300",
+      "difficulty": "Hard",
+      "topic": "Alcohols",
+      "subtopic": "Acetylation Mass Gain",
+      "question": {
+        "en": "A polyol of molar mass 130 g/mol containing 2 –OH group(s) undergoes complete acetylation with excess (CH₃CO)₂O under mild Lewis-acid catalysis. Find the molar mass of the acetylated product.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत 2 –OH समूह वाले 130 g/mol मोलर द्रव्यमान के पॉलीऑल का पूर्ण ऐसीटिलीकरण करने पर उत्पाद का मोलर द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "216 g/mol",
+          "hi": "216 g/mol"
+        },
+        {
+          "en": "160 g/mol",
+          "hi": "160 g/mol"
+        },
+        {
+          "en": "256 g/mol",
+          "hi": "256 g/mol"
+        },
+        {
+          "en": "214 g/mol",
+          "hi": "214 g/mol"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-alcohols-phenols-and-ethers_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lucas test speed depends on carbocation stability (3° > 2° > 1°): Immediate turbidity at room temperature.",
+        "hi": "ल्यूकास परीक्षण कार्बोधनायन स्थायित्व (3° > 2° > 1°) पर आधारित है: Immediate turbidity at room temperature।"
+      },
+      "steps": {
+        "en": [
+          "Classify alcohol as 1°, 2°, or 3°.",
+          "Observation: Immediate turbidity at room temperature."
+        ],
+        "hi": [
+          "ऐल्कोहॉल की कोटि पहचानें।",
+          "प्रेक्षण: Immediate turbidity at room temperature।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "–NO₂ (−M, −I) stabilizes phenoxide ion most strongly; –CH₃ (+I, +H) destabilizes it; ethanol lacks resonance stabilization.",
+        "hi": "–NO₂ (−M, −I) फीनॉक्साइड आयन को सर्वाधिक स्थायी बनाता है, –CH₃ अस्थायी करता है, और एथेनॉल में अनुनाद नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Phenols are more acidic than alcohols (resonance).",
+          "EWG (–NO₂) increases acidity; EDG (–CH₃) decreases it."
+        ],
+        "hi": [
+          "फीनॉल ऐल्कोहॉल से अधिक अम्लीय हैं।",
+          "सही क्रम: I > II > III > IV।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Conjugate base C₆H₅O⁻ disperses negative charge over ortho/para ring carbons, whereas C₂H₅O⁻ localizes charge on oxygen.",
+        "hi": "फीनॉक्साइड आयन का ऋणावेश वलय पर विस्थानीकृत हो जाता है, जबकि एथॉक्साइड में आवेश ऑक्सीजन पर केंद्रित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Conjugate base C₆H₅O⁻ disperses negative charge over ortho/para ring carbons, whereas C₂H₅O⁻ localizes charge on oxygen."
+        ],
+        "hi": [
+          "फीनॉक्साइड आयन का ऋणावेश वलय पर विस्थानीकृत हो जाता है, जबकि एथॉक्साइड में आवेश ऑक्सीजन पर केंद्रित रहता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Lucas test proceeds via SN1 carbocation formation; stable 3° carbocations react instantaneously to form insoluble alkyl chlorides.",
+        "hi": "ल्यूकास परीक्षण SN1 कार्बोधनायन से होता है; स्थायी 3° कार्बोधनायन तुरंत अविलेय ऐल्किल क्लोराइड बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Lucas test proceeds via SN1 carbocation formation; stable 3° carbocations react instantaneously to form insoluble alkyl chlorides."
+        ],
+        "hi": [
+          "ल्यूकास परीक्षण SN1 कार्बोधनायन से होता है; स्थायी 3° कार्बोधनायन तुरंत अविलेय ऐल्किल क्लोराइड बनाता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using tert-butyl bromide with a strong base causes E2 elimination to isobutene; SN2 requires the unhindered methyl halide.",
+        "hi": "टर्ट-ब्यूटिल ब्रोमाइड प्रबल क्षार के साथ विलोपन (E2) देता है, अतः SN2 हेतु मेथिल हैलाइड और टर्ट-ब्यूटॉक्साइड चुनते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Using tert-butyl bromide with a strong base causes E2 elimination to isobutene; SN2 requires the unhindered methyl halide."
+        ],
+        "hi": [
+          "टर्ट-ब्यूटिल ब्रोमाइड प्रबल क्षार के साथ विलोपन (E2) देता है, अतः SN2 हेतु मेथिल हैलाइड और टर्ट-ब्यूटॉक्साइड चुनते हैं।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dichlorocarbene (:CCl₂) attacks the ortho position of phenoxide to introduce a –CHO group after hydrolysis.",
+        "hi": "डाइक्लोरोकार्बीन (:CCl₂) फीनॉक्साइड की ऑर्थो स्थिति पर आक्रमण कर जल-अपघटन के बाद –CHO समूह जोड़ता है।"
+      },
+      "steps": {
+        "en": [
+          "Dichlorocarbene (:CCl₂) attacks the ortho position of phenoxide to introduce a –CHO group after hydrolysis."
+        ],
+        "hi": [
+          "डाइक्लोरोकार्बीन (:CCl₂) फीनॉक्साइड की ऑर्थो स्थिति पर आक्रमण कर जल-अपघटन के बाद –CHO समूह जोड़ता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Protonation of the ether oxygen followed by C–O cleavage proceeds via SN1 when a stable 3° carbocation ((CH₃)₃C⁺) can form, giving (CH₃)₃C–I + CH₃OH.",
+        "hi": "स्थायी 3° कार्बोधनायन बनने की संभावना होने पर SN1 मार्ग से (CH₃)₃C–I तथा CH₃OH बनते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Protonation of the ether oxygen followed by C–O cleavage proceeds via SN1 when a stable 3° carbocation ((CH₃)₃C⁺) can form, giving (CH₃)₃C–I + CH₃OH."
+        ],
+        "hi": [
+          "स्थायी 3° कार्बोधनायन बनने की संभावना होने पर SN1 मार्ग से (CH₃)₃C–I तथा CH₃OH बनते हैं।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Absence of water prevents aldehyde hydrate formation, halting oxidation at the R–CHO stage.",
+        "hi": "जल की अनुपस्थिति से ऐल्डिहाइड हाइड्रेट नहीं बनता और ऑक्सीकरण ऐल्डिहाइड चरण पर रुक जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Absence of water prevents aldehyde hydrate formation, halting oxidation at the R–CHO stage."
+        ],
+        "hi": [
+          "जल की अनुपस्थिति से ऐल्डिहाइड हाइड्रेट नहीं बनता और ऑक्सीकरण ऐल्डिहाइड चरण पर रुक जाता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 4 mol yields 2 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 4 मोल पर 2 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 4 mol yields 2 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 4 मोल पर 2 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Theoretical ester = 4 mol; at 70% yield, actual ester = 4 × 70/100 = 2.80 mol.",
+        "hi": "सैद्धांतिक 4 मोल की 70% लब्धि पर 2.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 4 mol; at 70% yield, actual ester = 4 × 70/100 = 2.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 4 मोल की 70% लब्धि पर 2.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q024": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical ester = 5 mol; at 70% yield, actual ester = 5 × 70/100 = 3.50 mol.",
+        "hi": "सैद्धांतिक 5 मोल की 70% लब्धि पर 3.50 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 5 mol; at 70% yield, actual ester = 5 × 70/100 = 3.50 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 5 मोल की 70% लब्धि पर 3.50 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Theoretical ester = 4 mol; at 70% yield, actual ester = 4 × 70/100 = 2.80 mol.",
+        "hi": "सैद्धांतिक 4 मोल की 70% लब्धि पर 2.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 4 mol; at 70% yield, actual ester = 4 × 70/100 = 2.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 4 मोल की 70% लब्धि पर 2.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 18 mol yields 9 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 18 मोल पर 9 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 18 mol yields 9 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 18 मोल पर 9 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 2 mol; at 80% yield, actual ester = 2 × 80/100 = 1.60 mol.",
+        "hi": "सैद्धांतिक 2 मोल की 80% लब्धि पर 1.60 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 2 mol; at 80% yield, actual ester = 2 × 80/100 = 1.60 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 2 मोल की 80% लब्धि पर 1.60 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 5 mol; at 80% yield, actual ester = 5 × 80/100 = 4.00 mol.",
+        "hi": "सैद्धांतिक 5 मोल की 80% लब्धि पर 4.00 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 5 mol; at 80% yield, actual ester = 5 × 80/100 = 4.00 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 5 मोल की 80% लब्धि पर 4.00 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical ester = 6 mol; at 80% yield, actual ester = 6 × 80/100 = 4.80 mol.",
+        "hi": "सैद्धांतिक 6 मोल की 80% लब्धि पर 4.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 6 mol; at 80% yield, actual ester = 6 × 80/100 = 4.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 6 मोल की 80% लब्धि पर 4.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using 3° halide (CH₃)₃CBr with CH₃ONa causes E2 elimination to isobutylene. SN2 requires 1° halide CH₃Br + (CH₃)₃CONa.",
+        "hi": "3° हैलाइड (CH₃)₃CBr के साथ CH₃ONa लेने पर E2 विलोपन हो जाता है। SN2 के लिए 1° हैलाइड CH₃Br + (CH₃)₃CONa आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "Williamson synthesis proceeds via SN2.",
+          "Use unhindered 1° alkyl halide CH₃Br."
+        ],
+        "hi": [
+          "विलियमसन संश्लेषण SN2 द्वारा होता है।",
+          "सही युग्म: (CH₃)₃CONa + CH₃Br।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Protonated ether cleaves via SN2 at the less hindered alkyl carbon unless a very stable 3°/benzylic carbocation can form (SN1): Phenol + CH₃I.",
+        "hi": "प्रोटोनीकृत ईथर में स्थिर 3°/बेंजिलिक कार्बोधनायन बनने पर SN1, अन्यथा कम बाधा वाले कार्बन पर SN2 होता है: Phenol + CH₃I।"
+      },
+      "steps": {
+        "en": [
+          "Check C–O bond character (aryl C–O is partial double bond) and carbocation stability.",
+          "Products: Phenol + CH₃I."
+        ],
+        "hi": [
+          "C–O आबंध और कार्बोधनायन स्थायित्व देखें।",
+          "उत्पाद: Phenol + CH₃I।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Protonated ether cleaves via SN2 at the less hindered alkyl carbon unless a very stable 3°/benzylic carbocation can form (SN1): tert-butyl iodide + CH₃OH.",
+        "hi": "प्रोटोनीकृत ईथर में स्थिर 3°/बेंजिलिक कार्बोधनायन बनने पर SN1, अन्यथा कम बाधा वाले कार्बन पर SN2 होता है: tert-butyl iodide + CH₃OH।"
+      },
+      "steps": {
+        "en": [
+          "Check C–O bond character (aryl C–O is partial double bond) and carbocation stability.",
+          "Products: tert-butyl iodide + CH₃OH."
+        ],
+        "hi": [
+          "C–O आबंध और कार्बोधनायन स्थायित्व देखें।",
+          "उत्पाद: tert-butyl iodide + CH₃OH।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Protonated ether cleaves via SN2 at the less hindered alkyl carbon unless a very stable 3°/benzylic carbocation can form (SN1): Benzyl iodide + CH₃OH.",
+        "hi": "प्रोटोनीकृत ईथर में स्थिर 3°/बेंजिलिक कार्बोधनायन बनने पर SN1, अन्यथा कम बाधा वाले कार्बन पर SN2 होता है: Benzyl iodide + CH₃OH।"
+      },
+      "steps": {
+        "en": [
+          "Check C–O bond character (aryl C–O is partial double bond) and carbocation stability.",
+          "Products: Benzyl iodide + CH₃OH."
+        ],
+        "hi": [
+          "C–O आबंध और कार्बोधनायन स्थायित्व देखें।",
+          "उत्पाद: Benzyl iodide + CH₃OH।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 4 mol; at 80% yield, actual ester = 4 × 80/100 = 3.20 mol.",
+        "hi": "सैद्धांतिक 4 मोल की 80% लब्धि पर 3.20 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 4 mol; at 80% yield, actual ester = 4 × 80/100 = 3.20 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 4 मोल की 80% लब्धि पर 3.20 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 5 mol; at 90% yield, actual ester = 5 × 90/100 = 4.50 mol.",
+        "hi": "सैद्धांतिक 5 मोल की 90% लब्धि पर 4.50 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 5 mol; at 90% yield, actual ester = 5 × 90/100 = 4.50 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 5 मोल की 90% लब्धि पर 4.50 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 2 mol yields 1 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 2 मोल पर 1 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 2 mol yields 1 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 2 मोल पर 1 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reimer-Tiemann (with CHCl₃) gives salicylaldehyde via :CCl₂ carbene; Kolbe's reaction (with CO₂) gives salicylic acid.",
+        "hi": "राइमर-टीमान से सैलिसिलैल्डिहाइड और कोल्बे अभिक्रिया से सैलिसिलिक अम्ल प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify electrophile (:CCl₂ or CO₂) and ortho-directing chelation.",
+          "Major product: Salicylaldehyde (2-hydroxybenzaldehyde)."
+        ],
+        "hi": [
+          "इलेक्ट्रॉनरागी और ऑर्थो निर्देशक प्रभाव पहचानें।",
+          "मुख्य उत्पाद: Salicylaldehyde (2-hydroxybenzaldehyde)।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Protonation and loss of –OH occurs preferentially at the diphenyl-substituted carbon to form the resonance-stabilized Ph₂C⁺–C(OH)Me₂ carbocation, followed by methyl migration.",
+        "hi": "पहले अधिक स्थायी डाइफेनिल कार्बोधनायन Ph₂C⁺–C(OH)Me₂ बनता है, फिर मेथिल समूह का प्रवासन होता है।"
+      },
+      "steps": {
+        "en": [
+          "Form the more stable carbocation (benzylic Ph₂C⁺).",
+          "Migrate –CH₃ from adjacent carbon ⇒ 3,3-diphenylbutan-2-one."
+        ],
+        "hi": [
+          "अधिक स्थायी कार्बोधनायन बनाएँ।",
+          "मेथिल प्रवासन से 3,3-डाइफेनिलब्यूटेन-2-ऑन बनता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reimer-Tiemann (with CHCl₃) gives salicylaldehyde via :CCl₂ carbene; Kolbe's reaction (with CO₂) gives salicylic acid.",
+        "hi": "राइमर-टीमान से सैलिसिलैल्डिहाइड और कोल्बे अभिक्रिया से सैलिसिलिक अम्ल प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify electrophile (:CCl₂ or CO₂) and ortho-directing chelation.",
+          "Major product: Salicylic acid (2-hydroxybenzoic acid)."
+        ],
+        "hi": [
+          "इलेक्ट्रॉनरागी और ऑर्थो निर्देशक प्रभाव पहचानें।",
+          "मुख्य उत्पाद: Salicylic acid (2-hydroxybenzoic acid)।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 4 mol yields 2 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 4 मोल पर 2 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 4 mol yields 2 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 4 मोल पर 2 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 140 + 42(2) = 224 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 140 + 42×2 = 224 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 3 mol; at 60% yield, actual ester = 3 × 60/100 = 1.80 mol.",
+        "hi": "सैद्धांतिक 3 मोल की 60% लब्धि पर 1.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 3 mol; at 60% yield, actual ester = 3 × 60/100 = 1.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 3 मोल की 60% लब्धि पर 1.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical ester = 5 mol; at 70% yield, actual ester = 5 × 70/100 = 3.50 mol.",
+        "hi": "सैद्धांतिक 5 मोल की 70% लब्धि पर 3.50 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 5 mol; at 70% yield, actual ester = 5 × 70/100 = 3.50 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 5 मोल की 70% लब्धि पर 3.50 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (12 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 12 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 100 + 42(2) = 184 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 100 + 42×2 = 184 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×3/2) = 9/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×3/2) = 9/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Theoretical ester = 2 mol; at 80% yield, actual ester = 2 × 80/100 = 1.60 mol.",
+        "hi": "सैद्धांतिक 2 मोल की 80% लब्धि पर 1.60 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 2 mol; at 80% yield, actual ester = 2 × 80/100 = 1.60 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 2 मोल की 80% लब्धि पर 1.60 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1.",
+        "hi": "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.235/235 = 1 mmol, so –OCH₃ per molecule = 1/1 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 1 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each vicinal C–C bond between oxygenated carbons consumes 1 HIO₄; terminal –CH₂OH becomes HCHO, internal –CHOH– becomes HCOOH: 2 mol HIO₄, giving 2 HCHO + 1 HCOOH.",
+        "hi": "प्रत्येक संलग्न C–C आबंध के लिए 1 HIO₄ लगता है; अंतिम –CH₂OH से HCHO और मध्य –CHOH– से HCOOH बनता है: 2 mol HIO₄, giving 2 HCHO + 1 HCOOH।"
+      },
+      "steps": {
+        "en": [
+          "Count vicinal C–C bonds between –OH / C=O carbons.",
+          "Result: 2 mol HIO₄, giving 2 HCHO + 1 HCOOH."
+        ],
+        "hi": [
+          "संलग्न C–C आबंध गिनें।",
+          "उत्तर: 2 mol HIO₄, giving 2 HCHO + 1 HCOOH।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Under acidic catalysis, the protonated epoxide has partial carbocation character at the 3° carbon (C-2), directing attack there; under basic SN2 conditions, sterics direct attack to C-3.",
+        "hi": "अम्लीय माध्यम में प्रोटोनीकृत इपॉक्साइड के 3° कार्बन (C-2) पर आंशिक धनावेश होने से आक्रमण C-2 पर, जबकि क्षारीय SN2 में कम बाधा वाले C-3 पर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Analyze transition state charge in acid (SN1-like) vs base (SN2).",
+          "Acid → C-2; Base → C-3."
+        ],
+        "hi": [
+          "अम्ल (C-2) और क्षार (C-3) में संक्रमण अवस्था का विश्लेषण करें।",
+          "उत्तर: अम्ल से C-2 और क्षार से C-3।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each vicinal C–C bond between oxygenated carbons consumes 1 HIO₄; terminal –CH₂OH becomes HCHO, internal –CHOH– becomes HCOOH: 5 mol HIO₄, giving 5 HCOOH + 1 HCHO.",
+        "hi": "प्रत्येक संलग्न C–C आबंध के लिए 1 HIO₄ लगता है; अंतिम –CH₂OH से HCHO और मध्य –CHOH– से HCOOH बनता है: 5 mol HIO₄, giving 5 HCOOH + 1 HCHO।"
+      },
+      "steps": {
+        "en": [
+          "Count vicinal C–C bonds between –OH / C=O carbons.",
+          "Result: 5 mol HIO₄, giving 5 HCOOH + 1 HCHO."
+        ],
+        "hi": [
+          "संलग्न C–C आबंध गिनें।",
+          "उत्तर: 5 mol HIO₄, giving 5 HCOOH + 1 HCHO।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 5 mol; at 80% yield, actual ester = 5 × 80/100 = 4.00 mol.",
+        "hi": "सैद्धांतिक 5 मोल की 80% लब्धि पर 4.00 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 5 mol; at 80% yield, actual ester = 5 × 80/100 = 4.00 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 5 मोल की 80% लब्धि पर 4.00 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (6 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 6 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×7/2) = 21/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×7/2) = 21/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 110 + 42(2) = 194 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 110 + 42×2 = 194 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 14 mol yields 7 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 14 मोल पर 7 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Theoretical ester = 6 mol; at 80% yield, actual ester = 6 × 80/100 = 4.80 mol.",
+        "hi": "सैद्धांतिक 6 मोल की 80% लब्धि पर 4.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 6 mol; at 80% yield, actual ester = 6 × 80/100 = 4.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 6 मोल की 80% लब्धि पर 4.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 1 × (3×5/2) = 15/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 1 × (3×5/2) = 15/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 2 mol yields 1 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 2 मोल पर 1 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 2 mol yields 1 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 2 मोल पर 1 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Theoretical ester = 2 mol; at 90% yield, actual ester = 2 × 90/100 = 1.80 mol.",
+        "hi": "सैद्धांतिक 2 मोल की 90% लब्धि पर 1.80 मोल एस्टर प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Theoretical ester = 2 mol; at 90% yield, actual ester = 2 × 90/100 = 1.80 mol."
+        ],
+        "hi": [
+          "सैद्धांतिक 2 मोल की 90% लब्धि पर 1.80 मोल एस्टर प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(3) + 1(8) + 16 = 14(3) + 18 = 60 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(3) + 8 + 16 = 60 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6.",
+        "hi": "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−6)) = 6."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−6)) = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×7/2) = 21 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×7/2) = 21 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(4) + 1(10) + 16 = 14(4) + 18 = 74 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(4) + 10 + 16 = 74 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7.",
+        "hi": "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−7)) = 7."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−7)) = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×3/2) = 9 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×3/2) = 9 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 120 + 42(2) = 204 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 120 + 42×2 = 204 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1.",
+        "hi": "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.470/235 = 2 mmol, so –OCH₃ per molecule = 2/2 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 2 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(5) + 1(12) + 16 = 14(5) + 18 = 88 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(5) + 12 + 16 = 88 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8.",
+        "hi": "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−8)) = 8."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−8)) = 8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 2 × (3×5/2) = 15 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 2 × (3×5/2) = 15 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 16 mol yields 8 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 16 मोल पर 8 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(6) + 1(14) + 16 = 14(6) + 18 = 102 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(6) + 14 + 16 = 102 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9.",
+        "hi": "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−9)) = 9."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−9)) = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 6 mol yields 3 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 6 मोल पर 3 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(7) + 1(16) + 16 = 14(7) + 18 = 116 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(7) + 16 + 16 = 116 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10.",
+        "hi": "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−10)) = 10."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−10)) = 10 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×3/2) = 27/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×3/2) = 27/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 8 mol yields 4 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 8 मोल पर 4 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total).",
+        "hi": "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C₆H₅OH + 3 Br₂ → C₆H₂Br₃OH + 3 HBr; each mole of phenol consumes 3 mol Br₂ (18 mol total)."
+        ],
+        "hi": [
+          "फीनॉल के 2,4,6-ट्राइब्रोमीनीकरण में प्रति मोल फीनॉल 3 मोल Br₂ लगते हैं, अतः कुल = 18 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(8) + 1(18) + 16 = 14(8) + 18 = 130 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(8) + 18 + 16 = 130 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4.",
+        "hi": "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−4)) = 4."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−4)) = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×5/2) = 45/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×5/2) = 45/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 10 mol yields 5 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 10 मोल पर 5 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q295": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1.",
+        "hi": "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+      },
+      "steps": {
+        "en": [
+          "Moles of AgI = 0.705/235 = 3 mmol, so –OCH₃ per molecule = 3/3 = 1."
+        ],
+        "hi": [
+          "AgI के मोल = 3 mmol, अतः प्रति अणु –OCH₃ समूह = 1।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol.",
+        "hi": "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "M = 12(2) + 1(6) + 16 = 14(2) + 18 = 46 g/mol."
+        ],
+        "hi": [
+          "मोलर द्रव्यमान = 12(2) + 6 + 16 = 46 g/mol।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5.",
+        "hi": "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "pK_a = −log₁₀(K_a) = −log₁₀(10^(−5)) = 5."
+        ],
+        "hi": [
+          "pK_a = −log₁₀(10^(−5)) = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol.",
+        "hi": "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+      },
+      "steps": {
+        "en": [
+          "C_n H_(2n+2)O + (3n/2) O₂ → n CO₂ + (n+1) H₂O; hence 3 × (3×7/2) = 63/2 mol."
+        ],
+        "hi": [
+          "दहन समीकरण से आवश्यक O₂ = 3 × (3×7/2) = 63/2 मोल।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂.",
+        "hi": "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "2 C₂H₅OH + 2 Na → 2 C₂H₅ONa + H₂; 12 mol yields 6 mol H₂."
+        ],
+        "hi": [
+          "2 ROH + 2 Na → 2 RONa + H₂ से 12 मोल पर 6 मोल H₂ प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-alcohols-phenols-and-ethers_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol.",
+        "hi": "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Each –OH → –OCOCH₃ replaces H (1) with CH₃CO (43), adding 42 g/mol per group: 130 + 42(2) = 214 g/mol."
+        ],
+        "hi": [
+          "प्रत्येक –OH समूह के ऐसीटिलीकरण से मोलर द्रव्यमान 42 g/mol बढ़ता है: 130 + 42×2 = 214 g/mol।"
+        ]
+      }
+    }
+  }
+};

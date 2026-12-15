@@ -3,13 +3,25 @@
 // with the 18-point structure + 5-level question bank + interactive 2D sliders + Pro 3D Vernier & Screw Gauge.
 (function () {
   'use strict';
+  var STEP3B_RULES = [{"re": "SI system|base units|derived units|supplementary|CGS|FPS|MKS", "cEn": "Assumptions & Boundary Conditions: SI base definitions (2019 redefinition) fix exact universal constants ($c, h, e, k_B, N_A, \\Delta\\nu_{\\text{Cs}}, K_{\\text{cd}}$). Plane angle (rad) and solid angle (sr) are dimensionless supplementary units.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: 2019 की SI परिभाषा में सात सार्वत्रिक स्थिरांक नियत किए गए हैं; रेडियन और स्टेरेडियन विमाहीन पूरक मात्रक हैं।", "sEn": "Special Cases & Applications: Converting $1\\text{ N} = 10^5\\text{ dyne}$, $1\\text{ J} = 10^7\\text{ erg}$, and $G = 6.67\\times 10^{-11}\\text{ SI} = 6.67\\times 10^{-8}\\text{ CGS}$.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: $1\\text{ N} = 10^5\\text{ dyne}$, $1\\text{ J} = 10^7\\text{ erg}$ तथा $G$ का मात्रक रूपांतरण।"}, {"re": "dimensional|homogeneity|deducing|checking", "cEn": "Assumptions & Boundary Conditions: Principle of homogeneity requires every additive term and both sides of an equation to have identical $[M^a L^b T^c]$. Arguments of $\\sin, \\cos, \\exp, \\log$ MUST be dimensionless.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: विमीय समांगता के अनुसार समीकरण के प्रत्येक जुड़ने वाले पद की विमा समान होनी चाहिए तथा $\\sin, \\cos, \\exp, \\log$ का कोणांक विमाहीन होता है।", "sEn": "Special Cases & Applications: Dimensional analysis cannot determine dimensionless constants ($2\\pi, 1/2$), fails when >3 independent variables exist for $[M,L,T]$, and cannot distinguish scalar/vector quantities like work vs torque ($[ML^2T^{-2}]$).", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: विमीय विश्लेषण विमाहीन स्थिरांक नहीं बता सकता, कार्य व बल-आघूर्ण में भेद नहीं करता, और $>3$ स्वतंत्र राशियों पर विफल होता है।"}, {"re": "significant|rounding|accuracy|precision|error|propagation|vernier|screw|least count", "cEn": "Assumptions & Boundary Conditions: Errors ALWAYS add in quadrature or magnitude (never subtract!): for $Z = A^p B^q / C^r$, $\\frac{\\Delta Z}{Z} = |p|\\frac{\\Delta A}{A} + |q|\\frac{\\Delta B}{B} + |r|\\frac{\\Delta C}{C}$ assumes small fractional errors ($\\Delta A/A \\ll 1$).", "cHi": "मान्यताएँ एवं सीमांत शर्तें: त्रुटियाँ सदैव जुड़ती हैं (कभी घटती नहीं): $Z = A^p B^q / C^r$ में $\\frac{\\Delta Z}{Z} = |p|\\frac{\\Delta A}{A} + |q|\\frac{\\Delta B}{B} + |r|\\frac{\\Delta C}{C}$ अल्प त्रुटियों के लिए मान्य है।", "sEn": "Special Cases & Applications: Zero error in Vernier/Screw gauge is signed ($\\text{True} = \\text{Measured} - \\text{Zero Error}$). In addition/subtraction keep least decimal places; in multiplication/division keep least significant figures.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: वर्नियर/स्क्रू गेज में शून्य त्रुटि चिह्न सहित घटाते हैं ($\text{सही} = \\text{मापित} - \\text{शून्य त्रुटि}$); गुणा-भाग में न्यूनतम सार्थक अंक रखते हैं।"}];
+  function stripGenericDef(html) {
+    return String(html || '').replace(/<div class="def-box"><b>📘 Definition &amp; Core Meaning:&lt;\/b>[\s\S]*?this topic explains what[\s\S]*?&lt;\/div>/gi, '')
+      .replace(/<div class="def-box"><b>📘 परिभाषा एवं मुख्य अर्थ:&lt;\/b>[\s\S]*?सरल भाषा में समझाई गई हैं।&lt;\/div>/gi, '');
+  }
+  function getStep3bEnrich(title) {
+    for (var k = 0; k < STEP3B_RULES.length; k++) {
+      if (new RegExp(STEP3B_RULES[k].re, 'i').test(title)) return STEP3B_RULES[k];
+    }
+    return STEP3B_RULES[0];
+  }
+
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
   var D3 = window.VENU_D3 = window.VENU_D3 || {};
 
-  DG['phys1_dim_i2d'] = window.VENU_I2D_SVG('dim_homogeneity');
-  DG['phys1_sig_i2d'] = window.VENU_I2D_SVG('sig_figs');
-  DG['phys1_err_i2d'] = window.VENU_I2D_SVG('error_prop');
+  DG['phys1_dim_i2d'] = '<div class="i2d" data-i2d="dim_homogeneity"></div>';
+  DG['phys1_sig_i2d'] = '<div class="i2d" data-i2d="sig_figs"></div>';
+  DG['phys1_err_i2d'] = '<div class="i2d" data-i2d="error_prop"></div>';
 
   D3['vernier-cad'] = {
     en: 'Vernier Calipers (Pro 3D Metallic CAD + Optical Scale Lens)',
@@ -97,8 +109,8 @@
       fx: [['Astronomical & Atomic', 'खगोलीय व परमाण्विक', '1 ly = 9.46×10¹⁵ m ; 1 pc = 3.08×10¹⁶ m = 3.26 ly ; 1 Å = 10⁻¹⁰ m']],
       qEn: 'Arrange 1 AU, 1 ly, and 1 parsec in increasing order.',
       qHi: '1 AU, 1 प्रकाश वर्ष और 1 पारसेक को बढ़ते क्रम में लिखें।',
-      sEn: '1 AU < 1 ly < 1 parsec.',
-      sHi: '1 AU < 1 ly < 1 parsec।'
+      sEn: '1 AU &lt; 1 ly &lt; 1 parsec.',
+      sHi: '1 AU &lt; 1 ly &lt; 1 parsec।'
     },
     {
       re: /Dimensions|Mechanics|Heat and thermodynamics|Electricity and magnetism|Principle of homogeneity|Uses of dimensional|deriving a formula|stretched string|Advanced techniques|more than 3 variables|Limitations|Supplement B/i,
@@ -149,7 +161,7 @@
       fx: [['Vernier Formula', 'वर्नियर सूत्र', 'LC = 1 MSD − 1 VSD ; True = MSR + (VSR × LC) − ZE']],
       qEn: '[JEE Adv] In a non-standard Vernier, 1 MSD = 1 mm and 10 VSD = 11 MSD. When jaws touch, Vernier 0 is right of Main 0 by 0.2 mm. In measuring a rod, Vernier 0 is just past 24 mm and 6th VSD coincides with a main mark. Find true length.',
       qHi: '[JEE Adv] एक विशेष वर्नियर में 1 MSD = 1 mm व 10 VSD = 11 MSD है। जबड़े बंद करने पर वर्नियर का 0 मुख्य 0 से 0.2 mm दाएँ है। छड़ मापने पर वर्नियर 0, 24 mm के आगे है और 6-वाँ VSD मुख्य निशान से मिलता है। शुद्ध लंबाई बताएँ।',
-      sEn: '1 VSD = 1.1 mm. Observed = (24 + 6 − 6×1.1)? Wait: 6th VSD aligns with (24 + 7) mm mark ⇒ L_obs = 31 − 6(1.1) = 24.4 mm; True = 24.4 − 0.2 = 24.2 mm.',
+      sEn: '1 VSD = 1.1 mm. 6th VSD aligns with the (24 + 7) mm mark ⇒ L_obs = 31 − 6(1.1) = 24.4 mm; True = 24.4 − 0.2 = 24.2 mm.',
       sHi: '1 VSD = 1.1 mm; छठा VSD (24+7)=31 mm से मिलता है ⇒ प्रेक्षित = 31 − 6(1.1) = 24.4 mm; शुद्ध = 24.4 − 0.2 = 24.2 mm।'
     },
     {
@@ -188,7 +200,7 @@
     function buildBody(isHi) {
       var L = function (e, h) { return isHi ? h : e; };
       var title = isHi ? tHi : tEn;
-      var orig = isHi ? origHi : origEn;
+      var orig = stripGenericDef(isHi ? origHi : origEn);
       var out = '<div class="part-topic" data-part-complete="1">';
       out += '<h3>1. ' + L('Introduction', 'Topic का परिचय (Introduction)') + '</h3><p>' + L('This topic covers <b>' + tEn + '</b> in complete conceptual, mathematical, and JEE/Board depth.', 'इस टॉपिक में <b>' + tHi + '</b> की पूरी अवधारणा, सूत्र, व्युत्पत्ति और परीक्षा-स्तर के प्रश्न शामिल हैं।') + '</p>';
       out += '<h3>2. ' + L('Basic Concept — From Scratch', 'Basic Concept – बिल्कुल शुरुआत से') + '</h3>' + orig;
@@ -203,21 +215,45 @@
       if (info.d3Override) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Interactive Pro 3D Metallic CAD model is attached below—rotate 360° and test with sliders.', 'नीचे प्रो 3D मेटैलिक CAD मॉडल दिया गया है—360° घुमाकर व स्लाइडर चलाकर लाइव देखें।') + '</p><div class="slot-3d"></div>';
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Solved Example', 'हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Step 1: List given data with units & least count. Step 2: Apply formula & verify dimensions. Step 3: Round to proper SF.', 'चरण 1: मात्रक व अल्पतमांक सहित आँकड़े लिखें। चरण 2: सूत्र लगाएँ व विमा जाँचें। चरण 3: सही SF में उत्तर दें।') + '</li></ol>';
-      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L('Always verify limiting values and unit consistency first to eliminate wrong MCQ options fast.', 'गलत विकल्प तुरंत हटाने के लिए पहले विमा और सीमांत मान जाँचें।') + '</li></ul>';
+      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L('Always verify limiting values and unit consistency first to eliminate wrong MCQ options fast.', 'गलत विकल्प तुरंत हटाने के लिए पहले विमा और सीमांत मान जाँचें।') + '</li><li>' + L(getStep3bEnrich(tEn).sEn, getStep3bEnrich(tEn).sHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L('Mixing CGS and SI units or subtracting denominator errors instead of adding them.', 'SI व CGS मात्रकों को मिला देना या हर वाली त्रुटियों को जोड़ने के बजाय घटा देना।') + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', 'Direct formula & concept check on ' + tEn + '.', tHi + ' पर सीधा सूत्र व मूल अवधारणा प्रश्न।'],
-        ['Level 2 · Intermediate', 'Multi-step unit/condition problem on ' + tEn + '.', tHi + ' पर शर्त व बहु-चरणीय प्रश्न।'],
-        ['Level 3 · JEE Main', 'PYQ-pattern numerical on ' + tEn + '.', tHi + ' पर JEE Main पैटर्न का आंकिक प्रश्न।'],
-        ['Level 4 · JEE Advanced', 'Multi-concept / integer-type problem on ' + tEn + '.', tHi + ' पर बहु-अवधारणा / पूर्णांक उत्तर प्रश्न।'],
-        ['Level 5 · Mastery', 'Unseen higher-order application of ' + tEn + '.', tHi + ' का उच्च-स्तरीय ओलंपियाड अनुप्रयोग प्रश्न।'],
-        ['Board Level', 'State the key definition, formula, and one application of ' + tEn + '.', tHi + ' की मुख्य परिभाषा, सूत्र और एक अनुप्रयोग लिखें।']
-      ];
-      lvls.forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + L(lv[1], lv[2]) + '</p>' +
-          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + L(info.qEn, info.qHi) + '</p></details>' +
-          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + L(info.sEn, info.sHi) + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    if (/vernier|screw|caliper|gauge|least count|zero error/i.test(t)) {
+      l1En = 'A vernier caliper has 10 VSD = 9 MSD with 1 MSD = 1 mm. Find its least count.'; l1Hi = 'एक वर्नियर कैलिपर्स में 10 VSD = 9 MSD (1 MSD = 1 mm) है। अल्पतमांक ज्ञात करें।'; l1sEn = 'LC = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 mm.'; l1sHi = 'LC = 1 MSD − 1 VSD = 1 − 0.9 = 0.1 mm.';
+      l2En = 'A screw gauge has pitch 0.5 mm and 50 circular divisions, with +3 divisions zero error. If main scale reads 2.5 mm and circular scale reads 28, find true thickness.'; l2Hi = '0.5 mm पिच व 50 भाग वाले स्क्रूगेज में +3 भाग की शून्यांक त्रुटि है। मुख्य पैमाना 2.5 mm व वृत्तीय पैमाना 28 हो तो सही मोटाई ज्ञात करें।'; l2sEn = 'True = 2.5 + (28 − 3)×(0.5/50) = 2.75 mm.'; l2sHi = 'True = 2.5 + (28 − 3)×(0.5/50) = 2.75 mm.';
+      l3En = '[JEE Main] In a Vernier caliper, N divisions of main scale coincide with (N + 1) divisions of vernier scale. If 1 MSD = a cm, find the least count and the corrected reading when MSR = 12a, VSR = 4th division, and negative zero error is 3 vernier divisions.'; l3Hi = '[JEE Main] वर्नियर कैलिपर्स में मुख्य पैमाने के N भाग वर्नियर के (N+1) भागों से मिलते हैं (1 MSD = a cm)। अल्पतमांक और सही पाठ्यांक ज्ञात करें जब MSR = 12a, VSR = 4 और ऋणात्मक शून्यांक त्रुटि 3 भाग हो।'; l3sEn = 'LC = 1 MSD − 1 VSD = a − N a/(N+1) = a/(N+1). Negative zero error = −3 LC, so corrected reading = 12a + 4·LC − (−3·LC) = 12a + 7a/(N+1).'; l3sHi = 'LC = 1 MSD − 1 VSD = a − N a/(N+1) = a/(N+1). Negative zero error = −3 LC, so corrected reading = 12a + 4·LC − (−3·LC) = 12a + 7a/(N+1).';
+      l5En = '[Olympiad / IPhO] A travelling microscope has 20 MSD per cm and 50 VSD = 49 MSD. While measuring the refractive index of a glass slab by apparent depth, readings are: mark without slab = 2.150 cm, mark through slab = 3.650 cm, lycopodium powder on top = 6.650 cm. Find μ and the maximum instrumental error Δμ.'; l5Hi = '[Olympiad / IPhO] एक चल सूक्ष्मदर्शी में 20 MSD/cm तथा 50 VSD = 49 MSD हैं। काँच की पट्टी के अपवर्तनांक मापन में पाठ्यांक 2.150 cm, 3.650 cm और 6.650 cm हैं। μ और अधिकतम यंत्रगत त्रुटि Δμ ज्ञात करें।'; l5sEn = 'LC = (1/20 cm)/50 = 0.001 cm. Real depth d = 6.650 − 2.150 = 4.500 cm, apparent depth d\' = 6.650 − 3.650 = 3.000 cm ⇒ μ = 4.500/3.000 = 1.500. Each difference has Δd = Δd\' = 2·LC = 0.002 cm ⇒ Δμ/μ = 0.002/4.5 + 0.002/3.0 = 0.00111 ⇒ Δμ = 0.0017.'; l5sHi = 'LC = (1/20 cm)/50 = 0.001 cm. Real depth d = 6.650 − 2.150 = 4.500 cm, apparent depth d\' = 6.650 − 3.650 = 3.000 cm ⇒ μ = 4.500/3.000 = 1.500. Each difference has Δd = Δd\' = 2·LC = 0.002 cm ⇒ Δμ/μ = 0.002/4.5 + 0.002/3.0 = 0.00111 ⇒ Δμ = 0.0017.';
+    }
+    else {
+      l1En = 'Find the dimensional formula of Planck’s constant h from E = hν.'; l1Hi = 'E = hν से प्लांक नियतांक h का विमीय सूत्र ज्ञात करें।'; l1sEn = '[h] = [M L² T⁻²] / [T⁻¹] = [M L² T⁻¹].'; l1sHi = '[h] = [M L² T⁻²] / [T⁻¹] = [M L² T⁻¹].';
+      l2En = 'Check dimensional consistency of v² = u² + 2ax and find dimensions of a/b in P = (a − t²)/(bx).'; l2Hi = 'P = (a − t²)/(bx) में a/b का विमीय सूत्र ज्ञात करें जहाँ P दाब, x दूरी, t समय है।'; l2sEn = '[a] = [T²], [b] = [T²]/([M L⁻¹ T⁻²][L]) = [M⁻¹ T⁴] ⇒ [a/b] = [M T⁻²].'; l2sHi = '[a] = [T²], [b] = [T²]/([M L⁻¹ T⁻²][L]) = [M⁻¹ T⁴] ⇒ [a/b] = [M T⁻²].';
+      l3En = '[JEE Main] If Energy E, Velocity v, and Time T are chosen as fundamental units, find the dimensions of Surface Tension σ and Coefficient of Viscosity η in terms of E, v, T.'; l3Hi = '[JEE Main] यदि ऊर्जा E, वेग v तथा समय T को मूल राशियाँ मानें, तो पृष्ठ तनाव σ व श्यानता गुणांक η का विमीय सूत्र ज्ञात करें।'; l3sEn = '[σ] = [F/L] = [E/L²] = [E v⁻² T⁻²]. [η] = [F/(A·dv/dy)] = [E T / L³] = [E v⁻³ T⁻²].'; l3sHi = '[σ] = [F/L] = [E/L²] = [E v⁻² T⁻²]. [η] = [F/(A·dv/dy)] = [E T / L³] = [E v⁻³ T⁻²].';
+      l5En = '[Olympiad / Irodov] Using dimensional analysis + scaling, find how the radiation power P emitted by an accelerated charge q depends on q, acceleration a, speed of light c, and vacuum permittivity ε₀ (given P ∝ q²).'; l5Hi = '[Olympiad / Irodov] विमीय विश्लेषण से सिद्ध करें कि त्वरित आवेश q द्वारा उत्सर्जित विकिरण शक्ति P किस प्रकार q, त्वरण a, प्रकाश चाल c व निर्वात विद्युतशीलता ε₀ पर निर्भर करती है (दिया है P ∝ q²)।'; l5sEn = '[q²/ε₀] = [F L²] = [M L³ T⁻²]. Set [M L² T⁻³] = [M L³ T⁻²] · [L T⁻²]^x · [L T⁻¹]^y ⇒ L: 3+x+y = 2, T: −2−2x−y = −3 ⇒ x = 2, y = −3 ⇒ P ∝ q² a² / (ε₀ c³) (Larmor formula!).'; l5sHi = '[q²/ε₀] = [F L²] = [M L³ T⁻²]. Set [M L² T⁻³] = [M L³ T⁻²] · [L T⁻²]^x · [L T⁻¹]^y ⇒ L: 3+x+y = 2, T: −2−2x−y = −3 ⇒ x = 2, y = −3 ⇒ P ∝ q² a² / (ε₀ c³) (Larmor formula!).';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div>';
       out += '</div>';
@@ -226,12 +262,11 @@
 
     var res = {
       h: sec.h,
-      dg: sec.dg || info.dgOverride || null,
-      d3: sec.d3 || info.d3Override || null,
-      photo: sec.photo || null,
+      dg: info.dgOverride || sec.dg || null,
+      d3: info.d3Override || null,
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
-      visualPlan: sec.visualPlan || null, body: { en: buildBody(false), hi: buildBody(true) }
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
     return res;
   }

@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-organic-basics"]={"questions": [{"id": "chemistry-organic-basics_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-organic-basics_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.47 and pK_a2 = 12.07. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.47 व pK_a2 = 12.07 है। विलयन का pH होगा:"}, "options": [{"en": "6.57", "hi": "6.57"}, {"en": "3.47", "hi": "3.47"}, {"en": "12.07", "hi": "12.07"}, {"en": "7.77", "hi": "7.77"}]}, {"id": "chemistry-organic-basics_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 374 K to 508 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 374 K से 508 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.138", "hi": "4.138"}, {"en": "9.775", "hi": "9.775"}, {"en": "6.438", "hi": "6.438"}, {"en": "8.275", "hi": "8.275"}]}, {"id": "chemistry-organic-basics_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "76.3", "hi": "76.3"}, {"en": "152.6", "hi": "152.6"}, {"en": "80.8", "hi": "80.8"}, {"en": "38.1", "hi": "38.1"}]}, {"id": "chemistry-organic-basics_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.64", "hi": "2.64"}, {"en": "1.68", "hi": "1.68"}, {"en": "3.04", "hi": "3.04"}]}, {"id": "chemistry-organic-basics_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 139 mL of 2.17 M HCl with 495 mL of 1.78 M HCl yields final molarity:", "hi": "[JEE Main] 139 mL, 2.17 M HCl को 495 mL, 1.78 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.116 M", "hi": "2.116 M"}, {"en": "1.975 M", "hi": "1.975 M"}, {"en": "1.866 M", "hi": "1.866 M"}, {"en": "1.12 M", "hi": "1.12 M"}]}, {"id": "chemistry-organic-basics_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.71 and pK_a2 = 9.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.71 व pK_a2 = 9.67 है। विलयन का pH होगा:"}, "options": [{"en": "9.67", "hi": "9.67"}, {"en": "3.71", "hi": "3.71"}, {"en": "6.69", "hi": "6.69"}, {"en": "5.49", "hi": "5.49"}]}, {"id": "chemistry-organic-basics_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 371 K to 702 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 371 K से 702 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.949", "hi": "4.949"}, {"en": "2.474", "hi": "2.474"}, {"en": "6.449", "hi": "6.449"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-organic-basics_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "39.9", "hi": "39.9"}, {"en": "79.8", "hi": "79.8"}, {"en": "84.3", "hi": "84.3"}, {"en": "159.6", "hi": "159.6"}]}, {"id": "chemistry-organic-basics_Q010", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.98", "hi": "1.98"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.49", "hi": "1.49"}]}, {"id": "chemistry-organic-basics_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 290 mL of 0.28 M HCl with 394 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 290 mL, 0.28 M HCl को 394 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.706 M", "hi": "0.706 M"}, {"en": "0.956 M", "hi": "0.956 M"}, {"en": "0.65 M", "hi": "0.65 M"}, {"en": "0.424 M", "hi": "0.424 M"}]}, {"id": "chemistry-organic-basics_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-organic-basics_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.48 and pK_a2 = 12.03. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.48 व pK_a2 = 12.03 है। विलयन का pH होगा:"}, "options": [{"en": "7.05", "hi": "7.05"}, {"en": "4.48", "hi": "4.48"}, {"en": "8.25", "hi": "8.25"}, {"en": "12.03", "hi": "12.03"}]}, {"id": "chemistry-organic-basics_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 297 K to 697 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 297 K से 697 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.451", "hi": "6.451"}, {"en": "7.951", "hi": "7.951"}, {"en": "3.225", "hi": "3.225"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-organic-basics_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.1", "hi": "13.1"}, {"en": "26.2", "hi": "26.2"}, {"en": "17.6", "hi": "17.6"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "chemistry-organic-basics_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 430 mL of 0.65 M HCl with 142 mL of 0.31 M HCl yields final molarity:", "hi": "[JEE Main] 430 mL, 0.65 M HCl को 142 mL, 0.31 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.566 M", "hi": "0.566 M"}, {"en": "0.48 M", "hi": "0.48 M"}, {"en": "0.34 M", "hi": "0.34 M"}, {"en": "0.816 M", "hi": "0.816 M"}]}, {"id": "chemistry-organic-basics_Q017", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}]}, {"id": "chemistry-organic-basics_Q018", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.99 and pK_a2 = 9.01. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.99 व pK_a2 = 9.01 है। विलयन का pH होगा:"}, "options": [{"en": "5.99", "hi": "5.99"}, {"en": "7.5", "hi": "7.5"}, {"en": "6.3", "hi": "6.3"}, {"en": "9.01", "hi": "9.01"}]}, {"id": "chemistry-organic-basics_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 298 K to 760 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 298 K से 760 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.238", "hi": "6.238"}, {"en": "10.451", "hi": "10.451"}, {"en": "5.226", "hi": "5.226"}, {"en": "11.951", "hi": "11.951"}]}, {"id": "chemistry-organic-basics_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.29 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.29 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "9.8", "hi": "9.8"}, {"en": "4.9", "hi": "4.9"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-organic-basics_Q021", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.52", "hi": "1.52"}, {"en": "1.12", "hi": "1.12"}, {"en": "2.04", "hi": "2.04"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 62 mL of 0.74 M HCl with 316 mL of 2.49 M HCl yields final molarity:", "hi": "[JEE Main] 62 mL, 0.74 M HCl को 316 mL, 2.49 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.453 M", "hi": "2.453 M"}, {"en": "1.322 M", "hi": "1.322 M"}, {"en": "2.203 M", "hi": "2.203 M"}, {"en": "1.615 M", "hi": "1.615 M"}]}, {"id": "chemistry-organic-basics_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-organic-basics_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.36 and pK_a2 = 9.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.36 व pK_a2 = 9.33 है। विलयन का pH होगा:"}, "options": [{"en": "6.85", "hi": "6.85"}, {"en": "4.36", "hi": "4.36"}, {"en": "9.33", "hi": "9.33"}, {"en": "5.65", "hi": "5.65"}]}, {"id": "chemistry-organic-basics_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 437 K to 578 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 437 K से 578 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.365", "hi": "2.365"}, {"en": "4.731", "hi": "4.731"}, {"en": "6.231", "hi": "6.231"}, {"en": "3.892", "hi": "3.892"}]}, {"id": "chemistry-organic-basics_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.4", "hi": "61.4"}, {"en": "30.7", "hi": "30.7"}, {"en": "65.9", "hi": "65.9"}, {"en": "122.8", "hi": "122.8"}]}, {"id": "chemistry-organic-basics_Q027", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.87", "hi": "1.87"}, {"en": "1.47", "hi": "1.47"}, {"en": "2.74", "hi": "2.74"}]}, {"id": "chemistry-organic-basics_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 479 mL of 1.84 M HCl with 76 mL of 1.15 M HCl yields final molarity:", "hi": "[JEE Main] 479 mL, 1.84 M HCl को 76 mL, 1.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.048 M", "hi": "1.048 M"}, {"en": "1.746 M", "hi": "1.746 M"}, {"en": "1.996 M", "hi": "1.996 M"}, {"en": "1.495 M", "hi": "1.495 M"}]}, {"id": "chemistry-organic-basics_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}]}, {"id": "chemistry-organic-basics_Q030", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.29 and pK_a2 = 9.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.29 व pK_a2 = 9.4 है। विलयन का pH होगा:"}, "options": [{"en": "6.15", "hi": "6.15"}, {"en": "9.4", "hi": "9.4"}, {"en": "5.29", "hi": "5.29"}, {"en": "7.35", "hi": "7.35"}]}, {"id": "chemistry-organic-basics_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 400 K to 759 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 400 K से 759 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.694", "hi": "4.694"}, {"en": "5.545", "hi": "5.545"}, {"en": "10.888", "hi": "10.888"}, {"en": "9.388", "hi": "9.388"}]}, {"id": "chemistry-organic-basics_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.1", "hi": "17.1"}, {"en": "38.6", "hi": "38.6"}, {"en": "34.1", "hi": "34.1"}, {"en": "68.2", "hi": "68.2"}]}, {"id": "chemistry-organic-basics_Q033", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.47", "hi": "1.47"}, {"en": "1.94", "hi": "1.94"}]}, {"id": "chemistry-organic-basics_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 93 mL of 1.91 M HCl with 162 mL of 0.84 M HCl yields final molarity:", "hi": "[JEE Main] 93 mL, 1.91 M HCl को 162 mL, 0.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.23 M", "hi": "1.23 M"}, {"en": "0.738 M", "hi": "0.738 M"}, {"en": "1.375 M", "hi": "1.375 M"}, {"en": "1.48 M", "hi": "1.48 M"}]}, {"id": "chemistry-organic-basics_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-organic-basics_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.48 and pK_a2 = 8.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.48 व pK_a2 = 8.33 है। विलयन का pH होगा:"}, "options": [{"en": "8.33", "hi": "8.33"}, {"en": "5.48", "hi": "5.48"}, {"en": "6.91", "hi": "6.91"}, {"en": "5.71", "hi": "5.71"}]}, {"id": "chemistry-organic-basics_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 352 K to 694 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 352 K से 694 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.12", "hi": "7.12"}, {"en": "5.62", "hi": "5.62"}, {"en": "3.584", "hi": "3.584"}, {"en": "2.81", "hi": "2.81"}]}, {"id": "chemistry-organic-basics_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.8", "hi": "20.8"}, {"en": "41.6", "hi": "41.6"}, {"en": "10.4", "hi": "10.4"}, {"en": "25.3", "hi": "25.3"}]}, {"id": "chemistry-organic-basics_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.81", "hi": "1.81"}, {"en": "2.62", "hi": "2.62"}, {"en": "2.22", "hi": "2.22"}]}, {"id": "chemistry-organic-basics_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 417 mL of 2.44 M HCl with 85 mL of 1.17 M HCl yields final molarity:", "hi": "[JEE Main] 417 mL, 2.44 M HCl को 85 mL, 1.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.805 M", "hi": "1.805 M"}, {"en": "1.335 M", "hi": "1.335 M"}, {"en": "2.475 M", "hi": "2.475 M"}, {"en": "2.225 M", "hi": "2.225 M"}]}, {"id": "chemistry-organic-basics_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}]}, {"id": "chemistry-organic-basics_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.93 and pK_a2 = 8.21. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.93 व pK_a2 = 8.21 है। विलयन का pH होगा:"}, "options": [{"en": "4.87", "hi": "4.87"}, {"en": "6.07", "hi": "6.07"}, {"en": "3.93", "hi": "3.93"}, {"en": "8.21", "hi": "8.21"}]}, {"id": "chemistry-organic-basics_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 416 K to 806 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 416 K से 806 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "17.109", "hi": "17.109"}, {"en": "15.609", "hi": "15.609"}, {"en": "9.657", "hi": "9.657"}, {"en": "7.804", "hi": "7.804"}]}, {"id": "chemistry-organic-basics_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "28.0", "hi": "28.0"}, {"en": "56.0", "hi": "56.0"}, {"en": "32.5", "hi": "32.5"}]}, {"id": "chemistry-organic-basics_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.77", "hi": "2.77"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.59", "hi": "1.59"}, {"en": "2.37", "hi": "2.37"}]}, {"id": "chemistry-organic-basics_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 156 mL of 2.27 M HCl with 476 mL of 1.69 M HCl yields final molarity:", "hi": "[JEE Main] 156 mL, 2.27 M HCl को 476 mL, 1.69 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.1 M", "hi": "1.1 M"}, {"en": "2.083 M", "hi": "2.083 M"}, {"en": "1.98 M", "hi": "1.98 M"}, {"en": "1.833 M", "hi": "1.833 M"}]}, {"id": "chemistry-organic-basics_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-organic-basics_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.28 and pK_a2 = 8.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.28 व pK_a2 = 8.6 है। विलयन का pH होगा:"}, "options": [{"en": "6.44", "hi": "6.44"}, {"en": "8.6", "hi": "8.6"}, {"en": "4.28", "hi": "4.28"}, {"en": "5.24", "hi": "5.24"}]}, {"id": "chemistry-organic-basics_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 260 K to 854 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 260 K से 854 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.755", "hi": "4.755"}, {"en": "9.511", "hi": "9.511"}, {"en": "4.159", "hi": "4.159"}, {"en": "11.011", "hi": "11.011"}]}, {"id": "chemistry-organic-basics_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "12.2", "hi": "12.2"}, {"en": "10.6", "hi": "10.6"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.3", "hi": "1.3"}, {"en": "1.2", "hi": "1.2"}]}, {"id": "chemistry-organic-basics_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 103 mL of 0.32 M HCl with 303 mL of 2.34 M HCl yields final molarity:", "hi": "[JEE Main] 103 mL, 0.32 M HCl को 303 mL, 2.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.33 M", "hi": "1.33 M"}, {"en": "1.828 M", "hi": "1.828 M"}, {"en": "2.078 M", "hi": "2.078 M"}, {"en": "1.097 M", "hi": "1.097 M"}]}, {"id": "chemistry-organic-basics_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-organic-basics_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.24 and pK_a2 = 12.07. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.24 व pK_a2 = 12.07 है। विलयन का pH होगा:"}, "options": [{"en": "4.24", "hi": "4.24"}, {"en": "8.16", "hi": "8.16"}, {"en": "12.07", "hi": "12.07"}, {"en": "6.96", "hi": "6.96"}]}, {"id": "chemistry-organic-basics_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 405 K to 830 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 405 K से 830 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.238", "hi": "6.238"}, {"en": "10.967", "hi": "10.967"}, {"en": "9.467", "hi": "9.467"}, {"en": "4.734", "hi": "4.734"}]}, {"id": "chemistry-organic-basics_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.9", "hi": "27.9"}, {"en": "60.4", "hi": "60.4"}, {"en": "55.9", "hi": "55.9"}, {"en": "111.8", "hi": "111.8"}]}, {"id": "chemistry-organic-basics_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.58", "hi": "2.58"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.98", "hi": "2.98"}, {"en": "1.66", "hi": "1.66"}]}, {"id": "chemistry-organic-basics_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 97 mL of 0.59 M HCl with 349 mL of 1.12 M HCl yields final molarity:", "hi": "[JEE Main] 97 mL, 0.59 M HCl को 349 mL, 1.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.603 M", "hi": "0.603 M"}, {"en": "0.855 M", "hi": "0.855 M"}, {"en": "1.255 M", "hi": "1.255 M"}, {"en": "1.005 M", "hi": "1.005 M"}]}, {"id": "chemistry-organic-basics_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.43 and pK_a2 = 9.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.43 व pK_a2 = 9.37 है। विलयन का pH होगा:"}, "options": [{"en": "7.9", "hi": "7.9"}, {"en": "6.7", "hi": "6.7"}, {"en": "9.37", "hi": "9.37"}, {"en": "6.43", "hi": "6.43"}]}, {"id": "chemistry-organic-basics_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 327 K to 746 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 327 K से 746 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.693", "hi": "5.693"}, {"en": "11.386", "hi": "11.386"}, {"en": "12.886", "hi": "12.886"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-organic-basics_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.5", "hi": "14.5"}, {"en": "5.0", "hi": "5.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "chemistry-organic-basics_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.67", "hi": "3.67"}, {"en": "1.89", "hi": "1.89"}, {"en": "3.27", "hi": "3.27"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-organic-basics_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 312 mL of 0.69 M HCl with 453 mL of 1.4 M HCl yields final molarity:", "hi": "[JEE Main] 312 mL, 0.69 M HCl को 453 mL, 1.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.045 M", "hi": "1.045 M"}, {"en": "0.666 M", "hi": "0.666 M"}, {"en": "1.36 M", "hi": "1.36 M"}, {"en": "1.11 M", "hi": "1.11 M"}]}, {"id": "chemistry-organic-basics_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-organic-basics_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.68 and pK_a2 = 10.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.68 व pK_a2 = 10.28 है। विलयन का pH होगा:"}, "options": [{"en": "10.28", "hi": "10.28"}, {"en": "6.68", "hi": "6.68"}, {"en": "7.28", "hi": "7.28"}, {"en": "8.48", "hi": "8.48"}]}, {"id": "chemistry-organic-basics_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 291 K to 862 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 291 K से 862 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "3.892", "hi": "3.892"}, {"en": "3.575", "hi": "3.575"}, {"en": "8.65", "hi": "8.65"}, {"en": "7.15", "hi": "7.15"}]}, {"id": "chemistry-organic-basics_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.38 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.38 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "10.9", "hi": "10.9"}, {"en": "12.8", "hi": "12.8"}, {"en": "3.2", "hi": "3.2"}]}, {"id": "chemistry-organic-basics_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.23", "hi": "1.23"}, {"en": "1.06", "hi": "1.06"}, {"en": "1.46", "hi": "1.46"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 180 mL of 1.63 M HCl with 479 mL of 1.69 M HCl yields final molarity:", "hi": "[JEE Main] 180 mL, 1.63 M HCl को 479 mL, 1.69 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.004 M", "hi": "1.004 M"}, {"en": "1.66 M", "hi": "1.66 M"}, {"en": "1.674 M", "hi": "1.674 M"}, {"en": "1.924 M", "hi": "1.924 M"}]}, {"id": "chemistry-organic-basics_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.4 and pK_a2 = 11.46. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.4 व pK_a2 = 11.46 है। विलयन का pH होगा:"}, "options": [{"en": "11.46", "hi": "11.46"}, {"en": "5.4", "hi": "5.4"}, {"en": "7.23", "hi": "7.23"}, {"en": "8.43", "hi": "8.43"}]}, {"id": "chemistry-organic-basics_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 441 K to 793 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 441 K से 793 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.267", "hi": "2.267"}, {"en": "2.773", "hi": "2.773"}, {"en": "4.533", "hi": "4.533"}, {"en": "6.033", "hi": "6.033"}]}, {"id": "chemistry-organic-basics_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.8", "hi": "53.8"}, {"en": "26.9", "hi": "26.9"}, {"en": "31.4", "hi": "31.4"}, {"en": "13.4", "hi": "13.4"}]}, {"id": "chemistry-organic-basics_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.58", "hi": "1.58"}, {"en": "2.74", "hi": "2.74"}, {"en": "2.34", "hi": "2.34"}]}, {"id": "chemistry-organic-basics_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 60 mL of 0.85 M HCl with 383 mL of 1.18 M HCl yields final molarity:", "hi": "[JEE Main] 60 mL, 0.85 M HCl को 383 mL, 1.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.135 M", "hi": "1.135 M"}, {"en": "1.385 M", "hi": "1.385 M"}, {"en": "1.015 M", "hi": "1.015 M"}, {"en": "0.681 M", "hi": "0.681 M"}]}, {"id": "chemistry-organic-basics_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}]}, {"id": "chemistry-organic-basics_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.51 and pK_a2 = 9.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.51 व pK_a2 = 9.08 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "9.08", "hi": "9.08"}, {"en": "5.09", "hi": "5.09"}, {"en": "3.51", "hi": "3.51"}]}, {"id": "chemistry-organic-basics_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 345 K to 788 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 345 K से 788 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "11.592", "hi": "11.592"}, {"en": "13.092", "hi": "13.092"}, {"en": "5.796", "hi": "5.796"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-organic-basics_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.71 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.71 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "48.2", "hi": "48.2"}, {"en": "24.1", "hi": "24.1"}, {"en": "12.1", "hi": "12.1"}, {"en": "28.6", "hi": "28.6"}]}, {"id": "chemistry-organic-basics_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.24", "hi": "2.24"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 444 mL of 2.0 M HCl with 372 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 444 mL, 2.0 M HCl को 372 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.33 M", "hi": "1.33 M"}, {"en": "1.265 M", "hi": "1.265 M"}, {"en": "0.798 M", "hi": "0.798 M"}, {"en": "1.58 M", "hi": "1.58 M"}]}, {"id": "chemistry-organic-basics_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.63 and pK_a2 = 10.11. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.63 व pK_a2 = 10.11 है। विलयन का pH होगा:"}, "options": [{"en": "6.87", "hi": "6.87"}, {"en": "5.67", "hi": "5.67"}, {"en": "3.63", "hi": "3.63"}, {"en": "10.11", "hi": "10.11"}]}, {"id": "chemistry-organic-basics_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 302 K to 644 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 302 K से 644 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "8.236", "hi": "8.236"}, {"en": "16.472", "hi": "16.472"}, {"en": "9.657", "hi": "9.657"}, {"en": "17.972", "hi": "17.972"}]}, {"id": "chemistry-organic-basics_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.91 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.91 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "35.3", "hi": "35.3"}, {"en": "61.6", "hi": "61.6"}, {"en": "15.4", "hi": "15.4"}, {"en": "30.8", "hi": "30.8"}]}, {"id": "chemistry-organic-basics_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "1.46", "hi": "1.46"}]}, {"id": "chemistry-organic-basics_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 109 mL of 1.8 M HCl with 200 mL of 1.37 M HCl yields final molarity:", "hi": "[JEE Main] 109 mL, 1.8 M HCl को 200 mL, 1.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.522 M", "hi": "1.522 M"}, {"en": "1.585 M", "hi": "1.585 M"}, {"en": "0.913 M", "hi": "0.913 M"}, {"en": "1.772 M", "hi": "1.772 M"}]}, {"id": "chemistry-organic-basics_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.84 and pK_a2 = 8.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.84 व pK_a2 = 8.58 है। विलयन का pH होगा:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "4.84", "hi": "4.84"}, {"en": "8.58", "hi": "8.58"}, {"en": "5.51", "hi": "5.51"}]}, {"id": "chemistry-organic-basics_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 340 K to 807 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 340 K से 807 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.397", "hi": "10.397"}, {"en": "18.38", "hi": "18.38"}, {"en": "16.88", "hi": "16.88"}, {"en": "8.44", "hi": "8.44"}]}, {"id": "chemistry-organic-basics_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "50.6", "hi": "50.6"}, {"en": "12.7", "hi": "12.7"}, {"en": "29.8", "hi": "29.8"}, {"en": "25.3", "hi": "25.3"}]}, {"id": "chemistry-organic-basics_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.88", "hi": "0.88"}, {"en": "1.28", "hi": "1.28"}, {"en": "1.56", "hi": "1.56"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 323 mL of 1.28 M HCl with 317 mL of 0.34 M HCl yields final molarity:", "hi": "[JEE Main] 323 mL, 1.28 M HCl को 317 mL, 0.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.488 M", "hi": "0.488 M"}, {"en": "0.814 M", "hi": "0.814 M"}, {"en": "0.81 M", "hi": "0.81 M"}, {"en": "1.064 M", "hi": "1.064 M"}]}, {"id": "chemistry-organic-basics_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}]}, {"id": "chemistry-organic-basics_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.89 and pK_a2 = 10.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.89 व pK_a2 = 10.6 है। विलयन का pH होगा:"}, "options": [{"en": "5.55", "hi": "5.55"}, {"en": "2.89", "hi": "2.89"}, {"en": "10.6", "hi": "10.6"}, {"en": "6.75", "hi": "6.75"}]}, {"id": "chemistry-organic-basics_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 333 K to 758 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 333 K से 758 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.513", "hi": "1.513"}, {"en": "4.526", "hi": "4.526"}, {"en": "1.792", "hi": "1.792"}, {"en": "3.026", "hi": "3.026"}]}, {"id": "chemistry-organic-basics_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.9 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.9 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.9", "hi": "22.9"}, {"en": "50.3", "hi": "50.3"}, {"en": "45.8", "hi": "45.8"}, {"en": "91.6", "hi": "91.6"}]}, {"id": "chemistry-organic-basics_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.77", "hi": "0.77"}, {"en": "1.34", "hi": "1.34"}]}, {"id": "chemistry-organic-basics_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 254 mL of 2.28 M HCl with 195 mL of 1.8 M HCl yields final molarity:", "hi": "[JEE Main] 254 mL, 2.28 M HCl को 195 mL, 1.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.322 M", "hi": "2.322 M"}, {"en": "2.072 M", "hi": "2.072 M"}, {"en": "2.04 M", "hi": "2.04 M"}, {"en": "1.243 M", "hi": "1.243 M"}]}, {"id": "chemistry-organic-basics_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.4 and pK_a2 = 11.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.4 व pK_a2 = 11.85 है। विलयन का pH होगा:"}, "options": [{"en": "11.85", "hi": "11.85"}, {"en": "7.62", "hi": "7.62"}, {"en": "6.42", "hi": "6.42"}, {"en": "3.4", "hi": "3.4"}]}, {"id": "chemistry-organic-basics_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 414 K to 556 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 414 K से 556 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.541", "hi": "1.541"}, {"en": "0.77", "hi": "0.77"}, {"en": "1.099", "hi": "1.099"}, {"en": "3.041", "hi": "3.041"}]}, {"id": "chemistry-organic-basics_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.03 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.03 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.4", "hi": "52.4"}, {"en": "26.2", "hi": "26.2"}, {"en": "104.8", "hi": "104.8"}, {"en": "56.9", "hi": "56.9"}]}, {"id": "chemistry-organic-basics_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.47", "hi": "1.47"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.87", "hi": "1.87"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-organic-basics_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 303 mL of 0.1 M HCl with 400 mL of 1.23 M HCl yields final molarity:", "hi": "[JEE Main] 303 mL, 0.1 M HCl को 400 mL, 1.23 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.446 M", "hi": "0.446 M"}, {"en": "0.743 M", "hi": "0.743 M"}, {"en": "0.665 M", "hi": "0.665 M"}, {"en": "0.993 M", "hi": "0.993 M"}]}, {"id": "chemistry-organic-basics_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-organic-basics_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.8 and pK_a2 = 11.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.8 व pK_a2 = 11.29 है। विलयन का pH होगा:"}, "options": [{"en": "7.54", "hi": "7.54"}, {"en": "11.29", "hi": "11.29"}, {"en": "6.34", "hi": "6.34"}, {"en": "3.8", "hi": "3.8"}]}, {"id": "chemistry-organic-basics_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 276 K to 628 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 276 K से 628 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.946", "hi": "1.946"}, {"en": "3.179", "hi": "3.179"}, {"en": "1.589", "hi": "1.589"}, {"en": "4.679", "hi": "4.679"}]}, {"id": "chemistry-organic-basics_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.1 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.1 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.2", "hi": "37.2"}, {"en": "23.1", "hi": "23.1"}, {"en": "9.3", "hi": "9.3"}, {"en": "18.6", "hi": "18.6"}]}, {"id": "chemistry-organic-basics_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "2.14", "hi": "2.14"}, {"en": "1.74", "hi": "1.74"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-organic-basics_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 482 mL of 0.93 M HCl with 258 mL of 0.96 M HCl yields final molarity:", "hi": "[JEE Main] 482 mL, 0.93 M HCl को 258 mL, 0.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.94 M", "hi": "0.94 M"}, {"en": "0.945 M", "hi": "0.945 M"}, {"en": "1.19 M", "hi": "1.19 M"}, {"en": "0.564 M", "hi": "0.564 M"}]}, {"id": "chemistry-organic-basics_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}]}, {"id": "chemistry-organic-basics_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.28 and pK_a2 = 10.62. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.28 व pK_a2 = 10.62 है। विलयन का pH होगा:"}, "options": [{"en": "6.28", "hi": "6.28"}, {"en": "7.25", "hi": "7.25"}, {"en": "8.45", "hi": "8.45"}, {"en": "10.62", "hi": "10.62"}]}, {"id": "chemistry-organic-basics_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 375 K to 832 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 375 K से 832 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.721", "hi": "4.721"}, {"en": "3.466", "hi": "3.466"}, {"en": "10.943", "hi": "10.943"}, {"en": "9.443", "hi": "9.443"}]}, {"id": "chemistry-organic-basics_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.7", "hi": "12.7"}, {"en": "29.9", "hi": "29.9"}, {"en": "50.8", "hi": "50.8"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-organic-basics_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "1.18", "hi": "1.18"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.14", "hi": "1.14"}]}, {"id": "chemistry-organic-basics_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 284 mL of 1.39 M HCl with 127 mL of 0.83 M HCl yields final molarity:", "hi": "[JEE Main] 284 mL, 1.39 M HCl को 127 mL, 0.83 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.11 M", "hi": "1.11 M"}, {"en": "1.217 M", "hi": "1.217 M"}, {"en": "0.73 M", "hi": "0.73 M"}, {"en": "1.467 M", "hi": "1.467 M"}]}, {"id": "chemistry-organic-basics_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.45 and pK_a2 = 11.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.45 व pK_a2 = 11.26 है। विलयन का pH होगा:"}, "options": [{"en": "4.45", "hi": "4.45"}, {"en": "6.66", "hi": "6.66"}, {"en": "7.86", "hi": "7.86"}, {"en": "11.26", "hi": "11.26"}]}, {"id": "chemistry-organic-basics_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 319 K to 791 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 319 K से 791 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "17.208", "hi": "17.208"}, {"en": "10.397", "hi": "10.397"}, {"en": "8.604", "hi": "8.604"}, {"en": "18.708", "hi": "18.708"}]}, {"id": "chemistry-organic-basics_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.79 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.79 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "34.8", "hi": "34.8"}, {"en": "30.3", "hi": "30.3"}, {"en": "15.2", "hi": "15.2"}, {"en": "60.6", "hi": "60.6"}]}, {"id": "chemistry-organic-basics_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.76", "hi": "0.76"}, {"en": "1.32", "hi": "1.32"}, {"en": "1.16", "hi": "1.16"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 223 mL of 1.13 M HCl with 223 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 223 mL, 1.13 M HCl को 223 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.83 M", "hi": "0.83 M"}, {"en": "0.83 M (alt 1)", "hi": "0.83 M (alt 1)"}, {"en": "1.08 M", "hi": "1.08 M"}, {"en": "0.498 M", "hi": "0.498 M"}]}, {"id": "chemistry-organic-basics_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-organic-basics_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.48 and pK_a2 = 8.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.48 व pK_a2 = 8.24 है। विलयन का pH होगा:"}, "options": [{"en": "6.48", "hi": "6.48"}, {"en": "6.16", "hi": "6.16"}, {"en": "8.24", "hi": "8.24"}, {"en": "7.36", "hi": "7.36"}]}, {"id": "chemistry-organic-basics_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 287 K to 791 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 287 K से 791 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "18.001", "hi": "18.001"}, {"en": "19.501", "hi": "19.501"}, {"en": "10.397", "hi": "10.397"}, {"en": "9.001", "hi": "9.001"}]}, {"id": "chemistry-organic-basics_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.9", "hi": "11.9"}, {"en": "28.4", "hi": "28.4"}, {"en": "47.8", "hi": "47.8"}, {"en": "23.9", "hi": "23.9"}]}, {"id": "chemistry-organic-basics_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 85% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 85% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.55", "hi": "3.55"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.85", "hi": "1.85"}, {"en": "3.15", "hi": "3.15"}]}, {"id": "chemistry-organic-basics_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 62 mL of 1.32 M HCl with 315 mL of 0.7 M HCl yields final molarity:", "hi": "[JEE Main] 62 mL, 1.32 M HCl को 315 mL, 0.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.01 M", "hi": "1.01 M"}, {"en": "0.481 M", "hi": "0.481 M"}, {"en": "1.052 M", "hi": "1.052 M"}, {"en": "0.802 M", "hi": "0.802 M"}]}, {"id": "chemistry-organic-basics_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.89 and pK_a2 = 8.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.89 व pK_a2 = 8.23 है। विलयन का pH होगा:"}, "options": [{"en": "8.23", "hi": "8.23"}, {"en": "5.36", "hi": "5.36"}, {"en": "6.56", "hi": "6.56"}, {"en": "4.89", "hi": "4.89"}]}, {"id": "chemistry-organic-basics_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 327 K to 899 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 327 K से 899 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "19.852", "hi": "19.852"}, {"en": "9.926", "hi": "9.926"}, {"en": "21.352", "hi": "21.352"}]}, {"id": "chemistry-organic-basics_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "44.4", "hi": "44.4"}, {"en": "11.1", "hi": "11.1"}, {"en": "26.7", "hi": "26.7"}, {"en": "22.2", "hi": "22.2"}]}, {"id": "chemistry-organic-basics_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.84", "hi": "2.84"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.52", "hi": "1.52"}, {"en": "1.92", "hi": "1.92"}]}, {"id": "chemistry-organic-basics_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 228 mL of 1.39 M HCl with 386 mL of 1.71 M HCl yields final molarity:", "hi": "[JEE Main] 228 mL, 1.39 M HCl को 386 mL, 1.71 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.955 M", "hi": "0.955 M"}, {"en": "1.591 M", "hi": "1.591 M"}, {"en": "1.841 M", "hi": "1.841 M"}, {"en": "1.55 M", "hi": "1.55 M"}]}, {"id": "chemistry-organic-basics_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}]}, {"id": "chemistry-organic-basics_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.24 and pK_a2 = 10.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.24 व pK_a2 = 10.88 है। विलयन का pH होगा:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "5.24", "hi": "5.24"}, {"en": "10.88", "hi": "10.88"}, {"en": "6.86", "hi": "6.86"}]}, {"id": "chemistry-organic-basics_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 302 K to 559 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 302 K से 559 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.233", "hi": "3.233"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.733", "hi": "4.733"}, {"en": "1.617", "hi": "1.617"}]}, {"id": "chemistry-organic-basics_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.7", "hi": "55.7"}, {"en": "51.2", "hi": "51.2"}, {"en": "25.6", "hi": "25.6"}, {"en": "102.4", "hi": "102.4"}]}, {"id": "chemistry-organic-basics_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.52", "hi": "3.52"}, {"en": "3.12", "hi": "3.12"}, {"en": "1.84", "hi": "1.84"}]}, {"id": "chemistry-organic-basics_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 415 mL of 0.43 M HCl with 146 mL of 0.84 M HCl yields final molarity:", "hi": "[JEE Main] 415 mL, 0.43 M HCl को 146 mL, 0.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.322 M", "hi": "0.322 M"}, {"en": "0.635 M", "hi": "0.635 M"}, {"en": "0.537 M", "hi": "0.537 M"}, {"en": "0.787 M", "hi": "0.787 M"}]}, {"id": "chemistry-organic-basics_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.86 and pK_a2 = 10.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.86 व pK_a2 = 10.41 है। विलयन का pH होगा:"}, "options": [{"en": "10.41", "hi": "10.41"}, {"en": "8.13", "hi": "8.13"}, {"en": "6.93", "hi": "6.93"}, {"en": "5.86", "hi": "5.86"}]}, {"id": "chemistry-organic-basics_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 381 K to 755 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 381 K से 755 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "19.331", "hi": "19.331"}, {"en": "8.915", "hi": "8.915"}, {"en": "17.831", "hi": "17.831"}, {"en": "11.675", "hi": "11.675"}]}, {"id": "chemistry-organic-basics_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "150.6", "hi": "150.6"}, {"en": "79.8", "hi": "79.8"}, {"en": "75.3", "hi": "75.3"}, {"en": "37.6", "hi": "37.6"}]}, {"id": "chemistry-organic-basics_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.98", "hi": "0.98"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-organic-basics_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 480 mL of 0.36 M HCl with 247 mL of 1.79 M HCl yields final molarity:", "hi": "[JEE Main] 480 mL, 0.36 M HCl को 247 mL, 1.79 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.508 M", "hi": "0.508 M"}, {"en": "1.075 M", "hi": "1.075 M"}, {"en": "1.096 M", "hi": "1.096 M"}, {"en": "0.846 M", "hi": "0.846 M"}]}, {"id": "chemistry-organic-basics_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-organic-basics_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.54 and pK_a2 = 11.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.54 व pK_a2 = 11.3 है। विलयन का pH होगा:"}, "options": [{"en": "7.22", "hi": "7.22"}, {"en": "8.42", "hi": "8.42"}, {"en": "11.3", "hi": "11.3"}, {"en": "5.54", "hi": "5.54"}]}, {"id": "chemistry-organic-basics_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 447 K to 845 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 447 K से 845 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.242", "hi": "8.242"}, {"en": "4.121", "hi": "4.121"}, {"en": "9.742", "hi": "9.742"}, {"en": "3.466", "hi": "3.466"}]}, {"id": "chemistry-organic-basics_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.6 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.6 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.6", "hi": "40.6"}, {"en": "20.3", "hi": "20.3"}, {"en": "24.8", "hi": "24.8"}, {"en": "10.2", "hi": "10.2"}]}, {"id": "chemistry-organic-basics_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 37% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 37% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.37", "hi": "1.37"}, {"en": "1.74", "hi": "1.74"}, {"en": "1.34", "hi": "1.34"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 192 mL of 2.36 M HCl with 50 mL of 1.73 M HCl yields final molarity:", "hi": "[JEE Main] 192 mL, 2.36 M HCl को 50 mL, 1.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.48 M", "hi": "2.48 M"}, {"en": "1.338 M", "hi": "1.338 M"}, {"en": "2.23 M", "hi": "2.23 M"}, {"en": "2.045 M", "hi": "2.045 M"}]}, {"id": "chemistry-organic-basics_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}]}, {"id": "chemistry-organic-basics_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.13 and pK_a2 = 9.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.13 व pK_a2 = 9.93 है। विलयन का pH होगा:"}, "options": [{"en": "3.13", "hi": "3.13"}, {"en": "5.33", "hi": "5.33"}, {"en": "6.53", "hi": "6.53"}, {"en": "9.93", "hi": "9.93"}]}, {"id": "chemistry-organic-basics_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 307 K to 560 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 307 K से 560 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.946", "hi": "1.946"}, {"en": "4.348", "hi": "4.348"}, {"en": "2.848", "hi": "2.848"}, {"en": "1.424", "hi": "1.424"}]}, {"id": "chemistry-organic-basics_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.3", "hi": "57.3"}, {"en": "114.6", "hi": "114.6"}, {"en": "28.6", "hi": "28.6"}, {"en": "61.8", "hi": "61.8"}]}, {"id": "chemistry-organic-basics_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.89", "hi": "2.89"}, {"en": "1.63", "hi": "1.63"}, {"en": "2.49", "hi": "2.49"}]}, {"id": "chemistry-organic-basics_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 109 mL of 0.2 M HCl with 53 mL of 1.62 M HCl yields final molarity:", "hi": "[JEE Main] 109 mL, 0.2 M HCl को 53 mL, 1.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.399 M", "hi": "0.399 M"}, {"en": "0.665 M", "hi": "0.665 M"}, {"en": "0.915 M", "hi": "0.915 M"}, {"en": "0.91 M", "hi": "0.91 M"}]}, {"id": "chemistry-organic-basics_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.65 and pK_a2 = 10.03. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.65 व pK_a2 = 10.03 है। विलयन का pH होगा:"}, "options": [{"en": "5.64", "hi": "5.64"}, {"en": "6.84", "hi": "6.84"}, {"en": "10.03", "hi": "10.03"}, {"en": "3.65", "hi": "3.65"}]}, {"id": "chemistry-organic-basics_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 344 K to 574 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 344 K से 574 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.922", "hi": "2.922"}, {"en": "1.461", "hi": "1.461"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.422", "hi": "4.422"}]}, {"id": "chemistry-organic-basics_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "10.9", "hi": "10.9"}, {"en": "12.8", "hi": "12.8"}, {"en": "3.2", "hi": "3.2"}]}, {"id": "chemistry-organic-basics_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.31", "hi": "3.31"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.91", "hi": "2.91"}, {"en": "1.77", "hi": "1.77"}]}, {"id": "chemistry-organic-basics_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 332 mL of 2.27 M HCl with 263 mL of 2.08 M HCl yields final molarity:", "hi": "[JEE Main] 332 mL, 2.27 M HCl को 263 mL, 2.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.312 M", "hi": "1.312 M"}, {"en": "2.436 M", "hi": "2.436 M"}, {"en": "2.175 M", "hi": "2.175 M"}, {"en": "2.186 M", "hi": "2.186 M"}]}, {"id": "chemistry-organic-basics_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-organic-basics_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.96 and pK_a2 = 11.6. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.96 व pK_a2 = 11.6 है। विलयन का pH होगा:"}, "options": [{"en": "2.96", "hi": "2.96"}, {"en": "11.6", "hi": "11.6"}, {"en": "7.28", "hi": "7.28"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "chemistry-organic-basics_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 410 K to 655 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 410 K से 655 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.267", "hi": "6.267"}, {"en": "14.034", "hi": "14.034"}, {"en": "12.534", "hi": "12.534"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-organic-basics_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.5", "hi": "25.5"}, {"en": "21.0", "hi": "21.0"}, {"en": "42.0", "hi": "42.0"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "chemistry-organic-basics_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.66", "hi": "1.66"}, {"en": "1.26", "hi": "1.26"}]}, {"id": "chemistry-organic-basics_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 425 mL of 0.65 M HCl with 336 mL of 1.67 M HCl yields final molarity:", "hi": "[JEE Main] 425 mL, 0.65 M HCl को 336 mL, 1.67 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.35 M", "hi": "1.35 M"}, {"en": "1.16 M", "hi": "1.16 M"}, {"en": "1.1 M", "hi": "1.1 M"}, {"en": "0.66 M", "hi": "0.66 M"}]}, {"id": "chemistry-organic-basics_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}]}, {"id": "chemistry-organic-basics_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.78 and pK_a2 = 9.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.78 व pK_a2 = 9.93 है। विलयन का pH होगा:"}, "options": [{"en": "8.36", "hi": "8.36"}, {"en": "6.78", "hi": "6.78"}, {"en": "9.93", "hi": "9.93"}, {"en": "7.16", "hi": "7.16"}]}, {"id": "chemistry-organic-basics_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 338 K to 527 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 338 K से 527 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.438", "hi": "6.438"}, {"en": "10.603", "hi": "10.603"}, {"en": "4.551", "hi": "4.551"}, {"en": "9.103", "hi": "9.103"}]}, {"id": "chemistry-organic-basics_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.27 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.27 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.1", "hi": "43.1"}, {"en": "47.6", "hi": "47.6"}, {"en": "21.6", "hi": "21.6"}, {"en": "86.2", "hi": "86.2"}]}, {"id": "chemistry-organic-basics_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "2.29", "hi": "2.29"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.89", "hi": "1.89"}]}, {"id": "chemistry-organic-basics_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 113 mL of 0.19 M HCl with 83 mL of 1.12 M HCl yields final molarity:", "hi": "[JEE Main] 113 mL, 0.19 M HCl को 83 mL, 1.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.584 M", "hi": "0.584 M"}, {"en": "0.35 M", "hi": "0.35 M"}, {"en": "0.655 M", "hi": "0.655 M"}, {"en": "0.834 M", "hi": "0.834 M"}]}, {"id": "chemistry-organic-basics_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.77 and pK_a2 = 8.95. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.77 व pK_a2 = 8.95 है। विलयन का pH होगा:"}, "options": [{"en": "5.16", "hi": "5.16"}, {"en": "3.77", "hi": "3.77"}, {"en": "6.36", "hi": "6.36"}, {"en": "8.95", "hi": "8.95"}]}, {"id": "chemistry-organic-basics_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 417 K to 873 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 417 K से 873 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "9.007", "hi": "9.007"}, {"en": "3.466", "hi": "3.466"}, {"en": "4.503", "hi": "4.503"}, {"en": "10.507", "hi": "10.507"}]}, {"id": "chemistry-organic-basics_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.58 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.58 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.8", "hi": "26.8"}, {"en": "107.2", "hi": "107.2"}, {"en": "53.6", "hi": "53.6"}, {"en": "58.1", "hi": "58.1"}]}, {"id": "chemistry-organic-basics_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.16", "hi": "2.16"}, {"en": "1.58", "hi": "1.58"}, {"en": "1.18", "hi": "1.18"}]}, {"id": "chemistry-organic-basics_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 51 mL of 0.25 M HCl with 279 mL of 0.12 M HCl yields final molarity:", "hi": "[JEE Main] 51 mL, 0.25 M HCl को 279 mL, 0.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.39 M", "hi": "0.39 M"}, {"en": "0.14 M", "hi": "0.14 M"}, {"en": "0.185 M", "hi": "0.185 M"}, {"en": "0.084 M", "hi": "0.084 M"}]}, {"id": "chemistry-organic-basics_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}]}, {"id": "chemistry-organic-basics_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.14 and pK_a2 = 8.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.14 व pK_a2 = 8.72 है। विलयन का pH होगा:"}, "options": [{"en": "3.14", "hi": "3.14"}, {"en": "8.72", "hi": "8.72"}, {"en": "5.93", "hi": "5.93"}, {"en": "4.73", "hi": "4.73"}]}, {"id": "chemistry-organic-basics_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 383 K to 543 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 383 K से 543 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "11.233", "hi": "11.233"}, {"en": "9.733", "hi": "9.733"}, {"en": "4.867", "hi": "4.867"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-organic-basics_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.6", "hi": "21.6"}, {"en": "10.8", "hi": "10.8"}, {"en": "5.4", "hi": "5.4"}, {"en": "15.3", "hi": "15.3"}]}, {"id": "chemistry-organic-basics_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.68", "hi": "1.68"}, {"en": "1.96", "hi": "1.96"}, {"en": "2.36", "hi": "2.36"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 57 mL of 1.27 M HCl with 416 mL of 1.38 M HCl yields final molarity:", "hi": "[JEE Main] 57 mL, 1.27 M HCl को 416 mL, 1.38 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.617 M", "hi": "1.617 M"}, {"en": "0.82 M", "hi": "0.82 M"}, {"en": "1.367 M", "hi": "1.367 M"}, {"en": "1.325 M", "hi": "1.325 M"}]}, {"id": "chemistry-organic-basics_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.03 and pK_a2 = 8.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.03 व pK_a2 = 8.36 है। विलयन का pH होगा:"}, "options": [{"en": "4.03", "hi": "4.03"}, {"en": "6.2", "hi": "6.2"}, {"en": "8.36", "hi": "8.36"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "chemistry-organic-basics_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 323 K to 768 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 323 K से 768 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.029", "hi": "4.029"}, {"en": "4.159", "hi": "4.159"}, {"en": "9.557", "hi": "9.557"}, {"en": "8.057", "hi": "8.057"}]}, {"id": "chemistry-organic-basics_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.48", "hi": "1.48"}, {"en": "2.76", "hi": "2.76"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.88", "hi": "1.88"}]}, {"id": "chemistry-organic-basics_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 174 mL of 0.91 M HCl with 200 mL of 1.94 M HCl yields final molarity:", "hi": "[JEE Main] 174 mL, 0.91 M HCl को 200 mL, 1.94 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.461 M", "hi": "1.461 M"}, {"en": "1.425 M", "hi": "1.425 M"}, {"en": "0.877 M", "hi": "0.877 M"}, {"en": "1.711 M", "hi": "1.711 M"}]}, {"id": "chemistry-organic-basics_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.21 and pK_a2 = 12.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.21 व pK_a2 = 12.27 है। विलयन का pH होगा:"}, "options": [{"en": "8.74", "hi": "8.74"}, {"en": "7.54", "hi": "7.54"}, {"en": "5.21", "hi": "5.21"}, {"en": "12.27", "hi": "12.27"}]}, {"id": "chemistry-organic-basics_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 408 K to 829 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 408 K से 829 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.269", "hi": "5.269"}, {"en": "10.539", "hi": "10.539"}, {"en": "4.159", "hi": "4.159"}, {"en": "12.039", "hi": "12.039"}]}, {"id": "chemistry-organic-basics_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "56.6", "hi": "56.6"}, {"en": "28.3", "hi": "28.3"}, {"en": "61.1", "hi": "61.1"}, {"en": "113.2", "hi": "113.2"}]}, {"id": "chemistry-organic-basics_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 244 mL of 0.45 M HCl with 394 mL of 1.75 M HCl yields final molarity:", "hi": "[JEE Main] 244 mL, 0.45 M HCl को 394 mL, 1.75 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.1 M", "hi": "1.1 M"}, {"en": "1.253 M", "hi": "1.253 M"}, {"en": "1.503 M", "hi": "1.503 M"}, {"en": "0.752 M", "hi": "0.752 M"}]}, {"id": "chemistry-organic-basics_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}]}, {"id": "chemistry-organic-basics_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.81 and pK_a2 = 10.45. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.81 व pK_a2 = 10.45 है। विलयन का pH होगा:"}, "options": [{"en": "6.93", "hi": "6.93"}, {"en": "8.13", "hi": "8.13"}, {"en": "5.81", "hi": "5.81"}, {"en": "10.45", "hi": "10.45"}]}, {"id": "chemistry-organic-basics_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 289 K to 627 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 289 K से 627 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "2.771", "hi": "2.771"}, {"en": "5.542", "hi": "5.542"}, {"en": "3.219", "hi": "3.219"}, {"en": "7.042", "hi": "7.042"}]}, {"id": "chemistry-organic-basics_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "82.0", "hi": "82.0"}, {"en": "20.5", "hi": "20.5"}, {"en": "45.5", "hi": "45.5"}, {"en": "41.0", "hi": "41.0"}]}, {"id": "chemistry-organic-basics_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.49", "hi": "1.49"}, {"en": "1.09", "hi": "1.09"}, {"en": "1.98", "hi": "1.98"}]}, {"id": "chemistry-organic-basics_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 393 mL of 1.94 M HCl with 128 mL of 2.36 M HCl yields final molarity:", "hi": "[JEE Main] 393 mL, 1.94 M HCl को 128 mL, 2.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.293 M", "hi": "2.293 M"}, {"en": "2.043 M", "hi": "2.043 M"}, {"en": "1.226 M", "hi": "1.226 M"}, {"en": "2.15 M", "hi": "2.15 M"}]}, {"id": "chemistry-organic-basics_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.33 and pK_a2 = 8.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.33 व pK_a2 = 8.96 है। विलयन का pH होगा:"}, "options": [{"en": "4.33", "hi": "4.33"}, {"en": "5.45", "hi": "5.45"}, {"en": "8.96", "hi": "8.96"}, {"en": "6.65", "hi": "6.65"}]}, {"id": "chemistry-organic-basics_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 347 K to 643 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 347 K से 643 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "12.368", "hi": "12.368"}, {"en": "7.167", "hi": "7.167"}, {"en": "10.868", "hi": "10.868"}, {"en": "5.434", "hi": "5.434"}]}, {"id": "chemistry-organic-basics_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.99 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.99 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "54.8", "hi": "54.8"}, {"en": "100.6", "hi": "100.6"}, {"en": "50.3", "hi": "50.3"}, {"en": "25.1", "hi": "25.1"}]}, {"id": "chemistry-organic-basics_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 91% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 91% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.91", "hi": "1.91"}, {"en": "2.82", "hi": "2.82"}, {"en": "1.51", "hi": "1.51"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 488 mL of 1.66 M HCl with 463 mL of 1.79 M HCl yields final molarity:", "hi": "[JEE Main] 488 mL, 1.66 M HCl को 463 mL, 1.79 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.034 M", "hi": "1.034 M"}, {"en": "1.973 M", "hi": "1.973 M"}, {"en": "1.725 M", "hi": "1.725 M"}, {"en": "1.723 M", "hi": "1.723 M"}]}, {"id": "chemistry-organic-basics_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}, {"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}]}, {"id": "chemistry-organic-basics_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.9 and pK_a2 = 8.39. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.9 व pK_a2 = 8.39 है। विलयन का pH होगा:"}, "options": [{"en": "2.9", "hi": "2.9"}, {"en": "5.65", "hi": "5.65"}, {"en": "4.45", "hi": "4.45"}, {"en": "8.39", "hi": "8.39"}]}, {"id": "chemistry-organic-basics_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 278 K to 819 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 278 K से 819 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.438", "hi": "6.438"}, {"en": "12.921", "hi": "12.921"}, {"en": "14.421", "hi": "14.421"}, {"en": "6.46", "hi": "6.46"}]}, {"id": "chemistry-organic-basics_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "87.9", "hi": "87.9"}, {"en": "41.7", "hi": "41.7"}, {"en": "83.4", "hi": "83.4"}, {"en": "166.8", "hi": "166.8"}]}, {"id": "chemistry-organic-basics_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.94", "hi": "1.94"}, {"en": "2.88", "hi": "2.88"}, {"en": "2.48", "hi": "2.48"}]}, {"id": "chemistry-organic-basics_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 319 mL of 0.47 M HCl with 182 mL of 0.62 M HCl yields final molarity:", "hi": "[JEE Main] 319 mL, 0.47 M HCl को 182 mL, 0.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.774 M", "hi": "0.774 M"}, {"en": "0.314 M", "hi": "0.314 M"}, {"en": "0.545 M", "hi": "0.545 M"}, {"en": "0.524 M", "hi": "0.524 M"}]}, {"id": "chemistry-organic-basics_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.4 and pK_a2 = 12.11. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.4 व pK_a2 = 12.11 है। विलयन का pH होगा:"}, "options": [{"en": "4.4", "hi": "4.4"}, {"en": "7.05", "hi": "7.05"}, {"en": "8.25", "hi": "8.25"}, {"en": "12.11", "hi": "12.11"}]}, {"id": "chemistry-organic-basics_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 386 K to 696 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 386 K से 696 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "2.494", "hi": "2.494"}, {"en": "4.987", "hi": "4.987"}, {"en": "3.219", "hi": "3.219"}, {"en": "6.487", "hi": "6.487"}]}, {"id": "chemistry-organic-basics_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.61 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.61 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "62.0", "hi": "62.0"}, {"en": "35.5", "hi": "35.5"}, {"en": "15.5", "hi": "15.5"}, {"en": "31.0", "hi": "31.0"}]}, {"id": "chemistry-organic-basics_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.77", "hi": "1.77"}, {"en": "1.39", "hi": "1.39"}, {"en": "2.17", "hi": "2.17"}]}, {"id": "chemistry-organic-basics_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 63 mL of 2.11 M HCl with 464 mL of 0.7 M HCl yields final molarity:", "hi": "[JEE Main] 63 mL, 2.11 M HCl को 464 mL, 0.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.119 M", "hi": "1.119 M"}, {"en": "0.869 M", "hi": "0.869 M"}, {"en": "0.521 M", "hi": "0.521 M"}, {"en": "1.405 M", "hi": "1.405 M"}]}, {"id": "chemistry-organic-basics_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-organic-basics_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.61 and pK_a2 = 9.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.61 व pK_a2 = 9.71 है। विलयन का pH होगा:"}, "options": [{"en": "5.46", "hi": "5.46"}, {"en": "3.61", "hi": "3.61"}, {"en": "6.66", "hi": "6.66"}, {"en": "9.71", "hi": "9.71"}]}, {"id": "chemistry-organic-basics_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 253 K to 577 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 253 K से 577 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.683", "hi": "4.683"}, {"en": "1.591", "hi": "1.591"}, {"en": "1.946", "hi": "1.946"}, {"en": "3.183", "hi": "3.183"}]}, {"id": "chemistry-organic-basics_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "59.4", "hi": "59.4"}, {"en": "34.2", "hi": "34.2"}, {"en": "14.8", "hi": "14.8"}, {"en": "29.7", "hi": "29.7"}]}, {"id": "chemistry-organic-basics_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.22", "hi": "1.22"}, {"en": "1.62", "hi": "1.62"}, {"en": "2.24", "hi": "2.24"}]}, {"id": "chemistry-organic-basics_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 204 mL of 1.91 M HCl with 447 mL of 0.17 M HCl yields final molarity:", "hi": "[JEE Main] 204 mL, 1.91 M HCl को 447 mL, 0.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.715 M", "hi": "0.715 M"}, {"en": "0.965 M", "hi": "0.965 M"}, {"en": "0.429 M", "hi": "0.429 M"}, {"en": "1.04 M", "hi": "1.04 M"}]}, {"id": "chemistry-organic-basics_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.66 and pK_a2 = 10.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.66 व pK_a2 = 10.93 है। विलयन का pH होगा:"}, "options": [{"en": "4.66", "hi": "4.66"}, {"en": "10.93", "hi": "10.93"}, {"en": "7.79", "hi": "7.79"}, {"en": "6.59", "hi": "6.59"}]}, {"id": "chemistry-organic-basics_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 269 K to 507 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 269 K से 507 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.586", "hi": "11.586"}, {"en": "5.793", "hi": "5.793"}, {"en": "7.784", "hi": "7.784"}, {"en": "13.086", "hi": "13.086"}]}, {"id": "chemistry-organic-basics_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.1", "hi": "33.1"}, {"en": "57.2", "hi": "57.2"}, {"en": "28.6", "hi": "28.6"}, {"en": "14.3", "hi": "14.3"}]}, {"id": "chemistry-organic-basics_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 26% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 26% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.26", "hi": "1.26"}, {"en": "1.38", "hi": "1.38"}, {"en": "1.78", "hi": "1.78"}]}, {"id": "chemistry-organic-basics_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 377 mL of 2.11 M HCl with 58 mL of 1.14 M HCl yields final molarity:", "hi": "[JEE Main] 377 mL, 2.11 M HCl को 58 mL, 1.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.189 M", "hi": "1.189 M"}, {"en": "1.981 M", "hi": "1.981 M"}, {"en": "1.625 M", "hi": "1.625 M"}, {"en": "2.231 M", "hi": "2.231 M"}]}, {"id": "chemistry-organic-basics_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.92 and pK_a2 = 10.31. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.92 व pK_a2 = 10.31 है। विलयन का pH होगा:"}, "options": [{"en": "4.92", "hi": "4.92"}, {"en": "10.31", "hi": "10.31"}, {"en": "7.62", "hi": "7.62"}, {"en": "6.42", "hi": "6.42"}]}, {"id": "chemistry-organic-basics_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 427 K to 686 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 427 K से 686 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.405", "hi": "1.405"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.309", "hi": "4.309"}, {"en": "2.809", "hi": "2.809"}]}, {"id": "chemistry-organic-basics_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.8", "hi": "19.8"}, {"en": "39.6", "hi": "39.6"}, {"en": "24.3", "hi": "24.3"}, {"en": "9.9", "hi": "9.9"}]}, {"id": "chemistry-organic-basics_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.28", "hi": "2.28"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.68", "hi": "2.68"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 168 mL of 1.86 M HCl with 171 mL of 1.88 M HCl yields final molarity:", "hi": "[JEE Main] 168 mL, 1.86 M HCl को 171 mL, 1.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.87 M", "hi": "1.87 M"}, {"en": "1.122 M", "hi": "1.122 M"}, {"en": "2.12 M", "hi": "2.12 M"}, {"en": "1.87 M (alt 1)", "hi": "1.87 M (alt 1)"}]}, {"id": "chemistry-organic-basics_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.47 and pK_a2 = 12.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.47 व pK_a2 = 12.41 है। विलयन का pH होगा:"}, "options": [{"en": "9.44", "hi": "9.44"}, {"en": "12.41", "hi": "12.41"}, {"en": "8.24", "hi": "8.24"}, {"en": "6.47", "hi": "6.47"}]}, {"id": "chemistry-organic-basics_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 314 K to 893 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 314 K से 893 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "15.066", "hi": "15.066"}, {"en": "13.566", "hi": "13.566"}, {"en": "6.783", "hi": "6.783"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-organic-basics_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.9", "hi": "13.9"}, {"en": "7.0", "hi": "7.0"}, {"en": "27.8", "hi": "27.8"}, {"en": "18.4", "hi": "18.4"}]}, {"id": "chemistry-organic-basics_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 67% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 67% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.01", "hi": "3.01"}, {"en": "1.67", "hi": "1.67"}, {"en": "2.61", "hi": "2.61"}]}, {"id": "chemistry-organic-basics_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 446 mL of 1.5 M HCl with 183 mL of 2.17 M HCl yields final molarity:", "hi": "[JEE Main] 446 mL, 1.5 M HCl को 183 mL, 2.17 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.835 M", "hi": "1.835 M"}, {"en": "1.945 M", "hi": "1.945 M"}, {"en": "1.017 M", "hi": "1.017 M"}, {"en": "1.695 M", "hi": "1.695 M"}]}, {"id": "chemistry-organic-basics_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-organic-basics_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.22 and pK_a2 = 10.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.22 व pK_a2 = 10.33 है। विलयन का pH होगा:"}, "options": [{"en": "10.33", "hi": "10.33"}, {"en": "7.28", "hi": "7.28"}, {"en": "6.08", "hi": "6.08"}, {"en": "4.22", "hi": "4.22"}]}, {"id": "chemistry-organic-basics_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 353 K to 862 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 353 K से 862 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.928", "hi": "4.928"}, {"en": "11.355", "hi": "11.355"}, {"en": "5.838", "hi": "5.838"}, {"en": "9.855", "hi": "9.855"}]}, {"id": "chemistry-organic-basics_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "28.2", "hi": "28.2"}, {"en": "112.8", "hi": "112.8"}, {"en": "56.4", "hi": "56.4"}, {"en": "60.9", "hi": "60.9"}]}, {"id": "chemistry-organic-basics_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.92", "hi": "0.92"}, {"en": "1.32", "hi": "1.32"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-organic-basics_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 467 mL of 1.09 M HCl with 152 mL of 1.27 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 1.09 M HCl को 152 mL, 1.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.68 M", "hi": "0.68 M"}, {"en": "1.384 M", "hi": "1.384 M"}, {"en": "1.18 M", "hi": "1.18 M"}, {"en": "1.134 M", "hi": "1.134 M"}]}, {"id": "chemistry-organic-basics_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.2 and pK_a2 = 8.81. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.2 व pK_a2 = 8.81 है। विलयन का pH होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "6.31", "hi": "6.31"}, {"en": "8.81", "hi": "8.81"}, {"en": "7.51", "hi": "7.51"}]}, {"id": "chemistry-organic-basics_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 326 K to 564 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 326 K से 564 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.296", "hi": "3.296"}, {"en": "5.763", "hi": "5.763"}, {"en": "7.263", "hi": "7.263"}, {"en": "2.881", "hi": "2.881"}]}, {"id": "chemistry-organic-basics_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.4", "hi": "7.4"}, {"en": "1.4", "hi": "1.4"}, {"en": "2.9", "hi": "2.9"}, {"en": "5.8", "hi": "5.8"}]}, {"id": "chemistry-organic-basics_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 86% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 86% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.58", "hi": "3.58"}, {"en": "1.86", "hi": "1.86"}, {"en": "3.18", "hi": "3.18"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-organic-basics_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 337 mL of 2.33 M HCl with 286 mL of 1.76 M HCl yields final molarity:", "hi": "[JEE Main] 337 mL, 2.33 M HCl को 286 mL, 1.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.068 M", "hi": "2.068 M"}, {"en": "2.318 M", "hi": "2.318 M"}, {"en": "2.045 M", "hi": "2.045 M"}, {"en": "1.241 M", "hi": "1.241 M"}]}, {"id": "chemistry-organic-basics_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-organic-basics_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.45 and pK_a2 = 10.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.45 व pK_a2 = 10.59 है। विलयन का pH होगा:"}, "options": [{"en": "10.59", "hi": "10.59"}, {"en": "4.45", "hi": "4.45"}, {"en": "7.52", "hi": "7.52"}, {"en": "6.32", "hi": "6.32"}]}, {"id": "chemistry-organic-basics_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 320 K to 856 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 320 K से 856 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "8.555", "hi": "8.555"}, {"en": "9.73", "hi": "9.73"}, {"en": "17.109", "hi": "17.109"}, {"en": "18.609", "hi": "18.609"}]}, {"id": "chemistry-organic-basics_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.6 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.6 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.7", "hi": "58.7"}, {"en": "27.1", "hi": "27.1"}, {"en": "54.2", "hi": "54.2"}, {"en": "108.4", "hi": "108.4"}]}, {"id": "chemistry-organic-basics_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "0.93", "hi": "0.93"}]}, {"id": "chemistry-organic-basics_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 482 mL of 0.75 M HCl with 385 mL of 1.39 M HCl yields final molarity:", "hi": "[JEE Main] 482 mL, 0.75 M HCl को 385 mL, 1.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.07 M", "hi": "1.07 M"}, {"en": "0.62 M", "hi": "0.62 M"}, {"en": "1.284 M", "hi": "1.284 M"}, {"en": "1.034 M", "hi": "1.034 M"}]}, {"id": "chemistry-organic-basics_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.81 and pK_a2 = 11.25. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.81 व pK_a2 = 11.25 है। विलयन का pH होगा:"}, "options": [{"en": "4.81", "hi": "4.81"}, {"en": "8.03", "hi": "8.03"}, {"en": "6.83", "hi": "6.83"}, {"en": "11.25", "hi": "11.25"}]}, {"id": "chemistry-organic-basics_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 394 K to 703 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 394 K से 703 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "2.948", "hi": "2.948"}, {"en": "5.896", "hi": "5.896"}, {"en": "7.396", "hi": "7.396"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-organic-basics_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "178.0", "hi": "178.0"}, {"en": "93.5", "hi": "93.5"}, {"en": "89.0", "hi": "89.0"}, {"en": "44.5", "hi": "44.5"}]}, {"id": "chemistry-organic-basics_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 74% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 74% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.34", "hi": "1.34"}, {"en": "1.74", "hi": "1.74"}, {"en": "2.48", "hi": "2.48"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 314 mL of 2.1 M HCl with 214 mL of 0.62 M HCl yields final molarity:", "hi": "[JEE Main] 314 mL, 2.1 M HCl को 214 mL, 0.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.5 M", "hi": "1.5 M"}, {"en": "1.36 M", "hi": "1.36 M"}, {"en": "0.9 M", "hi": "0.9 M"}, {"en": "1.75 M", "hi": "1.75 M"}]}, {"id": "chemistry-organic-basics_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-organic-basics_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 12.1. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 12.1 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "9.2", "hi": "9.2"}, {"en": "8.0", "hi": "8.0"}, {"en": "12.1", "hi": "12.1"}]}, {"id": "chemistry-organic-basics_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 432 K to 774 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 432 K से 774 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.937", "hi": "9.937"}, {"en": "4.968", "hi": "4.968"}, {"en": "11.437", "hi": "11.437"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-organic-basics_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.8", "hi": "13.8"}, {"en": "4.7", "hi": "4.7"}, {"en": "9.3", "hi": "9.3"}, {"en": "18.6", "hi": "18.6"}]}, {"id": "chemistry-organic-basics_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.26", "hi": "2.26"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-organic-basics_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 282 mL of 0.65 M HCl with 428 mL of 0.63 M HCl yields final molarity:", "hi": "[JEE Main] 282 mL, 0.65 M HCl को 428 mL, 0.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.888 M", "hi": "0.888 M"}, {"en": "0.638 M", "hi": "0.638 M"}, {"en": "0.383 M", "hi": "0.383 M"}, {"en": "0.64 M", "hi": "0.64 M"}]}, {"id": "chemistry-organic-basics_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.23 and pK_a2 = 8.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.23 व pK_a2 = 8.3 है। विलयन का pH होगा:"}, "options": [{"en": "5.07", "hi": "5.07"}, {"en": "6.27", "hi": "6.27"}, {"en": "8.3", "hi": "8.3"}, {"en": "4.23", "hi": "4.23"}]}, {"id": "chemistry-organic-basics_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 384 K to 752 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 384 K से 752 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "3.087", "hi": "3.087"}, {"en": "6.175", "hi": "6.175"}, {"en": "7.675", "hi": "7.675"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-organic-basics_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.8", "hi": "15.8"}, {"en": "36.0", "hi": "36.0"}, {"en": "31.5", "hi": "31.5"}, {"en": "63.0", "hi": "63.0"}]}, {"id": "chemistry-organic-basics_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 64% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 64% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.24", "hi": "1.24"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.64", "hi": "1.64"}, {"en": "2.28", "hi": "2.28"}]}, {"id": "chemistry-organic-basics_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 468 mL of 0.41 M HCl with 272 mL of 1.38 M HCl yields final molarity:", "hi": "[JEE Main] 468 mL, 0.41 M HCl को 272 mL, 1.38 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.46 M", "hi": "0.46 M"}, {"en": "0.767 M", "hi": "0.767 M"}, {"en": "1.017 M", "hi": "1.017 M"}, {"en": "0.895 M", "hi": "0.895 M"}]}, {"id": "chemistry-organic-basics_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.23 and pK_a2 = 10.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.23 व pK_a2 = 10.8 है। विलयन का pH होगा:"}, "options": [{"en": "6.23", "hi": "6.23"}, {"en": "7.32", "hi": "7.32"}, {"en": "10.8", "hi": "10.8"}, {"en": "8.52", "hi": "8.52"}]}, {"id": "chemistry-organic-basics_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 316 K to 888 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 316 K से 888 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.888", "hi": "10.888"}, {"en": "12.388", "hi": "12.388"}, {"en": "6.238", "hi": "6.238"}, {"en": "5.444", "hi": "5.444"}]}, {"id": "chemistry-organic-basics_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.9", "hi": "24.9"}, {"en": "99.6", "hi": "99.6"}, {"en": "49.8", "hi": "49.8"}, {"en": "54.3", "hi": "54.3"}]}, {"id": "chemistry-organic-basics_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 79% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 79% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.37", "hi": "3.37"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.79", "hi": "1.79"}, {"en": "2.97", "hi": "2.97"}]}, {"id": "chemistry-organic-basics_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 118 mL of 1.75 M HCl with 73 mL of 2.28 M HCl yields final molarity:", "hi": "[JEE Main] 118 mL, 1.75 M HCl को 73 mL, 2.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.172 M", "hi": "1.172 M"}, {"en": "2.015 M", "hi": "2.015 M"}, {"en": "1.953 M", "hi": "1.953 M"}, {"en": "2.203 M", "hi": "2.203 M"}]}, {"id": "chemistry-organic-basics_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-organic-basics_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.81 and pK_a2 = 12.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.81 व pK_a2 = 12.15 है। विलयन का pH होगा:"}, "options": [{"en": "3.81", "hi": "3.81"}, {"en": "7.98", "hi": "7.98"}, {"en": "6.78", "hi": "6.78"}, {"en": "12.15", "hi": "12.15"}]}, {"id": "chemistry-organic-basics_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 358 K to 594 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 358 K से 594 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.654", "hi": "7.654"}, {"en": "3.827", "hi": "3.827"}, {"en": "9.154", "hi": "9.154"}, {"en": "5.375", "hi": "5.375"}]}, {"id": "chemistry-organic-basics_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.38 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.38 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "51.3", "hi": "51.3"}, {"en": "23.4", "hi": "23.4"}, {"en": "93.6", "hi": "93.6"}, {"en": "46.8", "hi": "46.8"}]}, {"id": "chemistry-organic-basics_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "1.3", "hi": "1.3"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.9", "hi": "0.9"}]}, {"id": "chemistry-organic-basics_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 455 mL of 0.19 M HCl with 195 mL of 1.13 M HCl yields final molarity:", "hi": "[JEE Main] 455 mL, 0.19 M HCl को 195 mL, 1.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.66 M", "hi": "0.66 M"}, {"en": "0.472 M", "hi": "0.472 M"}, {"en": "0.722 M", "hi": "0.722 M"}, {"en": "0.283 M", "hi": "0.283 M"}]}, {"id": "chemistry-organic-basics_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.69 and pK_a2 = 8.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.69 व pK_a2 = 8.36 है। विलयन का pH होगा:"}, "options": [{"en": "6.02", "hi": "6.02"}, {"en": "8.36", "hi": "8.36"}, {"en": "3.69", "hi": "3.69"}, {"en": "4.82", "hi": "4.82"}]}, {"id": "chemistry-organic-basics_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 332 K to 718 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 332 K से 718 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.091", "hi": "8.091"}, {"en": "16.182", "hi": "16.182"}, {"en": "10.397", "hi": "10.397"}, {"en": "17.682", "hi": "17.682"}]}, {"id": "chemistry-organic-basics_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "60.1", "hi": "60.1"}, {"en": "27.8", "hi": "27.8"}, {"en": "111.2", "hi": "111.2"}, {"en": "55.6", "hi": "55.6"}]}, {"id": "chemistry-organic-basics_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.85", "hi": "2.85"}, {"en": "3.25", "hi": "3.25"}, {"en": "1.75", "hi": "1.75"}]}, {"id": "chemistry-organic-basics_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 323 mL of 0.57 M HCl with 483 mL of 1.74 M HCl yields final molarity:", "hi": "[JEE Main] 323 mL, 0.57 M HCl को 483 mL, 1.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.155 M", "hi": "1.155 M"}, {"en": "0.763 M", "hi": "0.763 M"}, {"en": "1.271 M", "hi": "1.271 M"}, {"en": "1.521 M", "hi": "1.521 M"}]}, {"id": "chemistry-organic-basics_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.18 and pK_a2 = 9.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.18 व pK_a2 = 9.74 है। विलयन का pH होगा:"}, "options": [{"en": "6.18", "hi": "6.18"}, {"en": "9.74", "hi": "9.74"}, {"en": "7.96", "hi": "7.96"}, {"en": "6.76", "hi": "6.76"}]}, {"id": "chemistry-organic-basics_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 394 K to 687 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 394 K से 687 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.582", "hi": "4.582"}, {"en": "4.159", "hi": "4.159"}, {"en": "10.663", "hi": "10.663"}, {"en": "9.163", "hi": "9.163"}]}, {"id": "chemistry-organic-basics_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.3 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.3 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.7", "hi": "7.7"}, {"en": "15.3", "hi": "15.3"}, {"en": "30.6", "hi": "30.6"}, {"en": "19.8", "hi": "19.8"}]}, {"id": "chemistry-organic-basics_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 136 mL of 1.39 M HCl with 106 mL of 2.16 M HCl yields final molarity:", "hi": "[JEE Main] 136 mL, 1.39 M HCl को 106 mL, 2.16 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.036 M", "hi": "1.036 M"}, {"en": "1.727 M", "hi": "1.727 M"}, {"en": "1.775 M", "hi": "1.775 M"}, {"en": "1.977 M", "hi": "1.977 M"}]}, {"id": "chemistry-organic-basics_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.43 and pK_a2 = 9.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.43 व pK_a2 = 9.13 है। विलयन का pH होगा:"}, "options": [{"en": "6.78", "hi": "6.78"}, {"en": "9.13", "hi": "9.13"}, {"en": "5.58", "hi": "5.58"}, {"en": "4.43", "hi": "4.43"}]}, {"id": "chemistry-organic-basics_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 416 K to 703 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 416 K से 703 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "6.832", "hi": "6.832"}, {"en": "13.665", "hi": "13.665"}, {"en": "15.165", "hi": "15.165"}]}, {"id": "chemistry-organic-basics_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.3 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.3 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.5", "hi": "26.5"}, {"en": "11.0", "hi": "11.0"}, {"en": "22.0", "hi": "22.0"}, {"en": "44.0", "hi": "44.0"}]}, {"id": "chemistry-organic-basics_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.42", "hi": "2.42"}, {"en": "1.71", "hi": "1.71"}, {"en": "1.31", "hi": "1.31"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 394 mL of 1.69 M HCl with 389 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 394 mL, 1.69 M HCl को 389 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.364 M", "hi": "1.364 M"}, {"en": "1.114 M", "hi": "1.114 M"}, {"en": "0.668 M", "hi": "0.668 M"}, {"en": "1.11 M", "hi": "1.11 M"}]}, {"id": "chemistry-organic-basics_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.71 and pK_a2 = 11.03. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.71 व pK_a2 = 11.03 है। विलयन का pH होगा:"}, "options": [{"en": "8.37", "hi": "8.37"}, {"en": "11.03", "hi": "11.03"}, {"en": "7.17", "hi": "7.17"}, {"en": "5.71", "hi": "5.71"}]}, {"id": "chemistry-organic-basics_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 417 K to 741 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 417 K से 741 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "17.425", "hi": "17.425"}, {"en": "15.925", "hi": "15.925"}, {"en": "7.963", "hi": "7.963"}]}, {"id": "chemistry-organic-basics_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.3", "hi": "30.3"}, {"en": "12.9", "hi": "12.9"}, {"en": "25.8", "hi": "25.8"}, {"en": "51.6", "hi": "51.6"}]}, {"id": "chemistry-organic-basics_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.55", "hi": "2.55"}, {"en": "2.95", "hi": "2.95"}]}, {"id": "chemistry-organic-basics_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 474 mL of 1.54 M HCl with 396 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 474 mL, 1.54 M HCl को 396 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.102 M", "hi": "1.102 M"}, {"en": "1.836 M", "hi": "1.836 M"}, {"en": "2.086 M", "hi": "2.086 M"}, {"en": "1.865 M", "hi": "1.865 M"}]}, {"id": "chemistry-organic-basics_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-organic-basics_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.26 and pK_a2 = 10.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.26 व pK_a2 = 10.88 है। विलयन का pH होगा:"}, "options": [{"en": "7.57", "hi": "7.57"}, {"en": "10.88", "hi": "10.88"}, {"en": "4.26", "hi": "4.26"}, {"en": "6.37", "hi": "6.37"}]}, {"id": "chemistry-organic-basics_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 360 K to 549 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 360 K से 549 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "11.199", "hi": "11.199"}, {"en": "4.849", "hi": "4.849"}, {"en": "9.699", "hi": "9.699"}, {"en": "7.167", "hi": "7.167"}]}, {"id": "chemistry-organic-basics_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.48 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.48 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "54.7", "hi": "54.7"}, {"en": "25.1", "hi": "25.1"}, {"en": "100.4", "hi": "100.4"}, {"en": "50.2", "hi": "50.2"}]}, {"id": "chemistry-organic-basics_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.25", "hi": "1.25"}, {"en": "0.85", "hi": "0.85"}, {"en": "1.5", "hi": "1.5"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-organic-basics_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 393 mL of 0.71 M HCl with 210 mL of 1.41 M HCl yields final molarity:", "hi": "[JEE Main] 393 mL, 0.71 M HCl को 210 mL, 1.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.572 M", "hi": "0.572 M"}, {"en": "1.06 M", "hi": "1.06 M"}, {"en": "0.954 M", "hi": "0.954 M"}, {"en": "1.204 M", "hi": "1.204 M"}]}], "answerKeys": {"chemistry-organic-basics_Q001": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.77।"]}}, "chemistry-organic-basics_Q003": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.275.", "hi": "ΔS/R = 8.275।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.275."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.275।"]}}, "chemistry-organic-basics_Q004": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 76.3.", "hi": "log₁₀K = 76.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 76.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 76.3।"]}}, "chemistry-organic-basics_Q005": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.68 = 3.04.", "hi": "i = 1 + (4−1)×0.68 = 3.04।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.04."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.04।"]}}, "chemistry-organic-basics_Q006": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.866 M.", "hi": "M_mix = 1.866 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.866 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.866 M।"]}}, "chemistry-organic-basics_Q007": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.69.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.69।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.69."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.69।"]}}, "chemistry-organic-basics_Q008": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.949.", "hi": "ΔS/R = 4.949।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.949."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.949।"]}}, "chemistry-organic-basics_Q009": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 79.8.", "hi": "log₁₀K = 79.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 79.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 79.8।"]}}, "chemistry-organic-basics_Q010": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.49 = 1.98.", "hi": "i = 1 + (3−1)×0.49 = 1.98।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.98."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.98।"]}}, "chemistry-organic-basics_Q011": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.706 M.", "hi": "M_mix = 0.706 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.706 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.706 M।"]}}, "chemistry-organic-basics_Q012": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-organic-basics_Q013": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.25।"]}}, "chemistry-organic-basics_Q014": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.451.", "hi": "ΔS/R = 6.451।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.451."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.451।"]}}, "chemistry-organic-basics_Q015": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.1.", "hi": "log₁₀K = 13.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.1।"]}}, "chemistry-organic-basics_Q016": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.566 M.", "hi": "M_mix = 0.566 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.566 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.566 M।"]}}, "chemistry-organic-basics_Q017": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-organic-basics_Q018": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.5.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.5।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.5."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.5।"]}}, "chemistry-organic-basics_Q019": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 10.451.", "hi": "ΔS/R = 10.451।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.451."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.451।"]}}, "chemistry-organic-basics_Q020": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.9.", "hi": "log₁₀K = 4.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.9।"]}}, "chemistry-organic-basics_Q021": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.52 = 1.52.", "hi": "i = 1 + (2−1)×0.52 = 1.52।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.52."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.52।"]}}, "chemistry-organic-basics_Q022": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.203 M.", "hi": "M_mix = 2.203 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.203 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.203 M।"]}}, "chemistry-organic-basics_Q023": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q024": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.85।"]}}, "chemistry-organic-basics_Q025": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 4.731.", "hi": "ΔS/R = 4.731।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.731."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.731।"]}}, "chemistry-organic-basics_Q026": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.4.", "hi": "log₁₀K = 61.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.4।"]}}, "chemistry-organic-basics_Q027": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.87 = 1.87.", "hi": "i = 1 + (2−1)×0.87 = 1.87।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.87."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.87।"]}}, "chemistry-organic-basics_Q028": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.746 M.", "hi": "M_mix = 1.746 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.746 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.746 M।"]}}, "chemistry-organic-basics_Q029": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-organic-basics_Q030": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.35.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.35।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.35."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.35।"]}}, "chemistry-organic-basics_Q031": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.388.", "hi": "ΔS/R = 9.388।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.388."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.388।"]}}, "chemistry-organic-basics_Q032": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 34.1.", "hi": "log₁₀K = 34.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 34.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 34.1।"]}}, "chemistry-organic-basics_Q033": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.47 = 1.94.", "hi": "i = 1 + (3−1)×0.47 = 1.94।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.94."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.94।"]}}, "chemistry-organic-basics_Q034": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.23 M.", "hi": "M_mix = 1.23 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.23 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.23 M।"]}}, "chemistry-organic-basics_Q035": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-organic-basics_Q036": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.91।"]}}, "chemistry-organic-basics_Q037": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 5.62.", "hi": "ΔS/R = 5.62।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.62."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.62।"]}}, "chemistry-organic-basics_Q038": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.8.", "hi": "log₁₀K = 20.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.8।"]}}, "chemistry-organic-basics_Q039": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.81 = 2.62.", "hi": "i = 1 + (3−1)×0.81 = 2.62।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.62."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.62।"]}}, "chemistry-organic-basics_Q040": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.225 M.", "hi": "M_mix = 2.225 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.225 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.225 M।"]}}, "chemistry-organic-basics_Q041": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q042": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.07.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.07।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.07."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.07।"]}}, "chemistry-organic-basics_Q043": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.609.", "hi": "ΔS/R = 15.609।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.609."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.609।"]}}, "chemistry-organic-basics_Q044": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.0.", "hi": "log₁₀K = 28.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.0।"]}}, "chemistry-organic-basics_Q045": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.59 = 2.77.", "hi": "i = 1 + (4−1)×0.59 = 2.77।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.77."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.77।"]}}, "chemistry-organic-basics_Q046": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.833 M.", "hi": "M_mix = 1.833 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.833 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.833 M।"]}}, "chemistry-organic-basics_Q047": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q048": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.44।"]}}, "chemistry-organic-basics_Q049": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.511.", "hi": "ΔS/R = 9.511।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.511."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.511।"]}}, "chemistry-organic-basics_Q050": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.1.", "hi": "log₁₀K = 6.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.1।"]}}, "chemistry-organic-basics_Q051": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.3 = 1.6.", "hi": "i = 1 + (3−1)×0.3 = 1.6।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.6."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-organic-basics_Q052": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.828 M.", "hi": "M_mix = 1.828 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.828 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.828 M।"]}}, "chemistry-organic-basics_Q053": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-organic-basics_Q054": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.16।"]}}, "chemistry-organic-basics_Q055": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 9.467.", "hi": "ΔS/R = 9.467।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.467."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.467।"]}}, "chemistry-organic-basics_Q056": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.9.", "hi": "log₁₀K = 55.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.9।"]}}, "chemistry-organic-basics_Q057": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.66 = 2.98.", "hi": "i = 1 + (4−1)×0.66 = 2.98।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.98."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.98।"]}}, "chemistry-organic-basics_Q058": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.005 M.", "hi": "M_mix = 1.005 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.005 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.005 M।"]}}, "chemistry-organic-basics_Q059": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.9।"]}}, "chemistry-organic-basics_Q060": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.386.", "hi": "ΔS/R = 11.386।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.386."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.386।"]}}, "chemistry-organic-basics_Q061": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.0.", "hi": "log₁₀K = 10.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.0।"]}}, "chemistry-organic-basics_Q062": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.89 = 3.67.", "hi": "i = 1 + (4−1)×0.89 = 3.67।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.67."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.67।"]}}, "chemistry-organic-basics_Q063": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.11 M.", "hi": "M_mix = 1.11 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.11 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.11 M।"]}}, "chemistry-organic-basics_Q064": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q065": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.48।"]}}, "chemistry-organic-basics_Q066": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 7.15.", "hi": "ΔS/R = 7.15।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.15."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.15।"]}}, "chemistry-organic-basics_Q067": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.4.", "hi": "log₁₀K = 6.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.4।"]}}, "chemistry-organic-basics_Q068": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.23 = 1.46.", "hi": "i = 1 + (3−1)×0.23 = 1.46।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.46."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.46।"]}}, "chemistry-organic-basics_Q069": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.674 M.", "hi": "M_mix = 1.674 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.674 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.674 M।"]}}, "chemistry-organic-basics_Q070": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.43।"]}}, "chemistry-organic-basics_Q071": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.533.", "hi": "ΔS/R = 4.533।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.533."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.533।"]}}, "chemistry-organic-basics_Q072": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.9.", "hi": "log₁₀K = 26.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.9।"]}}, "chemistry-organic-basics_Q073": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.58 = 2.74.", "hi": "i = 1 + (4−1)×0.58 = 2.74।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.74."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.74।"]}}, "chemistry-organic-basics_Q074": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.135 M.", "hi": "M_mix = 1.135 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.135 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.135 M।"]}}, "chemistry-organic-basics_Q075": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-organic-basics_Q076": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.29।"]}}, "chemistry-organic-basics_Q077": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 11.592.", "hi": "ΔS/R = 11.592।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.592."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.592।"]}}, "chemistry-organic-basics_Q078": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.1.", "hi": "log₁₀K = 24.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.1।"]}}, "chemistry-organic-basics_Q079": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.62 = 2.24.", "hi": "i = 1 + (3−1)×0.62 = 2.24।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.24."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.24।"]}}, "chemistry-organic-basics_Q080": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.33 M.", "hi": "M_mix = 1.33 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.33 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.33 M।"]}}, "chemistry-organic-basics_Q081": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.87।"]}}, "chemistry-organic-basics_Q082": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 16.472.", "hi": "ΔS/R = 16.472।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.472."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.472।"]}}, "chemistry-organic-basics_Q083": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.8.", "hi": "log₁₀K = 30.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.8।"]}}, "chemistry-organic-basics_Q084": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.43 = 1.86.", "hi": "i = 1 + (3−1)×0.43 = 1.86।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.86."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.86।"]}}, "chemistry-organic-basics_Q085": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.522 M.", "hi": "M_mix = 1.522 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.522 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.522 M।"]}}, "chemistry-organic-basics_Q086": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-organic-basics_Q087": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.88.", "hi": "ΔS/R = 16.88।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.88."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.88।"]}}, "chemistry-organic-basics_Q088": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.3.", "hi": "log₁₀K = 25.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.3।"]}}, "chemistry-organic-basics_Q089": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.28 = 1.28.", "hi": "i = 1 + (2−1)×0.28 = 1.28।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.28."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.28।"]}}, "chemistry-organic-basics_Q090": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.814 M.", "hi": "M_mix = 0.814 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.814 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.814 M।"]}}, "chemistry-organic-basics_Q091": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-organic-basics_Q092": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.75।"]}}, "chemistry-organic-basics_Q093": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.026.", "hi": "ΔS/R = 3.026।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.026."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.026।"]}}, "chemistry-organic-basics_Q094": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 45.8.", "hi": "log₁₀K = 45.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 45.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 45.8।"]}}, "chemistry-organic-basics_Q095": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.17 = 1.17.", "hi": "i = 1 + (2−1)×0.17 = 1.17।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.17."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.17।"]}}, "chemistry-organic-basics_Q096": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.072 M.", "hi": "M_mix = 2.072 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.072 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.072 M।"]}}, "chemistry-organic-basics_Q097": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.62।"]}}, "chemistry-organic-basics_Q098": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.541.", "hi": "ΔS/R = 1.541।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.541."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.541।"]}}, "chemistry-organic-basics_Q099": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 52.4.", "hi": "log₁₀K = 52.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 52.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 52.4।"]}}, "chemistry-organic-basics_Q100": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.29 = 1.87.", "hi": "i = 1 + (4−1)×0.29 = 1.87।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.87."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.87।"]}}, "chemistry-organic-basics_Q101": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.743 M.", "hi": "M_mix = 0.743 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.743 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.743 M।"]}}, "chemistry-organic-basics_Q102": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q103": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.54।"]}}, "chemistry-organic-basics_Q104": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.179.", "hi": "ΔS/R = 3.179।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.179."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.179।"]}}, "chemistry-organic-basics_Q105": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.6.", "hi": "log₁₀K = 18.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.6।"]}}, "chemistry-organic-basics_Q106": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.38 = 2.14.", "hi": "i = 1 + (4−1)×0.38 = 2.14।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.14."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.14।"]}}, "chemistry-organic-basics_Q107": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.94 M.", "hi": "M_mix = 0.94 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.94 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.94 M।"]}}, "chemistry-organic-basics_Q108": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-organic-basics_Q109": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.45.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.45।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.45."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.45।"]}}, "chemistry-organic-basics_Q110": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.443.", "hi": "ΔS/R = 9.443।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.443."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.443।"]}}, "chemistry-organic-basics_Q111": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.4.", "hi": "log₁₀K = 25.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.4।"]}}, "chemistry-organic-basics_Q112": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.18 = 1.54.", "hi": "i = 1 + (4−1)×0.18 = 1.54।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.54."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-organic-basics_Q113": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.217 M.", "hi": "M_mix = 1.217 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.217 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.217 M।"]}}, "chemistry-organic-basics_Q114": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.86।"]}}, "chemistry-organic-basics_Q115": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 17.208.", "hi": "ΔS/R = 17.208।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.208."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.208।"]}}, "chemistry-organic-basics_Q116": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.3.", "hi": "log₁₀K = 30.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.3।"]}}, "chemistry-organic-basics_Q117": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.16 = 1.16.", "hi": "i = 1 + (2−1)×0.16 = 1.16।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.16."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.16।"]}}, "chemistry-organic-basics_Q118": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.83 M.", "hi": "M_mix = 0.83 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.83 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.83 M।"]}}, "chemistry-organic-basics_Q119": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q120": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.36।"]}}, "chemistry-organic-basics_Q121": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 18.001.", "hi": "ΔS/R = 18.001।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.001."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.001।"]}}, "chemistry-organic-basics_Q122": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.9.", "hi": "log₁₀K = 23.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.9।"]}}, "chemistry-organic-basics_Q123": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.85 = 3.55.", "hi": "i = 1 + (4−1)×0.85 = 3.55।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.55."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.55।"]}}, "chemistry-organic-basics_Q124": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.802 M.", "hi": "M_mix = 0.802 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.802 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.802 M।"]}}, "chemistry-organic-basics_Q125": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.56.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.56।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.56."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.56।"]}}, "chemistry-organic-basics_Q126": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 19.852.", "hi": "ΔS/R = 19.852।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.852."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.852।"]}}, "chemistry-organic-basics_Q127": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.2.", "hi": "log₁₀K = 22.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.2।"]}}, "chemistry-organic-basics_Q128": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.92 = 1.92.", "hi": "i = 1 + (2−1)×0.92 = 1.92।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.92."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-organic-basics_Q129": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.591 M.", "hi": "M_mix = 1.591 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.591 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.591 M।"]}}, "chemistry-organic-basics_Q130": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-organic-basics_Q131": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.06.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.06।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.06."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.06।"]}}, "chemistry-organic-basics_Q132": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.233.", "hi": "ΔS/R = 3.233।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.233."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.233।"]}}, "chemistry-organic-basics_Q133": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.2.", "hi": "log₁₀K = 51.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.2।"]}}, "chemistry-organic-basics_Q134": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.84 = 3.52.", "hi": "i = 1 + (4−1)×0.84 = 3.52।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.52."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.52।"]}}, "chemistry-organic-basics_Q135": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.537 M.", "hi": "M_mix = 0.537 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.537 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.537 M।"]}}, "chemistry-organic-basics_Q136": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.13।"]}}, "chemistry-organic-basics_Q137": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.831.", "hi": "ΔS/R = 17.831।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.831."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.831।"]}}, "chemistry-organic-basics_Q138": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 75.3.", "hi": "log₁₀K = 75.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 75.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 75.3।"]}}, "chemistry-organic-basics_Q139": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.38 = 1.38.", "hi": "i = 1 + (2−1)×0.38 = 1.38।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.38."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-organic-basics_Q140": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.846 M.", "hi": "M_mix = 0.846 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.846 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.846 M।"]}}, "chemistry-organic-basics_Q141": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q142": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.42।"]}}, "chemistry-organic-basics_Q143": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.242.", "hi": "ΔS/R = 8.242।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.242."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.242।"]}}, "chemistry-organic-basics_Q144": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.3.", "hi": "log₁₀K = 20.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.3।"]}}, "chemistry-organic-basics_Q145": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.37 = 1.74.", "hi": "i = 1 + (3−1)×0.37 = 1.74।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.74."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.74।"]}}, "chemistry-organic-basics_Q146": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.23 M.", "hi": "M_mix = 2.23 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.23 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.23 M।"]}}, "chemistry-organic-basics_Q147": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-organic-basics_Q148": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.53।"]}}, "chemistry-organic-basics_Q149": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.848.", "hi": "ΔS/R = 2.848।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.848."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.848।"]}}, "chemistry-organic-basics_Q150": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 57.3.", "hi": "log₁₀K = 57.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 57.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 57.3।"]}}, "chemistry-organic-basics_Q151": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.63 = 2.89.", "hi": "i = 1 + (4−1)×0.63 = 2.89।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.89."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.89।"]}}, "chemistry-organic-basics_Q152": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.665 M.", "hi": "M_mix = 0.665 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.665 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.665 M।"]}}, "chemistry-organic-basics_Q153": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.84।"]}}, "chemistry-organic-basics_Q154": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.922.", "hi": "ΔS/R = 2.922।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.922."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.922।"]}}, "chemistry-organic-basics_Q155": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.4.", "hi": "log₁₀K = 6.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.4।"]}}, "chemistry-organic-basics_Q156": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.77 = 3.31.", "hi": "i = 1 + (4−1)×0.77 = 3.31।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.31."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.31।"]}}, "chemistry-organic-basics_Q157": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.186 M.", "hi": "M_mix = 2.186 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.186 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.186 M।"]}}, "chemistry-organic-basics_Q158": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-organic-basics_Q159": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.28.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.28।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.28."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.28।"]}}, "chemistry-organic-basics_Q160": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 12.534.", "hi": "ΔS/R = 12.534।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.534."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.534।"]}}, "chemistry-organic-basics_Q161": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 21.0.", "hi": "log₁₀K = 21.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 21.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 21.0।"]}}, "chemistry-organic-basics_Q162": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.33 = 1.66.", "hi": "i = 1 + (3−1)×0.33 = 1.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-organic-basics_Q163": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.1 M.", "hi": "M_mix = 1.1 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.1 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.1 M।"]}}, "chemistry-organic-basics_Q164": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-organic-basics_Q165": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.36।"]}}, "chemistry-organic-basics_Q166": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.103.", "hi": "ΔS/R = 9.103।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.103."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.103।"]}}, "chemistry-organic-basics_Q167": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 43.1.", "hi": "log₁₀K = 43.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 43.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 43.1।"]}}, "chemistry-organic-basics_Q168": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.43 = 2.29.", "hi": "i = 1 + (4−1)×0.43 = 2.29।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.29."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.29।"]}}, "chemistry-organic-basics_Q169": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.584 M.", "hi": "M_mix = 0.584 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.584 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.584 M।"]}}, "chemistry-organic-basics_Q170": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.36।"]}}, "chemistry-organic-basics_Q171": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.007.", "hi": "ΔS/R = 9.007।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.007."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.007।"]}}, "chemistry-organic-basics_Q172": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.6.", "hi": "log₁₀K = 53.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.6।"]}}, "chemistry-organic-basics_Q173": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.58 = 1.58.", "hi": "i = 1 + (2−1)×0.58 = 1.58।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.58."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-organic-basics_Q174": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.14 M.", "hi": "M_mix = 0.14 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.14 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.14 M।"]}}, "chemistry-organic-basics_Q175": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-organic-basics_Q176": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.93।"]}}, "chemistry-organic-basics_Q177": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 9.733.", "hi": "ΔS/R = 9.733।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.733."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.733।"]}}, "chemistry-organic-basics_Q178": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.8.", "hi": "log₁₀K = 10.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.8।"]}}, "chemistry-organic-basics_Q179": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.68 = 2.36.", "hi": "i = 1 + (3−1)×0.68 = 2.36।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.36."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.36।"]}}, "chemistry-organic-basics_Q180": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.367 M.", "hi": "M_mix = 1.367 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.367 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.367 M।"]}}, "chemistry-organic-basics_Q181": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.2।"]}}, "chemistry-organic-basics_Q182": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.057.", "hi": "ΔS/R = 8.057।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.057."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.057।"]}}, "chemistry-organic-basics_Q183": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.88 = 1.88.", "hi": "i = 1 + (2−1)×0.88 = 1.88।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.88."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.88।"]}}, "chemistry-organic-basics_Q184": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.461 M.", "hi": "M_mix = 1.461 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.461 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.461 M।"]}}, "chemistry-organic-basics_Q185": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.74।"]}}, "chemistry-organic-basics_Q186": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.539.", "hi": "ΔS/R = 10.539।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.539."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.539।"]}}, "chemistry-organic-basics_Q187": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.6.", "hi": "log₁₀K = 56.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.6।"]}}, "chemistry-organic-basics_Q188": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.253 M.", "hi": "M_mix = 1.253 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.253 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.253 M।"]}}, "chemistry-organic-basics_Q189": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-organic-basics_Q190": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.13।"]}}, "chemistry-organic-basics_Q191": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.542.", "hi": "ΔS/R = 5.542।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.542."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.542।"]}}, "chemistry-organic-basics_Q192": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 41.0.", "hi": "log₁₀K = 41.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 41.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 41.0।"]}}, "chemistry-organic-basics_Q193": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-organic-basics_Q194": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.043 M.", "hi": "M_mix = 2.043 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.043 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.043 M।"]}}, "chemistry-organic-basics_Q195": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.65।"]}}, "chemistry-organic-basics_Q196": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.868.", "hi": "ΔS/R = 10.868।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.868."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.868।"]}}, "chemistry-organic-basics_Q197": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.3.", "hi": "log₁₀K = 50.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.3।"]}}, "chemistry-organic-basics_Q198": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.91 = 1.91.", "hi": "i = 1 + (2−1)×0.91 = 1.91।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.91."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.91।"]}}, "chemistry-organic-basics_Q199": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.723 M.", "hi": "M_mix = 1.723 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.723 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.723 M।"]}}, "chemistry-organic-basics_Q200": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q201": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.65।"]}}, "chemistry-organic-basics_Q202": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.921.", "hi": "ΔS/R = 12.921।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.921."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.921।"]}}, "chemistry-organic-basics_Q203": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 83.4.", "hi": "log₁₀K = 83.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 83.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 83.4।"]}}, "chemistry-organic-basics_Q204": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.94 = 2.88.", "hi": "i = 1 + (3−1)×0.94 = 2.88।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.88."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.88।"]}}, "chemistry-organic-basics_Q205": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.524 M.", "hi": "M_mix = 0.524 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.524 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.524 M।"]}}, "chemistry-organic-basics_Q206": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.25।"]}}, "chemistry-organic-basics_Q207": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.987.", "hi": "ΔS/R = 4.987।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.987."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.987।"]}}, "chemistry-organic-basics_Q208": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 31.0.", "hi": "log₁₀K = 31.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 31.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 31.0।"]}}, "chemistry-organic-basics_Q209": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.39 = 2.17.", "hi": "i = 1 + (4−1)×0.39 = 2.17।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.17."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.17।"]}}, "chemistry-organic-basics_Q210": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.869 M.", "hi": "M_mix = 0.869 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.869 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.869 M।"]}}, "chemistry-organic-basics_Q211": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q212": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.66.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.66।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.66."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.66।"]}}, "chemistry-organic-basics_Q213": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.183.", "hi": "ΔS/R = 3.183।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.183."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.183।"]}}, "chemistry-organic-basics_Q214": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.7.", "hi": "log₁₀K = 29.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.7।"]}}, "chemistry-organic-basics_Q215": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.62 = 1.62.", "hi": "i = 1 + (2−1)×0.62 = 1.62।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.62."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-organic-basics_Q216": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.715 M.", "hi": "M_mix = 0.715 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.715 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.715 M।"]}}, "chemistry-organic-basics_Q217": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-organic-basics_Q218": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.586.", "hi": "ΔS/R = 11.586।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.586."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.586।"]}}, "chemistry-organic-basics_Q219": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.6.", "hi": "log₁₀K = 28.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.6।"]}}, "chemistry-organic-basics_Q220": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.26 = 1.78.", "hi": "i = 1 + (4−1)×0.26 = 1.78।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.78."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-organic-basics_Q221": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.981 M.", "hi": "M_mix = 1.981 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.981 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.981 M।"]}}, "chemistry-organic-basics_Q222": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.62।"]}}, "chemistry-organic-basics_Q223": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.809.", "hi": "ΔS/R = 2.809।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.809."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.809।"]}}, "chemistry-organic-basics_Q224": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.8.", "hi": "log₁₀K = 19.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.8।"]}}, "chemistry-organic-basics_Q225": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.84 = 2.68.", "hi": "i = 1 + (3−1)×0.84 = 2.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.68।"]}}, "chemistry-organic-basics_Q226": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.87 M.", "hi": "M_mix = 1.87 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.87 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.87 M।"]}}, "chemistry-organic-basics_Q227": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.44।"]}}, "chemistry-organic-basics_Q228": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 13.566.", "hi": "ΔS/R = 13.566।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.566."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.566।"]}}, "chemistry-organic-basics_Q229": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.9.", "hi": "log₁₀K = 13.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.9।"]}}, "chemistry-organic-basics_Q230": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.67 = 3.01.", "hi": "i = 1 + (4−1)×0.67 = 3.01।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.01."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.01।"]}}, "chemistry-organic-basics_Q231": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.695 M.", "hi": "M_mix = 1.695 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.695 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.695 M।"]}}, "chemistry-organic-basics_Q232": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-organic-basics_Q233": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.28.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.28।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.28."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.28।"]}}, "chemistry-organic-basics_Q234": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 9.855.", "hi": "ΔS/R = 9.855।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.855."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.855।"]}}, "chemistry-organic-basics_Q235": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.4.", "hi": "log₁₀K = 56.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.4।"]}}, "chemistry-organic-basics_Q236": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.32 = 1.32.", "hi": "i = 1 + (2−1)×0.32 = 1.32।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.32."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.32।"]}}, "chemistry-organic-basics_Q237": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.134 M.", "hi": "M_mix = 1.134 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.134 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.134 M।"]}}, "chemistry-organic-basics_Q238": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.51.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.51।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.51."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.51।"]}}, "chemistry-organic-basics_Q239": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.763.", "hi": "ΔS/R = 5.763।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.763."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.763।"]}}, "chemistry-organic-basics_Q240": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 2.9.", "hi": "log₁₀K = 2.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 2.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 2.9।"]}}, "chemistry-organic-basics_Q241": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.86 = 3.58.", "hi": "i = 1 + (4−1)×0.86 = 3.58।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.58."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.58।"]}}, "chemistry-organic-basics_Q242": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.068 M.", "hi": "M_mix = 2.068 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.068 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.068 M।"]}}, "chemistry-organic-basics_Q243": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-organic-basics_Q244": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.52।"]}}, "chemistry-organic-basics_Q245": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.109.", "hi": "ΔS/R = 17.109।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.109."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.109।"]}}, "chemistry-organic-basics_Q246": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.2.", "hi": "log₁₀K = 54.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.2।"]}}, "chemistry-organic-basics_Q247": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.33 = 1.33.", "hi": "i = 1 + (2−1)×0.33 = 1.33।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.33."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.33।"]}}, "chemistry-organic-basics_Q248": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.034 M.", "hi": "M_mix = 1.034 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.034 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.034 M।"]}}, "chemistry-organic-basics_Q249": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.03।"]}}, "chemistry-organic-basics_Q250": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 5.896.", "hi": "ΔS/R = 5.896।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.896."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.896।"]}}, "chemistry-organic-basics_Q251": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 89.0.", "hi": "log₁₀K = 89.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 89.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 89.0।"]}}, "chemistry-organic-basics_Q252": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.74 = 1.74.", "hi": "i = 1 + (2−1)×0.74 = 1.74।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.74."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.74।"]}}, "chemistry-organic-basics_Q253": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.5 M.", "hi": "M_mix = 1.5 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.5 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.5 M।"]}}, "chemistry-organic-basics_Q254": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-organic-basics_Q255": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.2।"]}}, "chemistry-organic-basics_Q256": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 9.937.", "hi": "ΔS/R = 9.937।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.937."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.937।"]}}, "chemistry-organic-basics_Q257": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.3.", "hi": "log₁₀K = 9.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.3।"]}}, "chemistry-organic-basics_Q258": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.63 = 2.26.", "hi": "i = 1 + (3−1)×0.63 = 2.26।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.26."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.26।"]}}, "chemistry-organic-basics_Q259": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.638 M.", "hi": "M_mix = 0.638 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.638 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.638 M।"]}}, "chemistry-organic-basics_Q260": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.27.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.27।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.27."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.27।"]}}, "chemistry-organic-basics_Q261": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.175.", "hi": "ΔS/R = 6.175।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.175."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.175।"]}}, "chemistry-organic-basics_Q262": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 31.5.", "hi": "log₁₀K = 31.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 31.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 31.5।"]}}, "chemistry-organic-basics_Q263": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.64 = 1.64.", "hi": "i = 1 + (2−1)×0.64 = 1.64।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.64."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.64।"]}}, "chemistry-organic-basics_Q264": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.767 M.", "hi": "M_mix = 0.767 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.767 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.767 M।"]}}, "chemistry-organic-basics_Q265": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.52।"]}}, "chemistry-organic-basics_Q266": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 10.888.", "hi": "ΔS/R = 10.888।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.888."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.888।"]}}, "chemistry-organic-basics_Q267": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.8.", "hi": "log₁₀K = 49.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.8।"]}}, "chemistry-organic-basics_Q268": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.79 = 3.37.", "hi": "i = 1 + (4−1)×0.79 = 3.37।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.37."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.37।"]}}, "chemistry-organic-basics_Q269": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.953 M.", "hi": "M_mix = 1.953 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.953 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.953 M।"]}}, "chemistry-organic-basics_Q270": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-organic-basics_Q271": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.98.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.98।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.98."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.98।"]}}, "chemistry-organic-basics_Q272": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 7.654.", "hi": "ΔS/R = 7.654।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.654."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.654।"]}}, "chemistry-organic-basics_Q273": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.8.", "hi": "log₁₀K = 46.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.8।"]}}, "chemistry-organic-basics_Q274": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.3 = 1.3.", "hi": "i = 1 + (2−1)×0.3 = 1.3।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.3."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-organic-basics_Q275": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.472 M.", "hi": "M_mix = 0.472 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.472 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.472 M।"]}}, "chemistry-organic-basics_Q276": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.02।"]}}, "chemistry-organic-basics_Q277": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.182.", "hi": "ΔS/R = 16.182।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.182."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.182।"]}}, "chemistry-organic-basics_Q278": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.6.", "hi": "log₁₀K = 55.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.6।"]}}, "chemistry-organic-basics_Q279": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.75 = 3.25.", "hi": "i = 1 + (4−1)×0.75 = 3.25।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.25."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.25।"]}}, "chemistry-organic-basics_Q280": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.271 M.", "hi": "M_mix = 1.271 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.271 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.271 M।"]}}, "chemistry-organic-basics_Q281": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-organic-basics_Q282": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.163.", "hi": "ΔS/R = 9.163।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.163."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.163।"]}}, "chemistry-organic-basics_Q283": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.3.", "hi": "log₁₀K = 15.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.3।"]}}, "chemistry-organic-basics_Q284": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.727 M.", "hi": "M_mix = 1.727 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.727 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.727 M।"]}}, "chemistry-organic-basics_Q285": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.78।"]}}, "chemistry-organic-basics_Q286": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.665.", "hi": "ΔS/R = 13.665।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.665."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.665।"]}}, "chemistry-organic-basics_Q287": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.0.", "hi": "log₁₀K = 22.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.0।"]}}, "chemistry-organic-basics_Q288": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.71 = 1.71.", "hi": "i = 1 + (2−1)×0.71 = 1.71।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.71."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.71।"]}}, "chemistry-organic-basics_Q289": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.114 M.", "hi": "M_mix = 1.114 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.114 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.114 M।"]}}, "chemistry-organic-basics_Q290": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.37।"]}}, "chemistry-organic-basics_Q291": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 15.925.", "hi": "ΔS/R = 15.925।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.925."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.925।"]}}, "chemistry-organic-basics_Q292": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.8.", "hi": "log₁₀K = 25.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.8।"]}}, "chemistry-organic-basics_Q293": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.65 = 2.95.", "hi": "i = 1 + (4−1)×0.65 = 2.95।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.95."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.95।"]}}, "chemistry-organic-basics_Q294": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.836 M.", "hi": "M_mix = 1.836 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.836 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.836 M।"]}}, "chemistry-organic-basics_Q295": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-organic-basics_Q296": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.57.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.57।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.57."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.57।"]}}, "chemistry-organic-basics_Q297": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.699.", "hi": "ΔS/R = 9.699।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.699."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.699।"]}}, "chemistry-organic-basics_Q298": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.2.", "hi": "log₁₀K = 50.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.2।"]}}, "chemistry-organic-basics_Q299": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.25 = 1.25.", "hi": "i = 1 + (2−1)×0.25 = 1.25।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.25."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.25।"]}}, "chemistry-organic-basics_Q300": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.954 M.", "hi": "M_mix = 0.954 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.954 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.954 M।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-organic-basics"] = {
+  "questions": [
+    {
+      "id": "chemistry-organic-basics_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Write the correct IUPAC name of the compound: CH₃–CH(OH)–CH₂–COOH.",
+        "hi": "यौगिक CH₃–CH(OH)–CH₂–COOH का सही IUPAC नाम लिखिए।"
+      },
+      "options": [
+        {
+          "en": "3-Carboxypropan-1-ol",
+          "hi": "3-Carboxypropan-1-ol"
+        },
+        {
+          "en": "2-Hydroxybutanoic acid",
+          "hi": "2-हाइड्रॉक्सीब्यूटेनोइक अम्ल"
+        },
+        {
+          "en": "3-Hydroxybutanoic acid",
+          "hi": "3-हाइड्रॉक्सीब्यूटेनोइक अम्ल"
+        },
+        {
+          "en": "4-Hydroxybutanoic acid",
+          "hi": "4-हाइड्रॉक्सीब्यूटेनोइक अम्ल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the following in decreasing order of thermodynamic stability based on hyperconjugation: 2,3-dimethylbut-2-ene (12 α-H), 2-methylbut-2-ene (9 α-H), but-2-ene (6 α-H), propene (3 α-H).",
+        "hi": "अतिसंयुग्मन (hyperconjugation) के आधार पर निम्नलिखित को स्थायित्व के घटते क्रम में व्यवस्थित कीजिए: 2,3-dimethylbut-2-ene (12 α-H), 2-methylbut-2-ene (9 α-H), but-2-ene (6 α-H), propene (3 α-H)।"
+      },
+      "options": [
+        {
+          "en": "2-methylbut-2-ene > 2,3-dimethylbut-2-ene > but-2-ene > propene",
+          "hi": "2-methylbut-2-ene > 2,3-dimethylbut-2-ene > but-2-ene > propene"
+        },
+        {
+          "en": "but-2-ene > 2,3-dimethylbut-2-ene > 2-methylbut-2-ene > propene",
+          "hi": "but-2-ene > 2,3-dimethylbut-2-ene > 2-methylbut-2-ene > propene"
+        },
+        {
+          "en": "propene > but-2-ene > 2-methylbut-2-ene > 2,3-dimethylbut-2-ene",
+          "hi": "propene > but-2-ene > 2-methylbut-2-ene > 2,3-dimethylbut-2-ene"
+        },
+        {
+          "en": "2,3-dimethylbut-2-ene > 2-methylbut-2-ene > but-2-ene > propene",
+          "hi": "2,3-dimethylbut-2-ene > 2-methylbut-2-ene > but-2-ene > propene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Write the correct IUPAC name of the compound: CH₂=CH–CH₂–CHO.",
+        "hi": "यौगिक CH₂=CH–CH₂–CHO का सही IUPAC नाम लिखिए।"
+      },
+      "options": [
+        {
+          "en": "But-1-enal",
+          "hi": "But-1-enal"
+        },
+        {
+          "en": "But-2-enal",
+          "hi": "But-2-enal"
+        },
+        {
+          "en": "Prop-2-enal",
+          "hi": "Prop-2-enal"
+        },
+        {
+          "en": "But-3-enal",
+          "hi": "But-3-enal"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Arrange the following in decreasing order of thermodynamic stability based on hyperconjugation: (CH₃)₃C⁺, (CH₃)₂CH⁺, CH₃CH₂⁺, CH₃⁺.",
+        "hi": "अतिसंयुग्मन (hyperconjugation) के आधार पर निम्नलिखित को स्थायित्व के घटते क्रम में व्यवस्थित कीजिए: (CH₃)₃C⁺, (CH₃)₂CH⁺, CH₃CH₂⁺, CH₃⁺।"
+      },
+      "options": [
+        {
+          "en": "(CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃CH₂⁺ > CH₃⁺",
+          "hi": "(CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃CH₂⁺ > CH₃⁺"
+        },
+        {
+          "en": "CH₃⁺ > CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺",
+          "hi": "CH₃⁺ > CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺"
+        },
+        {
+          "en": "(CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺",
+          "hi": "(CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺"
+        },
+        {
+          "en": "CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃⁺",
+          "hi": "CH₃CH₂⁺ > (CH₃)₂CH⁺ > (CH₃)₃C⁺ > CH₃⁺"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Write the correct IUPAC name of the compound: CH₃–CO–CH₂–COOC₂H₅.",
+        "hi": "यौगिक CH₃–CO–CH₂–COOC₂H₅ का सही IUPAC नाम लिखिए।"
+      },
+      "options": [
+        {
+          "en": "Ethyl 2-oxobutanoate",
+          "hi": "Ethyl 2-oxobutanoate"
+        },
+        {
+          "en": "3-Oxobutanoic acid",
+          "hi": "3-ऑक्सोब्यूटेनोइक अम्ल"
+        },
+        {
+          "en": "Methyl 3-oxobutanoate",
+          "hi": "Methyl 3-oxobutanoate"
+        },
+        {
+          "en": "Ethyl 3-oxobutanoate",
+          "hi": "Ethyl 3-oxobutanoate"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q006",
+      "difficulty": "Easy",
+      "topic": "Hybridization",
+      "subtopic": "Allene Carbon Hybridization",
+      "question": {
+        "en": "In propadiene (CH₂=C=CH₂), what are the hybridization states of the terminal and central carbon atoms respectively?",
+        "hi": "प्रोपाडाइईन (CH₂=C=CH₂) में क्रमशः सिरों के और केंद्रीय कार्बन परमाणुओं का संकरण क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "sp³ and sp²",
+          "hi": "sp³ और sp²"
+        },
+        {
+          "en": "sp² (terminal) and sp (central)",
+          "hi": "sp² (सिरे) और sp (केंद्रीय)"
+        },
+        {
+          "en": "sp² and sp²",
+          "hi": "sp² और sp²"
+        },
+        {
+          "en": "sp and sp³",
+          "hi": "sp और sp³"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q007",
+      "difficulty": "Easy",
+      "topic": "Aromaticity",
+      "subtopic": "Huckel Rule Criterion",
+      "question": {
+        "en": "According to Hückel's rule, a cyclic, planar, fully conjugated monocyclic system is aromatic if it contains how many π-electrons?",
+        "hi": "हकल नियम के अनुसार एक चक्रीय, समतलीय, पूर्ण संयुग्मित एकचक्रीय तंत्र ऐरोमैटिक होता है यदि उसमें कितने π-इलेक्ट्रॉन हों?"
+      },
+      "options": [
+        {
+          "en": "(4n + 2) π-electrons (n = 0, 1, 2, ...)",
+          "hi": "(4n + 2) π-इलेक्ट्रॉन (n = 0, 1, 2, ...)"
+        },
+        {
+          "en": "4n π-electrons",
+          "hi": "4n π-इलेक्ट्रॉन"
+        },
+        {
+          "en": "(2n + 1) π-electrons",
+          "hi": "(2n + 1) π-इलेक्ट्रॉन"
+        },
+        {
+          "en": "Exactly 6 σ-electrons",
+          "hi": "ठीक 6 σ-इलेक्ट्रॉन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q008",
+      "difficulty": "Medium",
+      "topic": "Reaction Intermediates",
+      "subtopic": "Singlet vs Triplet Carbene",
+      "question": {
+        "en": "In a singlet methylene carbene (:CH₂), what is the hybridization and spin multiplicity of the carbon atom?",
+        "hi": "सिंगलेट मेथिलीन कार्बीन (:CH₂) में कार्बन परमाणु का संकरण और चक्रण बहुलता क्या होती है?"
+      },
+      "options": [
+        {
+          "en": "sp² hybridized with both non-bonding electrons paired in one sp² orbital (bent)",
+          "hi": "sp² संकरित, दोनों अनाबंधी इलेक्ट्रॉन एक ही sp² कक्षक में युग्मित (बंकित)"
+        },
+        {
+          "en": "sp hybridized with two unpaired electrons in orthogonal p orbitals",
+          "hi": "sp संकरित, दो अयुग्मित इलेक्ट्रॉन लंबवत p कक्षकों में"
+        },
+        {
+          "en": "sp³ hybridized with a linear geometry",
+          "hi": "sp³ संकरित, रेखीय ज्यामिति"
+        },
+        {
+          "en": "sp² hybridized with one unpaired electron in p and one in sp²",
+          "hi": "sp² संकरित, एक अयुग्मित इलेक्ट्रॉन p व एक sp² में"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q009",
+      "difficulty": "Medium",
+      "topic": "Electronic Effects",
+      "subtopic": "Hyperconjugation vs Inductive",
+      "question": {
+        "en": "Why is toluene (C₆H₅CH₃) an ortho/para-directing activating group toward electrophilic aromatic substitution?",
+        "hi": "टॉलूईन (C₆H₅CH₃) इलेक्ट्रॉनस्नेही ऐरोमैटिक प्रतिस्थापन के प्रति ऑर्थो/पैरा-निर्देशी सक्रियक समूह क्यों है?"
+      },
+      "options": [
+        {
+          "en": "The –CH₃ group withdraws electrons via −M resonance",
+          "hi": "–CH₃ समूह −M अनुनाद से इलेक्ट्रॉन खींचता है"
+        },
+        {
+          "en": "Carbon in –CH₃ is more electronegative than sp² ring carbons",
+          "hi": "–CH₃ का कार्बन sp² वलय से अधिक विद्युत-ऋणात्मक है"
+        },
+        {
+          "en": "The –CH₃ group donates electron density via +H (hyperconjugation) and +I effects",
+          "hi": "–CH₃ समूह +H (अतिसंयुग्मन) तथा +I प्रभाव से वलय को इलेक्ट्रॉन घनत्व देता है"
+        },
+        {
+          "en": "Steric hindrance blocks the meta position",
+          "hi": "त्रिविम बाधा मेटा स्थिति को अवरुद्ध करती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q010",
+      "difficulty": "Hard",
+      "topic": "Stereochemistry",
+      "subtopic": "Meso Compound Optical Activity",
+      "question": {
+        "en": "Why is meso-tartaric acid optically inactive despite containing two chiral carbon centers?",
+        "hi": "मेसो-टार्टरिक अम्ल में दो काइरल कार्बन केंद्र होने के बावजूद वह प्रकाशिक निष्क्रिय क्यों होता है?"
+      },
+      "options": [
+        {
+          "en": "It exists only as an equimolar racemic mixture of d and l forms",
+          "hi": "यह केवल d और l रूपों के सममोलर रेसेमिक मिश्रण में मिलता है"
+        },
+        {
+          "en": "Both chiral centers have identical R configurations",
+          "hi": "दोनों काइरल केंद्रों का विन्यास R होता है"
+        },
+        {
+          "en": "Rotation around its C–C single bond is completely frozen",
+          "hi": "इसके C–C एकल बंध का घूर्णन पूर्णतः अवरुद्ध होता है"
+        },
+        {
+          "en": "It possesses an internal plane of symmetry causing internal optical compensation",
+          "hi": "इसमें आंतरिक सममिति तल होता है जो आंतरिक प्रकाशिक प्रतिकार उत्पन्न करता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q011",
+      "difficulty": "Pro Max",
+      "topic": "Purification & Analysis",
+      "subtopic": "Lassaigne Nitrogen Test",
+      "question": {
+        "en": "In Lassaigne's test for nitrogen, what is the chemical composition of the Prussian blue precipitate formed with FeSO₄ and FeCl₃?",
+        "hi": "नाइट्रोजन के लासैन परीक्षण में FeSO₄ और FeCl₃ के साथ बनने वाले प्रशियन ब्लू अवक्षेप का रासायनिक संघटन क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "Na₄[Fe(CN)₆]",
+          "hi": "Na₄[Fe(CN)₆]"
+        },
+        {
+          "en": "Fe₄[Fe(CN)₆]₃ (iron(III) hexacyanoferrate(II))",
+          "hi": "Fe₄[Fe(CN)₆]₃ (आयरन(III) हेक्सासायनोफेरेट(II))"
+        },
+        {
+          "en": "Fe₃[Fe(CN)₆]₂",
+          "hi": "Fe₃[Fe(CN)₆]₂"
+        },
+        {
+          "en": "[Fe(SCN)(H₂O)₅]²⁺",
+          "hi": "[Fe(SCN)(H₂O)₅]²⁺"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q012",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_6 in an organic synthesis lab.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में अणुसूत्र C_4H_6 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q013",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_8N_2Cl_2 during a qualitative reagent assay.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान यौगिक C_6H_8N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q014",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl and 1 ethyl group(s) on the positively charged carbon in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में धनावेशित कार्बन पर 3 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q015",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation under controlled reflux conditions, 0.56 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40.00%",
+          "hi": "40.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        },
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q016",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation within an inert argon atmosphere, 0.25 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "284.00%",
+          "hi": "284.00%"
+        },
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "148.00%",
+          "hi": "148.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q017",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a preparative chromatography run possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q018",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a standard volumetric titration?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q019",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method at 298 K and 1 bar pressure, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "298 K और 1 बार दाब पर जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q020",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_10 in a polar aprotic solvent medium.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में अणुसूत्र C_6H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q021",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_14N_2Cl_2 during a spectroscopic structure check.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान यौगिक C_9H_14N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q022",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 1 ethyl group(s) on the positively charged carbon in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में धनावेशित कार्बन पर 2 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q023",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation over a freshly activated catalyst, 0.56 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q024",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a sealed borosilicate ampoule, 0.25 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "170.40%",
+          "hi": "170.40%"
+        },
+        {
+          "en": "42.60%",
+          "hi": "42.60%"
+        },
+        {
+          "en": "91.20%",
+          "hi": "91.20%"
+        },
+        {
+          "en": "85.20%",
+          "hi": "85.20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q025",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a mechanism elucidation study possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q026",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q027",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method under low-temperature ice-bath cooling, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q028",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_14 in a quantitative elemental analysis.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में अणुसूत्र C_8H_14 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q029",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_10N_2Cl_2 for an inorganic periodicity benchmark.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए यौगिक C_7H_10N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q030",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 1 ethyl group(s) on the positively charged carbon during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान धनावेशित कार्बन पर 1 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q031",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a fractional distillation column, 0.56 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50.00%",
+          "hi": "50.00%"
+        },
+        {
+          "en": "12.50%",
+          "hi": "12.50%"
+        },
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q032",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation within a dry ether suspension, 0.25 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "28.40%",
+          "hi": "28.40%"
+        },
+        {
+          "en": "14.20%",
+          "hi": "14.20%"
+        },
+        {
+          "en": "34.40%",
+          "hi": "34.40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q033",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a stoichiometric oxidation test possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q034",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a stereochemical inversion check?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q035",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method for a JEE Advanced organic drill, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q036",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_6 in a benchtop acid-base extraction.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में अणुसूत्र C_4H_6 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q037",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_6N_2Cl_2 under photochemical UV irradiation.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में यौगिक C_5H_6N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q038",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a kinetic rate-law verification, 0.56 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "7.50%",
+          "hi": "7.50%"
+        },
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q039",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation inside a thermostated reaction bath, 0.25 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "227.20%",
+          "hi": "227.20%"
+        },
+        {
+          "en": "113.60%",
+          "hi": "113.60%"
+        },
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "119.60%",
+          "hi": "119.60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q040",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a crystalline solid purification possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q041",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a gas-phase ionization study?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q042",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in an electrophilic substitution trial, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q043",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_10 under mild Lewis-acid catalysis.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत अणुसूत्र C_6H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q044",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_12N_2Cl_2 during a nucleophilic displacement run.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान यौगिक C_8H_12N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q045",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 1 ethyl group(s) on the positively charged carbon in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में धनावेशित कार्बन पर 2 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q046",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation across a two-phase organic-aqueous mixture, 0.56 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "2.50%",
+          "hi": "2.50%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "13.00%",
+          "hi": "13.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q047",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during an aldol condensation check, 0.25 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "113.60%",
+          "hi": "113.60%"
+        },
+        {
+          "en": "28.40%",
+          "hi": "28.40%"
+        },
+        {
+          "en": "62.80%",
+          "hi": "62.80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q048",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a Grignard reagent preparation possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q049",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under controlled catalytic hydrogenation?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q050",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method for a competitive chemistry evaluation, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q051",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_14 in an analytical purity determination.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में अणुसूत्र C_8H_14 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q052",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_8N_2Cl_2 during a halogenation selectivity test.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान यौगिक C_6H_8N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q053",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 1 ethyl group(s) on the positively charged carbon within a moisture-free drying tube?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर धनावेशित कार्बन पर 1 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q054",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a standard carbonyl derivatization, 0.56 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40.00%",
+          "hi": "40.00%"
+        },
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q055",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a phenolic acidity comparison, 0.25 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "284.00%",
+          "hi": "284.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "148.00%",
+          "hi": "148.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q056",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a peroxide-free hydrocarbon sample possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q057",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under mild alkaline hydrolysis?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q058",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in an organic synthesis lab, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q059",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_4 during a qualitative reagent assay.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान अणुसूत्र C_4H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q060",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_11N_1Cl_2 in an anhydrous reaction flask.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में यौगिक C_9H_11N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q061",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl and 2 ethyl group(s) on the positively charged carbon under controlled reflux conditions?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में धनावेशित कार्बन पर 3 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q062",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation within an inert argon atmosphere, 0.84 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "13.33%",
+          "hi": "13.33%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        },
+        {
+          "en": "11.67%",
+          "hi": "11.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q063",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a preparative chromatography run, 0.30 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "35.50%",
+          "hi": "35.50%"
+        },
+        {
+          "en": "77.00%",
+          "hi": "77.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q064",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a standard volumetric titration possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक मानक आयतनमितीय अनुमापन में एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q065",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q066",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a polar aprotic solvent medium, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q067",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_8 during a spectroscopic structure check.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान अणुसूत्र C_6H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q068",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_7N_1Cl_2 in an aqueous buffered solution.",
+        "hi": "एक जलीय बफर विलयन में यौगिक C_7H_7N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q069",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 2 ethyl group(s) on the positively charged carbon over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर धनावेशित कार्बन पर 2 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q070",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a sealed borosilicate ampoule, 0.84 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.67%",
+          "hi": "16.67%"
+        },
+        {
+          "en": "33.33%",
+          "hi": "33.33%"
+        },
+        {
+          "en": "8.33%",
+          "hi": "8.33%"
+        },
+        {
+          "en": "21.67%",
+          "hi": "21.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q071",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a mechanism elucidation study, 0.30 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "23.67%",
+          "hi": "23.67%"
+        },
+        {
+          "en": "11.83%",
+          "hi": "11.83%"
+        },
+        {
+          "en": "29.67%",
+          "hi": "29.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q072",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a dilute alcoholic medium possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q073",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q074",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a quantitative elemental analysis, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q075",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_12 for an inorganic periodicity benchmark.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए अणुसूत्र C_8H_12 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Arrange methylamines and ammonia in decreasing order of basic strength in AQUEOUS solution.",
+        "hi": "जलीय विलयन में मेथिलऐमीन और अमोनिया को क्षारीय सामर्थ्य के घटते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃",
+          "hi": "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃"
+        },
+        {
+          "en": "CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N > NH₃",
+          "hi": "CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N > NH₃"
+        },
+        {
+          "en": "(CH₃)₂NH > (CH₃)₃N > CH₃NH₂ > NH₃",
+          "hi": "(CH₃)₂NH > (CH₃)₃N > CH₃NH₂ > NH₃"
+        },
+        {
+          "en": "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃",
+          "hi": "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Arrange these carboxylic acids in decreasing order of acidic strength (highest K_a first): o-nitrobenzoic acid, p-nitrobenzoic acid, m-nitrobenzoic acid, benzoic acid.",
+        "hi": "इन कार्बोक्सिलिक अम्लों को अम्लीय सामर्थ्य के घटते क्रम में व्यवस्थित कीजिए: o-nitrobenzoic acid, p-nitrobenzoic acid, m-nitrobenzoic acid, benzoic acid।"
+      },
+      "options": [
+        {
+          "en": "benzoic acid > m-nitrobenzoic acid > p-nitrobenzoic acid > o-nitrobenzoic acid",
+          "hi": "बेंज़ोइक अम्ल > m-नाइट्रोबेंज़ोइक अम्ल > p-नाइट्रोबेंज़ोइक अम्ल > o-नाइट्रोबेंज़ोइक अम्ल"
+        },
+        {
+          "en": "o-nitrobenzoic acid > p-nitrobenzoic acid > m-nitrobenzoic acid > benzoic acid",
+          "hi": "o-नाइट्रोबेंज़ोइक अम्ल > p-नाइट्रोबेंज़ोइक अम्ल > m-नाइट्रोबेंज़ोइक अम्ल > बेंज़ोइक अम्ल"
+        },
+        {
+          "en": "o-nitrobenzoic acid > m-nitrobenzoic acid > p-nitrobenzoic acid > benzoic acid",
+          "hi": "o-नाइट्रोबेंज़ोइक अम्ल > m-नाइट्रोबेंज़ोइक अम्ल > p-नाइट्रोबेंज़ोइक अम्ल > बेंज़ोइक अम्ल"
+        },
+        {
+          "en": "p-nitrobenzoic acid > o-nitrobenzoic acid > m-nitrobenzoic acid > benzoic acid",
+          "hi": "p-नाइट्रोबेंज़ोइक अम्ल > o-नाइट्रोबेंज़ोइक अम्ल > m-नाइट्रोबेंज़ोइक अम्ल > बेंज़ोइक अम्ल"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q078",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_3N_1Cl_2 during a functional group transformation.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान यौगिक C_5H_3N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q079",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 2 ethyl group(s) on the positively charged carbon in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में धनावेशित कार्बन पर 1 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q080",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation within a dry ether suspension, 0.84 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q081",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a stoichiometric oxidation test, 0.30 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "189.33%",
+          "hi": "189.33%"
+        },
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "94.67%",
+          "hi": "94.67%"
+        },
+        {
+          "en": "100.67%",
+          "hi": "100.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q082",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a stereochemical inversion check possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q083",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed for a JEE Advanced organic drill?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q084",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a benchtop acid-base extraction, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q085",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_4 under photochemical UV irradiation.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में अणुसूत्र C_4H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q086",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_9N_1Cl_2 in a standard NCERT reaction scheme.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में यौगिक C_8H_9N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q087",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl and 2 ethyl group(s) on the positively charged carbon during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान धनावेशित कार्बन पर 3 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q088",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation inside a thermostated reaction bath, 0.84 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "1.67%",
+          "hi": "1.67%"
+        },
+        {
+          "en": "8.33%",
+          "hi": "8.33%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q089",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a crystalline solid purification, 0.30 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "94.67%",
+          "hi": "94.67%"
+        },
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "23.67%",
+          "hi": "23.67%"
+        },
+        {
+          "en": "53.33%",
+          "hi": "53.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q090",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a gas-phase ionization study possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q091",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in an electrophilic substitution trial?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method under mild Lewis-acid catalysis, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q093",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_8 during a nucleophilic displacement run.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान अणुसूत्र C_6H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q094",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_5N_1Cl_2 in a calibrated polarimeter tube.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में यौगिक C_6H_5N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q095",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 2 ethyl group(s) on the positively charged carbon across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में धनावेशित कार्बन पर 2 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q096",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during an aldol condensation check, 0.84 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26.67%",
+          "hi": "26.67%"
+        },
+        {
+          "en": "13.33%",
+          "hi": "13.33%"
+        },
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "18.33%",
+          "hi": "18.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q097",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a Grignard reagent preparation, 0.30 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "236.67%",
+          "hi": "236.67%"
+        },
+        {
+          "en": "59.17%",
+          "hi": "59.17%"
+        },
+        {
+          "en": "124.33%",
+          "hi": "124.33%"
+        },
+        {
+          "en": "118.33%",
+          "hi": "118.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q098",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule under controlled catalytic hydrogenation possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q099",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed for a competitive chemistry evaluation?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q100",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in an analytical purity determination, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q101",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_12 during a halogenation selectivity test.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान अणुसूत्र C_8H_12 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q102",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_11N_1Cl_2 within a moisture-free drying tube.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर यौगिक C_9H_11N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q103",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 2 ethyl group(s) on the positively charged carbon in a standard carbonyl derivatization?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में धनावेशित कार्बन पर 1 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q104",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a phenolic acidity comparison, 0.84 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13.33%",
+          "hi": "13.33%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        },
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "11.67%",
+          "hi": "11.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q105",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a peroxide-free hydrocarbon sample, 0.30 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "35.50%",
+          "hi": "35.50%"
+        },
+        {
+          "en": "77.00%",
+          "hi": "77.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q106",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule under mild alkaline hydrolysis possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q107",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q108",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a qualitative reagent assay, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q109",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_2 in an anhydrous reaction flask.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में अणुसूत्र C_4H_2 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q110",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_6N_2Cl_2 under controlled reflux conditions.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में यौगिक C_7H_6N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q111",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl group(s) on the positively charged carbon within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर धनावेशित कार्बन पर 3 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q112",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a preparative chromatography run, 1.12 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.50%",
+          "hi": "12.50%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        },
+        {
+          "en": "6.25%",
+          "hi": "6.25%"
+        },
+        {
+          "en": "17.50%",
+          "hi": "17.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q113",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a standard volumetric titration, 0.35 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.29%",
+          "hi": "20.29%"
+        },
+        {
+          "en": "40.57%",
+          "hi": "40.57%"
+        },
+        {
+          "en": "10.14%",
+          "hi": "10.14%"
+        },
+        {
+          "en": "26.29%",
+          "hi": "26.29%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q114",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule at 298 K and 1 bar pressure possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "298 K और 1 बार दाब पर एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q115",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a polar aprotic solvent medium?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q116",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a spectroscopic structure check, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q117",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_6 in an aqueous buffered solution.",
+        "hi": "एक जलीय बफर विलयन में अणुसूत्र C_6H_6 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q118",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_2N_2Cl_2 over a freshly activated catalyst.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर यौगिक C_5H_2N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q119",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl group(s) on the positively charged carbon in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में धनावेशित कार्बन पर 2 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q120",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a mechanism elucidation study, 1.12 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "3.75%",
+          "hi": "3.75%"
+        },
+        {
+          "en": "12.50%",
+          "hi": "12.50%"
+        },
+        {
+          "en": "7.50%",
+          "hi": "7.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q121",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a dilute alcoholic medium, 0.35 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "162.29%",
+          "hi": "162.29%"
+        },
+        {
+          "en": "40.57%",
+          "hi": "40.57%"
+        },
+        {
+          "en": "81.14%",
+          "hi": "81.14%"
+        },
+        {
+          "en": "87.14%",
+          "hi": "87.14%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q122",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule under low-temperature ice-bath cooling possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q123",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a quantitative elemental analysis?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q124",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method for an inorganic periodicity benchmark, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q125",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_10 during a functional group transformation.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान अणुसूत्र C_8H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q126",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_8N_2Cl_2 in a fractional distillation column.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में यौगिक C_8H_8N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q127",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl group(s) on the positively charged carbon within a dry ether suspension?",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर धनावेशित कार्बन पर 1 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q128",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a stoichiometric oxidation test, 1.12 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "1.25%",
+          "hi": "1.25%"
+        },
+        {
+          "en": "7.50%",
+          "hi": "7.50%"
+        },
+        {
+          "en": "2.50%",
+          "hi": "2.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q129",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule for a JEE Advanced organic drill possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q130",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a benchtop acid-base extraction?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q131",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method under photochemical UV irradiation, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q132",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_2 in a standard NCERT reaction scheme.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में अणुसूत्र C_4H_2 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q133",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_4N_2Cl_2 during a kinetic rate-law verification.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान यौगिक C_6H_4N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q134",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl group(s) on the positively charged carbon inside a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में धनावेशित कार्बन पर 3 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q135",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a crystalline solid purification, 1.12 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q136",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a gas-phase ionization study, 0.35 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "202.86%",
+          "hi": "202.86%"
+        },
+        {
+          "en": "50.71%",
+          "hi": "50.71%"
+        },
+        {
+          "en": "107.43%",
+          "hi": "107.43%"
+        },
+        {
+          "en": "101.43%",
+          "hi": "101.43%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q137",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in an electrophilic substitution trial possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q138",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under mild Lewis-acid catalysis?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a nucleophilic displacement run, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q140",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_6 in a calibrated polarimeter tube.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में अणुसूत्र C_6H_6 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q141",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_10N_2Cl_2 across a two-phase organic-aqueous mixture.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में यौगिक C_9H_10N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q142",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl group(s) on the positively charged carbon during an aldol condensation check?",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान धनावेशित कार्बन पर 2 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q143",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a Grignard reagent preparation, 1.12 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "2.50%",
+          "hi": "2.50%"
+        },
+        {
+          "en": "13.00%",
+          "hi": "13.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q144",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation under controlled catalytic hydrogenation, 0.35 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "121.71%",
+          "hi": "121.71%"
+        },
+        {
+          "en": "30.43%",
+          "hi": "30.43%"
+        },
+        {
+          "en": "66.86%",
+          "hi": "66.86%"
+        },
+        {
+          "en": "60.86%",
+          "hi": "60.86%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q145",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule for a competitive chemistry evaluation possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q146",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in an analytical purity determination?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a halogenation selectivity test, NH₃ from 0.40 g sample neutralizes 40 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 40 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112.00%",
+          "hi": "112.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q148",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_10 within a moisture-free drying tube.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर अणुसूत्र C_8H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q149",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_6N_2Cl_2 in a standard carbonyl derivatization.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में यौगिक C_7H_6N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q150",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl group(s) on the positively charged carbon during a phenolic acidity comparison?",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान धनावेशित कार्बन पर 1 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Count the total number of structural (constitutional) isomers possible for C₄H₁₀O (including both alcohols and ethers).",
+        "hi": "C₄H₁₀O (including both alcohols and ethers) के लिए संभव कुल संरचनात्मक समावयवियों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "How many stereoisomers exist for tartaric acid, HOOC–CH(OH)–CH(OH)–COOH?",
+        "hi": "टार्टरिक अम्ल HOOC–CH(OH)–CH(OH)–COOH के कितने त्रिविम समावयवी (stereoisomers) होते हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Count the total number of structural (constitutional) isomers possible for C₆H₁₄ (alkanes).",
+        "hi": "C₆H₁₄ (alkanes) के लिए संभव कुल संरचनात्मक समावयवियों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q154",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "How many stereoisomers exist for 2-bromo-3-chlorobutane, CH₃–CH(Br)–CH(Cl)–CH₃?",
+        "hi": "2-ब्रोमो-3-क्लोरोब्यूटेन CH₃–CH(Br)–CH(Cl)–CH₃ के कितने त्रिविम समावयवी होते हैं?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q155",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Count the total number of structural (constitutional) isomers possible for C₄H₈ (acyclic + cyclic structural isomers).",
+        "hi": "C₄H₈ (acyclic + cyclic structural isomers) के लिए संभव कुल संरचनात्मक समावयवियों की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q156",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a peroxide-free hydrocarbon sample, 1.12 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        },
+        {
+          "en": "12.50%",
+          "hi": "12.50%"
+        },
+        {
+          "en": "6.25%",
+          "hi": "6.25%"
+        },
+        {
+          "en": "17.50%",
+          "hi": "17.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q157",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation under mild alkaline hydrolysis, 0.35 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.29%",
+          "hi": "20.29%"
+        },
+        {
+          "en": "40.57%",
+          "hi": "40.57%"
+        },
+        {
+          "en": "10.14%",
+          "hi": "10.14%"
+        },
+        {
+          "en": "26.29%",
+          "hi": "26.29%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q158",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in an organic synthesis lab possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q159",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a qualitative reagent assay?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q160",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in an anhydrous reaction flask, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q161",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_4 under controlled reflux conditions.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में अणुसूत्र C_6H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q162",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_7N_1Cl_2 within an inert argon atmosphere.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर यौगिक C_5H_7N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q163",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a standard volumetric titration, 0.28 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में ड्यूमा आकलन में 0.28 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q164",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation at 298 K and 1 bar pressure, 0.20 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "298 K और 1 बार दाब पर कैरियस आकलन में 0.20 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "284.00%",
+          "hi": "284.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "148.00%",
+          "hi": "148.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q165",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a polar aprotic solvent medium possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q166",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a spectroscopic structure check?",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in an aqueous buffered solution, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक जलीय बफर विलयन में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q168",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_4 over a freshly activated catalyst.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर अणुसूत्र C_6H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q169",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_13N_1Cl_2 in a sealed borosilicate ampoule.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में यौगिक C_8H_13N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q170",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a dilute alcoholic medium, 0.28 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में ड्यूमा आकलन में 0.28 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q171",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation under low-temperature ice-bath cooling, 0.20 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में कैरियस आकलन में 0.20 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "35.50%",
+          "hi": "35.50%"
+        },
+        {
+          "en": "77.00%",
+          "hi": "77.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q172",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a quantitative elemental analysis possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q173",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed for an inorganic periodicity benchmark?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a functional group transformation, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q175",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_8 in a fractional distillation column.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में अणुसूत्र C_8H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q176",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_9N_1Cl_2 within a dry ether suspension.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर यौगिक C_6H_9N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q177",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 1 ethyl group(s) on the positively charged carbon in a stoichiometric oxidation test?",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में धनावेशित कार्बन पर 1 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q178",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation for a JEE Advanced organic drill, 0.20 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए कैरियस आकलन में 0.20 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "177.50%",
+          "hi": "177.50%"
+        },
+        {
+          "en": "355.00%",
+          "hi": "355.00%"
+        },
+        {
+          "en": "88.75%",
+          "hi": "88.75%"
+        },
+        {
+          "en": "183.50%",
+          "hi": "183.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q179",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a benchtop acid-base extraction possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q180",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under photochemical UV irradiation?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q181",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a standard NCERT reaction scheme, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q182",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_4 during a kinetic rate-law verification.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान अणुसूत्र C_6H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q183",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_15N_1Cl_2 inside a thermostated reaction bath.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में यौगिक C_9H_15N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q184",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl and 1 ethyl group(s) on the positively charged carbon in a crystalline solid purification?",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में धनावेशित कार्बन पर 3 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q185",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a gas-phase ionization study, 0.28 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान ड्यूमा आकलन में 0.28 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "40.00%",
+          "hi": "40.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q186",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in an electrophilic substitution trial, 0.20 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में कैरियस आकलन में 0.20 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "213.00%",
+          "hi": "213.00%"
+        },
+        {
+          "en": "106.50%",
+          "hi": "106.50%"
+        },
+        {
+          "en": "53.25%",
+          "hi": "53.25%"
+        },
+        {
+          "en": "112.50%",
+          "hi": "112.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q187",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule under mild Lewis-acid catalysis possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q188",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a nucleophilic displacement run?",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a calibrated polarimeter tube, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q190",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_4 across a two-phase organic-aqueous mixture.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में अणुसूत्र C_6H_4 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q191",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_11N_1Cl_2 during an aldol condensation check.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान यौगिक C_7H_11N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q192",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 1 ethyl group(s) on the positively charged carbon in a Grignard reagent preparation?",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में धनावेशित कार्बन पर 2 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q193",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation under controlled catalytic hydrogenation, 0.28 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में ड्यूमा आकलन में 0.28 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100.00%",
+          "hi": "100.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        },
+        {
+          "en": "50.00%",
+          "hi": "50.00%"
+        },
+        {
+          "en": "55.00%",
+          "hi": "55.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q194",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation for a competitive chemistry evaluation, 0.20 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए कैरियस आकलन में 0.20 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "17.75%",
+          "hi": "17.75%"
+        },
+        {
+          "en": "41.50%",
+          "hi": "41.50%"
+        },
+        {
+          "en": "35.50%",
+          "hi": "35.50%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q195",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in an analytical purity determination possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q196",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a halogenation selectivity test?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q197",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method within a moisture-free drying tube, NH₃ from 0.40 g sample neutralizes 50 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 50 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140.00%",
+          "hi": "140.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "74.00%",
+          "hi": "74.00%"
+        },
+        {
+          "en": "70.00%",
+          "hi": "70.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q198",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_8 in a standard carbonyl derivatization.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में अणुसूत्र C_8H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q199",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_7N_1Cl_2 during a phenolic acidity comparison.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान यौगिक C_5H_7N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q200",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 1 ethyl group(s) on the positively charged carbon in a peroxide-free hydrocarbon sample?",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में धनावेशित कार्बन पर 1 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q201",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation under mild alkaline hydrolysis, 0.28 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत ड्यूमा आकलन में 0.28 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60.00%",
+          "hi": "60.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "35.00%",
+          "hi": "35.00%"
+        },
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q202",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in an organic synthesis lab, 0.25 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "227.20%",
+          "hi": "227.20%"
+        },
+        {
+          "en": "113.60%",
+          "hi": "113.60%"
+        },
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "119.60%",
+          "hi": "119.60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q203",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a qualitative reagent assay possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q204",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in an anhydrous reaction flask?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method under controlled reflux conditions, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q206",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_8 within an inert argon atmosphere.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर अणुसूत्र C_4H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q207",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_12N_2Cl_2 during a preparative chromatography run.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान यौगिक C_8H_12N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q208",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation at 298 K and 1 bar pressure, 0.56 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "298 K और 1 बार दाब पर ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "2.50%",
+          "hi": "2.50%"
+        },
+        {
+          "en": "13.00%",
+          "hi": "13.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q209",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a polar aprotic solvent medium, 0.25 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "113.60%",
+          "hi": "113.60%"
+        },
+        {
+          "en": "28.40%",
+          "hi": "28.40%"
+        },
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "62.80%",
+          "hi": "62.80%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q210",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in an aqueous buffered solution?",
+        "hi": "एक जलीय बफर विलयन में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method over a freshly activated catalyst, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q212",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_12 in a sealed borosilicate ampoule.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में अणुसूत्र C_6H_12 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q213",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_8N_2Cl_2 during a mechanism elucidation study.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान यौगिक C_6H_8N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q214",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl and 2 ethyl group(s) on the positively charged carbon in a dilute alcoholic medium?",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में धनावेशित कार्बन पर 2 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q215",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation under low-temperature ice-bath cooling, 0.56 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "40.00%",
+          "hi": "40.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q216",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a quantitative elemental analysis, 0.25 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "284.00%",
+          "hi": "284.00%"
+        },
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "148.00%",
+          "hi": "148.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q217",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule for an inorganic periodicity benchmark possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q218",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a functional group transformation?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a fractional distillation column, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक प्रभाजी आसवन स्तंभ में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q220",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_16 within a dry ether suspension.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर अणुसूत्र C_8H_16 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q221",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_14N_2Cl_2 in a stoichiometric oxidation test.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में यौगिक C_9H_14N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q222",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation for a JEE Advanced organic drill, 0.56 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q223",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in a benchtop acid-base extraction, 0.25 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "170.40%",
+          "hi": "170.40%"
+        },
+        {
+          "en": "85.20%",
+          "hi": "85.20%"
+        },
+        {
+          "en": "42.60%",
+          "hi": "42.60%"
+        },
+        {
+          "en": "91.20%",
+          "hi": "91.20%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q224",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule under photochemical UV irradiation possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q225",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a standard NCERT reaction scheme?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Which set contains ONLY aromatic species obeying Hückel's (4n + 2)π rule?",
+        "hi": "ओलंपियाड स्तर: निम्नलिखित में से किस समूह में केवल हकल के (4n + 2)π नियम का पालन करने वाली ऐरोमैटिक स्पीशीज़ हैं?"
+      },
+      "options": [
+        {
+          "en": "C₅H₅⁺, C₈H₈, Benzene",
+          "hi": "C₅H₅⁺, C₈H₈, Benzene"
+        },
+        {
+          "en": "Cyclobutadiene (C₄H₄), Cyclooctatetraene (C₈H₈), C₅H₅⁺",
+          "hi": "Cyclobutadiene (C₄H₄), Cyclooctatetraene (C₈H₈), C₅H₅⁺"
+        },
+        {
+          "en": "C₇H₇⁺, C₄H₄, C₈H₈",
+          "hi": "C₇H₇⁺, C₄H₄, C₈H₈"
+        },
+        {
+          "en": "Tropylium cation (C₇H₇⁺), Azulene (C₁₀H₈), Cyclopentadienyl anion (C₅H₅⁻)",
+          "hi": "Tropylium cation (C₇H₇⁺), Azulene (C₁₀H₈), Cyclopentadienyl anion (C₅H₅⁻)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: According to Bredt's rule, which alkene is prohibitively strained and cannot be isolated under normal conditions?",
+        "hi": "ओलंपियाड स्तर: ब्रेड्ट के नियम के अनुसार कौन-सी ऐल्कीन अत्यधिक विकृति के कारण सामान्य परिस्थितियों में विलगित नहीं की जा सकती?"
+      },
+      "options": [
+        {
+          "en": "Bicyclo[2.2.1]hept-1-ene",
+          "hi": "Bicyclo[2.2.1]hept-1-ene"
+        },
+        {
+          "en": "Bicyclo[4.4.0]dec-1-ene",
+          "hi": "Bicyclo[4.4.0]dec-1-ene"
+        },
+        {
+          "en": "Bicyclo[2.2.1]hept-2-ene",
+          "hi": "Bicyclo[2.2.1]hept-2-ene"
+        },
+        {
+          "en": "Cyclohexene",
+          "hi": "Cyclohexene"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q228",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Which of the following 4n π-electron cyclic polyenes escapes antiaromaticity by adopting a non-planar tub-shaped conformation?",
+        "hi": "ओलंपियाड स्तर: निम्नलिखित में से कौन-सा 4n π-इलेक्ट्रॉन चक्रीय पॉलीईन असमतलीय टब (tub) आकार अपनाकर प्रति-ऐरोमैटिकता से बचता है?"
+      },
+      "options": [
+        {
+          "en": "Cyclobutadiene (C₄H₄)",
+          "hi": "Cyclobutadiene (C₄H₄)"
+        },
+        {
+          "en": "Cyclopentadienyl cation (C₅H₅⁺)",
+          "hi": "Cyclopentadienyl cation (C₅H₅⁺)"
+        },
+        {
+          "en": "Cyclopropenyl anion (C₃H₃⁻)",
+          "hi": "Cyclopropenyl anion (C₃H₃⁻)"
+        },
+        {
+          "en": "Cyclooctatetraene (C₈H₈)",
+          "hi": "Cyclooctatetraene (C₈H₈)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q229",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a kinetic rate-law verification, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q230",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_8 inside a thermostated reaction bath.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में अणुसूत्र C_4H_8 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q231",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_10N_2Cl_2 in a crystalline solid purification.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में यौगिक C_7H_10N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q232",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl and 2 ethyl group(s) on the positively charged carbon during a gas-phase ionization study?",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान धनावेशित कार्बन पर 3 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q233",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in an electrophilic substitution trial, 0.56 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50.00%",
+          "hi": "50.00%"
+        },
+        {
+          "en": "12.50%",
+          "hi": "12.50%"
+        },
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        },
+        {
+          "en": "25.00%",
+          "hi": "25.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q234",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation under mild Lewis-acid catalysis, 0.25 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "14.20%",
+          "hi": "14.20%"
+        },
+        {
+          "en": "28.40%",
+          "hi": "28.40%"
+        },
+        {
+          "en": "34.40%",
+          "hi": "34.40%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q235",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a calibrated polarimeter tube?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q236",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method across a two-phase organic-aqueous mixture, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q237",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_6N_2Cl_2 in a Grignard reagent preparation.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में यौगिक C_5H_6N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q238",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation for a competitive chemistry evaluation, 0.56 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए ड्यूमा आकलन में 0.56 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30.00%",
+          "hi": "30.00%"
+        },
+        {
+          "en": "7.50%",
+          "hi": "7.50%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q239",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in an analytical purity determination, 0.25 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में कैरियस आकलन में 0.25 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "113.60%",
+          "hi": "113.60%"
+        },
+        {
+          "en": "227.20%",
+          "hi": "227.20%"
+        },
+        {
+          "en": "56.80%",
+          "hi": "56.80%"
+        },
+        {
+          "en": "119.60%",
+          "hi": "119.60%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q240",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a halogenation selectivity test possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q241",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed within a moisture-free drying tube?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q242",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a standard carbonyl derivatization, NH₃ from 0.40 g sample neutralizes 10 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 10 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "7.00%",
+          "hi": "7.00%"
+        },
+        {
+          "en": "18.00%",
+          "hi": "18.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q243",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_16 during a phenolic acidity comparison.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान अणुसूत्र C_8H_16 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q244",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_12N_2Cl_2 in a peroxide-free hydrocarbon sample.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में यौगिक C_8H_12N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q245",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 2 ethyl group(s) on the positively charged carbon under mild alkaline hydrolysis?",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत धनावेशित कार्बन पर 1 मेथिल तथा 2 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q246",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in an organic synthesis lab, 0.84 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "1.67%",
+          "hi": "1.67%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        },
+        {
+          "en": "8.33%",
+          "hi": "8.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q247",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a qualitative reagent assay, 0.30 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "94.67%",
+          "hi": "94.67%"
+        },
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "23.67%",
+          "hi": "23.67%"
+        },
+        {
+          "en": "53.33%",
+          "hi": "53.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q248",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in an anhydrous reaction flask possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q249",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed under controlled reflux conditions?",
+        "hi": "नियंत्रित प्रतिवाह (reflux) परिस्थितियों में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method within an inert argon atmosphere, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q251",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_5N_1Cl_2 in a standard volumetric titration.",
+        "hi": "एक मानक आयतनमितीय अनुमापन में यौगिक C_6H_5N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q252",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl group(s) on the positively charged carbon at 298 K and 1 bar pressure?",
+        "hi": "298 K और 1 बार दाब पर धनावेशित कार्बन पर 3 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q253",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a polar aprotic solvent medium, 0.84 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक ध्रुवीय अप्रोटिक विलायक माध्यम में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26.67%",
+          "hi": "26.67%"
+        },
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "18.33%",
+          "hi": "18.33%"
+        },
+        {
+          "en": "13.33%",
+          "hi": "13.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q254",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a spectroscopic structure check, 0.30 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक स्पेक्ट्रोस्कोपिक संरचना जाँच के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "236.67%",
+          "hi": "236.67%"
+        },
+        {
+          "en": "118.33%",
+          "hi": "118.33%"
+        },
+        {
+          "en": "59.17%",
+          "hi": "59.17%"
+        },
+        {
+          "en": "124.33%",
+          "hi": "124.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q255",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in an aqueous buffered solution possesses 2 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक जलीय बफर विलयन में एक अचक्रीय असममित अणु में 2 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q256",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed over a freshly activated catalyst?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q257",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method in a sealed borosilicate ampoule, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q258",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_10 during a mechanism elucidation study.",
+        "hi": "एक क्रियाविधि निर्धारण अध्ययन के दौरान अणुसूत्र C_6H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q259",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_11N_1Cl_2 in a dilute alcoholic medium.",
+        "hi": "एक तनु ऐल्कोहॉलीय माध्यम में यौगिक C_9H_11N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q260",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl group(s) on the positively charged carbon under low-temperature ice-bath cooling?",
+        "hi": "निम्न-ताप हिम-कुंड शीतलन में धनावेशित कार्बन पर 2 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q261",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a quantitative elemental analysis, 0.84 g of an organic compound yields 44.8 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक मात्रात्मक तत्व विश्लेषण में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 44.8 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13.33%",
+          "hi": "13.33%"
+        },
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        },
+        {
+          "en": "11.67%",
+          "hi": "11.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q262",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation for an inorganic periodicity benchmark, 0.30 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक अकार्बनिक आवर्तिता मानक के लिए कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71.00%",
+          "hi": "71.00%"
+        },
+        {
+          "en": "142.00%",
+          "hi": "142.00%"
+        },
+        {
+          "en": "35.50%",
+          "hi": "35.50%"
+        },
+        {
+          "en": "77.00%",
+          "hi": "77.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q263",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule during a functional group transformation possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक क्रियात्मक समूह रूपांतरण के दौरान एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q264",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a fractional distillation column?",
+        "hi": "एक प्रभाजी आसवन स्तंभ में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method within a dry ether suspension, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक शुष्क ईथर निलंबन के भीतर जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q266",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_14 in a stoichiometric oxidation test.",
+        "hi": "एक रससमीकरणमितीय ऑक्सीकरण परीक्षण में अणुसूत्र C_8H_14 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q267",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_7H_7N_1Cl_2 during a stereochemical inversion check.",
+        "hi": "एक त्रिविम प्रतिलोमन जाँच के दौरान यौगिक C_7H_7N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q268",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl group(s) on the positively charged carbon for a JEE Advanced organic drill?",
+        "hi": "एक JEE Advanced कार्बनिक अभ्यास के लिए धनावेशित कार्बन पर 1 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q269",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in a benchtop acid-base extraction, 0.84 g of an organic compound yields 112.0 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक बेंचटॉप अम्ल-क्षार निष्कर्षण में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 112.0 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33.33%",
+          "hi": "33.33%"
+        },
+        {
+          "en": "16.67%",
+          "hi": "16.67%"
+        },
+        {
+          "en": "8.33%",
+          "hi": "8.33%"
+        },
+        {
+          "en": "21.67%",
+          "hi": "21.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q270",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation under photochemical UV irradiation, 0.30 g of a chloro-organic compound gives 0.287 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "प्रकाश-रासायनिक पराबैंगनी विकिरण में कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.287 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "23.67%",
+          "hi": "23.67%"
+        },
+        {
+          "en": "11.83%",
+          "hi": "11.83%"
+        },
+        {
+          "en": "29.67%",
+          "hi": "29.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q271",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a standard NCERT reaction scheme possesses 3 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक मानक NCERT अभिक्रिया योजना में एक अचक्रीय असममित अणु में 3 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q272",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed during a kinetic rate-law verification?",
+        "hi": "एक बलगतिकी वेग-नियम सत्यापन के दौरान विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q273",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method inside a thermostated reaction bath, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q274",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_4H_6 in a crystalline solid purification.",
+        "hi": "एक क्रिस्टलीय ठोस शोधन में अणुसूत्र C_4H_6 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q275",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_5H_3N_1Cl_2 during a gas-phase ionization study.",
+        "hi": "एक गैस-प्रावस्था आयनन अध्ययन के दौरान यौगिक C_5H_3N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q276",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 3 methyl group(s) on the positively charged carbon in an electrophilic substitution trial?",
+        "hi": "एक इलेक्ट्रॉनस्नेही प्रतिस्थापन परीक्षण में धनावेशित कार्बन पर 3 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q277",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation under mild Lewis-acid catalysis, 0.84 g of an organic compound yields 67.2 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "मृदु लुईस-अम्ल उत्प्रेरण के अंतर्गत ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 67.2 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        },
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q278",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a nucleophilic displacement run, 0.30 g of a chloro-organic compound gives 1.148 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक नाभिकस्नेही विस्थापन परीक्षण के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 1.148 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "189.33%",
+          "hi": "189.33%"
+        },
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        },
+        {
+          "en": "94.67%",
+          "hi": "94.67%"
+        },
+        {
+          "en": "100.67%",
+          "hi": "100.67%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q279",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule in a calibrated polarimeter tube possesses 6 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक अंशांकित ध्रुवणमापी नली में एक अचक्रीय असममित अणु में 6 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q280",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed across a two-phase organic-aqueous mixture?",
+        "hi": "एक द्वि-प्रावस्था कार्बनिक-जलीय मिश्रण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q281",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during an aldol condensation check, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक ऐल्डोल संघनन जाँच के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q282",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_6H_10 in a Grignard reagent preparation.",
+        "hi": "एक ग्रिन्यार अभिकर्मक निर्माण में अणुसूत्र C_6H_10 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q283",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_8H_9N_1Cl_2 under controlled catalytic hydrogenation.",
+        "hi": "नियंत्रित उत्प्रेरकीय हाइड्रोजनीकरण में यौगिक C_8H_9N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q284",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 2 methyl group(s) on the positively charged carbon for a competitive chemistry evaluation?",
+        "hi": "एक प्रतियोगी रसायन मूल्यांकन के लिए धनावेशित कार्बन पर 2 मेथिल तथा 0 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q285",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation in an analytical purity determination, 0.84 g of an organic compound yields 22.4 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक विश्लेषणात्मक शुद्धता निर्धारण में ड्यूमा आकलन में 0.84 g कार्बनिक यौगिक STP पर 22.4 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.67%",
+          "hi": "6.67%"
+        },
+        {
+          "en": "3.33%",
+          "hi": "3.33%"
+        },
+        {
+          "en": "1.67%",
+          "hi": "1.67%"
+        },
+        {
+          "en": "8.33%",
+          "hi": "8.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q286",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation during a halogenation selectivity test, 0.30 g of a chloro-organic compound gives 0.574 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक हैलोजनीकरण वरणशीलता परीक्षण के दौरान कैरियस आकलन में 0.30 g क्लोरो-कार्बनिक यौगिक 0.574 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "94.67%",
+          "hi": "94.67%"
+        },
+        {
+          "en": "23.67%",
+          "hi": "23.67%"
+        },
+        {
+          "en": "53.33%",
+          "hi": "53.33%"
+        },
+        {
+          "en": "47.33%",
+          "hi": "47.33%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q287",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule within a moisture-free drying tube possesses 4 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक नमी-रहित शुष्कन नली के भीतर एक अचक्रीय असममित अणु में 4 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q288",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a standard carbonyl derivatization?",
+        "hi": "एक मानक कार्बोनिल व्युत्पन्नीकरण में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q289",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a phenolic acidity comparison, NH₃ from 0.40 g sample neutralizes 20 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक फीनॉलीय अम्लता तुलना के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 20 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56.00%",
+          "hi": "56.00%"
+        },
+        {
+          "en": "28.00%",
+          "hi": "28.00%"
+        },
+        {
+          "en": "14.00%",
+          "hi": "14.00%"
+        },
+        {
+          "en": "32.00%",
+          "hi": "32.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q290",
+      "difficulty": "Easy",
+      "topic": "Molecular Formula",
+      "subtopic": "Degree of Unsaturation",
+      "question": {
+        "en": "Calculate the degree of unsaturation (index of hydrogen deficiency) for a hydrocarbon with molecular formula C_8H_14 in a peroxide-free hydrocarbon sample.",
+        "hi": "एक परॉक्साइड-मुक्त हाइड्रोकार्बन नमूने में अणुसूत्र C_8H_14 वाले हाइड्रोकार्बन की असंतृप्तता की कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q291",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_6H_5N_1Cl_2 under mild alkaline hydrolysis.",
+        "hi": "मृदु क्षारीय जल-अपघटन के अंतर्गत यौगिक C_6H_5N_1Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q292",
+      "difficulty": "Medium",
+      "topic": "Hyperconjugation",
+      "subtopic": "Alpha-Hydrogen Counting",
+      "question": {
+        "en": "How many hyperconjugable α-hydrogen atoms stabilize a carbocation bearing 1 methyl and 1 ethyl group(s) on the positively charged carbon in an organic synthesis lab?",
+        "hi": "एक कार्बनिक संश्लेषण प्रयोगशाला में धनावेशित कार्बन पर 1 मेथिल तथा 1 एथिल समूह वाले कार्बोधनायन को कितने α-हाइड्रोजन अतिसंयुग्मन द्वारा स्थायी बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q293",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Dumas Nitrogen %",
+      "question": {
+        "en": "In Dumas estimation during a qualitative reagent assay, 1.12 g of an organic compound yields 89.6 mL of N₂ at STP. Calculate the percentage of nitrogen.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान ड्यूमा आकलन में 1.12 g कार्बनिक यौगिक STP पर 89.6 mL N₂ देता है। नाइट्रोजन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00%",
+          "hi": "20.00%"
+        },
+        {
+          "en": "5.00%",
+          "hi": "5.00%"
+        },
+        {
+          "en": "15.00%",
+          "hi": "15.00%"
+        },
+        {
+          "en": "10.00%",
+          "hi": "10.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q294",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in an anhydrous reaction flask, 0.35 g of a chloro-organic compound gives 1.435 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक निर्जल अभिक्रिया फ्लास्क में कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 1.435 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "202.86%",
+          "hi": "202.86%"
+        },
+        {
+          "en": "50.71%",
+          "hi": "50.71%"
+        },
+        {
+          "en": "107.43%",
+          "hi": "107.43%"
+        },
+        {
+          "en": "101.43%",
+          "hi": "101.43%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q295",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed within an inert argon atmosphere?",
+        "hi": "एक अक्रिय आर्गन वातावरण के भीतर विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Kjeldahl Nitrogen %",
+      "question": {
+        "en": "In Kjeldahl's method during a preparative chromatography run, NH₃ from 0.40 g sample neutralizes 30 mL of 0.4 M HCl. Find % N.",
+        "hi": "एक प्रारंभिक क्रोमैटोग्राफी परीक्षण के दौरान जेलडाल विधि में 0.40 g नमूने से प्राप्त NH₃, 30 mL 0.4 M HCl को उदासीन करती है। % N ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84.00%",
+          "hi": "84.00%"
+        },
+        {
+          "en": "21.00%",
+          "hi": "21.00%"
+        },
+        {
+          "en": "42.00%",
+          "hi": "42.00%"
+        },
+        {
+          "en": "46.00%",
+          "hi": "46.00%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q297",
+      "difficulty": "Medium",
+      "topic": "Molecular Formula",
+      "subtopic": "Heteroatom DU",
+      "question": {
+        "en": "Determine the degree of unsaturation for C_9H_10N_2Cl_2 at 298 K and 1 bar pressure.",
+        "hi": "298 K और 1 बार दाब पर यौगिक C_9H_10N_2Cl_2 की असंतृप्तता कोटि (DU) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q298",
+      "difficulty": "Hard",
+      "topic": "Quantitative Analysis",
+      "subtopic": "Carius Halogen %",
+      "question": {
+        "en": "In Carius estimation in an aqueous buffered solution, 0.35 g of a chloro-organic compound gives 0.861 g of AgCl (Ag = 108, Cl = 35.5). Find % Cl.",
+        "hi": "एक जलीय बफर विलयन में कैरियस आकलन में 0.35 g क्लोरो-कार्बनिक यौगिक 0.861 g AgCl देता है। क्लोरीन का प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "121.71%",
+          "hi": "121.71%"
+        },
+        {
+          "en": "30.43%",
+          "hi": "30.43%"
+        },
+        {
+          "en": "60.86%",
+          "hi": "60.86%"
+        },
+        {
+          "en": "66.86%",
+          "hi": "66.86%"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q299",
+      "difficulty": "Easy",
+      "topic": "Stereochemistry",
+      "subtopic": "Stereoisomer Count",
+      "question": {
+        "en": "An acyclic unsymmetrical molecule over a freshly activated catalyst possesses 5 non-equivalent stereocenters. How many stereoisomers are possible?",
+        "hi": "एक ताज़ा सक्रिय उत्प्रेरक पर एक अचक्रीय असममित अणु में 5 असमतुल्य त्रिविम केंद्र हैं। इसके कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-organic-basics_Q300",
+      "difficulty": "Easy",
+      "topic": "Bonding in Organics",
+      "subtopic": "Sigma Bond Counting",
+      "question": {
+        "en": "How many σ-bonds are present in a linear terminal alkyne C_9H_16 analyzed in a sealed borosilicate ampoule?",
+        "hi": "एक बंद बोरोसिलिकेट ऐम्प्यूल में विश्लेषित एक रेखीय अंतस्थ ऐल्काइन C_9H_16 में कुल कितने σ-बंध उपस्थित हैं?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-organic-basics_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Numbering from the principal functional group carbon gives 3-Hydroxybutanoic acid.",
+        "hi": "मुख्य क्रियात्मक समूह के कार्बन से क्रमांकन करने पर सही नाम 3-Hydroxybutanoic acid प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal functional group (highest priority).",
+          "Number chain for lowest locants → 3-Hydroxybutanoic acid."
+        ],
+        "hi": [
+          "मुख्य क्रियात्मक समूह पहचानें।",
+          "सही नाम = 3-Hydroxybutanoic acid।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "More α-hydrogens provide greater hyperconjugative delocalization and higher stability.",
+        "hi": "अधिक α-हाइड्रोजन होने से अतिसंयुग्मन और स्थायित्व बढ़ता है।"
+      },
+      "steps": {
+        "en": [
+          "Count α-H atoms for each species.",
+          "Order from most α-H to fewest → 2,3-dimethylbut-2-ene > 2-methylbut-2-ene > but-2-ene > propene."
+        ],
+        "hi": [
+          "प्रत्येक में α-H परमाणु गिनें।",
+          "क्रम = 2,3-dimethylbut-2-ene > 2-methylbut-2-ene > but-2-ene > propene।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Numbering from the principal functional group carbon gives But-3-enal.",
+        "hi": "मुख्य क्रियात्मक समूह के कार्बन से क्रमांकन करने पर सही नाम But-3-enal प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal functional group (highest priority).",
+          "Number chain for lowest locants → But-3-enal."
+        ],
+        "hi": [
+          "मुख्य क्रियात्मक समूह पहचानें।",
+          "सही नाम = But-3-enal।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q004": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "More α-hydrogens provide greater hyperconjugative delocalization and higher stability.",
+        "hi": "अधिक α-हाइड्रोजन होने से अतिसंयुग्मन और स्थायित्व बढ़ता है।"
+      },
+      "steps": {
+        "en": [
+          "Count α-H atoms for each species.",
+          "Order from most α-H to fewest → (CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺."
+        ],
+        "hi": [
+          "प्रत्येक में α-H परमाणु गिनें।",
+          "क्रम = (CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Numbering from the principal functional group carbon gives Ethyl 3-oxobutanoate.",
+        "hi": "मुख्य क्रियात्मक समूह के कार्बन से क्रमांकन करने पर सही नाम Ethyl 3-oxobutanoate प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify principal functional group (highest priority).",
+          "Number chain for lowest locants → Ethyl 3-oxobutanoate."
+        ],
+        "hi": [
+          "मुख्य क्रियात्मक समूह पहचानें।",
+          "सही नाम = Ethyl 3-oxobutanoate।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each terminal CH₂ carbon forms 3 σ-bonds (sp²), while the central carbon forms 2 σ-bonds and 2 orthogonal π-bonds (sp).",
+        "hi": "सिरों के कार्बन 3 σ-बंध (sp²) बनाते हैं जबकि केंद्रीय कार्बन 2 σ-बंध और 2 लंबवत π-बंध (sp) बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Each terminal CH₂ carbon forms 3 σ-bonds (sp²), while the central carbon forms 2 σ-bonds and 2 orthogonal π-bonds (sp)."
+        ],
+        "hi": [
+          "सिरों के कार्बन 3 σ-बंध (sp²) बनाते हैं जबकि केंद्रीय कार्बन 2 σ-बंध और 2 लंबवत π-बंध (sp) बनाता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Closed-shell aromatic stabilization requires 4n + 2 delocalized π-electrons (e.g., 2, 6, 10, 14).",
+        "hi": "ऐरोमैटिक स्थायित्व के लिए विस्थानीकृत (4n + 2) π-इलेक्ट्रॉन आवश्यक होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Closed-shell aromatic stabilization requires 4n + 2 delocalized π-electrons (e.g., 2, 6, 10, 14)."
+        ],
+        "hi": [
+          "ऐरोमैटिक स्थायित्व के लिए विस्थानीकृत (4n + 2) π-इलेक्ट्रॉन आवश्यक होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Singlet carbene pairs two electrons in an sp² orbital leaving an empty p orbital, giving a bent shape and spin multiplicity 1.",
+        "hi": "सिंगलेट कार्बीन में दोनों इलेक्ट्रॉन एक sp² कक्षक में युग्मित रहते हैं और एक p कक्षक रिक्त रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Singlet carbene pairs two electrons in an sp² orbital leaving an empty p orbital, giving a bent shape and spin multiplicity 1."
+        ],
+        "hi": [
+          "सिंगलेट कार्बीन में दोनों इलेक्ट्रॉन एक sp² कक्षक में युग्मित रहते हैं और एक p कक्षक रिक्त रहता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C–H σ-bonds of methyl overlap with the ring π-system (+H), stabilizing the ortho/para arenium intermediates.",
+        "hi": "मेथिल समूह के C–H σ-बंध वलय के π-तंत्र से अतिसंयुग्मन (+H) कर ऑर्थो/पैरा मध्यवर्ती को स्थायी बनाते हैं।"
+      },
+      "steps": {
+        "en": [
+          "C–H σ-bonds of methyl overlap with the ring π-system (+H), stabilizing the ortho/para arenium intermediates."
+        ],
+        "hi": [
+          "मेथिल समूह के C–H σ-बंध वलय के π-तंत्र से अतिसंयुग्मन (+H) कर ऑर्थो/पैरा मध्यवर्ती को स्थायी बनाते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The two halves of a meso compound are mirror images of each other, so optical rotations cancel intramolecularly.",
+        "hi": "मेसो यौगिक के दोनों अर्धभाग एक-दूसरे के दर्पण प्रतिबिंब होते हैं, जिससे ध्रुवण घूर्णन अणु के भीतर ही निरस्त हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "The two halves of a meso compound are mirror images of each other, so optical rotations cancel intramolecularly."
+        ],
+        "hi": [
+          "मेसो यौगिक के दोनों अर्धभाग एक-दूसरे के दर्पण प्रतिबिंब होते हैं, जिससे ध्रुवण घूर्णन अणु के भीतर ही निरस्त हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sodium cyanide formed during fusion reacts with Fe²⁺ to give [Fe(CN)₆]⁴⁻, which precipitates with Fe³⁺ as Fe₄[Fe(CN)₆]₃.",
+        "hi": "सोडियम संगलन से बना NaCN, Fe²⁺ से [Fe(CN)₆]⁴⁻ बनाता है जो Fe³⁺ के साथ Fe₄[Fe(CN)₆]₃ (प्रशियन ब्लू) देता है।"
+      },
+      "steps": {
+        "en": [
+          "Sodium cyanide formed during fusion reacts with Fe²⁺ to give [Fe(CN)₆]⁴⁻, which precipitates with Fe³⁺ as Fe₄[Fe(CN)₆]₃."
+        ],
+        "hi": [
+          "सोडियम संगलन से बना NaCN, Fe²⁺ से [Fe(CN)₆]⁴⁻ बनाता है जो Fe³⁺ के साथ Fe₄[Fe(CN)₆]₃ (प्रशियन ब्लू) देता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(1) = 11.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 11।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(1) = 11."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 11।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (14 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (14 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q023": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.56) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.56) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.56) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.56) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.25) × 100 = 85.20%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.25) × 100 = 85.20%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.25) × 100 = 85.20%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.25) × 100 = 85.20%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (10 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (10 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 0.56) = 25.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.56) = 25.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 0.56) = 25.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.56) = 25.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.25) × 100 = 28.40%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.25) × 100 = 28.40%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.25) × 100 = 28.40%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.25) × 100 = 28.40%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (6 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (6 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.56) = 15.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.56) = 15.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.56) = 15.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.56) = 15.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.56) = 5.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.56) = 5.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.56) = 5.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.56) = 5.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.25) × 100 = 56.80%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.25) × 100 = 56.80%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.25) × 100 = 56.80%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.25) × 100 = 56.80%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (7 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (7 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 0.84) = 16.67%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.84) = 16.67%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 0.84) = 16.67%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.84) = 16.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.30) × 100 = 23.67%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.30) × 100 = 23.67%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.30) × 100 = 23.67%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.30) × 100 = 23.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Balancing +I effect, solvation (H-bonding), and steric hindrance in water gives 2° > 1° > 3° > NH₃ for methylamines.",
+        "hi": "जल में +I प्रभाव, विलायकन (H-आबंधन) तथा त्रिविम बाधा के संतुलन से मेथिलऐमीनों की क्षारकता क्रम 2° > 1° > 3° > NH₃ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Combine +I effect, hydration energy, and steric factor.",
+          "Balancing +I effect, solvation (H-bonding), and steric hindrance in water gives 2° > 1° > 3° > NH₃ for methylamines."
+        ],
+        "hi": [
+          "+I प्रभाव, जलयोजन और त्रिविम बाधा का संयुक्त प्रभाव देखें।",
+          "Balancing +I effect, solvation (H-bonding), and steric hindrance in water gives 2° > 1° > 3° > NH₃ for methylamines."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Steric inhibition of resonance (ortho effect) twists the –COOH group out of the ring plane, making the ortho isomer the strongest acid.",
+        "hi": "ऑर्थो प्रभाव (अनुनाद का त्रिविम निरोध) के कारण ऑर्थो समावयवी सबसे प्रबल अम्ल होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply the ortho effect first, then electronic (−M/−I or +M/+I) effects at m/p.",
+          "Order: o-nitrobenzoic acid > p-nitrobenzoic acid > m-nitrobenzoic acid > benzoic acid."
+        ],
+        "hi": [
+          "पहले ऑर्थो प्रभाव लागू करें, फिर m/p पर इलेक्ट्रॉनिक प्रभाव देखें।",
+          "क्रम: o-nitrobenzoic acid > p-nitrobenzoic acid > m-nitrobenzoic acid > benzoic acid।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (3 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (3 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.84) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.84) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.84) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.84) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.30) × 100 = 94.67%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.30) × 100 = 94.67%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.30) × 100 = 94.67%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.30) × 100 = 94.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 4/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (9 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (9 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 8/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 0.84) = 13.33%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.84) = 13.33%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 0.84) = 13.33%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.84) = 13.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.30) × 100 = 118.33%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.30) × 100 = 118.33%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.30) × 100 = 118.33%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.30) × 100 = 118.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 12/2 = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (6 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (6 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 1.12) = 12.50%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 1.12) = 12.50%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 1.12) = 12.50%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 1.12) = 12.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.35) × 100 = 20.29%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.35) × 100 = 20.29%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.35) × 100 = 20.29%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.35) × 100 = 20.29%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (2 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (2 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 1.12) = 7.50%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 1.12) = 7.50%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 1.12) = 7.50%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 1.12) = 7.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.35) × 100 = 81.14%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.35) × 100 = 81.14%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.35) × 100 = 81.14%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.35) × 100 = 81.14%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (8 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (8 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 1.12) = 2.50%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 1.12) = 2.50%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 1.12) = 2.50%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 1.12) = 2.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 2/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (4 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (4 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 1.12) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 1.12) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 1.12) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 1.12) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.35) × 100 = 101.43%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.35) × 100 = 101.43%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.35) × 100 = 101.43%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.35) × 100 = 101.43%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 6/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (10 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (10 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 1.12) = 5.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 1.12) = 5.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 1.12) = 5.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 1.12) = 5.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.35) × 100 = 60.86%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.35) × 100 = 60.86%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.35) × 100 = 60.86%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.35) × 100 = 60.86%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q146": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 40) / 0.40 = 56.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 56.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 10/2 = 4।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (6 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (6 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "4 alcohols (butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol) + 3 ethers (diethyl, methyl propyl, methyl isopropyl) = 7.",
+        "hi": "4 ऐल्कोहॉल (butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol) + 3 ईथर (डाईएथिल, मेथिल प्रोपिल, मेथिल आइसोप्रोपिल) = कुल 7 समावयवी।"
+      },
+      "steps": {
+        "en": [
+          "Systematically enumerate carbon skeletons and functional group positions.",
+          "4 alcohols (butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol) + 3 ethers (diethyl, methyl propyl, methyl isopropyl) = 7."
+        ],
+        "hi": [
+          "कार्बन कंकाल और क्रियात्मक समूह की स्थितियाँ क्रमबद्ध गिनें।",
+          "4 alcohols (butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol) + 3 ethers (diethyl, methyl propyl, methyl isopropyl) = 7."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "It has 2 chiral centers with a plane of symmetry: (+)-tartaric, (−)-tartaric, and optically inactive meso-tartaric acid = 3 stereoisomers.",
+        "hi": "इसमें सममिति तल के साथ 2 किरल केंद्र होते हैं: (+)-टार्टरिक, (−)-टार्टरिक तथा प्रकाशतः निष्क्रिय मीसो-टार्टरिक अम्ल = 3 त्रिविम समावयवी।"
+      },
+      "steps": {
+        "en": [
+          "Check for symmetry elements reducing 2^n.",
+          "It has 2 chiral centers with a plane of symmetry: (+)-tartaric, (−)-tartaric, and optically inactive meso-tartaric acid = 3 stereoisomers."
+        ],
+        "hi": [
+          "सममिति तत्वों की जाँच करें।",
+          "It has 2 chiral centers with a plane of symmetry: (+)-tartaric, (−)-tartaric, and optically inactive meso-tartaric acid = 3 stereoisomers."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane = 5.",
+        "hi": "हेक्सेन, 2-मेथिलपेंटेन, 3-मेथिलपेंटेन, 2,2-डाईमेथिलब्यूटेन, 2,3-डाईमेथिलब्यूटेन = कुल 5 समावयवी।"
+      },
+      "steps": {
+        "en": [
+          "Systematically enumerate carbon skeletons and functional group positions.",
+          "Hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane = 5."
+        ],
+        "hi": [
+          "कार्बन कंकाल और क्रियात्मक समूह की स्थितियाँ क्रमबद्ध गिनें।",
+          "Hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane = 5."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "It has 2 dissimilar chiral centers with no plane/center of symmetry ⇒ 2² = 4 stereoisomers.",
+        "hi": "इसमें बिना किसी सममिति तल या केंद्र के 2 असमान किरल केंद्र होते हैं ⇒ 2² = 4 त्रिविम समावयवी।"
+      },
+      "steps": {
+        "en": [
+          "Check for symmetry elements reducing 2^n.",
+          "It has 2 dissimilar chiral centers with no plane/center of symmetry ⇒ 2² = 4 stereoisomers."
+        ],
+        "hi": [
+          "सममिति तत्वों की जाँच करें।",
+          "It has 2 dissimilar chiral centers with no plane/center of symmetry ⇒ 2² = 4 stereoisomers."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "3 alkenes (but-1-ene, but-2-ene, 2-methylpropene) + 2 cycloalkanes (cyclobutane, methylcyclopropane) = 5.",
+        "hi": "3 ऐल्कीन (but-1-ene, but-2-ene, 2-methylpropene) + 2 साइक्लोऐल्केन (cyclobutane, methylcyclopropane) = कुल 5 समावयवी।"
+      },
+      "steps": {
+        "en": [
+          "Systematically enumerate carbon skeletons and functional group positions.",
+          "3 alkenes (but-1-ene, but-2-ene, 2-methylpropene) + 2 cycloalkanes (cyclobutane, methylcyclopropane) = 5."
+        ],
+        "hi": [
+          "कार्बन कंकाल और क्रियात्मक समूह की स्थितियाँ क्रमबद्ध गिनें।",
+          "3 alkenes (but-1-ene, but-2-ene, 2-methylpropene) + 2 cycloalkanes (cyclobutane, methylcyclopropane) = 5."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 1.12) = 12.50%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 1.12) = 12.50%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 1.12) = 12.50%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 1.12) = 12.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.35) × 100 = 20.29%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.35) × 100 = 20.29%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.35) × 100 = 20.29%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.35) × 100 = 20.29%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (7 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (7 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.28) = 30.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.28) = 30.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.28) = 30.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.28) = 30.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.20) × 100 = 142.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.20) × 100 = 142.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.20) × 100 = 142.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.20) × 100 = 142.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (13 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (13 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.28) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.28) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.28) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.28) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.20) × 100 = 71.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.20) × 100 = 71.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.20) × 100 = 71.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.20) × 100 = 71.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (9 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (9 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.20) × 100 = 177.50%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.20) × 100 = 177.50%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.20) × 100 = 177.50%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.20) × 100 = 177.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (15 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (15 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(1) = 11.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 11।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(1) = 11."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 11।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.28) = 20.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.28) = 20.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.28) = 20.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.28) = 20.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.20) × 100 = 106.50%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.20) × 100 = 106.50%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.20) × 100 = 106.50%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.20) × 100 = 106.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 4/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (11 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (11 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(1) = 8."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 8।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 0.28) = 50.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.28) = 50.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 0.28) = 50.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.28) = 50.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.20) × 100 = 35.50%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.20) × 100 = 35.50%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.20) × 100 = 35.50%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.20) × 100 = 35.50%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 50) / 0.40 = 70.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 70.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 8/2 = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (7 + 2 − 1)/2 = 2.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (7 + 2 − 1)/2 = 2."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.28) = 30.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.28) = 30.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.28) = 30.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.28) = 30.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.56) = 5.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.56) = 5.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.56) = 5.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.56) = 5.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.25) × 100 = 56.80%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.25) × 100 = 56.80%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.25) × 100 = 56.80%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.25) × 100 = 56.80%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 12/2 = 1.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 12/2 = 1।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 12/2 = 1."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 12/2 = 1।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (8 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(2) = 10."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 10।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 0.56) = 20.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.56) = 20.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.25) × 100 = 142.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.25) × 100 = 142.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (14 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (14 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.56) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.56) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.56) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.56) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.25) × 100 = 85.20%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.25) × 100 = 85.20%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.25) × 100 = 85.20%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.25) × 100 = 85.20%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C₇H₇⁺ (6π), Azulene (10π), and C₅H₅⁻ (6π) are planar, cyclic, conjugated, and have (4n+2)π electrons.",
+        "hi": "C₇H₇⁺ (6π), ऐज़ुलीन (10π) और C₅H₅⁻ (6π) समतलीय, चक्रीय, संयुग्मित हैं तथा इनमें (4n+2)π इलेक्ट्रॉन हैं।"
+      },
+      "steps": {
+        "en": [
+          "Check planarity, conjugation, and (4n+2) vs 4n π count.",
+          "C₇H₇⁺ (6π), Azulene (10π), and C₅H₅⁻ (6π) are planar, cyclic, conjugated, and have (4n+2)π electrons."
+        ],
+        "hi": [
+          "समतलीयता, संयुग्मन और π इलेक्ट्रॉन संख्या जाँचें।",
+          "C₇H₇⁺ (6π), Azulene (10π), and C₅H₅⁻ (6π) are planar, cyclic, conjugated, and have (4n+2)π electrons."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Bicyclo[2.2.1]hept-1-ene places a double bond at a bridgehead carbon of a small bridged ring (<8 atoms in largest ring), violating Bredt's rule due to twisted p-orbitals.",
+        "hi": "Bicyclo[2.2.1]hept-1-ene में छोटे सेतु वलय के ब्रिजहेड कार्बन पर द्वि-आबंध होने से कक्षक अतिव्यापन असंभव हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify bridgehead alkene in a small bridged bicyclic ring.",
+          "Bicyclo[2.2.1]hept-1-ene violates Bredt's rule."
+        ],
+        "hi": [
+          "छोटे सेतु-वलय में ब्रिजहेड द्वि-आबंध पहचानें।",
+          "Bicyclo[2.2.1]hept-1-ene ब्रेड्ट नियम का उल्लंघन करता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Cyclooctatetraene (8π) adopts a non-planar tub shape to avoid antiaromaticity, becoming non-aromatic.",
+        "hi": "साइक्लोऑक्टाटेट्राईन (8π) प्रति-ऐरोमैटिकता से बचने के लिए असमतलीय टब (tub) आकार ग्रहण कर लेता है और अ-ऐरोमैटिक (non-aromatic) बन जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Check planarity, conjugation, and (4n+2) vs 4n π count.",
+          "Cyclooctatetraene (8π) adopts a non-planar tub shape to avoid antiaromaticity, becoming non-aromatic."
+        ],
+        "hi": [
+          "समतलीयता, संयुग्मन और π इलेक्ट्रॉन संख्या जाँचें।",
+          "Cyclooctatetraene (8π) adopts a non-planar tub shape to avoid antiaromaticity, becoming non-aromatic."
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 8/2 = 1।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (10 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (10 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(2) = 13."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 13।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 0.56) = 25.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.56) = 25.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 0.56) = 25.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.56) = 25.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.25) × 100 = 28.40%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.25) × 100 = 28.40%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.25) × 100 = 28.40%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.25) × 100 = 28.40%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (6 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (6 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.56) = 15.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.56) = 15.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.56) = 15.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.56) = 15.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.25) × 100 = 113.60%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.25) × 100 = 113.60%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 10) / 0.40 = 14.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 14.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 16/2 = 1।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (12 + 2 − 2)/2 = 3."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(2) = 7."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 7।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 0.84) = 13.33%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.84) = 13.33%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 0.84) = 13.33%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 0.84) = 13.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.30) × 100 = 118.33%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.30) × 100 = 118.33%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.30) × 100 = 118.33%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.30) × 100 = 118.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^2 = 4."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^2 = 4 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (11 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 44.8 × 100) / (22400 × 0.84) = 6.67%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 44.8 × 100)/(22400 × 0.84) = 6.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.30) × 100 = 71.00%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.30) × 100 = 71.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (7 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 7 + 1 − (7 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(0) = 3."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 3।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 112.0 × 100) / (22400 × 0.84) = 16.67%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.84) = 16.67%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 112.0 × 100) / (22400 × 0.84) = 16.67%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 112.0 × 100)/(22400 × 0.84) = 16.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.287 / 0.30) × 100 = 23.67%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.30) × 100 = 23.67%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.287 / 0.30) × 100 = 23.67%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.287/0.30) × 100 = 23.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^3 = 8."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^3 = 8 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 4 + 1 − 6/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (3 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 5 + 1 − (3 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(3) + 2(0) = 9."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 9।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "% N = (28 × 67.2 × 100) / (22400 × 0.84) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.84) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 67.2 × 100) / (22400 × 0.84) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 67.2 × 100)/(22400 × 0.84) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.148 / 0.30) × 100 = 94.67%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.30) × 100 = 94.67%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.148 / 0.30) × 100 = 94.67%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.148/0.30) × 100 = 94.67%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^6 = 64."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^6 = 64 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 6 + 1 − 10/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (9 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 8 + 1 − (9 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(2) + 2(0) = 6."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 6।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 22.4 × 100) / (22400 × 0.84) = 3.33%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 22.4 × 100)/(22400 × 0.84) = 3.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.574 / 0.30) × 100 = 47.33%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.574/0.30) × 100 = 47.33%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^4 = 16."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^4 = 16 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 20) / 0.40 = 28.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 28.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2.",
+        "hi": "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2."
+        ],
+        "hi": [
+          "असंतृप्तता कोटि DU = C + 1 − H/2 = 8 + 1 − 14/2 = 2।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 6 + 1 − (5 + 2 − 1)/2 = 4."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5.",
+        "hi": "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+      },
+      "steps": {
+        "en": [
+          "Each –CH₃ contributes 3 α-H and each –CH₂CH₃ contributes 2 α-H: 3(1) + 2(1) = 5."
+        ],
+        "hi": [
+          "प्रत्येक –CH₃ से 3 तथा –CH₂CH₃ से 2 α-H मिलते हैं: कुल = 5।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% N = (28 × 89.6 × 100) / (22400 × 1.12) = 10.00%.",
+        "hi": "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 1.12) = 10.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (28 × 89.6 × 100) / (22400 × 1.12) = 10.00%."
+        ],
+        "hi": [
+          "ड्यूमा सूत्र से % N = (28 × 89.6 × 100)/(22400 × 1.12) = 10.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (1.435 / 0.35) × 100 = 101.43%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.35) × 100 = 101.43%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (1.435 / 0.35) × 100 = 101.43%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (1.435/0.35) × 100 = 101.43%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%.",
+        "hi": "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+      },
+      "steps": {
+        "en": [
+          "% N = (1.4 × M × V) / m = (1.4 × 0.4 × 30) / 0.40 = 42.00%."
+        ],
+        "hi": [
+          "जेलडाल सूत्र % N = (1.4 × M × V)/m = 42.00%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (10 + 2 − 2)/2 = 5.",
+        "hi": "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "DU = C + 1 − (H + X − N)/2 = 9 + 1 − (10 + 2 − 2)/2 = 5."
+        ],
+        "hi": [
+          "DU = C + 1 − (H + X − N)/2 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "% Cl = (35.5 / 143.5) × (0.861 / 0.35) × 100 = 60.86%.",
+        "hi": "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.35) × 100 = 60.86%।"
+      },
+      "steps": {
+        "en": [
+          "% Cl = (35.5 / 143.5) × (0.861 / 0.35) × 100 = 60.86%."
+        ],
+        "hi": [
+          "कैरियस सूत्र से % Cl = (35.5/143.5) × (0.861/0.35) × 100 = 60.86%।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32.",
+        "hi": "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Without any plane or center of symmetry, total stereoisomers = 2^n = 2^5 = 32."
+        ],
+        "hi": [
+          "असममित अणु में कुल त्रिविम समावयवी = 2^n = 2^5 = 32 होते हैं।"
+        ]
+      }
+    },
+    "chemistry-organic-basics_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24.",
+        "hi": "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Total atoms = 9 + 16 = 25; in an acyclic molecule, σ-bonds = atoms − 1 = 24."
+        ],
+        "hi": [
+          "अचक्रीय अणु में σ-बंध = कुल परमाणु − 1 = 25 − 1 = 24।"
+        ]
+      }
+    }
+  }
+};
